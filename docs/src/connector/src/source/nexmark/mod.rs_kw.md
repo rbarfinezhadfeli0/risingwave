@@ -1,0 +1,137 @@
+# Keywords: mod.rs
+
+## File
+- **Path:** `src/connector/src/source/nexmark/mod.rs`
+
+## Extracted Keywords
+
+This file contains 86 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`active_people`** - Identifier found in this file
+- **`auction_id_lead`** - Identifier found in this file
+- **`auction_proportion`** - Identifier found in this file
+- **`avg_auction_byte_size`** - Identifier found in this file
+- **`avg_bid_byte_size`** - Identifier found in this file
+- **`avg_person_byte_size`** - Identifier found in this file
+#### B
+
+- **`base_time`** - Identifier found in this file
+- **`bid_proportion`** - Identifier found in this file
+#### C
+
+- **`cfg_name`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+#### D
+
+- **`DisplayFromStr`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`default_event_num`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`deserialize`** - Identifier found in this file
+#### E
+
+- **`EnforceSecret`** - Identifier found in this file
+- **`EventType`** - Identifier found in this file
+- **`enforce_secret`** - Identifier found in this file
+- **`event_num`** - Identifier found in this file
+- **`events_per_sec`** - Identifier found in this file
+#### F
+
+- **`first_auction_id`** - Identifier found in this file
+- **`first_category_id`** - Identifier found in this file
+- **`first_event_id`** - Identifier found in this file
+- **`first_event_number`** - Identifier found in this file
+- **`first_event_rate`** - Identifier found in this file
+- **`first_names`** - Identifier found in this file
+- **`first_person_id`** - Identifier found in this file
+- **`first_rate`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+#### H
+
+- **`HashMap`** - Identifier found in this file
+- **`hot_auction_ratio`** - Identifier found in this file
+- **`hot_bidder_ratio`** - Identifier found in this file
+- **`hot_channel_ratio`** - Identifier found in this file
+- **`hot_seller_ratio`** - Identifier found in this file
+#### I
+
+- **`identity_i32`** - Identifier found in this file
+- **`identity_u64`** - Identifier found in this file
+- **`in_flight_auctions`** - Identifier found in this file
+#### L
+
+- **`last_names`** - Identifier found in this file
+#### M
+
+- **`macro_rules`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`max_chunk_size`** - Identifier found in this file
+- **`min_event_gap_in_ns`** - Identifier found in this file
+#### N
+
+- **`NexmarkConfig`** - Identifier found in this file
+- **`NexmarkProperties`** - Identifier found in this file
+- **`NexmarkSplit`** - Identifier found in this file
+- **`NexmarkSplitEnumerator`** - Identifier found in this file
+- **`NexmarkSplitReader`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`next_event_rate`** - Identifier found in this file
+- **`next_rate`** - Identifier found in this file
+- **`none`** - Identifier found in this file
+- **`num_categories`** - Identifier found in this file
+- **`num_event_generators`** - Identifier found in this file
+#### O
+
+- **`out_of_order_group_size`** - Identifier found in this file
+#### P
+
+- **`person_id_lead`** - Identifier found in this file
+- **`person_proportion`** - Identifier found in this file
+- **`prop_name`** - Identifier found in this file
+#### R
+
+- **`RateShape`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`rate_period`** - Identifier found in this file
+- **`rate_shape`** - Identifier found in this file
+#### S
+
+- **`Some`** - Identifier found in this file
+- **`SourceProperties`** - Identifier found in this file
+- **`Split`** - Identifier found in this file
+- **`SplitEnumerator`** - Identifier found in this file
+- **`SplitReader`** - Identifier found in this file
+- **`serde`** - Identifier found in this file
+- **`serde_as`** - Identifier found in this file
+- **`serde_json`** - Identifier found in this file
+- **`serde_with`** - Identifier found in this file
+- **`sine_approx_steps`** - Identifier found in this file
+- **`split`** - Identifier found in this file
+- **`split_num`** - Identifier found in this file
+- **`split_str`** - Identifier found in this file
+#### T
+
+- **`table_type`** - Identifier found in this file
+- **`to_value`** - Identifier found in this file
+#### U
+
+- **`UnknownFields`** - Identifier found in this file
+- **`unknown_fields`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`us_cities`** - Identifier found in this file
+- **`us_per_unit`** - Identifier found in this file
+- **`us_states`** - Identifier found in this file
+- **`use_real_time`** - Identifier found in this file
+#### W
+
+- **`WithOptions`** - Identifier found in this file
+- **`with_options`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

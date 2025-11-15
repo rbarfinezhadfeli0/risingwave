@@ -1,0 +1,162 @@
+# Keyword Index: source
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 100
+
+## Keywords (A-Z)
+
+### A
+
+- **`ack_set`** - Found in: `reader.rs`
+- **`actor_id`** - Found in: `reader.rs`
+- **`as_str`** - Found in: `reader.rs`
+- **`async_trait`** - Found in: `reader.rs`
+- **`aws_auth_props`** - Found in: `reader.rs`
+
+### B
+
+- **`BoxSourceChunkStream`** - Found in: `reader.rs`
+- **`Broker`** - Found in: `reader.rs`
+- **`batch_index`** - Found in: `message.rs`, `reader.rs`
+- **`batch_size`** - Found in: `reader.rs`
+- **`build`** - Found in: `reader.rs`
+- **`build_client`** - Found in: `reader.rs`
+
+### C
+
+- **`ConnectorError`** - Found in: `reader.rs`
+- **`ConnectorResult`** - Found in: `reader.rs`
+- **`ConsumerBuilder`** - Found in: `reader.rs`
+- **`ConsumerOptions`** - Found in: `reader.rs`
+- **`chunk_size`** - Found in: `reader.rs`
+- **`clone`** - Found in: `message.rs`, `reader.rs`
+- **`collect_vec`** - Found in: `reader.rs`
+- **`consumer`** - Found in: `reader.rs`
+- **`context`** - Found in: `reader.rs`
+
+### D
+
+- **`dead_code`** - Found in: `reader.rs`
+- **`default`** - Found in: `reader.rs`
+- **`derive`** - Found in: `message.rs`
+- **`durable`** - Found in: `reader.rs`
+
+### E
+
+- **`entry_id`** - Found in: `message.rs`, `reader.rs`
+- **`expect`** - Found in: `reader.rs`
+
+### F
+
+- **`first_chunk_message_id`** - Found in: `reader.rs`
+- **`for_await`** - Found in: `reader.rs`
+- **`fragment_id`** - Found in: `reader.rs`
+- **`from`** - Found in: `message.rs`, `reader.rs`
+- **`futures_async_stream`** - Found in: `reader.rs`
+
+### I
+
+- **`InitialPosition`** - Found in: `reader.rs`
+- **`iceberg_loader_enabled`** - Found in: `reader.rs`
+- **`into`** - Found in: `message.rs`
+- **`into_chunk_stream`** - Found in: `reader.rs`
+- **`into_data_stream`** - Found in: `reader.rs`
+- **`into_iter`** - Found in: `reader.rs`
+- **`into_stream`** - Found in: `reader.rs`
+
+### L
+
+- **`ledger_id`** - Found in: `message.rs`, `reader.rs`
+- **`len`** - Found in: `reader.rs`
+- **`let`** - Found in: `reader.rs`
+
+### M
+
+- **`MessageId`** - Found in: `reader.rs`
+- **`MessageIdData`** - Found in: `reader.rs`
+- **`map`** - Found in: `message.rs`
+- **`max_chunk_size`** - Found in: `reader.rs`
+- **`message_id`** - Found in: `message.rs`, `reader.rs`
+
+### N
+
+- **`new`** - Found in: `reader.rs`
+- **`next`** - Found in: `reader.rs`
+
+### P
+
+- **`ParserConfig`** - Found in: `reader.rs`
+- **`Properties`** - Found in: `reader.rs`
+- **`Pulsar`** - Found in: `message.rs`
+- **`PulsarBrokerReader`** - Found in: `reader.rs`
+- **`PulsarEnumeratorOffset`** - Found in: `reader.rs`
+- **`PulsarIcebergReader`** - Found in: `reader.rs`
+- **`PulsarMeta`** - Found in: `mod.rs`, `message.rs`
+- **`PulsarProperties`** - Found in: `reader.rs`
+- **`PulsarSplit`** - Found in: `reader.rs`
+- **`PulsarSplitReader`** - Found in: `reader.rs`
+- **`parse_message_id`** - Found in: `reader.rs`
+- **`parser_config`** - Found in: `reader.rs`
+- **`partition_key`** - Found in: `message.rs`
+- **`pin`** - Found in: `reader.rs`
+- **`push`** - Found in: `reader.rs`
+
+### R
+
+- **`RisingWave`** - Found in: `mod.rs`, `message.rs`, `reader.rs`
+- **`ready_chunks`** - Found in: `reader.rs`
+- **`risingwave_common`** - Found in: `reader.rs`
+
+### S
+
+- **`Some`** - Found in: `message.rs`, `reader.rs`
+- **`SourceContextRef`** - Found in: `reader.rs`
+- **`SourceMessage`** - Found in: `message.rs`, `reader.rs`
+- **`SourceMeta`** - Found in: `message.rs`
+- **`Split`** - Found in: `reader.rs`
+- **`SplitId`** - Found in: `reader.rs`
+- **`SplitMetaData`** - Found in: `reader.rs`
+- **`SplitReader`** - Found in: `reader.rs`
+- **`StreamExt`** - Found in: `reader.rs`
+- **`SubType`** - Found in: `reader.rs`
+- **`schema_version`** - Found in: `message.rs`
+- **`seek`** - Found in: `reader.rs`
+- **`source_context`** - Found in: `reader.rs`
+- **`source_ctrl_opts`** - Found in: `reader.rs`
+- **`source_ctx`** - Found in: `reader.rs`
+- **`split`** - Found in: `reader.rs`
+- **`split_id`** - Found in: `message.rs`, `reader.rs`
+- **`start_message_id`** - Found in: `reader.rs`
+- **`start_offset`** - Found in: `reader.rs`
+- **`starts_with`** - Found in: `reader.rs`
+- **`subscription_name_prefix`** - Found in: `reader.rs`
+
+### T
+
+- **`Timestamp`** - Found in: `reader.rs`
+- **`TokioExecutor`** - Found in: `reader.rs`
+- **`to_owned`** - Found in: `reader.rs`
+- **`to_string`** - Found in: `reader.rs`
+- **`try_stream`** - Found in: `reader.rs`
+
+### U
+
+- **`unwrap`** - Found in: `reader.rs`
+- **`unwrap_or`** - Found in: `message.rs`, `reader.rs`
+
+### W
+
+- **`with_capacity`** - Found in: `reader.rs`
+- **`with_initial_position`** - Found in: `reader.rs`
+- **`with_options`** - Found in: `reader.rs`
+- **`with_subscription`** - Found in: `reader.rs`
+- **`with_subscription_type`** - Found in: `reader.rs`
+- **`with_topic`** - Found in: `reader.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

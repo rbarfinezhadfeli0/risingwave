@@ -1,0 +1,137 @@
+# Keywords: mod.rs
+
+## File
+- **Path:** `src/connector/src/source/cdc/mod.rs`
+
+## Extracted Keywords
+
+This file contains 86 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`ArrayTrait`** - Identifier found in this file
+- **`additional_column`** - Identifier found in this file
+- **`as_ref`** - Identifier found in this file
+- **`as_str_name`** - Identifier found in this file
+#### B
+
+- **`batch_size`** - Identifier found in this file
+- **`build_cdc_table_id`** - Identifier found in this file
+#### C
+
+- **`CdcProperties`** - Identifier found in this file
+- **`CdcSourceType`** - Identifier found in this file
+- **`CdcSourceTypeTrait`** - Identifier found in this file
+- **`CdcSplitReader`** - Identifier found in this file
+- **`ConnectorError`** - Identifier found in this file
+- **`ConnectorResult`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`column_desc`** - Identifier found in this file
+- **`column_id`** - Identifier found in this file
+- **`column_type`** - Identifier found in this file
+- **`connector_service`** - Identifier found in this file
+#### D
+
+- **`DebeziumCdcSplit`** - Identifier found in this file
+- **`DebeziumSplitEnumerator`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`EnforceSecret`** - Identifier found in this file
+- **`ExternalTableDesc`** - Identifier found in this file
+- **`enforce_secret`** - Identifier found in this file
+- **`external_table_name`** - Identifier found in this file
+#### F
+
+- **`filter`** - Identifier found in this file
+- **`flat_map`** - Identifier found in this file
+- **`for_all_classified_sources`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+#### G
+
+- **`GeneratedColumn`** - Identifier found in this file
+- **`GeneratedOrDefaultColumn`** - Identifier found in this file
+- **`generated_or_default_column`** - Identifier found in this file
+- **`get`** - Identifier found in this file
+- **`get_source_type_pb`** - Identifier found in this file
+#### H
+
+- **`HashMap`** - Identifier found in this file
+#### I
+
+- **`impl_cdc_source_type`** - Identifier found in this file
+- **`init_from_pb_cdc_table_desc`** - Identifier found in this file
+- **`init_from_pb_source`** - Identifier found in this file
+- **`is_backfill_table`** - Identifier found in this file
+- **`is_cdc_source_job`** - Identifier found in this file
+- **`is_none`** - Identifier found in this file
+- **`is_share_source`** - Identifier found in this file
+- **`is_shared`** - Identifier found in this file
+- **`is_some_and`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### J
+
+- **`jni_source`** - Identifier found in this file
+#### L
+
+- **`ListCdcSplits`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+#### N
+
+- **`new`** - Identifier found in this file
+#### P
+
+- **`PbSource`** - Identifier found in this file
+- **`PbSourceType`** - Identifier found in this file
+- **`PbTableSchema`** - Identifier found in this file
+- **`PhantomData`** - Identifier found in this file
+- **`pk_column_ids`** - Identifier found in this file
+- **`pk_indices`** - Identifier found in this file
+- **`plan_common`** - Identifier found in this file
+- **`position`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`rw_cdc_backfill`** - Identifier found in this file
+#### S
+
+- **`Some`** - Identifier found in this file
+- **`SourceProperties`** - Identifier found in this file
+- **`SourceType`** - Identifier found in this file
+- **`Split`** - Identifier found in this file
+- **`SplitEnumerator`** - Identifier found in this file
+- **`SplitImpl`** - Identifier found in this file
+- **`SplitReader`** - Identifier found in this file
+- **`SqlServer`** - Identifier found in this file
+- **`simd_json`** - Identifier found in this file
+- **`source_id`** - Identifier found in this file
+- **`source_type`** - Identifier found in this file
+- **`stream_key`** - Identifier found in this file
+- **`strong_schema`** - Identifier found in this file
+#### T
+
+- **`TODO`** - Identifier found in this file
+- **`TableSchema`** - Identifier found in this file
+- **`TryFrom`** - Identifier found in this file
+- **`table_desc`** - Identifier found in this file
+- **`table_schema`** - Identifier found in this file
+- **`table_schema_exclude_additional_columns`** - Identifier found in this file
+- **`try_from_btreemap`** - Identifier found in this file
+#### U
+
+- **`UnknownFields`** - Identifier found in this file
+- **`unknown_fields`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

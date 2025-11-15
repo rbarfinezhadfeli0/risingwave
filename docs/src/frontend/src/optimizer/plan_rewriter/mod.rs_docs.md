@@ -1,0 +1,177 @@
+# Documentation: mod.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/optimizer/plan_rewriter/mod.rs`
+- **Type:** .rs
+- **Size:** 3038 characters, 83 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+mod plan_cloner;
+mod share_source_rewriter;
+
+use itertools::Itertools;
+use paste::paste;
+pub use plan_cloner::*;
+pub use share_source_rewriter::*;
+
+use crate::for_all_plan_nodes;
+use crate::optimizer::plan_node::*;
+
+macro_rules! def_rewrite {
+    ( $convention:ident, Share ) => {
+        paste! {
+            /// When we use the plan rewriter, we need to take care of the share operator,
+            /// because our plan is a DAG rather than a tree.
+            /// Make sure this method can keep the shape of DAG.
+            fn [<rewrite_ $convention:snake _ share>](&mut self, plan: &[<$convention Share>]) -> PlanRef;
+        }
+    };
+
+    ( $convention:ident, $name:ident ) => {
+        paste! {
+            #[doc = "Visit [`" [<$convention $name>] "`] , the function should rewrite the inputs."]
+            fn [<rewrite_ $convention:snake _ $name:snake>](&mut self, plan: &[<$convention $name>]) -> PlanRef {
+                let new_inputs = plan
+                    .inputs()
+                    .into_iter()
+                    .map(|input| self.rewrite(input.clone()))
+                    .collect_vec();
+                plan.clone_with_inputs(&new_inputs)
+            }
+        }
+    };
+}
+
+/// Define `PlanRewriter` trait.
+macro_rules! def_rewriter {
+    ($({ $convention:ident, $name:ident }),*) => {
+
+        /// it's kind of like a [`PlanVisitor<PlanRef>`](super::plan_visitor::PlanVisitor), but with default behaviour of each rewrite method
+        pub trait PlanRewriter {
+            paste! {
+                fn rewrite(&mut self, plan: PlanRef) -> PlanRef{
+                    use risingwave_common::util::recursive::{tracker, Recurse};
+                    use crate::session::current::notice_to_user;
+
+                    tracker!().recurse(|t| {
+                        if t.depth_reaches(PLAN_DEPTH_THRESHOLD) {
+                            notice_to_user(PLAN_TOO_DEEP_NOTICE);
+                        }
+
+                        match plan.node_type() {
+                            $(
+                                PlanNodeType::[<$convention $name>] => self.[<rewrite_ $convention:snake _ $name:snake>](plan.downcast_ref::<[<$convention $name>]>().unwrap()),
+                            )*
+                        }
+                    })
+                }
+
+                $(
+                    def_rewrite! {$convention, $name}
+                )*
+            }
+        }
+    };
+}
+for_all_plan_nodes! { def_rewriter }
+
+```
+
+## High-Level Overview
+
+This file (`mod.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 83
+- Total characters: 3038
+- Identifiers found: 29
+
+### Extracted Identifiers
+
+The following 29 identifiers were extracted from this file:
+
+- `PlanNodeType`
+- `PlanRef`
+- `PlanRewriter`
+- `PlanVisitor`
+- `RisingWave`
+- `clone`
+- `clone_with_inputs`
+- `collect_vec`
+- `def_rewrite`
+- `def_rewriter`
+- `depth_reaches`
+- `downcast_ref`
+- `for_all_plan_nodes`
+- `inputs`
+- `into_iter`
+- `macro_rules`
+- `map`
+- `new_inputs`
+- `node_type`
+- `notice_to_user`
+- `plan_cloner`
+- `plan_node`
+- `plan_visitor`
+- `recurse`
+- `rewrite`
+- `risingwave_common`
+- `share_source_rewriter`
+- `should`
+- `unwrap`
+
+## Code Structure
+
+### Functions/Methods (1 found)
+
+- `rewrite()`
+
+### Types/Classes (1 found)
+
+- `PlanRewriter`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

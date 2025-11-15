@@ -1,0 +1,2066 @@
+# Keyword Index: proto
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1980
+
+## Keywords (A-Z)
+
+### 2
+
+- **`256`** - Found in: `plan_common.proto`, `catalog.proto`, `meta.proto`
+
+### A
+
+- **`Action`** - Found in: `user.proto`
+- **`ActionWithGrantOption`** - Found in: `user.proto`
+- **`ActivateWorkerNode`** - Found in: `meta.proto`
+- **`ActivateWorkerNodeRequest`** - Found in: `meta.proto`
+- **`ActivateWorkerNodeResponse`** - Found in: `meta.proto`
+- **`ActorCountPerParallelism`** - Found in: `meta.proto`
+- **`ActorIds`** - Found in: `meta.proto`
+- **`ActorInfo`** - Found in: `common.proto`, `stream_plan.proto`, `meta.proto`, `stream_service.proto`
+- **`ActorLocation`** - Found in: `common.proto`, `meta.proto`
+- **`ActorMapping`** - Found in: `stream_plan.proto`
+- **`ActorSplit`** - Found in: `meta.proto`
+- **`ActorState`** - Found in: `meta.proto`
+- **`ActorStatus`** - Found in: `meta.proto`
+- **`ActorTracesFormat`** - Found in: `monitor_service.proto`
+- **`AdaptiveParallelism`** - Found in: `meta.proto`
+- **`AddEventLog`** - Found in: `meta.proto`
+- **`AddEventLogRequest`** - Found in: `meta.proto`
+- **`AddEventLogResponse`** - Found in: `meta.proto`
+- **`AddMutation`** - Found in: `stream_plan.proto`
+- **`AddWorkerNode`** - Found in: `meta.proto`
+- **`AddWorkerNodeRequest`** - Found in: `meta.proto`
+- **`AddWorkerNodeResponse`** - Found in: `meta.proto`
+- **`AdditionalCollectionName`** - Found in: `plan_common.proto`
+- **`AdditionalColumn`** - Found in: `plan_common.proto`
+- **`AdditionalColumnFilename`** - Found in: `plan_common.proto`
+- **`AdditionalColumnHeader`** - Found in: `plan_common.proto`
+- **`AdditionalColumnHeaders`** - Found in: `plan_common.proto`
+- **`AdditionalColumnKey`** - Found in: `plan_common.proto`
+- **`AdditionalColumnOffset`** - Found in: `plan_common.proto`
+- **`AdditionalColumnPartition`** - Found in: `plan_common.proto`
+- **`AdditionalColumnPayload`** - Found in: `plan_common.proto`
+- **`AdditionalColumnTimestamp`** - Found in: `plan_common.proto`
+- **`AdditionalColumnType`** - Found in: `plan_common.proto`
+- **`AdditionalDatabaseName`** - Found in: `plan_common.proto`
+- **`AdditionalSchemaName`** - Found in: `plan_common.proto`
+- **`AdditionalSubject`** - Found in: `plan_common.proto`
+- **`AdditionalTableName`** - Found in: `plan_common.proto`
+- **`AggCall`** - Found in: `expr.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`AggCallState`** - Found in: `stream_plan.proto`
+- **`AggNodeVersion`** - Found in: `stream_plan.proto`
+- **`AggType`** - Found in: `expr.proto`
+- **`AggregateFunction`** - Found in: `catalog.proto`
+- **`AlterConnectorProps`** - Found in: `meta.proto`
+- **`AlterConnectorPropsObject`** - Found in: `meta.proto`
+- **`AlterConnectorPropsRequest`** - Found in: `meta.proto`
+- **`AlterConnectorPropsResponse`** - Found in: `meta.proto`
+- **`AlterName`** - Found in: `ddl_service.proto`
+- **`AlterNameRequest`** - Found in: `ddl_service.proto`
+- **`AlterNameResponse`** - Found in: `ddl_service.proto`
+- **`AlterOwner`** - Found in: `ddl_service.proto`
+- **`AlterOwnerRequest`** - Found in: `ddl_service.proto`
+- **`AlterOwnerResponse`** - Found in: `ddl_service.proto`
+- **`AlterParallelism`** - Found in: `ddl_service.proto`
+- **`AlterParallelismRequest`** - Found in: `ddl_service.proto`
+- **`AlterParallelismResponse`** - Found in: `ddl_service.proto`
+- **`AlterResourceGroup`** - Found in: `ddl_service.proto`
+- **`AlterResourceGroupRequest`** - Found in: `ddl_service.proto`
+- **`AlterResourceGroupResponse`** - Found in: `ddl_service.proto`
+- **`AlterSecret`** - Found in: `ddl_service.proto`
+- **`AlterSecretRequest`** - Found in: `ddl_service.proto`
+- **`AlterSecretResponse`** - Found in: `ddl_service.proto`
+- **`AlterSetSchema`** - Found in: `ddl_service.proto`
+- **`AlterSetSchemaRequest`** - Found in: `ddl_service.proto`
+- **`AlterSetSchemaResponse`** - Found in: `ddl_service.proto`
+- **`AlterSource`** - Found in: `ddl_service.proto`
+- **`AlterSourceRequest`** - Found in: `ddl_service.proto`
+- **`AlterSourceResponse`** - Found in: `ddl_service.proto`
+- **`AlterSwapRename`** - Found in: `ddl_service.proto`
+- **`AlterSwapRenameRequest`** - Found in: `ddl_service.proto`
+- **`AlterSwapRenameResponse`** - Found in: `ddl_service.proto`
+- **`AnalyzeHeap`** - Found in: `monitor_service.proto`
+- **`AnalyzeHeapRequest`** - Found in: `monitor_service.proto`
+- **`AnalyzeHeapResponse`** - Found in: `monitor_service.proto`
+- **`ApplyThrottle`** - Found in: `meta.proto`
+- **`ApplyThrottleRequest`** - Found in: `meta.proto`
+- **`ApplyThrottleResponse`** - Found in: `meta.proto`
+- **`ArrangeNode`** - Found in: `stream_plan.proto`
+- **`ArrangementBackfill`** - Found in: `stream_plan.proto`
+- **`ArrangementBackfillExecutor`** - Found in: `stream_plan.proto`
+- **`ArrangementInfo`** - Found in: `stream_plan.proto`
+- **`ArrayType`** - Found in: `data.proto`
+- **`AsOf`** - Found in: `plan_common.proto`, `batch_plan.proto`
+- **`AsOfJoinDesc`** - Found in: `plan_common.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`AsOfJoinInequalityType`** - Found in: `plan_common.proto`
+- **`AsOfJoinNode`** - Found in: `stream_plan.proto`
+- **`AsOfJoinType`** - Found in: `plan_common.proto`, `stream_plan.proto`
+- **`AuthInfo`** - Found in: `user.proto`
+- **`AutoParallelism`** - Found in: `meta.proto`
+- **`AutoSchemaChange`** - Found in: `ddl_service.proto`
+- **`AutoSchemaChangeRequest`** - Found in: `ddl_service.proto`
+- **`AutoSchemaChangeResponse`** - Found in: `ddl_service.proto`
+- **`AzblobFileScanNode`** - Found in: `batch_plan.proto`
+- **`account_key`** - Found in: `batch_plan.proto`
+- **`account_name`** - Found in: `batch_plan.proto`
+- **`action_with_opts`** - Found in: `user.proto`
+- **`active_limits`** - Found in: `meta.proto`
+- **`actor_count`** - Found in: `meta.proto`, `monitor_service.proto`
+- **`actor_diff`** - Found in: `meta.proto`
+- **`actor_dispatchers`** - Found in: `stream_plan.proto`
+- **`actor_id`** - Found in: `common.proto`, `source.proto`, `stream_plan.proto`, `meta.proto`, `stream_service.proto`
+- **`actor_ids_to_collect`** - Found in: `stream_service.proto`
+- **`actor_new_dispatchers`** - Found in: `stream_plan.proto`
+- **`actor_splits`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`actor_status`** - Found in: `meta.proto`
+- **`actor_throttle`** - Found in: `stream_plan.proto`
+- **`actor_traces`** - Found in: `monitor_service.proto`
+- **`actor_traces_format`** - Found in: `monitor_service.proto`
+- **`actor_vnode_bitmap_update`** - Found in: `stream_plan.proto`
+- **`actors_to_build`** - Found in: `stream_service.proto`
+- **`adaptive_parallelism_strategy`** - Found in: `meta.proto`
+- **`add_permits`** - Found in: `task_service.proto`
+- **`added`** - Found in: `stream_plan.proto`
+- **`added_actors`** - Found in: `stream_plan.proto`
+- **`added_downstream_actor_id`** - Found in: `stream_plan.proto`
+- **`added_upstream_actors`** - Found in: `stream_plan.proto`
+- **`additional_column`** - Found in: `plan_common.proto`
+- **`additional_column_type`** - Found in: `plan_common.proto`
+- **`adhoc_to_stream_prost`** - Found in: `stream_plan.proto`
+- **`advertise_addr`** - Found in: `meta.proto`
+- **`affected_table_change`** - Found in: `ddl_service.proto`
+- **`agg_call_states`** - Found in: `stream_plan.proto`
+- **`agg_calls`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`agg_type`** - Found in: `expr.proto`
+- **`align_initial_epoch_request`** - Found in: `connector_service.proto`
+- **`align_initial_epoch_response`** - Found in: `connector_service.proto`
+- **`allow_comment_ignores`** - Found in: `buf.yaml`
+- **`always_retry_on_network_error`** - Found in: `expr.proto`, `catalog.proto`
+- **`and`** - Found in: `stream_plan.proto`
+- **`append_only`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`append_only_dedup`** - Found in: `stream_plan.proto`
+- **`append_only_group_top_n`** - Found in: `stream_plan.proto`
+- **`append_only_top_n`** - Found in: `stream_plan.proto`
+- **`approx_percentile`** - Found in: `stream_plan.proto`
+- **`are`** - Found in: `common.proto`
+- **`arg_names`** - Found in: `expr.proto`, `catalog.proto`
+- **`arg_types`** - Found in: `expr.proto`, `catalog.proto`
+- **`arrange_key`** - Found in: `stream_plan.proto`
+- **`arrange_key_orders`** - Found in: `stream_plan.proto`
+- **`arrangement`** - Found in: `stream_plan.proto`
+- **`arrangement_table`** - Found in: `stream_plan.proto`
+- **`arrangement_table_id`** - Found in: `stream_plan.proto`
+- **`arrangement_table_info`** - Found in: `stream_plan.proto`
+- **`array_agg`** - Found in: `stream_plan.proto`
+- **`array_type`** - Found in: `data.proto`
+- **`as_of`** - Found in: `batch_plan.proto`
+- **`as_of_join`** - Found in: `stream_plan.proto`
+- **`as_of_type`** - Found in: `plan_common.proto`
+- **`ascending`** - Found in: `catalog.proto`
+- **`asof_desc`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`associated_source_id`** - Found in: `catalog.proto`
+- **`associated_table_id`** - Found in: `catalog.proto`
+- **`auth_info`** - Found in: `user.proto`
+- **`auto_schema_change_fail`** - Found in: `meta.proto`
+- **`azblob_file_scan`** - Found in: `batch_plan.proto`
+
+### B
+
+- **`BackfillExecutor`** - Found in: `stream_plan.proto`
+- **`BackfillOrder`** - Found in: `stream_plan.proto`
+- **`BackfillType`** - Found in: `ddl_service.proto`
+- **`BackupJobStatus`** - Found in: `backup_service.proto`
+- **`BackupMeta`** - Found in: `backup_service.proto`
+- **`BackupMetaRequest`** - Found in: `backup_service.proto`
+- **`BackupMetaResponse`** - Found in: `backup_service.proto`
+- **`BackupService`** - Found in: `backup_service.proto`
+- **`BarrierBatch`** - Found in: `stream_plan.proto`
+- **`BarrierCompleteResponse`** - Found in: `stream_service.proto`
+- **`BarrierKind`** - Found in: `stream_plan.proto`
+- **`BarrierMutation`** - Found in: `stream_plan.proto`
+- **`BarrierRecv`** - Found in: `stream_plan.proto`
+- **`BarrierRecvNode`** - Found in: `stream_plan.proto`
+- **`BatchEventMessage`** - Found in: `telemetry.proto`
+- **`BatchInsertExecutor`** - Found in: `batch_plan.proto`, `task_service.proto`
+- **`BatchPlanNode`** - Found in: `stream_plan.proto`
+- **`BatchQueryCommittedEpoch`** - Found in: `common.proto`
+- **`BatchQueryEpoch`** - Found in: `common.proto`, `batch_plan.proto`, `task_service.proto`
+- **`BatchWrittenResponse`** - Found in: `connector_service.proto`
+- **`BeginEpoch`** - Found in: `connector_service.proto`
+- **`BloomFilterType`** - Found in: `hummock.proto`
+- **`Bound`** - Found in: `java_binding.proto`
+- **`BoundType`** - Found in: `expr.proto`
+- **`BranchedObject`** - Found in: `hummock.proto`
+- **`BroadcastInfo`** - Found in: `batch_plan.proto`
+- **`BuildActorInfo`** - Found in: `stream_service.proto`
+- **`backfill_actor_id`** - Found in: `stream_service.proto`
+- **`backfill_done`** - Found in: `meta.proto`
+- **`backfill_nodes_to_pause`** - Found in: `stream_plan.proto`
+- **`backfill_order`** - Found in: `stream_plan.proto`
+- **`backfill_progress`** - Found in: `stream_plan.proto`
+- **`backup_service`** - Found in: `backup_service.proto`, `meta.proto`
+- **`backup_storage_directory`** - Found in: `meta.proto`
+- **`backup_storage_url`** - Found in: `meta.proto`
+- **`barrier_batch`** - Found in: `stream_plan.proto`
+- **`barrier_complete`** - Found in: `meta.proto`
+- **`barrier_interval_ms`** - Found in: `meta.proto`
+- **`barrier_kind`** - Found in: `meta.proto`
+- **`barrier_recv`** - Found in: `stream_plan.proto`
+- **`barrier_worker_state`** - Found in: `monitor_service.proto`
+- **`base_level`** - Found in: `hummock.proto`
+- **`batch_config`** - Found in: `compute.proto`
+- **`batch_id`** - Found in: `connector_service.proto`
+- **`batch_limit`** - Found in: `batch_plan.proto`
+- **`batch_plan`** - Found in: `batch_plan.proto`, `task_service.proto`, `stream_plan.proto`
+- **`begin_epoch`** - Found in: `connector_service.proto`
+- **`below`** - Found in: `expr.proto`
+- **`binary_data`** - Found in: `connector_service.proto`
+- **`block_executor`** - Found in: `batch_plan.proto`
+- **`block_size_kb`** - Found in: `meta.proto`
+- **`bloom_false_positive`** - Found in: `meta.proto`
+- **`bloom_filter_kind`** - Found in: `hummock.proto`
+- **`branched_objects`** - Found in: `hummock.proto`
+- **`broadcast_info`** - Found in: `batch_plan.proto`
+- **`bucket_state_table`** - Found in: `stream_plan.proto`
+- **`buffer_size`** - Found in: `stream_plan.proto`
+- **`buffers`** - Found in: `batch_plan.proto`
+- **`busy_loop_executor`** - Found in: `batch_plan.proto`
+
+### C
+
+- **`CancelCompactTask`** - Found in: `hummock.proto`, `compactor.proto`
+- **`CancelCompactTaskRequest`** - Found in: `hummock.proto`
+- **`CancelCompactTaskResponse`** - Found in: `hummock.proto`
+- **`CancelCreatingJobs`** - Found in: `meta.proto`
+- **`CancelCreatingJobsRequest`** - Found in: `meta.proto`
+- **`CancelCreatingJobsResponse`** - Found in: `meta.proto`
+- **`CancelTask`** - Found in: `task_service.proto`
+- **`CancelTaskRequest`** - Found in: `task_service.proto`
+- **`CancelTaskResponse`** - Found in: `task_service.proto`
+- **`CdcBackfill`** - Found in: `stream_plan.proto`
+- **`CdcFilterNode`** - Found in: `stream_plan.proto`
+- **`CdcMessage`** - Found in: `connector_service.proto`
+- **`CdcMessageType`** - Found in: `connector_service.proto`
+- **`ChainExecutor`** - Found in: `stream_plan.proto`
+- **`ChainType`** - Found in: `stream_plan.proto`
+- **`ChangeLogDelta`** - Found in: `hummock.proto`
+- **`ChangeLogNode`** - Found in: `stream_plan.proto`
+- **`ChannelStats`** - Found in: `monitor_service.proto`
+- **`Check`** - Found in: `health.proto`
+- **`CloudService`** - Found in: `cloud_service.proto`
+- **`ClusterLimit`** - Found in: `meta.proto`
+- **`ClusterLimitService`** - Found in: `meta.proto`
+- **`ClusterService`** - Found in: `meta.proto`
+- **`Code`** - Found in: `common.proto`
+- **`ColIndexMapping`** - Found in: `catalog.proto`, `stream_plan.proto`, `ddl_service.proto`
+- **`ColumnCatalog`** - Found in: `plan_common.proto`, `catalog.proto`, `batch_plan.proto`, `stream_plan.proto`, `ddl_service.proto`
+- **`ColumnDesc`** - Found in: `plan_common.proto`, `batch_plan.proto`, `stream_plan.proto`, `connector_service.proto`, `data.proto`
+- **`ColumnDescVersion`** - Found in: `plan_common.proto`
+- **`ColumnOrder`** - Found in: `common.proto`, `expr.proto`, `plan_common.proto`, `catalog.proto`, `batch_plan.proto` (and 1 more)
+- **`CombinedMutation`** - Found in: `stream_plan.proto`
+- **`CommentOn`** - Found in: `ddl_service.proto`
+- **`CommentOnRequest`** - Found in: `ddl_service.proto`
+- **`CommentOnResponse`** - Found in: `ddl_service.proto`
+- **`CommitMetadata`** - Found in: `connector_service.proto`
+- **`CommitRequest`** - Found in: `connector_service.proto`
+- **`CommitResponse`** - Found in: `connector_service.proto`
+- **`CompactStatus`** - Found in: `hummock.proto`
+- **`CompactTask`** - Found in: `hummock.proto`, `compactor.proto`
+- **`CompactTaskAssignment`** - Found in: `hummock.proto`
+- **`CompactTaskProgress`** - Found in: `hummock.proto`
+- **`CompactionConfig`** - Found in: `hummock.proto`
+- **`CompactionGroup`** - Found in: `hummock.proto`
+- **`CompactionGroupConfig`** - Found in: `hummock.proto`
+- **`CompactionGroupInfo`** - Found in: `hummock.proto`
+- **`CompactionMode`** - Found in: `hummock.proto`
+- **`CompactorReport`** - Found in: `telemetry.proto`
+- **`CompactorService`** - Found in: `compactor.proto`
+- **`CompatibilityVersion`** - Found in: `hummock.proto`
+- **`CompressionAlgorithm`** - Found in: `hummock.proto`
+- **`CompressionType`** - Found in: `common.proto`
+- **`ComputeReport`** - Found in: `telemetry.proto`
+- **`ConfigService`** - Found in: `compute.proto`
+- **`ConnectionParams`** - Found in: `catalog.proto`, `ddl_service.proto`
+- **`ConnectionType`** - Found in: `catalog.proto`
+- **`ConnectorPropsChangeMutation`** - Found in: `stream_plan.proto`
+- **`ConnectorPropsInfo`** - Found in: `stream_plan.proto`
+- **`ConnectorService`** - Found in: `connector_service.proto`
+- **`ConnectorServiceProto`** - Found in: `connector_service.proto`
+- **`ConnectorSplit`** - Found in: `source.proto`
+- **`ConnectorSplits`** - Found in: `source.proto`, `stream_plan.proto`, `meta.proto`
+- **`ConsistentHashInfo`** - Found in: `batch_plan.proto`
+- **`ControlInfo`** - Found in: `connector_service.proto`
+- **`Coordinate`** - Found in: `connector_service.proto`
+- **`CoordinateRequest`** - Found in: `connector_service.proto`
+- **`CoordinateResponse`** - Found in: `connector_service.proto`
+- **`CreateConnection`** - Found in: `ddl_service.proto`
+- **`CreateConnectionRequest`** - Found in: `ddl_service.proto`
+- **`CreateConnectionResponse`** - Found in: `ddl_service.proto`
+- **`CreateDatabase`** - Found in: `ddl_service.proto`
+- **`CreateDatabaseRequest`** - Found in: `ddl_service.proto`
+- **`CreateDatabaseResponse`** - Found in: `ddl_service.proto`
+- **`CreateFunction`** - Found in: `ddl_service.proto`
+- **`CreateFunctionRequest`** - Found in: `ddl_service.proto`
+- **`CreateFunctionResponse`** - Found in: `ddl_service.proto`
+- **`CreateIndex`** - Found in: `ddl_service.proto`
+- **`CreateIndexRequest`** - Found in: `ddl_service.proto`
+- **`CreateIndexResponse`** - Found in: `ddl_service.proto`
+- **`CreateMaterializedView`** - Found in: `ddl_service.proto`
+- **`CreateMaterializedViewRequest`** - Found in: `ddl_service.proto`
+- **`CreateMaterializedViewResponse`** - Found in: `ddl_service.proto`
+- **`CreateMviewProgress`** - Found in: `stream_service.proto`
+- **`CreatePartialGraphRequest`** - Found in: `stream_service.proto`
+- **`CreateSchema`** - Found in: `ddl_service.proto`
+- **`CreateSchemaRequest`** - Found in: `ddl_service.proto`
+- **`CreateSchemaResponse`** - Found in: `ddl_service.proto`
+- **`CreateSecret`** - Found in: `ddl_service.proto`
+- **`CreateSecretRequest`** - Found in: `ddl_service.proto`
+- **`CreateSecretResponse`** - Found in: `ddl_service.proto`
+- **`CreateSink`** - Found in: `ddl_service.proto`
+- **`CreateSinkRequest`** - Found in: `ddl_service.proto`
+- **`CreateSinkResponse`** - Found in: `ddl_service.proto`
+- **`CreateSource`** - Found in: `ddl_service.proto`
+- **`CreateSourceRequest`** - Found in: `ddl_service.proto`
+- **`CreateSourceResponse`** - Found in: `ddl_service.proto`
+- **`CreateSubscription`** - Found in: `ddl_service.proto`
+- **`CreateSubscriptionRequest`** - Found in: `ddl_service.proto`
+- **`CreateSubscriptionResponse`** - Found in: `ddl_service.proto`
+- **`CreateTable`** - Found in: `ddl_service.proto`
+- **`CreateTableRequest`** - Found in: `ddl_service.proto`
+- **`CreateTableResponse`** - Found in: `ddl_service.proto`
+- **`CreateTask`** - Found in: `task_service.proto`
+- **`CreateTaskRequest`** - Found in: `task_service.proto`
+- **`CreateType`** - Found in: `catalog.proto`
+- **`CreateUser`** - Found in: `user.proto`
+- **`CreateUserRequest`** - Found in: `user.proto`
+- **`CreateUserResponse`** - Found in: `user.proto`
+- **`CreateView`** - Found in: `ddl_service.proto`
+- **`CreateViewRequest`** - Found in: `ddl_service.proto`
+- **`CreateViewResponse`** - Found in: `ddl_service.proto`
+- **`CreatingJobIds`** - Found in: `meta.proto`
+- **`CreatingJobInfo`** - Found in: `meta.proto`
+- **`CreatingJobInfos`** - Found in: `meta.proto`
+- **`CustomParallelism`** - Found in: `meta.proto`
+- **`cache_policy`** - Found in: `stream_plan.proto`
+- **`call`** - Found in: `expr.proto`
+- **`can_create_db`** - Found in: `user.proto`
+- **`can_create_user`** - Found in: `user.proto`
+- **`can_login`** - Found in: `user.proto`
+- **`cancel_compact_task`** - Found in: `hummock.proto`, `compactor.proto`
+- **`canceled_jobs`** - Found in: `meta.proto`
+- **`catalog_id`** - Found in: `telemetry.proto`
+- **`catalog_name`** - Found in: `meta.proto`
+- **`catalog_version`** - Found in: `ddl_service.proto`, `meta.proto`
+- **`cdc_filter`** - Found in: `stream_plan.proto`
+- **`cdc_source_job`** - Found in: `catalog.proto`
+- **`cdc_table_desc`** - Found in: `stream_plan.proto`
+- **`cdc_table_id`** - Found in: `catalog.proto`, `ddl_service.proto`, `meta.proto`
+- **`change`** - Found in: `meta.proto`
+- **`change_log_delta`** - Found in: `hummock.proto`
+- **`change_logs`** - Found in: `hummock.proto`
+- **`change_type`** - Found in: `ddl_service.proto`
+- **`changed_props`** - Found in: `meta.proto`
+- **`changed_secret_refs`** - Found in: `meta.proto`
+- **`channel_stats`** - Found in: `monitor_service.proto`
+- **`checkpoint_frequency`** - Found in: `meta.proto`
+- **`checkpoint_version`** - Found in: `hummock.proto`
+- **`children_array`** - Found in: `data.proto`
+- **`children_type`** - Found in: `data.proto`
+- **`clean_state`** - Found in: `stream_plan.proto`
+- **`clean_watermark_index_in_pk`** - Found in: `catalog.proto`
+- **`cleaned_by_watermark`** - Found in: `catalog.proto`
+- **`cloud_service`** - Found in: `cloud_service.proto`
+- **`cluster_id`** - Found in: `meta.proto`
+- **`cluster_type`** - Found in: `telemetry.proto`
+- **`collect_barrier_fail`** - Found in: `meta.proto`
+- **`collection_name`** - Found in: `plan_common.proto`
+- **`colocated_upstream_actor_id`** - Found in: `stream_plan.proto`
+- **`column_catalogs`** - Found in: `stream_plan.proto`
+- **`column_desc`** - Found in: `plan_common.proto`
+- **`column_descs`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`column_id`** - Found in: `plan_common.proto`
+- **`column_ids`** - Found in: `hummock.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`column_index`** - Found in: `common.proto`, `catalog.proto`
+- **`column_indices`** - Found in: `batch_plan.proto`, `task_service.proto`, `stream_plan.proto`
+- **`column_mapping`** - Found in: `stream_plan.proto`
+- **`column_orders`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`column_subsets`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`column_type`** - Found in: `plan_common.proto`
+- **`commit_epoch`** - Found in: `hummock.proto`
+- **`commit_request`** - Found in: `connector_service.proto`
+- **`commit_response`** - Found in: `connector_service.proto`
+- **`committed_epoch`** - Found in: `hummock.proto`
+- **`committed_epoch_limit`** - Found in: `hummock.proto`
+- **`compact_task`** - Found in: `hummock.proto`, `iceberg_compaction.proto`, `compactor.proto`
+- **`compact_task_type`** - Found in: `hummock.proto`
+- **`compaction_config`** - Found in: `hummock.proto`
+- **`compaction_filter_mask`** - Found in: `hummock.proto`
+- **`compaction_group_id`** - Found in: `hummock.proto`, `stream_service.proto`
+- **`compaction_group_ids`** - Found in: `hummock.proto`
+- **`compaction_group_version_id`** - Found in: `hummock.proto`
+- **`compaction_groups`** - Found in: `hummock.proto`
+- **`compaction_mode`** - Found in: `hummock.proto`
+- **`compaction_statuses`** - Found in: `hummock.proto`
+- **`compaction_task_traces`** - Found in: `monitor_service.proto`
+- **`complete_barrier`** - Found in: `stream_service.proto`
+- **`compose_fragment`** - Found in: `stream_plan.proto`
+- **`compressed_binary`** - Found in: `expr.proto`, `catalog.proto`
+- **`compression_algorithm`** - Found in: `hummock.proto`
+- **`compute_node_total_cpu_count`** - Found in: `meta.proto`
+- **`condition_always_relax`** - Found in: `stream_plan.proto`
+- **`connect_properties`** - Found in: `plan_common.proto`
+- **`connection_id`** - Found in: `user.proto`, `catalog.proto`, `ddl_service.proto`
+- **`connection_params`** - Found in: `catalog.proto`, `ddl_service.proto`
+- **`connection_type`** - Found in: `catalog.proto`
+- **`connector_conn_ref`** - Found in: `meta.proto`
+- **`connector_direction`** - Found in: `telemetry.proto`
+- **`connector_name`** - Found in: `telemetry.proto`
+- **`connector_props_change`** - Found in: `stream_plan.proto`
+- **`connector_props_info`** - Found in: `stream_plan.proto`
+- **`connector_props_infos`** - Found in: `stream_plan.proto`
+- **`connector_service`** - Found in: `connector_service.proto`
+- **`connector_usage_json_str`** - Found in: `telemetry.proto`
+- **`consistent_hash_info`** - Found in: `batch_plan.proto`
+- **`consumed_epoch`** - Found in: `stream_service.proto`
+- **`consumed_rows`** - Found in: `stream_service.proto`
+- **`context_id`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`correct`** - Found in: `ddl_service.proto`
+- **`count_state_table`** - Found in: `stream_plan.proto`
+- **`create_at`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`create_mview_progress`** - Found in: `stream_service.proto`
+- **`create_partial_graph`** - Found in: `stream_service.proto`
+- **`create_stream_job_fail`** - Found in: `meta.proto`
+- **`create_type`** - Found in: `catalog.proto`
+- **`created_at`** - Found in: `stream_service.proto`
+- **`created_at_cluster_version`** - Found in: `catalog.proto`
+- **`created_at_epoch`** - Found in: `catalog.proto`
+- **`csv_delimiter`** - Found in: `catalog.proto`
+- **`csv_has_header`** - Found in: `catalog.proto`
+- **`cur_epoch`** - Found in: `meta.proto`
+- **`current_epoch`** - Found in: `monitor_service.proto`
+- **`current_epoch_time`** - Found in: `hummock.proto`
+- **`current_version`** - Found in: `hummock.proto`
+
+### D
+
+- **`DataChunk`** - Found in: `task_service.proto`, `data.proto`
+- **`DataType`** - Found in: `expr.proto`, `plan_common.proto`, `catalog.proto`, `data.proto`
+- **`DatabaseInitialPartialGraph`** - Found in: `stream_service.proto`
+- **`DatabaseRecoveryFailure`** - Found in: `meta.proto`
+- **`DatabaseRecoveryStart`** - Found in: `meta.proto`
+- **`DatabaseRecoverySuccess`** - Found in: `meta.proto`
+- **`DdlProgress`** - Found in: `ddl_service.proto`
+- **`DdlService`** - Found in: `ddl_service.proto`
+- **`DedupNode`** - Found in: `stream_plan.proto`
+- **`DefaultColumnDesc`** - Found in: `plan_common.proto`
+- **`DefaultColumns`** - Found in: `plan_common.proto`, `batch_plan.proto`
+- **`DeleteMetaSnapshot`** - Found in: `backup_service.proto`
+- **`DeleteMetaSnapshotRequest`** - Found in: `backup_service.proto`
+- **`DeleteMetaSnapshotResponse`** - Found in: `backup_service.proto`
+- **`DeleteNode`** - Found in: `batch_plan.proto`
+- **`DeleteWorkerNode`** - Found in: `meta.proto`
+- **`DeleteWorkerNodeRequest`** - Found in: `meta.proto`
+- **`DeleteWorkerNodeResponse`** - Found in: `meta.proto`
+- **`DeltaExpression`** - Found in: `stream_plan.proto`
+- **`DeltaIndexJoinNode`** - Found in: `stream_plan.proto`
+- **`Direction`** - Found in: `common.proto`
+- **`DisableCommitEpoch`** - Found in: `hummock.proto`
+- **`DisableCommitEpochRequest`** - Found in: `hummock.proto`
+- **`DisableCommitEpochResponse`** - Found in: `hummock.proto`
+- **`DispatchCompactionTask`** - Found in: `compactor.proto`
+- **`DispatchCompactionTaskRequest`** - Found in: `compactor.proto`
+- **`DispatchCompactionTaskResponse`** - Found in: `compactor.proto`
+- **`DispatchStrategy`** - Found in: `stream_plan.proto`
+- **`DispatcherNode`** - Found in: `stream_plan.proto`
+- **`DispatcherType`** - Found in: `stream_plan.proto`
+- **`DispatcherUpdate`** - Found in: `stream_plan.proto`
+- **`DistributedLookupJoinNode`** - Found in: `batch_plan.proto`
+- **`DistributionMode`** - Found in: `batch_plan.proto`
+- **`DmlNode`** - Found in: `stream_plan.proto`
+- **`DropConnection`** - Found in: `ddl_service.proto`
+- **`DropConnectionRequest`** - Found in: `ddl_service.proto`
+- **`DropConnectionResponse`** - Found in: `ddl_service.proto`
+- **`DropDatabase`** - Found in: `ddl_service.proto`
+- **`DropDatabaseRequest`** - Found in: `ddl_service.proto`
+- **`DropDatabaseResponse`** - Found in: `ddl_service.proto`
+- **`DropFunction`** - Found in: `ddl_service.proto`
+- **`DropFunctionRequest`** - Found in: `ddl_service.proto`
+- **`DropFunctionResponse`** - Found in: `ddl_service.proto`
+- **`DropIndex`** - Found in: `ddl_service.proto`
+- **`DropIndexRequest`** - Found in: `ddl_service.proto`
+- **`DropIndexResponse`** - Found in: `ddl_service.proto`
+- **`DropMaterializedView`** - Found in: `ddl_service.proto`
+- **`DropMaterializedViewRequest`** - Found in: `ddl_service.proto`
+- **`DropMaterializedViewResponse`** - Found in: `ddl_service.proto`
+- **`DropSchema`** - Found in: `ddl_service.proto`
+- **`DropSchemaRequest`** - Found in: `ddl_service.proto`
+- **`DropSchemaResponse`** - Found in: `ddl_service.proto`
+- **`DropSecret`** - Found in: `ddl_service.proto`
+- **`DropSecretRequest`** - Found in: `ddl_service.proto`
+- **`DropSecretResponse`** - Found in: `ddl_service.proto`
+- **`DropSink`** - Found in: `ddl_service.proto`
+- **`DropSinkRequest`** - Found in: `ddl_service.proto`
+- **`DropSinkResponse`** - Found in: `ddl_service.proto`
+- **`DropSource`** - Found in: `ddl_service.proto`
+- **`DropSourceRequest`** - Found in: `ddl_service.proto`
+- **`DropSourceResponse`** - Found in: `ddl_service.proto`
+- **`DropSubscription`** - Found in: `ddl_service.proto`
+- **`DropSubscriptionRequest`** - Found in: `ddl_service.proto`
+- **`DropSubscriptionResponse`** - Found in: `ddl_service.proto`
+- **`DropSubscriptionsMutation`** - Found in: `stream_plan.proto`
+- **`DropTable`** - Found in: `ddl_service.proto`
+- **`DropTableRequest`** - Found in: `ddl_service.proto`
+- **`DropTableResponse`** - Found in: `ddl_service.proto`
+- **`DropUser`** - Found in: `user.proto`
+- **`DropUserRequest`** - Found in: `user.proto`
+- **`DropUserResponse`** - Found in: `user.proto`
+- **`DropView`** - Found in: `ddl_service.proto`
+- **`DropViewRequest`** - Found in: `ddl_service.proto`
+- **`DropViewResponse`** - Found in: `ddl_service.proto`
+- **`DynamicFilterNode`** - Found in: `stream_plan.proto`
+- **`data_cache_capacity`** - Found in: `compute.proto`
+- **`data_chunk`** - Found in: `task_service.proto`
+- **`data_dir`** - Found in: `java_binding.proto`
+- **`data_directory`** - Found in: `meta.proto`
+- **`data_type`** - Found in: `plan_common.proto`
+- **`database_failure`** - Found in: `meta.proto`
+- **`database_id`** - Found in: `user.proto`, `catalog.proto`, `task_service.proto`, `ddl_service.proto`, `meta.proto` (and 2 more)
+- **`database_name`** - Found in: `plan_common.proto`, `ddl_service.proto`
+- **`database_start`** - Found in: `meta.proto`
+- **`database_success`** - Found in: `meta.proto`
+- **`db_name`** - Found in: `catalog.proto`, `stream_plan.proto`, `connector_service.proto`
+- **`ddl_progress`** - Found in: `ddl_service.proto`
+- **`ddl_service`** - Found in: `ddl_service.proto`, `frontend_service.proto`
+- **`dedup_column_indices`** - Found in: `stream_plan.proto`
+- **`default_column`** - Found in: `plan_common.proto`
+- **`default_columns`** - Found in: `plan_common.proto`, `batch_plan.proto`
+- **`delta_expression`** - Found in: `stream_plan.proto`
+- **`delta_index_join`** - Found in: `stream_plan.proto`
+- **`delta_type`** - Found in: `hummock.proto`, `stream_plan.proto`
+- **`dependent_relations`** - Found in: `catalog.proto`
+- **`dependent_table_id`** - Found in: `catalog.proto`
+- **`dependent_table_ids`** - Found in: `stream_plan.proto`
+- **`descending`** - Found in: `catalog.proto`
+- **`died`** - Found in: `task_service.proto`
+- **`direct_args`** - Found in: `expr.proto`
+- **`dirty_stream_job_clear`** - Found in: `meta.proto`
+- **`disable_auto_group_scheduling`** - Found in: `hummock.proto`
+- **`disable_backfill`** - Found in: `stream_plan.proto`
+- **`dispatch_fragment_output_blocking_duration_ns`** - Found in: `monitor_service.proto`
+- **`dispatch_fragment_output_row_count`** - Found in: `monitor_service.proto`
+- **`dispatch_strategy`** - Found in: `stream_plan.proto`
+- **`dispatcher_fragment_ids`** - Found in: `monitor_service.proto`
+- **`dispatcher_id`** - Found in: `stream_plan.proto`
+- **`dispatcher_update`** - Found in: `stream_plan.proto`
+- **`dist_key_in_pk`** - Found in: `catalog.proto`
+- **`dist_key_in_pk_indices`** - Found in: `plan_common.proto`
+- **`dist_key_indices`** - Found in: `stream_plan.proto`
+- **`distinct_dedup_tables`** - Found in: `stream_plan.proto`
+- **`distributed_lookup_join`** - Found in: `batch_plan.proto`
+- **`distribution_key`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`distribution_type`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`dml_fragment_id`** - Found in: `catalog.proto`
+- **`dns_entries`** - Found in: `catalog.proto`
+- **`down_actor_id`** - Found in: `task_service.proto`
+- **`down_fragment_id`** - Found in: `task_service.proto`
+- **`downstream_actor_id`** - Found in: `stream_plan.proto`
+- **`downstream_fragment_id`** - Found in: `monitor_service.proto`
+- **`downstream_id`** - Found in: `stream_plan.proto`
+- **`downstream_pk`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`drop_subscriptions`** - Found in: `stream_plan.proto`
+- **`dropped_actors`** - Found in: `stream_plan.proto`
+- **`dst_object_id`** - Found in: `ddl_service.proto`
+- **`dst_worker_slot_id`** - Found in: `meta.proto`
+- **`duration_sec`** - Found in: `meta.proto`
+- **`duration_secs`** - Found in: `meta.proto`
+- **`dynamic_filter`** - Found in: `stream_plan.proto`
+
+### E
+
+- **`Echo`** - Found in: `compactor.proto`
+- **`EchoRequest`** - Found in: `compactor.proto`
+- **`EchoResponse`** - Found in: `compactor.proto`
+- **`EncodeType`** - Found in: `plan_common.proto`, `catalog.proto`
+- **`EncryptionType`** - Found in: `user.proto`
+- **`Engine`** - Found in: `catalog.proto`
+- **`EowcOverWindowNode`** - Found in: `stream_plan.proto`
+- **`EpochNewChangeLog`** - Found in: `hummock.proto`
+- **`EpochNewWatermarks`** - Found in: `hummock.proto`
+- **`ErrorType`** - Found in: `cloud_service.proto`
+- **`EventAutoSchemaChangeFail`** - Found in: `meta.proto`
+- **`EventBarrierComplete`** - Found in: `meta.proto`
+- **`EventCollectBarrierFail`** - Found in: `meta.proto`
+- **`EventCreateStreamJobFail`** - Found in: `meta.proto`
+- **`EventDirtyStreamJobClear`** - Found in: `meta.proto`
+- **`EventInjectBarrierFail`** - Found in: `meta.proto`
+- **`EventLog`** - Found in: `meta.proto`
+- **`EventLogService`** - Found in: `meta.proto`
+- **`EventMessage`** - Found in: `telemetry.proto`
+- **`EventMetaNodeStart`** - Found in: `meta.proto`
+- **`EventRecovery`** - Found in: `meta.proto`
+- **`EventSinkFail`** - Found in: `meta.proto`
+- **`EventWorkerNodePanic`** - Found in: `meta.proto`
+- **`ExchangeInfo`** - Found in: `batch_plan.proto`
+- **`ExchangeNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`ExchangeService`** - Found in: `task_service.proto`
+- **`ExchangeSource`** - Found in: `batch_plan.proto`
+- **`Exclusion`** - Found in: `expr.proto`
+- **`Execute`** - Found in: `task_service.proto`
+- **`ExecuteRequest`** - Found in: `task_service.proto`
+- **`ExpandNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`ExprContext`** - Found in: `plan_common.proto`, `task_service.proto`, `stream_plan.proto`, `stream_service.proto`
+- **`ExprNode`** - Found in: `expr.proto`, `plan_common.proto`, `catalog.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`ExprTuple`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`ExternalTableDesc`** - Found in: `plan_common.proto`, `catalog.proto`, `stream_plan.proto`
+- **`elapsed_millis`** - Found in: `frontend_service.proto`
+- **`eliminate_adjacent_noop_update`** - Found in: `stream_plan.proto`
+- **`emit_on_window_close`** - Found in: `stream_plan.proto`
+- **`enable_emergency_picker`** - Found in: `hummock.proto`
+- **`enable_tracing`** - Found in: `meta.proto`
+- **`encoded_split`** - Found in: `source.proto`
+- **`encrypted_value`** - Found in: `user.proto`
+- **`encryption_type`** - Found in: `user.proto`
+- **`end_id`** - Found in: `hummock.proto`
+- **`endpoint_dns_name`** - Found in: `catalog.proto`
+- **`endpoint_id`** - Found in: `catalog.proto`
+- **`enforce_secret`** - Found in: `meta.proto`
+- **`enum_zero_value_suffix`** - Found in: `buf.yaml`
+- **`eowc_over_window`** - Found in: `stream_plan.proto`
+- **`epoch`** - Found in: `stream_service.proto`
+- **`epoch_watermarks`** - Found in: `hummock.proto`
+- **`eq_conds`** - Found in: `batch_plan.proto`
+- **`err_msg`** - Found in: `stream_service.proto`
+- **`error_message`** - Found in: `cloud_service.proto`, `task_service.proto`, `connector_service.proto`
+- **`error_type`** - Found in: `cloud_service.proto`
+- **`event_logs`** - Found in: `meta.proto`
+- **`event_name`** - Found in: `telemetry.proto`
+- **`event_stage`** - Found in: `telemetry.proto`
+- **`event_time`** - Found in: `telemetry.proto`
+- **`event_time_sec`** - Found in: `telemetry.proto`
+- **`exchange_info`** - Found in: `batch_plan.proto`
+- **`executor_id`** - Found in: `stream_service.proto`
+- **`executor_ids`** - Found in: `monitor_service.proto`
+- **`existing_table_ids`** - Found in: `hummock.proto`
+- **`expr_context`** - Found in: `task_service.proto`, `stream_plan.proto`, `stream_service.proto`
+- **`external_table`** - Found in: `catalog.proto`
+- **`extra_partition_col_idx`** - Found in: `stream_plan.proto`
+
+### F
+
+- **`FastInsert`** - Found in: `task_service.proto`
+- **`FastInsertRequest`** - Found in: `task_service.proto`
+- **`FastInsertResponse`** - Found in: `task_service.proto`
+- **`FileFormat`** - Found in: `batch_plan.proto`
+- **`FileScanNode`** - Found in: `batch_plan.proto`
+- **`FilterNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`FixedParallelism`** - Found in: `meta.proto`
+- **`Flush`** - Found in: `meta.proto`
+- **`FlushRequest`** - Found in: `meta.proto`
+- **`FlushResponse`** - Found in: `meta.proto`
+- **`FormatType`** - Found in: `plan_common.proto`, `catalog.proto`
+- **`FragmentBuildActorInfo`** - Found in: `stream_service.proto`
+- **`FragmentDistribution`** - Found in: `meta.proto`
+- **`FragmentDistributionType`** - Found in: `meta.proto`
+- **`FragmentIdToActorIdMap`** - Found in: `meta.proto`
+- **`FragmentInfo`** - Found in: `meta.proto`
+- **`FragmentStats`** - Found in: `monitor_service.proto`
+- **`FragmentToRelationMap`** - Found in: `meta.proto`
+- **`FragmentType`** - Found in: `meta.proto`
+- **`FragmentTypeFlag`** - Found in: `stream_plan.proto`
+- **`FragmentTypeFlags`** - Found in: `meta.proto`
+- **`FragmentWorkerSlotMapping`** - Found in: `meta.proto`
+- **`FragmentWorkerSlotMappings`** - Found in: `meta.proto`
+- **`FrontendReport`** - Found in: `telemetry.proto`
+- **`FrontendService`** - Found in: `frontend_service.proto`
+- **`FullScanTask`** - Found in: `hummock.proto`, `compactor.proto`
+- **`FunctionCall`** - Found in: `expr.proto`
+- **`false`** - Found in: `data.proto`
+- **`feature_name`** - Found in: `telemetry.proto`
+- **`field_descs`** - Found in: `plan_common.proto`
+- **`field_ids`** - Found in: `data.proto`
+- **`field_names`** - Found in: `data.proto`
+- **`field_type`** - Found in: `data.proto`
+- **`file_format`** - Found in: `batch_plan.proto`
+- **`file_location`** - Found in: `batch_plan.proto`
+- **`file_scan`** - Found in: `batch_plan.proto`
+- **`file_size`** - Found in: `hummock.proto`
+- **`filter_key_extract`** - Found in: `compactor.proto`
+- **`format_desc`** - Found in: `catalog.proto`, `stream_plan.proto`, `connector_service.proto`
+- **`format_encode_options`** - Found in: `catalog.proto`
+- **`format_encode_secret_refs`** - Found in: `catalog.proto`
+- **`format_version`** - Found in: `backup_service.proto`
+- **`fragment`** - Found in: `meta.proto`
+- **`fragment_graph`** - Found in: `ddl_service.proto`
+- **`fragment_id`** - Found in: `catalog.proto`, `stream_plan.proto`, `meta.proto`, `stream_service.proto`
+- **`fragment_ids`** - Found in: `stream_plan.proto`
+- **`fragment_stats`** - Found in: `monitor_service.proto`
+- **`fragment_to_table`** - Found in: `meta.proto`
+- **`fragment_type`** - Found in: `meta.proto`
+- **`fragment_type_mask`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`fragment_upstreams`** - Found in: `stream_service.proto`
+- **`from_protobuf`** - Found in: `data.proto`
+- **`frontend_service`** - Found in: `frontend_service.proto`
+- **`full_scan_task`** - Found in: `hummock.proto`, `compactor.proto`
+- **`full_table_name`** - Found in: `connector_service.proto`
+- **`func_call`** - Found in: `expr.proto`
+- **`function_id`** - Found in: `user.proto`, `ddl_service.proto`
+- **`function_type`** - Found in: `expr.proto`, `catalog.proto`
+
+### G
+
+- **`GcsFileScanNode`** - Found in: `batch_plan.proto`
+- **`GeneralType`** - Found in: `expr.proto`
+- **`GeneratedColumnDesc`** - Found in: `plan_common.proto`
+- **`GetAssignedCompactTaskNum`** - Found in: `hummock.proto`
+- **`GetAssignedCompactTaskNumRequest`** - Found in: `hummock.proto`
+- **`GetAssignedCompactTaskNumResponse`** - Found in: `hummock.proto`
+- **`GetBackupJobStatus`** - Found in: `backup_service.proto`
+- **`GetBackupJobStatusRequest`** - Found in: `backup_service.proto`
+- **`GetBackupJobStatusResponse`** - Found in: `backup_service.proto`
+- **`GetClusterInfo`** - Found in: `meta.proto`
+- **`GetClusterInfoRequest`** - Found in: `meta.proto`
+- **`GetClusterInfoResponse`** - Found in: `meta.proto`
+- **`GetClusterLimits`** - Found in: `meta.proto`
+- **`GetClusterLimitsRequest`** - Found in: `meta.proto`
+- **`GetClusterLimitsResponse`** - Found in: `meta.proto`
+- **`GetClusterRecoveryStatus`** - Found in: `meta.proto`
+- **`GetClusterRecoveryStatusRequest`** - Found in: `meta.proto`
+- **`GetClusterRecoveryStatusResponse`** - Found in: `meta.proto`
+- **`GetCompactionScore`** - Found in: `hummock.proto`
+- **`GetCompactionScoreRequest`** - Found in: `hummock.proto`
+- **`GetCompactionScoreResponse`** - Found in: `hummock.proto`
+- **`GetCurrentVersion`** - Found in: `hummock.proto`
+- **`GetCurrentVersionRequest`** - Found in: `hummock.proto`
+- **`GetCurrentVersionResponse`** - Found in: `hummock.proto`
+- **`GetData`** - Found in: `task_service.proto`
+- **`GetDataRequest`** - Found in: `task_service.proto`
+- **`GetDataResponse`** - Found in: `task_service.proto`
+- **`GetDdlProgress`** - Found in: `ddl_service.proto`
+- **`GetDdlProgressRequest`** - Found in: `ddl_service.proto`
+- **`GetDdlProgressResponse`** - Found in: `ddl_service.proto`
+- **`GetEventStream`** - Found in: `connector_service.proto`
+- **`GetEventStreamRequest`** - Found in: `connector_service.proto`
+- **`GetEventStreamResponse`** - Found in: `connector_service.proto`
+- **`GetFragmentById`** - Found in: `meta.proto`
+- **`GetFragmentByIdRequest`** - Found in: `meta.proto`
+- **`GetFragmentByIdResponse`** - Found in: `meta.proto`
+- **`GetMetaSnapshotManifest`** - Found in: `backup_service.proto`
+- **`GetMetaSnapshotManifestRequest`** - Found in: `backup_service.proto`
+- **`GetMetaSnapshotManifestResponse`** - Found in: `backup_service.proto`
+- **`GetMetaStoreInfo`** - Found in: `meta.proto`
+- **`GetMetaStoreInfoRequest`** - Found in: `meta.proto`
+- **`GetMetaStoreInfoResponse`** - Found in: `meta.proto`
+- **`GetMinUncommittedObjectId`** - Found in: `stream_service.proto`
+- **`GetMinUncommittedObjectIdRequest`** - Found in: `stream_service.proto`
+- **`GetMinUncommittedObjectIdResponse`** - Found in: `stream_service.proto`
+- **`GetNewObjectIds`** - Found in: `hummock.proto`
+- **`GetNewObjectIdsRequest`** - Found in: `hummock.proto`
+- **`GetNewObjectIdsResponse`** - Found in: `hummock.proto`
+- **`GetProfileStats`** - Found in: `monitor_service.proto`
+- **`GetProfileStatsRequest`** - Found in: `monitor_service.proto`
+- **`GetProfileStatsResponse`** - Found in: `monitor_service.proto`
+- **`GetRunningSqls`** - Found in: `frontend_service.proto`
+- **`GetRunningSqlsRequest`** - Found in: `frontend_service.proto`
+- **`GetRunningSqlsResponse`** - Found in: `frontend_service.proto`
+- **`GetServerlessStreamingJobsStatus`** - Found in: `meta.proto`
+- **`GetServerlessStreamingJobsStatusRequest`** - Found in: `meta.proto`
+- **`GetServerlessStreamingJobsStatusResponse`** - Found in: `meta.proto`
+- **`GetServingVnodeMappings`** - Found in: `meta.proto`
+- **`GetServingVnodeMappingsRequest`** - Found in: `meta.proto`
+- **`GetServingVnodeMappingsResponse`** - Found in: `meta.proto`
+- **`GetSessionParams`** - Found in: `meta.proto`
+- **`GetSessionParamsRequest`** - Found in: `meta.proto`
+- **`GetSessionParamsResponse`** - Found in: `meta.proto`
+- **`GetStream`** - Found in: `task_service.proto`
+- **`GetStreamRequest`** - Found in: `task_service.proto`
+- **`GetStreamResponse`** - Found in: `task_service.proto`
+- **`GetStreamingStats`** - Found in: `monitor_service.proto`
+- **`GetStreamingStatsRequest`** - Found in: `monitor_service.proto`
+- **`GetStreamingStatsResponse`** - Found in: `monitor_service.proto`
+- **`GetSystemParams`** - Found in: `meta.proto`
+- **`GetSystemParamsRequest`** - Found in: `meta.proto`
+- **`GetSystemParamsResponse`** - Found in: `meta.proto`
+- **`GetTable`** - Found in: `ddl_service.proto`
+- **`GetTableReplacePlan`** - Found in: `frontend_service.proto`
+- **`GetTableReplacePlanRequest`** - Found in: `frontend_service.proto`
+- **`GetTableReplacePlanResponse`** - Found in: `frontend_service.proto`
+- **`GetTableRequest`** - Found in: `ddl_service.proto`
+- **`GetTableResponse`** - Found in: `ddl_service.proto`
+- **`GetTables`** - Found in: `ddl_service.proto`
+- **`GetTablesRequest`** - Found in: `ddl_service.proto`
+- **`GetTablesResponse`** - Found in: `ddl_service.proto`
+- **`GetTaskInfoRequest`** - Found in: `task_service.proto`
+- **`GetTelemetryInfo`** - Found in: `meta.proto`
+- **`GetTelemetryInfoRequest`** - Found in: `meta.proto`
+- **`GetVersionByEpoch`** - Found in: `hummock.proto`
+- **`GetVersionByEpochRequest`** - Found in: `hummock.proto`
+- **`GetVersionByEpochResponse`** - Found in: `hummock.proto`
+- **`GlobalApproxPercentileNode`** - Found in: `stream_plan.proto`
+- **`GlobalRecoveryFailure`** - Found in: `meta.proto`
+- **`GlobalRecoveryStart`** - Found in: `meta.proto`
+- **`GlobalRecoverySuccess`** - Found in: `meta.proto`
+- **`GrantPrivilege`** - Found in: `user.proto`
+- **`GrantPrivilegeRequest`** - Found in: `user.proto`
+- **`GrantPrivilegeResponse`** - Found in: `user.proto`
+- **`GroupConstruct`** - Found in: `hummock.proto`
+- **`GroupDelta`** - Found in: `hummock.proto`
+- **`GroupDeltas`** - Found in: `hummock.proto`
+- **`GroupDestroy`** - Found in: `hummock.proto`
+- **`GroupMerge`** - Found in: `hummock.proto`
+- **`gap_data_type`** - Found in: `expr.proto`
+- **`gc_delete_keys`** - Found in: `hummock.proto`
+- **`gc_object_ids`** - Found in: `hummock.proto`
+- **`gcs_file_scan`** - Found in: `batch_plan.proto`
+- **`generate_series`** - Found in: `stream_plan.proto`
+- **`generated_column`** - Found in: `plan_common.proto`
+- **`generated_or_default_column`** - Found in: `plan_common.proto`
+- **`git_sha`** - Found in: `telemetry.proto`
+- **`global_approx_percentile`** - Found in: `stream_plan.proto`
+- **`global_failure`** - Found in: `meta.proto`
+- **`global_start`** - Found in: `meta.proto`
+- **`global_success`** - Found in: `meta.proto`
+- **`go_package`** - Found in: `telemetry.proto`
+- **`grant_privileges`** - Found in: `user.proto`
+- **`granted_by`** - Found in: `user.proto`
+- **`group_config`** - Found in: `hummock.proto`
+- **`group_construct`** - Found in: `hummock.proto`
+- **`group_deltas`** - Found in: `hummock.proto`
+- **`group_destroy`** - Found in: `hummock.proto`
+- **`group_id`** - Found in: `hummock.proto`
+- **`group_key`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`group_merge`** - Found in: `hummock.proto`
+- **`group_meta_change`** - Found in: `hummock.proto`
+- **`group_table_change`** - Found in: `hummock.proto`
+- **`group_top_n`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`groups`** - Found in: `hummock.proto`
+
+### H
+
+- **`HandleConflictBehavior`** - Found in: `catalog.proto`
+- **`HashAggNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`HashInfo`** - Found in: `batch_plan.proto`
+- **`HashJoinExecutor`** - Found in: `stream_plan.proto`
+- **`HashJoinNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`HealthCheckRequest`** - Found in: `health.proto`
+- **`HealthCheckResponse`** - Found in: `health.proto`
+- **`HeapProfiling`** - Found in: `monitor_service.proto`
+- **`HeapProfilingRequest`** - Found in: `monitor_service.proto`
+- **`HeapProfilingResponse`** - Found in: `monitor_service.proto`
+- **`HeartBeat`** - Found in: `hummock.proto`
+- **`Heartbeat`** - Found in: `meta.proto`
+- **`HeartbeatRequest`** - Found in: `meta.proto`
+- **`HeartbeatResponse`** - Found in: `meta.proto`
+- **`HeartbeatService`** - Found in: `meta.proto`
+- **`HopWindowNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`HostAddress`** - Found in: `common.proto`, `batch_plan.proto`, `meta.proto`
+- **`HostedIcebergCatalogService`** - Found in: `meta.proto`
+- **`HummockManagerService`** - Found in: `hummock.proto`
+- **`HummockPinnedSnapshot`** - Found in: `hummock.proto`
+- **`HummockPinnedVersion`** - Found in: `hummock.proto`
+- **`HummockVersion`** - Found in: `hummock.proto`, `meta.proto`, `java_binding.proto`
+- **`HummockVersionArchive`** - Found in: `hummock.proto`
+- **`HummockVersionCheckpoint`** - Found in: `hummock.proto`
+- **`HummockVersionDelta`** - Found in: `hummock.proto`
+- **`HummockVersionDeltas`** - Found in: `hummock.proto`, `meta.proto`
+- **`HummockVersionStats`** - Found in: `hummock.proto`, `meta.proto`
+- **`handle_pk_conflict_behavior`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`handshake_ok`** - Found in: `connector_service.proto`
+- **`hard_limit`** - Found in: `meta.proto`
+- **`hash_agg`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`hash_info`** - Found in: `batch_plan.proto`
+- **`hash_join`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`hash_mapping`** - Found in: `stream_plan.proto`
+- **`hashicorp_vault`** - Found in: `secret.proto`
+- **`header_inner`** - Found in: `plan_common.proto`
+- **`heart_beat`** - Found in: `hummock.proto`
+- **`hop_window`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`host_addr`** - Found in: `meta.proto`
+- **`hummock_stats`** - Found in: `meta.proto`
+- **`hummock_version`** - Found in: `meta.proto`
+- **`hummock_version_deltas`** - Found in: `meta.proto`
+- **`hummock_version_id`** - Found in: `hummock.proto`, `common.proto`, `backup_service.proto`, `ddl_service.proto`, `meta.proto`
+- **`hummock_write_limits`** - Found in: `meta.proto`
+
+### I
+
+- **`IcebergCompactionTask`** - Found in: `iceberg_compaction.proto`
+- **`IcebergScanNode`** - Found in: `batch_plan.proto`
+- **`IcebergScanType`** - Found in: `batch_plan.proto`
+- **`IcebergTable`** - Found in: `meta.proto`
+- **`IndexAndExpr`** - Found in: `plan_common.proto`
+- **`IndexColumnProperties`** - Found in: `catalog.proto`
+- **`InequalityPair`** - Found in: `stream_plan.proto`
+- **`InitMetadataForReplay`** - Found in: `hummock.proto`
+- **`InitMetadataForReplayRequest`** - Found in: `hummock.proto`
+- **`InitMetadataForReplayResponse`** - Found in: `hummock.proto`
+- **`InitRequest`** - Found in: `stream_service.proto`
+- **`InitResponse`** - Found in: `stream_service.proto`
+- **`InitialPartialGraph`** - Found in: `stream_service.proto`
+- **`InjectBarrierRequest`** - Found in: `stream_service.proto`
+- **`InputLevel`** - Found in: `hummock.proto`
+- **`InputRef`** - Found in: `expr.proto`, `catalog.proto`, `stream_plan.proto`
+- **`InsertNode`** - Found in: `batch_plan.proto`
+- **`IntervalType`** - Found in: `data.proto`
+- **`IntraLevelDelta`** - Found in: `hummock.proto`
+- **`iceberg_compaction`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`iceberg_scan`** - Found in: `batch_plan.proto`
+- **`iceberg_scan_type`** - Found in: `batch_plan.proto`
+- **`iceberg_tables`** - Found in: `meta.proto`
+- **`iceberg_type`** - Found in: `meta.proto`
+- **`ids`** - Found in: `stream_plan.proto`
+- **`ignore_nulls`** - Found in: `expr.proto`
+- **`in_map`** - Found in: `meta.proto`
+- **`include_dropped_tables`** - Found in: `ddl_service.proto`
+- **`include_starting_nodes`** - Found in: `meta.proto`
+- **`included_upstream_indices`** - Found in: `stream_plan.proto`
+- **`incoming_sinks`** - Found in: `catalog.proto`
+- **`index`** - Found in: `catalog.proto`
+- **`index_column_properties`** - Found in: `catalog.proto`
+- **`index_columns_len`** - Found in: `catalog.proto`
+- **`index_id`** - Found in: `stream_plan.proto`, `ddl_service.proto`
+- **`index_item`** - Found in: `catalog.proto`
+- **`index_table`** - Found in: `ddl_service.proto`
+- **`index_table_id`** - Found in: `catalog.proto`
+- **`inequality_pairs`** - Found in: `stream_plan.proto`
+- **`inequality_type`** - Found in: `plan_common.proto`
+- **`inflight_barrier_traces`** - Found in: `monitor_service.proto`
+- **`initialized_at_cluster_version`** - Found in: `catalog.proto`
+- **`initialized_at_epoch`** - Found in: `catalog.proto`
+- **`inject_barrier`** - Found in: `stream_service.proto`
+- **`inject_barrier_fail`** - Found in: `meta.proto`
+- **`inner_field`** - Found in: `plan_common.proto`
+- **`inner_side_column_ids`** - Found in: `batch_plan.proto`
+- **`inner_side_key`** - Found in: `batch_plan.proto`
+- **`inner_side_table_desc`** - Found in: `batch_plan.proto`
+- **`inner_side_vnode_mapping`** - Found in: `batch_plan.proto`
+- **`input_ref`** - Found in: `expr.proto`
+- **`input_schema`** - Found in: `batch_plan.proto`
+- **`input_ssts`** - Found in: `hummock.proto`
+- **`inserted_table_infos`** - Found in: `hummock.proto`
+- **`intermediate_state_table`** - Found in: `stream_plan.proto`
+- **`internal_rpc_host_addr`** - Found in: `common.proto`
+- **`interval_type`** - Found in: `data.proto`
+- **`intra_level`** - Found in: `hummock.proto`
+- **`involves`** - Found in: `telemetry.proto`
+- **`is_append_only`** - Found in: `stream_plan.proto`
+- **`is_ascending`** - Found in: `hummock.proto`
+- **`is_async`** - Found in: `expr.proto`, `catalog.proto`
+- **`is_backfill_table`** - Found in: `connector_service.proto`
+- **`is_batched`** - Found in: `expr.proto`, `catalog.proto`
+- **`is_checkpoint`** - Found in: `connector_service.proto`
+- **`is_desc`** - Found in: `catalog.proto`
+- **`is_distributed`** - Found in: `catalog.proto`
+- **`is_hidden`** - Found in: `plan_common.proto`, `catalog.proto`
+- **`is_leader`** - Found in: `meta.proto`
+- **`is_nested_loop`** - Found in: `stream_plan.proto`
+- **`is_non_pk_prefix`** - Found in: `hummock.proto`
+- **`is_nullable`** - Found in: `data.proto`
+- **`is_serving`** - Found in: `common.proto`
+- **`is_shared`** - Found in: `catalog.proto`
+- **`is_source_job`** - Found in: `connector_service.proto`
+- **`is_streaming`** - Found in: `common.proto`
+- **`is_super`** - Found in: `user.proto`
+- **`is_test`** - Found in: `telemetry.proto`
+- **`is_unschedulable`** - Found in: `common.proto`
+
+### J
+
+- **`JniSinkWriterStreamRequest`** - Found in: `connector_service.proto`
+- **`JoinRelType`** - Found in: `plan_common.proto`
+- **`JoinType`** - Found in: `plan_common.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`JsonPayload`** - Found in: `connector_service.proto`
+- **`java_binding`** - Found in: `java_binding.proto`
+- **`java_outer_classname`** - Found in: `connector_service.proto`
+- **`java_package`** - Found in: `user.proto`, `hummock.proto`, `common.proto`, `cloud_service.proto`, `backup_service.proto` (and 18 more)
+- **`job`** - Found in: `ddl_service.proto`
+- **`job_id`** - Found in: `backup_service.proto`, `catalog.proto`, `meta.proto`
+- **`job_ids`** - Found in: `meta.proto`
+- **`job_status`** - Found in: `backup_service.proto`
+- **`job_type`** - Found in: `ddl_service.proto`
+- **`join_cond`** - Found in: `batch_plan.proto`
+- **`join_type`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`json_name`** - Found in: `monitor_service.proto`
+- **`json_payload`** - Found in: `connector_service.proto`
+- **`jvm_stack_traces`** - Found in: `monitor_service.proto`
+
+### K
+
+- **`KeyRange`** - Found in: `hummock.proto`, `java_binding.proto`
+- **`Kind`** - Found in: `expr.proto`
+- **`kernel_version`** - Found in: `telemetry.proto`
+- **`key`** - Found in: `common.proto`
+- **`key_encode`** - Found in: `catalog.proto`
+- **`key_message_name`** - Found in: `catalog.proto`
+- **`key_range`** - Found in: `hummock.proto`, `java_binding.proto`
+- **`key_range_right`** - Found in: `hummock.proto`
+- **`key_required_larger`** - Found in: `stream_plan.proto`
+- **`key_required_smaller`** - Found in: `stream_plan.proto`
+
+### L
+
+- **`LevelHandler`** - Found in: `hummock.proto`
+- **`LevelType`** - Found in: `hummock.proto`
+- **`LimitNode`** - Found in: `batch_plan.proto`
+- **`ListActiveWriteLimit`** - Found in: `hummock.proto`
+- **`ListActiveWriteLimitRequest`** - Found in: `hummock.proto`
+- **`ListActiveWriteLimitResponse`** - Found in: `hummock.proto`
+- **`ListActorSplits`** - Found in: `meta.proto`
+- **`ListActorSplitsRequest`** - Found in: `meta.proto`
+- **`ListActorSplitsResponse`** - Found in: `meta.proto`
+- **`ListActorStates`** - Found in: `meta.proto`
+- **`ListActorStatesRequest`** - Found in: `meta.proto`
+- **`ListActorStatesResponse`** - Found in: `meta.proto`
+- **`ListAllNodes`** - Found in: `meta.proto`
+- **`ListAllNodesRequest`** - Found in: `meta.proto`
+- **`ListAllNodesResponse`** - Found in: `meta.proto`
+- **`ListArrayData`** - Found in: `data.proto`
+- **`ListBranchedObject`** - Found in: `hummock.proto`
+- **`ListBranchedObjectRequest`** - Found in: `hummock.proto`
+- **`ListBranchedObjectResponse`** - Found in: `hummock.proto`
+- **`ListCompactTaskAssignment`** - Found in: `hummock.proto`
+- **`ListCompactTaskAssignmentRequest`** - Found in: `hummock.proto`
+- **`ListCompactTaskAssignmentResponse`** - Found in: `hummock.proto`
+- **`ListCompactTaskProgress`** - Found in: `hummock.proto`
+- **`ListCompactTaskProgressRequest`** - Found in: `hummock.proto`
+- **`ListCompactTaskProgressResponse`** - Found in: `hummock.proto`
+- **`ListConnections`** - Found in: `ddl_service.proto`
+- **`ListConnectionsRequest`** - Found in: `ddl_service.proto`
+- **`ListConnectionsResponse`** - Found in: `ddl_service.proto`
+- **`ListEventLog`** - Found in: `meta.proto`
+- **`ListEventLogRequest`** - Found in: `meta.proto`
+- **`ListEventLogResponse`** - Found in: `meta.proto`
+- **`ListFragmentDistribution`** - Found in: `meta.proto`
+- **`ListFragmentDistributionRequest`** - Found in: `meta.proto`
+- **`ListFragmentDistributionResponse`** - Found in: `meta.proto`
+- **`ListHeapProfiling`** - Found in: `monitor_service.proto`
+- **`ListHeapProfilingRequest`** - Found in: `monitor_service.proto`
+- **`ListHeapProfilingResponse`** - Found in: `monitor_service.proto`
+- **`ListHummockMetaConfig`** - Found in: `hummock.proto`
+- **`ListHummockMetaConfigRequest`** - Found in: `hummock.proto`
+- **`ListHummockMetaConfigResponse`** - Found in: `hummock.proto`
+- **`ListIcebergTables`** - Found in: `meta.proto`
+- **`ListIcebergTablesRequest`** - Found in: `meta.proto`
+- **`ListIcebergTablesResponse`** - Found in: `meta.proto`
+- **`ListObjectDependencies`** - Found in: `meta.proto`
+- **`ListObjectDependenciesRequest`** - Found in: `meta.proto`
+- **`ListObjectDependenciesResponse`** - Found in: `meta.proto`
+- **`ListRateLimits`** - Found in: `meta.proto`
+- **`ListRateLimitsRequest`** - Found in: `meta.proto`
+- **`ListRateLimitsResponse`** - Found in: `meta.proto`
+- **`ListStreamingJobStates`** - Found in: `meta.proto`
+- **`ListStreamingJobStatesRequest`** - Found in: `meta.proto`
+- **`ListStreamingJobStatesResponse`** - Found in: `meta.proto`
+- **`ListTableFragments`** - Found in: `meta.proto`
+- **`ListTableFragmentsRequest`** - Found in: `meta.proto`
+- **`ListTableFragmentsResponse`** - Found in: `meta.proto`
+- **`ListVersionDeltas`** - Found in: `hummock.proto`
+- **`ListVersionDeltasRequest`** - Found in: `hummock.proto`
+- **`ListVersionDeltasResponse`** - Found in: `hummock.proto`
+- **`LocalApproxPercentileNode`** - Found in: `stream_plan.proto`
+- **`LocalExecutePlan`** - Found in: `batch_plan.proto`
+- **`LocalLookupJoinNode`** - Found in: `batch_plan.proto`
+- **`LocalSstableInfo`** - Found in: `stream_service.proto`
+- **`LogRowSeqScanNode`** - Found in: `batch_plan.proto`
+- **`LookupNode`** - Found in: `stream_plan.proto`
+- **`LookupUnionNode`** - Found in: `stream_plan.proto`
+- **`left_bound`** - Found in: `java_binding.proto`
+- **`left_deduped_input_pk_indices`** - Found in: `stream_plan.proto`
+- **`left_degree_table`** - Found in: `stream_plan.proto`
+- **`left_group_id`** - Found in: `hummock.proto`
+- **`left_idx`** - Found in: `plan_common.proto`
+- **`left_inequality_key`** - Found in: `stream_plan.proto`
+- **`left_info`** - Found in: `stream_plan.proto`
+- **`left_join_key`** - Found in: `stream_plan.proto`
+- **`left_key`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`left_table`** - Found in: `stream_plan.proto`
+- **`left_table_id`** - Found in: `stream_plan.proto`
+- **`len`** - Found in: `hummock.proto`, `catalog.proto`
+- **`level_handlers`** - Found in: `hummock.proto`
+- **`level_idx`** - Found in: `hummock.proto`
+- **`level_type`** - Found in: `hummock.proto`
+- **`lhs_mapping`** - Found in: `stream_plan.proto`
+- **`license_key`** - Found in: `meta.proto`
+- **`link_id`** - Found in: `stream_plan.proto`
+- **`list_array_data`** - Found in: `data.proto`
+- **`listen_addr`** - Found in: `meta.proto`
+- **`local_approx_percentile`** - Found in: `stream_plan.proto`
+- **`local_execute_plan`** - Found in: `batch_plan.proto`
+- **`local_lookup_join`** - Found in: `batch_plan.proto`
+- **`log_row_seq_scan`** - Found in: `batch_plan.proto`
+- **`log_store_rewind_start_epoch`** - Found in: `connector_service.proto`
+- **`log_store_table`** - Found in: `stream_plan.proto`
+- **`log_store_type`** - Found in: `stream_plan.proto`
+- **`lookup_prefix_len`** - Found in: `batch_plan.proto`
+- **`lookup_union`** - Found in: `stream_plan.proto`
+- **`lower`** - Found in: `hummock.proto`
+- **`lower_bound`** - Found in: `batch_plan.proto`
+- **`lowest`** - Found in: `hummock.proto`
+
+### M
+
+- **`MaterializeExecutor`** - Found in: `meta.proto`
+- **`MaterializeNode`** - Found in: `stream_plan.proto`
+- **`MaterializedExprsNode`** - Found in: `stream_plan.proto`
+- **`MaterializedInputState`** - Found in: `stream_plan.proto`
+- **`MaxOneRowNode`** - Found in: `batch_plan.proto`
+- **`Members`** - Found in: `meta.proto`
+- **`MembersRequest`** - Found in: `meta.proto`
+- **`MembersResponse`** - Found in: `meta.proto`
+- **`MergeCompactionGroup`** - Found in: `hummock.proto`
+- **`MergeCompactionGroupRequest`** - Found in: `hummock.proto`
+- **`MergeCompactionGroupResponse`** - Found in: `hummock.proto`
+- **`MergeNode`** - Found in: `stream_plan.proto`
+- **`MergeSortExchangeNode`** - Found in: `batch_plan.proto`
+- **`MergeUpdate`** - Found in: `stream_plan.proto`
+- **`MetaBackend`** - Found in: `telemetry.proto`
+- **`MetaBackupManifestId`** - Found in: `backup_service.proto`, `meta.proto`
+- **`MetaMember`** - Found in: `meta.proto`
+- **`MetaMemberService`** - Found in: `meta.proto`
+- **`MetaReport`** - Found in: `telemetry.proto`
+- **`MetaSnapshot`** - Found in: `meta.proto`
+- **`MetaSnapshotManifest`** - Found in: `backup_service.proto`
+- **`MetaSnapshotMetadata`** - Found in: `backup_service.proto`
+- **`MigrationPlan`** - Found in: `meta.proto`
+- **`MonitorService`** - Found in: `monitor_service.proto`
+- **`MutableConfig`** - Found in: `hummock.proto`
+- **`MySqlQueryNode`** - Found in: `batch_plan.proto`
+- **`manifest_id`** - Found in: `backup_service.proto`
+- **`mapping`** - Found in: `meta.proto`
+- **`materialized_exprs`** - Found in: `stream_plan.proto`
+- **`materialized_input_state`** - Found in: `stream_plan.proto`
+- **`materialized_view`** - Found in: `ddl_service.proto`
+- **`max_bytes_for_level_base`** - Found in: `hummock.proto`
+- **`max_bytes_for_level_multiplier`** - Found in: `hummock.proto`
+- **`max_committed_epoch`** - Found in: `hummock.proto`, `backup_service.proto`
+- **`max_compaction_bytes`** - Found in: `hummock.proto`
+- **`max_concurrent_creating_streaming_jobs`** - Found in: `meta.proto`
+- **`max_epoch`** - Found in: `hummock.proto`
+- **`max_level`** - Found in: `hummock.proto`
+- **`max_one_row`** - Found in: `batch_plan.proto`
+- **`max_overlapping_level_size`** - Found in: `hummock.proto`
+- **`max_parallelism`** - Found in: `catalog.proto`, `stream_plan.proto`, `meta.proto`
+- **`max_space_reclaim_bytes`** - Found in: `hummock.proto`
+- **`max_sub_compaction`** - Found in: `hummock.proto`
+- **`maybe_vnode_count`** - Found in: `plan_common.proto`, `catalog.proto`, `meta.proto`
+- **`means`** - Found in: `plan_common.proto`
+- **`member_table_ids`** - Found in: `hummock.proto`
+- **`memo_table`** - Found in: `stream_plan.proto`
+- **`merge_sort_exchange`** - Found in: `batch_plan.proto`
+- **`merge_update`** - Found in: `stream_plan.proto`
+- **`meta_backend`** - Found in: `telemetry.proto`
+- **`meta_backup_manifest_id`** - Found in: `meta.proto`
+- **`meta_cache_capacity`** - Found in: `compute.proto`
+- **`meta_node_start`** - Found in: `meta.proto`
+- **`meta_offset`** - Found in: `hummock.proto`
+- **`meta_store_endpoint`** - Found in: `meta.proto`
+- **`metadata_location`** - Found in: `meta.proto`
+- **`min_epoch`** - Found in: `hummock.proto`
+- **`min_pinned_id`** - Found in: `hummock.proto`
+- **`min_uncommitted_object_id`** - Found in: `stream_service.proto`
+- **`minimal_pinned_snapshot`** - Found in: `hummock.proto`
+- **`modified_compaction_groups`** - Found in: `hummock.proto`
+- **`modify`** - Found in: `meta.proto`
+- **`monitor_service`** - Found in: `monitor_service.proto`
+- **`msg_type`** - Found in: `connector_service.proto`
+- **`must`** - Found in: `task_service.proto`
+- **`must_output_per_barrier`** - Found in: `stream_plan.proto`
+- **`mutable_config`** - Found in: `hummock.proto`
+- **`mview_definition`** - Found in: `stream_plan.proto`, `stream_service.proto`
+- **`mysql_query`** - Found in: `batch_plan.proto`
+
+### N
+
+- **`NOTE`** - Found in: `batch_plan.proto`
+- **`NestedLoopJoinNode`** - Found in: `batch_plan.proto`
+- **`NoOpNode`** - Found in: `stream_plan.proto`
+- **`NodeCount`** - Found in: `telemetry.proto`
+- **`NodeGroupControllerService`** - Found in: `serverless_backfill_controller.proto`
+- **`NotificationService`** - Found in: `meta.proto`
+- **`NowModeGenerateSeries`** - Found in: `stream_plan.proto`
+- **`NowModeUpdateCurrent`** - Found in: `stream_plan.proto`
+- **`NowNode`** - Found in: `stream_plan.proto`
+- **`NowRexNode`** - Found in: `expr.proto`
+- **`NullsAre`** - Found in: `common.proto`
+- **`name`** - Found in: `catalog.proto`, `buf.yaml`
+- **`name_auto`** - Found in: `monitor_service.proto`
+- **`name_in_runtime`** - Found in: `expr.proto`, `catalog.proto`
+- **`name_manually`** - Found in: `monitor_service.proto`
+- **`name_strategy`** - Found in: `catalog.proto`
+- **`need_op`** - Found in: `stream_plan.proto`
+- **`nested_loop_join`** - Found in: `batch_plan.proto`
+- **`new_epoch`** - Found in: `batch_plan.proto`
+- **`new_exprs`** - Found in: `batch_plan.proto`
+- **`new_group_id`** - Found in: `hummock.proto`
+- **`new_log`** - Found in: `hummock.proto`
+- **`new_name`** - Found in: `ddl_service.proto`
+- **`new_schema_id`** - Found in: `ddl_service.proto`
+- **`new_sst_start_id`** - Found in: `hummock.proto`
+- **`new_table_watermarks`** - Found in: `hummock.proto`
+- **`new_upstream_fragment_id`** - Found in: `stream_plan.proto`
+- **`new_value`** - Found in: `hummock.proto`
+- **`next_column_id`** - Found in: `catalog.proto`
+- **`no_op`** - Found in: `stream_plan.proto`
+- **`node_body`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`node_count`** - Found in: `telemetry.proto`
+- **`node_id`** - Found in: `meta.proto`
+- **`node_inner`** - Found in: `stream_plan.proto`
+- **`node_label`** - Found in: `common.proto`, `meta.proto`
+- **`node_name`** - Found in: `meta.proto`
+- **`node_type`** - Found in: `telemetry.proto`
+- **`nondecreasing_exprs`** - Found in: `stream_plan.proto`
+- **`noop_update_hint`** - Found in: `stream_plan.proto`
+- **`null_bitmap`** - Found in: `data.proto`
+- **`null_safe`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`nulls_are`** - Found in: `common.proto`
+- **`nulls_first`** - Found in: `catalog.proto`
+- **`num_limit`** - Found in: `hummock.proto`
+- **`num_pending_read_io`** - Found in: `hummock.proto`
+- **`num_pending_write_io`** - Found in: `hummock.proto`
+- **`num_progress_key`** - Found in: `hummock.proto`
+- **`num_ssts_sealed`** - Found in: `hummock.proto`
+- **`num_ssts_uploaded`** - Found in: `hummock.proto`
+- **`num_tasks`** - Found in: `hummock.proto`
+
+### O
+
+- **`ObjectDependencies`** - Found in: `meta.proto`
+- **`ObjectGroup`** - Found in: `meta.proto`
+- **`ObjectNameSwapPair`** - Found in: `ddl_service.proto`
+- **`ObjectStore`** - Found in: `telemetry.proto`
+- **`Operation`** - Found in: `meta.proto`
+- **`OptionsWithSecret`** - Found in: `catalog.proto`
+- **`OrderType`** - Found in: `common.proto`, `expr.proto`
+- **`OverWindowCachePolicy`** - Found in: `stream_plan.proto`
+- **`OverWindowNode`** - Found in: `stream_plan.proto`
+- **`OverlappingLevel`** - Found in: `hummock.proto`
+- **`object_group`** - Found in: `meta.proto`
+- **`object_id`** - Found in: `hummock.proto`, `meta.proto`
+- **`object_info`** - Found in: `meta.proto`
+- **`object_store_media_type`** - Found in: `telemetry.proto`
+- **`object_store_url`** - Found in: `java_binding.proto`
+- **`object_timestamps`** - Found in: `hummock.proto`
+- **`object_type`** - Found in: `meta.proto`
+- **`obtained`** - Found in: `telemetry.proto`
+- **`occur`** - Found in: `ddl_service.proto`
+- **`offset_data_type`** - Found in: `expr.proto`
+- **`old_epoch`** - Found in: `batch_plan.proto`
+- **`old_exprs`** - Found in: `batch_plan.proto`
+- **`old_value`** - Found in: `hummock.proto`
+- **`old_value_sstables`** - Found in: `stream_service.proto`
+- **`operator_id`** - Found in: `stream_plan.proto`
+- **`operators`** - Found in: `batch_plan.proto`
+- **`optimize_for`** - Found in: `user.proto`, `hummock.proto`, `common.proto`, `cloud_service.proto`, `backup_service.proto` (and 18 more)
+- **`optional_associated_source_id`** - Found in: `catalog.proto`
+- **`optional_associated_table_id`** - Found in: `catalog.proto`
+- **`order_by`** - Found in: `expr.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`order_columns`** - Found in: `stream_plan.proto`
+- **`order_data_type`** - Found in: `expr.proto`
+- **`order_type`** - Found in: `common.proto`, `expr.proto`
+- **`original_columns`** - Found in: `catalog.proto`
+- **`original_indices`** - Found in: `common.proto`, `stream_plan.proto`
+- **`original_target_columns`** - Found in: `catalog.proto`
+- **`out_map`** - Found in: `meta.proto`
+- **`outer_side_key`** - Found in: `batch_plan.proto`
+- **`output_blocking_duration`** - Found in: `monitor_service.proto`
+- **`output_col_idx`** - Found in: `stream_plan.proto`
+- **`output_count`** - Found in: `batch_plan.proto`
+- **`output_id`** - Found in: `batch_plan.proto`
+- **`output_indices`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`output_object_ids`** - Found in: `compactor.proto`
+- **`over_window`** - Found in: `stream_plan.proto`
+- **`owner_id`** - Found in: `ddl_service.proto`
+
+### P
+
+- **`ParallelUnit`** - Found in: `common.proto`
+- **`Pause`** - Found in: `meta.proto`
+- **`PauseMutation`** - Found in: `stream_plan.proto`
+- **`PauseRequest`** - Found in: `meta.proto`
+- **`PauseResponse`** - Found in: `meta.proto`
+- **`PickerInfo`** - Found in: `hummock.proto`
+- **`PinVersion`** - Found in: `hummock.proto`
+- **`PinVersionRequest`** - Found in: `hummock.proto`
+- **`PinVersionResponse`** - Found in: `hummock.proto`
+- **`PinnedVersionsSummary`** - Found in: `hummock.proto`
+- **`PlanFragment`** - Found in: `batch_plan.proto`, `task_service.proto`
+- **`PlanNode`** - Found in: `batch_plan.proto`
+- **`PlanOptimization`** - Found in: `telemetry.proto`
+- **`PostgresQueryNode`** - Found in: `batch_plan.proto`
+- **`PrivateLink`** - Found in: `ddl_service.proto`
+- **`PrivateLinkProvider`** - Found in: `catalog.proto`, `ddl_service.proto`
+- **`PrivateLinkService`** - Found in: `catalog.proto`, `ddl_service.proto`
+- **`ProcessTime`** - Found in: `plan_common.proto`
+- **`Profiling`** - Found in: `monitor_service.proto`
+- **`ProfilingRequest`** - Found in: `monitor_service.proto`
+- **`ProfilingResponse`** - Found in: `monitor_service.proto`
+- **`ProjectNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`ProjectSet`** - Found in: `expr.proto`
+- **`ProjectSetNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`ProjectSetSelectItem`** - Found in: `expr.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`Provision`** - Found in: `serverless_backfill_controller.proto`
+- **`ProvisionRequest`** - Found in: `serverless_backfill_controller.proto`
+- **`ProvisionResponse`** - Found in: `serverless_backfill_controller.proto`
+- **`PullTask`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`PullTaskAck`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`panic_info`** - Found in: `meta.proto`
+- **`parallel_compact_size_mb`** - Found in: `meta.proto`
+- **`parallel_unit`** - Found in: `meta.proto`
+- **`parallel_unit_id`** - Found in: `meta.proto`
+- **`parallel_unit_mapping`** - Found in: `meta.proto`
+- **`parallel_unit_mapping_version`** - Found in: `meta.proto`
+- **`parallel_unit_mappings`** - Found in: `meta.proto`
+- **`parallel_unit_migration_plan`** - Found in: `meta.proto`
+- **`parallel_units`** - Found in: `common.proto`
+- **`parent_group_id`** - Found in: `hummock.proto`
+- **`parent_id`** - Found in: `hummock.proto`
+- **`partial_graph_id`** - Found in: `stream_service.proto`
+- **`partial_graph_ids`** - Found in: `stream_service.proto`
+- **`partition_by`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`partition_id`** - Found in: `stream_plan.proto`
+- **`partition_vnode_count`** - Found in: `hummock.proto`
+- **`passed_actors`** - Found in: `stream_plan.proto`
+- **`pattern`** - Found in: `catalog.proto`
+- **`pause_duration_ms`** - Found in: `stream_plan.proto`
+- **`pause_on_next_bootstrap`** - Found in: `meta.proto`
+- **`payload_schema`** - Found in: `connector_service.proto`
+- **`peer_addr`** - Found in: `frontend_service.proto`
+- **`pending_epoch_lag`** - Found in: `stream_service.proto`
+- **`per_database_isolation`** - Found in: `meta.proto`
+- **`percentile_index`** - Found in: `stream_plan.proto`
+- **`picker_type`** - Found in: `hummock.proto`
+- **`pinned_version`** - Found in: `hummock.proto`
+- **`pinned_versions`** - Found in: `hummock.proto`
+- **`pk_column_ids`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`pk_indices`** - Found in: `catalog.proto`, `connector_service.proto`
+- **`plan_common`** - Found in: `plan_common.proto`, `catalog.proto`, `batch_plan.proto`, `task_service.proto`, `stream_plan.proto` (and 3 more)
+- **`plan_optimizations`** - Found in: `telemetry.proto`
+- **`plan_pk`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`postgres_query`** - Found in: `batch_plan.proto`
+- **`prev_epoch`** - Found in: `meta.proto`, `stream_service.proto`
+- **`prev_id`** - Found in: `hummock.proto`
+- **`previous_metadata_location`** - Found in: `meta.proto`
+- **`primary_table_id`** - Found in: `catalog.proto`
+- **`private_link`** - Found in: `ddl_service.proto`
+- **`private_link_service`** - Found in: `catalog.proto`
+- **`process_id`** - Found in: `frontend_service.proto`
+- **`process_time`** - Found in: `plan_common.proto`
+- **`project_set`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`proto_message_name`** - Found in: `catalog.proto`
+- **`pull_task`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`pull_task_ack`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`pull_task_count`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+
+### Q
+
+- **`query_id`** - Found in: `batch_plan.proto`, `task_service.proto`
+
+### R
+
+- **`ROUND`** - Found in: `expr.proto`
+- **`RangeFrameBound`** - Found in: `expr.proto`
+- **`RangeFrameBounds`** - Found in: `expr.proto`
+- **`RateLimit`** - Found in: `stream_plan.proto`
+- **`RateLimitInfo`** - Found in: `meta.proto`
+- **`ReadPlan`** - Found in: `java_binding.proto`
+- **`RearrangedChainExecutor`** - Found in: `stream_plan.proto`
+- **`ReceiverExecutor`** - Found in: `stream_plan.proto`
+- **`Recover`** - Found in: `meta.proto`
+- **`RecoverRequest`** - Found in: `meta.proto`
+- **`RecoverResponse`** - Found in: `meta.proto`
+- **`RecoveryStatus`** - Found in: `meta.proto`
+- **`RefAsType`** - Found in: `secret.proto`
+- **`RelationIdInfos`** - Found in: `meta.proto`
+- **`RelationStats`** - Found in: `monitor_service.proto`
+- **`RemovePartialGraphRequest`** - Found in: `stream_service.proto`
+- **`ReplaceJobPlan`** - Found in: `ddl_service.proto`, `frontend_service.proto`
+- **`ReplaceJobPlanRequest`** - Found in: `ddl_service.proto`
+- **`ReplaceJobPlanResponse`** - Found in: `ddl_service.proto`
+- **`ReplaceSource`** - Found in: `ddl_service.proto`
+- **`ReplaceTable`** - Found in: `ddl_service.proto`
+- **`ReplayVersionDelta`** - Found in: `hummock.proto`
+- **`ReplayVersionDeltaRequest`** - Found in: `hummock.proto`
+- **`ReplayVersionDeltaResponse`** - Found in: `hummock.proto`
+- **`ReportBase`** - Found in: `telemetry.proto`
+- **`ReportCompactionTask`** - Found in: `hummock.proto`
+- **`ReportCompactionTaskRequest`** - Found in: `hummock.proto`
+- **`ReportCompactionTaskResponse`** - Found in: `hummock.proto`
+- **`ReportDatabaseFailureResponse`** - Found in: `stream_service.proto`
+- **`ReportTask`** - Found in: `hummock.proto`
+- **`Reschedule`** - Found in: `meta.proto`
+- **`RescheduleRequest`** - Found in: `meta.proto`
+- **`RescheduleResponse`** - Found in: `meta.proto`
+- **`ResetDatabaseRequest`** - Found in: `stream_service.proto`
+- **`ResetDatabaseResponse`** - Found in: `stream_service.proto`
+- **`ResizeCache`** - Found in: `compute.proto`
+- **`ResizeCacheRequest`** - Found in: `compute.proto`
+- **`ResizeCacheResponse`** - Found in: `compute.proto`
+- **`Resume`** - Found in: `meta.proto`
+- **`ResumeMutation`** - Found in: `stream_plan.proto`
+- **`ResumeRequest`** - Found in: `meta.proto`
+- **`ResumeResponse`** - Found in: `meta.proto`
+- **`RevokePrivilege`** - Found in: `user.proto`
+- **`RevokePrivilegeRequest`** - Found in: `user.proto`
+- **`RevokePrivilegeResponse`** - Found in: `user.proto`
+- **`RiseCtlGetCheckpointVersion`** - Found in: `hummock.proto`
+- **`RiseCtlGetCheckpointVersionRequest`** - Found in: `hummock.proto`
+- **`RiseCtlGetCheckpointVersionResponse`** - Found in: `hummock.proto`
+- **`RiseCtlGetPinnedVersionsSummary`** - Found in: `hummock.proto`
+- **`RiseCtlGetPinnedVersionsSummaryRequest`** - Found in: `hummock.proto`
+- **`RiseCtlGetPinnedVersionsSummaryResponse`** - Found in: `hummock.proto`
+- **`RiseCtlListCompactionGroup`** - Found in: `hummock.proto`
+- **`RiseCtlListCompactionGroupRequest`** - Found in: `hummock.proto`
+- **`RiseCtlListCompactionGroupResponse`** - Found in: `hummock.proto`
+- **`RiseCtlListCompactionStatus`** - Found in: `hummock.proto`
+- **`RiseCtlListCompactionStatusRequest`** - Found in: `hummock.proto`
+- **`RiseCtlListCompactionStatusResponse`** - Found in: `hummock.proto`
+- **`RiseCtlPauseVersionCheckpoint`** - Found in: `hummock.proto`
+- **`RiseCtlPauseVersionCheckpointRequest`** - Found in: `hummock.proto`
+- **`RiseCtlPauseVersionCheckpointResponse`** - Found in: `hummock.proto`
+- **`RiseCtlRebuildTableStats`** - Found in: `hummock.proto`
+- **`RiseCtlRebuildTableStatsRequest`** - Found in: `hummock.proto`
+- **`RiseCtlRebuildTableStatsResponse`** - Found in: `hummock.proto`
+- **`RiseCtlResumeVersionCheckpoint`** - Found in: `hummock.proto`
+- **`RiseCtlResumeVersionCheckpointRequest`** - Found in: `hummock.proto`
+- **`RiseCtlResumeVersionCheckpointResponse`** - Found in: `hummock.proto`
+- **`RiseCtlUpdateCompactionConfig`** - Found in: `hummock.proto`
+- **`RiseCtlUpdateCompactionConfigRequest`** - Found in: `hummock.proto`
+- **`RiseCtlUpdateCompactionConfigResponse`** - Found in: `hummock.proto`
+- **`RisectlListStateTables`** - Found in: `ddl_service.proto`
+- **`RisectlListStateTablesRequest`** - Found in: `ddl_service.proto`
+- **`RisectlListStateTablesResponse`** - Found in: `ddl_service.proto`
+- **`RisingWave`** - Found in: `catalog.proto`, `serverless_backfill_controller.proto`, `telemetry.proto`
+- **`RowFormatType`** - Found in: `plan_common.proto`, `catalog.proto`
+- **`RowIdGenNode`** - Found in: `stream_plan.proto`
+- **`RowMergeNode`** - Found in: `stream_plan.proto`
+- **`RowSeqScanNode`** - Found in: `batch_plan.proto`
+- **`RowsFrameBound`** - Found in: `expr.proto`
+- **`RowsFrameBounds`** - Found in: `expr.proto`
+- **`RunningCompactTask`** - Found in: `hummock.proto`
+- **`RunningSql`** - Found in: `frontend_service.proto`
+- **`RwCloudValidateSource`** - Found in: `cloud_service.proto`
+- **`RwCloudValidateSourceRequest`** - Found in: `cloud_service.proto`
+- **`RwCloudValidateSourceResponse`** - Found in: `cloud_service.proto`
+- **`RwVersion`** - Found in: `telemetry.proto`
+- **`range_tombstone_count`** - Found in: `hummock.proto`
+- **`rate_limit`** - Found in: `catalog.proto`, `stream_plan.proto`, `meta.proto`
+- **`rate_limits`** - Found in: `meta.proto`
+- **`read_prefix_len_hint`** - Found in: `plan_common.proto`, `catalog.proto`
+- **`record_batch`** - Found in: `task_service.proto`
+- **`record_hybrid_fetch_threshold_ms`** - Found in: `monitor_service.proto`
+- **`record_hybrid_get_threshold_ms`** - Found in: `monitor_service.proto`
+- **`record_hybrid_insert_threshold_ms`** - Found in: `monitor_service.proto`
+- **`record_hybrid_obtain_threshold_ms`** - Found in: `monitor_service.proto`
+- **`record_hybrid_remove_threshold_ms`** - Found in: `monitor_service.proto`
+- **`recovering_database_ids`** - Found in: `meta.proto`
+- **`recovery_event`** - Found in: `meta.proto`
+- **`recv_row_count`** - Found in: `monitor_service.proto`
+- **`ref_as`** - Found in: `secret.proto`
+- **`referenced_object_id`** - Found in: `meta.proto`
+- **`regexp_matches`** - Found in: `expr.proto`
+- **`relation_id`** - Found in: `meta.proto`
+- **`relation_stats`** - Found in: `monitor_service.proto`
+- **`remove_partial_graph`** - Found in: `stream_service.proto`
+- **`removed_downstream_actor_id`** - Found in: `stream_plan.proto`
+- **`removed_table_ids`** - Found in: `hummock.proto`
+- **`removed_upstream_actor_id`** - Found in: `stream_plan.proto`
+- **`replace_job`** - Found in: `ddl_service.proto`
+- **`replace_plan`** - Found in: `frontend_service.proto`
+- **`replace_source`** - Found in: `ddl_service.proto`
+- **`replace_table`** - Found in: `ddl_service.proto`
+- **`report_database_failure`** - Found in: `stream_service.proto`
+- **`report_task`** - Found in: `hummock.proto`
+- **`report_time`** - Found in: `telemetry.proto`
+- **`request_id`** - Found in: `task_service.proto`, `stream_service.proto`
+- **`requires_singleton`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`reset_database`** - Found in: `stream_service.proto`
+- **`reset_request_id`** - Found in: `stream_service.proto`
+- **`resolve_no_shuffle_upstream`** - Found in: `meta.proto`
+- **`resource_group`** - Found in: `common.proto`, `catalog.proto`, `serverless_backfill_controller.proto`, `ddl_service.proto`, `meta.proto`
+- **`retention_seconds`** - Found in: `hummock.proto`, `plan_common.proto`, `catalog.proto`
+- **`return_type`** - Found in: `expr.proto`, `catalog.proto`
+- **`returns`** - Found in: `user.proto`, `hummock.proto`, `cloud_service.proto`, `backup_service.proto`, `health.proto` (and 10 more)
+- **`revoke_by`** - Found in: `user.proto`
+- **`revoke_grant_option`** - Found in: `user.proto`
+- **`rex_node`** - Found in: `expr.proto`
+- **`rhs_mapping`** - Found in: `stream_plan.proto`
+- **`right_bound`** - Found in: `java_binding.proto`
+- **`right_deduped_input_pk_indices`** - Found in: `stream_plan.proto`
+- **`right_degree_table`** - Found in: `stream_plan.proto`
+- **`right_exclusive`** - Found in: `hummock.proto`
+- **`right_group_id`** - Found in: `hummock.proto`
+- **`right_idx`** - Found in: `plan_common.proto`
+- **`right_inequality_key`** - Found in: `stream_plan.proto`
+- **`right_info`** - Found in: `stream_plan.proto`
+- **`right_join_key`** - Found in: `stream_plan.proto`
+- **`right_key`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`right_table`** - Found in: `stream_plan.proto`
+- **`right_table_id`** - Found in: `stream_plan.proto`
+- **`risectl`** - Found in: `ddl_service.proto`
+- **`root_err`** - Found in: `stream_service.proto`
+- **`row_count_index`** - Found in: `stream_plan.proto`
+- **`row_encode`** - Found in: `catalog.proto`
+- **`row_format`** - Found in: `catalog.proto`
+- **`row_id_gen`** - Found in: `stream_plan.proto`
+- **`row_id_index`** - Found in: `catalog.proto`, `batch_plan.proto`, `task_service.proto`, `stream_plan.proto`
+- **`row_merge`** - Found in: `stream_plan.proto`
+- **`row_schema_location`** - Found in: `catalog.proto`
+- **`row_seq_scan`** - Found in: `batch_plan.proto`
+- **`rpc_traces`** - Found in: `monitor_service.proto`
+- **`running_database_ids`** - Found in: `meta.proto`
+- **`running_sqls`** - Found in: `frontend_service.proto`
+- **`rw_version`** - Found in: `common.proto`, `backup_service.proto`, `telemetry.proto`
+
+### S
+
+- **`ScalarFunction`** - Found in: `catalog.proto`
+- **`ScaleService`** - Found in: `meta.proto`
+- **`ScanRange`** - Found in: `batch_plan.proto`
+- **`Schedulability`** - Found in: `meta.proto`
+- **`SchemaChangeEnvelope`** - Found in: `ddl_service.proto`
+- **`SchemaLocation`** - Found in: `catalog.proto`
+- **`SchemaRegistryNameStrategy`** - Found in: `catalog.proto`
+- **`ScoredError`** - Found in: `stream_service.proto`
+- **`SecretHashicropValutBackend`** - Found in: `secret.proto`
+- **`SecretMetaBackend`** - Found in: `secret.proto`
+- **`SecretRef`** - Found in: `secret.proto`, `plan_common.proto`, `catalog.proto`, `batch_plan.proto`, `stream_plan.proto` (and 1 more)
+- **`SerializedMetadata`** - Found in: `connector_service.proto`
+- **`ServingService`** - Found in: `meta.proto`
+- **`ServingStatus`** - Found in: `health.proto`
+- **`SessionFrameBounds`** - Found in: `expr.proto`
+- **`SessionParamService`** - Found in: `meta.proto`
+- **`SetSessionParam`** - Found in: `meta.proto`
+- **`SetSessionParamRequest`** - Found in: `meta.proto`
+- **`SetSessionParamResponse`** - Found in: `meta.proto`
+- **`SetSystemParam`** - Found in: `meta.proto`
+- **`SetSystemParamRequest`** - Found in: `meta.proto`
+- **`SetSystemParamResponse`** - Found in: `meta.proto`
+- **`ShowConfig`** - Found in: `compute.proto`
+- **`ShowConfigRequest`** - Found in: `compute.proto`
+- **`ShowConfigResponse`** - Found in: `compute.proto`
+- **`ShutdownResponse`** - Found in: `stream_service.proto`
+- **`SimpleAggNode`** - Found in: `stream_plan.proto`
+- **`SinkCoordinationService`** - Found in: `connector_service.proto`
+- **`SinkCoordinatorStream`** - Found in: `connector_service.proto`
+- **`SinkCoordinatorStreamRequest`** - Found in: `connector_service.proto`
+- **`SinkCoordinatorStreamResponse`** - Found in: `connector_service.proto`
+- **`SinkDesc`** - Found in: `stream_plan.proto`
+- **`SinkFormatDesc`** - Found in: `catalog.proto`, `stream_plan.proto`, `connector_service.proto`
+- **`SinkLogStoreType`** - Found in: `stream_plan.proto`
+- **`SinkMetadata`** - Found in: `connector_service.proto`
+- **`SinkNode`** - Found in: `stream_plan.proto`
+- **`SinkParam`** - Found in: `connector_service.proto`
+- **`SinkPayloadFormat`** - Found in: `connector_service.proto`
+- **`SinkType`** - Found in: `catalog.proto`, `stream_plan.proto`, `connector_service.proto`
+- **`SinkWriterStream`** - Found in: `connector_service.proto`
+- **`SinkWriterStreamRequest`** - Found in: `connector_service.proto`
+- **`SinkWriterStreamResponse`** - Found in: `connector_service.proto`
+- **`SnapshotBackfillExecutor`** - Found in: `stream_plan.proto`
+- **`SnapshotVersion`** - Found in: `meta.proto`
+- **`Some`** - Found in: `catalog.proto`
+- **`SortAggNode`** - Found in: `batch_plan.proto`
+- **`SortMergeJoinNode`** - Found in: `batch_plan.proto`
+- **`SortNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`SortOverWindowNode`** - Found in: `batch_plan.proto`
+- **`SourceActorInfo`** - Found in: `source.proto`
+- **`SourceBackfill`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`SourceBackfillNode`** - Found in: `stream_plan.proto`
+- **`SourceChangeSplitMutation`** - Found in: `stream_plan.proto`
+- **`SourceNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`SourceType`** - Found in: `cloud_service.proto`, `connector_service.proto`
+- **`SplitCompactionGroup`** - Found in: `hummock.proto`
+- **`SplitCompactionGroupRequest`** - Found in: `hummock.proto`
+- **`SplitCompactionGroupResponse`** - Found in: `hummock.proto`
+- **`SstableInfo`** - Found in: `hummock.proto`, `stream_service.proto`
+- **`StackTrace`** - Found in: `monitor_service.proto`
+- **`StackTraceRequest`** - Found in: `monitor_service.proto`
+- **`StackTraceResponse`** - Found in: `monitor_service.proto`
+- **`StaleObjects`** - Found in: `hummock.proto`
+- **`StartCoordinationRequest`** - Found in: `connector_service.proto`
+- **`StartCoordinationResponse`** - Found in: `connector_service.proto`
+- **`StartCoordinator`** - Found in: `connector_service.proto`
+- **`StartFragmentBackfillMutation`** - Found in: `stream_plan.proto`
+- **`StartResponse`** - Found in: `connector_service.proto`
+- **`StartSink`** - Found in: `connector_service.proto`
+- **`State`** - Found in: `common.proto`, `meta.proto`
+- **`StateTableInfo`** - Found in: `hummock.proto`, `backup_service.proto`
+- **`StateTableInfoDelta`** - Found in: `hummock.proto`
+- **`Status`** - Found in: `task_service.proto`
+- **`StopMutation`** - Found in: `stream_plan.proto`
+- **`StorageTableDesc`** - Found in: `plan_common.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`StorageType`** - Found in: `batch_plan.proto`
+- **`StreamActor`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`StreamCdcScan`** - Found in: `stream_plan.proto`
+- **`StreamCdcScanNode`** - Found in: `stream_plan.proto`
+- **`StreamCdcScanOptions`** - Found in: `stream_plan.proto`
+- **`StreamChunk`** - Found in: `stream_plan.proto`, `connector_service.proto`, `data.proto`
+- **`StreamChunkPayload`** - Found in: `connector_service.proto`
+- **`StreamContext`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`StreamFragment`** - Found in: `stream_plan.proto`
+- **`StreamFragmentEdge`** - Found in: `stream_plan.proto`
+- **`StreamFragmentGraph`** - Found in: `catalog.proto`, `stream_plan.proto`, `ddl_service.proto`, `meta.proto`
+- **`StreamFsFetch`** - Found in: `stream_plan.proto`
+- **`StreamFsFetchNode`** - Found in: `stream_plan.proto`
+- **`StreamJobDesc`** - Found in: `telemetry.proto`
+- **`StreamJobStatus`** - Found in: `catalog.proto`
+- **`StreamManagerService`** - Found in: `meta.proto`
+- **`StreamMessage`** - Found in: `stream_plan.proto`
+- **`StreamMessageBatch`** - Found in: `task_service.proto`, `stream_plan.proto`
+- **`StreamNode`** - Found in: `stream_plan.proto`, `meta.proto`, `stream_service.proto`
+- **`StreamScan`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`StreamScanNode`** - Found in: `stream_plan.proto`
+- **`StreamScanType`** - Found in: `stream_plan.proto`
+- **`StreamService`** - Found in: `stream_service.proto`
+- **`StreamSource`** - Found in: `stream_plan.proto`
+- **`StreamSourceInfo`** - Found in: `catalog.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`StreamSourceScan`** - Found in: `stream_plan.proto`
+- **`StreamingControlStream`** - Found in: `stream_service.proto`
+- **`StreamingControlStreamRequest`** - Found in: `stream_service.proto`
+- **`StreamingControlStreamResponse`** - Found in: `stream_service.proto`
+- **`StreamingJobFragments`** - Found in: `meta.proto`
+- **`StreamingJobState`** - Found in: `meta.proto`
+- **`StructArrayData`** - Found in: `data.proto`
+- **`Subscribe`** - Found in: `meta.proto`
+- **`SubscribeCompactionEvent`** - Found in: `hummock.proto`
+- **`SubscribeCompactionEventRequest`** - Found in: `hummock.proto`
+- **`SubscribeCompactionEventResponse`** - Found in: `hummock.proto`
+- **`SubscribeIcebergCompactionEvent`** - Found in: `hummock.proto`
+- **`SubscribeIcebergCompactionEventRequest`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`SubscribeIcebergCompactionEventResponse`** - Found in: `hummock.proto`, `iceberg_compaction.proto`
+- **`SubscribeRequest`** - Found in: `meta.proto`
+- **`SubscribeResponse`** - Found in: `meta.proto`
+- **`SubscribeType`** - Found in: `meta.proto`
+- **`SubscriptionState`** - Found in: `catalog.proto`
+- **`SubscriptionUpstreamInfo`** - Found in: `stream_plan.proto`, `stream_service.proto`
+- **`SyncLogStoreNode`** - Found in: `stream_plan.proto`
+- **`SysRowSeqScanNode`** - Found in: `batch_plan.proto`
+- **`SystemCpu`** - Found in: `telemetry.proto`
+- **`SystemData`** - Found in: `telemetry.proto`
+- **`SystemMemory`** - Found in: `telemetry.proto`
+- **`SystemOs`** - Found in: `telemetry.proto`
+- **`SystemParams`** - Found in: `meta.proto`
+- **`SystemParamsService`** - Found in: `meta.proto`
+- **`safe_epoch`** - Found in: `hummock.proto`, `backup_service.proto`
+- **`same_worker_node`** - Found in: `stream_plan.proto`
+- **`scalar_expr`** - Found in: `expr.proto`
+- **`scan_range`** - Found in: `batch_plan.proto`
+- **`scan_ranges`** - Found in: `batch_plan.proto`
+- **`scenarios`** - Found in: `meta.proto`
+- **`schema`** - Found in: `data.proto`
+- **`schema_arn`** - Found in: `catalog.proto`
+- **`schema_change`** - Found in: `ddl_service.proto`
+- **`schema_id`** - Found in: `user.proto`, `catalog.proto`, `ddl_service.proto`, `meta.proto`
+- **`schema_name`** - Found in: `plan_common.proto`
+- **`search_condition`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`secret_backend`** - Found in: `secret.proto`
+- **`secret_id`** - Found in: `secret.proto`, `user.proto`, `ddl_service.proto`
+- **`secret_ref`** - Found in: `catalog.proto`
+- **`secret_refs`** - Found in: `plan_common.proto`, `catalog.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`select_item`** - Found in: `expr.proto`
+- **`select_level`** - Found in: `hummock.proto`
+- **`select_list`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`send_row_count`** - Found in: `monitor_service.proto`
+- **`serverless_backfill_controller`** - Found in: `serverless_backfill_controller.proto`
+- **`service`** - Found in: `expr.proto`
+- **`service_name`** - Found in: `catalog.proto`, `ddl_service.proto`
+- **`serving_parallel_unit_mappings`** - Found in: `meta.proto`
+- **`serving_worker_slot_mappings`** - Found in: `meta.proto`
+- **`session_id`** - Found in: `batch_plan.proto`, `telemetry.proto`
+- **`session_param`** - Found in: `meta.proto`
+- **`session_params`** - Found in: `meta.proto`
+- **`signature_expr`** - Found in: `catalog.proto`
+- **`simple_agg`** - Found in: `stream_plan.proto`
+- **`sink_desc`** - Found in: `stream_plan.proto`
+- **`sink_fail`** - Found in: `meta.proto`
+- **`sink_from_name`** - Found in: `catalog.proto`, `stream_plan.proto`, `connector_service.proto`
+- **`sink_id`** - Found in: `user.proto`, `connector_service.proto`, `ddl_service.proto`, `meta.proto`
+- **`sink_name`** - Found in: `connector_service.proto`, `meta.proto`
+- **`sink_param`** - Found in: `connector_service.proto`
+- **`sink_type`** - Found in: `catalog.proto`, `stream_plan.proto`, `connector_service.proto`
+- **`size`** - Found in: `hummock.proto`
+- **`sleep_s`** - Found in: `monitor_service.proto`
+- **`snapshot_backfill_epoch`** - Found in: `stream_plan.proto`
+- **`snapshot_barrier_interval`** - Found in: `stream_plan.proto`
+- **`snapshot_batch_size`** - Found in: `stream_plan.proto`
+- **`snapshot_done`** - Found in: `connector_service.proto`
+- **`snapshot_ids`** - Found in: `backup_service.proto`
+- **`snapshot_metadata`** - Found in: `backup_service.proto`
+- **`snapshot_read_barrier_interval`** - Found in: `stream_plan.proto`
+- **`snapshot_value`** - Found in: `plan_common.proto`
+- **`soft_limit`** - Found in: `meta.proto`
+- **`sort_agg`** - Found in: `batch_plan.proto`
+- **`sort_column_index`** - Found in: `stream_plan.proto`
+- **`sort_merge_join`** - Found in: `batch_plan.proto`
+- **`sort_over_window`** - Found in: `batch_plan.proto`
+- **`sorted_output_ssts`** - Found in: `hummock.proto`
+- **`source`** - Found in: `catalog.proto`
+- **`source_backfill`** - Found in: `stream_plan.proto`
+- **`source_config`** - Found in: `cloud_service.proto`
+- **`source_id`** - Found in: `user.proto`, `plan_common.proto`, `batch_plan.proto`, `stream_plan.proto`, `connector_service.proto` (and 3 more)
+- **`source_infos`** - Found in: `meta.proto`
+- **`source_inner`** - Found in: `stream_plan.proto`
+- **`source_name`** - Found in: `stream_plan.proto`
+- **`source_ts_ms`** - Found in: `connector_service.proto`
+- **`source_type`** - Found in: `cloud_service.proto`, `connector_service.proto`
+- **`sources`** - Found in: `catalog.proto`, `ddl_service.proto`
+- **`space_reclaim`** - Found in: `hummock.proto`
+- **`specific_resource_group`** - Found in: `ddl_service.proto`
+- **`split_by_state_table`** - Found in: `hummock.proto`
+- **`split_id`** - Found in: `meta.proto`
+- **`split_key`** - Found in: `hummock.proto`
+- **`split_type`** - Found in: `source.proto`
+- **`split_weight_by_vnode`** - Found in: `hummock.proto`
+- **`src_object_id`** - Found in: `ddl_service.proto`
+- **`src_worker_slot_id`** - Found in: `meta.proto`
+- **`sst_allowed_trivial_move_max_count`** - Found in: `hummock.proto`
+- **`sst_allowed_trivial_move_min_size`** - Found in: `hummock.proto`
+- **`sst_id`** - Found in: `hummock.proto`
+- **`sst_id_to_worker_id`** - Found in: `hummock.proto`
+- **`sst_ids`** - Found in: `hummock.proto`
+- **`sst_infos`** - Found in: `hummock.proto`
+- **`sst_retention_time_sec`** - Found in: `hummock.proto`
+- **`sst_retention_watermark`** - Found in: `hummock.proto`
+- **`sst_size`** - Found in: `hummock.proto`
+- **`sstable_info`** - Found in: `hummock.proto`
+- **`sstable_object_ids`** - Found in: `hummock.proto`
+- **`sstable_size_mb`** - Found in: `meta.proto`
+- **`stage_id`** - Found in: `batch_plan.proto`, `task_service.proto`
+- **`stale_key_count`** - Found in: `hummock.proto`
+- **`stale_objects`** - Found in: `hummock.proto`
+- **`start_after`** - Found in: `hummock.proto`
+- **`start_fragment_backfill`** - Found in: `stream_plan.proto`
+- **`start_id`** - Found in: `hummock.proto`
+- **`start_offset`** - Found in: `connector_service.proto`
+- **`start_request`** - Found in: `connector_service.proto`
+- **`start_response`** - Found in: `connector_service.proto`
+- **`start_timestamp`** - Found in: `stream_plan.proto`
+- **`started_at`** - Found in: `common.proto`
+- **`state_clean_col_idx`** - Found in: `stream_plan.proto`
+- **`state_store`** - Found in: `meta.proto`
+- **`state_table`** - Found in: `stream_plan.proto`
+- **`state_table_ids`** - Found in: `meta.proto`
+- **`state_table_info`** - Found in: `hummock.proto`, `backup_service.proto`
+- **`state_table_info_delta`** - Found in: `hummock.proto`
+- **`stateless_simple_agg`** - Found in: `stream_plan.proto`
+- **`storage_type`** - Found in: `batch_plan.proto`
+- **`store_media_type`** - Found in: `telemetry.proto`
+- **`stream_cdc_scan`** - Found in: `stream_plan.proto`
+- **`stream_chunk`** - Found in: `stream_plan.proto`
+- **`stream_chunk_payload`** - Found in: `connector_service.proto`
+- **`stream_chunk_ref_pointer`** - Found in: `connector_service.proto`
+- **`stream_config`** - Found in: `compute.proto`
+- **`stream_fs_fetch`** - Found in: `stream_plan.proto`
+- **`stream_job_count`** - Found in: `telemetry.proto`
+- **`stream_job_status`** - Found in: `catalog.proto`
+- **`stream_jobs`** - Found in: `telemetry.proto`
+- **`stream_key`** - Found in: `plan_common.proto`, `catalog.proto`, `stream_plan.proto`
+- **`stream_message`** - Found in: `stream_plan.proto`
+- **`stream_message_batch`** - Found in: `stream_plan.proto`
+- **`stream_node_output_blocking_duration_ns`** - Found in: `monitor_service.proto`
+- **`stream_node_output_row_count`** - Found in: `monitor_service.proto`
+- **`stream_plan`** - Found in: `catalog.proto`, `task_service.proto`, `stream_plan.proto`, `ddl_service.proto`, `meta.proto` (and 1 more)
+- **`stream_scan`** - Found in: `stream_plan.proto`
+- **`stream_scan_type`** - Found in: `stream_plan.proto`
+- **`stream_service`** - Found in: `stream_service.proto`
+- **`streaming_job_statuses`** - Found in: `meta.proto`
+- **`streaming_worker_slot_mapping`** - Found in: `meta.proto`
+- **`streaming_worker_slot_mapping_version`** - Found in: `meta.proto`
+- **`streaming_worker_slot_mappings`** - Found in: `meta.proto`
+- **`strict_mode`** - Found in: `plan_common.proto`
+- **`string_agg`** - Found in: `stream_plan.proto`
+- **`struct_array_data`** - Found in: `data.proto`
+- **`sub_level_id`** - Found in: `hummock.proto`
+- **`sub_level_max_compaction_bytes`** - Found in: `hummock.proto`
+- **`sub_levels`** - Found in: `hummock.proto`
+- **`subscribe_type`** - Found in: `meta.proto`
+- **`subscriber_id`** - Found in: `stream_plan.proto`
+- **`subscription_id`** - Found in: `user.proto`, `stream_plan.proto`, `ddl_service.proto`
+- **`subscription_state`** - Found in: `catalog.proto`
+- **`subscriptions_to_add`** - Found in: `stream_plan.proto`, `stream_service.proto`
+- **`subscriptions_to_remove`** - Found in: `stream_service.proto`
+- **`sync_log_store`** - Found in: `stream_plan.proto`
+- **`synced_sstables`** - Found in: `stream_service.proto`
+- **`sys_row_seq_scan`** - Found in: `batch_plan.proto`
+- **`system_data`** - Found in: `telemetry.proto`
+- **`system_params`** - Found in: `meta.proto`
+
+### T
+
+- **`TABLE_JOB_TYPE_GENERAL`** - Found in: `ddl_service.proto`
+- **`TODO`** - Found in: `plan_common.proto`, `catalog.proto`, `task_service.proto`
+- **`TableCatalog`** - Found in: `catalog.proto`, `meta.proto`
+- **`TableChangeLog`** - Found in: `hummock.proto`
+- **`TableChangeType`** - Found in: `ddl_service.proto`
+- **`TableFragment`** - Found in: `stream_plan.proto`
+- **`TableFragmentInfo`** - Found in: `meta.proto`
+- **`TableFragments`** - Found in: `stream_plan.proto`, `meta.proto`
+- **`TableFunction`** - Found in: `expr.proto`, `catalog.proto`, `batch_plan.proto`
+- **`TableFunctionNode`** - Found in: `batch_plan.proto`
+- **`TableJobType`** - Found in: `ddl_service.proto`
+- **`TableOption`** - Found in: `hummock.proto`
+- **`TableParallelism`** - Found in: `ddl_service.proto`, `meta.proto`
+- **`TableSchema`** - Found in: `hummock.proto`, `connector_service.proto`
+- **`TableSchemaChange`** - Found in: `ddl_service.proto`, `frontend_service.proto`
+- **`TableStats`** - Found in: `hummock.proto`, `stream_service.proto`
+- **`TableType`** - Found in: `catalog.proto`
+- **`TableVersion`** - Found in: `catalog.proto`
+- **`TableWatermarks`** - Found in: `hummock.proto`, `stream_service.proto`
+- **`TaskId`** - Found in: `batch_plan.proto`, `task_service.proto`
+- **`TaskInfoResponse`** - Found in: `task_service.proto`
+- **`TaskOutputId`** - Found in: `batch_plan.proto`, `task_service.proto`
+- **`TaskService`** - Found in: `task_service.proto`
+- **`TaskStatus`** - Found in: `hummock.proto`, `task_service.proto`
+- **`TaskType`** - Found in: `hummock.proto`
+- **`TelemetryClusterType`** - Found in: `telemetry.proto`
+- **`TelemetryDatabaseObject`** - Found in: `telemetry.proto`
+- **`TelemetryEventStage`** - Found in: `telemetry.proto`
+- **`TelemetryInfoResponse`** - Found in: `meta.proto`
+- **`TelemetryInfoService`** - Found in: `meta.proto`
+- **`TelemetryNodeType`** - Found in: `telemetry.proto`
+- **`TemporalJoinNode`** - Found in: `stream_plan.proto`
+- **`ThrottleMutation`** - Found in: `stream_plan.proto`
+- **`ThrottleTarget`** - Found in: `meta.proto`
+- **`TieredCacheTracing`** - Found in: `monitor_service.proto`
+- **`TieredCacheTracingRequest`** - Found in: `monitor_service.proto`
+- **`TieredCacheTracingResponse`** - Found in: `monitor_service.proto`
+- **`TriggerCompactionDeterministic`** - Found in: `hummock.proto`
+- **`TriggerCompactionDeterministicRequest`** - Found in: `hummock.proto`
+- **`TriggerCompactionDeterministicResponse`** - Found in: `hummock.proto`
+- **`TriggerFullGC`** - Found in: `hummock.proto`
+- **`TriggerManualCompaction`** - Found in: `hummock.proto`
+- **`TriggerManualCompactionRequest`** - Found in: `hummock.proto`
+- **`TriggerManualCompactionResponse`** - Found in: `hummock.proto`
+- **`Type`** - Found in: `expr.proto`
+- **`TypeName`** - Found in: `data.proto`
+- **`table_catalog`** - Found in: `java_binding.proto`
+- **`table_change`** - Found in: `frontend_service.proto`
+- **`table_change_logs`** - Found in: `hummock.proto`
+- **`table_changes`** - Found in: `ddl_service.proto`
+- **`table_col_index_mapping`** - Found in: `ddl_service.proto`
+- **`table_desc`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`table_fragments`** - Found in: `meta.proto`
+- **`table_function`** - Found in: `expr.proto`, `batch_plan.proto`
+- **`table_id`** - Found in: `user.proto`, `hummock.proto`, `plan_common.proto`, `catalog.proto`, `batch_plan.proto` (and 6 more)
+- **`table_ids`** - Found in: `hummock.proto`, `ddl_service.proto`, `meta.proto`
+- **`table_ids_cnt`** - Found in: `stream_plan.proto`
+- **`table_ids_to_sync`** - Found in: `stream_service.proto`
+- **`table_info`** - Found in: `stream_plan.proto`
+- **`table_infos`** - Found in: `hummock.proto`
+- **`table_name`** - Found in: `plan_common.proto`, `ddl_service.proto`, `meta.proto`, `frontend_service.proto`
+- **`table_namespace`** - Found in: `meta.proto`
+- **`table_optimizations`** - Found in: `telemetry.proto`
+- **`table_options`** - Found in: `hummock.proto`
+- **`table_output_indices`** - Found in: `stream_plan.proto`
+- **`table_schema`** - Found in: `connector_service.proto`
+- **`table_schemas`** - Found in: `hummock.proto`
+- **`table_state`** - Found in: `stream_plan.proto`
+- **`table_stats`** - Found in: `hummock.proto`
+- **`table_stats_change`** - Found in: `hummock.proto`
+- **`table_stats_map`** - Found in: `stream_service.proto`
+- **`table_type`** - Found in: `catalog.proto`
+- **`table_value_indices`** - Found in: `stream_plan.proto`
+- **`table_version_id`** - Found in: `batch_plan.proto`, `task_service.proto`, `stream_plan.proto`
+- **`table_vnode_partition`** - Found in: `hummock.proto`
+- **`table_watermarks`** - Found in: `hummock.proto`, `stream_service.proto`
+- **`target_file_size`** - Found in: `hummock.proto`
+- **`target_file_size_base`** - Found in: `hummock.proto`
+- **`target_level`** - Found in: `hummock.proto`
+- **`target_size`** - Found in: `catalog.proto`
+- **`target_sub_level_id`** - Found in: `hummock.proto`
+- **`target_table`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`task_assignment`** - Found in: `hummock.proto`
+- **`task_id`** - Found in: `hummock.proto`, `batch_plan.proto`, `task_service.proto`, `iceberg_compaction.proto`
+- **`task_output_id`** - Found in: `batch_plan.proto`, `task_service.proto`
+- **`task_progress`** - Found in: `hummock.proto`
+- **`task_service`** - Found in: `task_service.proto`
+- **`task_status`** - Found in: `hummock.proto`, `task_service.proto`
+- **`task_type`** - Found in: `hummock.proto`
+- **`telemetry_enabled`** - Found in: `meta.proto`
+- **`temporal_join`** - Found in: `stream_plan.proto`
+- **`term_id`** - Found in: `task_service.proto`, `stream_service.proto`
+- **`that`** - Found in: `expr.proto`
+- **`the`** - Found in: `batch_plan.proto`
+- **`time_col`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`time_travel`** - Found in: `common.proto`
+- **`time_travel_retention_ms`** - Found in: `meta.proto`
+- **`time_zone`** - Found in: `plan_common.proto`
+- **`to_timestamp`** - Found in: `expr.proto`
+- **`tombstone_reclaim_ratio`** - Found in: `hummock.proto`
+- **`top_n`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`total_compressed_size`** - Found in: `hummock.proto`
+- **`total_cpu_cores`** - Found in: `common.proto`
+- **`total_file_size`** - Found in: `hummock.proto`
+- **`total_key_count`** - Found in: `hummock.proto`
+- **`total_key_size`** - Found in: `hummock.proto`
+- **`total_memory_bytes`** - Found in: `common.proto`
+- **`total_value_size`** - Found in: `hummock.proto`
+- **`tracing_context`** - Found in: `batch_plan.proto`, `task_service.proto`, `stream_plan.proto`
+- **`tracking_id`** - Found in: `meta.proto`, `telemetry.proto`
+- **`transactional_id`** - Found in: `common.proto`
+- **`trivial_move`** - Found in: `hummock.proto`
+- **`true`** - Found in: `data.proto`
+- **`truncate_epoch`** - Found in: `hummock.proto`
+- **`type`** - Found in: `common.proto`, `plan_common.proto`, `data.proto`
+- **`type_name`** - Found in: `plan_common.proto`, `data.proto`
+
+### U
+
+- **`USER_DEFINED`** - Found in: `expr.proto`
+- **`UdfExprVersion`** - Found in: `expr.proto`
+- **`UncommittedEpoch`** - Found in: `hummock.proto`
+- **`UnionNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`UnpinVersionBefore`** - Found in: `hummock.proto`
+- **`UnpinVersionBeforeRequest`** - Found in: `hummock.proto`
+- **`UnpinVersionBeforeResponse`** - Found in: `hummock.proto`
+- **`UnpinVersionRequest`** - Found in: `hummock.proto`
+- **`UnpinVersionResponse`** - Found in: `hummock.proto`
+- **`UpdateField`** - Found in: `user.proto`
+- **`UpdateMutation`** - Found in: `stream_plan.proto`
+- **`UpdateNode`** - Found in: `batch_plan.proto`
+- **`UpdateStreamingJobNodeLabels`** - Found in: `meta.proto`
+- **`UpdateStreamingJobNodeLabelsRequest`** - Found in: `meta.proto`
+- **`UpdateStreamingJobNodeLabelsResponse`** - Found in: `meta.proto`
+- **`UpdateUser`** - Found in: `user.proto`
+- **`UpdateUserRequest`** - Found in: `user.proto`
+- **`UpdateUserResponse`** - Found in: `user.proto`
+- **`UpdateVnodeBitmapRequest`** - Found in: `connector_service.proto`
+- **`UpdateWorkerNodeSchedulability`** - Found in: `meta.proto`
+- **`UpdateWorkerNodeSchedulabilityRequest`** - Found in: `meta.proto`
+- **`UpdateWorkerNodeSchedulabilityResponse`** - Found in: `meta.proto`
+- **`UpstreamActors`** - Found in: `stream_service.proto`
+- **`UserDefinedFunction`** - Found in: `expr.proto`
+- **`UserDefinedFunctionMetadata`** - Found in: `expr.proto`
+- **`UserInfo`** - Found in: `user.proto`, `meta.proto`
+- **`UserService`** - Found in: `user.proto`
+- **`udf_meta`** - Found in: `expr.proto`
+- **`uncompressed_file_size`** - Found in: `hummock.proto`
+- **`unique_id`** - Found in: `meta.proto`
+- **`unnest`** - Found in: `expr.proto`
+- **`unpin_version_before`** - Found in: `hummock.proto`
+- **`up_actor_id`** - Found in: `task_service.proto`
+- **`up_fragment_id`** - Found in: `task_service.proto`
+- **`up_time`** - Found in: `telemetry.proto`
+- **`update_current`** - Found in: `stream_plan.proto`
+- **`update_fields`** - Found in: `user.proto`
+- **`update_vnode_request`** - Found in: `connector_service.proto`
+- **`upper_bound`** - Found in: `batch_plan.proto`
+- **`upsert_avro_primary_key`** - Found in: `catalog.proto`
+- **`upstream_actor_id`** - Found in: `stream_plan.proto`
+- **`upstream_column_ids`** - Found in: `stream_plan.proto`
+- **`upstream_ddl`** - Found in: `ddl_service.proto`, `meta.proto`
+- **`upstream_dispatcher_type`** - Found in: `stream_plan.proto`
+- **`upstream_fragment_id`** - Found in: `stream_plan.proto`, `monitor_service.proto`
+- **`upstream_fragment_ids`** - Found in: `meta.proto`
+- **`upstream_id`** - Found in: `stream_plan.proto`
+- **`upstream_mv_table_id`** - Found in: `stream_plan.proto`
+- **`upstream_only`** - Found in: `stream_plan.proto`
+- **`upstream_source_id`** - Found in: `stream_plan.proto`
+- **`upstream_table_ids`** - Found in: `stream_plan.proto`
+- **`use_current_epoch`** - Found in: `stream_plan.proto`
+- **`use_new_object_prefix_strategy`** - Found in: `meta.proto`, `java_binding.proto`
+- **`use_schema_registry`** - Found in: `catalog.proto`
+- **`user_id`** - Found in: `user.proto`
+- **`user_ids`** - Found in: `user.proto`
+- **`user_name`** - Found in: `frontend_service.proto`
+
+### V
+
+- **`VacuumTask`** - Found in: `hummock.proto`, `compactor.proto`
+- **`ValidateSink`** - Found in: `connector_service.proto`
+- **`ValidateSinkRequest`** - Found in: `connector_service.proto`
+- **`ValidateSinkResponse`** - Found in: `connector_service.proto`
+- **`ValidateSource`** - Found in: `connector_service.proto`
+- **`ValidateSourceRequest`** - Found in: `connector_service.proto`
+- **`ValidateSourceResponse`** - Found in: `connector_service.proto`
+- **`ValidationError`** - Found in: `connector_service.proto`
+- **`ValidationTask`** - Found in: `hummock.proto`, `compactor.proto`
+- **`ValueState`** - Found in: `stream_plan.proto`
+- **`ValuesNode`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`VersionUpdatePayload`** - Found in: `hummock.proto`
+- **`VnodeCountCompat`** - Found in: `plan_common.proto`, `catalog.proto`, `meta.proto`
+- **`VnodeWatermark`** - Found in: `hummock.proto`
+- **`vacuum_task`** - Found in: `hummock.proto`, `compactor.proto`
+- **`validate_cdc_table`** - Found in: `ddl_service.proto`
+- **`validation_task`** - Found in: `hummock.proto`, `compactor.proto`
+- **`value`** - Found in: `meta.proto`
+- **`value_indices`** - Found in: `plan_common.proto`, `catalog.proto`
+- **`value_state`** - Found in: `stream_plan.proto`
+- **`value_type`** - Found in: `data.proto`
+- **`vault_token`** - Found in: `secret.proto`
+- **`version`** - Found in: `catalog.proto`
+- **`version_column_index`** - Found in: `catalog.proto`
+- **`version_delta`** - Found in: `hummock.proto`
+- **`version_deltas`** - Found in: `hummock.proto`
+- **`version_id`** - Found in: `hummock.proto`
+- **`view_id`** - Found in: `user.proto`, `ddl_service.proto`
+- **`vnode_bitmap`** - Found in: `hummock.proto`, `batch_plan.proto`, `stream_plan.proto`, `connector_service.proto`, `stream_service.proto`
+- **`vnode_col_idx_in_pk`** - Found in: `plan_common.proto`
+- **`vnode_col_index`** - Found in: `catalog.proto`
+- **`vnode_count`** - Found in: `plan_common.proto`, `catalog.proto`, `meta.proto`
+- **`vnode_ids`** - Found in: `java_binding.proto`
+- **`vnode_mapping`** - Found in: `meta.proto`
+- **`vnode_partition_count`** - Found in: `hummock.proto`
+
+### W
+
+- **`Wait`** - Found in: `ddl_service.proto`
+- **`WaitRequest`** - Found in: `ddl_service.proto`
+- **`WaitResponse`** - Found in: `ddl_service.proto`
+- **`WaitVersion`** - Found in: `ddl_service.proto`
+- **`WatermarkDesc`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`WatermarkFilter`** - Found in: `stream_plan.proto`
+- **`WatermarkFilterNode`** - Found in: `stream_plan.proto`
+- **`WebhookSourceInfo`** - Found in: `catalog.proto`
+- **`WindowFrame`** - Found in: `expr.proto`
+- **`WindowFunction`** - Found in: `expr.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`WorkerActorCount`** - Found in: `meta.proto`
+- **`WorkerNode`** - Found in: `hummock.proto`, `common.proto`, `batch_plan.proto`, `meta.proto`
+- **`WorkerReschedule`** - Found in: `meta.proto`
+- **`WorkerSlotMapping`** - Found in: `common.proto`, `meta.proto`
+- **`WorkerType`** - Found in: `common.proto`, `meta.proto`
+- **`WriteBatch`** - Found in: `connector_service.proto`
+- **`WriteLimit`** - Found in: `hummock.proto`
+- **`WriteLimits`** - Found in: `hummock.proto`, `meta.proto`
+- **`wait_for_persistence`** - Found in: `catalog.proto`, `task_service.proto`
+- **`wasm_storage_url`** - Found in: `meta.proto`
+- **`watermark_cache`** - Found in: `catalog.proto`
+- **`watermark_descs`** - Found in: `catalog.proto`, `stream_plan.proto`
+- **`watermark_expr_indices`** - Found in: `stream_plan.proto`
+- **`watermark_filter`** - Found in: `stream_plan.proto`
+- **`watermark_idx`** - Found in: `catalog.proto`
+- **`watermark_indices`** - Found in: `catalog.proto`
+- **`watermark_input_cols`** - Found in: `stream_plan.proto`
+- **`watermark_output_cols`** - Found in: `stream_plan.proto`
+- **`webhook_info`** - Found in: `catalog.proto`
+- **`window_end_exprs`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`window_size`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`window_slide`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`window_start_exprs`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`with`** - Found in: `data.proto`
+- **`with_grant_option`** - Found in: `user.proto`
+- **`with_properties`** - Found in: `catalog.proto`, `batch_plan.proto`, `stream_plan.proto`
+- **`with_ties`** - Found in: `batch_plan.proto`, `stream_plan.proto`
+- **`worker_actor_diff`** - Found in: `meta.proto`
+- **`worker_id`** - Found in: `meta.proto`, `stream_service.proto`
+- **`worker_id_to_actor_count`** - Found in: `meta.proto`
+- **`worker_ids`** - Found in: `meta.proto`
+- **`worker_node_id`** - Found in: `common.proto`
+- **`worker_node_panic`** - Found in: `meta.proto`
+- **`worker_node_version`** - Found in: `meta.proto`
+- **`worker_nodes`** - Found in: `batch_plan.proto`, `meta.proto`
+- **`worker_reschedules`** - Found in: `meta.proto`
+- **`worker_slot`** - Found in: `meta.proto`
+- **`worker_slot_mappings`** - Found in: `meta.proto`
+- **`worker_slot_migration_plan`** - Found in: `meta.proto`
+- **`worker_type`** - Found in: `meta.proto`
+- **`write_batch`** - Found in: `connector_service.proto`
+- **`write_limits`** - Found in: `hummock.proto`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

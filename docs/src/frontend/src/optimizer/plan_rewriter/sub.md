@@ -1,0 +1,136 @@
+# Keyword Index: plan_rewriter
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 71
+
+## Keywords (A-Z)
+
+### A
+
+- **`and_modify`** - Found in: `share_source_rewriter.rs`
+
+### C
+
+- **`clone`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`clone_whole_plan`** - Found in: `plan_cloner.rs`
+- **`clone_with_inputs`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`collect`** - Found in: `share_source_rewriter.rs`
+- **`collect_vec`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`contains`** - Found in: `share_source_rewriter.rs`
+- **`create`** - Found in: `share_source_rewriter.rs`
+
+### D
+
+- **`DefaultBehavior`** - Found in: `share_source_rewriter.rs`
+- **`DefaultValue`** - Found in: `share_source_rewriter.rs`
+- **`def_rewrite`** - Found in: `mod.rs`
+- **`def_rewriter`** - Found in: `mod.rs`
+- **`default`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`default_behavior`** - Found in: `share_source_rewriter.rs`
+- **`depth_reaches`** - Found in: `mod.rs`
+- **`derive`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`downcast_ref`** - Found in: `mod.rs`
+
+### E
+
+- **`entry`** - Found in: `share_source_rewriter.rs`
+
+### F
+
+- **`filter`** - Found in: `share_source_rewriter.rs`
+- **`for_all_plan_nodes`** - Found in: `mod.rs`
+
+### G
+
+- **`GenericPlanRef`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`get`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+
+### H
+
+- **`HashMap`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`HashSet`** - Found in: `share_source_rewriter.rs`
+
+### I
+
+- **`inputs`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`insert`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`into`** - Found in: `share_source_rewriter.rs`
+- **`into_iter`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+
+### L
+
+- **`LogicalShare`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`LogicalSource`** - Found in: `share_source_rewriter.rs`
+
+### M
+
+- **`macro_rules`** - Found in: `mod.rs`
+- **`map`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+
+### N
+
+- **`new_inputs`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`new_share`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`node_type`** - Found in: `mod.rs`
+- **`notice_to_user`** - Found in: `mod.rs`
+
+### O
+
+- **`or_insert`** - Found in: `share_source_rewriter.rs`
+
+### P
+
+- **`PlanCloner`** - Found in: `plan_cloner.rs`
+- **`PlanNodeId`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`PlanNodeType`** - Found in: `mod.rs`
+- **`PlanRef`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`PlanRewriter`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`PlanTreeNode`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`PlanVisitor`** - Found in: `share_source_rewriter.rs`, `mod.rs`
+- **`plan_cloner`** - Found in: `mod.rs`, `plan_cloner.rs`
+- **`plan_node`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`plan_visitor`** - Found in: `share_source_rewriter.rs`, `mod.rs`
+
+### R
+
+- **`Result`** - Found in: `share_source_rewriter.rs`
+- **`RisingWave`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`recurse`** - Found in: `mod.rs`
+- **`rewrite`** - Found in: `share_source_rewriter.rs`, `mod.rs`, `plan_cloner.rs`
+- **`rewrite_logical_share`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`rewrite_logical_source`** - Found in: `share_source_rewriter.rs`
+- **`rewrite_stream_share`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`risingwave_common`** - Found in: `mod.rs`
+
+### S
+
+- **`ShareSourceRewriter`** - Found in: `share_source_rewriter.rs`
+- **`Some`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`SourceCounter`** - Found in: `share_source_rewriter.rs`
+- **`SourceId`** - Found in: `share_source_rewriter.rs`
+- **`StreamShare`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`share_ids`** - Found in: `share_source_rewriter.rs`
+- **`share_map`** - Found in: `share_source_rewriter.rs`, `plan_cloner.rs`
+- **`share_source`** - Found in: `share_source_rewriter.rs`
+- **`share_source_rewriter`** - Found in: `share_source_rewriter.rs`, `mod.rs`
+- **`should`** - Found in: `mod.rs`
+- **`source_counter`** - Found in: `share_source_rewriter.rs`
+- **`source_id`** - Found in: `share_source_rewriter.rs`
+- **`source_ref`** - Found in: `share_source_rewriter.rs`
+
+### U
+
+- **`unwrap`** - Found in: `mod.rs`
+
+### V
+
+- **`visit`** - Found in: `share_source_rewriter.rs`
+- **`visit_logical_source`** - Found in: `share_source_rewriter.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,866 @@
+# Keyword Index: catalog
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 786
+
+## Keywords (A-Z)
+
+### A
+
+- **`AdditionalColumn`** - Found in: `table_catalog.rs`
+- **`Aggregate`** - Found in: `function_catalog.rs`
+- **`AggregateFunction`** - Found in: `function_catalog.rs`
+- **`ArcRwLockReadGuard`** - Found in: `catalog_service.rs`
+- **`AsReport`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`AssociatedSourceId`** - Found in: `table_catalog.rs`
+- **`AssociatedTableId`** - Found in: `source_catalog.rs`
+- **`additional_column`** - Found in: `table_catalog.rs`
+- **`affected_table_change`** - Found in: `catalog_service.rs`
+- **`all`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`allow`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`already`** - Found in: `schema_catalog.rs`
+- **`alter_name`** - Found in: `catalog_service.rs`
+- **`alter_name_request`** - Found in: `catalog_service.rs`
+- **`alter_owner`** - Found in: `catalog_service.rs`
+- **`alter_owner_request`** - Found in: `catalog_service.rs`
+- **`alter_parallelism`** - Found in: `catalog_service.rs`
+- **`alter_resource_group`** - Found in: `catalog_service.rs`
+- **`alter_secret`** - Found in: `catalog_service.rs`
+- **`alter_set_schema`** - Found in: `catalog_service.rs`
+- **`alter_set_schema_request`** - Found in: `catalog_service.rs`
+- **`alter_source`** - Found in: `catalog_service.rs`
+- **`alter_swap_rename`** - Found in: `catalog_service.rs`
+- **`alter_swap_rename_request`** - Found in: `catalog_service.rs`
+- **`alter_table_name_by_id`** - Found in: `root_catalog.rs`
+- **`always_retry_on_network_error`** - Found in: `function_catalog.rs`
+- **`and_modify`** - Found in: `schema_catalog.rs`
+- **`and_then`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`
+- **`any`** - Found in: `table_catalog.rs`, `purify.rs`, `root_catalog.rs`
+- **`append_only`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`arg_names`** - Found in: `function_catalog.rs`
+- **`arg_types`** - Found in: `schema_catalog.rs`, `root_catalog.rs`, `function_catalog.rs`
+- **`as_ref`** - Found in: `table_catalog.rs`, `function_catalog.rs`
+- **`as_report`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`as_str`** - Found in: `table_catalog.rs`, `root_catalog.rs`
+- **`as_str_name`** - Found in: `connection_catalog.rs`
+- **`ascending`** - Found in: `table_catalog.rs`
+- **`assert_eq`** - Found in: `table_catalog.rs`
+- **`assert_matches`** - Found in: `table_catalog.rs`
+- **`associated_source_id`** - Found in: `table_catalog.rs`
+- **`associated_table_id`** - Found in: `source_catalog.rs`
+- **`async_trait`** - Found in: `catalog_service.rs`
+- **`at_most_one`** - Found in: `purify.rs`
+
+### B
+
+- **`bad_drop_error`** - Found in: `table_catalog.rs`
+- **`borrow_and_update`** - Found in: `catalog_service.rs`
+- **`build_from`** - Found in: `schema_catalog.rs`, `index_catalog.rs`
+
+### C
+
+- **`Catalog`** - Found in: `root_catalog.rs`
+- **`CatalogError`** - Found in: `mod.rs`, `root_catalog.rs`
+- **`CatalogReadGuard`** - Found in: `catalog_service.rs`
+- **`CatalogReader`** - Found in: `catalog_service.rs`, `mod.rs`
+- **`CatalogResult`** - Found in: `mod.rs`, `root_catalog.rs`
+- **`CatalogVersion`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`CatalogWriter`** - Found in: `catalog_service.rs`, `mod.rs`
+- **`CatalogWriterImpl`** - Found in: `catalog_service.rs`
+- **`ColIndexMapping`** - Found in: `catalog_service.rs`
+- **`ColumnCatalog`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`
+- **`ColumnDef`** - Found in: `purify.rs`
+- **`ColumnDesc`** - Found in: `table_catalog.rs`
+- **`ColumnDescVersion`** - Found in: `table_catalog.rs`
+- **`ColumnId`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`, `mod.rs`
+- **`ColumnOption`** - Found in: `purify.rs`
+- **`ColumnOptionDef`** - Found in: `purify.rs`
+- **`ColumnOrder`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`ConflictBehavior`** - Found in: `table_catalog.rs`
+- **`ConnectionCatalog`** - Found in: `connection_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`ConnectionId`** - Found in: `connection_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`ConnectionParams`** - Found in: `connection_catalog.rs`
+- **`CreateSource`** - Found in: `purify.rs`
+- **`CreateSourceStatement`** - Found in: `purify.rs`
+- **`CreateTable`** - Found in: `purify.rs`
+- **`CreateType`** - Found in: `table_catalog.rs`
+- **`call`** - Found in: `index_catalog.rs`
+- **`can`** - Found in: `mod.rs`
+- **`catalog`** - Found in: `root_catalog.rs`
+- **`catalog_service`** - Found in: `mod.rs`
+- **`catalog_updated_rx`** - Found in: `catalog_service.rs`
+- **`catalog_version`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`cdc_table_id`** - Found in: `table_catalog.rs`
+- **`cfg`** - Found in: `table_catalog.rs`, `root_catalog.rs`
+- **`cfg_attr`** - Found in: `table_catalog.rs`, `subscription_catalog.rs`
+- **`changed`** - Found in: `catalog_service.rs`
+- **`check_column_name_not_reserved`** - Found in: `mod.rs`
+- **`check_connection_name_duplicated`** - Found in: `root_catalog.rs`
+- **`check_function_name_duplicated`** - Found in: `root_catalog.rs`
+- **`check_relation_name_duplicated`** - Found in: `root_catalog.rs`
+- **`check_schema_writable`** - Found in: `mod.rs`
+- **`check_secret_name_duplicated`** - Found in: `root_catalog.rs`
+- **`class_name`** - Found in: `root_catalog.rs`
+- **`clean_watermark_index_in_pk`** - Found in: `table_catalog.rs`
+- **`cleaned_by_watermark`** - Found in: `table_catalog.rs`
+- **`clear`** - Found in: `root_catalog.rs`
+- **`clone`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `catalog_service.rs`, `source_catalog.rs` (and 8 more)
+- **`clone_from`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`cloned`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`col_id`** - Found in: `table_catalog.rs`
+- **`col_idx`** - Found in: `table_catalog.rs`
+- **`col_index`** - Found in: `table_catalog.rs`
+- **`col_name`** - Found in: `table_catalog.rs`
+- **`col_names`** - Found in: `table_catalog.rs`
+- **`collect`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `view_catalog.rs`, `function_catalog.rs` (and 1 more)
+- **`collect_vec`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`column_def`** - Found in: `purify.rs`
+- **`column_defs`** - Found in: `purify.rs`
+- **`column_desc`** - Found in: `table_catalog.rs`, `purify.rs`, `index_catalog.rs`
+- **`column_id`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`column_idx`** - Found in: `index_catalog.rs`
+- **`column_index`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`column_index_mapping`** - Found in: `catalog_service.rs`
+- **`column_name`** - Found in: `mod.rs`
+- **`column_schema`** - Found in: `table_catalog.rs`
+- **`column_type`** - Found in: `table_catalog.rs`
+- **`columns`** - Found in: `table_catalog.rs`
+- **`columns_to_insert`** - Found in: `table_catalog.rs`
+- **`columns_without_rw_timestamp`** - Found in: `table_catalog.rs`
+- **`comment_on`** - Found in: `catalog_service.rs`
+- **`compressed_binary`** - Found in: `function_catalog.rs`
+- **`config`** - Found in: `purify.rs`
+- **`conflict_behavior`** - Found in: `table_catalog.rs`
+- **`connection_by_id`** - Found in: `schema_catalog.rs`
+- **`connection_by_name`** - Found in: `schema_catalog.rs`
+- **`connection_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`connection_id`** - Found in: `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`connection_name`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`connection_ref`** - Found in: `schema_catalog.rs`
+- **`connection_sink_ref`** - Found in: `schema_catalog.rs`
+- **`connection_source_ref`** - Found in: `schema_catalog.rs`
+- **`connection_type`** - Found in: `connection_catalog.rs`
+- **`connector_name`** - Found in: `source_catalog.rs`
+- **`connector_props_with_secrets`** - Found in: `source_catalog.rs`
+- **`contains`** - Found in: `mod.rs`, `index_catalog.rs`
+- **`contains_key`** - Found in: `schema_catalog.rs`
+- **`contains_object`** - Found in: `schema_catalog.rs`
+- **`context`** - Found in: `purify.rs`
+- **`convert_interval_to_u64_seconds`** - Found in: `subscription_catalog.rs`
+- **`create_connection`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_connection_request`** - Found in: `catalog_service.rs`
+- **`create_database`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`create_function`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_index`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_materialized_view`** - Found in: `catalog_service.rs`
+- **`create_schema`** - Found in: `catalog_service.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`create_secret`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_sink`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_source`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_sql`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `subscription_catalog.rs`, `view_catalog.rs`
+- **`create_sql_ast`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`create_sql_ast_from_persisted`** - Found in: `table_catalog.rs`
+- **`create_sql_ast_purified`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`create_sql_purified`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`create_subscription`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_sys_table`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`create_sys_view`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`create_table`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`create_type`** - Found in: `table_catalog.rs`, `catalog_service.rs`
+- **`create_view`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`created`** - Found in: `view_catalog.rs`
+- **`created_at_cluster_version`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `subscription_catalog.rs`, `index_catalog.rs`
+- **`created_at_epoch`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `subscription_catalog.rs`, `index_catalog.rs`
+
+### D
+
+- **`DataType`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`, `function_catalog.rs`
+- **`DataTypeToAst`** - Found in: `purify.rs`
+- **`DatabaseCatalog`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`DatabaseId`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs` (and 5 more)
+- **`DefaultColumn`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`DefaultColumnDesc`** - Found in: `table_catalog.rs`
+- **`DefaultValue`** - Found in: `purify.rs`
+- **`DefaultValueInternal`** - Found in: `purify.rs`
+- **`Duplicated`** - Found in: `mod.rs`, `root_catalog.rs`
+- **`data_type`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`database_by_name`** - Found in: `root_catalog.rs`
+- **`database_catalog`** - Found in: `mod.rs`, `root_catalog.rs`
+- **`database_id`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs` (and 5 more)
+- **`db_id`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`db_name`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`db_name_by_id`** - Found in: `root_catalog.rs`
+- **`ddl_service`** - Found in: `catalog_service.rs`
+- **`default`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`default_column_expr`** - Found in: `table_catalog.rs`
+- **`default_column_exprs`** - Found in: `table_catalog.rs`
+- **`default_columns`** - Found in: `table_catalog.rs`
+- **`default_create_table`** - Found in: `table_catalog.rs`
+- **`default_value_option`** - Found in: `purify.rs`
+- **`defined_columns`** - Found in: `purify.rs`
+- **`dependent_relations`** - Found in: `table_catalog.rs`
+- **`dependent_table_id`** - Found in: `subscription_catalog.rs`
+- **`deref`** - Found in: `index_catalog.rs`
+- **`derivable_impls`** - Found in: `root_catalog.rs`
+- **`derive`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `catalog_service.rs`, `source_catalog.rs` (and 8 more)
+- **`derive_table_catalog`** - Found in: `table_catalog.rs`
+- **`disable_purify_definition`** - Found in: `purify.rs`
+- **`display`** - Found in: `function_catalog.rs`, `index_catalog.rs`
+- **`dist_key_in_pk`** - Found in: `table_catalog.rs`
+- **`distributed_by_columns`** - Found in: `index_catalog.rs`
+- **`distribution_key`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`dml_fragment_id`** - Found in: `table_catalog.rs`
+- **`drop_connection`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_database`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`drop_function`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_index`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_materialized_view`** - Found in: `catalog_service.rs`
+- **`drop_schema`** - Found in: `catalog_service.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`drop_secret`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_sink`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_source`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_subscription`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_table`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`drop_view`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`duplicated`** - Found in: `mod.rs`, `root_catalog.rs`
+
+### E
+
+- **`EnumAsInner`** - Found in: `function_catalog.rs`
+- **`Err`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`ErrorCode`** - Found in: `table_catalog.rs`, `subscription_catalog.rs`, `mod.rs`
+- **`Exact`** - Found in: `schema_catalog.rs`
+- **`ExprDisplay`** - Found in: `index_catalog.rs`
+- **`ExprImpl`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`educe`** - Found in: `index_catalog.rs`
+- **`encode_to_vec`** - Found in: `purify.rs`
+- **`engine`** - Found in: `table_catalog.rs`
+- **`entry`** - Found in: `schema_catalog.rs`
+- **`enum_as_inner`** - Found in: `function_catalog.rs`
+- **`enumerate`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`error`** - Found in: `mod.rs`
+- **`expect`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`, `function_catalog.rs`
+- **`expr_display`** - Found in: `index_catalog.rs`
+- **`extract_if`** - Found in: `purify.rs`
+
+### F
+
+- **`FixedBitSet`** - Found in: `table_catalog.rs`
+- **`FnMut`** - Found in: `root_catalog.rs`
+- **`FragmentId`** - Found in: `table_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`FrontendEnv`** - Found in: `mod.rs`
+- **`FrontendObserverNode`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`FuncBuilder`** - Found in: `schema_catalog.rs`
+- **`FuncCall`** - Found in: `index_catalog.rs`
+- **`FuncName`** - Found in: `schema_catalog.rs`
+- **`FuncSign`** - Found in: `schema_catalog.rs`
+- **`FunctionCall`** - Found in: `index_catalog.rs`
+- **`FunctionCatalog`** - Found in: `schema_catalog.rs`, `root_catalog.rs`, `function_catalog.rs`
+- **`FunctionId`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`, `function_catalog.rs`
+- **`FunctionKind`** - Found in: `function_catalog.rs`
+- **`FunctionRegistry`** - Found in: `schema_catalog.rs`
+- **`fill_purified_create_sql`** - Found in: `source_catalog.rs`
+- **`filter`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `purify.rs`, `index_catalog.rs`
+- **`filter_map`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `index_catalog.rs`
+- **`find`** - Found in: `purify.rs`, `root_catalog.rs`
+- **`first_valid_schema`** - Found in: `root_catalog.rs`
+- **`flat_map`** - Found in: `schema_catalog.rs`, `database_catalog.rs`
+- **`for`** - Found in: `table_catalog.rs`, `mod.rs`
+- **`for_each`** - Found in: `root_catalog.rs`
+- **`fragment_id`** - Found in: `table_catalog.rs`, `root_catalog.rs`
+- **`from`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs` (and 7 more)
+- **`from_expr_proto`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`from_iter`** - Found in: `index_catalog.rs`
+- **`from_prost`** - Found in: `table_catalog.rs`
+- **`from_proto`** - Found in: `table_catalog.rs`
+- **`from_protobuf`** - Found in: `table_catalog.rs`
+- **`from_real_value`** - Found in: `purify.rs`
+- **`full_covering`** - Found in: `index_catalog.rs`
+- **`function_by_id`** - Found in: `schema_catalog.rs`
+- **`function_by_name`** - Found in: `schema_catalog.rs`
+- **`function_call`** - Found in: `index_catalog.rs`
+- **`function_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`function_id`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`function_mapping`** - Found in: `index_catalog.rs`
+- **`function_name`** - Found in: `root_catalog.rs`
+- **`function_ref`** - Found in: `schema_catalog.rs`
+- **`function_registry`** - Found in: `schema_catalog.rs`
+
+### G
+
+- **`GeneratedOrDefaultColumn`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`generated_col_idxes`** - Found in: `table_catalog.rs`
+- **`generated_column_names`** - Found in: `table_catalog.rs`
+- **`generated_or_default_column`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`get`** - Found in: `schema_catalog.rs`, `subscription_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`get_all_database_names`** - Found in: `root_catalog.rs`
+- **`get_all_indexes_related_to_object`** - Found in: `root_catalog.rs`
+- **`get_all_schema_names`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`get_any_table_by_id`** - Found in: `root_catalog.rs`
+- **`get_any_table_by_name`** - Found in: `root_catalog.rs`
+- **`get_column_def`** - Found in: `index_catalog.rs`
+- **`get_column_properties`** - Found in: `index_catalog.rs`
+- **`get_connection_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_connection_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_connection_type`** - Found in: `connection_catalog.rs`
+- **`get_connector`** - Found in: `source_catalog.rs`
+- **`get_create_type`** - Found in: `table_catalog.rs`, `catalog_service.rs`
+- **`get_created_table_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_created_table_by_id_with_db`** - Found in: `root_catalog.rs`
+- **`get_created_table_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_created_table_or_any_internal_table_by_name`** - Found in: `schema_catalog.rs`
+- **`get_database_by_id`** - Found in: `root_catalog.rs`
+- **`get_database_by_name`** - Found in: `root_catalog.rs`
+- **`get_database_mut`** - Found in: `root_catalog.rs`
+- **`get_engine`** - Found in: `table_catalog.rs`
+- **`get_func_sign`** - Found in: `schema_catalog.rs`
+- **`get_function_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_function_by_name_args`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_function_by_name_inputs`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_functions_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_grant_object_by_oid`** - Found in: `schema_catalog.rs`, `database_catalog.rs`
+- **`get_id`** - Found in: `table_catalog.rs`
+- **`get_id_by_class_name`** - Found in: `root_catalog.rs`
+- **`get_index_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_index_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_indexes_by_table_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_mut`** - Found in: `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`get_provider`** - Found in: `connection_catalog.rs`
+- **`get_schema_by_id`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`get_schema_by_name`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`get_schema_mut`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`get_secret_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_secret_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_sink_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_sink_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_sink_ids_by_connection`** - Found in: `schema_catalog.rs`
+- **`get_source_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_source_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_source_ids_by_connection`** - Found in: `schema_catalog.rs`
+- **`get_stream_job_status`** - Found in: `table_catalog.rs`
+- **`get_subscription_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_subscription_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_sys_table_by_name`** - Found in: `root_catalog.rs`
+- **`get_sys_tables_in_schema`** - Found in: `root_catalog.rs`
+- **`get_sys_views_in_schema`** - Found in: `root_catalog.rs`
+- **`get_system_table_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_table_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_table_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_table_name_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_table_type`** - Found in: `table_catalog.rs`
+- **`get_view_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_view_by_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`get_watermark_descs`** - Found in: `source_catalog.rs`
+- **`grant_privilege`** - Found in: `schema_catalog.rs`, `database_catalog.rs`
+
+### H
+
+- **`Hash`** - Found in: `index_catalog.rs`
+- **`HashMap`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`HashSet`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `index_catalog.rs`
+- **`HummockSnapshotManagerRef`** - Found in: `catalog_service.rs`
+- **`HummockVersionId`** - Found in: `catalog_service.rs`
+- **`HummockVersionStats`** - Found in: `root_catalog.rs`
+- **`handle_pk_conflict_behavior`** - Found in: `table_catalog.rs`
+- **`has_access_to_object`** - Found in: `schema_catalog.rs`
+- **`has_associated_source`** - Found in: `table_catalog.rs`
+- **`has_generated_column`** - Found in: `table_catalog.rs`
+- **`has_pk_column_constraint`** - Found in: `purify.rs`
+- **`has_rw_timestamp_column`** - Found in: `table_catalog.rs`
+- **`hash_map`** - Found in: `schema_catalog.rs`
+- **`hummock_snapshot_manager`** - Found in: `catalog_service.rs`
+- **`hummock_version_id`** - Found in: `catalog_service.rs`
+
+### I
+
+- **`IndexCatalog`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`IndexDisplay`** - Found in: `index_catalog.rs`
+- **`IndexId`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`InputRef`** - Found in: `index_catalog.rs`
+- **`InternalError`** - Found in: `subscription_catalog.rs`, `mod.rs`
+- **`InvalidInputSyntax`** - Found in: `table_catalog.rs`, `mod.rs`
+- **`iceberg_sink_name`** - Found in: `table_catalog.rs`
+- **`iceberg_source_name`** - Found in: `table_catalog.rs`
+- **`include_columns`** - Found in: `index_catalog.rs`
+- **`incoming_sinks`** - Found in: `table_catalog.rs`
+- **`incomplete`** - Found in: `table_catalog.rs`
+- **`index`** - Found in: `index_catalog.rs`
+- **`index_by_id`** - Found in: `schema_catalog.rs`
+- **`index_by_name`** - Found in: `schema_catalog.rs`
+- **`index_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`
+- **`index_column_name`** - Found in: `index_catalog.rs`
+- **`index_column_properties`** - Found in: `index_catalog.rs`
+- **`index_columns_len`** - Found in: `index_catalog.rs`
+- **`index_columns_with_ordering`** - Found in: `index_catalog.rs`
+- **`index_id`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`index_item`** - Found in: `index_catalog.rs`
+- **`index_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`index_prost`** - Found in: `index_catalog.rs`
+- **`index_ref`** - Found in: `schema_catalog.rs`
+- **`index_table`** - Found in: `schema_catalog.rs`, `index_catalog.rs`
+- **`index_table_id`** - Found in: `schema_catalog.rs`, `index_catalog.rs`
+- **`indexes_by_table_id`** - Found in: `schema_catalog.rs`
+- **`infer`** - Found in: `schema_catalog.rs`
+- **`infer_type_name`** - Found in: `schema_catalog.rs`
+- **`infer_type_with_sigmap`** - Found in: `schema_catalog.rs`
+- **`initialized_at_cluster_version`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `subscription_catalog.rs`, `index_catalog.rs`
+- **`initialized_at_epoch`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `subscription_catalog.rs`, `index_catalog.rs`
+- **`input_ref`** - Found in: `index_catalog.rs`
+- **`input_schema`** - Found in: `index_catalog.rs`
+- **`inputs_type`** - Found in: `schema_catalog.rs`
+- **`insert`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`insert_table_id_mapping`** - Found in: `root_catalog.rs`
+- **`into`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `subscription_catalog.rs`, `mod.rs` (and 5 more)
+- **`into_boxed_slice`** - Found in: `purify.rs`
+- **`into_iter`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `index_catalog.rs`
+- **`into_parts`** - Found in: `source_catalog.rs`
+- **`is_async`** - Found in: `function_catalog.rs`
+- **`is_batched`** - Found in: `function_catalog.rs`
+- **`is_cdc_connector`** - Found in: `source_catalog.rs`
+- **`is_created`** - Found in: `table_catalog.rs`, `schema_catalog.rs`
+- **`is_creating`** - Found in: `root_catalog.rs`
+- **`is_empty`** - Found in: `table_catalog.rs`, `schema_catalog.rs`
+- **`is_generated`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`is_hidden`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`is_iceberg_connector`** - Found in: `source_catalog.rs`
+- **`is_iceberg_engine_table`** - Found in: `table_catalog.rs`
+- **`is_index`** - Found in: `table_catalog.rs`, `root_catalog.rs`
+- **`is_internal_table`** - Found in: `table_catalog.rs`, `schema_catalog.rs`
+- **`is_mview`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`is_none`** - Found in: `purify.rs`
+- **`is_not_created`** - Found in: `root_catalog.rs`
+- **`is_primary`** - Found in: `purify.rs`
+- **`is_rw_timestamp_column`** - Found in: `table_catalog.rs`
+- **`is_some`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`is_system_schema`** - Found in: `mod.rs`
+- **`is_system_view`** - Found in: `schema_catalog.rs`, `view_catalog.rs`
+- **`is_user_defined`** - Found in: `purify.rs`
+- **`is_user_table`** - Found in: `table_catalog.rs`, `schema_catalog.rs`
+- **`iter`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `purify.rs`, `view_catalog.rs` (and 3 more)
+- **`iter_all`** - Found in: `schema_catalog.rs`, `database_catalog.rs`
+- **`iter_all_mvs`** - Found in: `schema_catalog.rs`
+- **`iter_all_mvs_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_all_table_ids`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`iter_connections`** - Found in: `schema_catalog.rs`
+- **`iter_created_mvs`** - Found in: `schema_catalog.rs`
+- **`iter_created_mvs_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_databases`** - Found in: `root_catalog.rs`
+- **`iter_function`** - Found in: `schema_catalog.rs`
+- **`iter_index`** - Found in: `schema_catalog.rs`
+- **`iter_index_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_internal_table`** - Found in: `schema_catalog.rs`
+- **`iter_internal_table_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_schemas`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`iter_schemas_mut`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`iter_secret`** - Found in: `schema_catalog.rs`
+- **`iter_sink`** - Found in: `schema_catalog.rs`
+- **`iter_sink_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_source`** - Found in: `schema_catalog.rs`
+- **`iter_source_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_subscription`** - Found in: `schema_catalog.rs`
+- **`iter_subscription_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_system_tables`** - Found in: `schema_catalog.rs`
+- **`iter_table_mv_indices`** - Found in: `schema_catalog.rs`
+- **`iter_table_mv_indices_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_user_table`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`iter_user_table_with_acl`** - Found in: `schema_catalog.rs`
+- **`iter_view`** - Found in: `schema_catalog.rs`
+- **`iter_view_with_acl`** - Found in: `schema_catalog.rs`
+
+### J
+
+- **`job_id`** - Found in: `table_catalog.rs`, `catalog_service.rs`
+- **`job_type`** - Found in: `catalog_service.rs`
+- **`join`** - Found in: `root_catalog.rs`
+
+### K
+
+- **`keys`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+
+### L
+
+- **`len`** - Found in: `table_catalog.rs`, `purify.rs`, `index_catalog.rs`
+- **`let`** - Found in: `source_catalog.rs`, `purify.rs`
+- **`literal_null`** - Found in: `table_catalog.rs`
+- **`lock_api`** - Found in: `catalog_service.rs`
+
+### M
+
+- **`MaterializedView`** - Found in: `table_catalog.rs`
+- **`MetaClient`** - Found in: `catalog_service.rs`
+- **`manual_map`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`map`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `subscription_catalog.rs`, `view_catalog.rs` (and 4 more)
+- **`map_err`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`
+- **`max_column_id`** - Found in: `table_catalog.rs`
+- **`maybe_vnode_count`** - Found in: `table_catalog.rs`
+- **`meta_client`** - Found in: `catalog_service.rs`
+- **`must_use`** - Found in: `table_catalog.rs`
+- **`mv_id`** - Found in: `root_catalog.rs`
+
+### N
+
+- **`Name`** - Found in: `root_catalog.rs`
+- **`NoCheck`** - Found in: `table_catalog.rs`
+- **`NotFound`** - Found in: `mod.rs`, `root_catalog.rs`
+- **`name`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `purify.rs`, `view_catalog.rs`, `database_catalog.rs` (and 1 more)
+- **`name_ident`** - Found in: `purify.rs`
+- **`name_in_runtime`** - Found in: `function_catalog.rs`
+- **`new`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs` (and 6 more)
+- **`new_initial_for_test`** - Found in: `table_catalog.rs`
+- **`new_schema_id`** - Found in: `catalog_service.rs`
+- **`new_table`** - Found in: `root_catalog.rs`
+- **`new_with_options`** - Found in: `view_catalog.rs`
+- **`next`** - Found in: `table_catalog.rs`
+- **`next_column_id`** - Found in: `table_catalog.rs`
+- **`not`** - Found in: `schema_catalog.rs`
+- **`notice_to_user`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`
+
+### O
+
+- **`ObjectId`** - Found in: `catalog_service.rs`
+- **`ObjectName`** - Found in: `table_catalog.rs`
+- **`Occupied`** - Found in: `schema_catalog.rs`
+- **`OptionalAssociatedSourceId`** - Found in: `table_catalog.rs`
+- **`OptionalAssociatedTableId`** - Found in: `source_catalog.rs`
+- **`OrderType`** - Found in: `table_catalog.rs`
+- **`OwnedByUserCatalog`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs` (and 6 more)
+- **`object_id`** - Found in: `catalog_service.rs`
+- **`object_name`** - Found in: `catalog_service.rs`
+- **`object_type`** - Found in: `mod.rs`
+- **`ok_or_else`** - Found in: `subscription_catalog.rs`, `root_catalog.rs`
+- **`old_connection`** - Found in: `schema_catalog.rs`
+- **`old_database_name`** - Found in: `root_catalog.rs`
+- **`old_function_by_id`** - Found in: `schema_catalog.rs`
+- **`old_function_by_name`** - Found in: `schema_catalog.rs`
+- **`old_index`** - Found in: `schema_catalog.rs`
+- **`old_schema_name`** - Found in: `database_catalog.rs`
+- **`old_secret`** - Found in: `schema_catalog.rs`
+- **`old_sink`** - Found in: `schema_catalog.rs`
+- **`old_source`** - Found in: `schema_catalog.rs`
+- **`old_subscription`** - Found in: `schema_catalog.rs`
+- **`old_table`** - Found in: `schema_catalog.rs`
+- **`old_view`** - Found in: `schema_catalog.rs`
+- **`ones`** - Found in: `table_catalog.rs`
+- **`operations`** - Found in: `catalog_service.rs`
+- **`optional_associated_source_id`** - Found in: `table_catalog.rs`
+- **`optional_associated_table_id`** - Found in: `source_catalog.rs`
+- **`or_default`** - Found in: `schema_catalog.rs`
+- **`or_insert`** - Found in: `schema_catalog.rs`
+- **`order_type`** - Found in: `index_catalog.rs`
+- **`owner`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs` (and 6 more)
+- **`owner_id`** - Found in: `catalog_service.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `source_catalog.rs`, `subscription_catalog.rs` (and 2 more)
+- **`PartialOrd`** - Found in: `subscription_catalog.rs`
+- **`Path`** - Found in: `root_catalog.rs`
+- **`PbColumnCatalog`** - Found in: `table_catalog.rs`
+- **`PbColumnDesc`** - Found in: `table_catalog.rs`
+- **`PbComment`** - Found in: `catalog_service.rs`
+- **`PbConnection`** - Found in: `connection_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`PbCreateType`** - Found in: `table_catalog.rs`, `catalog_service.rs`
+- **`PbDatabase`** - Found in: `catalog_service.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`PbEngine`** - Found in: `table_catalog.rs`
+- **`PbFunction`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`, `function_catalog.rs`
+- **`PbIndex`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`PbIndexColumnProperties`** - Found in: `index_catalog.rs`
+- **`PbKind`** - Found in: `function_catalog.rs`
+- **`PbReplaceJobPlan`** - Found in: `catalog_service.rs`
+- **`PbSchema`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`PbSecret`** - Found in: `secret_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`PbSink`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`PbSource`** - Found in: `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`PbStreamJobStatus`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`PbSubscription`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `subscription_catalog.rs`, `root_catalog.rs`
+- **`PbSubscriptionState`** - Found in: `subscription_catalog.rs`
+- **`PbTable`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`PbTableJobType`** - Found in: `catalog_service.rs`
+- **`PbTableParallelism`** - Found in: `catalog_service.rs`
+- **`PbTableType`** - Found in: `table_catalog.rs`
+- **`PbTableVersion`** - Found in: `table_catalog.rs`
+- **`PbUdfExprVersion`** - Found in: `function_catalog.rs`
+- **`PbUserDefinedFunctionMetadata`** - Found in: `function_catalog.rs`
+- **`PbView`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `view_catalog.rs`, `root_catalog.rs`
+- **`PbWebhookSourceInfo`** - Found in: `table_catalog.rs`
+- **`PkColumn`** - Found in: `purify.rs`
+- **`PrivateLinkService`** - Found in: `connection_catalog.rs`
+- **`ProtocolError`** - Found in: `mod.rs`
+- **`parking_lot`** - Found in: `catalog_service.rs`
+- **`parse_display`** - Found in: `function_catalog.rs`
+- **`parse_exactly_one`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `view_catalog.rs`
+- **`path`** - Found in: `root_catalog.rs`
+- **`pg_catalog`** - Found in: `schema_catalog.rs`
+- **`pk_col_ids`** - Found in: `source_catalog.rs`
+- **`pk_column`** - Found in: `purify.rs`
+- **`pk_column_ids`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`
+- **`pk_column_index_set`** - Found in: `index_catalog.rs`
+- **`pk_column_names`** - Found in: `table_catalog.rs`
+- **`pk_columns`** - Found in: `purify.rs`
+- **`pk_constraint`** - Found in: `purify.rs`
+- **`pk_indices`** - Found in: `table_catalog.rs`
+- **`placeholder`** - Found in: `subscription_catalog.rs`
+- **`plan_common`** - Found in: `table_catalog.rs`, `purify.rs`
+- **`plan_node`** - Found in: `table_catalog.rs`
+- **`position`** - Found in: `schema_catalog.rs`
+- **`primary_table`** - Found in: `schema_catalog.rs`, `index_catalog.rs`
+- **`primary_table_distribute_key_ref_to_index_table`** - Found in: `index_catalog.rs`
+- **`primary_table_id`** - Found in: `schema_catalog.rs`, `index_catalog.rs`
+- **`primary_table_pk_ref_to_index_table`** - Found in: `index_catalog.rs`
+- **`primary_to_secondary_mapping`** - Found in: `index_catalog.rs`
+- **`prost_columns`** - Found in: `source_catalog.rs`
+- **`provider`** - Found in: `connection_catalog.rs`
+- **`pub`** - Found in: `table_catalog.rs`, `mod.rs`
+- **`purified_column_defs`** - Found in: `purify.rs`
+- **`push`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `purify.rs`
+
+### R
+
+- **`RawRwLock`** - Found in: `catalog_service.rs`
+- **`ReplaceJob`** - Found in: `catalog_service.rs`
+- **`ReplaceJobPlan`** - Found in: `catalog_service.rs`
+- **`ReplaceSource`** - Found in: `catalog_service.rs`
+- **`ReplaceTable`** - Found in: `catalog_service.rs`
+- **`RisingWave`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `catalog_service.rs`, `source_catalog.rs` (and 9 more)
+- **`RwError`** - Found in: `table_catalog.rs`, `mod.rs`
+- **`RwLock`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`rate_limit`** - Found in: `source_catalog.rs`
+- **`read`** - Found in: `purify.rs`
+- **`read_arc_recursive`** - Found in: `catalog_service.rs`
+- **`read_guard`** - Found in: `catalog_service.rs`
+- **`read_prefix_len_hint`** - Found in: `table_catalog.rs`
+- **`real_path`** - Found in: `root_catalog.rs`
+- **`real_value`** - Found in: `purify.rs`
+- **`relation_name`** - Found in: `root_catalog.rs`
+- **`relations`** - Found in: `mod.rs`
+- **`remove`** - Found in: `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`remove_entry`** - Found in: `schema_catalog.rs`
+- **`replace_job`** - Found in: `catalog_service.rs`
+- **`replace_job_plan`** - Found in: `catalog_service.rs`
+- **`replace_source`** - Found in: `catalog_service.rs`
+- **`replace_table`** - Found in: `catalog_service.rs`
+- **`resource_group`** - Found in: `catalog_service.rs`, `database_catalog.rs`
+- **`ret_type`** - Found in: `schema_catalog.rs`
+- **`retain_mut`** - Found in: `schema_catalog.rs`
+- **`retention_seconds`** - Found in: `table_catalog.rs`, `subscription_catalog.rs`
+- **`retention_seconds_str`** - Found in: `subscription_catalog.rs`
+- **`return_type`** - Found in: `schema_catalog.rs`, `root_catalog.rs`, `function_catalog.rs`
+- **`risingwave_common`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs`, `purify.rs` (and 6 more)
+- **`risingwave_connector`** - Found in: `source_catalog.rs`, `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`risingwave_expr`** - Found in: `schema_catalog.rs`
+- **`risingwave_hummock_sdk`** - Found in: `catalog_service.rs`
+- **`risingwave_pb`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `catalog_service.rs`, `source_catalog.rs` (and 8 more)
+- **`risingwave_rpc_client`** - Found in: `catalog_service.rs`
+- **`risingwave_sqlparser`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`, `view_catalog.rs`
+- **`root_catalog`** - Found in: `catalog_service.rs`, `mod.rs`
+- **`row_id_column`** - Found in: `table_catalog.rs`
+- **`row_id_index`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`
+- **`rw_timestamp_column`** - Found in: `table_catalog.rs`
+
+### S
+
+- **`Scalar`** - Found in: `function_catalog.rs`
+- **`ScalarFunction`** - Found in: `function_catalog.rs`
+- **`SchemaCatalog`** - Found in: `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`SchemaId`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `mod.rs` (and 4 more)
+- **`SchemaPath`** - Found in: `root_catalog.rs`
+- **`SearchPath`** - Found in: `root_catalog.rs`
+- **`SecretCatalog`** - Found in: `secret_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`SecretId`** - Found in: `secret_catalog.rs`, `catalog_service.rs`, `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`SigDataType`** - Found in: `schema_catalog.rs`
+- **`SinkCatalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`SinkId`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`Some`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs`, `purify.rs` (and 3 more)
+- **`SourceCatalog`** - Found in: `source_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`SourceId`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`SourceVersionId`** - Found in: `source_catalog.rs`
+- **`StreamFragmentGraph`** - Found in: `catalog_service.rs`
+- **`StreamJobStatus`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`StreamMaterialize`** - Found in: `table_catalog.rs`
+- **`StreamSourceInfo`** - Found in: `source_catalog.rs`
+- **`StreamTableScan`** - Found in: `table_catalog.rs`
+- **`StructType`** - Found in: `table_catalog.rs`
+- **`SubscriptionCatalog`** - Found in: `schema_catalog.rs`, `subscription_catalog.rs`, `root_catalog.rs`
+- **`SubscriptionId`** - Found in: `schema_catalog.rs`, `subscription_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`SubscriptionState`** - Found in: `subscription_catalog.rs`, `root_catalog.rs`
+- **`SystemTableCatalog`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`schema_by_name`** - Found in: `database_catalog.rs`
+- **`schema_catalog`** - Found in: `mod.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`schema_id`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `subscription_catalog.rs` (and 4 more)
+- **`schema_name`** - Found in: `catalog_service.rs`, `root_catalog.rs`
+- **`schema_name_by_id`** - Found in: `database_catalog.rs`
+- **`schema_path`** - Found in: `root_catalog.rs`
+- **`search_path`** - Found in: `root_catalog.rs`
+- **`secondary_to_primary_mapping`** - Found in: `index_catalog.rs`
+- **`secret_by_id`** - Found in: `schema_catalog.rs`
+- **`secret_by_name`** - Found in: `schema_catalog.rs`
+- **`secret_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`secret_id`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`secret_name`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`secret_ref`** - Found in: `schema_catalog.rs`
+- **`secret_refs`** - Found in: `source_catalog.rs`
+- **`session_config`** - Found in: `root_catalog.rs`
+- **`set`** - Found in: `table_catalog.rs`
+- **`set_retention_seconds`** - Found in: `subscription_catalog.rs`
+- **`set_table_stats`** - Found in: `root_catalog.rs`
+- **`set_version`** - Found in: `root_catalog.rs`
+- **`sink_by_id`** - Found in: `schema_catalog.rs`
+- **`sink_by_name`** - Found in: `schema_catalog.rs`
+- **`sink_id`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`sink_ids`** - Found in: `schema_catalog.rs`
+- **`sink_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`sink_ref`** - Found in: `schema_catalog.rs`
+- **`sort_util`** - Found in: `table_catalog.rs`, `index_catalog.rs`
+- **`source_by_id`** - Found in: `schema_catalog.rs`
+- **`source_by_name`** - Found in: `schema_catalog.rs`
+- **`source_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`source_id`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`source_ids`** - Found in: `schema_catalog.rs`
+- **`source_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`source_ref`** - Found in: `schema_catalog.rs`
+- **`specific_resource_group`** - Found in: `catalog_service.rs`
+- **`sql_ast`** - Found in: `view_catalog.rs`
+- **`starts_with`** - Found in: `mod.rs`
+- **`stream_job_status`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`stream_key`** - Found in: `table_catalog.rs`
+- **`stream_plan`** - Found in: `catalog_service.rs`
+- **`subscription_by_id`** - Found in: `schema_catalog.rs`
+- **`subscription_by_name`** - Found in: `schema_catalog.rs`
+- **`subscription_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`subscription_id`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `subscription_catalog.rs`, `root_catalog.rs`
+- **`subscription_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`subscription_ref`** - Found in: `schema_catalog.rs`
+- **`subscription_state`** - Found in: `subscription_catalog.rs`, `root_catalog.rs`
+- **`sys_table`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`sys_view`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`system_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`system_column`** - Found in: `table_catalog.rs`
+- **`system_table_by_name`** - Found in: `schema_catalog.rs`
+- **`systems`** - Found in: `table_catalog.rs`, `purify.rs`
+
+### T
+
+- **`TODO`** - Found in: `index_catalog.rs`
+- **`Table`** - Found in: `function_catalog.rs`
+- **`TableCatalog`** - Found in: `table_catalog.rs`, `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`TableCatalogBuilder`** - Found in: `table_catalog.rs`
+- **`TableConstraint`** - Found in: `purify.rs`
+- **`TableDesc`** - Found in: `table_catalog.rs`
+- **`TableFunction`** - Found in: `function_catalog.rs`
+- **`TableId`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs`, `subscription_catalog.rs` (and 3 more)
+- **`TableJobType`** - Found in: `catalog_service.rs`
+- **`TableOption`** - Found in: `table_catalog.rs`
+- **`TableType`** - Found in: `table_catalog.rs`, `schema_catalog.rs`
+- **`TableVersion`** - Found in: `table_catalog.rs`
+- **`TableVersionId`** - Found in: `table_catalog.rs`
+- **`table`** - Found in: `schema_catalog.rs`, `purify.rs`
+- **`table_by_id`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`table_by_name`** - Found in: `schema_catalog.rs`
+- **`table_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`table_desc`** - Found in: `table_catalog.rs`
+- **`table_id`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `source_catalog.rs`, `schema_catalog.rs`, `subscription_catalog.rs` (and 2 more)
+- **`table_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`table_options`** - Found in: `table_catalog.rs`
+- **`table_ref`** - Found in: `schema_catalog.rs`
+- **`table_stats`** - Found in: `root_catalog.rs`
+- **`table_type`** - Found in: `table_catalog.rs`
+- **`tb_conflict_behavior`** - Found in: `table_catalog.rs`
+- **`tb_engine`** - Found in: `table_catalog.rs`
+- **`tb_id`** - Found in: `root_catalog.rs`
+- **`test_into_table_catalog`** - Found in: `table_catalog.rs`
+- **`test_prelude`** - Found in: `table_catalog.rs`
+- **`test_utils`** - Found in: `root_catalog.rs`
+- **`then_some`** - Found in: `mod.rs`
+- **`thiserror_ext`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`to_ast`** - Found in: `purify.rs`
+- **`to_expr_proto`** - Found in: `index_catalog.rs`
+- **`to_internal_table_prost`** - Found in: `table_catalog.rs`
+- **`to_owned`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `schema_catalog.rs`, `subscription_catalog.rs`, `database_catalog.rs` (and 2 more)
+- **`to_prost`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `root_catalog.rs`, `index_catalog.rs`
+- **`to_proto`** - Found in: `table_catalog.rs`, `subscription_catalog.rs`
+- **`to_protobuf`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `function_catalog.rs`
+- **`to_string`** - Found in: `root_catalog.rs`, `index_catalog.rs`
+- **`try_collect`** - Found in: `index_catalog.rs`
+- **`try_find`** - Found in: `root_catalog.rs`
+- **`try_from`** - Found in: `table_catalog.rs`, `subscription_catalog.rs`
+- **`try_insert`** - Found in: `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`try_purify_table_source_create_sql_ast`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `purify.rs`
+- **`try_to_string`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`type_infer`** - Found in: `schema_catalog.rs`
+
+### U
+
+- **`Udf`** - Found in: `schema_catalog.rs`
+- **`UserCatalog`** - Found in: `schema_catalog.rs`
+- **`UserId`** - Found in: `table_catalog.rs`, `secret_catalog.rs`, `connection_catalog.rs`, `catalog_service.rs`, `source_catalog.rs` (and 6 more)
+- **`under_creation`** - Found in: `mod.rs`
+- **`unknown`** - Found in: `table_catalog.rs`
+- **`unwrap`** - Found in: `table_catalog.rs`, `connection_catalog.rs`, `source_catalog.rs`, `schema_catalog.rs`, `purify.rs` (and 5 more)
+- **`unwrap_or`** - Found in: `table_catalog.rs`, `catalog_service.rs`, `mod.rs`
+- **`unwrap_or_default`** - Found in: `schema_catalog.rs`
+- **`unwrap_or_else`** - Found in: `table_catalog.rs`, `source_catalog.rs`
+- **`update_connection`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_database`** - Found in: `root_catalog.rs`
+- **`update_function`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_index`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_schema`** - Found in: `database_catalog.rs`, `root_catalog.rs`
+- **`update_secret`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_sink`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_source`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_subscription`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_table`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`update_view`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`user_catalog`** - Found in: `schema_catalog.rs`
+- **`user_id`** - Found in: `schema_catalog.rs`, `subscription_catalog.rs`, `mod.rs`
+- **`user_name`** - Found in: `root_catalog.rs`
+
+### V
+
+- **`Vacant`** - Found in: `schema_catalog.rs`
+- **`ViewCatalog`** - Found in: `schema_catalog.rs`, `view_catalog.rs`, `root_catalog.rs`
+- **`ViewId`** - Found in: `schema_catalog.rs`, `mod.rs`, `view_catalog.rs`, `root_catalog.rs`
+- **`VnodeCount`** - Found in: `table_catalog.rs`
+- **`VnodeCountCompat`** - Found in: `table_catalog.rs`
+- **`value`** - Found in: `table_catalog.rs`
+- **`value_indices`** - Found in: `table_catalog.rs`
+- **`values`** - Found in: `schema_catalog.rs`, `database_catalog.rs`, `root_catalog.rs`
+- **`values_mut`** - Found in: `database_catalog.rs`
+- **`version`** - Found in: `table_catalog.rs`, `source_catalog.rs`, `root_catalog.rs`
+- **`version_column_index`** - Found in: `table_catalog.rs`
+- **`version_id`** - Found in: `table_catalog.rs`
+- **`view_by_id`** - Found in: `schema_catalog.rs`
+- **`view_by_name`** - Found in: `schema_catalog.rs`
+- **`view_catalog`** - Found in: `schema_catalog.rs`, `mod.rs`, `root_catalog.rs`
+- **`view_id`** - Found in: `catalog_service.rs`, `schema_catalog.rs`, `root_catalog.rs`
+- **`view_name`** - Found in: `schema_catalog.rs`, `root_catalog.rs`
+- **`view_ref`** - Found in: `schema_catalog.rs`
+- **`vnode_col_index`** - Found in: `table_catalog.rs`
+- **`vnode_count`** - Found in: `table_catalog.rs`
+- **`vnode_count_inner`** - Found in: `table_catalog.rs`
+
+### W
+
+- **`WaitVersion`** - Found in: `catalog_service.rs`
+- **`WatermarkDesc`** - Found in: `source_catalog.rs`
+- **`WithOptions`** - Found in: `subscription_catalog.rs`, `view_catalog.rs`
+- **`WithOptionsSecResolved`** - Found in: `source_catalog.rs`
+- **`WithPropertiesExt`** - Found in: `source_catalog.rs`
+- **`wait`** - Found in: `catalog_service.rs`
+- **`wait_version`** - Found in: `catalog_service.rs`
+- **`watermark_columns`** - Found in: `table_catalog.rs`
+- **`watermark_descs`** - Found in: `source_catalog.rs`
+- **`watermark_indices`** - Found in: `table_catalog.rs`
+- **`webhook_info`** - Found in: `table_catalog.rs`
+- **`wildcard_idx`** - Found in: `purify.rs`
+- **`with_capacity`** - Found in: `table_catalog.rs`
+- **`with_cleaned_by_watermark`** - Found in: `table_catalog.rs`
+- **`with_id`** - Found in: `table_catalog.rs`, `view_catalog.rs`
+- **`with_properties`** - Found in: `source_catalog.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,884 @@
+# Keyword Index: rpc
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 804
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActorGraphBuildResult`** - Found in: `ddl_controller.rs`
+- **`ActorGraphBuilder`** - Found in: `ddl_controller.rs`
+- **`AlterName`** - Found in: `ddl_controller.rs`
+- **`AlterNonSharedSource`** - Found in: `ddl_controller.rs`
+- **`AlterObjectOwner`** - Found in: `ddl_controller.rs`
+- **`AlterSecret`** - Found in: `ddl_controller.rs`
+- **`AlterSetSchema`** - Found in: `ddl_controller.rs`
+- **`AlterSwapRename`** - Found in: `ddl_controller.rs`
+- **`AsReport`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`acquire`** - Found in: `ddl_controller.rs`
+- **`acquire_many`** - Found in: `ddl_controller.rs`
+- **`actor_graph_builder`** - Found in: `ddl_controller.rs`
+- **`actor_id`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`actor_id_str`** - Found in: `metrics.rs`
+- **`actor_ids`** - Found in: `metrics.rs`
+- **`actor_info`** - Found in: `metrics.rs`
+- **`actor_location`** - Found in: `metrics.rs`
+- **`actor_locations`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`adaptive_parallelism_strategy`** - Found in: `ddl_controller.rs`
+- **`add_event_logs`** - Found in: `ddl_controller.rs`
+- **`add_permits`** - Found in: `ddl_controller.rs`
+- **`affected_table_replace_info`** - Found in: `ddl_controller.rs`
+- **`all`** - Found in: `ddl_controller.rs`
+- **`all_barrier`** - Found in: `metrics.rs`
+- **`all_barrier_nums`** - Found in: `metrics.rs`
+- **`allow`** - Found in: `ddl_controller.rs`
+- **`allow_in_recovery`** - Found in: `ddl_controller.rs`
+- **`alter_name`** - Found in: `ddl_controller.rs`
+- **`alter_name_request`** - Found in: `ddl_controller.rs`
+- **`alter_non_shared_source`** - Found in: `ddl_controller.rs`
+- **`alter_owner`** - Found in: `ddl_controller.rs`
+- **`alter_owner_request`** - Found in: `ddl_controller.rs`
+- **`alter_schema`** - Found in: `ddl_controller.rs`
+- **`alter_secret`** - Found in: `ddl_controller.rs`
+- **`alter_set_schema`** - Found in: `ddl_controller.rs`
+- **`alter_set_schema_request`** - Found in: `ddl_controller.rs`
+- **`alter_swap_rename`** - Found in: `ddl_controller.rs`
+- **`alter_swap_rename_request`** - Found in: `ddl_controller.rs`
+- **`apply_source_change`** - Found in: `ddl_controller.rs`
+- **`as_ref`** - Found in: `ddl_controller.rs`
+- **`as_report`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`as_slice`** - Found in: `ddl_controller.rs`
+- **`as_str`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`as_str_name`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`assert_eq`** - Found in: `ddl_controller.rs`
+- **`assigned_parallelism`** - Found in: `ddl_controller.rs`
+- **`attr_info`** - Found in: `ddl_controller.rs`
+- **`auto_schema_change_failure_cnt`** - Found in: `metrics.rs`
+- **`auto_schema_change_latency`** - Found in: `metrics.rs`
+- **`auto_schema_change_success_cnt`** - Found in: `metrics.rs`
+
+### B
+
+- **`BarrierManagerRef`** - Found in: `ddl_controller.rs`
+- **`BoxBody`** - Found in: `intercept.rs`
+- **`backfill_epoch`** - Found in: `ddl_controller.rs`
+- **`bail_invalid_parameter`** - Found in: `ddl_controller.rs`
+- **`bail_not_implemented`** - Found in: `ddl_controller.rs`
+- **`bail_unavailable`** - Found in: `ddl_controller.rs`
+- **`barrier_latency`** - Found in: `metrics.rs`
+- **`barrier_manager`** - Found in: `ddl_controller.rs`
+- **`barrier_send_latency`** - Found in: `metrics.rs`
+- **`barrier_type`** - Found in: `metrics.rs`
+- **`barrier_wait_commit_latency`** - Found in: `metrics.rs`
+- **`branched_sst_count`** - Found in: `metrics.rs`
+- **`build_replace_job`** - Found in: `ddl_controller.rs`
+- **`build_replace_table`** - Found in: `ddl_controller.rs`
+- **`build_stream_job`** - Found in: `ddl_controller.rs`
+- **`building_locations`** - Found in: `ddl_controller.rs`
+
+### C
+
+- **`CatalogControllerRef`** - Found in: `metrics.rs`
+- **`ClusterControllerRef`** - Found in: `metrics.rs`
+- **`ColIndexMapping`** - Found in: `ddl_controller.rs`
+- **`ColumnTrait`** - Found in: `ddl_controller.rs`
+- **`CommentOn`** - Found in: `ddl_controller.rs`
+- **`CompleteStreamFragmentGraph`** - Found in: `ddl_controller.rs`
+- **`ComputeNode`** - Found in: `metrics.rs`
+- **`ConnectionId`** - Found in: `ddl_controller.rs`
+- **`ConnectorProperties`** - Found in: `ddl_controller.rs`
+- **`CreateConnection`** - Found in: `ddl_controller.rs`
+- **`CreateDatabase`** - Found in: `ddl_controller.rs`
+- **`CreateFunction`** - Found in: `ddl_controller.rs`
+- **`CreateNonSharedSource`** - Found in: `ddl_controller.rs`
+- **`CreateSchema`** - Found in: `ddl_controller.rs`
+- **`CreateSecret`** - Found in: `ddl_controller.rs`
+- **`CreateStreamJob`** - Found in: `ddl_controller.rs`
+- **`CreateStreamJobFail`** - Found in: `ddl_controller.rs`
+- **`CreateStreamingJob`** - Found in: `ddl_controller.rs`
+- **`CreateStreamingJobContext`** - Found in: `ddl_controller.rs`
+- **`CreateStreamingJobOption`** - Found in: `ddl_controller.rs`
+- **`CreateSubscription`** - Found in: `ddl_controller.rs`
+- **`CreateType`** - Found in: `ddl_controller.rs`
+- **`CreateView`** - Found in: `ddl_controller.rs`
+- **`CreatingStreamingJobPermit`** - Found in: `ddl_controller.rs`
+- **`call`** - Found in: `intercept.rs`
+- **`cancelled`** - Found in: `ddl_controller.rs`
+- **`catalog_controller`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`catalog_id`** - Found in: `ddl_controller.rs`
+- **`catalog_version`** - Found in: `ddl_controller.rs`
+- **`cdc_table_desc`** - Found in: `ddl_controller.rs`
+- **`cfg`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`cg_id`** - Found in: `metrics.rs`
+- **`chain`** - Found in: `ddl_controller.rs`
+- **`channel`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`check_status_running`** - Found in: `ddl_controller.rs`
+- **`checkpoint_version_id`** - Found in: `metrics.rs`
+- **`clean_all_rows_by_sink_id`** - Found in: `ddl_controller.rs`
+- **`clone`** - Found in: `ddl_controller.rs`, `intercept.rs`, `metrics.rs`
+- **`cloned`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`cluster_controller`** - Found in: `metrics.rs`
+- **`cluster_info`** - Found in: `ddl_controller.rs`
+- **`cmp`** - Found in: `ddl_controller.rs`
+- **`col_index_mapping`** - Found in: `ddl_controller.rs`
+- **`collect`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`collect_snapshot_backfill_info`** - Found in: `ddl_controller.rs`
+- **`collect_vec`** - Found in: `ddl_controller.rs`
+- **`column_index_mapping`** - Found in: `ddl_controller.rs`
+- **`comment_on`** - Found in: `ddl_controller.rs`
+- **`compact_frequency`** - Found in: `metrics.rs`
+- **`compact_level_compression_ratio`** - Found in: `metrics.rs`
+- **`compact_pending_bytes`** - Found in: `metrics.rs`
+- **`compact_skip_frequency`** - Found in: `metrics.rs`
+- **`compact_task`** - Found in: `metrics.rs`
+- **`compact_task_batch_count`** - Found in: `metrics.rs`
+- **`compact_task_file_count`** - Found in: `metrics.rs`
+- **`compact_task_size`** - Found in: `metrics.rs`
+- **`compact_task_trivial_move_sst_count`** - Found in: `metrics.rs`
+- **`compaction_event_consumed_latency`** - Found in: `metrics.rs`
+- **`compaction_event_loop_iteration_latency`** - Found in: `metrics.rs`
+- **`compaction_group_count`** - Found in: `metrics.rs`
+- **`compaction_group_file_count`** - Found in: `metrics.rs`
+- **`compaction_group_id`** - Found in: `metrics.rs`
+- **`compaction_group_size`** - Found in: `metrics.rs`
+- **`compaction_group_throughput`** - Found in: `metrics.rs`
+- **`complete_graph`** - Found in: `ddl_controller.rs`
+- **`compute_node`** - Found in: `metrics.rs`
+- **`compute_target_parallelism`** - Found in: `ddl_controller.rs`
+- **`connect_properties`** - Found in: `ddl_controller.rs`
+- **`connection_id`** - Found in: `ddl_controller.rs`
+- **`connector_common`** - Found in: `ddl_controller.rs`
+- **`connector_name`** - Found in: `ddl_controller.rs`
+- **`contains_key`** - Found in: `ddl_controller.rs`
+- **`context`** - Found in: `ddl_controller.rs`
+- **`count_worker_node`** - Found in: `metrics.rs`
+- **`create_connection`** - Found in: `ddl_controller.rs`
+- **`create_database`** - Found in: `ddl_controller.rs`
+- **`create_fragment_backfill_ordering`** - Found in: `ddl_controller.rs`
+- **`create_function`** - Found in: `ddl_controller.rs`
+- **`create_internal_table_catalog`** - Found in: `ddl_controller.rs`
+- **`create_job_catalog`** - Found in: `ddl_controller.rs`
+- **`create_job_catalog_for_replace`** - Found in: `ddl_controller.rs`
+- **`create_non_shared_source`** - Found in: `ddl_controller.rs`
+- **`create_schema`** - Found in: `ddl_controller.rs`
+- **`create_secret`** - Found in: `ddl_controller.rs`
+- **`create_source`** - Found in: `ddl_controller.rs`
+- **`create_source_worker`** - Found in: `ddl_controller.rs`
+- **`create_split_enumerator`** - Found in: `ddl_controller.rs`
+- **`create_streaming_job`** - Found in: `ddl_controller.rs`
+- **`create_streaming_job_inner`** - Found in: `ddl_controller.rs`
+- **`create_subscription`** - Found in: `ddl_controller.rs`
+- **`create_subscription_catalog`** - Found in: `ddl_controller.rs`
+- **`create_type`** - Found in: `ddl_controller.rs`
+- **`create_view`** - Found in: `ddl_controller.rs`
+- **`creating_sink_id`** - Found in: `ddl_controller.rs`
+- **`creating_sink_table_fragments`** - Found in: `ddl_controller.rs`
+- **`creating_streaming_job_permits`** - Found in: `ddl_controller.rs`
+- **`cross_db_snapshot_backfill_info`** - Found in: `ddl_controller.rs`
+- **`current_version_id`** - Found in: `metrics.rs`
+- **`current_version_object_count`** - Found in: `metrics.rs`
+- **`current_version_object_size`** - Found in: `metrics.rs`
+
+### D
+
+- **`DatabaseConnection`** - Found in: `ddl_controller.rs`
+- **`DatabaseId`** - Found in: `ddl_controller.rs`
+- **`DdlCommand`** - Found in: `ddl_controller.rs`
+- **`DdlController`** - Found in: `ddl_controller.rs`
+- **`DdlProgress`** - Found in: `ddl_controller.rs`
+- **`Default`** - Found in: `ddl_controller.rs`
+- **`DefaultParallelism`** - Found in: `ddl_controller.rs`
+- **`DispatcherType`** - Found in: `ddl_controller.rs`
+- **`DownstreamFragmentRelation`** - Found in: `ddl_controller.rs`
+- **`DropConnection`** - Found in: `ddl_controller.rs`
+- **`DropDatabase`** - Found in: `ddl_controller.rs`
+- **`DropFunction`** - Found in: `ddl_controller.rs`
+- **`DropMode`** - Found in: `ddl_controller.rs`
+- **`DropMv`** - Found in: `ddl_controller.rs`
+- **`DropSchema`** - Found in: `ddl_controller.rs`
+- **`DropSecret`** - Found in: `ddl_controller.rs`
+- **`DropSource`** - Found in: `ddl_controller.rs`
+- **`DropStreamingJob`** - Found in: `ddl_controller.rs`
+- **`DropSubscription`** - Found in: `ddl_controller.rs`
+- **`DropTableConnectorContext`** - Found in: `ddl_controller.rs`
+- **`DropView`** - Found in: `ddl_controller.rs`
+- **`database_id`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`ddl_controller`** - Found in: `mod.rs`
+- **`ddl_service`** - Found in: `ddl_controller.rs`
+- **`dead_code`** - Found in: `ddl_controller.rs`
+- **`debug_assert`** - Found in: `ddl_controller.rs`
+- **`default`** - Found in: `metrics.rs`
+- **`default_parallelism`** - Found in: `ddl_controller.rs`
+- **`definition`** - Found in: `ddl_controller.rs`
+- **`delete_many`** - Found in: `ddl_controller.rs`
+- **`deleted_count`** - Found in: `ddl_controller.rs`
+- **`delta_log_count`** - Found in: `metrics.rs`
+- **`dependent_table_id`** - Found in: `ddl_controller.rs`
+- **`dependent_table_ids`** - Found in: `ddl_controller.rs`
+- **`derive`** - Found in: `ddl_controller.rs`, `intercept.rs`, `metrics.rs`
+- **`dispatcher_type`** - Found in: `ddl_controller.rs`
+- **`dist_key_indices`** - Found in: `ddl_controller.rs`
+- **`distribution_key`** - Found in: `ddl_controller.rs`
+- **`downstream_actor_location`** - Found in: `ddl_controller.rs`
+- **`downstream_fragment_id`** - Found in: `ddl_controller.rs`
+- **`downstream_fragment_relations`** - Found in: `ddl_controller.rs`
+- **`downstream_fragments`** - Found in: `ddl_controller.rs`
+- **`drop_connection`** - Found in: `ddl_controller.rs`
+- **`drop_database`** - Found in: `ddl_controller.rs`
+- **`drop_function`** - Found in: `ddl_controller.rs`
+- **`drop_mode`** - Found in: `ddl_controller.rs`
+- **`drop_object`** - Found in: `ddl_controller.rs`
+- **`drop_schema`** - Found in: `ddl_controller.rs`
+- **`drop_secret`** - Found in: `ddl_controller.rs`
+- **`drop_source`** - Found in: `ddl_controller.rs`
+- **`drop_streaming_job`** - Found in: `ddl_controller.rs`
+- **`drop_streaming_jobs`** - Found in: `ddl_controller.rs`
+- **`drop_subscription`** - Found in: `ddl_controller.rs`
+- **`drop_table_associated_source_id`** - Found in: `ddl_controller.rs`
+- **`drop_table_connector_ctx`** - Found in: `ddl_controller.rs`
+- **`drop_view`** - Found in: `ddl_controller.rs`
+- **`dropped_actors`** - Found in: `ddl_controller.rs`
+- **`dropped_source_fragments`** - Found in: `ddl_controller.rs`
+- **`dropped_source_ids`** - Found in: `ddl_controller.rs`
+- **`dropping_sink_id`** - Found in: `ddl_controller.rs`
+- **`dst_id`** - Found in: `ddl_controller.rs`
+- **`dst_object_id`** - Found in: `ddl_controller.rs`
+- **`dummy`** - Found in: `ddl_controller.rs`
+
+### E
+
+- **`ElectionClient`** - Found in: `mod.rs`
+- **`ElectionClientRef`** - Found in: `metrics.rs`, `mod.rs`
+- **`ElectionMember`** - Found in: `mod.rs`
+- **`EntityTrait`** - Found in: `ddl_controller.rs`
+- **`EnumeratorMetrics`** - Found in: `metrics.rs`
+- **`Err`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`Error`** - Found in: `intercept.rs`
+- **`EventCreateStreamJobFail`** - Found in: `ddl_controller.rs`
+- **`election_client`** - Found in: `metrics.rs`
+- **`encode`** - Found in: `ddl_controller.rs`
+- **`encrypt`** - Found in: `ddl_controller.rs`
+- **`encrypted_payload`** - Found in: `ddl_controller.rs`
+- **`entry`** - Found in: `ddl_controller.rs`
+- **`enumerate`** - Found in: `ddl_controller.rs`
+- **`event_log`** - Found in: `ddl_controller.rs`
+- **`event_log_manager_ref`** - Found in: `ddl_controller.rs`
+- **`event_name`** - Found in: `ddl_controller.rs`
+- **`exactly_once_iceberg_sink`** - Found in: `ddl_controller.rs`
+- **`exactly_one`** - Found in: `ddl_controller.rs`
+- **`exec`** - Found in: `ddl_controller.rs`
+- **`existing_actor_location`** - Found in: `ddl_controller.rs`
+- **`existing_locations`** - Found in: `ddl_controller.rs`
+- **`expect`** - Found in: `ddl_controller.rs`
+- **`exponential_buckets`** - Found in: `metrics.rs`
+- **`expr_context`** - Found in: `ddl_controller.rs`
+- **`external_upstream_fragment_downstreams`** - Found in: `ddl_controller.rs`
+- **`extract`** - Found in: `ddl_controller.rs`
+
+### F
+
+- **`FIXME`** - Found in: `ddl_controller.rs`
+- **`Fixed`** - Found in: `ddl_controller.rs`
+- **`FragmentTypeFlag`** - Found in: `ddl_controller.rs`
+- **`FunctionId`** - Found in: `ddl_controller.rs`
+- **`Future`** - Found in: `intercept.rs`
+- **`filter`** - Found in: `ddl_controller.rs`
+- **`finish_replace_streaming_job`** - Found in: `ddl_controller.rs`
+- **`fit_internal_table_ids`** - Found in: `ddl_controller.rs`
+- **`flat_map`** - Found in: `ddl_controller.rs`
+- **`flatten`** - Found in: `ddl_controller.rs`
+- **`for`** - Found in: `metrics.rs`
+- **`for_each`** - Found in: `metrics.rs`
+- **`for_test`** - Found in: `metrics.rs`
+- **`forget`** - Found in: `ddl_controller.rs`
+- **`format`** - Found in: `ddl_controller.rs`
+- **`format_desc`** - Found in: `ddl_controller.rs`
+- **`found_cdc_scan`** - Found in: `ddl_controller.rs`
+- **`fragment_backfill_ordering`** - Found in: `ddl_controller.rs`
+- **`fragment_graph`** - Found in: `ddl_controller.rs`
+- **`fragment_id`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`fragment_id_str`** - Found in: `metrics.rs`
+- **`fragment_state_tables`** - Found in: `metrics.rs`
+- **`fragment_type_mask`** - Found in: `ddl_controller.rs`
+- **`from`** - Found in: `ddl_controller.rs`
+- **`from_millis`** - Found in: `ddl_controller.rs`
+- **`from_protobuf`** - Found in: `ddl_controller.rs`
+- **`from_request_setting`** - Found in: `ddl_controller.rs`
+- **`from_secs`** - Found in: `metrics.rs`
+- **`full_gc_candidate_object_count`** - Found in: `metrics.rs`
+- **`full_gc_selected_object_count`** - Found in: `metrics.rs`
+- **`full_gc_trigger_count`** - Found in: `metrics.rs`
+- **`function_id`** - Found in: `ddl_controller.rs`
+
+### G
+
+- **`GenericGaugeVec`** - Found in: `metrics.rs`
+- **`GlobalStreamManagerRef`** - Found in: `ddl_controller.rs`
+- **`generate_graph`** - Found in: `ddl_controller.rs`
+- **`get`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`get_ctx`** - Found in: `ddl_controller.rs`
+- **`get_database_resource_group`** - Found in: `ddl_controller.rs`
+- **`get_ddl_progress`** - Found in: `ddl_controller.rs`
+- **`get_downstream_fragments`** - Found in: `ddl_controller.rs`
+- **`get_encrypted_payload`** - Found in: `ddl_controller.rs`
+- **`get_existing_job_resource_group`** - Found in: `ddl_controller.rs`
+- **`get_hummock_version_id`** - Found in: `ddl_controller.rs`
+- **`get_job_fragments_by_id`** - Found in: `ddl_controller.rs`
+- **`get_job_max_parallelism`** - Found in: `ddl_controller.rs`
+- **`get_members`** - Found in: `metrics.rs`
+- **`get_properties`** - Found in: `ddl_controller.rs`
+- **`get_replace_table_plan`** - Found in: `ddl_controller.rs`
+- **`get_sink_catalog_by_ids`** - Found in: `ddl_controller.rs`
+- **`get_streaming_cluster_info`** - Found in: `ddl_controller.rs`
+- **`get_subscription_by_id`** - Found in: `ddl_controller.rs`
+- **`get_table_associated_source_id`** - Found in: `ddl_controller.rs`
+- **`get_table_catalog_by_ids`** - Found in: `ddl_controller.rs`
+- **`get_table_compaction_group_id_mapping`** - Found in: `metrics.rs`
+- **`get_table_name_type_mapping`** - Found in: `metrics.rs`
+- **`get_upstream_root_fragments`** - Found in: `ddl_controller.rs`
+- **`get_value`** - Found in: `ddl_controller.rs`
+- **`get_with_properties`** - Found in: `ddl_controller.rs`
+- **`global`** - Found in: `ddl_controller.rs`
+- **`grpc_latency`** - Found in: `intercept.rs`, `metrics.rs`
+
+### H
+
+- **`HashMap`** - Found in: `metrics.rs`
+- **`HashSet`** - Found in: `ddl_controller.rs`
+- **`HistogramVec`** - Found in: `metrics.rs`
+- **`HummockManagerRef`** - Found in: `metrics.rs`
+- **`histogram_opts`** - Found in: `metrics.rs`
+- **`hummock_manager`** - Found in: `metrics.rs`
+- **`hummock_manager_lock_time`** - Found in: `metrics.rs`
+- **`hummock_manager_real_process_time`** - Found in: `metrics.rs`
+- **`hummock_version_id`** - Found in: `ddl_controller.rs`
+
+### I
+
+- **`Index`** - Found in: `ddl_controller.rs`
+- **`IndexId`** - Found in: `ddl_controller.rs`
+- **`IntCounterVec`** - Found in: `metrics.rs`
+- **`IntGauge`** - Found in: `metrics.rs`
+- **`IntGaugeVec`** - Found in: `metrics.rs`
+- **`in_current_span`** - Found in: `ddl_controller.rs`
+- **`in_flight_barrier`** - Found in: `metrics.rs`
+- **`in_flight_barrier_nums`** - Found in: `metrics.rs`
+- **`incoming_sinks`** - Found in: `ddl_controller.rs`
+- **`incomplete_internal_tables`** - Found in: `ddl_controller.rs`
+- **`inflight_barrier_num`** - Found in: `metrics.rs`
+- **`init_from_pb_cdc_table_desc`** - Found in: `ddl_controller.rs`
+- **`inject_replace_table_job_for_table_sink`** - Found in: `ddl_controller.rs`
+- **`inject_replace_table_plan_for_sink`** - Found in: `ddl_controller.rs`
+- **`input_project_node`** - Found in: `ddl_controller.rs`
+- **`insert_local_sender`** - Found in: `ddl_controller.rs`
+- **`inspect_err`** - Found in: `ddl_controller.rs`
+- **`instrument`** - Found in: `ddl_controller.rs`
+- **`internal_table_ids`** - Found in: `ddl_controller.rs`
+- **`internal_tables`** - Found in: `ddl_controller.rs`
+- **`interval`** - Found in: `metrics.rs`
+- **`into`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`into_inner`** - Found in: `metrics.rs`
+- **`into_iter`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`into_values`** - Found in: `ddl_controller.rs`
+- **`is_empty`** - Found in: `ddl_controller.rs`
+- **`is_err`** - Found in: `ddl_controller.rs`
+- **`is_leader`** - Found in: `metrics.rs`
+- **`is_none`** - Found in: `ddl_controller.rs`
+- **`is_some`** - Found in: `ddl_controller.rs`
+- **`iter`** - Found in: `ddl_controller.rs`
+- **`iter_mut`** - Found in: `ddl_controller.rs`
+
+### J
+
+- **`JobRescheduleTarget`** - Found in: `ddl_controller.rs`
+- **`JoinHandle`** - Found in: `metrics.rs`
+- **`job_id`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`job_id_str`** - Found in: `metrics.rs`
+- **`job_type`** - Found in: `ddl_controller.rs`
+- **`job_type_str`** - Found in: `ddl_controller.rs`
+- **`join_handle`** - Found in: `metrics.rs`
+
+### L
+
+- **`LabelGuardedHistogramVec`** - Found in: `metrics.rs`
+- **`LabelGuardedIntCounterVec`** - Found in: `metrics.rs`
+- **`LabelGuardedIntGaugeVec`** - Found in: `metrics.rs`
+- **`LazyLock`** - Found in: `metrics.rs`
+- **`LocalNotification`** - Found in: `ddl_controller.rs`
+- **`LocalSecretManager`** - Found in: `ddl_controller.rs`
+- **`last_committed_barrier_time`** - Found in: `metrics.rs`
+- **`latency`** - Found in: `metrics.rs`
+- **`layer`** - Found in: `intercept.rs`
+- **`len`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`let`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`level_compact_cnt`** - Found in: `metrics.rs`
+- **`level_compact_task_cnt`** - Found in: `metrics.rs`
+- **`level_count`** - Found in: `metrics.rs`
+- **`level_file_size`** - Found in: `metrics.rs`
+- **`level_index`** - Found in: `metrics.rs`
+- **`level_sst_num`** - Found in: `metrics.rs`
+- **`list_actor_locations`** - Found in: `metrics.rs`
+- **`list_background_creating_mviews`** - Found in: `ddl_controller.rs`
+- **`list_fragment_state_tables`** - Found in: `metrics.rs`
+- **`list_sink_actor_mapping`** - Found in: `metrics.rs`
+- **`list_workers`** - Found in: `metrics.rs`
+- **`local_notification_rx`** - Found in: `ddl_controller.rs`
+- **`local_notification_tx`** - Found in: `ddl_controller.rs`
+- **`lock_name`** - Found in: `metrics.rs`
+- **`lock_type`** - Found in: `metrics.rs`
+
+### M
+
+- **`MaterializedView`** - Found in: `ddl_controller.rs`
+- **`Merge`** - Found in: `ddl_controller.rs`
+- **`MergeExecutor`** - Found in: `ddl_controller.rs`
+- **`MergeNode`** - Found in: `ddl_controller.rs`
+- **`MetaError`** - Found in: `ddl_controller.rs`
+- **`MetaMetrics`** - Found in: `intercept.rs`, `metrics.rs`
+- **`MetaResult`** - Found in: `ddl_controller.rs`
+- **`MetaSrvEnv`** - Found in: `ddl_controller.rs`
+- **`MetadataManager`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`MetricsMiddleware`** - Found in: `intercept.rs`
+- **`MetricsMiddlewareLayer`** - Found in: `intercept.rs`
+- **`MissedTickBehavior`** - Found in: `metrics.rs`
+- **`map`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`map_err`** - Found in: `ddl_controller.rs`
+- **`match`** - Found in: `ddl_controller.rs`
+- **`materialized_view_id`** - Found in: `metrics.rs`
+- **`materialized_view_stats`** - Found in: `metrics.rs`
+- **`max_committed_epoch`** - Found in: `metrics.rs`
+- **`max_concurrent_creating_streaming_jobs`** - Found in: `ddl_controller.rs`
+- **`max_parallelism`** - Found in: `ddl_controller.rs`
+- **`merge_compaction_group_count`** - Found in: `metrics.rs`
+- **`merge_node`** - Found in: `ddl_controller.rs`
+- **`merge_stream_node`** - Found in: `ddl_controller.rs`
+- **`meta_barrier_duration_seconds`** - Found in: `metrics.rs`
+- **`meta_barrier_send_duration_seconds`** - Found in: `metrics.rs`
+- **`meta_barrier_wait_commit_duration_seconds`** - Found in: `metrics.rs`
+- **`meta_grpc_duration_seconds`** - Found in: `metrics.rs`
+- **`meta_hummock_manager_real_process_time`** - Found in: `metrics.rs`
+- **`meta_members`** - Found in: `metrics.rs`
+- **`meta_metrics`** - Found in: `metrics.rs`
+- **`meta_num`** - Found in: `metrics.rs`
+- **`meta_snapshot_backfill_barrier_duration_seconds`** - Found in: `metrics.rs`
+- **`meta_snapshot_backfill_barrier_wait_commit_duration_seconds`** - Found in: `metrics.rs`
+- **`meta_snapshot_backfill_inflight_barrier_num`** - Found in: `metrics.rs`
+- **`meta_snapshot_backfill_upstream_lag`** - Found in: `metrics.rs`
+- **`meta_store_ref`** - Found in: `ddl_controller.rs`
+- **`meta_type`** - Found in: `metrics.rs`
+- **`metadata_manager`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`metrics`** - Found in: `metrics.rs`
+- **`min`** - Found in: `ddl_controller.rs`
+- **`min_committed_epoch`** - Found in: `metrics.rs`
+- **`min_pinned_version_id`** - Found in: `metrics.rs`
+- **`min_safepoint_version_id`** - Found in: `metrics.rs`
+- **`monitor_interval`** - Found in: `metrics.rs`
+- **`must_match`** - Found in: `ddl_controller.rs`
+- **`mv_table`** - Found in: `ddl_controller.rs`
+- **`mv_table_id`** - Found in: `ddl_controller.rs`
+- **`mview_fragment`** - Found in: `ddl_controller.rs`
+
+### N
+
+- **`NodeBody`** - Found in: `ddl_controller.rs`
+- **`NonZeroUsize`** - Found in: `ddl_controller.rs`
+- **`NotificationVersion`** - Found in: `ddl_controller.rs`
+- **`name`** - Found in: `ddl_controller.rs`
+- **`new`** - Found in: `ddl_controller.rs`, `intercept.rs`, `metrics.rs`
+- **`new_name`** - Found in: `ddl_controller.rs`
+- **`new_no_shuffle`** - Found in: `ddl_controller.rs`
+- **`new_permits`** - Found in: `ddl_controller.rs`
+- **`new_schema_id`** - Found in: `ddl_controller.rs`
+- **`next`** - Found in: `ddl_controller.rs`
+- **`node_body`** - Found in: `ddl_controller.rs`
+- **`node_map`** - Found in: `metrics.rs`
+- **`not`** - Found in: `ddl_controller.rs`
+- **`notification_manager`** - Found in: `ddl_controller.rs`
+- **`notification_version`** - Found in: `ddl_controller.rs`
+- **`notify_create_subscription`** - Found in: `ddl_controller.rs`
+
+### O
+
+- **`ObjectId`** - Found in: `ddl_controller.rs`
+- **`ObjectStoreMetrics`** - Found in: `metrics.rs`
+- **`ObjectType`** - Found in: `ddl_controller.rs`
+- **`obj_type`** - Found in: `ddl_controller.rs`
+- **`object_id`** - Found in: `ddl_controller.rs`
+- **`object_metrics`** - Found in: `metrics.rs`
+- **`object_store_metric`** - Found in: `metrics.rs`
+- **`object_type`** - Found in: `ddl_controller.rs`
+- **`observe_duration`** - Found in: `intercept.rs`
+- **`ok_or_else`** - Found in: `ddl_controller.rs`
+- **`old_fragments`** - Found in: `ddl_controller.rs`
+- **`old_internal_table_ids`** - Found in: `ddl_controller.rs`
+- **`old_internal_tables`** - Found in: `ddl_controller.rs`
+- **`old_version_object_count`** - Found in: `metrics.rs`
+- **`old_version_object_size`** - Found in: `metrics.rs`
+- **`options_with_secret`** - Found in: `ddl_controller.rs`
+- **`or_default`** - Found in: `ddl_controller.rs`
+- **`original_max_parallelism`** - Found in: `ddl_controller.rs`
+- **`original_root_fragment`** - Found in: `ddl_controller.rs`
+- **`original_target_columns`** - Found in: `ddl_controller.rs`
+- **`output_indices`** - Found in: `ddl_controller.rs`
+- **`owner_id`** - Found in: `ddl_controller.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `ddl_controller.rs`
+- **`PartialFragmentStateTables`** - Found in: `metrics.rs`
+- **`PbDispatcherType`** - Found in: `ddl_controller.rs`
+- **`PbSink`** - Found in: `ddl_controller.rs`
+- **`PbStreamFragmentGraph`** - Found in: `ddl_controller.rs`
+- **`PbTelemetryDatabaseObject`** - Found in: `ddl_controller.rs`
+- **`PbTelemetryEventStage`** - Found in: `ddl_controller.rs`
+- **`Project`** - Found in: `ddl_controller.rs`
+- **`ProjectExecutor`** - Found in: `ddl_controller.rs`
+- **`parallelism`** - Found in: `ddl_controller.rs`
+- **`path`** - Found in: `intercept.rs`
+- **`pause_tick`** - Found in: `ddl_controller.rs`
+- **`poll_ready`** - Found in: `intercept.rs`
+- **`prepare_replace_table`** - Found in: `ddl_controller.rs`
+- **`prepare_streaming_job`** - Found in: `ddl_controller.rs`
+- **`pub`** - Found in: `ddl_controller.rs`
+- **`push`** - Found in: `ddl_controller.rs`
+
+### Q
+
+- **`QueryFilter`** - Found in: `ddl_controller.rs`
+
+### R
+
+- **`ReleaseContext`** - Found in: `ddl_controller.rs`
+- **`ReplaceStreamJob`** - Found in: `ddl_controller.rs`
+- **`ReplaceStreamJobContext`** - Found in: `ddl_controller.rs`
+- **`ReplaceStreamJobInfo`** - Found in: `ddl_controller.rs`
+- **`ReplaceTableInfo`** - Found in: `ddl_controller.rs`
+- **`Response`** - Found in: `intercept.rs`
+- **`RisingWave`** - Found in: `ddl_controller.rs`, `intercept.rs`, `metrics.rs`, `mod.rs`
+- **`recovery_failure_cnt`** - Found in: `metrics.rs`
+- **`recovery_latency`** - Found in: `metrics.rs`
+- **`recovery_type`** - Found in: `metrics.rs`
+- **`recv`** - Found in: `ddl_controller.rs`
+- **`refill_internal_table_ids`** - Found in: `ddl_controller.rs`
+- **`refresh_fragment_info_metrics`** - Found in: `metrics.rs`
+- **`register_gauge_vec_with_registry`** - Found in: `metrics.rs`
+- **`register_guarded_histogram_vec_with_registry`** - Found in: `metrics.rs`
+- **`register_guarded_int_counter_vec_with_registry`** - Found in: `metrics.rs`
+- **`register_guarded_int_gauge_vec_with_registry`** - Found in: `metrics.rs`
+- **`register_histogram_vec_with_registry`** - Found in: `metrics.rs`
+- **`register_histogram_with_registry`** - Found in: `metrics.rs`
+- **`register_int_counter_vec_with_registry`** - Found in: `metrics.rs`
+- **`register_int_gauge_vec_with_registry`** - Found in: `metrics.rs`
+- **`register_int_gauge_with_registry`** - Found in: `metrics.rs`
+- **`register_source`** - Found in: `ddl_controller.rs`
+- **`register_source_with_handle`** - Found in: `ddl_controller.rs`
+- **`release_ctx`** - Found in: `ddl_controller.rs`
+- **`remove_secret`** - Found in: `ddl_controller.rs`
+- **`removed_actors`** - Found in: `ddl_controller.rs`
+- **`removed_fragments`** - Found in: `ddl_controller.rs`
+- **`removed_secret_ids`** - Found in: `ddl_controller.rs`
+- **`removed_source_fragments`** - Found in: `ddl_controller.rs`
+- **`removed_source_ids`** - Found in: `ddl_controller.rs`
+- **`removed_state_table_ids`** - Found in: `ddl_controller.rs`
+- **`removed_streaming_job_ids`** - Found in: `ddl_controller.rs`
+- **`replace`** - Found in: `intercept.rs`
+- **`replace_job`** - Found in: `ddl_controller.rs`
+- **`replace_stream_job`** - Found in: `ddl_controller.rs`
+- **`replace_table_ctx`** - Found in: `ddl_controller.rs`
+- **`replace_table_info`** - Found in: `ddl_controller.rs`
+- **`replace_table_job_info`** - Found in: `ddl_controller.rs`
+- **`replace_upstream`** - Found in: `ddl_controller.rs`
+- **`report_create_object`** - Found in: `ddl_controller.rs`
+- **`report_event`** - Found in: `ddl_controller.rs`
+- **`reschedule_lock_read_guard`** - Found in: `ddl_controller.rs`
+- **`reschedule_streaming_job`** - Found in: `ddl_controller.rs`
+- **`reset`** - Found in: `metrics.rs`
+- **`resolve_stream_parallelism`** - Found in: `ddl_controller.rs`
+- **`resource_group`** - Found in: `ddl_controller.rs`
+- **`risingwave_common`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`risingwave_connector`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`risingwave_meta_model`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`risingwave_object_store`** - Found in: `metrics.rs`
+- **`risingwave_pb`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`root_fragment`** - Found in: `ddl_controller.rs`
+- **`row_encode`** - Found in: `ddl_controller.rs`
+- **`rows_affected`** - Found in: `ddl_controller.rs`
+- **`run_command`** - Found in: `ddl_controller.rs`
+
+### S
+
+- **`Schema`** - Found in: `ddl_controller.rs`
+- **`SchemaId`** - Found in: `ddl_controller.rs`
+- **`SecretEncryption`** - Found in: `ddl_controller.rs`
+- **`SecretId`** - Found in: `ddl_controller.rs`
+- **`Service`** - Found in: `intercept.rs`
+- **`SharedCdcSource`** - Found in: `ddl_controller.rs`
+- **`Sink`** - Found in: `ddl_controller.rs`
+- **`SinkId`** - Found in: `ddl_controller.rs`
+- **`SinkIntoTableContext`** - Found in: `ddl_controller.rs`
+- **`Some`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`Source`** - Found in: `ddl_controller.rs`
+- **`SourceChange`** - Found in: `ddl_controller.rs`
+- **`SourceEnumeratorContext`** - Found in: `ddl_controller.rs`
+- **`SourceEnumeratorMetrics`** - Found in: `metrics.rs`
+- **`SourceExecutor`** - Found in: `ddl_controller.rs`
+- **`SourceId`** - Found in: `ddl_controller.rs`
+- **`SourceManagerRef`** - Found in: `ddl_controller.rs`
+- **`StreamCdcScan`** - Found in: `ddl_controller.rs`
+- **`StreamContext`** - Found in: `ddl_controller.rs`
+- **`StreamFragmentGraph`** - Found in: `ddl_controller.rs`
+- **`StreamFragmentGraphProto`** - Found in: `ddl_controller.rs`
+- **`StreamJobFragments`** - Found in: `ddl_controller.rs`
+- **`StreamJobFragmentsToCreate`** - Found in: `ddl_controller.rs`
+- **`StreamScan`** - Found in: `ddl_controller.rs`
+- **`StreamSourceInfo`** - Found in: `ddl_controller.rs`
+- **`StreamingClusterInfo`** - Found in: `ddl_controller.rs`
+- **`StreamingJob`** - Found in: `ddl_controller.rs`
+- **`StreamingJobId`** - Found in: `ddl_controller.rs`
+- **`StreamingJobType`** - Found in: `ddl_controller.rs`
+- **`Subscription`** - Found in: `ddl_controller.rs`
+- **`SubscriptionId`** - Found in: `ddl_controller.rs`
+- **`SystemParamsChange`** - Found in: `ddl_controller.rs`
+- **`SystemParamsRead`** - Found in: `ddl_controller.rs`
+- **`schema_id`** - Found in: `ddl_controller.rs`
+- **`sea_orm`** - Found in: `ddl_controller.rs`
+- **`secret_id`** - Found in: `ddl_controller.rs`
+- **`secret_ids`** - Found in: `ddl_controller.rs`
+- **`secret_plain_payload`** - Found in: `ddl_controller.rs`
+- **`secret_refs`** - Found in: `ddl_controller.rs`
+- **`secret_store_private_key`** - Found in: `ddl_controller.rs`
+- **`semaphore_clone`** - Found in: `ddl_controller.rs`
+- **`serialize`** - Found in: `ddl_controller.rs`
+- **`set`** - Found in: `metrics.rs`
+- **`set_info_from_graph`** - Found in: `ddl_controller.rs`
+- **`set_missed_tick_behavior`** - Found in: `metrics.rs`
+- **`set_table_vnode_count`** - Found in: `ddl_controller.rs`
+- **`shutdown_rx`** - Found in: `metrics.rs`
+- **`shutdown_tx`** - Found in: `metrics.rs`
+- **`sink_actor_mapping`** - Found in: `metrics.rs`
+- **`sink_fields`** - Found in: `ddl_controller.rs`
+- **`sink_fragment`** - Found in: `ddl_controller.rs`
+- **`sink_fragment_downstreams`** - Found in: `ddl_controller.rs`
+- **`sink_id`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`sink_id_str`** - Found in: `metrics.rs`
+- **`sink_info`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`sink_name`** - Found in: `metrics.rs`
+- **`sink_table_fragments`** - Found in: `ddl_controller.rs`
+- **`skip`** - Found in: `ddl_controller.rs`
+- **`sleep`** - Found in: `ddl_controller.rs`
+- **`snapshot_backfill`** - Found in: `ddl_controller.rs`
+- **`snapshot_backfill_barrier_latency`** - Found in: `metrics.rs`
+- **`snapshot_backfill_inflight_barrier_num`** - Found in: `metrics.rs`
+- **`snapshot_backfill_info`** - Found in: `ddl_controller.rs`
+- **`snapshot_backfill_lag`** - Found in: `metrics.rs`
+- **`snapshot_backfill_wait_commit_latency`** - Found in: `metrics.rs`
+- **`source_enumerator_metrics`** - Found in: `metrics.rs`
+- **`source_id`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`source_info`** - Found in: `ddl_controller.rs`
+- **`source_is_up`** - Found in: `metrics.rs`
+- **`source_manager`** - Found in: `ddl_controller.rs`
+- **`source_name`** - Found in: `metrics.rs`
+- **`source_status_is_up`** - Found in: `metrics.rs`
+- **`spawn`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`specific_resource_group`** - Found in: `ddl_controller.rs`
+- **`specified_parallelism`** - Found in: `ddl_controller.rs`
+- **`split_compaction_group_count`** - Found in: `metrics.rs`
+- **`src_id`** - Found in: `ddl_controller.rs`
+- **`src_object_id`** - Found in: `ddl_controller.rs`
+- **`stale_object_count`** - Found in: `metrics.rs`
+- **`stale_object_size`** - Found in: `metrics.rs`
+- **`start_fragment_info_monitor`** - Found in: `metrics.rs`
+- **`start_timer`** - Found in: `intercept.rs`
+- **`start_worker_info_monitor`** - Found in: `metrics.rs`
+- **`state_table_count`** - Found in: `metrics.rs`
+- **`state_table_ids`** - Found in: `metrics.rs`
+- **`storage_branched_sst_count`** - Found in: `metrics.rs`
+- **`storage_checkpoint_version_id`** - Found in: `metrics.rs`
+- **`storage_commit_write_throughput`** - Found in: `metrics.rs`
+- **`storage_compact_level_compression_ratio`** - Found in: `metrics.rs`
+- **`storage_compact_pending_bytes`** - Found in: `metrics.rs`
+- **`storage_compact_task_batch_count`** - Found in: `metrics.rs`
+- **`storage_compact_task_file_count`** - Found in: `metrics.rs`
+- **`storage_compact_task_size`** - Found in: `metrics.rs`
+- **`storage_compact_task_trivial_move_sst_count`** - Found in: `metrics.rs`
+- **`storage_compaction_event_consumed_latency`** - Found in: `metrics.rs`
+- **`storage_compaction_event_loop_iteration_latency`** - Found in: `metrics.rs`
+- **`storage_compaction_group_count`** - Found in: `metrics.rs`
+- **`storage_compaction_group_file_count`** - Found in: `metrics.rs`
+- **`storage_compaction_group_size`** - Found in: `metrics.rs`
+- **`storage_compaction_group_throughput`** - Found in: `metrics.rs`
+- **`storage_current_version_id`** - Found in: `metrics.rs`
+- **`storage_current_version_object_count`** - Found in: `metrics.rs`
+- **`storage_current_version_object_size`** - Found in: `metrics.rs`
+- **`storage_delta_log_count`** - Found in: `metrics.rs`
+- **`storage_full_gc_candidate_object_count`** - Found in: `metrics.rs`
+- **`storage_full_gc_selected_object_count`** - Found in: `metrics.rs`
+- **`storage_full_gc_trigger_count`** - Found in: `metrics.rs`
+- **`storage_level_compact_cnt`** - Found in: `metrics.rs`
+- **`storage_level_compact_frequency`** - Found in: `metrics.rs`
+- **`storage_level_compact_task_cnt`** - Found in: `metrics.rs`
+- **`storage_level_sst_num`** - Found in: `metrics.rs`
+- **`storage_level_total_file_size`** - Found in: `metrics.rs`
+- **`storage_materialized_view_stats`** - Found in: `metrics.rs`
+- **`storage_max_committed_epoch`** - Found in: `metrics.rs`
+- **`storage_merge_compaction_group_count`** - Found in: `metrics.rs`
+- **`storage_min_committed_epoch`** - Found in: `metrics.rs`
+- **`storage_min_pinned_version_id`** - Found in: `metrics.rs`
+- **`storage_min_safepoint_version_id`** - Found in: `metrics.rs`
+- **`storage_old_version_object_count`** - Found in: `metrics.rs`
+- **`storage_old_version_object_size`** - Found in: `metrics.rs`
+- **`storage_skip_compact_frequency`** - Found in: `metrics.rs`
+- **`storage_split_compaction_group_count`** - Found in: `metrics.rs`
+- **`storage_stale_object_count`** - Found in: `metrics.rs`
+- **`storage_stale_object_size`** - Found in: `metrics.rs`
+- **`storage_state_table_count`** - Found in: `metrics.rs`
+- **`storage_table_change_log_object_count`** - Found in: `metrics.rs`
+- **`storage_table_change_log_object_size`** - Found in: `metrics.rs`
+- **`storage_time_travel_object_count`** - Found in: `metrics.rs`
+- **`storage_time_travel_version_replay_latency`** - Found in: `metrics.rs`
+- **`storage_total_object_count`** - Found in: `metrics.rs`
+- **`storage_total_object_size`** - Found in: `metrics.rs`
+- **`storage_version_checkpoint_latency`** - Found in: `metrics.rs`
+- **`storage_version_size`** - Found in: `metrics.rs`
+- **`storage_version_stats`** - Found in: `metrics.rs`
+- **`storage_write_stop_compaction_groups`** - Found in: `metrics.rs`
+- **`stream_cdc_scan`** - Found in: `ddl_controller.rs`
+- **`stream_ctx`** - Found in: `ddl_controller.rs`
+- **`stream_graph_visitor`** - Found in: `ddl_controller.rs`
+- **`stream_job`** - Found in: `ddl_controller.rs`
+- **`stream_job_fragments`** - Found in: `ddl_controller.rs`
+- **`stream_job_id`** - Found in: `ddl_controller.rs`
+- **`stream_manager`** - Found in: `ddl_controller.rs`
+- **`stream_node`** - Found in: `ddl_controller.rs`
+- **`stream_plan`** - Found in: `ddl_controller.rs`
+- **`stream_scan_fragment`** - Found in: `ddl_controller.rs`
+- **`streaming_job`** - Found in: `ddl_controller.rs`
+- **`subscription_id`** - Found in: `ddl_controller.rs`
+- **`system_param`** - Found in: `ddl_controller.rs`
+- **`system_params_reader`** - Found in: `ddl_controller.rs`
+
+### T
+
+- **`Table`** - Found in: `ddl_controller.rs`
+- **`TableFragments`** - Found in: `ddl_controller.rs`
+- **`TableId`** - Found in: `ddl_controller.rs`
+- **`TableJobType`** - Found in: `ddl_controller.rs`
+- **`TableParallelism`** - Found in: `ddl_controller.rs`
+- **`table`** - Found in: `ddl_controller.rs`
+- **`table_catalog`** - Found in: `ddl_controller.rs`
+- **`table_change_log_object_count`** - Found in: `metrics.rs`
+- **`table_change_log_object_size`** - Found in: `metrics.rs`
+- **`table_compaction_group_id_mapping`** - Found in: `metrics.rs`
+- **`table_fragments`** - Found in: `ddl_controller.rs`
+- **`table_id`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`table_id_map`** - Found in: `ddl_controller.rs`
+- **`table_id_str`** - Found in: `metrics.rs`
+- **`table_info`** - Found in: `metrics.rs`
+- **`table_name`** - Found in: `metrics.rs`
+- **`table_name_and_type_mapping`** - Found in: `metrics.rs`
+- **`table_parallelism`** - Found in: `ddl_controller.rs`
+- **`table_stream_job`** - Found in: `ddl_controller.rs`
+- **`table_type`** - Found in: `metrics.rs`
+- **`table_write_throughput`** - Found in: `metrics.rs`
+- **`target_replace_info`** - Found in: `ddl_controller.rs`
+- **`target_table`** - Found in: `ddl_controller.rs`
+- **`task_type`** - Found in: `metrics.rs`
+- **`thiserror_ext`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`tick`** - Found in: `metrics.rs`
+- **`time_after_last_observation`** - Found in: `metrics.rs`
+- **`time_travel_object_count`** - Found in: `metrics.rs`
+- **`time_travel_version_replay_latency`** - Found in: `metrics.rs`
+- **`timeout_ms`** - Found in: `ddl_controller.rs`
+- **`timestamp`** - Found in: `metrics.rs`
+- **`tmp_id`** - Found in: `ddl_controller.rs`
+- **`tmp_job_id`** - Found in: `ddl_controller.rs`
+- **`to_change_streaming_job_id`** - Found in: `ddl_controller.rs`
+- **`to_expr_context`** - Found in: `ddl_controller.rs`
+- **`to_owned`** - Found in: `metrics.rs`
+- **`to_remove_source_id`** - Found in: `ddl_controller.rs`
+- **`to_remove_state_table_id`** - Found in: `ddl_controller.rs`
+- **`to_string`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`to_u64`** - Found in: `ddl_controller.rs`
+- **`to_vec`** - Found in: `ddl_controller.rs`
+- **`todo`** - Found in: `ddl_controller.rs`
+- **`total_object_count`** - Found in: `metrics.rs`
+- **`total_object_size`** - Found in: `metrics.rs`
+- **`try_abort_creating_streaming_job`** - Found in: `ddl_controller.rs`
+- **`try_abort_replacing_streaming_job`** - Found in: `ddl_controller.rs`
+- **`try_into`** - Found in: `ddl_controller.rs`
+
+### U
+
+- **`Union`** - Found in: `ddl_controller.rs`
+- **`UserId`** - Found in: `ddl_controller.rs`
+- **`unbounded_channel`** - Found in: `ddl_controller.rs`
+- **`union_fragment`** - Found in: `ddl_controller.rs`
+- **`union_fragment_for_table`** - Found in: `ddl_controller.rs`
+- **`unique_identity`** - Found in: `ddl_controller.rs`
+- **`unwrap`** - Found in: `ddl_controller.rs`, `metrics.rs`
+- **`unwrap_or`** - Found in: `ddl_controller.rs`
+- **`unwrap_or_else`** - Found in: `metrics.rs`
+- **`updated_sink_catalogs`** - Found in: `ddl_controller.rs`
+- **`upstream_actor_id`** - Found in: `ddl_controller.rs`
+- **`upstream_actor_location`** - Found in: `ddl_controller.rs`
+- **`upstream_actors`** - Found in: `ddl_controller.rs`
+- **`upstream_dispatcher_type`** - Found in: `ddl_controller.rs`
+- **`upstream_fragment_downstreams`** - Found in: `ddl_controller.rs`
+- **`upstream_fragment_id`** - Found in: `ddl_controller.rs`
+- **`upstream_lag`** - Found in: `metrics.rs`
+- **`upstream_mv_table_id_to_backfill_epoch`** - Found in: `ddl_controller.rs`
+- **`upstream_root_fragments`** - Found in: `ddl_controller.rs`
+- **`upstream_table_ids`** - Found in: `ddl_controller.rs`
+- **`uri`** - Found in: `intercept.rs`
+
+### V
+
+- **`View`** - Found in: `ddl_controller.rs`
+- **`ViewId`** - Found in: `ddl_controller.rs`
+- **`VnodeCountCompat`** - Found in: `ddl_controller.rs`
+- **`validate_cdc_table`** - Found in: `ddl_controller.rs`
+- **`validate_cdc_table_inner`** - Found in: `ddl_controller.rs`
+- **`validate_connection`** - Found in: `ddl_controller.rs`
+- **`validate_cross_db_snapshot_backfill`** - Found in: `ddl_controller.rs`
+- **`validate_sink`** - Found in: `ddl_controller.rs`
+- **`values`** - Found in: `ddl_controller.rs`
+- **`version_checkpoint_latency`** - Found in: `metrics.rs`
+- **`version_size`** - Found in: `metrics.rs`
+- **`version_stats`** - Found in: `metrics.rs`
+- **`view_id`** - Found in: `ddl_controller.rs`
+- **`visit_stream_node`** - Found in: `ddl_controller.rs`
+- **`visit_stream_node_cont_mut`** - Found in: `ddl_controller.rs`
+- **`vnode_count`** - Found in: `ddl_controller.rs`
+
+### W
+
+- **`WaitVersion`** - Found in: `ddl_controller.rs`
+- **`WithOptionsSecResolved`** - Found in: `ddl_controller.rs`
+- **`WorkerId`** - Found in: `metrics.rs`
+- **`WorkerType`** - Found in: `metrics.rs`
+- **`wait`** - Found in: `ddl_controller.rs`
+- **`wait_streaming_job_finished`** - Found in: `ddl_controller.rs`
+- **`will`** - Found in: `ddl_controller.rs`
+- **`with`** - Found in: `metrics.rs`
+- **`with_context`** - Found in: `ddl_controller.rs`
+- **`with_downstreams`** - Found in: `ddl_controller.rs`
+- **`with_label_values`** - Found in: `intercept.rs`, `metrics.rs`
+- **`with_upstreams`** - Found in: `ddl_controller.rs`
+- **`with_upstreams_and_downstreams`** - Found in: `ddl_controller.rs`
+- **`worker_addr`** - Found in: `metrics.rs`
+- **`worker_addr_mapping`** - Found in: `metrics.rs`
+- **`worker_id`** - Found in: `metrics.rs`
+- **`worker_node`** - Found in: `metrics.rs`
+- **`worker_nodes`** - Found in: `metrics.rs`
+- **`worker_num`** - Found in: `metrics.rs`
+- **`worker_type`** - Found in: `metrics.rs`
+- **`write_stop_compaction_groups`** - Found in: `metrics.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

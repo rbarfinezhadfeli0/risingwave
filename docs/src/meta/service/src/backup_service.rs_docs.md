@@ -1,0 +1,182 @@
+# Documentation: backup_service.rs
+
+## File Metadata
+- **Path:** `src/meta/service/src/backup_service.rs`
+- **Type:** .rs
+- **Size:** 2799 characters, 79 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::ops::Deref;
+
+use risingwave_pb::backup_service::backup_service_server::BackupService;
+use risingwave_pb::backup_service::{
+    BackupMetaRequest, BackupMetaResponse, DeleteMetaSnapshotRequest, DeleteMetaSnapshotResponse,
+    GetBackupJobStatusRequest, GetBackupJobStatusResponse, GetMetaSnapshotManifestRequest,
+    GetMetaSnapshotManifestResponse,
+};
+use tonic::{Request, Response, Status};
+
+use crate::backup_restore::BackupManagerRef;
+
+pub struct BackupServiceImpl {
+    backup_manager: BackupManagerRef,
+}
+
+impl BackupServiceImpl {
+    pub fn new(backup_manager: BackupManagerRef) -> Self {
+        Self { backup_manager }
+    }
+}
+
+#[async_trait::async_trait]
+impl BackupService for BackupServiceImpl {
+    async fn backup_meta(
+        &self,
+        request: Request<BackupMetaRequest>,
+    ) -> Result<Response<BackupMetaResponse>, Status> {
+        let remarks = request.into_inner().remarks;
+        let job_id = self.backup_manager.start_backup_job(remarks).await?;
+        Ok(Response::new(BackupMetaResponse { job_id }))
+    }
+
+    async fn get_backup_job_status(
+        &self,
+        request: Request<GetBackupJobStatusRequest>,
+    ) -> Result<Response<GetBackupJobStatusResponse>, Status> {
+        let job_id = request.into_inner().job_id;
+        let (job_status, message) = self.backup_manager.get_backup_job_status(job_id);
+        Ok(Response::new(GetBackupJobStatusResponse {
+            job_id,
+            job_status: job_status as _,
+            message,
+        }))
+    }
+
+    async fn delete_meta_snapshot(
+        &self,
+        request: Request<DeleteMetaSnapshotRequest>,
+    ) -> Result<Response<DeleteMetaSnapshotResponse>, Status> {
+        let snapshot_ids = request.into_inner().snapshot_ids;
+        self.backup_manager.delete_backups(&snapshot_ids).await?;
+        Ok(Response::new(DeleteMetaSnapshotResponse {}))
+    }
+
+    async fn get_meta_snapshot_manifest(
+        &self,
+        _request: Request<GetMetaSnapshotManifestRequest>,
+    ) -> Result<Response<GetMetaSnapshotManifestResponse>, Status> {
+        Ok(Response::new(GetMetaSnapshotManifestResponse {
+            manifest: Some(self.backup_manager.manifest().deref().into()),
+        }))
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`backup_service.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 79
+- Total characters: 2799
+- Identifiers found: 34
+
+### Extracted Identifiers
+
+The following 34 identifiers were extracted from this file:
+
+- `BackupManagerRef`
+- `BackupMetaRequest`
+- `BackupMetaResponse`
+- `BackupService`
+- `BackupServiceImpl`
+- `DeleteMetaSnapshotRequest`
+- `DeleteMetaSnapshotResponse`
+- `GetBackupJobStatusRequest`
+- `GetBackupJobStatusResponse`
+- `GetMetaSnapshotManifestRequest`
+- `GetMetaSnapshotManifestResponse`
+- `RisingWave`
+- `Some`
+- `async_trait`
+- `backup_manager`
+- `backup_meta`
+- `backup_restore`
+- `backup_service`
+- `backup_service_server`
+- `delete_backups`
+- `delete_meta_snapshot`
+- `deref`
+- `get_backup_job_status`
+- `get_meta_snapshot_manifest`
+- `into`
+- `into_inner`
+- `job_id`
+- `job_status`
+- `let`
+- `manifest`
+- `new`
+- `risingwave_pb`
+- `snapshot_ids`
+- `start_backup_job`
+
+## Code Structure
+
+### Functions/Methods (5 found)
+
+- `new()`
+- `backup_meta()`
+- `get_backup_job_status()`
+- `delete_meta_snapshot()`
+- `get_meta_snapshot_manifest()`
+
+### Types/Classes (1 found)
+
+- `BackupServiceImpl`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

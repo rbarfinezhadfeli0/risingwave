@@ -1,0 +1,314 @@
+# Documentation: privilege.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/handler/privilege.rs`
+- **Type:** .rs
+- **Size:** 6516 characters, 192 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use risingwave_common::acl::AclMode;
+use risingwave_pb::user::grant_privilege::PbObject;
+
+use crate::catalog::OwnedByUserCatalog;
+use crate::error::ErrorCode::PermissionDenied;
+use crate::error::Result;
+use crate::session::SessionImpl;
+use crate::user::UserId;
+
+#[derive(Debug)]
+pub struct ObjectCheckItem {
+    owner: UserId,
+    mode: AclMode,
+    // todo: change it to object id.
+    object: PbObject,
+}
+
+impl ObjectCheckItem {
+    pub fn new(owner: UserId, mode: AclMode, object: PbObject) -> Self {
+        Self {
+            owner,
+            mode,
+            object,
+        }
+    }
+}
+
+impl SessionImpl {
+    /// Check whether the user of the current session has privileges in `items`.
+    pub fn check_privileges(&self, items: &[ObjectCheckItem]) -> Result<()> {
+        let user_reader = self.env().user_info_reader();
+        let reader = user_reader.read_guard();
+
+        if let Some(user) = reader.get_user_by_name(&self.user_name()) {
+            if user.is_super {
+                return Ok(());
+            }
+            for item in items {
+                if item.owner == user.id {
+                    continue;
+                }
+                let has_privilege = user.has_privilege(&item.object, item.mode);
+                if !has_privilege {
+                    return Err(PermissionDenied("Do not have the privilege".to_owned()).into());
+                }
+            }
+        } else {
+            return Err(PermissionDenied("Session user is invalid".to_owned()).into());
+        }
+
+        Ok(())
+    }
+
+    /// Returns `true` if the user of the current session is a super user.
+    pub fn is_super_user(&self) -> bool {
+        let reader = self.env().user_info_reader().read_guard();
+
+        if let Some(info) = reader.get_user_by_name(&self.user_name()) {
+            info.is_super
+        } else {
+            false
+        }
+    }
+
+    /// Check whether the user of the current session has the privilege to drop or alter the
+    /// relation `relation` in the schema with name `schema_name`.
+    ///
+    /// Note that the right to drop or alter in PostgreSQL is special and not covered by the general
+    /// `GRANT`s.
+    ///
+    /// > The right to drop an object, or to alter its definition in any way, is not treated as a
+    /// > grantable privilege; it is inherent in the owner, and cannot be granted or revoked.
+    /// >
+    /// > Reference: <https://www.postgresql.org/docs/current/sql-grant.html>
+    pub fn check_privilege_for_drop_alter(
+        &self,
+        schema_name: &str,
+        relation: &impl OwnedByUserCatalog,
+    ) -> Result<()> {
+        let schema_owner = self
+            .env()
+            .catalog_reader()
+            .read_guard()
+            .get_schema_by_name(&self.database(), schema_name)
+            .unwrap()
+            .owner();
+
+        // https://www.postgresql.org/docs/current/sql-droptable.html
+        if self.user_id() != relation.owner()
+            && self.user_id() != schema_owner
+            && !self.is_super_user()
+        {
+            return Err(PermissionDenied(
+                "Only the relation owner, the schema owner, and superuser can drop or alter a relation.".to_owned(),
+            )
+            .into());
+        }
+
+        Ok(())
+    }
+
+    /// Check whether the user of the current session has the privilege to drop or alter the
+    /// `db_schema`, which is either a database or schema.
+    /// > Only the owner of the database, or a superuser, can drop a database.
+    /// >
+    /// > Reference: <https://www.postgresql.org/docs/current/manage-ag-dropdb.html>
+    /// >
+    /// > A schema can only be dropped by its owner or a superuser.
+    /// >
+    /// > Reference: <https://www.postgresql.org/docs/current/sql-dropschema.html>
+    pub fn check_privilege_for_drop_alter_db_schema(
+        &self,
+        db_schema: &impl OwnedByUserCatalog,
+    ) -> Result<()> {
+        if self.user_id() != db_schema.owner() && !self.is_super_user() {
+            return Err(PermissionDenied(
+                "Only the owner, and superuser can drop or alter a schema or database.".to_owned(),
+            )
+            .into());
+        }
+
+        Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use risingwave_common::catalog::{DEFAULT_DATABASE_NAME, DEFAULT_SUPER_USER_ID};
+
+    use super::*;
+    use crate::test_utils::LocalFrontend;
+
+    #[tokio::test]
+    async fn test_check_privileges() {
+        let frontend = LocalFrontend::new(Default::default()).await;
+        let session = frontend.session_ref();
+        let catalog_reader = session.env().catalog_reader();
+        frontend.run_sql("CREATE SCHEMA schema").await.unwrap();
+
+        let schema = catalog_reader
+            .read_guard()
+            .get_schema_by_name(DEFAULT_DATABASE_NAME, "schema")
+            .unwrap()
+            .clone();
+        let check_items = vec![ObjectCheckItem::new(
+            DEFAULT_SUPER_USER_ID,
+            AclMode::Create,
+            PbObject::SchemaId(schema.id()),
+        )];
+        assert!(&session.check_privileges(&check_items).is_ok());
+
+        frontend
+            .run_sql(
+                "CREATE USER user WITH NOSUPERUSER PASSWORD 'md5827ccb0eea8a706c4c34a16891f84e7b'",
+            )
+            .await
+            .unwrap();
+        let database = DEFAULT_DATABASE_NAME.to_owned();
+        let user_name = "user".to_owned();
+        let user_id = {
+            let user_reader = session.env().user_info_reader();
+            user_reader
+                .read_guard()
+                .get_user_by_name("user")
+                .unwrap()
+                .id
+        };
+        let session = frontend.session_user_ref(database, user_name, user_id);
+        assert!(&session.check_privileges(&check_items).is_err());
+
+        frontend
+            .run_sql("GRANT CREATE ON SCHEMA schema TO user")
+            .await
+            .unwrap();
+        assert!(&session.check_privileges(&check_items).is_ok());
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`privilege.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 192
+- Total characters: 6516
+- Identifiers found: 52
+
+### Extracted Identifiers
+
+The following 52 identifiers were extracted from this file:
+
+- `AclMode`
+- `Err`
+- `ErrorCode`
+- `LocalFrontend`
+- `ObjectCheckItem`
+- `OwnedByUserCatalog`
+- `PbObject`
+- `PermissionDenied`
+- `RisingWave`
+- `SchemaId`
+- `SessionImpl`
+- `Some`
+- `UserId`
+- `catalog_reader`
+- `cfg`
+- `check_items`
+- `check_privilege_for_drop_alter`
+- `check_privilege_for_drop_alter_db_schema`
+- `check_privileges`
+- `clone`
+- `database`
+- `db_schema`
+- `default`
+- `derive`
+- `env`
+- `get_schema_by_name`
+- `get_user_by_name`
+- `grant_privilege`
+- `has_privilege`
+- `into`
+- `is_err`
+- `is_ok`
+- `is_super`
+- `is_super_user`
+- `new`
+- `owner`
+- `read_guard`
+- `risingwave_common`
+- `risingwave_pb`
+- `run_sql`
+- `schema_name`
+- `schema_owner`
+- `session_ref`
+- `session_user_ref`
+- `test_check_privileges`
+- `test_utils`
+- `to_owned`
+- `unwrap`
+- `user_id`
+- `user_info_reader`
+
+_(... and 2 more)_
+
+## Code Structure
+
+### Functions/Methods (6 found)
+
+- `new()`
+- `check_privileges()`
+- `is_super_user()`
+- `check_privilege_for_drop_alter()`
+- `check_privilege_for_drop_alter_db_schema()`
+- `test_check_privileges()`
+
+### Types/Classes (1 found)
+
+- `ObjectCheckItem`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

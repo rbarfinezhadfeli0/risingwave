@@ -1,0 +1,925 @@
+# Keyword Index: generic
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 839
+
+## Keywords (A-Z)
+
+### A
+
+- **`AGG1`** - Found in: `agg.rs`
+- **`AGG2`** - Found in: `agg.rs`
+- **`Agg`** - Found in: `agg.rs`
+- **`AggCall`** - Found in: `agg.rs`
+- **`AggCallState`** - Found in: `agg.rs`
+- **`AggType`** - Found in: `agg.rs`
+- **`Aggregate`** - Found in: `over_window.rs`
+- **`Aggregate2`** - Found in: `over_window.rs`
+- **`AliasedExpr`** - Found in: `project.rs`
+- **`ApproxPercentile`** - Found in: `agg.rs`
+- **`Array`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `agg.rs` (and 6 more)
+- **`ArrayAgg`** - Found in: `agg.rs`
+- **`AsOf`** - Found in: `table_scan.rs`, `source.rs`
+- **`AsofInner`** - Found in: `join.rs`
+- **`AsofLeftOuter`** - Found in: `join.rs`
+- **`AzblobFileScan`** - Found in: `file_scan.rs`
+- **`accesses`** - Found in: `source.rs`
+- **`account_key`** - Found in: `file_scan.rs`
+- **`account_name`** - Found in: `file_scan.rs`
+- **`add_column`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `join.rs`, `dynamic_filter.rs`
+- **`add_constant_columns`** - Found in: `join.rs`, `filter.rs`
+- **`add_expr`** - Found in: `project.rs`
+- **`add_functional_dependency`** - Found in: `agg.rs`, `join.rs`, `expand.rs`
+- **`add_functional_dependency_by_column_indices`** - Found in: `hop_window.rs`, `join.rs`, `filter.rs`
+- **`add_order_column`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `join.rs`, `dynamic_filter.rs`
+- **`add_which_join_key_to_pk`** - Found in: `join.rs`
+- **`agg_call`** - Found in: `agg.rs`
+- **`agg_call_state`** - Found in: `agg.rs`
+- **`agg_calls`** - Found in: `agg.rs`
+- **`agg_calls_pretty`** - Found in: `agg.rs`
+- **`agg_kind`** - Found in: `agg.rs`
+- **`agg_type`** - Found in: `over_window.rs`, `agg.rs`
+- **`agg_type_ok`** - Found in: `agg.rs`
+- **`agg_types`** - Found in: `agg.rs`
+- **`all`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `project.rs`, `dedup.rs`
+- **`all_equal`** - Found in: `over_window.rs`, `agg.rs`
+- **`all_local_aggs_are_stateless`** - Found in: `agg.rs`
+- **`allow`** - Found in: `table_scan.rs`, `sys_scan.rs`, `project.rs`, `insert.rs`, `file_scan.rs`
+- **`alternate`** - Found in: `over_window.rs`
+- **`always_true`** - Found in: `agg.rs`
+- **`and_then`** - Found in: `hop_window.rs`, `agg.rs`
+- **`any`** - Found in: `project.rs`, `join.rs`
+- **`append_only`** - Found in: `table_scan.rs`, `agg.rs`, `cdc_scan.rs`
+- **`append_only_state_type`** - Found in: `agg.rs`
+- **`as_dependencies`** - Found in: `agg.rs`, `expand.rs`
+- **`as_eq_cond`** - Found in: `join.rs`, `filter.rs`
+- **`as_eq_const`** - Found in: `join.rs`, `filter.rs`
+- **`as_expr_unless_true`** - Found in: `agg.rs`
+- **`as_of`** - Found in: `table_scan.rs`, `source.rs`
+- **`as_ref`** - Found in: `source.rs`
+- **`ascending`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `join.rs`, `dynamic_filter.rs`
+- **`assert_eq`** - Found in: `hop_window.rs`, `agg.rs`, `project.rs`, `dynamic_filter.rs`
+- **`assert_input_ref`** - Found in: `project.rs`
+- **`auto_impl`** - Found in: `mod.rs`
+- **`azblob_file_scan`** - Found in: `file_scan.rs`
+
+### B
+
+- **`BatchPlanRef`** - Found in: `hop_window.rs`, `agg.rs`, `project_set.rs`
+- **`Both`** - Found in: `join.rs`
+- **`BuildFragmentGraphState`** - Found in: `agg.rs`
+- **`Builtin`** - Found in: `agg.rs`
+- **`borrow`** - Found in: `share.rs`
+- **`borrow_mut`** - Found in: `share.rs`
+- **`build`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `project.rs`, `join.rs` (and 1 more)
+
+### C
+
+- **`CdcScan`** - Found in: `cdc_scan.rs`
+- **`CdcScanOptions`** - Found in: `cdc_scan.rs`
+- **`CdcTableDesc`** - Found in: `cdc_scan.rs`
+- **`ChangeLog`** - Found in: `changelog.rs`
+- **`ColIndexMapping`** - Found in: `over_window.rs`, `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `agg.rs` (and 7 more)
+- **`ColIndexMappingRewriteExt`** - Found in: `over_window.rs`, `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `agg.rs` (and 5 more)
+- **`ColumnCatalog`** - Found in: `source.rs`, `insert.rs`
+- **`ColumnDesc`** - Found in: `mysql_query.rs`, `table_scan.rs`, `sys_scan.rs`, `source.rs`, `postgres_query.rs` (and 3 more)
+- **`ColumnId`** - Found in: `mysql_query.rs`, `table_scan.rs`, `sys_scan.rs`, `postgres_query.rs`, `log_scan.rs` (and 2 more)
+- **`ColumnOrder`** - Found in: `over_window.rs`, `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `log_scan.rs` (and 1 more)
+- **`ColumnOrderDisplay`** - Found in: `over_window.rs`, `agg.rs`
+- **`ConditionDisplay`** - Found in: `agg.rs`, `filter.rs`, `dynamic_filter.rs`
+- **`CreateSharedSource`** - Found in: `source.rs`
+- **`CreateTable`** - Found in: `source.rs`
+- **`CteRef`** - Found in: `cte_ref.rs`
+- **`call`** - Found in: `project.rs`
+- **`call_index`** - Found in: `agg.rs`
+- **`can_push_left_from_filter`** - Found in: `join.rs`
+- **`can_push_left_from_on`** - Found in: `join.rs`
+- **`can_push_on_from_filter`** - Found in: `join.rs`
+- **`can_push_right_from_filter`** - Found in: `join.rs`
+- **`can_push_right_from_on`** - Found in: `join.rs`
+- **`can_two_phase_agg`** - Found in: `agg.rs`
+- **`cdc_scan`** - Found in: `mod.rs`
+- **`cdc_table_desc`** - Found in: `cdc_scan.rs`
+- **`chain`** - Found in: `hop_window.rs`, `agg.rs`, `join.rs`
+- **`changelog_op`** - Found in: `changelog.rs`
+- **`changelog_row_id`** - Found in: `changelog.rs`
+- **`check_expr_type`** - Found in: `project.rs`
+- **`checked_mul_int`** - Found in: `hop_window.rs`
+- **`childless_record`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `delete.rs`, `changelog.rs` (and 8 more)
+- **`chunk_size`** - Found in: `sys_scan.rs`, `log_scan.rs`
+- **`clause_text`** - Found in: `agg.rs`
+- **`clone`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 27 more)
+- **`clone_with_left_right`** - Found in: `dynamic_filter.rs`
+- **`cloned`** - Found in: `table_scan.rs`, `log_scan.rs`, `expand.rs`
+- **`col_idx`** - Found in: `table_scan.rs`
+- **`col_num`** - Found in: `table_scan.rs`, `sys_scan.rs`, `cdc_scan.rs`
+- **`collect`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 14 more)
+- **`collect_input_refs`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`collect_vec`** - Found in: `hop_window.rs`, `agg.rs`, `cte_ref.rs`, `join.rs`, `expand.rs`
+- **`column_catalog`** - Found in: `source.rs`
+- **`column_cnt`** - Found in: `agg.rs`
+- **`column_desc`** - Found in: `source.rs`, `insert.rs`
+- **`column_descs`** - Found in: `table_scan.rs`, `sys_scan.rs`, `cdc_scan.rs`
+- **`column_id`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`column_index`** - Found in: `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `agg.rs`, `log_scan.rs` (and 1 more)
+- **`column_index_mapping`** - Found in: `over_window.rs`, `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `changelog.rs` (and 3 more)
+- **`column_indices`** - Found in: `insert.rs`
+- **`column_mapping`** - Found in: `agg.rs`
+- **`column_names`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`column_names_with_table_prefix`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`column_order`** - Found in: `over_window.rs`, `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `cdc_scan.rs`
+- **`column_orders`** - Found in: `top_n.rs`, `agg.rs`
+- **`column_subsets`** - Found in: `expand.rs`
+- **`column_subsets_pretty`** - Found in: `expand.rs`
+- **`columns`** - Found in: `mysql_query.rs`, `table_scan.rs`, `agg.rs`, `postgres_query.rs`, `join.rs` (and 2 more)
+- **`columns_fields`** - Found in: `top_n.rs`
+- **`columns_monotonicity`** - Found in: `cdc_scan.rs`
+- **`columns_pretty`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`comparator`** - Found in: `dynamic_filter.rs`
+- **`composite`** - Found in: `hop_window.rs`, `join.rs`
+- **`concat`** - Found in: `join.rs`
+- **`concat_schema`** - Found in: `join.rs`, `dynamic_filter.rs`
+- **`condition_display`** - Found in: `dynamic_filter.rs`
+- **`config`** - Found in: `agg.rs`
+- **`contains`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `agg.rs` (and 3 more)
+- **`copied`** - Found in: `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `hop_window.rs`, `project.rs`
+- **`count_nows`** - Found in: `join.rs`
+- **`count_star`** - Found in: `agg.rs`
+- **`create`** - Found in: `join.rs`
+- **`create_table_builder`** - Found in: `agg.rs`
+- **`cte_ref`** - Found in: `mod.rs`
+- **`ctx`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 28 more)
+- **`current_fd`** - Found in: `expand.rs`
+
+### D
+
+- **`DataType`** - Found in: `over_window.rs`, `hop_window.rs`, `delete.rs`, `agg.rs`, `changelog.rs` (and 8 more)
+- **`DatumToProtoExt`** - Found in: `agg.rs`
+- **`Dedup`** - Found in: `dedup.rs`
+- **`Delete`** - Found in: `delete.rs`
+- **`DenseRank`** - Found in: `over_window.rs`
+- **`Desc`** - Found in: `table_scan.rs`
+- **`DistillUnit`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `delete.rs`, `changelog.rs` (and 9 more)
+- **`DynamicFilter`** - Found in: `dynamic_filter.rs`
+- **`data_type`** - Found in: `mysql_query.rs`, `hop_window.rs`, `agg.rs`, `source.rs`, `postgres_query.rs` (and 5 more)
+- **`debug`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `agg.rs`, `intersect.rs` (and 9 more)
+- **`debug_assert`** - Found in: `top_n.rs`, `source.rs`, `join.rs`, `dedup.rs`
+- **`debug_struct`** - Found in: `over_window.rs`
+- **`decompose`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `agg.rs`, `project_set.rs` (and 3 more)
+- **`dedup_cols`** - Found in: `dedup.rs`
+- **`dedup_cols_pretty`** - Found in: `dedup.rs`
+- **`deduped_input_pk_indices`** - Found in: `join.rs`
+- **`default`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `project.rs`, `join.rs` (and 2 more)
+- **`default_columns`** - Found in: `insert.rs`
+- **`degree_column_field`** - Found in: `join.rs`
+- **`degree_table_catalog_builder`** - Found in: `join.rs`
+- **`degree_table_dist_keys`** - Found in: `join.rs`
+- **`derive`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 27 more)
+- **`derive_window_start_and_end_exprs`** - Found in: `hop_window.rs`
+- **`descending`** - Found in: `agg.rs`
+- **`direct_args`** - Found in: `agg.rs`
+- **`disable_backfill`** - Found in: `cdc_scan.rs`
+- **`display`** - Found in: `top_n.rs`, `hop_window.rs`, `delete.rs`, `agg.rs`, `filter.rs` (and 3 more)
+- **`dist_column_indices`** - Found in: `top_n.rs`, `agg.rs`, `dynamic_filter.rs`
+- **`dist_key`** - Found in: `agg.rs`, `project.rs`
+- **`dist_keys`** - Found in: `dynamic_filter.rs`
+- **`distill`** - Found in: `top_n.rs`, `hop_window.rs`
+- **`distill_with_name`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `delete.rs`, `changelog.rs` (and 9 more)
+- **`distinct_col`** - Found in: `agg.rs`
+- **`distinct_key`** - Found in: `agg.rs`
+- **`distinct_ok`** - Found in: `agg.rs`
+- **`distribution`** - Found in: `top_n.rs`, `agg.rs`, `mod.rs`, `dynamic_filter.rs`
+- **`distribution_key`** - Found in: `table_scan.rs`, `log_scan.rs`
+- **`dk_indices_in_jk`** - Found in: `join.rs`
+- **`dynamic_filter`** - Found in: `mod.rs`
+
+### E
+
+- **`EitherOrBoth`** - Found in: `join.rs`
+- **`EnumAsInner`** - Found in: `now.rs`
+- **`EqJoinPredicate`** - Found in: `mod.rs`, `join.rs`
+- **`Err`** - Found in: `agg.rs`, `project.rs`
+- **`ErrorCode`** - Found in: `agg.rs`
+- **`Except`** - Found in: `except.rs`
+- **`Expand`** - Found in: `expand.rs`
+- **`ExprDisplay`** - Found in: `project_set.rs`, `project.rs`
+- **`ExprError`** - Found in: `hop_window.rs`
+- **`ExprImpl`** - Found in: `over_window.rs`, `table_scan.rs`, `hop_window.rs`, `agg.rs`, `project_set.rs` (and 4 more)
+- **`ExprRewriter`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project_set.rs`, `project.rs` (and 4 more)
+- **`ExprType`** - Found in: `hop_window.rs`, `project.rs`, `dynamic_filter.rs`
+- **`ExprVisitor`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project_set.rs`, `project.rs` (and 4 more)
+- **`educe`** - Found in: `mysql_query.rs`, `table_scan.rs`, `sys_scan.rs`, `delete.rs`, `source.rs` (and 7 more)
+- **`either_or_both`** - Found in: `join.rs`
+- **`empty`** - Found in: `agg.rs`, `join.rs`
+- **`enable_two_phase`** - Found in: `agg.rs`
+- **`enable_two_phase_agg`** - Found in: `agg.rs`
+- **`end_idx`** - Found in: `hop_window.rs`
+- **`end_idx_in_output`** - Found in: `hop_window.rs`
+- **`entry`** - Found in: `agg.rs`
+- **`enum_as_inner`** - Found in: `now.rs`
+- **`enum_variant_names`** - Found in: `source.rs`, `file_scan.rs`
+- **`enumerate`** - Found in: `mysql_query.rs`, `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project_set.rs` (and 6 more)
+- **`eowc_window_column`** - Found in: `agg.rs`
+- **`epoch_range`** - Found in: `log_scan.rs`
+- **`eq_indexes`** - Found in: `join.rs`
+- **`eq_predicate`** - Found in: `join.rs`
+- **`exact_div`** - Found in: `hop_window.rs`
+- **`exclude_generated_columns`** - Found in: `source.rs`
+- **`exclude_iceberg_hidden_columns`** - Found in: `source.rs`
+- **`expect`** - Found in: `hop_window.rs`, `agg.rs`, `source.rs`, `project.rs`, `join.rs` (and 1 more)
+- **`expr_index`** - Found in: `project.rs`
+- **`expr_node`** - Found in: `dynamic_filter.rs`
+- **`exprs_for_display`** - Found in: `project.rs`
+- **`exprs_index`** - Found in: `project.rs`
+- **`exprs_len`** - Found in: `project.rs`
+- **`extend`** - Found in: `project_set.rs`, `join.rs`, `dynamic_filter.rs`, `expand.rs`
+- **`extra_keys`** - Found in: `agg.rs`
+- **`extract_if`** - Found in: `join.rs`
+
+### F
+
+- **`FIXME`** - Found in: `table_scan.rs`
+- **`FieldDisplay`** - Found in: `top_n.rs`, `agg.rs`, `dedup.rs`, `expand.rs`
+- **`FileFormat`** - Found in: `file_scan.rs`
+- **`FileScan`** - Found in: `file_scan.rs`
+- **`FileScanBackend`** - Found in: `file_scan.rs`
+- **`FileScanTask`** - Found in: `source.rs`
+- **`Filter`** - Found in: `filter.rs`
+- **`FirstValue`** - Found in: `agg.rs`
+- **`FixedBitSet`** - Found in: `table_scan.rs`, `project.rs`, `log_scan.rs`
+- **`FromStr`** - Found in: `cdc_scan.rs`
+- **`FsPageItem`** - Found in: `source.rs`
+- **`FullOuter`** - Found in: `join.rs`
+- **`FuncBuilder`** - Found in: `agg.rs`
+- **`FunctionCall`** - Found in: `table_scan.rs`, `hop_window.rs`, `project.rs`, `dynamic_filter.rs`
+- **`FunctionalDependencySet`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 27 more)
+- **`fd_set`** - Found in: `over_window.rs`, `hop_window.rs`, `agg.rs`, `join.rs`
+- **`field`** - Found in: `over_window.rs`
+- **`field_names`** - Found in: `project.rs`
+- **`fields`** - Found in: `top_n.rs`, `agg.rs`, `project_set.rs`, `project.rs`, `join.rs` (and 2 more)
+- **`fields_len`** - Found in: `recursive_union.rs`
+- **`fields_pretty`** - Found in: `hop_window.rs`, `agg.rs`, `intersect.rs`, `mod.rs`, `cte_ref.rs` (and 4 more)
+- **`fields_pretty_schema`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`file_format`** - Found in: `file_scan.rs`
+- **`file_list_node`** - Found in: `source.rs`
+- **`file_location`** - Found in: `file_scan.rs`
+- **`file_path`** - Found in: `source.rs`
+- **`file_scan`** - Found in: `mod.rs`, `file_scan.rs`
+- **`file_scan_task`** - Found in: `source.rs`
+- **`file_size`** - Found in: `source.rs`
+- **`filter`** - Found in: `agg.rs`
+- **`filter_map`** - Found in: `hop_window.rs`, `agg.rs`
+- **`finish`** - Found in: `over_window.rs`
+- **`flag_index`** - Found in: `expand.rs`
+- **`flat_map`** - Found in: `over_window.rs`
+- **`flatten`** - Found in: `join.rs`
+- **`fmt`** - Found in: `over_window.rs`, `agg.rs`, `project.rs`
+- **`for`** - Found in: `agg.rs`, `project_set.rs`, `project.rs`, `join.rs`
+- **`for_each`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `agg.rs` (and 6 more)
+- **`force_two_phase_agg`** - Found in: `agg.rs`
+- **`format_with`** - Found in: `over_window.rs`, `agg.rs`
+- **`from`** - Found in: `hop_window.rs`, `delete.rs`, `now.rs`, `insert.rs`, `dynamic_filter.rs` (and 1 more)
+- **`from_field_with_column_id`** - Found in: `source.rs`
+- **`from_iter`** - Found in: `table_scan.rs`, `log_scan.rs`
+- **`from_str`** - Found in: `cdc_scan.rs`
+- **`from_with_options`** - Found in: `cdc_scan.rs`
+- **`from_with_table_name_prefix`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`full_out_col_num`** - Found in: `join.rs`
+- **`func_call`** - Found in: `table_scan.rs`, `project.rs`
+- **`func_type`** - Found in: `table_scan.rs`, `project.rs`
+- **`funcs_have_same_partition_and_order`** - Found in: `over_window.rs`
+- **`function_mapping`** - Found in: `table_scan.rs`
+- **`functional_dependency`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 27 more)
+
+### G
+
+- **`GcsFileScan`** - Found in: `file_scan.rs`
+- **`General`** - Found in: `over_window.rs`
+- **`GenerateSeries`** - Found in: `now.rs`
+- **`GenericPlanNode`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 27 more)
+- **`GenericPlanRef`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `delete.rs` (and 19 more)
+- **`gcs_file_scan`** - Found in: `file_scan.rs`
+- **`gen_materialized_input_state`** - Found in: `agg.rs`
+- **`gen_table_id_wrapped`** - Found in: `agg.rs`
+- **`generate_series`** - Found in: `now.rs`
+- **`get`** - Found in: `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `agg.rs`, `project.rs` (and 4 more)
+- **`get_cte_ref`** - Found in: `cte_ref.rs`
+- **`get_current_pk_len`** - Found in: `top_n.rs`, `agg.rs`
+- **`get_data`** - Found in: `agg.rs`
+- **`get_expr`** - Found in: `project.rs`
+- **`get_group`** - Found in: `agg.rs`
+- **`get_id_to_op_idx_mapping`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`get_new_left_fd_set`** - Found in: `join.rs`
+- **`get_new_right_fd_set`** - Found in: `join.rs`
+- **`get_ordered_group_key`** - Found in: `agg.rs`
+- **`get_out_column_index_order`** - Found in: `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `project_set.rs`, `log_scan.rs`
+- **`get_rcte_cache_plan`** - Found in: `cte_ref.rs`
+- **`get_table_columns`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`group_key`** - Found in: `top_n.rs`, `agg.rs`
+- **`group_key_pretty`** - Found in: `agg.rs`
+- **`group_key_with_wtmk`** - Found in: `agg.rs`
+- **`grouping_sets`** - Found in: `agg.rs`
+- **`grow`** - Found in: `expand.rs`
+
+### H
+
+- **`HasJsonbAccess`** - Found in: `project.rs`
+- **`Hash`** - Found in: `mysql_query.rs`, `table_scan.rs`, `sys_scan.rs`, `delete.rs`, `source.rs` (and 7 more)
+- **`HashMap`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project.rs`, `log_scan.rs`
+- **`HashSet`** - Found in: `top_n.rs`
+- **`HopWindow`** - Found in: `hop_window.rs`
+- **`HummockVersionId`** - Found in: `log_scan.rs`
+- **`has`** - Found in: `agg.rs`
+- **`has_agg_call`** - Found in: `project.rs`
+- **`has_repeated_element`** - Found in: `join.rs`
+- **`has_subquery`** - Found in: `project.rs`
+- **`has_table_function`** - Found in: `project.rs`
+- **`has_window_function`** - Found in: `project.rs`
+- **`hash`** - Found in: `share.rs`, `cte_ref.rs`
+- **`hash_agg_dist_satisfied_by_input_dist`** - Found in: `agg.rs`
+- **`hop_start`** - Found in: `hop_window.rs`
+- **`hop_window`** - Found in: `mod.rs`
+
+### I
+
+- **`IndexCatalog`** - Found in: `table_scan.rs`
+- **`IndexRewriter`** - Found in: `agg.rs`
+- **`IndexSet`** - Found in: `agg.rs`
+- **`IndicesDisplay`** - Found in: `hop_window.rs`
+- **`InputRef`** - Found in: `over_window.rs`, `table_scan.rs`, `hop_window.rs`, `agg.rs`, `project_set.rs` (and 3 more)
+- **`InputRefDisplay`** - Found in: `over_window.rs`, `hop_window.rs`, `agg.rs`
+- **`Insert`** - Found in: `insert.rs`
+- **`Intersect`** - Found in: `intersect.rs`
+- **`InvalidParam`** - Found in: `hop_window.rs`
+- **`i2l_col_mapping`** - Found in: `join.rs`
+- **`i2l_col_mapping_ignore_join_type`** - Found in: `join.rs`
+- **`i2o_col_mapping`** - Found in: `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `agg.rs`, `changelog.rs` (and 6 more)
+- **`i2r_col_mapping`** - Found in: `join.rs`
+- **`i2r_col_mapping_ignore_join_type`** - Found in: `join.rs`
+- **`id_to_op_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`id_to_tb_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`identity`** - Found in: `join.rs`
+- **`identity_or_none`** - Found in: `over_window.rs`, `hop_window.rs`, `join.rs`
+- **`ignore_nulls`** - Found in: `over_window.rs`
+- **`impl_distill_unit_from_fields`** - Found in: `hop_window.rs`, `agg.rs`, `intersect.rs`, `mod.rs`, `cte_ref.rs` (and 2 more)
+- **`in_append_only`** - Found in: `agg.rs`
+- **`in_dist_key`** - Found in: `agg.rs`
+- **`in_fields`** - Found in: `agg.rs`
+- **`in_pks`** - Found in: `agg.rs`
+- **`include_keys`** - Found in: `agg.rs`
+- **`included_upstream_indices`** - Found in: `agg.rs`
+- **`index`** - Found in: `over_window.rs`, `agg.rs`, `project_set.rs`, `project.rs`, `join.rs` (and 1 more)
+- **`index_name`** - Found in: `table_scan.rs`
+- **`index_table_catalog`** - Found in: `table_scan.rs`
+- **`indices`** - Found in: `agg.rs`
+- **`indices_and_calls`** - Found in: `agg.rs`
+- **`infer_distinct_dedup_tables`** - Found in: `agg.rs`
+- **`infer_intermediate_state_table`** - Found in: `agg.rs`
+- **`infer_internal_and_degree_table_catalog`** - Found in: `join.rs`
+- **`infer_internal_table_catalog`** - Found in: `top_n.rs`, `source.rs`
+- **`infer_left_internal_table_catalog`** - Found in: `dynamic_filter.rs`
+- **`infer_right_internal_table_catalog`** - Found in: `dynamic_filter.rs`
+- **`infer_stream_agg_state`** - Found in: `agg.rs`
+- **`infer_tables`** - Found in: `agg.rs`
+- **`input2internal_col_mapping`** - Found in: `hop_window.rs`
+- **`input_columns`** - Found in: `agg.rs`
+- **`input_dist`** - Found in: `agg.rs`
+- **`input_fd`** - Found in: `expand.rs`
+- **`input_fields`** - Found in: `project.rs`
+- **`input_idx`** - Found in: `project_set.rs`, `project.rs`
+- **`input_indices`** - Found in: `agg.rs`
+- **`input_len`** - Found in: `over_window.rs`, `project_set.rs`, `project.rs`, `expand.rs`
+- **`input_order_col`** - Found in: `agg.rs`
+- **`input_order_prefix`** - Found in: `agg.rs`
+- **`input_pk`** - Found in: `join.rs`, `dynamic_filter.rs`
+- **`input_pk_idx`** - Found in: `join.rs`
+- **`input_provides_order_on_group_keys`** - Found in: `agg.rs`
+- **`input_ref`** - Found in: `over_window.rs`, `table_scan.rs`, `hop_window.rs`, `agg.rs`, `project.rs`
+- **`input_refs`** - Found in: `project.rs`
+- **`input_schema`** - Found in: `over_window.rs`, `top_n.rs`, `hop_window.rs`, `agg.rs`, `project_set.rs` (and 3 more)
+- **`input_schema_len`** - Found in: `expand.rs`
+- **`input_stream_key`** - Found in: `top_n.rs`
+- **`input_watermark_columns`** - Found in: `agg.rs`
+- **`insert`** - Found in: `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `agg.rs`, `project.rs`
+- **`internal2input_col_mapping`** - Found in: `hop_window.rs`
+- **`internal2output_col_mapping`** - Found in: `hop_window.rs`
+- **`internal_column_num`** - Found in: `hop_window.rs`, `join.rs`
+- **`internal_columns_fields`** - Found in: `join.rs`
+- **`internal_table_catalog_builder`** - Found in: `top_n.rs`, `join.rs`, `dynamic_filter.rs`
+- **`internal_table_dist_keys`** - Found in: `join.rs`
+- **`internal_window_end_col_idx`** - Found in: `hop_window.rs`
+- **`internal_window_start_col_idx`** - Found in: `hop_window.rs`
+- **`into`** - Found in: `table_scan.rs`, `hop_window.rs`, `agg.rs`, `source.rs`, `project.rs`
+- **`into_dependencies`** - Found in: `join.rs`, `expand.rs`
+- **`into_fields`** - Found in: `hop_window.rs`
+- **`into_group_map_by`** - Found in: `agg.rs`
+- **`into_iter`** - Found in: `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `agg.rs`, `project.rs` (and 3 more)
+- **`into_parts`** - Found in: `hop_window.rs`
+- **`into_prost`** - Found in: `agg.rs`
+- **`inverse`** - Found in: `hop_window.rs`, `join.rs`, `expand.rs`
+- **`is_all_inputref`** - Found in: `project.rs`
+- **`is_append_only`** - Found in: `agg.rs`
+- **`is_distributed`** - Found in: `source.rs`
+- **`is_empty`** - Found in: `over_window.rs`, `top_n.rs`, `agg.rs`, `insert.rs`
+- **`is_full_out`** - Found in: `join.rs`
+- **`is_generated`** - Found in: `source.rs`
+- **`is_hidden`** - Found in: `source.rs`
+- **`is_iceberg_connector`** - Found in: `source.rs`
+- **`is_identity`** - Found in: `project.rs`
+- **`is_kafka_connector`** - Found in: `source.rs`
+- **`is_new_fs_connector`** - Found in: `source.rs`
+- **`is_none`** - Found in: `hop_window.rs`
+- **`is_row_id_column`** - Found in: `source.rs`
+- **`is_shared`** - Found in: `source.rs`
+- **`is_some_and`** - Found in: `source.rs`
+- **`is_update_current`** - Found in: `now.rs`
+- **`iter`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 16 more)
+- **`iter_mut`** - Found in: `agg.rs`
+- **`iter_util`** - Found in: `agg.rs`, `project.rs`
+
+### J
+
+- **`Join`** - Found in: `join.rs`
+- **`JoinType`** - Found in: `join.rs`
+- **`JsonbAccess`** - Found in: `project.rs`
+- **`JsonbAccessStr`** - Found in: `project.rs`
+- **`JsonbAgg`** - Found in: `agg.rs`
+- **`JsonbExtractPath`** - Found in: `project.rs`
+- **`JsonbExtractPathText`** - Found in: `project.rs`
+- **`JsonbExtractPathTextVariadic`** - Found in: `project.rs`
+- **`JsonbExtractPathVariadic`** - Found in: `project.rs`
+- **`JsonbObjectAgg`** - Found in: `agg.rs`
+- **`JsonbPathExists`** - Found in: `project.rs`
+- **`JsonbPathMatch`** - Found in: `project.rs`
+- **`JsonbPathQueryArray`** - Found in: `project.rs`
+- **`JsonbPathQueryFirst`** - Found in: `project.rs`
+- **`job`** - Found in: `source.rs`
+- **`join`** - Found in: `agg.rs`
+- **`join_key`** - Found in: `join.rs`
+- **`join_key_indices`** - Found in: `join.rs`
+- **`join_key_len`** - Found in: `join.rs`
+- **`join_type`** - Found in: `join.rs`
+
+### K
+
+- **`key`** - Found in: `agg.rs`
+- **`key_cols`** - Found in: `agg.rs`
+
+### L
+
+- **`LastValue`** - Found in: `agg.rs`
+- **`Left`** - Found in: `agg.rs`, `join.rs`
+- **`LeftAnti`** - Found in: `join.rs`
+- **`LeftOuter`** - Found in: `join.rs`
+- **`LeftSemi`** - Found in: `join.rs`
+- **`Limit`** - Found in: `limit.rs`
+- **`Literal`** - Found in: `project.rs`
+- **`LogScan`** - Found in: `log_scan.rs`
+- **`LogicalAggBuilder`** - Found in: `agg.rs`
+- **`LogicalHopWindow`** - Found in: `hop_window.rs`
+- **`LogicalProject`** - Found in: `project_set.rs`, `project.rs`
+- **`LogicalProjectBuilder`** - Found in: `project.rs`
+- **`LogicalProjectSet`** - Found in: `project_set.rs`
+- **`LogicalScan`** - Found in: `table_scan.rs`
+- **`LogicalSysScan`** - Found in: `sys_scan.rs`
+- **`l2i_col_mapping`** - Found in: `join.rs`
+- **`l_i`** - Found in: `join.rs`
+- **`last_edit_time`** - Found in: `source.rs`
+- **`left`** - Found in: `dynamic_filter.rs`
+- **`left_col_num`** - Found in: `join.rs`
+- **`left_fd_set`** - Found in: `join.rs`
+- **`left_index`** - Found in: `dynamic_filter.rs`
+- **`left_key`** - Found in: `dynamic_filter.rs`
+- **`left_key_index`** - Found in: `dynamic_filter.rs`
+- **`left_len`** - Found in: `join.rs`
+- **`left_pk`** - Found in: `join.rs`
+- **`left_schema`** - Found in: `join.rs`
+- **`len`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 21 more)
+- **`let`** - Found in: `table_scan.rs`, `top_n.rs`, `hop_window.rs`, `agg.rs`, `join.rs` (and 1 more)
+- **`likely_produces_noop_updates`** - Found in: `project.rs`
+- **`limit`** - Found in: `top_n.rs`
+- **`limit_attr`** - Found in: `top_n.rs`
+- **`log_scan`** - Found in: `mod.rs`
+- **`logical_agg`** - Found in: `agg.rs`
+
+### M
+
+- **`MaterializedInput`** - Found in: `agg.rs`
+- **`MaterializedInputState`** - Found in: `agg.rs`
+- **`MaxOneRow`** - Found in: `max_one_row.rs`
+- **`Mode`** - Found in: `now.rs`
+- **`MonotonicityMap`** - Found in: `cdc_scan.rs`
+- **`MySqlQuery`** - Found in: `mysql_query.rs`
+- **`macro_rules`** - Found in: `mod.rs`
+- **`manual_non_exhaustive`** - Found in: `project.rs`
+- **`map`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 16 more)
+- **`map_clone`** - Found in: `table_scan.rs`
+- **`map_err`** - Found in: `project.rs`, `cdc_scan.rs`
+- **`mapping_pairs`** - Found in: `project.rs`
+- **`match`** - Found in: `agg.rs`, `join.rs`
+- **`materialized_input_state`** - Found in: `agg.rs`
+- **`max_one_row`** - Found in: `top_n.rs`, `mod.rs`
+- **`may`** - Found in: `join.rs`
+- **`must_try_two_phase_agg`** - Found in: `agg.rs`
+- **`mysql_query`** - Found in: `mod.rs`
+
+### N
+
+- **`NOTE`** - Found in: `join.rs`
+- **`NonZeroUsize`** - Found in: `hop_window.rs`
+- **`NotSupported`** - Found in: `agg.rs`
+- **`Now`** - Found in: `now.rs`
+- **`n_group_key_cols`** - Found in: `agg.rs`
+- **`named`** - Found in: `mysql_query.rs`, `postgres_query.rs`, `file_scan.rs`
+- **`need_changelog_row_id`** - Found in: `changelog.rs`
+- **`need_op`** - Found in: `changelog.rs`
+- **`new`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 25 more)
+- **`new_exprs`** - Found in: `project.rs`, `update.rs`
+- **`new_inner`** - Found in: `table_scan.rs`, `sys_scan.rs`, `now.rs`
+- **`new_output_col_idx`** - Found in: `table_scan.rs`
+- **`new_predicate`** - Found in: `table_scan.rs`
+- **`new_unchecked`** - Found in: `table_scan.rs`
+- **`next_expr_display_id`** - Found in: `project.rs`
+- **`next_watermark_group_id`** - Found in: `table_scan.rs`
+
+### O
+
+- **`OVER`** - Found in: `over_window.rs`
+- **`OptimizerContextRef`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 28 more)
+- **`OrderDisplay`** - Found in: `top_n.rs`
+- **`OrderType`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `join.rs`, `dynamic_filter.rs`
+- **`OverWindow`** - Found in: `over_window.rs`
+- **`o2i_col_mapping`** - Found in: `hop_window.rs`, `agg.rs`, `project_set.rs`, `project.rs`, `join.rs` (and 1 more)
+- **`offset_info`** - Found in: `source.rs`
+- **`ok_or_else`** - Found in: `hop_window.rs`
+- **`old_exprs`** - Found in: `update.rs`
+- **`on_condition`** - Found in: `join.rs`
+- **`once`** - Found in: `agg.rs`
+- **`ones`** - Found in: `table_scan.rs`, `sys_scan.rs`, `project.rs`
+- **`op_column`** - Found in: `log_scan.rs`
+- **`op_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`operator_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`optimizer_context`** - Found in: `mysql_query.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `hop_window.rs` (and 15 more)
+- **`or_insert_with`** - Found in: `agg.rs`
+- **`order`** - Found in: `hop_window.rs`, `agg.rs`, `project_set.rs`
+- **`order_by`** - Found in: `over_window.rs`, `agg.rs`
+- **`order_cols`** - Found in: `top_n.rs`
+- **`order_column_indices`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`order_columns`** - Found in: `agg.rs`
+- **`order_d`** - Found in: `top_n.rs`
+- **`order_idx`** - Found in: `join.rs`
+- **`order_key`** - Found in: `over_window.rs`
+- **`order_names`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`order_names_with_table_prefix`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`order_ok`** - Found in: `agg.rs`
+- **`order_type`** - Found in: `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `agg.rs`, `log_scan.rs`
+- **`ordered_col_idx`** - Found in: `source.rs`
+- **`ordered_group_key`** - Found in: `agg.rs`
+- **`original_row_id_index`** - Found in: `source.rs`
+- **`original_schema`** - Found in: `hop_window.rs`
+- **`out_column_names`** - Found in: `log_scan.rs`
+- **`out_column_num`** - Found in: `join.rs`
+- **`out_fields`** - Found in: `table_scan.rs`, `agg.rs`, `project.rs`, `log_scan.rs`
+- **`out_fields_vec`** - Found in: `table_scan.rs`, `log_scan.rs`
+- **`out_k`** - Found in: `join.rs`
+- **`output2internal_col_mapping`** - Found in: `hop_window.rs`
+- **`output_and_pk_column_ids`** - Found in: `table_scan.rs`, `sys_scan.rs`, `cdc_scan.rs`
+- **`output_col_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`output_column_ids`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`output_indices`** - Found in: `hop_window.rs`, `join.rs`
+- **`output_len`** - Found in: `over_window.rs`, `delete.rs`, `agg.rs`, `insert.rs`, `expand.rs` (and 1 more)
+- **`output_pk`** - Found in: `over_window.rs`
+- **`output_type`** - Found in: `hop_window.rs`
+- **`output_window_end_col_idx`** - Found in: `hop_window.rs`
+- **`output_window_start_col_idx`** - Found in: `hop_window.rs`
+- **`over_window`** - Found in: `mod.rs`
+
+### P
+
+- **`PROCTIME`** - Found in: `table_scan.rs`
+- **`PartialEq`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 27 more)
+- **`PbAggCall`** - Found in: `agg.rs`
+- **`PbAggCallState`** - Found in: `agg.rs`
+- **`PbAggKind`** - Found in: `agg.rs`
+- **`PbConstant`** - Found in: `agg.rs`
+- **`PbGeneralType`** - Found in: `over_window.rs`
+- **`PbType`** - Found in: `over_window.rs`
+- **`PbWindowFunction`** - Found in: `over_window.rs`
+- **`PhysicalPlanRef`** - Found in: `mod.rs`
+- **`PlanAggCall`** - Found in: `agg.rs`
+- **`PlanAggCallDisplay`** - Found in: `agg.rs`
+- **`PlanNodeId`** - Found in: `mod.rs`
+- **`PlanRef`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `delete.rs` (and 19 more)
+- **`PlanWindowFunction`** - Found in: `over_window.rs`
+- **`PlanWindowFunctionDisplay`** - Found in: `over_window.rs`
+- **`PostgresQuery`** - Found in: `postgres_query.rs`
+- **`Project`** - Found in: `project.rs`
+- **`ProjectBuilder`** - Found in: `project.rs`
+- **`ProjectSet`** - Found in: `project_set.rs`
+- **`ProjectSetSelectItem`** - Found in: `project_set.rs`
+- **`part_key_idx`** - Found in: `over_window.rs`
+- **`partial_output_idx`** - Found in: `agg.rs`
+- **`partial_to_total`** - Found in: `agg.rs`
+- **`partial_to_total_agg_call`** - Found in: `agg.rs`
+- **`partition_by`** - Found in: `over_window.rs`
+- **`partition_id`** - Found in: `source.rs`
+- **`partition_key_indices`** - Found in: `over_window.rs`
+- **`partitions`** - Found in: `source.rs`
+- **`pk_col`** - Found in: `project_set.rs`, `project.rs`
+- **`pk_idx`** - Found in: `hop_window.rs`
+- **`pk_indices`** - Found in: `table_scan.rs`, `sys_scan.rs`, `source.rs`, `union.rs`, `join.rs` (and 3 more)
+- **`plan_agg_call`** - Found in: `agg.rs`
+- **`plan_agg_call_display`** - Found in: `agg.rs`
+- **`plan_common`** - Found in: `join.rs`
+- **`plan_node`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `delete.rs` (and 14 more)
+- **`plan_ref`** - Found in: `cte_ref.rs`
+- **`position`** - Found in: `hop_window.rs`
+- **`postgres_query`** - Found in: `mod.rs`
+- **`predicate`** - Found in: `dynamic_filter.rs`
+- **`predicate_col_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`pretty_field`** - Found in: `dynamic_filter.rs`
+- **`pretty_xmlish`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `limit.rs` (and 22 more)
+- **`primary_key`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`primary_to_secondary_mapping`** - Found in: `table_scan.rs`
+- **`project_set`** - Found in: `mod.rs`
+- **`projected_row_id`** - Found in: `project_set.rs`
+- **`prune`** - Found in: `source.rs`
+- **`pub`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `mod.rs`, `project_set.rs` (and 6 more)
+- **`push`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `hop_window.rs` (and 14 more)
+- **`push_down_into_join`** - Found in: `join.rs`
+- **`push_down_join_condition`** - Found in: `join.rs`
+- **`push_down_to_inputs`** - Found in: `join.rs`
+- **`push_left`** - Found in: `join.rs`
+- **`push_right`** - Found in: `join.rs`
+- **`push_temporal_predicate`** - Found in: `join.rs`
+
+### R
+
+- **`RecursiveUnion`** - Found in: `recursive_union.rs`
+- **`RefCell`** - Found in: `share.rs`
+- **`RequiredDist`** - Found in: `agg.rs`
+- **`Rewriter`** - Found in: `table_scan.rs`
+- **`Right`** - Found in: `agg.rs`, `join.rs`
+- **`RightAnti`** - Found in: `join.rs`
+- **`RightOuter`** - Found in: `join.rs`
+- **`RightSemi`** - Found in: `join.rs`
+- **`RisingWave`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 28 more)
+- **`RowCount`** - Found in: `agg.rs`
+- **`RowNumber`** - Found in: `over_window.rs`
+- **`RowSeqLogScan`** - Found in: `log_scan.rs`
+- **`RowSeqSysScan`** - Found in: `sys_scan.rs`
+- **`r2i_col_mapping`** - Found in: `join.rs`
+- **`r_i`** - Found in: `join.rs`
+- **`read_prefix_len_hint`** - Found in: `top_n.rs`, `agg.rs`, `dynamic_filter.rs`
+- **`recursive_union`** - Found in: `mod.rs`
+- **`replace_input`** - Found in: `share.rs`
+- **`required_col_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`required_dist`** - Found in: `agg.rs`
+- **`reserve_exact`** - Found in: `hop_window.rs`
+- **`result_table`** - Found in: `agg.rs`
+- **`result_unaffected_by_distinct`** - Found in: `agg.rs`
+- **`result_unaffected_by_order_by`** - Found in: `agg.rs`
+- **`retain`** - Found in: `source.rs`, `join.rs`
+- **`retractable_state_type`** - Found in: `agg.rs`
+- **`return_type`** - Found in: `over_window.rs`, `table_scan.rs`, `agg.rs`, `project_set.rs`, `project.rs` (and 1 more)
+- **`reverse`** - Found in: `agg.rs`
+- **`rewrite_dist_key`** - Found in: `agg.rs`
+- **`rewrite_expr`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project_set.rs`, `project.rs` (and 3 more)
+- **`rewrite_exprs`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project_set.rs`, `project.rs` (and 4 more)
+- **`rewrite_function_call`** - Found in: `table_scan.rs`
+- **`rewrite_functional_dependency`** - Found in: `agg.rs`
+- **`rewrite_functional_dependency_set`** - Found in: `over_window.rs`, `hop_window.rs`, `changelog.rs`, `project_set.rs`, `project.rs` (and 1 more)
+- **`rewrite_input_index`** - Found in: `agg.rs`
+- **`rewrite_input_ref`** - Found in: `table_scan.rs`
+- **`rewrite_provided_order`** - Found in: `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `project_set.rs`, `log_scan.rs`
+- **`right`** - Found in: `dynamic_filter.rs`
+- **`right_col_num`** - Found in: `join.rs`
+- **`right_fd_set`** - Found in: `join.rs`
+- **`right_len`** - Found in: `join.rs`
+- **`right_pk`** - Found in: `join.rs`
+- **`right_schema`** - Found in: `join.rs`
+- **`risingwave_common`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 28 more)
+- **`risingwave_connector`** - Found in: `source.rs`, `cdc_scan.rs`
+- **`risingwave_expr`** - Found in: `over_window.rs`, `hop_window.rs`, `agg.rs`
+- **`risingwave_hummock_sdk`** - Found in: `log_scan.rs`
+- **`risingwave_pb`** - Found in: `over_window.rs`, `agg.rs`, `project_set.rs`, `join.rs`, `dynamic_filter.rs` (and 1 more)
+- **`risingwave_sqlparser`** - Found in: `table_scan.rs`, `source.rs`
+- **`row_id_index`** - Found in: `source.rs`, `insert.rs`
+
+### S
+
+- **`ScanOperator`** - Found in: `table_scan.rs`
+- **`Share`** - Found in: `share.rs`
+- **`ShareId`** - Found in: `cte_ref.rs`, `recursive_union.rs`
+- **`Simple`** - Found in: `top_n.rs`
+- **`Some`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `limit.rs` (and 20 more)
+- **`Source`** - Found in: `source.rs`
+- **`SourceCatalog`** - Found in: `source.rs`
+- **`SourceManager`** - Found in: `source.rs`
+- **`SourceNodeKind`** - Found in: `source.rs`
+- **`StorageType`** - Found in: `file_scan.rs`
+- **`StrAssocArr`** - Found in: `hop_window.rs`, `agg.rs`, `intersect.rs`, `cte_ref.rs`, `project.rs` (and 3 more)
+- **`StreamCdcScanOptions`** - Found in: `cdc_scan.rs`
+- **`StreamFsFetch`** - Found in: `source.rs`
+- **`StreamPlanRef`** - Found in: `top_n.rs`, `agg.rs`, `join.rs`, `dynamic_filter.rs`
+- **`StreamSource`** - Found in: `source.rs`
+- **`StreamSourceExecutor`** - Found in: `source.rs`
+- **`StreamSourceScan`** - Found in: `source.rs`
+- **`StringAgg`** - Found in: `agg.rs`
+- **`SysScan`** - Found in: `sys_scan.rs`
+- **`SysScanOperator`** - Found in: `sys_scan.rs`
+- **`satisfies`** - Found in: `agg.rs`
+- **`scan_options`** - Found in: `cdc_scan.rs`
+- **`schema`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 28 more)
+- **`select_list`** - Found in: `project_set.rs`
+- **`session_ctx`** - Found in: `agg.rs`
+- **`set_dist_key_in_pk`** - Found in: `join.rs`
+- **`set_from`** - Found in: `expand.rs`
+- **`set_value_indices`** - Found in: `agg.rs`, `join.rs`
+- **`set_vnode_col_idx`** - Found in: `top_n.rs`, `agg.rs`
+- **`shard_by_key`** - Found in: `agg.rs`
+- **`share_id`** - Found in: `cte_ref.rs`
+- **`should`** - Found in: `agg.rs`
+- **`simple_record`** - Found in: `mod.rs`
+- **`simply_cannot_two_phase`** - Found in: `agg.rs`
+- **`single_value_state`** - Found in: `agg.rs`
+- **`single_value_state_iff_in_append_only`** - Found in: `agg.rs`
+- **`singleton`** - Found in: `source.rs`
+- **`skip`** - Found in: `agg.rs`
+- **`snapshot_barrier_interval`** - Found in: `cdc_scan.rs`
+- **`snapshot_batch_size`** - Found in: `cdc_scan.rs`
+- **`snapshot_interval`** - Found in: `cdc_scan.rs`
+- **`sort_keys`** - Found in: `agg.rs`
+- **`sort_util`** - Found in: `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs`, `agg.rs` (and 5 more)
+- **`source_catalog`** - Found in: `source.rs`
+- **`source_col`** - Found in: `union.rs`
+- **`split`** - Found in: `join.rs`
+- **`start_idx`** - Found in: `hop_window.rs`
+- **`start_idx_in_output`** - Found in: `hop_window.rs`
+- **`start_timestamp`** - Found in: `now.rs`
+- **`state_type`** - Found in: `agg.rs`
+- **`storage_type`** - Found in: `file_scan.rs`
+- **`stream_fragmenter`** - Found in: `agg.rs`
+- **`stream_input_append_only`** - Found in: `agg.rs`
+- **`stream_key`** - Found in: `mysql_query.rs`, `over_window.rs`, `table_scan.rs`, `top_n.rs`, `sys_scan.rs` (and 27 more)
+- **`stream_plan`** - Found in: `agg.rs`, `cdc_scan.rs`
+- **`support_time_travel`** - Found in: `source.rs`
+- **`sys_scan`** - Found in: `mod.rs`
+
+### T
+
+- **`TODO`** - Found in: `table_scan.rs`
+- **`TableCatalog`** - Found in: `table_scan.rs`, `top_n.rs`, `agg.rs`, `source.rs`, `join.rs` (and 1 more)
+- **`TableCatalogBuilder`** - Found in: `top_n.rs`, `agg.rs`, `source.rs`, `join.rs`, `dynamic_filter.rs`
+- **`TableDesc`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`TableFunction`** - Found in: `project_set.rs`
+- **`TableId`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`TableScan`** - Found in: `table_scan.rs`
+- **`TableType`** - Found in: `table_scan.rs`
+- **`TableVersionId`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`TopN`** - Found in: `top_n.rs`
+- **`TopNLimit`** - Found in: `top_n.rs`
+- **`TumbleStart`** - Found in: `hop_window.rs`
+- **`table`** - Found in: `table_scan.rs`, `source.rs`
+- **`table_builder`** - Found in: `agg.rs`
+- **`table_cardinality`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`table_catalog`** - Found in: `table_scan.rs`
+- **`table_col_idx`** - Found in: `agg.rs`
+- **`table_desc`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`
+- **`table_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`table_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`
+- **`table_name`** - Found in: `table_scan.rs`, `sys_scan.rs`, `delete.rs`, `insert.rs`, `log_scan.rs` (and 2 more)
+- **`table_scan`** - Found in: `mod.rs`
+- **`table_type`** - Found in: `table_scan.rs`
+- **`table_value_indices`** - Found in: `agg.rs`
+- **`table_version_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`table_visible_columns`** - Found in: `insert.rs`
+- **`take`** - Found in: `source.rs`, `join.rs`
+- **`target_size`** - Found in: `project.rs`
+- **`tb_dist`** - Found in: `agg.rs`
+- **`tb_idx`** - Found in: `table_scan.rs`, `sys_scan.rs`, `log_scan.rs`, `cdc_scan.rs`
+- **`tb_idx_to_op_idx`** - Found in: `table_scan.rs`, `log_scan.rs`
+- **`tb_vnode_idx`** - Found in: `agg.rs`
+- **`tbl_col_idx`** - Found in: `agg.rs`
+- **`temporal_filter_cons`** - Found in: `join.rs`
+- **`time_col`** - Found in: `hop_window.rs`
+- **`time_col_shifted`** - Found in: `hop_window.rs`
+- **`to_expr_proto`** - Found in: `agg.rs`
+- **`to_index_scan`** - Found in: `table_scan.rs`
+- **`to_internal_table_prost`** - Found in: `agg.rs`
+- **`to_owned`** - Found in: `table_scan.rs`, `agg.rs`, `source.rs`, `cte_ref.rs`, `project.rs` (and 2 more)
+- **`to_proto`** - Found in: `over_window.rs`, `agg.rs`, `cdc_scan.rs`
+- **`to_protobuf`** - Found in: `over_window.rs`, `agg.rs`
+- **`to_string`** - Found in: `over_window.rs`
+- **`to_vec`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `delete.rs`, `agg.rs` (and 8 more)
+- **`too_many_arguments`** - Found in: `table_scan.rs`, `sys_scan.rs`, `insert.rs`
+- **`top_n`** - Found in: `mod.rs`
+- **`total_agg_type`** - Found in: `agg.rs`
+- **`trip_name`** - Found in: `hop_window.rs`
+- **`trip_time`** - Found in: `hop_window.rs`
+- **`true_cond`** - Found in: `agg.rs`, `join.rs`
+- **`try_as_projection`** - Found in: `project.rs`
+- **`try_from`** - Found in: `hop_window.rs`
+- **`try_into`** - Found in: `join.rs`
+- **`try_map`** - Found in: `hop_window.rs`, `agg.rs`, `project_set.rs`, `project.rs`, `join.rs`
+- **`try_rewrite_agg_call`** - Found in: `agg.rs`
+- **`two_phase_agg_enabled`** - Found in: `agg.rs`
+- **`two_phase_agg_forced`** - Found in: `agg.rs`
+
+### U
+
+- **`Union`** - Found in: `union.rs`
+- **`Update`** - Found in: `update.rs`
+- **`UpdateCurrent`** - Found in: `now.rs`
+- **`UserDefined`** - Found in: `agg.rs`
+- **`unimplemented_in_stream`** - Found in: `agg.rs`
+- **`unnamed`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`unwrap`** - Found in: `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `agg.rs`, `project.rs` (and 5 more)
+- **`unwrap_or_default`** - Found in: `agg.rs`, `project_set.rs`
+- **`update_current`** - Found in: `now.rs`
+- **`upstream_idx`** - Found in: `agg.rs`
+
+### V
+
+- **`ValueState`** - Found in: `agg.rs`
+- **`value_encoding`** - Found in: `agg.rs`
+- **`value_indices`** - Found in: `agg.rs`
+- **`version_id`** - Found in: `log_scan.rs`
+- **`visit_expr`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project_set.rs`, `project.rs` (and 3 more)
+- **`visit_exprs`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `project_set.rs`, `project.rs` (and 4 more)
+- **`visit_function_call`** - Found in: `project.rs`
+- **`vnode_col_idx`** - Found in: `top_n.rs`, `agg.rs`
+- **`vnode_expr_idx`** - Found in: `project.rs`
+
+### W
+
+- **`WatermarkColumns`** - Found in: `table_scan.rs`, `agg.rs`, `cdc_scan.rs`
+- **`WindowFuncKind`** - Found in: `over_window.rs`
+- **`WindowFunction`** - Found in: `over_window.rs`
+- **`WithOptions`** - Found in: `cdc_scan.rs`
+- **`WithPropertiesExt`** - Found in: `source.rs`
+- **`WithTies`** - Found in: `top_n.rs`
+- **`WrapScalar`** - Found in: `agg.rs`
+- **`warn_to_user`** - Found in: `agg.rs`
+- **`watermark_columns`** - Found in: `table_scan.rs`, `cdc_scan.rs`
+- **`window_col_idx`** - Found in: `agg.rs`
+- **`window_end`** - Found in: `hop_window.rs`
+- **`window_end_expr`** - Found in: `hop_window.rs`
+- **`window_end_exprs`** - Found in: `hop_window.rs`
+- **`window_end_index`** - Found in: `hop_window.rs`
+- **`window_end_offset`** - Found in: `hop_window.rs`
+- **`window_end_offset_expr`** - Found in: `hop_window.rs`
+- **`window_function`** - Found in: `over_window.rs`
+- **`window_functions`** - Found in: `over_window.rs`
+- **`window_of`** - Found in: `hop_window.rs`
+- **`window_offset`** - Found in: `hop_window.rs`
+- **`window_offset_expr`** - Found in: `hop_window.rs`
+- **`window_size`** - Found in: `hop_window.rs`
+- **`window_size_expr`** - Found in: `hop_window.rs`
+- **`window_size_sub_slide`** - Found in: `hop_window.rs`
+- **`window_slide`** - Found in: `hop_window.rs`
+- **`window_slide_expr`** - Found in: `hop_window.rs`
+- **`window_start`** - Found in: `hop_window.rs`
+- **`window_start_expr`** - Found in: `hop_window.rs`
+- **`window_start_exprs`** - Found in: `hop_window.rs`
+- **`window_start_index`** - Found in: `hop_window.rs`
+- **`window_start_offset`** - Found in: `hop_window.rs`
+- **`window_start_offset_expr`** - Found in: `hop_window.rs`
+- **`with_capacity`** - Found in: `top_n.rs`, `hop_window.rs`, `delete.rs`, `insert.rs`, `update.rs`
+- **`with_condition`** - Found in: `agg.rs`
+- **`with_enable_two_phase`** - Found in: `agg.rs`
+- **`with_full_output`** - Found in: `join.rs`
+- **`with_group`** - Found in: `top_n.rs`
+- **`with_grouping_sets`** - Found in: `agg.rs`
+- **`with_id`** - Found in: `agg.rs`
+- **`with_included_columns`** - Found in: `agg.rs`
+- **`with_key`** - Found in: `table_scan.rs`, `sys_scan.rs`, `agg.rs`, `source.rs`, `cdc_scan.rs`
+- **`with_mapping`** - Found in: `project.rs`
+- **`with_name`** - Found in: `over_window.rs`, `hop_window.rs`, `agg.rs`, `changelog.rs`, `project_set.rs` (and 4 more)
+- **`with_options`** - Found in: `cdc_scan.rs`
+- **`with_out_col_idx`** - Found in: `project.rs`
+- **`with_out_fields`** - Found in: `project.rs`
+- **`with_properties`** - Found in: `source.rs`
+- **`with_remaining_columns`** - Found in: `table_scan.rs`, `sys_scan.rs`, `hop_window.rs`, `log_scan.rs`, `join.rs` (and 1 more)
+- **`with_shift_offset`** - Found in: `join.rs`
+- **`with_ties`** - Found in: `top_n.rs`
+- **`with_vnode_col`** - Found in: `project.rs`
+- **`without_group`** - Found in: `top_n.rs`
+- **`write_str`** - Found in: `over_window.rs`
+
+### X
+
+- **`XmlNode`** - Found in: `over_window.rs`, `top_n.rs`, `limit.rs`, `delete.rs`, `changelog.rs` (and 9 more)
+
+### Z
+
+- **`ZipEqFast`** - Found in: `agg.rs`, `project.rs`
+- **`zip_eq_fast`** - Found in: `agg.rs`, `project.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

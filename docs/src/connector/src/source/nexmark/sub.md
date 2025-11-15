@@ -1,0 +1,175 @@
+# Keyword Index: nexmark
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 104
+
+## Keywords (A-Z)
+
+### A
+
+- **`active_people`** - Found in: `mod.rs`
+- **`as_str`** - Found in: `split.rs`
+- **`auction_id_lead`** - Found in: `mod.rs`
+- **`auction_proportion`** - Found in: `mod.rs`
+- **`avg_auction_byte_size`** - Found in: `mod.rs`
+- **`avg_bid_byte_size`** - Found in: `mod.rs`
+- **`avg_person_byte_size`** - Found in: `mod.rs`
+
+### B
+
+- **`base_time`** - Found in: `mod.rs`
+- **`bid_proportion`** - Found in: `mod.rs`
+
+### C
+
+- **`ConnectorResult`** - Found in: `split.rs`
+- **`cfg_name`** - Found in: `mod.rs`
+- **`clone`** - Found in: `split.rs`, `mod.rs`
+- **`collect`** - Found in: `mod.rs`
+
+### D
+
+- **`DisplayFromStr`** - Found in: `mod.rs`
+- **`default`** - Found in: `mod.rs`
+- **`default_event_num`** - Found in: `mod.rs`
+- **`derive`** - Found in: `split.rs`, `mod.rs`
+- **`deserialize`** - Found in: `mod.rs`
+
+### E
+
+- **`EnforceSecret`** - Found in: `mod.rs`
+- **`EventType`** - Found in: `mod.rs`
+- **`encode_to_json`** - Found in: `split.rs`
+- **`enforce_secret`** - Found in: `mod.rs`
+- **`event_num`** - Found in: `mod.rs`
+- **`events_per_sec`** - Found in: `mod.rs`
+
+### F
+
+- **`first_auction_id`** - Found in: `mod.rs`
+- **`first_category_id`** - Found in: `mod.rs`
+- **`first_event_id`** - Found in: `mod.rs`
+- **`first_event_number`** - Found in: `mod.rs`
+- **`first_event_rate`** - Found in: `mod.rs`
+- **`first_names`** - Found in: `mod.rs`
+- **`first_person_id`** - Found in: `mod.rs`
+- **`first_rate`** - Found in: `mod.rs`
+- **`from`** - Found in: `mod.rs`
+- **`from_value`** - Found in: `split.rs`
+
+### H
+
+- **`HashMap`** - Found in: `mod.rs`
+- **`hot_auction_ratio`** - Found in: `mod.rs`
+- **`hot_bidder_ratio`** - Found in: `mod.rs`
+- **`hot_channel_ratio`** - Found in: `mod.rs`
+- **`hot_seller_ratio`** - Found in: `mod.rs`
+
+### I
+
+- **`identity_i32`** - Found in: `mod.rs`
+- **`identity_u64`** - Found in: `mod.rs`
+- **`in_flight_auctions`** - Found in: `mod.rs`
+- **`into`** - Found in: `split.rs`
+
+### J
+
+- **`JsonbVal`** - Found in: `split.rs`
+
+### L
+
+- **`last_names`** - Found in: `mod.rs`
+- **`last_seen_offset`** - Found in: `split.rs`
+
+### M
+
+- **`macro_rules`** - Found in: `mod.rs`
+- **`map`** - Found in: `mod.rs`
+- **`map_err`** - Found in: `split.rs`
+- **`max_chunk_size`** - Found in: `mod.rs`
+- **`min_event_gap_in_ns`** - Found in: `mod.rs`
+
+### N
+
+- **`NexmarkConfig`** - Found in: `mod.rs`
+- **`NexmarkProperties`** - Found in: `mod.rs`
+- **`NexmarkSplit`** - Found in: `split.rs`, `mod.rs`
+- **`NexmarkSplitEnumerator`** - Found in: `mod.rs`
+- **`NexmarkSplitReader`** - Found in: `mod.rs`
+- **`new`** - Found in: `split.rs`, `mod.rs`
+- **`next_event_rate`** - Found in: `mod.rs`
+- **`next_rate`** - Found in: `mod.rs`
+- **`none`** - Found in: `mod.rs`
+- **`num_categories`** - Found in: `mod.rs`
+- **`num_event_generators`** - Found in: `mod.rs`
+
+### O
+
+- **`out_of_order_group_size`** - Found in: `mod.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `split.rs`
+- **`person_id_lead`** - Found in: `mod.rs`
+- **`person_proportion`** - Found in: `mod.rs`
+- **`prop_name`** - Found in: `mod.rs`
+- **`pub`** - Found in: `split.rs`
+
+### R
+
+- **`RateShape`** - Found in: `mod.rs`
+- **`RisingWave`** - Found in: `split.rs`, `mod.rs`
+- **`rate_period`** - Found in: `mod.rs`
+- **`rate_shape`** - Found in: `mod.rs`
+- **`restore_from_json`** - Found in: `split.rs`
+- **`risingwave_common`** - Found in: `split.rs`
+
+### S
+
+- **`Some`** - Found in: `split.rs`, `mod.rs`
+- **`SourceProperties`** - Found in: `mod.rs`
+- **`Split`** - Found in: `mod.rs`
+- **`SplitEnumerator`** - Found in: `mod.rs`
+- **`SplitId`** - Found in: `split.rs`
+- **`SplitMetaData`** - Found in: `split.rs`
+- **`SplitReader`** - Found in: `mod.rs`
+- **`serde`** - Found in: `mod.rs`
+- **`serde_as`** - Found in: `mod.rs`
+- **`serde_json`** - Found in: `split.rs`, `mod.rs`
+- **`serde_with`** - Found in: `mod.rs`
+- **`sine_approx_steps`** - Found in: `mod.rs`
+- **`split`** - Found in: `mod.rs`
+- **`split_index`** - Found in: `split.rs`
+- **`split_num`** - Found in: `split.rs`, `mod.rs`
+- **`split_str`** - Found in: `mod.rs`
+- **`start_offset`** - Found in: `split.rs`
+
+### T
+
+- **`table_type`** - Found in: `mod.rs`
+- **`take`** - Found in: `split.rs`
+- **`to_value`** - Found in: `split.rs`, `mod.rs`
+
+### U
+
+- **`UnknownFields`** - Found in: `mod.rs`
+- **`unknown_fields`** - Found in: `mod.rs`
+- **`unwrap`** - Found in: `split.rs`, `mod.rs`
+- **`update_offset`** - Found in: `split.rs`
+- **`us_cities`** - Found in: `mod.rs`
+- **`us_per_unit`** - Found in: `mod.rs`
+- **`us_states`** - Found in: `mod.rs`
+- **`use_real_time`** - Found in: `mod.rs`
+
+### W
+
+- **`WithOptions`** - Found in: `mod.rs`
+- **`with_options`** - Found in: `mod.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

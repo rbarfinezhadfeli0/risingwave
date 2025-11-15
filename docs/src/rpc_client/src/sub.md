@@ -1,0 +1,1255 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1175
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActivateWorkerNodeRequest`** - Found in: `meta_client.rs`
+- **`ActivateWorkerNodeResponse`** - Found in: `meta_client.rs`
+- **`ActorSplit`** - Found in: `meta_client.rs`
+- **`ActorState`** - Found in: `meta_client.rs`
+- **`AddEventLogRequest`** - Found in: `meta_client.rs`
+- **`AddEventLogResponse`** - Found in: `meta_client.rs`
+- **`AddPermits`** - Found in: `compute_client.rs`
+- **`AddWorkerNodeRequest`** - Found in: `meta_client.rs`
+- **`AddWorkerNodeResponse`** - Found in: `meta_client.rs`
+- **`AlignInitialEpochRequest`** - Found in: `sink_coordinate_client.rs`
+- **`AlignInitialEpochResponse`** - Found in: `sink_coordinate_client.rs`
+- **`AlterConnectorPropsObject`** - Found in: `meta_client.rs`
+- **`AlterConnectorPropsRequest`** - Found in: `meta_client.rs`
+- **`AlterConnectorPropsResponse`** - Found in: `meta_client.rs`
+- **`AlterNameRequest`** - Found in: `meta_client.rs`
+- **`AlterNameResponse`** - Found in: `meta_client.rs`
+- **`AlterOwnerRequest`** - Found in: `meta_client.rs`
+- **`AlterOwnerResponse`** - Found in: `meta_client.rs`
+- **`AlterParallelismRequest`** - Found in: `meta_client.rs`
+- **`AlterParallelismResponse`** - Found in: `meta_client.rs`
+- **`AlterResourceGroupRequest`** - Found in: `meta_client.rs`
+- **`AlterResourceGroupResponse`** - Found in: `meta_client.rs`
+- **`AlterSecretRequest`** - Found in: `meta_client.rs`
+- **`AlterSecretResponse`** - Found in: `meta_client.rs`
+- **`AlterSetSchemaRequest`** - Found in: `meta_client.rs`
+- **`AlterSetSchemaResponse`** - Found in: `meta_client.rs`
+- **`AlterSourceRequest`** - Found in: `meta_client.rs`
+- **`AlterSourceResponse`** - Found in: `meta_client.rs`
+- **`AlterSwapRenameRequest`** - Found in: `meta_client.rs`
+- **`AlterSwapRenameResponse`** - Found in: `meta_client.rs`
+- **`AnalyzeHeapRequest`** - Found in: `compute_client.rs`
+- **`AnalyzeHeapResponse`** - Found in: `compute_client.rs`
+- **`ApplyThrottleRequest`** - Found in: `meta_client.rs`
+- **`ApplyThrottleResponse`** - Found in: `meta_client.rs`
+- **`AsReport`** - Found in: `meta_client.rs`
+- **`AtomicBool`** - Found in: `meta_client.rs`
+- **`AutoSchemaChangeRequest`** - Found in: `meta_client.rs`
+- **`AutoSchemaChangeResponse`** - Found in: `meta_client.rs`
+- **`activate`** - Found in: `meta_client.rs`
+- **`activate_worker_node`** - Found in: `meta_client.rs`
+- **`active_limits`** - Found in: `meta_client.rs`
+- **`actor_splits`** - Found in: `meta_client.rs`
+- **`add_event_log`** - Found in: `meta_client.rs`
+- **`add_event_log_request`** - Found in: `meta_client.rs`
+- **`add_sink_fail_evet`** - Found in: `meta_client.rs`
+- **`add_worker_node`** - Found in: `meta_client.rs`
+- **`add_worker_resp`** - Found in: `meta_client.rs`
+- **`addr_strategy`** - Found in: `meta_client.rs`
+- **`addr_to_endpoint`** - Found in: `meta_client.rs`
+- **`adhoc`** - Found in: `lib.rs`
+- **`affected_table_change`** - Found in: `meta_client.rs`
+- **`align_initial_epoch`** - Found in: `sink_coordinate_client.rs`
+- **`alter_connector_props`** - Found in: `meta_client.rs`
+- **`alter_connector_props_request`** - Found in: `meta_client.rs`
+- **`alter_name`** - Found in: `meta_client.rs`
+- **`alter_name_request`** - Found in: `meta_client.rs`
+- **`alter_owner`** - Found in: `meta_client.rs`
+- **`alter_owner_request`** - Found in: `meta_client.rs`
+- **`alter_parallelism`** - Found in: `meta_client.rs`
+- **`alter_resource_group`** - Found in: `meta_client.rs`
+- **`alter_secret`** - Found in: `meta_client.rs`
+- **`alter_set_schema`** - Found in: `meta_client.rs`
+- **`alter_set_schema_request`** - Found in: `meta_client.rs`
+- **`alter_sink_props`** - Found in: `meta_client.rs`
+- **`alter_source`** - Found in: `meta_client.rs`
+- **`alter_swap_rename`** - Found in: `meta_client.rs`
+- **`alter_swap_rename_request`** - Found in: `meta_client.rs`
+- **`analyze_heap`** - Found in: `compute_client.rs`
+- **`apply_throttle`** - Found in: `meta_client.rs`
+- **`as_millis`** - Found in: `meta_client.rs`
+- **`as_mut`** - Found in: `meta_client.rs`
+- **`as_ref`** - Found in: `lib.rs`, `meta_client.rs`
+- **`as_report`** - Found in: `meta_client.rs`
+- **`as_str`** - Found in: `lib.rs`
+- **`associated_type_defaults`** - Found in: `lib.rs`
+- **`async_trait`** - Found in: `hummock_meta_client.rs`, `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs` (and 1 more)
+- **`auto_schema_change`** - Found in: `meta_client.rs`
+- **`await_future_with_monitor_error_stream`** - Found in: `lib.rs`
+
+### B
+
+- **`BackupJobStatus`** - Found in: `meta_client.rs`
+- **`BackupMetaRequest`** - Found in: `meta_client.rs`
+- **`BackupMetaResponse`** - Found in: `meta_client.rs`
+- **`BackupServiceClient`** - Found in: `meta_client.rs`
+- **`Barrier`** - Found in: `connector_client.rs`
+- **`BatchQueryEpoch`** - Found in: `compute_client.rs`
+- **`BidiStreamHandle`** - Found in: `lib.rs`, `connector_client.rs`, `sink_coordinate_client.rs`
+- **`BidiStreamReceiver`** - Found in: `lib.rs`, `connector_client.rs`
+- **`BidiStreamSender`** - Found in: `lib.rs`, `connector_client.rs`
+- **`BoxBody`** - Found in: `channel.rs`
+- **`BoxStream`** - Found in: `hummock_meta_client.rs`, `lib.rs`, `meta_client.rs`
+- **`BranchedObject`** - Found in: `meta_client.rs`
+- **`backup_client`** - Found in: `meta_client.rs`
+- **`backup_meta`** - Found in: `meta_client.rs`
+- **`backup_service`** - Found in: `meta_client.rs`
+- **`backup_service_client`** - Found in: `meta_client.rs`
+- **`barrier`** - Found in: `connector_client.rs`
+- **`batch_id`** - Found in: `connector_client.rs`
+- **`batch_plan`** - Found in: `compute_client.rs`
+- **`block_on`** - Found in: `meta_client.rs`
+- **`boxed`** - Found in: `lib.rs`
+- **`branched_objects`** - Found in: `meta_client.rs`
+- **`build`** - Found in: `meta_client.rs`
+
+### C
+
+- **`CancelCompactTaskRequest`** - Found in: `meta_client.rs`
+- **`CancelCompactTaskResponse`** - Found in: `meta_client.rs`
+- **`CancelCreatingJobsRequest`** - Found in: `meta_client.rs`
+- **`CancelCreatingJobsResponse`** - Found in: `meta_client.rs`
+- **`CancelTaskRequest`** - Found in: `compute_client.rs`
+- **`CancelTaskResponse`** - Found in: `compute_client.rs`
+- **`Channel`** - Found in: `channel.rs`
+- **`CloudServiceClient`** - Found in: `meta_client.rs`
+- **`ClusterLimit`** - Found in: `meta_client.rs`
+- **`ClusterLimitServiceClient`** - Found in: `meta_client.rs`
+- **`ClusterServiceClient`** - Found in: `meta_client.rs`
+- **`ColIndexMapping`** - Found in: `meta_client.rs`
+- **`CommentOnRequest`** - Found in: `meta_client.rs`
+- **`CommentOnResponse`** - Found in: `meta_client.rs`
+- **`Commit`** - Found in: `connector_client.rs`
+- **`CommitMetadata`** - Found in: `connector_client.rs`
+- **`CommitRequest`** - Found in: `sink_coordinate_client.rs`
+- **`CommitResponse`** - Found in: `connector_client.rs`, `sink_coordinate_client.rs`
+- **`CompactStatus`** - Found in: `meta_client.rs`
+- **`CompactTaskAssignment`** - Found in: `meta_client.rs`
+- **`CompactTaskProgress`** - Found in: `meta_client.rs`
+- **`CompactionEventItem`** - Found in: `hummock_meta_client.rs`, `lib.rs`, `meta_client.rs`
+- **`CompactionGroupId`** - Found in: `meta_client.rs`
+- **`CompactionGroupInfo`** - Found in: `meta_client.rs`
+- **`CompactorClient`** - Found in: `lib.rs`, `compactor_client.rs`
+- **`ComputeClient`** - Found in: `lib.rs`, `compute_client.rs`
+- **`ComputeClientPool`** - Found in: `lib.rs`, `compute_client.rs`
+- **`ComputeClientPoolRef`** - Found in: `lib.rs`, `compute_client.rs`
+- **`ConfigServiceClient`** - Found in: `compute_client.rs`
+- **`ConnectionId`** - Found in: `meta_client.rs`
+- **`CoordinateRequest`** - Found in: `sink_coordinate_client.rs`
+- **`CoordinateResponse`** - Found in: `sink_coordinate_client.rs`
+- **`CoordinatorStreamHandle`** - Found in: `lib.rs`, `sink_coordinate_client.rs`
+- **`CreateConnectionRequest`** - Found in: `meta_client.rs`
+- **`CreateConnectionResponse`** - Found in: `meta_client.rs`
+- **`CreateDatabaseRequest`** - Found in: `meta_client.rs`
+- **`CreateDatabaseResponse`** - Found in: `meta_client.rs`
+- **`CreateFunctionRequest`** - Found in: `meta_client.rs`
+- **`CreateFunctionResponse`** - Found in: `meta_client.rs`
+- **`CreateIndexRequest`** - Found in: `meta_client.rs`
+- **`CreateIndexResponse`** - Found in: `meta_client.rs`
+- **`CreateMaterializedViewRequest`** - Found in: `meta_client.rs`
+- **`CreateMaterializedViewResponse`** - Found in: `meta_client.rs`
+- **`CreateSchemaRequest`** - Found in: `meta_client.rs`
+- **`CreateSchemaResponse`** - Found in: `meta_client.rs`
+- **`CreateSecretRequest`** - Found in: `meta_client.rs`
+- **`CreateSecretResponse`** - Found in: `meta_client.rs`
+- **`CreateSinkRequest`** - Found in: `meta_client.rs`
+- **`CreateSinkResponse`** - Found in: `meta_client.rs`
+- **`CreateSourceRequest`** - Found in: `meta_client.rs`
+- **`CreateSourceResponse`** - Found in: `meta_client.rs`
+- **`CreateSubscriptionRequest`** - Found in: `meta_client.rs`
+- **`CreateSubscriptionResponse`** - Found in: `meta_client.rs`
+- **`CreateTableRequest`** - Found in: `meta_client.rs`
+- **`CreateTableResponse`** - Found in: `meta_client.rs`
+- **`CreateTaskRequest`** - Found in: `compute_client.rs`
+- **`CreateUserRequest`** - Found in: `meta_client.rs`
+- **`CreateUserResponse`** - Found in: `meta_client.rs`
+- **`CreateViewRequest`** - Found in: `meta_client.rs`
+- **`CreateViewResponse`** - Found in: `meta_client.rs`
+- **`cached_client`** - Found in: `meta_client.rs`
+- **`call`** - Found in: `channel.rs`
+- **`call_once`** - Found in: `meta_client.rs`
+- **`cancel`** - Found in: `compute_client.rs`
+- **`cancel_compact_task`** - Found in: `meta_client.rs`
+- **`cancel_creating_jobs`** - Found in: `meta_client.rs`
+- **`cancel_creating_jobs_request`** - Found in: `meta_client.rs`
+- **`cancel_task`** - Found in: `compute_client.rs`
+- **`canceled_jobs`** - Found in: `meta_client.rs`
+- **`cfg`** - Found in: `meta_client.rs`, `channel.rs`
+- **`chain`** - Found in: `compute_client.rs`
+- **`change_log_info`** - Found in: `hummock_meta_client.rs`
+- **`changed_props`** - Found in: `meta_client.rs`
+- **`changed_secret_refs`** - Found in: `meta_client.rs`
+- **`channel`** - Found in: `lib.rs`, `meta_client.rs`
+- **`choose`** - Found in: `lib.rs`
+- **`client_heartbeat`** - Found in: `meta_client.rs`
+- **`clone`** - Found in: `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs` (and 1 more)
+- **`cloned`** - Found in: `meta_client.rs`
+- **`cloud_client`** - Found in: `meta_client.rs`
+- **`cloud_service`** - Found in: `meta_client.rs`
+- **`cloud_service_client`** - Found in: `meta_client.rs`
+- **`cluster_client`** - Found in: `meta_client.rs`
+- **`cluster_id`** - Found in: `meta_client.rs`
+- **`cluster_limit`** - Found in: `meta_client.rs`
+- **`cluster_limit_client`** - Found in: `meta_client.rs`
+- **`cluster_limit_service_client`** - Found in: `meta_client.rs`
+- **`cluster_service_client`** - Found in: `meta_client.rs`
+- **`code`** - Found in: `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `error.rs`, `compactor_client.rs`
+- **`collect`** - Found in: `meta_client.rs`
+- **`column_index_mapping`** - Found in: `meta_client.rs`
+- **`comment_on`** - Found in: `meta_client.rs`
+- **`commit`** - Found in: `connector_client.rs`, `sink_coordinate_client.rs`
+- **`commit_epoch`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`commit_epoch_with_change_log`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`committed_epoch_limit`** - Found in: `meta_client.rs`
+- **`common_service`** - Found in: `channel.rs`
+- **`compact_task`** - Found in: `meta_client.rs`
+- **`compaction_group`** - Found in: `meta_client.rs`
+- **`compaction_group_id`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`compaction_group_ids`** - Found in: `meta_client.rs`
+- **`compaction_groups`** - Found in: `meta_client.rs`
+- **`compaction_statuses`** - Found in: `meta_client.rs`
+- **`compactor_client`** - Found in: `lib.rs`
+- **`compute_client`** - Found in: `lib.rs`
+- **`config_client`** - Found in: `compute_client.rs`
+- **`config_service_client`** - Found in: `compute_client.rs`
+- **`connect_timeout`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs`
+- **`connect_timeout_secs`** - Found in: `stream_client.rs`, `frontend_client.rs`, `compute_client.rs`
+- **`connect_to_endpoint`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`connection_id`** - Found in: `meta_client.rs`
+- **`connection_name`** - Found in: `meta_client.rs`
+- **`connection_pool_size`** - Found in: `lib.rs`
+- **`connector_client`** - Found in: `lib.rs`
+- **`connector_conn_ref`** - Found in: `meta_client.rs`
+- **`connector_service`** - Found in: `meta_client.rs`, `connector_client.rs`, `sink_coordinate_client.rs`
+- **`const_assert_eq`** - Found in: `error.rs`
+- **`contains`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`context`** - Found in: `lib.rs`, `meta_client.rs`
+- **`context_id`** - Found in: `meta_client.rs`
+- **`coordinate`** - Found in: `sink_coordinate_client.rs`
+- **`coordinate_request`** - Found in: `sink_coordinate_client.rs`
+- **`coordinate_response`** - Found in: `sink_coordinate_client.rs`
+- **`core_ref`** - Found in: `meta_client.rs`
+- **`create_at`** - Found in: `meta_client.rs`
+- **`create_connection`** - Found in: `meta_client.rs`
+- **`create_connection_request`** - Found in: `meta_client.rs`
+- **`create_database`** - Found in: `meta_client.rs`
+- **`create_function`** - Found in: `meta_client.rs`
+- **`create_index`** - Found in: `meta_client.rs`
+- **`create_materialized_view`** - Found in: `meta_client.rs`
+- **`create_materialized_view_request`** - Found in: `meta_client.rs`
+- **`create_schema`** - Found in: `meta_client.rs`
+- **`create_secret`** - Found in: `meta_client.rs`
+- **`create_sink`** - Found in: `meta_client.rs`
+- **`create_source`** - Found in: `meta_client.rs`
+- **`create_subscription`** - Found in: `meta_client.rs`
+- **`create_table`** - Found in: `meta_client.rs`
+- **`create_task`** - Found in: `compute_client.rs`
+- **`create_user`** - Found in: `meta_client.rs`
+- **`create_view`** - Found in: `meta_client.rs`
+- **`current_leader`** - Found in: `meta_client.rs`
+- **`current_version`** - Found in: `meta_client.rs`
+
+### D
+
+- **`DatabaseId`** - Found in: `meta_client.rs`, `compute_client.rs`
+- **`DdlProgress`** - Found in: `meta_client.rs`
+- **`DdlServiceClient`** - Found in: `meta_client.rs`
+- **`DeleteMetaSnapshotRequest`** - Found in: `meta_client.rs`
+- **`DeleteMetaSnapshotResponse`** - Found in: `meta_client.rs`
+- **`DeleteWorkerNodeRequest`** - Found in: `meta_client.rs`
+- **`DeleteWorkerNodeResponse`** - Found in: `meta_client.rs`
+- **`DisableCommitEpochRequest`** - Found in: `meta_client.rs`
+- **`DisableCommitEpochResponse`** - Found in: `meta_client.rs`
+- **`DropConnectionRequest`** - Found in: `meta_client.rs`
+- **`DropConnectionResponse`** - Found in: `meta_client.rs`
+- **`DropDatabaseRequest`** - Found in: `meta_client.rs`
+- **`DropDatabaseResponse`** - Found in: `meta_client.rs`
+- **`DropFunctionRequest`** - Found in: `meta_client.rs`
+- **`DropFunctionResponse`** - Found in: `meta_client.rs`
+- **`DropIndexRequest`** - Found in: `meta_client.rs`
+- **`DropIndexResponse`** - Found in: `meta_client.rs`
+- **`DropMaterializedViewRequest`** - Found in: `meta_client.rs`
+- **`DropMaterializedViewResponse`** - Found in: `meta_client.rs`
+- **`DropSchemaRequest`** - Found in: `meta_client.rs`
+- **`DropSchemaResponse`** - Found in: `meta_client.rs`
+- **`DropSecretRequest`** - Found in: `meta_client.rs`
+- **`DropSecretResponse`** - Found in: `meta_client.rs`
+- **`DropSinkRequest`** - Found in: `meta_client.rs`
+- **`DropSinkResponse`** - Found in: `meta_client.rs`
+- **`DropSourceRequest`** - Found in: `meta_client.rs`
+- **`DropSourceResponse`** - Found in: `meta_client.rs`
+- **`DropSubscriptionRequest`** - Found in: `meta_client.rs`
+- **`DropSubscriptionResponse`** - Found in: `meta_client.rs`
+- **`DropTableRequest`** - Found in: `meta_client.rs`
+- **`DropTableResponse`** - Found in: `meta_client.rs`
+- **`DropUserRequest`** - Found in: `meta_client.rs`
+- **`DropUserResponse`** - Found in: `meta_client.rs`
+- **`DropViewRequest`** - Found in: `meta_client.rs`
+- **`DropViewResponse`** - Found in: `meta_client.rs`
+- **`database_id`** - Found in: `meta_client.rs`, `compute_client.rs`
+- **`ddl_client`** - Found in: `meta_client.rs`
+- **`ddl_progress`** - Found in: `meta_client.rs`
+- **`ddl_service`** - Found in: `meta_client.rs`
+- **`ddl_service_client`** - Found in: `meta_client.rs`
+- **`debug_struct`** - Found in: `lib.rs`
+- **`default`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs` (and 1 more)
+- **`default_hook`** - Found in: `meta_client.rs`
+- **`delete_meta_snapshot`** - Found in: `meta_client.rs`
+- **`delete_worker_node`** - Found in: `meta_client.rs`
+- **`derive`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `error.rs` (and 3 more)
+- **`disable_commit_epoch`** - Found in: `meta_client.rs`
+- **`discovered_leader`** - Found in: `meta_client.rs`
+- **`down_actor_id`** - Found in: `compute_client.rs`
+- **`down_fragment_id`** - Found in: `compute_client.rs`
+- **`downcast_ref`** - Found in: `error.rs`
+- **`drop_connection`** - Found in: `meta_client.rs`
+- **`drop_database`** - Found in: `meta_client.rs`
+- **`drop_function`** - Found in: `meta_client.rs`
+- **`drop_index`** - Found in: `meta_client.rs`
+- **`drop_materialized_view`** - Found in: `meta_client.rs`
+- **`drop_schema`** - Found in: `meta_client.rs`
+- **`drop_secret`** - Found in: `meta_client.rs`
+- **`drop_sink`** - Found in: `meta_client.rs`
+- **`drop_source`** - Found in: `meta_client.rs`
+- **`drop_subscription`** - Found in: `meta_client.rs`
+- **`drop_table`** - Found in: `meta_client.rs`
+- **`drop_table_request`** - Found in: `meta_client.rs`
+- **`drop_user`** - Found in: `meta_client.rs`
+- **`drop_view`** - Found in: `meta_client.rs`
+- **`duration_since`** - Found in: `meta_client.rs`
+
+### E
+
+- **`EndpointExt`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs`
+- **`Err`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `connector_client.rs`, `sink_coordinate_client.rs`
+- **`Error`** - Found in: `channel.rs`
+- **`ErrorIsFromTonicServerImpl`** - Found in: `meta_client.rs`
+- **`EventLog`** - Found in: `meta_client.rs`
+- **`EventLogServiceClient`** - Found in: `meta_client.rs`
+- **`EventSinkFail`** - Found in: `meta_client.rs`
+- **`EventWorkerNodePanic`** - Found in: `meta_client.rs`
+- **`ExchangeServiceClient`** - Found in: `compute_client.rs`
+- **`ExecuteRequest`** - Found in: `compute_client.rs`
+- **`ExponentialBackoff`** - Found in: `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`ExprContext`** - Found in: `compute_client.rs`
+- **`easy_ext`** - Found in: `channel.rs`
+- **`enable_all`** - Found in: `meta_client.rs`
+- **`enable_period_tick`** - Found in: `meta_client.rs`
+- **`end_id`** - Found in: `meta_client.rs`
+- **`entry_count`** - Found in: `lib.rs`
+- **`error`** - Found in: `error.rs`
+- **`error_generic_member_access`** - Found in: `lib.rs`
+- **`event_log`** - Found in: `meta_client.rs`
+- **`event_log_client`** - Found in: `meta_client.rs`
+- **`event_log_service_client`** - Found in: `meta_client.rs`
+- **`event_logs`** - Found in: `meta_client.rs`
+- **`exchange_client`** - Found in: `compute_client.rs`
+- **`exchange_service_client`** - Found in: `compute_client.rs`
+- **`execute`** - Found in: `compute_client.rs`
+- **`exit`** - Found in: `meta_client.rs`
+- **`expect`** - Found in: `lib.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`expr_context`** - Found in: `compute_client.rs`
+- **`ext`** - Found in: `channel.rs`
+- **`extend`** - Found in: `channel.rs`
+
+### F
+
+- **`FastInsertRequest`** - Found in: `compute_client.rs`
+- **`FastInsertResponse`** - Found in: `compute_client.rs`
+- **`FlushRequest`** - Found in: `meta_client.rs`
+- **`FlushResponse`** - Found in: `meta_client.rs`
+- **`FnOnce`** - Found in: `lib.rs`, `sink_coordinate_client.rs`
+- **`FragmentDistribution`** - Found in: `meta_client.rs`
+- **`FromStr`** - Found in: `lib.rs`
+- **`FrontendClient`** - Found in: `frontend_client.rs`
+- **`FrontendClientPool`** - Found in: `lib.rs`, `frontend_client.rs`
+- **`FrontendClientPoolRef`** - Found in: `lib.rs`, `frontend_client.rs`
+- **`FrontendRetryClient`** - Found in: `frontend_client.rs`
+- **`FrontendServiceClient`** - Found in: `frontend_client.rs`
+- **`FunctionId`** - Found in: `meta_client.rs`
+- **`Future`** - Found in: `channel.rs`
+- **`fast_insert`** - Found in: `compute_client.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`fetch_telemetry_info`** - Found in: `meta_client.rs`
+- **`fetched_members`** - Found in: `meta_client.rs`
+- **`field`** - Found in: `lib.rs`
+- **`find`** - Found in: `meta_client.rs`
+- **`finish`** - Found in: `lib.rs`
+- **`first_request`** - Found in: `stream_client.rs`, `lib.rs`
+- **`first_response`** - Found in: `lib.rs`, `sink_coordinate_client.rs`
+- **`first_rsp`** - Found in: `stream_client.rs`
+- **`flush`** - Found in: `meta_client.rs`
+- **`fmt`** - Found in: `lib.rs`
+- **`fn_name`** - Found in: `lib.rs`
+- **`for`** - Found in: `meta_client.rs`, `channel.rs`
+- **`for_all_meta_rpc`** - Found in: `meta_client.rs`
+- **`for_all_stream_rpc`** - Found in: `stream_client.rs`
+- **`for_test`** - Found in: `lib.rs`
+- **`force_refresh_leader`** - Found in: `meta_client.rs`
+- **`force_refresh_receiver`** - Found in: `meta_client.rs`
+- **`force_refresh_sender`** - Found in: `meta_client.rs`
+- **`fragment_graph`** - Found in: `meta_client.rs`
+- **`fragment_id`** - Found in: `meta_client.rs`
+- **`fragment_to_table`** - Found in: `meta_client.rs`
+- **`from`** - Found in: `meta_client.rs`, `error.rs`
+- **`from_compactor_status`** - Found in: `compactor_client.rs`
+- **`from_compute_status`** - Found in: `compute_client.rs`
+- **`from_connector_status`** - Found in: `sink_coordinate_client.rs`
+- **`from_current_span`** - Found in: `compute_client.rs`, `channel.rs`
+- **`from_meta_status`** - Found in: `lib.rs`, `meta_client.rs`
+- **`from_millis`** - Found in: `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`from_protobuf`** - Found in: `meta_client.rs`
+- **`from_rpc_protobuf`** - Found in: `meta_client.rs`
+- **`from_secs`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs`
+- **`from_shared`** - Found in: `stream_client.rs`, `frontend_client.rs`, `compactor_client.rs`, `compute_client.rs`
+- **`from_str`** - Found in: `lib.rs`, `channel.rs`
+- **`from_stream_status`** - Found in: `stream_client.rs`, `lib.rs`
+- **`from_xxx_status`** - Found in: `error.rs`
+- **`frontend_client`** - Found in: `lib.rs`
+- **`frontend_service`** - Found in: `frontend_client.rs`
+- **`frontend_service_client`** - Found in: `frontend_client.rs`
+- **`function_id`** - Found in: `meta_client.rs`
+
+### G
+
+- **`Get`** - Found in: `compute_client.rs`
+- **`GetAssignedCompactTaskNumRequest`** - Found in: `meta_client.rs`
+- **`GetAssignedCompactTaskNumResponse`** - Found in: `meta_client.rs`
+- **`GetBackupJobStatusRequest`** - Found in: `meta_client.rs`
+- **`GetBackupJobStatusResponse`** - Found in: `meta_client.rs`
+- **`GetClusterInfoRequest`** - Found in: `meta_client.rs`
+- **`GetClusterInfoResponse`** - Found in: `meta_client.rs`
+- **`GetClusterLimitsRequest`** - Found in: `meta_client.rs`
+- **`GetClusterLimitsResponse`** - Found in: `meta_client.rs`
+- **`GetClusterRecoveryStatusRequest`** - Found in: `meta_client.rs`
+- **`GetClusterRecoveryStatusResponse`** - Found in: `meta_client.rs`
+- **`GetCompactionScoreRequest`** - Found in: `meta_client.rs`
+- **`GetCompactionScoreResponse`** - Found in: `meta_client.rs`
+- **`GetCurrentVersionRequest`** - Found in: `meta_client.rs`
+- **`GetCurrentVersionResponse`** - Found in: `meta_client.rs`
+- **`GetDataRequest`** - Found in: `compute_client.rs`
+- **`GetDataResponse`** - Found in: `compute_client.rs`
+- **`GetDdlProgressRequest`** - Found in: `meta_client.rs`
+- **`GetDdlProgressResponse`** - Found in: `meta_client.rs`
+- **`GetFragmentByIdRequest`** - Found in: `meta_client.rs`
+- **`GetFragmentByIdResponse`** - Found in: `meta_client.rs`
+- **`GetMetaSnapshotManifestRequest`** - Found in: `meta_client.rs`
+- **`GetMetaSnapshotManifestResponse`** - Found in: `meta_client.rs`
+- **`GetMetaStoreInfoRequest`** - Found in: `meta_client.rs`
+- **`GetMetaStoreInfoResponse`** - Found in: `meta_client.rs`
+- **`GetMinUncommittedObjectIdRequest`** - Found in: `stream_client.rs`
+- **`GetMinUncommittedObjectIdResponse`** - Found in: `stream_client.rs`
+- **`GetNewObjectIdsRequest`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`GetNewObjectIdsResponse`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`GetRunningSqlsRequest`** - Found in: `frontend_client.rs`
+- **`GetRunningSqlsResponse`** - Found in: `frontend_client.rs`
+- **`GetServingVnodeMappingsRequest`** - Found in: `meta_client.rs`
+- **`GetServingVnodeMappingsResponse`** - Found in: `meta_client.rs`
+- **`GetSessionParamsRequest`** - Found in: `meta_client.rs`
+- **`GetSessionParamsResponse`** - Found in: `meta_client.rs`
+- **`GetStreamRequest`** - Found in: `compute_client.rs`
+- **`GetStreamResponse`** - Found in: `compute_client.rs`
+- **`GetStreamingStatsRequest`** - Found in: `compute_client.rs`
+- **`GetStreamingStatsResponse`** - Found in: `compute_client.rs`
+- **`GetSystemParamsRequest`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`GetSystemParamsResponse`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`GetTableReplacePlanRequest`** - Found in: `frontend_client.rs`
+- **`GetTableReplacePlanResponse`** - Found in: `frontend_client.rs`
+- **`GetTablesRequest`** - Found in: `meta_client.rs`
+- **`GetTablesResponse`** - Found in: `meta_client.rs`
+- **`GetTelemetryInfoRequest`** - Found in: `meta_client.rs`
+- **`GetVersionByEpochRequest`** - Found in: `meta_client.rs`
+- **`GetVersionByEpochResponse`** - Found in: `meta_client.rs`
+- **`GrantPrivilege`** - Found in: `meta_client.rs`
+- **`GrantPrivilegeRequest`** - Found in: `meta_client.rs`
+- **`GrantPrivilegeResponse`** - Found in: `meta_client.rs`
+- **`GrpcCompactorProxyClient`** - Found in: `lib.rs`, `compactor_client.rs`
+- **`GrpcCompactorProxyClientCore`** - Found in: `compactor_client.rs`
+- **`GrpcMetaClient`** - Found in: `meta_client.rs`
+- **`GrpcMetaClientCore`** - Found in: `meta_client.rs`
+- **`GrpcStatus`** - Found in: `error.rs`
+- **`get`** - Found in: `lib.rs`, `meta_client.rs`
+- **`get_assigned_compact_task_num`** - Found in: `meta_client.rs`
+- **`get_backup_job_status`** - Found in: `meta_client.rs`
+- **`get_by_addr`** - Found in: `lib.rs`
+- **`get_cluster_info`** - Found in: `meta_client.rs`
+- **`get_cluster_limits`** - Found in: `meta_client.rs`
+- **`get_cluster_recovery_status`** - Found in: `meta_client.rs`
+- **`get_compaction_score`** - Found in: `meta_client.rs`
+- **`get_compaction_score_response`** - Found in: `meta_client.rs`
+- **`get_current_version`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`get_data`** - Found in: `compute_client.rs`
+- **`get_ddl_progress`** - Found in: `meta_client.rs`
+- **`get_fragment_by_id`** - Found in: `meta_client.rs`
+- **`get_host`** - Found in: `lib.rs`
+- **`get_meta_snapshot_manifest`** - Found in: `meta_client.rs`
+- **`get_meta_store_endpoint`** - Found in: `meta_client.rs`
+- **`get_meta_store_info`** - Found in: `meta_client.rs`
+- **`get_min_uncommitted_object_id`** - Found in: `stream_client.rs`
+- **`get_new_object_ids`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`get_new_sst_ids`** - Found in: `compactor_client.rs`
+- **`get_retry_strategy`** - Found in: `frontend_client.rs`, `compactor_client.rs`
+- **`get_running_sqls`** - Found in: `frontend_client.rs`
+- **`get_serving_vnode_mappings`** - Found in: `meta_client.rs`
+- **`get_session_params`** - Found in: `meta_client.rs`
+- **`get_status`** - Found in: `meta_client.rs`
+- **`get_stream`** - Found in: `compute_client.rs`
+- **`get_stream_request`** - Found in: `compute_client.rs`
+- **`get_streaming_stats`** - Found in: `compute_client.rs`
+- **`get_system_params`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`get_table_replace_plan`** - Found in: `frontend_client.rs`
+- **`get_tables`** - Found in: `meta_client.rs`
+- **`get_telemetry_info`** - Found in: `meta_client.rs`
+- **`get_tracking_id`** - Found in: `meta_client.rs`
+- **`get_type`** - Found in: `lib.rs`
+- **`get_version_by_epoch`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`grant_privilege`** - Found in: `meta_client.rs`
+- **`granted_by`** - Found in: `meta_client.rs`
+- **`group_id`** - Found in: `meta_client.rs`
+- **`grpc_meta_client`** - Found in: `meta_client.rs`
+
+### H
+
+- **`HashMap`** - Found in: `meta_client.rs`
+- **`HashSet`** - Found in: `meta_client.rs`
+- **`HeaderValue`** - Found in: `channel.rs`
+- **`HeapProfilingRequest`** - Found in: `compute_client.rs`
+- **`HeapProfilingResponse`** - Found in: `compute_client.rs`
+- **`HeartbeatRequest`** - Found in: `meta_client.rs`
+- **`HeartbeatResponse`** - Found in: `meta_client.rs`
+- **`HeartbeatServiceClient`** - Found in: `meta_client.rs`
+- **`HostAddr`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs` (and 1 more)
+- **`HostAddress`** - Found in: `meta_client.rs`
+- **`HostedIcebergCatalogServiceClient`** - Found in: `meta_client.rs`
+- **`HummockEpoch`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`HummockManagerServiceClient`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`HummockMetaClient`** - Found in: `hummock_meta_client.rs`, `lib.rs`, `meta_client.rs`
+- **`HummockMetaClientChangeLogInfo`** - Found in: `hummock_meta_client.rs`, `lib.rs`, `meta_client.rs`
+- **`HummockVersion`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`HummockVersionDelta`** - Found in: `meta_client.rs`
+- **`HummockVersionId`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`headers_mut`** - Found in: `channel.rs`
+- **`heap_profile`** - Found in: `compute_client.rs`
+- **`heap_profiling`** - Found in: `compute_client.rs`
+- **`heartbeat`** - Found in: `meta_client.rs`
+- **`heartbeat_client`** - Found in: `meta_client.rs`
+- **`heartbeat_service_client`** - Found in: `meta_client.rs`
+- **`high_bound`** - Found in: `meta_client.rs`
+- **`host_addr`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs` (and 1 more)
+- **`host_address_to_uri`** - Found in: `meta_client.rs`
+- **`hosted_iceberg_catalog_service_client`** - Found in: `meta_client.rs`
+- **`http2_keep_alive_interval`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`hummock_client`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`hummock_manager_service_client`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`hummock_meta_client`** - Found in: `lib.rs`, `meta_client.rs`
+- **`hummock_version_id`** - Found in: `meta_client.rs`
+
+### I
+
+- **`IcebergCompactionEventItem`** - Found in: `hummock_meta_client.rs`, `lib.rs`, `meta_client.rs`
+- **`IcebergRegister`** - Found in: `meta_client.rs`
+- **`IcebergTable`** - Found in: `meta_client.rs`
+- **`IndexId`** - Found in: `meta_client.rs`
+- **`IndexedRandom`** - Found in: `lib.rs`
+- **`Init`** - Found in: `stream_client.rs`
+- **`InitMetadataForReplayRequest`** - Found in: `meta_client.rs`
+- **`InitMetadataForReplayResponse`** - Found in: `meta_client.rs`
+- **`InitResponse`** - Found in: `stream_client.rs`
+- **`Internal`** - Found in: `error.rs`, `connector_client.rs`
+- **`IntoIterator`** - Found in: `meta_client.rs`
+- **`IntoStreamingRequest`** - Found in: `meta_client.rs`
+- **`iceberg_compaction`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`iceberg_tables`** - Found in: `meta_client.rs`
+- **`impl_from_status`** - Found in: `error.rs`
+- **`impl_trait_in_assoc_type`** - Found in: `lib.rs`
+- **`include_dropped_tables`** - Found in: `meta_client.rs`
+- **`include_starting_nodes`** - Found in: `meta_client.rs`
+- **`index_id`** - Found in: `meta_client.rs`
+- **`index_table`** - Found in: `meta_client.rs`
+- **`init_leader_addr`** - Found in: `meta_client.rs`
+- **`init_metadata_for_replay`** - Found in: `meta_client.rs`
+- **`init_request`** - Found in: `stream_client.rs`
+- **`init_result`** - Found in: `meta_client.rs`
+- **`init_stream`** - Found in: `sink_coordinate_client.rs`
+- **`init_stream_fn`** - Found in: `lib.rs`
+- **`initial_connection_window_size`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `compute_client.rs`
+- **`initial_epoch`** - Found in: `sink_coordinate_client.rs`
+- **`initial_stream_window_size`** - Found in: `compute_client.rs`
+- **`initialize`** - Found in: `stream_client.rs`, `lib.rs`, `sink_coordinate_client.rs`
+- **`inline`** - Found in: `frontend_client.rs`, `compactor_client.rs`
+- **`inner`** - Found in: `error.rs`
+- **`insert`** - Found in: `channel.rs`
+- **`inspect_err`** - Found in: `compute_client.rs`
+- **`internal_rpc_host_addr`** - Found in: `lib.rs`
+- **`internal_table_id`** - Found in: `meta_client.rs`
+- **`interval`** - Found in: `meta_client.rs`
+- **`into`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `error.rs`, `sink_coordinate_client.rs`
+- **`into_inner`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs` (and 1 more)
+- **`into_iter`** - Found in: `meta_client.rs`
+- **`invalidate_all`** - Found in: `lib.rs`
+- **`is_checkpoint`** - Found in: `connector_client.rs`
+- **`is_connection_error`** - Found in: `error.rs`
+- **`is_err`** - Found in: `compactor_client.rs`
+- **`is_from_tonic_server_impl`** - Found in: `meta_client.rs`
+- **`is_leader`** - Found in: `meta_client.rs`
+- **`is_none`** - Found in: `meta_client.rs`
+- **`is_ok`** - Found in: `meta_client.rs`
+- **`is_some_and`** - Found in: `error.rs`
+- **`is_unschedulable`** - Found in: `meta_client.rs`
+- **`iter`** - Found in: `meta_client.rs`
+- **`iterator_try_collect`** - Found in: `lib.rs`
+
+### J
+
+- **`JoinHandle`** - Found in: `meta_client.rs`
+- **`job_id`** - Found in: `meta_client.rs`
+- **`job_status`** - Found in: `meta_client.rs`
+- **`job_type`** - Found in: `meta_client.rs`
+- **`join`** - Found in: `meta_client.rs`
+- **`join_handle`** - Found in: `meta_client.rs`
+
+### K
+
+- **`keep_alive_timeout`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`key_range`** - Found in: `meta_client.rs`
+
+### L
+
+- **`Left`** - Found in: `meta_client.rs`
+- **`List`** - Found in: `meta_client.rs`
+- **`ListActiveWriteLimitRequest`** - Found in: `meta_client.rs`
+- **`ListActiveWriteLimitResponse`** - Found in: `meta_client.rs`
+- **`ListActorSplitsRequest`** - Found in: `meta_client.rs`
+- **`ListActorSplitsResponse`** - Found in: `meta_client.rs`
+- **`ListActorStatesRequest`** - Found in: `meta_client.rs`
+- **`ListActorStatesResponse`** - Found in: `meta_client.rs`
+- **`ListAllNodesRequest`** - Found in: `meta_client.rs`
+- **`ListAllNodesResponse`** - Found in: `meta_client.rs`
+- **`ListBranchedObjectRequest`** - Found in: `meta_client.rs`
+- **`ListBranchedObjectResponse`** - Found in: `meta_client.rs`
+- **`ListCompactTaskAssignmentRequest`** - Found in: `meta_client.rs`
+- **`ListCompactTaskAssignmentResponse`** - Found in: `meta_client.rs`
+- **`ListCompactTaskProgressRequest`** - Found in: `meta_client.rs`
+- **`ListCompactTaskProgressResponse`** - Found in: `meta_client.rs`
+- **`ListConnectionsRequest`** - Found in: `meta_client.rs`
+- **`ListConnectionsResponse`** - Found in: `meta_client.rs`
+- **`ListEventLogRequest`** - Found in: `meta_client.rs`
+- **`ListEventLogResponse`** - Found in: `meta_client.rs`
+- **`ListFragmentDistributionRequest`** - Found in: `meta_client.rs`
+- **`ListFragmentDistributionResponse`** - Found in: `meta_client.rs`
+- **`ListHeapProfilingRequest`** - Found in: `compute_client.rs`
+- **`ListHeapProfilingResponse`** - Found in: `compute_client.rs`
+- **`ListHummockMetaConfigRequest`** - Found in: `meta_client.rs`
+- **`ListHummockMetaConfigResponse`** - Found in: `meta_client.rs`
+- **`ListIcebergTablesRequest`** - Found in: `meta_client.rs`
+- **`ListIcebergTablesResponse`** - Found in: `meta_client.rs`
+- **`ListObjectDependenciesRequest`** - Found in: `meta_client.rs`
+- **`ListObjectDependenciesResponse`** - Found in: `meta_client.rs`
+- **`ListRateLimitsRequest`** - Found in: `meta_client.rs`
+- **`ListRateLimitsResponse`** - Found in: `meta_client.rs`
+- **`ListStreamingJobStatesRequest`** - Found in: `meta_client.rs`
+- **`ListStreamingJobStatesResponse`** - Found in: `meta_client.rs`
+- **`ListTableFragmentsRequest`** - Found in: `meta_client.rs`
+- **`ListTableFragmentsResponse`** - Found in: `meta_client.rs`
+- **`ListVersionDeltasRequest`** - Found in: `meta_client.rs`
+- **`ListVersionDeltasResponse`** - Found in: `meta_client.rs`
+- **`LoadBalance`** - Found in: `meta_client.rs`
+- **`LruCache`** - Found in: `meta_client.rs`
+- **`last_error`** - Found in: `meta_client.rs`
+- **`leader_addr`** - Found in: `meta_client.rs`
+- **`left_group_id`** - Found in: `meta_client.rs`
+- **`let`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `compute_client.rs`, `sink_coordinate_client.rs`
+- **`let_chains`** - Found in: `lib.rs`
+- **`list_active_write_limit`** - Found in: `meta_client.rs`
+- **`list_actor_splits`** - Found in: `meta_client.rs`
+- **`list_actor_splits_response`** - Found in: `meta_client.rs`
+- **`list_actor_states`** - Found in: `meta_client.rs`
+- **`list_actor_states_response`** - Found in: `meta_client.rs`
+- **`list_all_nodes`** - Found in: `meta_client.rs`
+- **`list_branched_object`** - Found in: `meta_client.rs`
+- **`list_compact_task_assignment`** - Found in: `meta_client.rs`
+- **`list_compact_task_progress`** - Found in: `meta_client.rs`
+- **`list_connections`** - Found in: `meta_client.rs`
+- **`list_event_log`** - Found in: `meta_client.rs`
+- **`list_fragment_distribution`** - Found in: `meta_client.rs`
+- **`list_fragment_distributions`** - Found in: `meta_client.rs`
+- **`list_heap_profile`** - Found in: `compute_client.rs`
+- **`list_heap_profiling`** - Found in: `compute_client.rs`
+- **`list_hosted_iceberg_tables`** - Found in: `meta_client.rs`
+- **`list_hummock_meta_config`** - Found in: `meta_client.rs`
+- **`list_iceberg_tables`** - Found in: `meta_client.rs`
+- **`list_iceberg_tables_response`** - Found in: `meta_client.rs`
+- **`list_object_dependencies`** - Found in: `meta_client.rs`
+- **`list_object_dependencies_response`** - Found in: `meta_client.rs`
+- **`list_rate_limits`** - Found in: `meta_client.rs`
+- **`list_rate_limits_response`** - Found in: `meta_client.rs`
+- **`list_serving_vnode_mappings`** - Found in: `meta_client.rs`
+- **`list_streaming_job_states`** - Found in: `meta_client.rs`
+- **`list_streaming_job_states_response`** - Found in: `meta_client.rs`
+- **`list_table_fragments`** - Found in: `meta_client.rs`
+- **`list_table_fragments_response`** - Found in: `meta_client.rs`
+- **`list_version_deltas`** - Found in: `meta_client.rs`
+- **`list_worker_nodes`** - Found in: `meta_client.rs`
+- **`load`** - Found in: `meta_client.rs`
+- **`log_store_rewind_start_epoch`** - Found in: `sink_coordinate_client.rs`
+
+### M
+
+- **`MembersRequest`** - Found in: `meta_client.rs`
+- **`MergeCompactionGroupRequest`** - Found in: `meta_client.rs`
+- **`MergeCompactionGroupResponse`** - Found in: `meta_client.rs`
+- **`MetaAddressParse`** - Found in: `error.rs`
+- **`MetaAddressStrategy`** - Found in: `meta_client.rs`
+- **`MetaAddressStrategyParseError`** - Found in: `error.rs`
+- **`MetaClient`** - Found in: `lib.rs`, `meta_client.rs`
+- **`MetaConfig`** - Found in: `meta_client.rs`
+- **`MetaMemberClient`** - Found in: `meta_client.rs`
+- **`MetaMemberGroup`** - Found in: `meta_client.rs`
+- **`MetaMemberManagement`** - Found in: `meta_client.rs`
+- **`MetaMemberServiceClient`** - Found in: `meta_client.rs`
+- **`MetaSnapshotManifest`** - Found in: `meta_client.rs`
+- **`MonitorServiceClient`** - Found in: `compactor_client.rs`, `compute_client.rs`
+- **`MutableConfig`** - Found in: `meta_client.rs`
+- **`macro_export`** - Found in: `lib.rs`, `compactor_client.rs`
+- **`macro_rules`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `error.rs`, `compactor_client.rs`
+- **`manual_compaction`** - Found in: `meta_client.rs`
+- **`map`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs` (and 2 more)
+- **`map_err`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs` (and 1 more)
+- **`materialized_view`** - Found in: `meta_client.rs`
+- **`max_decoding_message_size`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs`
+- **`max_delay`** - Found in: `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`max_heartbeat_interval_secs`** - Found in: `meta_client.rs`
+- **`member_group`** - Found in: `meta_client.rs`
+- **`member_management`** - Found in: `meta_client.rs`
+- **`member_monitor_event_sender`** - Found in: `meta_client.rs`
+- **`members`** - Found in: `meta_client.rs`
+- **`merge_compaction_group`** - Found in: `meta_client.rs`
+- **`message`** - Found in: `compactor_client.rs`
+- **`meta_addr`** - Found in: `meta_client.rs`, `error.rs`
+- **`meta_client`** - Found in: `lib.rs`, `meta_client.rs`
+- **`meta_client_clone`** - Found in: `meta_client.rs`
+- **`meta_config`** - Found in: `meta_client.rs`
+- **`meta_leader_lease_secs`** - Found in: `meta_client.rs`
+- **`meta_member_client`** - Found in: `meta_client.rs`
+- **`meta_member_service_client`** - Found in: `meta_client.rs`
+- **`meta_rpc_client_method_impl`** - Found in: `lib.rs`, `meta_client.rs`
+- **`meta_store_endpoint`** - Found in: `meta_client.rs`
+- **`min_interval`** - Found in: `meta_client.rs`
+- **`min_interval_ticker`** - Found in: `meta_client.rs`
+- **`modified_compaction_groups`** - Found in: `meta_client.rs`
+- **`monitor_client`** - Found in: `compactor_client.rs`, `compute_client.rs`
+- **`monitor_service`** - Found in: `compactor_client.rs`, `compute_client.rs`
+- **`monitor_service_client`** - Found in: `compactor_client.rs`, `compute_client.rs`
+- **`monitored_connect`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`, `compute_client.rs`
+- **`mutable_config`** - Found in: `meta_client.rs`
+
+### N
+
+- **`NotificationServiceClient`** - Found in: `meta_client.rs`
+- **`negative_impls`** - Found in: `lib.rs`
+- **`new`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `error.rs` (and 3 more)
+- **`new_client`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `compute_client.rs`
+- **`new_clients`** - Found in: `lib.rs`
+- **`new_current_thread`** - Found in: `meta_client.rs`
+- **`new_group_id`** - Found in: `meta_client.rs`
+- **`new_name`** - Found in: `meta_client.rs`
+- **`new_schema_id`** - Found in: `meta_client.rs`
+- **`new_with_init_stream`** - Found in: `sink_coordinate_client.rs`
+- **`next`** - Found in: `lib.rs`
+- **`next_commit_response`** - Found in: `connector_client.rs`
+- **`next_response`** - Found in: `lib.rs`, `connector_client.rs`, `sink_coordinate_client.rs`
+- **`node_id`** - Found in: `meta_client.rs`
+- **`not`** - Found in: `meta_client.rs`, `channel.rs`
+- **`notification_client`** - Found in: `meta_client.rs`
+- **`notification_service_client`** - Found in: `meta_client.rs`
+- **`now`** - Found in: `meta_client.rs`
+- **`num_limit`** - Found in: `meta_client.rs`
+- **`num_tasks`** - Found in: `meta_client.rs`
+
+### O
+
+- **`ObjectId`** - Found in: `meta_client.rs`
+- **`ObjectIdRange`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`object_id`** - Found in: `meta_client.rs`
+- **`object_type`** - Found in: `meta_client.rs`
+- **`ok_or_else`** - Found in: `lib.rs`, `meta_client.rs`, `sink_coordinate_client.rs`
+- **`once`** - Found in: `compute_client.rs`
+- **`output_id`** - Found in: `compute_client.rs`
+- **`owner_id`** - Found in: `meta_client.rs`
+
+### P
+
+- **`PauseRequest`** - Found in: `meta_client.rs`
+- **`PauseResponse`** - Found in: `meta_client.rs`
+- **`PbBackfillType`** - Found in: `meta_client.rs`
+- **`PbComment`** - Found in: `meta_client.rs`
+- **`PbDatabase`** - Found in: `meta_client.rs`
+- **`PbFunction`** - Found in: `meta_client.rs`
+- **`PbHummockVersion`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`PbIndex`** - Found in: `meta_client.rs`
+- **`PbInitRequest`** - Found in: `stream_client.rs`
+- **`PbJobs`** - Found in: `meta_client.rs`
+- **`PbObjectDependencies`** - Found in: `meta_client.rs`
+- **`PbPermits`** - Found in: `compute_client.rs`
+- **`PbSchema`** - Found in: `meta_client.rs`
+- **`PbSecretRef`** - Found in: `meta_client.rs`
+- **`PbSink`** - Found in: `meta_client.rs`
+- **`PbSinkParam`** - Found in: `sink_coordinate_client.rs`
+- **`PbSource`** - Found in: `meta_client.rs`
+- **`PbSubscription`** - Found in: `meta_client.rs`
+- **`PbTable`** - Found in: `meta_client.rs`
+- **`PbTableJobType`** - Found in: `meta_client.rs`
+- **`PbTableParallelism`** - Found in: `meta_client.rs`
+- **`PbThrottleTarget`** - Found in: `meta_client.rs`
+- **`PbView`** - Found in: `meta_client.rs`
+- **`PbWorkerReschedule`** - Found in: `meta_client.rs`
+- **`PickerInfo`** - Found in: `meta_client.rs`
+- **`PlanFragment`** - Found in: `compute_client.rs`
+- **`ProfilingRequest`** - Found in: `compute_client.rs`
+- **`ProfilingResponse`** - Found in: `compute_client.rs`
+- **`panic_info`** - Found in: `meta_client.rs`
+- **`panic_update_hook`** - Found in: `lib.rs`
+- **`parse`** - Found in: `meta_client.rs`
+- **`partition_vnode_count`** - Found in: `meta_client.rs`
+- **`path`** - Found in: `channel.rs`
+- **`pause`** - Found in: `meta_client.rs`
+- **`peekable`** - Found in: `lib.rs`
+- **`permits_rx`** - Found in: `compute_client.rs`
+- **`permits_tx`** - Found in: `compute_client.rs`
+- **`pin`** - Found in: `meta_client.rs`
+- **`plan_common`** - Found in: `compute_client.rs`
+- **`poll_ready`** - Found in: `channel.rs`
+- **`profile`** - Found in: `compute_client.rs`
+- **`profiling`** - Found in: `compute_client.rs`
+- **`pub`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`put`** - Found in: `meta_client.rs`
+
+### R
+
+- **`RateLimitInfo`** - Found in: `meta_client.rs`
+- **`ReceiverStream`** - Found in: `sink_coordinate_client.rs`
+- **`RecoverRequest`** - Found in: `meta_client.rs`
+- **`RecoverResponse`** - Found in: `meta_client.rs`
+- **`RecoveryStatus`** - Found in: `meta_client.rs`
+- **`Register`** - Found in: `meta_client.rs`
+- **`ReplaceJob`** - Found in: `meta_client.rs`
+- **`ReplaceJobPlan`** - Found in: `meta_client.rs`
+- **`ReplaceJobPlanRequest`** - Found in: `meta_client.rs`
+- **`ReplaceJobPlanResponse`** - Found in: `meta_client.rs`
+- **`ReplayVersionDeltaRequest`** - Found in: `meta_client.rs`
+- **`ReplayVersionDeltaResponse`** - Found in: `meta_client.rs`
+- **`ReportCompactionTaskRequest`** - Found in: `compactor_client.rs`
+- **`ReportCompactionTaskResponse`** - Found in: `compactor_client.rs`
+- **`RescheduleRequest`** - Found in: `meta_client.rs`
+- **`RescheduleResponse`** - Found in: `meta_client.rs`
+- **`ResizeCacheRequest`** - Found in: `compute_client.rs`
+- **`ResizeCacheResponse`** - Found in: `compute_client.rs`
+- **`Response`** - Found in: `channel.rs`
+- **`Result`** - Found in: `error.rs`
+- **`ResumeRequest`** - Found in: `meta_client.rs`
+- **`ResumeResponse`** - Found in: `meta_client.rs`
+- **`RetryIf`** - Found in: `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`RevokePrivilegeRequest`** - Found in: `meta_client.rs`
+- **`RevokePrivilegeResponse`** - Found in: `meta_client.rs`
+- **`Right`** - Found in: `meta_client.rs`
+- **`RiseCtlGetCheckpointVersionRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlGetCheckpointVersionResponse`** - Found in: `meta_client.rs`
+- **`RiseCtlGetPinnedVersionsSummaryRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlGetPinnedVersionsSummaryResponse`** - Found in: `meta_client.rs`
+- **`RiseCtlListCompactionGroupRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlListCompactionGroupResponse`** - Found in: `meta_client.rs`
+- **`RiseCtlListCompactionStatusRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlListCompactionStatusResponse`** - Found in: `meta_client.rs`
+- **`RiseCtlPauseVersionCheckpointRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlPauseVersionCheckpointResponse`** - Found in: `meta_client.rs`
+- **`RiseCtlRebuildTableStatsRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlRebuildTableStatsResponse`** - Found in: `meta_client.rs`
+- **`RiseCtlResumeVersionCheckpointRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlResumeVersionCheckpointResponse`** - Found in: `meta_client.rs`
+- **`RiseCtlUpdateCompactionConfigRequest`** - Found in: `meta_client.rs`
+- **`RiseCtlUpdateCompactionConfigResponse`** - Found in: `meta_client.rs`
+- **`RisectlListStateTablesRequest`** - Found in: `meta_client.rs`
+- **`RisectlListStateTablesResponse`** - Found in: `meta_client.rs`
+- **`RisingWave`** - Found in: `hummock_meta_client.rs`, `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs` (and 6 more)
+- **`RpcClient`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `compute_client.rs`
+- **`RpcClientConfig`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `compute_client.rs`
+- **`RpcClientPool`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `compute_client.rs`
+- **`RpcError`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `error.rs`, `compactor_client.rs` (and 3 more)
+- **`RwCloudValidateSourceRequest`** - Found in: `meta_client.rs`
+- **`RwCloudValidateSourceResponse`** - Found in: `meta_client.rs`
+- **`RwLock`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`rate_limits`** - Found in: `meta_client.rs`
+- **`read`** - Found in: `lib.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`ready`** - Found in: `compute_client.rs`
+- **`recover`** - Found in: `meta_client.rs`
+- **`recreate_core`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`recv`** - Found in: `meta_client.rs`
+- **`refresh_client_if_needed`** - Found in: `lib.rs`, `meta_client.rs`
+- **`refresh_members`** - Found in: `meta_client.rs`
+- **`register_new`** - Found in: `meta_client.rs`
+- **`register_new_inner`** - Found in: `meta_client.rs`
+- **`remote_input`** - Found in: `compute_client.rs`
+- **`repeat_n`** - Found in: `lib.rs`
+- **`replace`** - Found in: `channel.rs`
+- **`replace_job`** - Found in: `meta_client.rs`
+- **`replace_job_plan`** - Found in: `meta_client.rs`
+- **`replay_version_delta`** - Found in: `meta_client.rs`
+- **`report_compaction_task`** - Found in: `compactor_client.rs`
+- **`request`** - Found in: `channel.rs`
+- **`request_receiver`** - Found in: `lib.rs`, `meta_client.rs`
+- **`request_sender`** - Found in: `lib.rs`, `meta_client.rs`, `connector_client.rs`
+- **`request_stream`** - Found in: `compute_client.rs`
+- **`reschedule`** - Found in: `meta_client.rs`
+- **`resize_cache`** - Found in: `compute_client.rs`
+- **`resolve_no_shuffle_upstream`** - Found in: `meta_client.rs`
+- **`resource_group`** - Found in: `meta_client.rs`
+- **`resource_util`** - Found in: `meta_client.rs`
+- **`response_epoch`** - Found in: `connector_client.rs`
+- **`response_stream`** - Found in: `lib.rs`, `compute_client.rs`, `connector_client.rs`
+- **`result_receiver`** - Found in: `meta_client.rs`
+- **`result_sender`** - Found in: `meta_client.rs`
+- **`resume`** - Found in: `meta_client.rs`
+- **`retry_rpc`** - Found in: `compactor_client.rs`
+- **`retry_strategy`** - Found in: `meta_client.rs`
+- **`retry_strategy_to_bound`** - Found in: `meta_client.rs`
+- **`revoke_by`** - Found in: `meta_client.rs`
+- **`revoke_grant_option`** - Found in: `meta_client.rs`
+- **`revoke_privilege`** - Found in: `meta_client.rs`
+- **`right_group_id`** - Found in: `meta_client.rs`
+- **`rise_ctl_get_checkpoint_version`** - Found in: `meta_client.rs`
+- **`rise_ctl_get_pinned_versions_summary`** - Found in: `meta_client.rs`
+- **`rise_ctl_list_compaction_group`** - Found in: `meta_client.rs`
+- **`rise_ctl_list_compaction_status`** - Found in: `meta_client.rs`
+- **`rise_ctl_pause_version_checkpoint`** - Found in: `meta_client.rs`
+- **`rise_ctl_rebuild_table_stats`** - Found in: `meta_client.rs`
+- **`rise_ctl_resume_version_checkpoint`** - Found in: `meta_client.rs`
+- **`rise_ctl_update_compaction_config`** - Found in: `meta_client.rs`
+- **`rise_ctl_update_compaction_config_request`** - Found in: `meta_client.rs`
+- **`risectl_get_checkpoint_hummock_version`** - Found in: `meta_client.rs`
+- **`risectl_get_pinned_versions_summary`** - Found in: `meta_client.rs`
+- **`risectl_list_compaction_group`** - Found in: `meta_client.rs`
+- **`risectl_list_compaction_status`** - Found in: `meta_client.rs`
+- **`risectl_list_state_tables`** - Found in: `meta_client.rs`
+- **`risectl_pause_hummock_version_checkpoint`** - Found in: `meta_client.rs`
+- **`risectl_rebuild_table_stats`** - Found in: `meta_client.rs`
+- **`risectl_resume_hummock_version_checkpoint`** - Found in: `meta_client.rs`
+- **`risectl_update_compaction_config`** - Found in: `meta_client.rs`
+- **`risingwave_common`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `error.rs` (and 4 more)
+- **`risingwave_error`** - Found in: `meta_client.rs`, `error.rs`, `channel.rs`
+- **`risingwave_hummock_sdk`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`risingwave_pb`** - Found in: `hummock_meta_client.rs`, `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs` (and 4 more)
+- **`rng`** - Found in: `lib.rs`
+- **`rpc_call`** - Found in: `compactor_client.rs`
+- **`rpc_res`** - Found in: `compactor_client.rs`
+- **`rw_cloud_validate_source`** - Found in: `meta_client.rs`
+- **`rw_futures_util`** - Found in: `lib.rs`
+- **`rw_version`** - Found in: `meta_client.rs`
+
+### S
+
+- **`ScaleServiceClient`** - Found in: `meta_client.rs`
+- **`SchemaChangeEnvelope`** - Found in: `meta_client.rs`
+- **`SchemaId`** - Found in: `meta_client.rs`
+- **`SecretId`** - Found in: `meta_client.rs`
+- **`Self`** - Found in: `stream_client.rs`, `frontend_client.rs`
+- **`ServingServiceClient`** - Found in: `meta_client.rs`
+- **`SessionParamServiceClient`** - Found in: `meta_client.rs`
+- **`SetSessionParamRequest`** - Found in: `meta_client.rs`
+- **`SetSessionParamResponse`** - Found in: `meta_client.rs`
+- **`SetSystemParamRequest`** - Found in: `meta_client.rs`
+- **`SetSystemParamResponse`** - Found in: `meta_client.rs`
+- **`ShowConfigRequest`** - Found in: `compute_client.rs`
+- **`ShowConfigResponse`** - Found in: `compute_client.rs`
+- **`SinkCoordinationRpcClient`** - Found in: `lib.rs`, `meta_client.rs`, `sink_coordinate_client.rs`
+- **`SinkCoordinationServiceClient`** - Found in: `meta_client.rs`
+- **`SinkCoordinatorStreamHandle`** - Found in: `lib.rs`, `connector_client.rs`
+- **`SinkCoordinatorStreamRequest`** - Found in: `connector_client.rs`
+- **`SinkCoordinatorStreamResponse`** - Found in: `connector_client.rs`
+- **`SinkFail`** - Found in: `meta_client.rs`
+- **`SinkMetadata`** - Found in: `connector_client.rs`, `sink_coordinate_client.rs`
+- **`SinkRequest`** - Found in: `connector_client.rs`
+- **`SinkWriterRequestSender`** - Found in: `connector_client.rs`
+- **`SinkWriterResponseReceiver`** - Found in: `connector_client.rs`
+- **`SinkWriterStreamHandle`** - Found in: `lib.rs`, `connector_client.rs`
+- **`SinkWriterStreamRequest`** - Found in: `connector_client.rs`
+- **`SinkWriterStreamResponse`** - Found in: `connector_client.rs`
+- **`Some`** - Found in: `stream_client.rs`, `lib.rs`, `meta_client.rs`, `compute_client.rs`, `connector_client.rs` (and 1 more)
+- **`SourceId`** - Found in: `meta_client.rs`
+- **`SourceType`** - Found in: `meta_client.rs`
+- **`SplitCompactionGroupRequest`** - Found in: `meta_client.rs`
+- **`SplitCompactionGroupResponse`** - Found in: `meta_client.rs`
+- **`StackTraceRequest`** - Found in: `compactor_client.rs`, `compute_client.rs`
+- **`StackTraceResponse`** - Found in: `compactor_client.rs`, `compute_client.rs`
+- **`StartCoordinationRequest`** - Found in: `sink_coordinate_client.rs`
+- **`StartCoordinationResponse`** - Found in: `sink_coordinate_client.rs`
+- **`StartRequest`** - Found in: `sink_coordinate_client.rs`
+- **`StartResponse`** - Found in: `sink_coordinate_client.rs`
+- **`StateTableId`** - Found in: `meta_client.rs`
+- **`Stop`** - Found in: `sink_coordinate_client.rs`
+- **`Stopped`** - Found in: `sink_coordinate_client.rs`
+- **`StreamClient`** - Found in: `stream_client.rs`, `lib.rs`
+- **`StreamClientPool`** - Found in: `stream_client.rs`, `lib.rs`
+- **`StreamClientPoolRef`** - Found in: `stream_client.rs`, `lib.rs`
+- **`StreamExt`** - Found in: `lib.rs`, `compute_client.rs`
+- **`StreamFragmentGraph`** - Found in: `meta_client.rs`
+- **`StreamManagerServiceClient`** - Found in: `meta_client.rs`
+- **`StreamServiceClient`** - Found in: `stream_client.rs`
+- **`StreamingControlHandle`** - Found in: `stream_client.rs`, `lib.rs`
+- **`StreamingControlStreamRequest`** - Found in: `stream_client.rs`
+- **`StreamingControlStreamResponse`** - Found in: `stream_client.rs`
+- **`StreamingJobState`** - Found in: `meta_client.rs`
+- **`SubscribeCompactionEventRequest`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`SubscribeCompactionEventResponse`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`SubscribeIcebergCompactionEventRequest`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`SubscribeIcebergCompactionEventResponse`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`SubscribeRequest`** - Found in: `meta_client.rs`
+- **`SubscribeResponse`** - Found in: `meta_client.rs`
+- **`SubscribeType`** - Found in: `meta_client.rs`
+- **`SyncResult`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`SystemParamsReader`** - Found in: `meta_client.rs`
+- **`SystemParamsServiceClient`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`SystemTime`** - Found in: `meta_client.rs`
+- **`scale_client`** - Found in: `meta_client.rs`
+- **`scale_service_client`** - Found in: `meta_client.rs`
+- **`schema_change`** - Found in: `meta_client.rs`
+- **`schema_id`** - Found in: `meta_client.rs`
+- **`secret_id`** - Found in: `meta_client.rs`
+- **`secret_name`** - Found in: `meta_client.rs`
+- **`send`** - Found in: `lib.rs`, `meta_client.rs`
+- **`send_heartbeat`** - Found in: `meta_client.rs`
+- **`send_request`** - Found in: `lib.rs`, `connector_client.rs`, `sink_coordinate_client.rs`
+- **`send_result`** - Found in: `lib.rs`
+- **`serving_client`** - Found in: `meta_client.rs`
+- **`serving_service_client`** - Found in: `meta_client.rs`
+- **`session_param_service_client`** - Found in: `meta_client.rs`
+- **`session_params_client`** - Found in: `meta_client.rs`
+- **`set_session_param`** - Found in: `meta_client.rs`
+- **`set_system_param`** - Found in: `meta_client.rs`
+- **`should_retry`** - Found in: `frontend_client.rs`, `compactor_client.rs`
+- **`show_config`** - Found in: `compute_client.rs`
+- **`shutdown_rx`** - Found in: `meta_client.rs`
+- **`shutdown_tx`** - Found in: `meta_client.rs`
+- **`shutting_down`** - Found in: `meta_client.rs`
+- **`sink_coordinate_client`** - Found in: `lib.rs`, `meta_client.rs`
+- **`sink_coordination_service_client`** - Found in: `meta_client.rs`
+- **`sink_coordinator_stream_request`** - Found in: `connector_client.rs`
+- **`sink_coordinator_stream_response`** - Found in: `connector_client.rs`
+- **`sink_id`** - Found in: `meta_client.rs`
+- **`sink_name`** - Found in: `meta_client.rs`
+- **`sink_writer_stream_request`** - Found in: `connector_client.rs`
+- **`sink_writer_stream_response`** - Found in: `connector_client.rs`
+- **`size_of`** - Found in: `error.rs`
+- **`sleep_s`** - Found in: `compute_client.rs`
+- **`snapshot_ids`** - Found in: `meta_client.rs`
+- **`source_config`** - Found in: `meta_client.rs`
+- **`source_id`** - Found in: `meta_client.rs`
+- **`source_type`** - Found in: `meta_client.rs`
+- **`spawn`** - Found in: `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`specific_resource_group`** - Found in: `meta_client.rs`
+- **`split_compaction_group`** - Found in: `meta_client.rs`
+- **`sst_ids`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`sst_retention_time_sec`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`stack_trace`** - Found in: `compactor_client.rs`, `compute_client.rs`
+- **`start_heartbeat_loop`** - Found in: `meta_client.rs`
+- **`start_id`** - Found in: `meta_client.rs`
+- **`start_meta_member_monitor`** - Found in: `meta_client.rs`
+- **`start_streaming_control`** - Found in: `stream_client.rs`
+- **`static_assertions`** - Found in: `error.rs`
+- **`stop`** - Found in: `sink_coordinate_client.rs`
+- **`store`** - Found in: `meta_client.rs`
+- **`stream_client`** - Found in: `lib.rs`, `frontend_client.rs`, `meta_client.rs`
+- **`stream_handle`** - Found in: `sink_coordinate_client.rs`
+- **`stream_manager_service_client`** - Found in: `meta_client.rs`
+- **`stream_plan`** - Found in: `meta_client.rs`
+- **`stream_rpc_client_method_impl`** - Found in: `stream_client.rs`, `lib.rs`
+- **`stream_service`** - Found in: `stream_client.rs`
+- **`stream_service_client`** - Found in: `stream_client.rs`
+- **`streaming_control_stream`** - Found in: `stream_client.rs`
+- **`streaming_control_stream_request`** - Found in: `stream_client.rs`
+- **`streaming_control_stream_response`** - Found in: `stream_client.rs`
+- **`subscribe`** - Found in: `meta_client.rs`
+- **`subscribe_compaction_event`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`subscribe_compaction_event_request`** - Found in: `meta_client.rs`
+- **`subscribe_iceberg_compaction_event`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`subscribe_iceberg_compaction_event_request`** - Found in: `meta_client.rs`
+- **`subscribe_type`** - Found in: `meta_client.rs`
+- **`subscription_id`** - Found in: `meta_client.rs`
+- **`sync_result`** - Found in: `hummock_meta_client.rs`
+- **`system_memory_available_bytes`** - Found in: `meta_client.rs`
+- **`system_param`** - Found in: `meta_client.rs`
+- **`system_params_client`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`system_params_resp`** - Found in: `meta_client.rs`
+- **`system_params_service_client`** - Found in: `meta_client.rs`, `compactor_client.rs`
+
+### T
+
+- **`TableFragmentInfo`** - Found in: `meta_client.rs`
+- **`TableId`** - Found in: `meta_client.rs`
+- **`TaskId`** - Found in: `compute_client.rs`
+- **`TaskInfoResponse`** - Found in: `compute_client.rs`
+- **`TaskOutputId`** - Found in: `compute_client.rs`
+- **`TaskServiceClient`** - Found in: `compute_client.rs`
+- **`TaskStatus`** - Found in: `meta_client.rs`
+- **`TcpConfig`** - Found in: `stream_client.rs`, `frontend_client.rs`, `compute_client.rs`
+- **`TelemetryInfoFetcher`** - Found in: `meta_client.rs`
+- **`TelemetryInfoResponse`** - Found in: `meta_client.rs`
+- **`TelemetryInfoServiceClient`** - Found in: `meta_client.rs`
+- **`ToTonicStatus`** - Found in: `error.rs`
+- **`Todo`** - Found in: `compactor_client.rs`
+- **`TonicStatusWrapper`** - Found in: `error.rs`
+- **`TonicStatusWrapperExt`** - Found in: `error.rs`
+- **`TracingContext`** - Found in: `compute_client.rs`, `channel.rs`
+- **`TracingExtract`** - Found in: `channel.rs`
+- **`TransportError`** - Found in: `error.rs`
+- **`TriggerCompactionDeterministicRequest`** - Found in: `meta_client.rs`
+- **`TriggerCompactionDeterministicResponse`** - Found in: `meta_client.rs`
+- **`TriggerFullGcRequest`** - Found in: `meta_client.rs`
+- **`TriggerFullGcResponse`** - Found in: `meta_client.rs`
+- **`TriggerManualCompactionRequest`** - Found in: `meta_client.rs`
+- **`TriggerManualCompactionResponse`** - Found in: `meta_client.rs`
+- **`TryStreamExt`** - Found in: `stream_client.rs`, `sink_coordinate_client.rs`
+- **`table_col_index_mapping`** - Found in: `meta_client.rs`
+- **`table_fragments`** - Found in: `meta_client.rs`
+- **`table_id`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`table_ids`** - Found in: `meta_client.rs`
+- **`table_ids_to_new_group`** - Found in: `meta_client.rs`
+- **`take`** - Found in: `frontend_client.rs`, `compactor_client.rs`
+- **`take_while`** - Found in: `meta_client.rs`
+- **`task_assignment`** - Found in: `meta_client.rs`
+- **`task_client`** - Found in: `compute_client.rs`
+- **`task_id`** - Found in: `meta_client.rs`, `compute_client.rs`
+- **`task_output_id`** - Found in: `compute_client.rs`
+- **`task_progress`** - Found in: `meta_client.rs`
+- **`task_service`** - Found in: `compute_client.rs`
+- **`task_service_client`** - Found in: `compute_client.rs`
+- **`task_status`** - Found in: `meta_client.rs`
+- **`tcp_nodelay`** - Found in: `stream_client.rs`, `frontend_client.rs`, `compute_client.rs`
+- **`telemetry_client`** - Found in: `meta_client.rs`
+- **`telemetry_info_service_client`** - Found in: `meta_client.rs`
+- **`term_id`** - Found in: `compute_client.rs`
+- **`thiserror_ext`** - Found in: `meta_client.rs`, `error.rs`
+- **`tick`** - Found in: `meta_client.rs`
+- **`tick_result`** - Found in: `meta_client.rs`
+- **`timeout`** - Found in: `meta_client.rs`
+- **`timeout_millis`** - Found in: `meta_client.rs`
+- **`to_http_headers`** - Found in: `channel.rs`
+- **`to_owned`** - Found in: `stream_client.rs`, `lib.rs`, `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs` (and 2 more)
+- **`to_protobuf`** - Found in: `meta_client.rs`, `compute_client.rs`, `sink_coordinate_client.rs`
+- **`to_report_string`** - Found in: `meta_client.rs`
+- **`to_u64`** - Found in: `meta_client.rs`
+- **`to_vec`** - Found in: `meta_client.rs`
+- **`tokio_retry`** - Found in: `frontend_client.rs`, `meta_client.rs`, `compactor_client.rs`
+- **`tokio_stream`** - Found in: `stream_client.rs`, `meta_client.rs`, `compute_client.rs`, `sink_coordinate_client.rs`
+- **`total_cpu_available`** - Found in: `meta_client.rs`
+- **`total_cpu_cores`** - Found in: `meta_client.rs`
+- **`total_memory_bytes`** - Found in: `meta_client.rs`
+- **`tracing_context`** - Found in: `compute_client.rs`
+- **`tracking_id`** - Found in: `meta_client.rs`
+- **`trait_alias`** - Found in: `lib.rs`
+- **`trigger_compaction_deterministic`** - Found in: `meta_client.rs`
+- **`trigger_full_gc`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`trigger_manual_compaction`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`try_add_panic_event_blocking`** - Found in: `meta_client.rs`
+- **`try_blocks`** - Found in: `lib.rs`
+- **`try_build_rpc_channel`** - Found in: `meta_client.rs`
+- **`try_get_with`** - Found in: `lib.rs`
+- **`try_join_all`** - Found in: `lib.rs`
+- **`try_send`** - Found in: `meta_client.rs`
+- **`try_unregister`** - Found in: `meta_client.rs`
+- **`type_alias_impl_trait`** - Found in: `lib.rs`
+- **`type_name`** - Found in: `lib.rs`
+
+### U
+
+- **`UnboundedBidiStreamHandle`** - Found in: `stream_client.rs`, `lib.rs`
+- **`UnboundedReceiver`** - Found in: `lib.rs`
+- **`UnboundedReceiverStream`** - Found in: `stream_client.rs`, `meta_client.rs`, `compute_client.rs`
+- **`UnboundedSender`** - Found in: `hummock_meta_client.rs`, `lib.rs`, `meta_client.rs`, `compute_client.rs`
+- **`UnknownWorker`** - Found in: `meta_client.rs`
+- **`UnpinVersionBeforeRequest`** - Found in: `meta_client.rs`
+- **`UnpinVersionBeforeResponse`** - Found in: `meta_client.rs`
+- **`UpdateField`** - Found in: `meta_client.rs`
+- **`UpdateUserRequest`** - Found in: `meta_client.rs`
+- **`UpdateUserResponse`** - Found in: `meta_client.rs`
+- **`UpdateVnodeBitmapRequest`** - Found in: `sink_coordinate_client.rs`
+- **`UpdateVnodeRequest`** - Found in: `sink_coordinate_client.rs`
+- **`UpdateWorkerNodeSchedulabilityRequest`** - Found in: `meta_client.rs`
+- **`UpdateWorkerNodeSchedulabilityResponse`** - Found in: `meta_client.rs`
+- **`UserInfo`** - Found in: `meta_client.rs`
+- **`UserInfoVersion`** - Found in: `meta_client.rs`
+- **`UserServiceClient`** - Found in: `meta_client.rs`
+- **`unbounded_channel`** - Found in: `lib.rs`, `meta_client.rs`, `compute_client.rs`
+- **`unpin_version_before`** - Found in: `hummock_meta_client.rs`, `meta_client.rs`
+- **`unregister`** - Found in: `meta_client.rs`
+- **`unwrap`** - Found in: `lib.rs`, `meta_client.rs`
+- **`unwrap_or`** - Found in: `meta_client.rs`
+- **`up_actor_id`** - Found in: `compute_client.rs`
+- **`up_fragment_id`** - Found in: `compute_client.rs`
+- **`update_fields`** - Found in: `meta_client.rs`
+- **`update_hook`** - Found in: `meta_client.rs`
+- **`update_schedulability`** - Found in: `meta_client.rs`
+- **`update_user`** - Found in: `meta_client.rs`
+- **`update_user_request`** - Found in: `meta_client.rs`
+- **`update_vnode_bitmap`** - Found in: `sink_coordinate_client.rs`
+- **`update_worker_node_schedulability`** - Found in: `meta_client.rs`
+- **`update_worker_node_schedulability_request`** - Found in: `meta_client.rs`
+- **`uri`** - Found in: `channel.rs`
+- **`user_client`** - Found in: `meta_client.rs`
+- **`user_id`** - Found in: `meta_client.rs`
+- **`user_ids`** - Found in: `meta_client.rs`
+- **`user_service_client`** - Found in: `meta_client.rs`
+
+### V
+
+- **`version_delta`** - Found in: `meta_client.rs`
+- **`version_deltas`** - Found in: `meta_client.rs`
+- **`version_id`** - Found in: `meta_client.rs`
+- **`view_id`** - Found in: `meta_client.rs`
+- **`vnode_bitmap`** - Found in: `sink_coordinate_client.rs`
+
+### W
+
+- **`WaitRequest`** - Found in: `meta_client.rs`
+- **`WaitResponse`** - Found in: `meta_client.rs`
+- **`WaitVersion`** - Found in: `meta_client.rs`
+- **`WorkerNode`** - Found in: `lib.rs`, `meta_client.rs`
+- **`WorkerNodePanic`** - Found in: `meta_client.rs`
+- **`WorkerSlotMapping`** - Found in: `meta_client.rs`
+- **`WorkerType`** - Found in: `lib.rs`, `meta_client.rs`
+- **`WrappedChannel`** - Found in: `channel.rs`
+- **`WrappedChannelExt`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `channel.rs`
+- **`WriteBatch`** - Found in: `connector_client.rs`
+- **`WriteLimit`** - Found in: `meta_client.rs`
+- **`wait`** - Found in: `meta_client.rs`
+- **`with_channel`** - Found in: `compute_client.rs`
+- **`with_client_side_service_name`** - Found in: `error.rs`
+- **`with_context`** - Found in: `lib.rs`
+- **`with_grant_option`** - Found in: `meta_client.rs`
+- **`worker_id`** - Found in: `meta_client.rs`
+- **`worker_ids`** - Found in: `meta_client.rs`
+- **`worker_node`** - Found in: `meta_client.rs`
+- **`worker_reschedules`** - Found in: `meta_client.rs`
+- **`worker_slot_mappings`** - Found in: `meta_client.rs`
+- **`worker_type`** - Found in: `meta_client.rs`
+- **`wrapped`** - Found in: `stream_client.rs`, `frontend_client.rs`, `meta_client.rs`, `channel.rs`
+- **`write`** - Found in: `meta_client.rs`, `compactor_client.rs`
+- **`write_batch`** - Found in: `connector_client.rs`
+- **`write_limits`** - Found in: `meta_client.rs`
+- **`write_str`** - Found in: `lib.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

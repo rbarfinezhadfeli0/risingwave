@@ -1,0 +1,274 @@
+# Documentation: feature.rs
+
+## File Metadata
+- **Path:** `src/license/src/feature.rs`
+- **Type:** .rs
+- **Size:** 6550 characters, 156 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use thiserror::Error;
+
+use super::{LicenseError, LicenseManager, Tier, report_telemetry};
+
+/// Define all features that are available based on the tier of the license.
+///
+/// # Define a new feature
+///
+/// To add a new feature, add a new entry below following the same pattern as the existing ones.
+///
+/// Check the definition of [`Tier`] for all available tiers. Note that normally there's no need to
+/// add a feature with the minimum tier of `Free`, as you can directly write the code without
+/// gating it with a feature check.
+///
+/// # Check the availability of a feature
+///
+/// To check the availability of a feature during runtime, call the method
+/// [`check_available`](Feature::check_available) on the feature. If the feature is not available,
+/// an error of type [`FeatureNotAvailable`] will be returned and you should handle it properly,
+/// generally by returning an error to the user.
+///
+/// # Feature availability in tests
+///
+/// In tests with `debug_assertions` enabled, a license key of the paid (maximum) tier is set by
+/// default. As a result, all features are available in tests. To test the behavior when a feature
+/// is not available, you can manually set a license key with a lower tier. Check the e2e test cases
+/// under `error_ui` for examples.
+macro_rules! for_all_features {
+    ($macro:ident) => {
+        $macro! {
+            // name                      min tier    doc
+            { TestPaid,                  Paid,       "A dummy feature that's only available on paid tier for testing purposes." },
+            { TimeTravel,                Paid,       "Query historical data within the retention period."},
+            { GlueSchemaRegistry,        Paid,       "Use Schema Registry from AWS Glue rather than Confluent." },
+            { SnowflakeSink,             Paid,       "Delivering data to SnowFlake." },
+            { DynamoDbSink,              Paid,       "Delivering data to DynamoDb." },
+            { OpenSearchSink,            Paid,       "Delivering data to OpenSearch." },
+            { BigQuerySink,              Paid,       "Delivering data to BigQuery." },
+            { ClickHouseSharedEngine,    Paid,       "Delivering data to Shared tree on clickhouse cloud"},
+            { SecretManagement,          Paid,       "Secret management." },
+            { CdcTableSchemaMap,         Paid,       "Automatically map upstream schema to CDC Table."},
+            { SqlServerSink,             Paid,       "Sink data from RisingWave to SQL Server." },
+            { SqlServerCdcSource,        Paid,       "CDC source connector for Sql Server." },
+            { CdcAutoSchemaChange,       Paid,       "Auto replicate upstream DDL to CDC Table." },
+            { IcebergSinkWithGlue,       Paid,       "Delivering data to Iceberg with Glue catalog." },
+            { ElasticDiskCache,          Paid,       "Disk cache and refilling to boost performance and reduce object store access cost." },
+            { ResourceGroup,             Paid,       "Resource group to isolate workload and failure." },
+            { DatabaseFailureIsolation,  Paid,       "Failure isolation between databases" },
+        }
+    };
+}
+
+macro_rules! def_feature {
+    ($({ $name:ident, $min_tier:ident, $doc:literal },)*) => {
+        /// A set of features that are available based on the tier of the license.
+        ///
+        /// To define a new feature, add a new entry in the macro [`for_all_features`].
+        #[derive(Clone, Copy, Debug)]
+        pub enum Feature {
+            $(
+                #[doc = concat!($doc, "\n\nAvailable for tier `", stringify!($min_tier), "` and above.")]
+                $name,
+            )*
+        }
+
+        impl Feature {
+            /// Minimum tier required to use this feature.
+            fn min_tier(self) -> Tier {
+                match self {
+                    $(
+                        Self::$name => Tier::$min_tier,
+                    )*
+                }
+            }
+
+            fn get_feature_name(&self) -> &'static str {
+                match &self {
+                    $(
+                        Self::$name => stringify!($name),
+                    )*
+                }
+            }
+        }
+    };
+}
+
+for_all_features!(def_feature);
+
+/// The error type for feature not available due to license.
+#[derive(Debug, Error)]
+pub enum FeatureNotAvailable {
+    #[error(
+    "feature {:?} is only available for tier {:?} and above, while the current tier is {:?}\n\n\
+        Hint: You may want to set a license key with `ALTER SYSTEM SET license_key = '...';` command.",
+    feature, feature.min_tier(), current_tier,
+    )]
+    InsufficientTier {
+        feature: Feature,
+        current_tier: Tier,
+    },
+
+    #[error("feature {feature:?} is not available due to license error")]
+    LicenseError {
+        feature: Feature,
+        source: LicenseError,
+    },
+}
+
+impl Feature {
+    /// Check whether the feature is available based on the given license manager.
+    pub(crate) fn check_available_with(
+        self,
+        manager: &LicenseManager,
+    ) -> Result<(), FeatureNotAvailable> {
+        let check_res = match manager.license() {
+            Ok(license) => {
+                if license.tier >= self.min_tier() {
+                    Ok(())
+                } else {
+                    Err(FeatureNotAvailable::InsufficientTier {
+                        feature: self,
+                        current_tier: license.tier,
+                    })
+                }
+            }
+            Err(error) => Err(FeatureNotAvailable::LicenseError {
+                feature: self,
+                source: error,
+            }),
+        };
+
+        report_telemetry(&self, self.get_feature_name(), check_res.is_ok());
+
+        check_res
+    }
+
+    /// Check whether the feature is available based on the current license.
+    pub fn check_available(self) -> Result<(), FeatureNotAvailable> {
+        self.check_available_with(LicenseManager::get())
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`feature.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 156
+- Total characters: 6550
+- Identifiers found: 49
+
+### Extracted Identifiers
+
+The following 49 identifiers were extracted from this file:
+
+- `BigQuery`
+- `BigQuerySink`
+- `CdcAutoSchemaChange`
+- `CdcTableSchemaMap`
+- `ClickHouseSharedEngine`
+- `DatabaseFailureIsolation`
+- `DynamoDb`
+- `DynamoDbSink`
+- `ElasticDiskCache`
+- `Err`
+- `Feature`
+- `FeatureNotAvailable`
+- `GlueSchemaRegistry`
+- `IcebergSinkWithGlue`
+- `InsufficientTier`
+- `LicenseError`
+- `LicenseManager`
+- `OpenSearch`
+- `OpenSearchSink`
+- `ResourceGroup`
+- `RisingWave`
+- `SecretManagement`
+- `SnowFlake`
+- `SnowflakeSink`
+- `SqlServerCdcSource`
+- `SqlServerSink`
+- `TestPaid`
+- `TimeTravel`
+- `check_available`
+- `check_available_with`
+- `check_res`
+- `current_tier`
+- `debug_assertions`
+- `def_feature`
+- `derive`
+- `error`
+- `error_ui`
+- `for`
+- `for_all_features`
+- `get`
+- `get_feature_name`
+- `is_ok`
+- `license`
+- `license_key`
+- `macro_rules`
+- `min_tier`
+- `paid`
+- `pub`
+- `report_telemetry`
+
+## Code Structure
+
+### Functions/Methods (4 found)
+
+- `min_tier()`
+- `get_feature_name()`
+- `check_available_with()`
+- `check_available()`
+
+### Types/Classes (2 found)
+
+- `Feature`
+- `FeatureNotAvailable`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

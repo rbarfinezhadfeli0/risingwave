@@ -1,0 +1,2037 @@
+# Keyword Index: sink
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1948
+
+## Keywords (A-Z)
+
+### A
+
+- **`API`** - Found in: `mongodb.rs`
+- **`ActorId`** - Found in: `mod.rs`
+- **`AggregatingMergeTree`** - Found in: `clickhouse.rs`
+- **`AppendOnly`** - Found in: `mqtt.rs`, `kafka.rs`, `redis.rs`, `pulsar.rs`
+- **`AppendOnlyFormatter`** - Found in: `kafka.rs`
+- **`AppendOnlyJson`** - Found in: `kafka.rs`
+- **`AppendRowsRequest`** - Found in: `big_query.rs`
+- **`AppendRowsRequestRows`** - Found in: `big_query.rs`
+- **`AppendRowsResponse`** - Found in: `big_query.rs`
+- **`Array`** - Found in: `redis.rs`
+- **`ArrayError`** - Found in: `mod.rs`
+- **`ArrayTrait`** - Found in: `big_query.rs`, `sqlserver.rs`, `postgres.rs`
+- **`AsReport`** - Found in: `mqtt.rs`, `clickhouse.rs`, `remote.rs`, `mod.rs`, `kafka.rs` (and 5 more)
+- **`AsyncClient`** - Found in: `mqtt.rs`
+- **`AsyncTruncateLogSinkerOf`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `kafka.rs` (and 5 more)
+- **`AsyncTruncateSinkWriter`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `kafka.rs` (and 5 more)
+- **`AsyncTruncateSinkWriterExt`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `kafka.rs` (and 5 more)
+- **`AtomicBool`** - Found in: `mqtt.rs`
+- **`AttributeValue`** - Found in: `dynamodb.rs`
+- **`AuthMethod`** - Found in: `sqlserver.rs`
+- **`Avro`** - Found in: `mod.rs`
+- **`AwsAuthProps`** - Found in: `dynamodb.rs`, `big_query.rs`, `kafka.rs`, `pulsar.rs`
+- **`AzblobSink`** - Found in: `mod.rs`
+- **`abort`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `doris.rs`, `decouple_checkpoint_log_sink.rs` (and 1 more)
+- **`accuracy_decimal`** - Found in: `clickhouse.rs`
+- **`accuracy_time`** - Found in: `clickhouse.rs`
+- **`actor_id`** - Found in: `mod.rs`, `log_store.rs`
+- **`actual_data_type`** - Found in: `postgres.rs`
+- **`add_abort`** - Found in: `doris_starrocks_connector.rs`
+- **`add_barrier`** - Found in: `writer.rs`, `log_store.rs`
+- **`add_commit`** - Found in: `doris_starrocks_connector.rs`
+- **`add_common_header`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`add_delete`** - Found in: `mongodb.rs`
+- **`add_future`** - Found in: `writer.rs`, `nats.rs`, `dynamodb.rs`, `kafka.rs`, `kinesis.rs` (and 3 more)
+- **`add_future_may_await`** - Found in: `nats.rs`, `dynamodb.rs`, `kafka.rs`, `kinesis.rs`, `log_store.rs` (and 3 more)
+- **`add_hidden_column`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`add_json_format`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`add_offset`** - Found in: `big_query.rs`
+- **`add_read_json_by_line`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`add_row`** - Found in: `postgres.rs`
+- **`add_sink_fail_evet`** - Found in: `mod.rs`
+- **`add_sink_fail_evet_log`** - Found in: `mod.rs`
+- **`add_strip_outer_array`** - Found in: `doris_starrocks_connector.rs`
+- **`add_upsert`** - Found in: `mongodb.rs`
+- **`aggregation_type`** - Found in: `doris.rs`
+- **`align_initial_epoch`** - Found in: `coordinate.rs`
+- **`aligned_initial_epoch`** - Found in: `coordinate.rs`
+- **`all`** - Found in: `dynamodb.rs`
+- **`all_col_names`** - Found in: `sqlserver.rs`
+- **`all_map`** - Found in: `redis.rs`
+- **`all_source_col_names`** - Found in: `sqlserver.rs`
+- **`allow`** - Found in: `clickhouse.rs`
+- **`allow_auto_create_topics`** - Found in: `kafka.rs`
+- **`and`** - Found in: `remote.rs`
+- **`and_then`** - Found in: `mqtt.rs`, `mongodb.rs`
+- **`any`** - Found in: `test_sink.rs`, `mongodb.rs`
+- **`apache_avro`** - Found in: `mod.rs`
+- **`append`** - Found in: `mongodb.rs`
+- **`append_only`** - Found in: `big_query.rs`, `doris.rs`, `starrocks.rs`, `postgres.rs`
+- **`append_req`** - Found in: `big_query.rs`
+- **`append_rows`** - Found in: `big_query.rs`
+- **`append_rows_request`** - Found in: `big_query.rs`
+- **`append_rows_response`** - Found in: `big_query.rs`
+- **`apply_rate_limit`** - Found in: `log_store.rs`
+- **`as_bytes`** - Found in: `kafka.rs`, `doris.rs`, `starrocks.rs`
+- **`as_deref`** - Found in: `mqtt.rs`
+- **`as_millis`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `decouple_checkpoint_log_sink.rs`
+- **`as_mut`** - Found in: `test_sink.rs`, `clickhouse.rs`, `doris_starrocks_connector.rs`, `redis.rs`, `doris.rs` (and 2 more)
+- **`as_nanos`** - Found in: `log_store.rs`
+- **`as_ref`** - Found in: `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 4 more)
+- **`as_report`** - Found in: `mqtt.rs`, `remote.rs`, `mod.rs`, `kafka.rs`, `doris.rs` (and 4 more)
+- **`as_str`** - Found in: `mqtt.rs`, `clickhouse.rs`, `big_query.rs`, `mod.rs`, `kafka.rs` (and 5 more)
+- **`assert_eq`** - Found in: `mqtt.rs`, `remote.rs`, `big_query.rs`, `kafka.rs`, `redis.rs` (and 3 more)
+- **`assert_matches`** - Found in: `big_query.rs`
+- **`async_nats`** - Found in: `nats.rs`
+- **`async_trait`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 10 more)
+- **`attribute_name`** - Found in: `dynamodb.rs`
+- **`auth_config`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`auth_json`** - Found in: `big_query.rs`
+- **`auth_vec`** - Found in: `big_query.rs`
+- **`authentication`** - Found in: `sqlserver.rs`
+- **`auto_create`** - Found in: `big_query.rs`
+- **`automatically`** - Found in: `kafka.rs`
+- **`await_one_delivery`** - Found in: `kafka.rs`, `log_store.rs`
+- **`await_tree`** - Found in: `remote.rs`, `log_store.rs`
+- **`aws_auth_props`** - Found in: `dynamodb.rs`, `big_query.rs`, `kafka.rs`, `pulsar.rs`
+- **`aws_config`** - Found in: `dynamodb.rs`
+- **`aws_sdk_dynamodb`** - Found in: `dynamodb.rs`
+- **`aws_sdk_kinesis`** - Found in: `kinesis.rs`
+- **`aws_smithy_runtime_api`** - Found in: `dynamodb.rs`
+- **`aws_smithy_types`** - Found in: `dynamodb.rs`, `kinesis.rs`
+- **`aws_utils`** - Found in: `big_query.rs`
+
+### B
+
+- **`BackpressureMonitoredLogReader`** - Found in: `log_store.rs`
+- **`Barrier`** - Found in: `remote.rs`
+- **`BarrierReceived`** - Found in: `writer.rs`, `coordinate.rs`, `decouple_checkpoint_log_sink.rs`
+- **`Batch`** - Found in: `remote.rs`
+- **`BatchWriteItemError`** - Found in: `dynamodb.rs`
+- **`BatchWriteItemOutput`** - Found in: `dynamodb.rs`
+- **`BatchWrittenResponse`** - Found in: `remote.rs`
+- **`BeRequest`** - Found in: `doris_starrocks_connector.rs`
+- **`BeginTxnTimeMs`** - Found in: `doris.rs`, `starrocks.rs`
+- **`BidiStreamReceiver`** - Found in: `remote.rs`
+- **`BidiStreamSender`** - Found in: `remote.rs`
+- **`BigQuery`** - Found in: `big_query.rs`, `mod.rs`
+- **`BigQueryCommon`** - Found in: `big_query.rs`
+- **`BigQueryConfig`** - Found in: `big_query.rs`
+- **`BigQueryFutureManager`** - Found in: `big_query.rs`
+- **`BigQueryLogSinker`** - Found in: `big_query.rs`
+- **`BigQuerySink`** - Found in: `big_query.rs`, `mod.rs`
+- **`BigQuerySinkWriter`** - Found in: `big_query.rs`
+- **`BlackHole`** - Found in: `mod.rs`
+- **`BlackHoleSink`** - Found in: `mod.rs`, `trivial.rs`
+- **`BlackHoleSinkName`** - Found in: `trivial.rs`
+- **`Bool`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `sqlserver.rs`
+- **`BoxCoordinator`** - Found in: `test_sink.rs`, `mock_coordination_client.rs`, `boxed.rs`
+- **`BoxFuture`** - Found in: `test_sink.rs`, `mod.rs`, `boxed.rs`, `log_store.rs`
+- **`BoxLogSinker`** - Found in: `test_sink.rs`, `boxed.rs`
+- **`BsonEncoder`** - Found in: `mongodb.rs`
+- **`BufMut`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`BuildBoxCoordinator`** - Found in: `test_sink.rs`
+- **`BuildBoxCoordinatorTrait`** - Found in: `test_sink.rs`
+- **`BuildBoxLogSinker`** - Found in: `test_sink.rs`
+- **`BuildBoxLogSinkerTrait`** - Found in: `test_sink.rs`
+- **`Bytea`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`BytesMut`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`back`** - Found in: `log_store.rs`
+- **`back_mut`** - Found in: `log_store.rs`
+- **`barrier`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `sqlserver.rs` (and 4 more)
+- **`batch_byte_size`** - Found in: `pulsar.rs`
+- **`batch_id`** - Found in: `remote.rs`
+- **`batch_num_messages`** - Found in: `kafka.rs`
+- **`batch_size`** - Found in: `kafka.rs`, `pulsar.rs`
+- **`batch_write_item`** - Found in: `dynamodb.rs`
+- **`batches`** - Found in: `kafka.rs`
+- **`be_host`** - Found in: `doris_starrocks_connector.rs`
+- **`be_request`** - Found in: `doris_starrocks_connector.rs`
+- **`be_url`** - Found in: `doris_starrocks_connector.rs`
+- **`begin`** - Found in: `starrocks.rs`
+- **`begin_epoch`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `sqlserver.rs` (and 3 more)
+- **`begin_txn_time_ms`** - Found in: `doris.rs`, `starrocks.rs`
+- **`big_query`** - Found in: `big_query.rs`, `mod.rs`
+- **`big_query_columns_desc`** - Found in: `big_query.rs`
+- **`big_query_schema`** - Found in: `big_query.rs`
+- **`big_query_type_string`** - Found in: `big_query.rs`
+- **`bigquery_future_manager`** - Found in: `big_query.rs`
+- **`bigquery_grpc_auth_config`** - Found in: `big_query.rs`
+- **`bind`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`bind_params`** - Found in: `sqlserver.rs`
+- **`blocking_send`** - Found in: `remote.rs`
+- **`body`** - Found in: `doris_starrocks_connector.rs`
+- **`body_mut`** - Found in: `doris_starrocks_connector.rs`
+- **`bool`** - Found in: `big_query.rs`
+- **`boolean_field`** - Found in: `mqtt.rs`
+- **`boxed`** - Found in: `remote.rs`, `kinesis.rs`, `boxed.rs`, `log_store.rs`, `google_pubsub.rs`
+- **`boxed_log_sinker`** - Found in: `boxed.rs`
+- **`break`** - Found in: `coordinate.rs`
+- **`broker`** - Found in: `kafka.rs`
+- **`broker_rewrite_map`** - Found in: `kafka.rs`
+- **`btree_map`** - Found in: `redis.rs`
+- **`build`** - Found in: `dynamodb.rs`, `doris_starrocks_connector.rs`, `doris.rs`, `kinesis.rs`, `starrocks.rs` (and 3 more)
+- **`build_begin_request_sender`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`build_box_coordinator`** - Found in: `test_sink.rs`
+- **`build_box_log_sinker`** - Found in: `test_sink.rs`
+- **`build_box_sink`** - Found in: `test_sink.rs`
+- **`build_client`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 3 more)
+- **`build_column_correct_vec`** - Found in: `clickhouse.rs`
+- **`build_commit_request_sender`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`build_config`** - Found in: `dynamodb.rs`
+- **`build_conn_and_pipe`** - Found in: `redis.rs`
+- **`build_context`** - Found in: `nats.rs`
+- **`build_fields_name_type_from_schema`** - Found in: `clickhouse.rs`
+- **`build_get_client`** - Found in: `doris.rs`
+- **`build_prepare_request_sender`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`build_protobuf_descriptor_pool`** - Found in: `big_query.rs`
+- **`build_protobuf_field`** - Found in: `big_query.rs`
+- **`build_protobuf_schema`** - Found in: `big_query.rs`
+- **`build_pulsar_producer`** - Found in: `pulsar.rs`
+- **`build_request`** - Found in: `doris_starrocks_connector.rs`
+- **`build_rollback_request_sender`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`build_sink`** - Found in: `mod.rs`
+- **`build_txn_inserter`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`build_writer_client`** - Found in: `big_query.rs`
+- **`builder`** - Found in: `dynamodb.rs`, `doris_starrocks_connector.rs`, `doris.rs`, `kinesis.rs`
+- **`bulk_write`** - Found in: `mongodb.rs`
+- **`bulk_write_max_entries`** - Found in: `mongodb.rs`
+- **`byte_array_from_slice`** - Found in: `remote.rs`
+- **`byte_serialize`** - Found in: `starrocks.rs`
+- **`bytes`** - Found in: `big_query.rs`, `doris_starrocks_connector.rs`
+- **`bytes_per_second`** - Found in: `kafka.rs`
+
+### C
+
+- **`CassandraSink`** - Found in: `remote.rs`, `mod.rs`
+- **`ChunkId`** - Found in: `log_store.rs`
+- **`ClickHouse`** - Found in: `clickhouse.rs`, `mod.rs`
+- **`ClickHouseClient`** - Found in: `clickhouse.rs`
+- **`ClickHouseColumn`** - Found in: `clickhouse.rs`
+- **`ClickHouseCommon`** - Found in: `clickhouse.rs`
+- **`ClickHouseConfig`** - Found in: `clickhouse.rs`
+- **`ClickHouseDecimal`** - Found in: `clickhouse.rs`
+- **`ClickHouseEngine`** - Found in: `clickhouse.rs`
+- **`ClickHouseError`** - Found in: `mod.rs`
+- **`ClickHouseField`** - Found in: `clickhouse.rs`
+- **`ClickHouseFieldWithNull`** - Found in: `clickhouse.rs`
+- **`ClickHouseRow`** - Found in: `clickhouse.rs`
+- **`ClickHouseSchemaFeature`** - Found in: `clickhouse.rs`
+- **`ClickHouseSharedEngine`** - Found in: `clickhouse.rs`
+- **`ClickHouseSink`** - Found in: `clickhouse.rs`, `mod.rs`
+- **`ClickHouseSinkWriter`** - Found in: `clickhouse.rs`
+- **`ClickhouseQueryEngine`** - Found in: `clickhouse.rs`
+- **`ClientConfig`** - Found in: `kafka.rs`, `google_pubsub.rs`
+- **`ClientGuard`** - Found in: `mongodb.rs`
+- **`Cluster`** - Found in: `redis.rs`
+- **`ClusterClient`** - Found in: `redis.rs`
+- **`ClusterConnection`** - Found in: `redis.rs`
+- **`ClusterPipeline`** - Found in: `redis.rs`
+- **`CollapsingMergeTree`** - Found in: `clickhouse.rs`
+- **`ColumnData`** - Found in: `sqlserver.rs`
+- **`ColumnDesc`** - Found in: `remote.rs`, `mod.rs`
+- **`ColumnId`** - Found in: `remote.rs`
+- **`ColumnName`** - Found in: `sqlserver.rs`
+- **`Commit`** - Found in: `remote.rs`
+- **`CommitAndPublishTimeMs`** - Found in: `doris.rs`, `starrocks.rs`
+- **`CommitMetadata`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `sqlserver.rs`, `decouple_checkpoint_log_sink.rs`
+- **`CommitRequest`** - Found in: `mock_coordination_client.rs`
+- **`CommitResponse`** - Found in: `remote.rs`, `mock_coordination_client.rs`
+- **`CompressionCodec`** - Found in: `kafka.rs`
+- **`Config`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 13 more)
+- **`ConfluentSchemaRegistry`** - Found in: `mqtt.rs`
+- **`Connection`** - Found in: `pulsar.rs`
+- **`ConnectionAborted`** - Found in: `mqtt.rs`
+- **`ConnectionError`** - Found in: `mqtt.rs`
+- **`ConnectionManager`** - Found in: `big_query.rs`
+- **`ConnectionOptions`** - Found in: `big_query.rs`
+- **`ConnectionReset`** - Found in: `mqtt.rs`
+- **`Connector`** - Found in: `mod.rs`
+- **`ConnectorError`** - Found in: `mod.rs`
+- **`ConnectorResult`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs` (and 13 more)
+- **`Consumer`** - Found in: `pulsar.rs`
+- **`CoordinateRequest`** - Found in: `mock_coordination_client.rs`
+- **`CoordinateResponse`** - Found in: `mock_coordination_client.rs`
+- **`CoordinatedLogSinker`** - Found in: `coordinate.rs`, `remote.rs`
+- **`CoordinatedRemoteSink`** - Found in: `remote.rs`
+- **`CoordinatedRemoteSinkWriter`** - Found in: `remote.rs`
+- **`Coordinator`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs`, `dynamodb.rs` (and 16 more)
+- **`CoordinatorStreamHandle`** - Found in: `mock_coordination_client.rs`
+- **`CredentialsFile`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`call_static_method`** - Found in: `remote.rs`
+- **`can`** - Found in: `clickhouse.rs`
+- **`can_null`** - Found in: `clickhouse.rs`
+- **`capacity`** - Found in: `big_query.rs`, `utils.rs`
+- **`cardinality`** - Found in: `remote.rs`, `log_store.rs`, `google_pubsub.rs`, `postgres.rs`
+- **`cfg`** - Found in: `mqtt.rs`, `remote.rs`, `big_query.rs`, `mod.rs`, `kafka.rs` (and 4 more)
+- **`channel`** - Found in: `remote.rs`, `log_store.rs`
+- **`channel_column`** - Found in: `redis.rs`
+- **`channel_column_type`** - Found in: `redis.rs`
+- **`check`** - Found in: `mongodb.rs`, `postgres.rs`
+- **`check_and_correct_column_type`** - Found in: `clickhouse.rs`, `doris.rs`, `starrocks.rs`
+- **`check_available`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs`, `sqlserver.rs`
+- **`check_column_name_and_type`** - Found in: `clickhouse.rs`, `big_query.rs`, `doris.rs`, `starrocks.rs`
+- **`check_data_type_compatibility`** - Found in: `sqlserver.rs`
+- **`check_next_item_epoch`** - Found in: `log_store.rs`
+- **`check_next_offset`** - Found in: `remote.rs`, `log_store.rs`
+- **`check_pk_match`** - Found in: `clickhouse.rs`
+- **`check_reachability`** - Found in: `kafka.rs`
+- **`check_response_and_extract_label`** - Found in: `starrocks.rs`
+- **`check_result`** - Found in: `starrocks.rs`
+- **`check_string_format`** - Found in: `redis.rs`
+- **`checked_mul`** - Found in: `clickhouse.rs`
+- **`chunk_a`** - Found in: `remote.rs`, `redis.rs`
+- **`chunk_b`** - Found in: `remote.rs`
+- **`chunk_id`** - Found in: `writer.rs`, `remote.rs`, `big_query.rs`, `trivial.rs`, `log_store.rs` (and 1 more)
+- **`chunk_to_json`** - Found in: `nats.rs`, `utils.rs`
+- **`chunks`** - Found in: `dynamodb.rs`
+- **`ck_column`** - Found in: `clickhouse.rs`
+- **`class_name`** - Found in: `remote.rs`
+- **`clear`** - Found in: `redis.rs`, `log_store.rs`
+- **`clickhouse_column`** - Found in: `clickhouse.rs`
+- **`clickhouse_columns_desc`** - Found in: `clickhouse.rs`
+- **`clickhouse_engine`** - Found in: `clickhouse.rs`
+- **`clickhouse_filed_vec`** - Found in: `clickhouse.rs`
+- **`clickhouse_pks`** - Found in: `clickhouse.rs`
+- **`clickhouse_schema_feature`** - Found in: `clickhouse.rs`
+- **`clickhouse_schema_feature_index`** - Found in: `clickhouse.rs`
+- **`clickhouse_schema_feature_vec`** - Found in: `clickhouse.rs`
+- **`client_config`** - Found in: `google_pubsub.rs`
+- **`client_copy`** - Found in: `mongodb.rs`
+- **`clone`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs`, `dynamodb.rs` (and 17 more)
+- **`cloned`** - Found in: `kafka.rs`
+- **`cluster_pipe`** - Found in: `redis.rs`
+- **`cmd_iter`** - Found in: `redis.rs`
+- **`cmp`** - Found in: `coordinate.rs`
+- **`col_idx`** - Found in: `sqlserver.rs`
+- **`col_indices`** - Found in: `mqtt.rs`, `sqlserver.rs`, `mongodb.rs`
+- **`col_name`** - Found in: `sqlserver.rs`
+- **`col_num`** - Found in: `sqlserver.rs`
+- **`col_pk_index`** - Found in: `sqlserver.rs`
+- **`coll_field`** - Found in: `mongodb.rs`
+- **`coll_field_index`** - Found in: `mongodb.rs`
+- **`coll_name_field`** - Found in: `mongodb.rs`
+- **`coll_name_field_index`** - Found in: `mongodb.rs`
+- **`collect`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `mod.rs`, `redis.rs`, `doris.rs`
+- **`collect_vec`** - Found in: `clickhouse.rs`, `mongodb.rs`, `postgres.rs`
+- **`collection_name`** - Found in: `mongodb.rs`
+- **`collection_name_field`** - Found in: `mongodb.rs`
+- **`column_correct_vec`** - Found in: `clickhouse.rs`
+- **`column_desc`** - Found in: `mod.rs`
+- **`column_descs`** - Found in: `postgres.rs`
+- **`column_id`** - Found in: `sqlserver.rs`
+- **`column_length`** - Found in: `postgres.rs`
+- **`column_name`** - Found in: `big_query.rs`, `starrocks.rs`
+- **`column_type`** - Found in: `starrocks.rs`
+- **`columns`** - Found in: `kafka.rs`
+- **`columns_name`** - Found in: `doris_starrocks_connector.rs`
+- **`columns_name_str`** - Found in: `doris_starrocks_connector.rs`
+- **`commit`** - Found in: `coordinate.rs`, `remote.rs`, `mod.rs`, `redis.rs`, `mock_coordination_client.rs` (and 4 more)
+- **`commit_and_publish_time_ms`** - Found in: `doris.rs`, `starrocks.rs`
+- **`commit_checkpoint_interval`** - Found in: `coordinate.rs`, `clickhouse.rs`, `mod.rs`, `decouple_checkpoint_log_sink.rs`, `starrocks.rs`
+- **`commit_request`** - Found in: `remote.rs`
+- **`compat_write`** - Found in: `sqlserver.rs`
+- **`compile_error`** - Found in: `remote.rs`
+- **`compression_codec`** - Found in: `kafka.rs`
+- **`compute_rate_limit_chunk_permits`** - Found in: `log_store.rs`
+- **`conflict`** - Found in: `postgres.rs`
+- **`conn_options`** - Found in: `big_query.rs`
+- **`conn_pool`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`conn_uri`** - Found in: `starrocks.rs`
+- **`connect`** - Found in: `sqlserver.rs`, `postgres.rs`
+- **`connect_timeout`** - Found in: `big_query.rs`
+- **`connection_err`** - Found in: `pulsar.rs`
+- **`connection_id`** - Found in: `redis.rs`
+- **`connector_common`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `remote.rs` (and 8 more)
+- **`connector_service`** - Found in: `coordinate.rs`, `remote.rs`, `mod.rs`, `mock_coordination_client.rs`, `boxed.rs` (and 1 more)
+- **`connector_sink_rows_received`** - Found in: `remote.rs`, `mod.rs`
+- **`connector_type`** - Found in: `mod.rs`
+- **`construct_pk`** - Found in: `mongodb.rs`
+- **`consume_log_and_sink`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 5 more)
+- **`consumed_offset_queue`** - Found in: `log_store.rs`
+- **`contains`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `sqlserver.rs`, `redis.rs`, `doris.rs` (and 3 more)
+- **`contains_key`** - Found in: `remote.rs`
+- **`context`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `remote.rs`, `big_query.rs` (and 7 more)
+- **`control_rx`** - Found in: `log_store.rs`
+- **`convert_chunk`** - Found in: `remote.rs`
+- **`coordinate`** - Found in: `mock_coordination_client.rs`
+- **`coordinate_request`** - Found in: `mock_coordination_client.rs`
+- **`coordinate_response`** - Found in: `mock_coordination_client.rs`
+- **`coordinator_stream_handle`** - Found in: `coordinate.rs`
+- **`copied`** - Found in: `sqlserver.rs`, `postgres.rs`
+- **`corresponding`** - Found in: `clickhouse.rs`
+- **`count`** - Found in: `sqlserver.rs`
+- **`create`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`create_credentials_for_a_service_account`** - Found in: `google_pubsub.rs`
+- **`create_delete_sql`** - Found in: `postgres.rs`
+- **`create_insert_sql`** - Found in: `postgres.rs`
+- **`create_pg_client`** - Found in: `postgres.rs`
+- **`create_table`** - Found in: `big_query.rs`
+- **`create_table_query`** - Found in: `clickhouse.rs`
+- **`create_upsert_sql`** - Found in: `postgres.rs`
+- **`create_with_context`** - Found in: `kafka.rs`
+- **`cred_file`** - Found in: `google_pubsub.rs`
+- **`credentials_file`** - Found in: `big_query.rs`
+- **`ctx_common`** - Found in: `kafka.rs`
+- **`curr_epoch`** - Found in: `writer.rs`, `coordinate.rs`, `decouple_checkpoint_log_sink.rs`
+- **`curr_txn_label`** - Found in: `starrocks.rs`
+- **`current_checkpoint`** - Found in: `coordinate.rs`, `decouple_checkpoint_log_sink.rs`
+- **`current_parameter_buffer`** - Found in: `postgres.rs`
+
+### D
+
+- **`DataChunk`** - Found in: `mqtt.rs`
+- **`DataChunkTestExt`** - Found in: `mqtt.rs`
+- **`DataType`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 7 more)
+- **`DatabaseConnection`** - Found in: `test_sink.rs`, `remote.rs`, `mod.rs`, `utils.rs`
+- **`Date`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`DateHandlingMode`** - Found in: `nats.rs`, `mqtt.rs`, `kafka.rs`
+- **`DateTime`** - Found in: `clickhouse.rs`
+- **`DateTime64`** - Found in: `clickhouse.rs`
+- **`DbErr`** - Found in: `mod.rs`
+- **`Decimal`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`Decimal128`** - Found in: `clickhouse.rs`
+- **`Decimal32`** - Found in: `clickhouse.rs`
+- **`Decimal64`** - Found in: `clickhouse.rs`
+- **`DecoupleCheckpointLogSinkerOf`** - Found in: `clickhouse.rs`, `decouple_checkpoint_log_sink.rs`, `starrocks.rs`
+- **`DefaultTokenSourceProvider`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`DefaultValue`** - Found in: `big_query.rs`
+- **`Delete`** - Found in: `sqlserver.rs`
+- **`DeleteRequest`** - Found in: `dynamodb.rs`
+- **`DeliveryFuture`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `kafka.rs` (and 5 more)
+- **`DeliveryFutureManager`** - Found in: `writer.rs`, `kafka.rs`, `redis.rs`, `log_store.rs`
+- **`DeliveryFutureManagerAddFuture`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `kafka.rs` (and 6 more)
+- **`DeliveryFutureManagerItem`** - Found in: `log_store.rs`
+- **`DeltaLake`** - Found in: `mod.rs`, `decouple_checkpoint_log_sink.rs`
+- **`DeltaLakeSink`** - Found in: `mod.rs`
+- **`DeltaTableError`** - Found in: `mod.rs`
+- **`DerefMut`** - Found in: `boxed.rs`
+- **`DescriptorPool`** - Found in: `big_query.rs`
+- **`DescriptorProto`** - Found in: `big_query.rs`
+- **`DisplayFromStr`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `kafka.rs`, `sqlserver.rs` (and 4 more)
+- **`Document`** - Found in: `mongodb.rs`
+- **`Doris`** - Found in: `mod.rs`, `doris.rs`
+- **`DorisClient`** - Found in: `doris.rs`
+- **`DorisCommon`** - Found in: `doris.rs`
+- **`DorisConfig`** - Found in: `doris.rs`
+- **`DorisField`** - Found in: `doris.rs`
+- **`DorisInsertResultResponse`** - Found in: `doris.rs`
+- **`DorisSchema`** - Found in: `doris.rs`
+- **`DorisSchemaClient`** - Found in: `doris.rs`
+- **`DorisSink`** - Found in: `mod.rs`, `doris.rs`
+- **`DorisSinkWriter`** - Found in: `doris.rs`
+- **`DorisStarrocksConnect`** - Found in: `mod.rs`, `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`DownstreamChunkOffset`** - Found in: `log_store.rs`
+- **`DummyDeliveryFuture`** - Found in: `writer.rs`
+- **`DummySinkCommitCoordinator`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs` (and 13 more)
+- **`DynLogReader`** - Found in: `boxed.rs`
+- **`DynamoDb`** - Found in: `dynamodb.rs`, `mod.rs`
+- **`DynamoDbConfig`** - Found in: `dynamodb.rs`
+- **`DynamoDbFormatter`** - Found in: `dynamodb.rs`
+- **`DynamoDbPayloadWriter`** - Found in: `dynamodb.rs`
+- **`DynamoDbRequest`** - Found in: `dynamodb.rs`
+- **`DynamoDbSink`** - Found in: `dynamodb.rs`, `mod.rs`
+- **`DynamoDbSinkDeliveryFuture`** - Found in: `dynamodb.rs`
+- **`DynamoDbSinkWriter`** - Found in: `dynamodb.rs`
+- **`data`** - Found in: `kinesis.rs`
+- **`data_build`** - Found in: `doris.rs`
+- **`data_ref`** - Found in: `sqlserver.rs`
+- **`data_type`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 7 more)
+- **`data_type_name`** - Found in: `sqlserver.rs`
+- **`data_type_not_supported`** - Found in: `sqlserver.rs`
+- **`data_type_string`** - Found in: `big_query.rs`
+- **`data_types`** - Found in: `postgres.rs`
+- **`database`** - Found in: `sqlserver.rs`, `mongodb.rs`
+- **`dataset`** - Found in: `big_query.rs`
+- **`dataset_id`** - Found in: `big_query.rs`
+- **`date`** - Found in: `big_query.rs`
+- **`date_time`** - Found in: `big_query.rs`
+- **`datum_at`** - Found in: `mqtt.rs`, `sqlserver.rs`, `mongodb.rs`
+- **`datum_ref`** - Found in: `postgres.rs`
+- **`db_name`** - Found in: `mod.rs`, `kafka.rs`, `redis.rs`, `kinesis.rs`, `google_pubsub.rs` (and 1 more)
+- **`dead_code`** - Found in: `nats.rs`, `mqtt.rs`, `clickhouse.rs`, `big_query.rs`, `doris_starrocks_connector.rs` (and 4 more)
+- **`debug_assert`** - Found in: `sqlserver.rs`
+- **`debug_struct`** - Found in: `utils.rs`
+- **`decimal_all`** - Found in: `clickhouse.rs`
+- **`decimal_map`** - Found in: `doris.rs`
+- **`decimal_to_sql`** - Found in: `sqlserver.rs`
+- **`decode`** - Found in: `remote.rs`
+- **`decouple_checkpoint_log_sink`** - Found in: `clickhouse.rs`, `mod.rs`, `starrocks.rs`
+- **`def_remote_sink`** - Found in: `remote.rs`
+- **`def_sink_impl`** - Found in: `mod.rs`
+- **`default`** - Found in: `clickhouse.rs`, `big_query.rs`, `mod.rs`, `kafka.rs`, `doris_starrocks_connector.rs` (and 6 more)
+- **`default_commit_checkpoint_interval`** - Found in: `clickhouse.rs`, `decouple_checkpoint_log_sink.rs`, `starrocks.rs`
+- **`default_max_batch_item_nums`** - Found in: `dynamodb.rs`
+- **`default_max_batch_rows`** - Found in: `dynamodb.rs`, `sqlserver.rs`, `postgres.rs`
+- **`default_max_future_send_nums`** - Found in: `dynamodb.rs`
+- **`default_missing_value_interpretation`** - Found in: `big_query.rs`
+- **`default_namespace`** - Found in: `mongodb.rs`
+- **`default_schema`** - Found in: `postgres.rs`
+- **`default_sink_decouple`** - Found in: `remote.rs`
+- **`default_topic`** - Found in: `mqtt.rs`
+- **`del`** - Found in: `redis.rs`
+- **`del_req`** - Found in: `dynamodb.rs`
+- **`delete_col`** - Found in: `clickhouse.rs`
+- **`delete_column`** - Found in: `clickhouse.rs`
+- **`delete_document`** - Found in: `mongodb.rs`
+- **`delete_one`** - Found in: `sqlserver.rs`
+- **`delete_parameter_buffer`** - Found in: `postgres.rs`
+- **`delete_parameters`** - Found in: `postgres.rs`
+- **`delete_remaining_parameter`** - Found in: `postgres.rs`
+- **`delete_request`** - Found in: `dynamodb.rs`
+- **`delivered`** - Found in: `kafka.rs`
+- **`delivery`** - Found in: `kafka.rs`
+- **`delivery_future`** - Found in: `kafka.rs`, `log_store.rs`, `google_pubsub.rs`
+- **`delivery_future_result`** - Found in: `kafka.rs`
+- **`deref`** - Found in: `remote.rs`, `mongodb.rs`
+- **`deref_mut`** - Found in: `boxed.rs`
+- **`derive`** - Found in: `test_sink.rs`, `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs` (and 19 more)
+- **`des_proto`** - Found in: `big_query.rs`
+- **`describe_table`** - Found in: `dynamodb.rs`
+- **`descriptor_pool`** - Found in: `big_query.rs`
+- **`descriptor_proto`** - Found in: `big_query.rs`
+- **`deserialize_bool_from_string`** - Found in: `mqtt.rs`, `mongodb.rs`
+- **`deserialize_duration_from_string`** - Found in: `kafka.rs`, `pulsar.rs`
+- **`deserialize_with`** - Found in: `mqtt.rs`, `kafka.rs`, `mongodb.rs`, `pulsar.rs`
+- **`dimension`** - Found in: `postgres.rs`
+- **`dispatch_sink`** - Found in: `mod.rs`
+- **`dispatch_sink_formatter_impl`** - Found in: `kafka.rs`
+- **`dispatch_sink_formatter_str_key_impl`** - Found in: `redis.rs`, `kinesis.rs`, `google_pubsub.rs`, `pulsar.rs`
+- **`don`** - Found in: `doris.rs`, `starrocks.rs`
+- **`doris_column_fields`** - Found in: `doris.rs`
+- **`doris_columns_desc`** - Found in: `doris.rs`
+- **`doris_data_type`** - Found in: `doris.rs`
+- **`doris_insert_builder`** - Found in: `doris.rs`
+- **`doris_schema`** - Found in: `doris.rs`
+- **`doris_starrocks_connector`** - Found in: `mod.rs`, `doris.rs`, `starrocks.rs`
+- **`downstream_chunk_id`** - Found in: `log_store.rs`
+- **`downstream_offset`** - Found in: `log_store.rs`
+- **`downstream_pk`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 10 more)
+- **`drain`** - Found in: `sqlserver.rs`
+- **`drop`** - Found in: `test_sink.rs`, `mqtt.rs`, `starrocks.rs`
+- **`drop_collection_name_field`** - Found in: `mongodb.rs`
+- **`drop_either_future`** - Found in: `writer.rs`, `remote.rs`
+- **`dummy`** - Found in: `kafka.rs`
+- **`dummy_key_for_epoch`** - Found in: `kafka.rs`
+- **`dyn_next_item`** - Found in: `boxed.rs`
+- **`dyn_start_from`** - Found in: `boxed.rs`
+- **`dyn_truncate`** - Found in: `boxed.rs`
+- **`dynamodb_keys`** - Found in: `dynamodb.rs`
+
+### E
+
+- **`ElasticSearch`** - Found in: `mod.rs`
+- **`ElasticSearchJava`** - Found in: `remote.rs`, `mod.rs`
+- **`ElasticSearchJavaSink`** - Found in: `remote.rs`, `mod.rs`
+- **`ElasticSearchOpenSearch`** - Found in: `mod.rs`
+- **`ElasticSearchSink`** - Found in: `mod.rs`
+- **`EmbeddedConnectorClient`** - Found in: `remote.rs`
+- **`Emulator`** - Found in: `google_pubsub.rs`
+- **`Encode`** - Found in: `mod.rs`
+- **`EnforceSecret`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 15 more)
+- **`EnumString`** - Found in: `kafka.rs`
+- **`EpochBegun`** - Found in: `writer.rs`, `coordinate.rs`, `decouple_checkpoint_log_sink.rs`
+- **`EpochPair`** - Found in: `log_store.rs`
+- **`Err`** - Found in: `test_sink.rs`, `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs` (and 20 more)
+- **`Error`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 14 more)
+- **`ErrorCode`** - Found in: `kinesis.rs`
+- **`ErrorKind`** - Found in: `mqtt.rs`
+- **`ErrorMessage`** - Found in: `kinesis.rs`
+- **`EstimateSize`** - Found in: `log_store.rs`
+- **`ExistingJobStatus`** - Found in: `starrocks.rs`
+- **`ExponentialBackoff`** - Found in: `nats.rs`, `kinesis.rs`
+- **`easy_ext`** - Found in: `writer.rs`, `log_store.rs`
+- **`effective`** - Found in: `kafka.rs`
+- **`either_result`** - Found in: `remote.rs`
+- **`elapsed`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `decouple_checkpoint_log_sink.rs`, `log_store.rs`
+- **`elasticsearch_converter`** - Found in: `remote.rs`
+- **`elasticsearch_opensearch`** - Found in: `remote.rs`, `mod.rs`
+- **`elasticsearch_opensearch_config`** - Found in: `remote.rs`
+- **`element_string`** - Found in: `big_query.rs`
+- **`elements_vec`** - Found in: `big_query.rs`
+- **`emu_host`** - Found in: `google_pubsub.rs`
+- **`emulator_host`** - Found in: `google_pubsub.rs`
+- **`enable_2_pc`** - Found in: `doris_starrocks_connector.rs`
+- **`enable_idempotence`** - Found in: `kafka.rs`
+- **`encode`** - Found in: `mqtt.rs`, `big_query.rs`, `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs` (and 2 more)
+- **`encode_cols`** - Found in: `mqtt.rs`
+- **`encode_to_vec`** - Found in: `remote.rs`
+- **`end`** - Found in: `clickhouse.rs`
+- **`enforce_one`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 11 more)
+- **`enforce_secret`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 15 more)
+- **`enforce_secret_prop`** - Found in: `remote.rs`
+- **`enforce_secret_sink`** - Found in: `mod.rs`
+- **`engine_name`** - Found in: `clickhouse.rs`
+- **`entry`** - Found in: `mongodb.rs`
+- **`enum_variant_names`** - Found in: `clickhouse.rs`
+- **`enumerate`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `sqlserver.rs` (and 4 more)
+- **`epoch`** - Found in: `log_store.rs`
+- **`err_code`** - Found in: `kinesis.rs`
+- **`err_feature_not_enabled`** - Found in: `utils.rs`
+- **`err_string`** - Found in: `kinesis.rs`
+- **`err_url`** - Found in: `doris.rs`
+- **`error`** - Found in: `mod.rs`
+- **`error_code`** - Found in: `kinesis.rs`
+- **`error_message`** - Found in: `remote.rs`, `kinesis.rs`
+- **`error_url`** - Found in: `starrocks.rs`
+- **`estimated_parameter_size`** - Found in: `postgres.rs`
+- **`estimated_size`** - Found in: `log_store.rs`
+- **`event_key_object`** - Found in: `writer.rs`, `kafka.rs`, `pulsar.rs`
+- **`event_object`** - Found in: `writer.rs`, `kafka.rs`, `pulsar.rs`
+- **`execute`** - Found in: `doris_starrocks_connector.rs`, `sqlserver.rs`
+- **`execute_parameter`** - Found in: `postgres.rs`
+- **`execute_raw`** - Found in: `postgres.rs`
+- **`execute_with_jni_env`** - Found in: `remote.rs`
+- **`executor_id`** - Found in: `mqtt.rs`, `mod.rs`, `starrocks.rs`, `mongodb.rs`
+- **`existing_job_status`** - Found in: `starrocks.rs`
+- **`exists`** - Found in: `google_pubsub.rs`
+- **`exp_cmd`** - Found in: `redis.rs`
+- **`exp_i`** - Found in: `redis.rs`
+- **`expect`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `clickhouse.rs`, `remote.rs` (and 9 more)
+- **`expect_test`** - Found in: `postgres.rs`
+- **`expected_a`** - Found in: `redis.rs`
+- **`ext`** - Found in: `writer.rs`, `log_store.rs`
+- **`extend`** - Found in: `clickhouse.rs`
+- **`extra_partition_col_idx`** - Found in: `mod.rs`
+- **`extract`** - Found in: `log_store.rs`
+- **`extract_namespace_from_row_ref`** - Found in: `mongodb.rs`
+- **`extract_pk_values`** - Found in: `dynamodb.rs`
+
+### F
+
+- **`FeatureNotEnabledCoordinator`** - Found in: `utils.rs`
+- **`FeatureNotEnabledLogSinker`** - Found in: `utils.rs`
+- **`FeatureNotEnabledSink`** - Found in: `utils.rs`
+- **`FeatureNotEnabledSinkMarker`** - Found in: `utils.rs`
+- **`FieldDescriptor`** - Found in: `big_query.rs`
+- **`FieldDescriptorProto`** - Found in: `big_query.rs`
+- **`File`** - Found in: `mod.rs`
+- **`FileDescriptorProto`** - Found in: `big_query.rs`
+- **`FileDescriptorSet`** - Found in: `big_query.rs`
+- **`FileSink`** - Found in: `mod.rs`
+- **`Fixed`** - Found in: `log_store.rs`
+- **`Float32`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`Float64`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`FlushCurrentEpochOptions`** - Found in: `log_store.rs`
+- **`FnMut`** - Found in: `test_sink.rs`
+- **`FnOnce`** - Found in: `dynamodb.rs`, `boxed.rs`, `log_store.rs`
+- **`FormattedSink`** - Found in: `writer.rs`, `kafka.rs`, `redis.rs`, `kinesis.rs`, `google_pubsub.rs` (and 1 more)
+- **`FromBytes`** - Found in: `redis.rs`
+- **`FromCe`** - Found in: `nats.rs`, `mqtt.rs`, `kafka.rs`
+- **`FromRedisValue`** - Found in: `redis.rs`
+- **`FsSink`** - Found in: `mod.rs`
+- **`FutureExt`** - Found in: `nats.rs`, `dynamodb.rs`, `kafka.rs`, `kinesis.rs`, `boxed.rs` (and 3 more)
+- **`FutureProducer`** - Found in: `kafka.rs`
+- **`FutureRecord`** - Found in: `kafka.rs`
+- **`factor`** - Found in: `kinesis.rs`
+- **`factor_first`** - Found in: `remote.rs`
+- **`fe_host`** - Found in: `doris_starrocks_connector.rs`
+- **`fetch_all`** - Found in: `clickhouse.rs`
+- **`fetch_descriptor`** - Found in: `mqtt.rs`
+- **`field`** - Found in: `utils.rs`
+- **`field_descriptor_proto`** - Found in: `big_query.rs`
+- **`field_name`** - Found in: `postgres.rs`
+- **`field_names`** - Found in: `starrocks.rs`
+- **`field_names_str`** - Found in: `starrocks.rs`
+- **`field_vec`** - Found in: `big_query.rs`
+- **`fields`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `mod.rs` (and 6 more)
+- **`fields_type`** - Found in: `clickhouse.rs`
+- **`file_descriptor`** - Found in: `big_query.rs`
+- **`file_sink`** - Found in: `mod.rs`
+- **`fill_secret_for_format_desc`** - Found in: `mod.rs`
+- **`fill_secrets`** - Found in: `mod.rs`
+- **`filled_buffer`** - Found in: `postgres.rs`
+- **`filter`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `sqlserver.rs`, `redis.rs`, `mongodb.rs` (and 1 more)
+- **`find`** - Found in: `mqtt.rs`
+- **`find_map`** - Found in: `mongodb.rs`
+- **`find_position`** - Found in: `kinesis.rs`
+- **`finish`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `kinesis.rs`, `starrocks.rs`, `google_pubsub.rs` (and 1 more)
+- **`first`** - Found in: `clickhouse.rs`, `starrocks.rs`
+- **`first_chunk`** - Found in: `log_store.rs`
+- **`first_epoch`** - Found in: `coordinate.rs`
+- **`first_failed_entry`** - Found in: `kinesis.rs`
+- **`first_failed_idx`** - Found in: `kinesis.rs`
+- **`first_item`** - Found in: `coordinate.rs`
+- **`first_rsp`** - Found in: `remote.rs`
+- **`flatten`** - Found in: `mqtt.rs`, `mod.rs`, `sqlserver.rs`, `postgres.rs`
+- **`flattened_chunk_size`** - Found in: `postgres.rs`
+- **`float`** - Found in: `big_query.rs`
+- **`floor`** - Found in: `sqlserver.rs`
+- **`flush`** - Found in: `sqlserver.rs`
+- **`flush_current_epoch`** - Found in: `log_store.rs`
+- **`flush_insert`** - Found in: `mongodb.rs`
+- **`flush_upsert`** - Found in: `mongodb.rs`
+- **`fmt`** - Found in: `utils.rs`
+- **`for`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `mod.rs` (and 9 more)
+- **`for_all_sinks`** - Found in: `mod.rs`
+- **`for_each`** - Found in: `redis.rs`
+- **`for_test`** - Found in: `remote.rs`, `mod.rs`
+- **`force_append_only`** - Found in: `mod.rs`, `kafka.rs`
+- **`form_urlencoded`** - Found in: `starrocks.rs`
+- **`format_chunk`** - Found in: `writer.rs`, `pulsar.rs`
+- **`format_desc`** - Found in: `mqtt.rs`, `mod.rs`, `kafka.rs`, `redis.rs`, `kinesis.rs` (and 2 more)
+- **`format_desc_with_secret`** - Found in: `mod.rs`
+- **`format_row`** - Found in: `dynamodb.rs`
+- **`freeze`** - Found in: `doris_starrocks_connector.rs`
+- **`from`** - Found in: `remote.rs`, `mod.rs`, `kafka.rs`
+- **`from_btreemap`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 10 more)
+- **`from_bytes`** - Found in: `redis.rs`
+- **`from_dataset`** - Found in: `big_query.rs`
+- **`from_error`** - Found in: `mock_coordination_client.rs`
+- **`from_file_descriptor_set`** - Found in: `big_query.rs`
+- **`from_iter`** - Found in: `redis.rs`, `postgres.rs`
+- **`from_legacy_type`** - Found in: `mod.rs`
+- **`from_millis`** - Found in: `nats.rs`, `kafka.rs`, `doris_starrocks_connector.rs`, `kinesis.rs`, `pulsar.rs`
+- **`from_options`** - Found in: `mqtt.rs`
+- **`from_pretty`** - Found in: `mqtt.rs`, `remote.rs`
+- **`from_proto`** - Found in: `mod.rs`
+- **`from_query_engine`** - Found in: `clickhouse.rs`
+- **`from_scalar`** - Found in: `postgres.rs`
+- **`from_scalar_ref`** - Found in: `clickhouse.rs`
+- **`from_secs`** - Found in: `mqtt.rs`, `remote.rs`, `big_query.rs`, `doris_starrocks_connector.rs`, `kinesis.rs`
+- **`from_service_account_key`** - Found in: `big_query.rs`
+- **`from_slice`** - Found in: `doris.rs`, `starrocks.rs`
+- **`from_str`** - Found in: `big_query.rs`, `redis.rs`
+- **`from_url`** - Found in: `starrocks.rs`
+- **`from_utf8`** - Found in: `big_query.rs`, `doris_starrocks_connector.rs`
+- **`from_value`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 10 more)
+- **`front`** - Found in: `remote.rs`
+- **`front_mut`** - Found in: `big_query.rs`, `log_store.rs`
+- **`full_object_path`** - Found in: `sqlserver.rs`
+- **`fully_qualified_name`** - Found in: `google_pubsub.rs`
+- **`future_count`** - Found in: `kafka.rs`, `log_store.rs`
+- **`future_delivery_buffer`** - Found in: `kafka.rs`
+- **`future_manager`** - Found in: `writer.rs`, `kafka.rs`, `redis.rs`
+- **`future_num`** - Found in: `big_query.rs`
+- **`futures_async_stream`** - Found in: `big_query.rs`
+
+### G
+
+- **`GcsSink`** - Found in: `mod.rs`
+- **`GoogleCloud`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`GooglePubSub`** - Found in: `mod.rs`, `google_pubsub.rs`
+- **`GooglePubSubConfig`** - Found in: `google_pubsub.rs`
+- **`GooglePubSubPayloadWriter`** - Found in: `google_pubsub.rs`
+- **`GooglePubSubSink`** - Found in: `mod.rs`, `google_pubsub.rs`
+- **`GooglePubSubSinkDeliveryFuture`** - Found in: `google_pubsub.rs`
+- **`GooglePubSubSinkWriter`** - Found in: `google_pubsub.rs`
+- **`GraphiteMergeTree`** - Found in: `clickhouse.rs`
+- **`gcp_bigquery_client`** - Found in: `big_query.rs`
+- **`gen_class_name`** - Found in: `remote.rs`
+- **`gen_sink_plan`** - Found in: `mod.rs`
+- **`general_purpose`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`geo_add`** - Found in: `redis.rs`
+- **`get`** - Found in: `coordinate.rs`, `clickhouse.rs`, `big_query.rs`, `mod.rs`, `doris_starrocks_connector.rs` (and 8 more)
+- **`get_addr`** - Found in: `sqlserver.rs`
+- **`get_array`** - Found in: `mongodb.rs`
+- **`get_auth_json_from_path`** - Found in: `big_query.rs`
+- **`get_columns_from_starrocks`** - Found in: `starrocks.rs`
+- **`get_conn`** - Found in: `starrocks.rs`
+- **`get_connection`** - Found in: `redis.rs`
+- **`get_connector`** - Found in: `mod.rs`
+- **`get_decimal_pre_scale`** - Found in: `doris.rs`
+- **`get_delete_col`** - Found in: `clickhouse.rs`
+- **`get_field_by_name`** - Found in: `big_query.rs`
+- **`get_i32`** - Found in: `mongodb.rs`
+- **`get_message_by_name`** - Found in: `big_query.rs`
+- **`get_multiplexed_async_connection`** - Found in: `redis.rs`
+- **`get_nums_days_unix_epoch`** - Found in: `clickhouse.rs`
+- **`get_or_init`** - Found in: `test_sink.rs`, `remote.rs`
+- **`get_or_insert_with`** - Found in: `kinesis.rs`
+- **`get_packed_command`** - Found in: `redis.rs`
+- **`get_pk_from_starrocks`** - Found in: `starrocks.rs`
+- **`get_registry`** - Found in: `test_sink.rs`
+- **`get_schema_from_doris`** - Found in: `doris.rs`
+- **`get_sign_name`** - Found in: `clickhouse.rs`
+- **`get_string_and_check_support_from_datatype`** - Found in: `big_query.rs`
+- **`get_string_by_name`** - Found in: `big_query.rs`
+- **`get_topic_field_index_path`** - Found in: `mqtt.rs`
+- **`get_topic_from_index_path`** - Found in: `mqtt.rs`
+- **`global`** - Found in: `mod.rs`
+- **`google_cloud_auth`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`google_cloud_bigquery`** - Found in: `big_query.rs`
+- **`google_cloud_gax`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`google_cloud_googleapis`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`google_cloud_pubsub`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`google_pubsub`** - Found in: `mod.rs`, `google_pubsub.rs`
+- **`group_id_prefix`** - Found in: `kafka.rs`
+
+### H
+
+- **`HashMap`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `doris_starrocks_connector.rs`, `sqlserver.rs` (and 4 more)
+- **`HashSet`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `postgres.rs`
+- **`HeaderBuilder`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`HeaderName`** - Found in: `doris_starrocks_connector.rs`
+- **`HeaderValue`** - Found in: `doris_starrocks_connector.rs`
+- **`HttpResponse`** - Found in: `dynamodb.rs`, `doris_starrocks_connector.rs`
+- **`has_await`** - Found in: `log_store.rs`
+- **`header`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`header_builder`** - Found in: `doris.rs`
+- **`headers`** - Found in: `doris_starrocks_connector.rs`
+- **`headers_mut`** - Found in: `doris_starrocks_connector.rs`
+- **`hidden_columns`** - Found in: `doris_starrocks_connector.rs`
+- **`host`** - Found in: `sqlserver.rs`
+- **`host_str`** - Found in: `doris_starrocks_connector.rs`
+- **`http_port`** - Found in: `starrocks.rs`
+- **`hyper`** - Found in: `clickhouse.rs`
+- **`hyphenated`** - Found in: `big_query.rs`
+
+### I
+
+- **`I32`** - Found in: `sqlserver.rs`
+- **`INSERT`** - Found in: `sqlserver.rs`
+- **`INT32_MAX`** - Found in: `kafka.rs`
+- **`Iceberg`** - Found in: `mod.rs`
+- **`IcebergSink`** - Found in: `mod.rs`
+- **`IcebergSinkCompactionUpdate`** - Found in: `test_sink.rs`, `remote.rs`, `mod.rs`, `utils.rs`
+- **`Insert`** - Found in: `sqlserver.rs`
+- **`InsertCommandBuilder`** - Found in: `mongodb.rs`
+- **`InserterInner`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`InserterInnerBuilder`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`InstrumentAwait`** - Found in: `remote.rs`, `log_store.rs`
+- **`Int16`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`Int256`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`Int32`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`Int64`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`Int8`** - Found in: `clickhouse.rs`
+- **`Internal`** - Found in: `remote.rs`, `mod.rs`
+- **`InternalFailure`** - Found in: `kinesis.rs`
+- **`Interval`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`IntoFuture`** - Found in: `nats.rs`
+- **`iceberg_compact_stat_sender`** - Found in: `test_sink.rs`
+- **`iceberg_partition_num`** - Found in: `mod.rs`
+- **`iceberg_position_delete_cache_num`** - Found in: `mod.rs`
+- **`iceberg_rolling_unflushed_data_file`** - Found in: `mod.rs`
+- **`iceberg_write_bytes`** - Found in: `mod.rs`
+- **`iceberg_write_latency`** - Found in: `mod.rs`
+- **`iceberg_write_qps`** - Found in: `mod.rs`
+- **`impl`** - Found in: `nats.rs`, `mqtt.rs`
+- **`implementation`** - Found in: `utils.rs`
+- **`inc_by`** - Found in: `remote.rs`, `log_store.rs`
+- **`index_columns`** - Found in: `sqlserver.rs`
+- **`index_id`** - Found in: `sqlserver.rs`
+- **`information_schema`** - Found in: `starrocks.rs`
+- **`init`** - Found in: `remote.rs`, `mod.rs`, `boxed.rs`, `log_store.rs`, `utils.rs`
+- **`initial_epoch`** - Found in: `coordinate.rs`
+- **`initialize`** - Found in: `remote.rs`
+- **`inline`** - Found in: `starrocks.rs`
+- **`inner_client`** - Found in: `sqlserver.rs`
+- **`inner_field`** - Found in: `big_query.rs`
+- **`insert`** - Found in: `dynamodb.rs`, `big_query.rs`, `mod.rs`, `doris_starrocks_connector.rs`, `sqlserver.rs` (and 4 more)
+- **`insert_builder`** - Found in: `mongodb.rs`
+- **`insert_one`** - Found in: `sqlserver.rs`
+- **`insert_parameter_buffer`** - Found in: `postgres.rs`
+- **`insert_parameters`** - Found in: `postgres.rs`
+- **`insert_remaining_parameter`** - Found in: `postgres.rs`
+- **`insert_sql`** - Found in: `postgres.rs`
+- **`insert_with_fields_name`** - Found in: `clickhouse.rs`
+- **`inserter_inner_builder`** - Found in: `doris.rs`
+- **`inspect`** - Found in: `log_store.rs`
+- **`inspect_ok`** - Found in: `log_store.rs`
+- **`instrument_await`** - Found in: `remote.rs`, `log_store.rs`
+- **`int_field`** - Found in: `mqtt.rs`
+- **`integer`** - Found in: `big_query.rs`
+- **`into`** - Found in: `nats.rs`, `coordinate.rs`, `clickhouse.rs`, `big_query.rs`, `mod.rs` (and 8 more)
+- **`into_bool`** - Found in: `dynamodb.rs`
+- **`into_bytea`** - Found in: `dynamodb.rs`
+- **`into_fields`** - Found in: `dynamodb.rs`
+- **`into_future`** - Found in: `nats.rs`
+- **`into_inner`** - Found in: `clickhouse.rs`, `big_query.rs`, `sqlserver.rs`
+- **`into_iter`** - Found in: `dynamodb.rs`, `sqlserver.rs`, `redis.rs`, `kinesis.rs`, `starrocks.rs` (and 3 more)
+- **`into_list`** - Found in: `dynamodb.rs`
+- **`into_log_sinker`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `kafka.rs` (and 7 more)
+- **`into_owned`** - Found in: `sqlserver.rs`
+- **`into_owned_row`** - Found in: `sqlserver.rs`
+- **`into_parts`** - Found in: `postgres.rs`
+- **`into_ref`** - Found in: `redis.rs`
+- **`into_results`** - Found in: `sqlserver.rs`
+- **`into_struct`** - Found in: `dynamodb.rs`
+- **`into_values`** - Found in: `mongodb.rs`
+- **`invalid_argument`** - Found in: `mock_coordination_client.rs`
+- **`is_append_only`** - Found in: `nats.rs`, `mqtt.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 6 more)
+- **`is_aws_msk_iam`** - Found in: `kafka.rs`
+- **`is_blackhole`** - Found in: `mod.rs`
+- **`is_checkpoint`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `sqlserver.rs` (and 4 more)
+- **`is_collapsing_engine`** - Found in: `clickhouse.rs`
+- **`is_coordinated_sink`** - Found in: `remote.rs`, `mod.rs`, `utils.rs`
+- **`is_delete_replacing_engine`** - Found in: `clickhouse.rs`
+- **`is_deleted`** - Found in: `clickhouse.rs`
+- **`is_empty`** - Found in: `mqtt.rs`, `clickhouse.rs`, `big_query.rs`, `kafka.rs`, `doris_starrocks_connector.rs` (and 9 more)
+- **`is_err`** - Found in: `mqtt.rs`, `remote.rs`, `kafka.rs`
+- **`is_first_record`** - Found in: `doris.rs`
+- **`is_in_primary_key`** - Found in: `clickhouse.rs`
+- **`is_last`** - Found in: `log_store.rs`
+- **`is_list`** - Found in: `big_query.rs`
+- **`is_match`** - Found in: `clickhouse.rs`
+- **`is_none`** - Found in: `test_sink.rs`, `writer.rs`, `mqtt.rs`, `clickhouse.rs`, `doris_starrocks_connector.rs` (and 6 more)
+- **`is_pending`** - Found in: `log_store.rs`
+- **`is_pk`** - Found in: `sqlserver.rs`
+- **`is_primary_key`** - Found in: `sqlserver.rs`
+- **`is_remote_es_sink`** - Found in: `remote.rs`
+- **`is_shared_tree`** - Found in: `clickhouse.rs`
+- **`is_sign_negative`** - Found in: `sqlserver.rs`
+- **`is_sink_decouple`** - Found in: `remote.rs`, `mod.rs`, `trivial.rs`
+- **`is_sink_into_table`** - Found in: `mod.rs`
+- **`is_sink_support_commit_checkpoint_interval`** - Found in: `mod.rs`
+- **`is_some`** - Found in: `test_sink.rs`, `coordinate.rs`, `clickhouse.rs`, `sqlserver.rs`, `redis.rs` (and 2 more)
+- **`is_stop`** - Found in: `coordinate.rs`, `log_store.rs`
+- **`item_chunk_id`** - Found in: `log_store.rs`
+- **`item_epoch`** - Found in: `log_store.rs`
+- **`item_result`** - Found in: `writer.rs`, `big_query.rs`
+- **`iter`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 7 more)
+- **`iter_fields_ref`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`
+- **`iter_util`** - Found in: `dynamodb.rs`, `redis.rs`
+
+### J
+
+- **`JdbcSink`** - Found in: `remote.rs`, `mod.rs`
+- **`JniReceiverType`** - Found in: `remote.rs`
+- **`JniSenderType`** - Found in: `remote.rs`
+- **`JniSinkCoordinatorHandler`** - Found in: `remote.rs`
+- **`JniSinkValidationHandler`** - Found in: `remote.rs`
+- **`JniSinkWriterHandler`** - Found in: `remote.rs`
+- **`JniSinkWriterStreamRequest`** - Found in: `remote.rs`
+- **`JoinHandle`** - Found in: `remote.rs`, `doris_starrocks_connector.rs`
+- **`Json`** - Found in: `mqtt.rs`
+- **`JsonEncoder`** - Found in: `nats.rs`, `mqtt.rs`, `kafka.rs`, `doris.rs`, `starrocks.rs` (and 1 more)
+- **`Jsonb`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`JsonbHandlingMode`** - Found in: `nats.rs`, `mqtt.rs`, `kafka.rs`
+- **`job`** - Found in: `big_query.rs`
+- **`join`** - Found in: `big_query.rs`, `doris_starrocks_connector.rs`, `sqlserver.rs`, `postgres.rs`
+- **`join_handle`** - Found in: `doris_starrocks_connector.rs`
+- **`json`** - Found in: `big_query.rs`, `doris.rs`
+- **`json_data`** - Found in: `doris.rs`
+- **`json_encoder`** - Found in: `nats.rs`
+- **`jsonb_handling_mode`** - Found in: `mqtt.rs`
+- **`jvm_runtime`** - Found in: `remote.rs`
+
+### K
+
+- **`Kafka`** - Found in: `mod.rs`
+- **`KafkaCommon`** - Found in: `kafka.rs`
+- **`KafkaConfig`** - Found in: `kafka.rs`
+- **`KafkaConnectionProps`** - Found in: `kafka.rs`
+- **`KafkaContextCommon`** - Found in: `kafka.rs`
+- **`KafkaError`** - Found in: `mod.rs`, `kafka.rs`
+- **`KafkaPayloadWriter`** - Found in: `kafka.rs`
+- **`KafkaPrivateLinkCommon`** - Found in: `kafka.rs`
+- **`KafkaProperties`** - Found in: `kafka.rs`
+- **`KafkaSink`** - Found in: `mod.rs`, `kafka.rs`
+- **`KafkaSinkDeliveryFuture`** - Found in: `kafka.rs`
+- **`KafkaSinkWriter`** - Found in: `kafka.rs`
+- **`KafkaSplitEnumerator`** - Found in: `kafka.rs`
+- **`Kinesis`** - Found in: `mod.rs`, `kinesis.rs`
+- **`KinesisClient`** - Found in: `kinesis.rs`
+- **`KinesisCommon`** - Found in: `kinesis.rs`
+- **`KinesisSink`** - Found in: `mod.rs`, `kinesis.rs`
+- **`KinesisSinkConfig`** - Found in: `kinesis.rs`
+- **`KinesisSinkPayloadWriter`** - Found in: `kinesis.rs`
+- **`KinesisSinkPayloadWriterDeliveryFuture`** - Found in: `kinesis.rs`
+- **`KinesisSinkWriter`** - Found in: `kinesis.rs`
+- **`KvLogStoreReader`** - Found in: `decouple_checkpoint_log_sink.rs`
+- **`k_err`** - Found in: `kafka.rs`
+- **`kafka_config`** - Found in: `kafka.rs`
+- **`key`** - Found in: `kafka.rs`, `kinesis.rs`, `mongodb.rs`
+- **`key_element`** - Found in: `dynamodb.rs`
+- **`key_encode`** - Found in: `redis.rs`
+- **`key_format`** - Found in: `redis.rs`
+- **`key_items`** - Found in: `dynamodb.rs`
+- **`key_iter`** - Found in: `mod.rs`
+- **`key_schema`** - Found in: `dynamodb.rs`
+- **`key_str`** - Found in: `kafka.rs`
+- **`keys_type`** - Found in: `doris.rs`
+- **`kind`** - Found in: `mqtt.rs`, `big_query.rs`, `doris.rs`
+
+### L
+
+- **`LabelGuardedHistogram`** - Found in: `mod.rs`
+- **`LabelGuardedHistogramVec`** - Found in: `mod.rs`
+- **`LabelGuardedIntCounter`** - Found in: `mod.rs`, `log_store.rs`
+- **`LabelGuardedIntCounterVec`** - Found in: `mod.rs`
+- **`LabelGuardedIntGauge`** - Found in: `log_store.rs`
+- **`LabelGuardedIntGaugeVec`** - Found in: `mod.rs`
+- **`LazyLock`** - Found in: `mod.rs`, `mongodb.rs`
+- **`Left`** - Found in: `writer.rs`, `remote.rs`, `log_store.rs`
+- **`List`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs`, `sqlserver.rs` (and 2 more)
+- **`LoadBytes`** - Found in: `doris.rs`, `starrocks.rs`
+- **`LoadTimeMs`** - Found in: `doris.rs`, `starrocks.rs`
+- **`LocalSecretManager`** - Found in: `mod.rs`
+- **`LogConsumerState`** - Found in: `writer.rs`, `coordinate.rs`, `decouple_checkpoint_log_sink.rs`
+- **`LogReader`** - Found in: `mod.rs`, `log_store.rs`
+- **`LogReaderExt`** - Found in: `log_store.rs`
+- **`LogReaderMetrics`** - Found in: `log_store.rs`
+- **`LogSinker`** - Found in: `test_sink.rs`, `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs` (and 19 more)
+- **`LogSinkerOf`** - Found in: `writer.rs`, `sqlserver.rs`, `doris.rs`
+- **`LogStoreFactory`** - Found in: `log_store.rs`
+- **`LogStoreReadItem`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 5 more)
+- **`LogStoreResult`** - Found in: `remote.rs`, `mod.rs`, `boxed.rs`, `log_store.rs`
+- **`LogSuppresser`** - Found in: `mongodb.rs`
+- **`LogWriter`** - Found in: `log_store.rs`
+- **`LogWriterExt`** - Found in: `log_store.rs`
+- **`LogWriterMetrics`** - Found in: `log_store.rs`
+- **`LogWriterPostFlushCurrentEpoch`** - Found in: `log_store.rs`
+- **`LogWriterPostFlushCurrentEpochFn`** - Found in: `log_store.rs`
+- **`last`** - Found in: `clickhouse.rs`
+- **`last_item`** - Found in: `log_store.rs`
+- **`lat_name`** - Found in: `redis.rs`
+- **`lat_type`** - Found in: `redis.rs`
+- **`latest_offset`** - Found in: `log_store.rs`
+- **`len`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs`, `doris_starrocks_connector.rs` (and 6 more)
+- **`let`** - Found in: `writer.rs`, `mqtt.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs` (and 12 more)
+- **`list_attr`** - Found in: `dynamodb.rs`
+- **`list_shards`** - Found in: `kinesis.rs`
+- **`load`** - Found in: `mqtt.rs`, `starrocks.rs`
+- **`load_bytes`** - Found in: `doris.rs`, `starrocks.rs`
+- **`load_file_descriptor_from_s3`** - Found in: `big_query.rs`
+- **`load_time_ms`** - Found in: `doris.rs`, `starrocks.rs`
+- **`local_path`** - Found in: `big_query.rs`
+- **`lock`** - Found in: `test_sink.rs`, `mock_coordination_client.rs`
+- **`log_reader`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 4 more)
+- **`log_reader_init`** - Found in: `log_store.rs`
+- **`log_reader_next_item`** - Found in: `log_store.rs`
+- **`log_reader_rewind`** - Found in: `log_store.rs`
+- **`log_sinker`** - Found in: `boxed.rs`
+- **`log_sinker_commit_checkpoint`** - Found in: `remote.rs`
+- **`log_sinker_send_barrier`** - Found in: `remote.rs`
+- **`log_sinker_send_chunk`** - Found in: `remote.rs`
+- **`log_sinker_wait_next_response`** - Found in: `remote.rs`
+- **`log_store`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `remote.rs` (and 13 more)
+- **`log_store_first_write_epoch`** - Found in: `mod.rs`, `log_store.rs`
+- **`log_store_latest_read_epoch`** - Found in: `mod.rs`, `log_store.rs`
+- **`log_store_latest_write_epoch`** - Found in: `mod.rs`, `log_store.rs`
+- **`log_store_read_bytes`** - Found in: `mod.rs`, `log_store.rs`
+- **`log_store_read_rows`** - Found in: `mod.rs`, `log_store.rs`
+- **`log_store_reader_wait_new_future_duration_ns`** - Found in: `mod.rs`, `log_store.rs`
+- **`log_store_rewind_start_epoch`** - Found in: `coordinate.rs`, `mock_coordination_client.rs`
+- **`log_store_write_rows`** - Found in: `mod.rs`, `log_store.rs`
+- **`lon_name`** - Found in: `redis.rs`
+- **`lon_type`** - Found in: `redis.rs`
+
+### M
+
+- **`Map`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs`, `sqlserver.rs` (and 2 more)
+- **`Merge`** - Found in: `sqlserver.rs`
+- **`MergeTree`** - Found in: `clickhouse.rs`
+- **`Message`** - Found in: `big_query.rs`
+- **`MessageDescriptor`** - Found in: `big_query.rs`
+- **`MessageProduction`** - Found in: `kafka.rs`
+- **`MessageSet`** - Found in: `kafka.rs`
+- **`MessageSets`** - Found in: `kafka.rs`
+- **`MetaClient`** - Found in: `mod.rs`
+- **`MetaRequestSender`** - Found in: `doris_starrocks_connector.rs`
+- **`MissingValueInterpretation`** - Found in: `big_query.rs`
+- **`MockMetaClient`** - Found in: `mod.rs`, `mock_coordination_client.rs`
+- **`MockSinkCoordinationRpcClient`** - Found in: `mod.rs`, `mock_coordination_client.rs`
+- **`Mongodb`** - Found in: `mod.rs`, `mongodb.rs`
+- **`MongodbCommon`** - Found in: `mongodb.rs`
+- **`MongodbConfig`** - Found in: `mongodb.rs`
+- **`MongodbNamespace`** - Found in: `mongodb.rs`
+- **`MongodbPayloadWriter`** - Found in: `mongodb.rs`
+- **`MongodbSink`** - Found in: `mod.rs`, `mongodb.rs`
+- **`MongodbSinkDeliveryFuture`** - Found in: `mongodb.rs`
+- **`MongodbSinkWriter`** - Found in: `mongodb.rs`
+- **`MonitoredLogReader`** - Found in: `log_store.rs`
+- **`MonitoredLogWriter`** - Found in: `log_store.rs`
+- **`Mqtt`** - Found in: `mqtt.rs`, `mod.rs`
+- **`MqttCommon`** - Found in: `mqtt.rs`
+- **`MqttConfig`** - Found in: `mqtt.rs`
+- **`MqttSink`** - Found in: `mqtt.rs`, `mod.rs`
+- **`MqttSinkPayloadWriter`** - Found in: `mqtt.rs`
+- **`MqttSinkWriter`** - Found in: `mqtt.rs`
+- **`MqttState`** - Found in: `mqtt.rs`
+- **`MultiplexedConnection`** - Found in: `redis.rs`
+- **`macro_export`** - Found in: `mod.rs`
+- **`macro_rules`** - Found in: `remote.rs`, `mod.rs`
+- **`make_future`** - Found in: `boxed.rs`
+- **`mantissa`** - Found in: `clickhouse.rs`
+- **`map`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 14 more)
+- **`map_data`** - Found in: `dynamodb.rs`
+- **`map_delivery_future`** - Found in: `kafka.rs`
+- **`map_err`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs` (and 14 more)
+- **`map_field`** - Found in: `big_query.rs`
+- **`map_future_result`** - Found in: `kafka.rs`
+- **`map_ok`** - Found in: `dynamodb.rs`, `mongodb.rs`, `google_pubsub.rs`
+- **`map_or_else`** - Found in: `remote.rs`
+- **`match`** - Found in: `dynamodb.rs`, `mod.rs`, `redis.rs`
+- **`match_sink_name_str`** - Found in: `mod.rs`
+- **`max_allowed_packet`** - Found in: `starrocks.rs`
+- **`max_batch_item_nums`** - Found in: `dynamodb.rs`
+- **`max_batch_rows`** - Found in: `dynamodb.rs`, `sqlserver.rs`, `postgres.rs`
+- **`max_delay`** - Found in: `kinesis.rs`
+- **`max_delivery_buffer_size`** - Found in: `kafka.rs`
+- **`max_entries`** - Found in: `mongodb.rs`
+- **`max_future_count`** - Found in: `writer.rs`, `kafka.rs`, `log_store.rs`
+- **`max_future_num`** - Found in: `big_query.rs`
+- **`max_future_send_nums`** - Found in: `dynamodb.rs`
+- **`max_in_flight_requests_per_connection`** - Found in: `kafka.rs`
+- **`max_num_messages`** - Found in: `kafka.rs`
+- **`max_record_count`** - Found in: `kinesis.rs`
+- **`max_retry_num`** - Found in: `kafka.rs`, `pulsar.rs`
+- **`may_delivery_future`** - Found in: `google_pubsub.rs`, `pulsar.rs`
+- **`member_name`** - Found in: `redis.rs`
+- **`member_type`** - Found in: `redis.rs`
+- **`message`** - Found in: `big_query.rs`, `kafka.rs`
+- **`message_descriptor`** - Found in: `big_query.rs`
+- **`message_send_max_retries`** - Found in: `kafka.rs`
+- **`message_timeout_ms`** - Found in: `kafka.rs`
+- **`message_type`** - Found in: `big_query.rs`
+- **`message_vec`** - Found in: `google_pubsub.rs`
+- **`meta_client`** - Found in: `coordinate.rs`, `mod.rs`
+- **`method_name`** - Found in: `remote.rs`
+- **`min`** - Found in: `sqlserver.rs`, `kinesis.rs`, `postgres.rs`
+- **`mismatch`** - Found in: `big_query.rs`
+- **`missing_value_interpretations`** - Found in: `big_query.rs`
+- **`mock`** - Found in: `redis.rs`
+- **`mock_coordination_client`** - Found in: `mod.rs`
+- **`mock_coordinator_committer`** - Found in: `mock_coordination_client.rs`
+- **`mock_meta_client`** - Found in: `mod.rs`
+- **`mock_sink_coordination_rpc_client`** - Found in: `mock_coordination_client.rs`
+- **`monitored`** - Found in: `log_store.rs`
+- **`must_use`** - Found in: `log_store.rs`
+- **`mysql_async`** - Found in: `starrocks.rs`
+- **`mysql_port`** - Found in: `starrocks.rs`
+
+### N
+
+- **`NOTE`** - Found in: `postgres.rs`
+- **`NaiveDate`** - Found in: `sqlserver.rs`
+- **`NaiveDateTime`** - Found in: `sqlserver.rs`
+- **`NaiveTime`** - Found in: `sqlserver.rs`
+- **`Nats`** - Found in: `nats.rs`, `mod.rs`
+- **`NatsCommon`** - Found in: `nats.rs`
+- **`NatsConfig`** - Found in: `nats.rs`
+- **`NatsSink`** - Found in: `nats.rs`, `mod.rs`
+- **`NatsSinkDeliveryFuture`** - Found in: `nats.rs`
+- **`NatsSinkWriter`** - Found in: `nats.rs`
+- **`NegativeInf`** - Found in: `sqlserver.rs`
+- **`NonZero`** - Found in: `remote.rs`
+- **`Normalized`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`Null`** - Found in: `dynamodb.rs`
+- **`NumberFilteredRows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`NumberLoadedRows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`NumberTotalRows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`NumberUnselectedRows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`name`** - Found in: `clickhouse.rs`, `mongodb.rs`
+- **`name_str`** - Found in: `mod.rs`
+- **`name_to_type`** - Found in: `postgres.rs`
+- **`names_str`** - Found in: `starrocks.rs`, `mongodb.rs`
+- **`needs`** - Found in: `clickhouse.rs`
+- **`nested_type`** - Found in: `big_query.rs`
+- **`new`** - Found in: `test_sink.rs`, `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs` (and 20 more)
+- **`new_buffer`** - Found in: `postgres.rs`
+- **`new_coordinator`** - Found in: `test_sink.rs`, `remote.rs`, `mod.rs`, `utils.rs`
+- **`new_from_str`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`new_log_sinker`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 15 more)
+- **`new_payload_writer`** - Found in: `kinesis.rs`
+- **`new_publisher`** - Found in: `google_pubsub.rs`
+- **`new_rate_limit`** - Found in: `log_store.rs`
+- **`new_stream_handle`** - Found in: `coordinate.rs`, `mock_coordination_client.rs`
+- **`new_txn_label`** - Found in: `starrocks.rs`
+- **`new_v4`** - Found in: `big_query.rs`
+- **`new_vnode_bitmap`** - Found in: `writer.rs`, `coordinate.rs`, `decouple_checkpoint_log_sink.rs`, `log_store.rs`
+- **`new_with_config`** - Found in: `sqlserver.rs`
+- **`new_with_credentials`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`new_with_doris`** - Found in: `doris.rs`
+- **`new_with_init_stream`** - Found in: `mock_coordination_client.rs`
+- **`new_with_scale`** - Found in: `sqlserver.rs`
+- **`new_with_starrocks`** - Found in: `starrocks.rs`
+- **`next`** - Found in: `mqtt.rs`, `clickhouse.rs`, `big_query.rs`, `sqlserver.rs`, `kinesis.rs` (and 1 more)
+- **`next_back`** - Found in: `clickhouse.rs`
+- **`next_chunk_id`** - Found in: `log_store.rs`
+- **`next_epoch`** - Found in: `log_store.rs`
+- **`next_item`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 5 more)
+- **`next_offset`** - Found in: `big_query.rs`, `log_store.rs`
+- **`next_param_id`** - Found in: `sqlserver.rs`
+- **`next_row`** - Found in: `big_query.rs`
+- **`next_truncate_offset`** - Found in: `writer.rs`, `log_store.rs`
+- **`non_pk_col_indices`** - Found in: `sqlserver.rs`
+- **`none`** - Found in: `doris_starrocks_connector.rs`
+- **`normalized_table_name`** - Found in: `postgres.rs`
+- **`not`** - Found in: `redis.rs`
+- **`now`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `decouple_checkpoint_log_sink.rs`, `starrocks.rs` (and 1 more)
+- **`nth`** - Found in: `mqtt.rs`, `clickhouse.rs`
+- **`number_filtered_rows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`number_loaded_rows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`number_of_columns`** - Found in: `postgres.rs`
+- **`number_of_pk`** - Found in: `postgres.rs`
+- **`number_of_rows`** - Found in: `postgres.rs`
+- **`number_total_rows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`number_unselected_rows`** - Found in: `doris.rs`, `starrocks.rs`
+- **`numeric`** - Found in: `big_query.rs`
+
+### O
+
+- **`OBJECT_ID`** - Found in: `sqlserver.rs`
+- **`Object`** - Found in: `doris.rs`, `starrocks.rs`, `utils.rs`
+- **`OnceLock`** - Found in: `test_sink.rs`
+- **`OpenSearch`** - Found in: `mod.rs`
+- **`OpenSearchJavaSink`** - Found in: `remote.rs`, `mod.rs`
+- **`OpenSearchSink`** - Found in: `remote.rs`, `mod.rs`
+- **`OpendalError`** - Found in: `mod.rs`
+- **`OpensearchJava`** - Found in: `remote.rs`, `mod.rs`
+- **`Output`** - Found in: `mqtt.rs`
+- **`OwnedMessage`** - Found in: `kafka.rs`
+- **`OwnedRow`** - Found in: `sqlserver.rs`
+- **`object_id`** - Found in: `sqlserver.rs`
+- **`observe`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `decouple_checkpoint_log_sink.rs`
+- **`offset_epoch`** - Found in: `log_store.rs`
+- **`offset_queue`** - Found in: `big_query.rs`
+- **`offset_result`** - Found in: `writer.rs`
+- **`ok_or`** - Found in: `mongodb.rs`
+- **`ok_or_else`** - Found in: `mqtt.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 11 more)
+- **`old_rate_limit`** - Found in: `log_store.rs`
+- **`on_other_closure`** - Found in: `mod.rs`
+- **`opaque_type`** - Found in: `kafka.rs`, `kinesis.rs`, `pulsar.rs`
+- **`open`** - Found in: `redis.rs`
+- **`opendal_sink`** - Found in: `mod.rs`
+- **`or_insert_with`** - Found in: `mongodb.rs`
+- **`ordering_key`** - Found in: `google_pubsub.rs`
+- **`original_http_port`** - Found in: `doris_starrocks_connector.rs`
+- **`other_field`** - Found in: `mqtt.rs`
+
+### P
+
+- **`ParameterBuffer`** - Found in: `postgres.rs`
+- **`ParquetError`** - Found in: `mod.rs`
+- **`PartialEq`** - Found in: `mod.rs`, `kafka.rs`, `log_store.rs`
+- **`PartialOrd`** - Found in: `log_store.rs`
+- **`PartitionComputeInfo`** - Found in: `mod.rs`
+- **`PartitionKey`** - Found in: `kinesis.rs`
+- **`PbRequest`** - Found in: `remote.rs`
+- **`PbSinkParam`** - Found in: `remote.rs`, `mod.rs`, `mock_coordination_client.rs`
+- **`PbSinkType`** - Found in: `mod.rs`
+- **`PgType`** - Found in: `postgres.rs`
+- **`PhantomData`** - Found in: `remote.rs`, `trivial.rs`, `utils.rs`
+- **`PkIndex`** - Found in: `sqlserver.rs`
+- **`PositiveInf`** - Found in: `sqlserver.rs`
+- **`Postgres`** - Found in: `mod.rs`
+- **`PostgresConfig`** - Found in: `postgres.rs`
+- **`PostgresExternalTable`** - Found in: `postgres.rs`
+- **`PostgresSink`** - Found in: `mod.rs`, `postgres.rs`
+- **`PostgresSinkWriter`** - Found in: `postgres.rs`
+- **`PrivateLink`** - Found in: `kafka.rs`
+- **`Producer`** - Found in: `pulsar.rs`
+- **`ProducerOptions`** - Found in: `pulsar.rs`
+- **`PropType`** - Found in: `mod.rs`
+- **`Proto`** - Found in: `mqtt.rs`
+- **`ProtoData`** - Found in: `big_query.rs`
+- **`ProtoEncoder`** - Found in: `mqtt.rs`, `big_query.rs`
+- **`ProtoHeader`** - Found in: `mqtt.rs`, `big_query.rs`
+- **`ProtoRows`** - Found in: `big_query.rs`
+- **`ProtoSchema`** - Found in: `big_query.rs`
+- **`ProvisionedThroughputExceededException`** - Found in: `kinesis.rs`
+- **`PubsubMessage`** - Found in: `google_pubsub.rs`
+- **`Pulsar`** - Found in: `mod.rs`, `pulsar.rs`
+- **`PulsarCommon`** - Found in: `pulsar.rs`
+- **`PulsarConfig`** - Found in: `pulsar.rs`
+- **`PulsarDeliveryFuture`** - Found in: `pulsar.rs`
+- **`PulsarOauthCommon`** - Found in: `pulsar.rs`
+- **`PulsarPayloadWriter`** - Found in: `pulsar.rs`
+- **`PulsarPropertiesProducer`** - Found in: `pulsar.rs`
+- **`PulsarSink`** - Found in: `mod.rs`, `pulsar.rs`
+- **`PulsarSinkWriter`** - Found in: `pulsar.rs`
+- **`PutRecord`** - Found in: `kinesis.rs`
+- **`PutRecords`** - Found in: `kinesis.rs`
+- **`PutRecordsOutput`** - Found in: `kinesis.rs`
+- **`PutRecordsRequestEntry`** - Found in: `kinesis.rs`
+- **`PutRecordsResultEntry`** - Found in: `kinesis.rs`
+- **`PutRequest`** - Found in: `dynamodb.rs`
+- **`param_id`** - Found in: `sqlserver.rs`
+- **`param_placeholders`** - Found in: `sqlserver.rs`
+- **`parameter_buffer`** - Found in: `postgres.rs`
+- **`parameter_length`** - Found in: `postgres.rs`
+- **`parameter_upper_bound`** - Found in: `postgres.rs`
+- **`params_per_op`** - Found in: `sqlserver.rs`
+- **`parking_lot`** - Found in: `test_sink.rs`
+- **`parse`** - Found in: `big_query.rs`, `doris_starrocks_connector.rs`, `mongodb.rs`
+- **`parse_kafka_config`** - Found in: `kafka.rs`
+- **`parse_rdkafka_props`** - Found in: `kafka.rs`
+- **`parsed_be_url`** - Found in: `doris_starrocks_connector.rs`
+- **`parsed_url`** - Found in: `doris_starrocks_connector.rs`
+- **`partial_cmp`** - Found in: `log_store.rs`
+- **`partial_columns`** - Found in: `doris_starrocks_connector.rs`
+- **`partial_update`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`partially_sent_count`** - Found in: `kinesis.rs`
+- **`partition_key`** - Found in: `kinesis.rs`, `pulsar.rs`
+- **`pause`** - Found in: `log_store.rs`
+- **`pause_read_on_bootstrap`** - Found in: `log_store.rs`
+- **`payload`** - Found in: `kafka.rs`
+- **`payload_schema`** - Found in: `remote.rs`
+- **`payload_writer`** - Found in: `mqtt.rs`, `dynamodb.rs`, `kafka.rs`, `redis.rs`, `kinesis.rs` (and 3 more)
+- **`pb_param`** - Found in: `mod.rs`
+- **`pb_row`** - Found in: `big_query.rs`
+- **`peeked_first`** - Found in: `coordinate.rs`
+- **`pending`** - Found in: `coordinate.rs`, `big_query.rs`
+- **`persisted_offset`** - Found in: `remote.rs`
+- **`pg_column`** - Found in: `postgres.rs`
+- **`pg_columns`** - Found in: `postgres.rs`
+- **`pg_columns_lookup`** - Found in: `postgres.rs`
+- **`pg_datum`** - Found in: `postgres.rs`
+- **`pg_pk_names`** - Found in: `postgres.rs`
+- **`pg_table`** - Found in: `postgres.rs`
+- **`phf_set`** - Found in: `clickhouse.rs`, `remote.rs`, `big_query.rs`, `trivial.rs`, `sqlserver.rs` (and 6 more)
+- **`pin`** - Found in: `big_query.rs`
+- **`pipe`** - Found in: `redis.rs`
+- **`pk_columns`** - Found in: `postgres.rs`
+- **`pk_data`** - Found in: `mongodb.rs`
+- **`pk_index`** - Found in: `postgres.rs`
+- **`pk_indices`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 9 more)
+- **`pk_indices_lookup`** - Found in: `postgres.rs`
+- **`pk_map`** - Found in: `redis.rs`
+- **`pk_match`** - Found in: `sqlserver.rs`
+- **`pk_names`** - Found in: `postgres.rs`
+- **`pk_set`** - Found in: `dynamodb.rs`
+- **`pk_symbols`** - Found in: `postgres.rs`
+- **`pk_types`** - Found in: `postgres.rs`
+- **`poll`** - Found in: `mqtt.rs`, `log_store.rs`
+- **`poll_consume_log_and_sink`** - Found in: `remote.rs`
+- **`poll_fn`** - Found in: `log_store.rs`
+- **`poll_response_stream`** - Found in: `remote.rs`
+- **`pool_idle_timeout`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`pop_back`** - Found in: `log_store.rs`
+- **`pop_front`** - Found in: `remote.rs`, `big_query.rs`, `log_store.rs`
+- **`port`** - Found in: `doris_starrocks_connector.rs`, `sqlserver.rs`
+- **`position`** - Found in: `mongodb.rs`
+- **`post_flush`** - Found in: `log_store.rs`
+- **`post_yield_barrier`** - Found in: `log_store.rs`
+- **`pow`** - Found in: `clickhouse.rs`
+- **`prefer_socket`** - Found in: `starrocks.rs`
+- **`prepare`** - Found in: `starrocks.rs`, `postgres.rs`
+- **`prepare_and_commit`** - Found in: `starrocks.rs`
+- **`prepare_statement`** - Found in: `postgres.rs`
+- **`prev_epoch`** - Found in: `writer.rs`, `coordinate.rs`, `decouple_checkpoint_log_sink.rs`
+- **`prev_offset`** - Found in: `remote.rs`
+- **`primary_key`** - Found in: `clickhouse.rs`, `big_query.rs`, `kafka.rs`, `sqlserver.rs`, `redis.rs` (and 6 more)
+- **`privatelink_common`** - Found in: `kafka.rs`
+- **`producer`** - Found in: `pulsar.rs`
+- **`producer_ctx`** - Found in: `kafka.rs`
+- **`producer_properties`** - Found in: `pulsar.rs`
+- **`project`** - Found in: `postgres.rs`
+- **`project_id`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`prop_iter`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 10 more)
+- **`properties_with_secret`** - Found in: `mod.rs`
+- **`prost_reflect`** - Found in: `big_query.rs`
+- **`prost_types`** - Found in: `big_query.rs`
+- **`proto_descriptor`** - Found in: `big_query.rs`
+- **`proto_field`** - Found in: `big_query.rs`
+- **`pub`** - Found in: `clickhouse.rs`, `kafka.rs`, `doris_starrocks_connector.rs`, `doris.rs`, `kinesis.rs` (and 4 more)
+- **`publish`** - Found in: `nats.rs`, `mqtt.rs`, `redis.rs`
+- **`publish_ack_future`** - Found in: `nats.rs`
+- **`publish_bulk`** - Found in: `google_pubsub.rs`
+- **`pulsar_to_sink_err`** - Found in: `pulsar.rs`
+- **`push`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `sqlserver.rs` (and 6 more)
+- **`push_back`** - Found in: `remote.rs`, `big_query.rs`, `log_store.rs`
+- **`push_front`** - Found in: `log_store.rs`
+- **`put`** - Found in: `doris_starrocks_connector.rs`
+- **`put_record`** - Found in: `kinesis.rs`
+- **`put_records`** - Found in: `kinesis.rs`
+- **`put_req`** - Found in: `dynamodb.rs`
+- **`put_request`** - Found in: `dynamodb.rs`
+- **`put_slice`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+
+### Q
+
+- **`QueryRequest`** - Found in: `big_query.rs`
+- **`QueueFull`** - Found in: `kafka.rs`
+- **`qos`** - Found in: `mqtt.rs`
+- **`query`** - Found in: `clickhouse.rs`, `big_query.rs`, `sqlserver.rs`, `redis.rs`
+- **`query_async`** - Found in: `redis.rs`
+- **`query_column`** - Found in: `clickhouse.rs`
+- **`query_column_engine_from_ck`** - Found in: `clickhouse.rs`
+- **`query_engine`** - Found in: `clickhouse.rs`
+- **`query_map`** - Found in: `starrocks.rs`
+- **`query_port`** - Found in: `starrocks.rs`
+- **`query_request`** - Found in: `big_query.rs`
+- **`query_str`** - Found in: `sqlserver.rs`
+- **`query_table_metadata_error`** - Found in: `sqlserver.rs`
+- **`queue_buffering_max_kbytes`** - Found in: `kafka.rs`
+- **`queue_buffering_max_messages`** - Found in: `kafka.rs`
+- **`queue_buffering_max_ms`** - Found in: `kafka.rs`
+- **`quote_identifier`** - Found in: `postgres.rs`
+
+### R
+
+- **`RateLimit`** - Found in: `log_store.rs`
+- **`RateLimitedLogReader`** - Found in: `log_store.rs`
+- **`RateLimitedLogReaderCore`** - Found in: `log_store.rs`
+- **`RateLimiter`** - Found in: `log_store.rs`
+- **`RdKafkaPropertiesCommon`** - Found in: `kafka.rs`
+- **`RdKafkaPropertiesProducer`** - Found in: `kafka.rs`
+- **`ReadDataTimeMs`** - Found in: `doris.rs`, `starrocks.rs`
+- **`Reader`** - Found in: `log_store.rs`
+- **`Ready`** - Found in: `log_store.rs`
+- **`ReceiverStream`** - Found in: `remote.rs`, `mock_coordination_client.rs`
+- **`Redis`** - Found in: `mod.rs`, `redis.rs`
+- **`RedisClient`** - Found in: `redis.rs`
+- **`RedisCommon`** - Found in: `redis.rs`
+- **`RedisConfig`** - Found in: `redis.rs`
+- **`RedisConn`** - Found in: `redis.rs`
+- **`RedisError`** - Found in: `mod.rs`
+- **`RedisGeoKey`** - Found in: `redis.rs`
+- **`RedisGeoValue`** - Found in: `redis.rs`
+- **`RedisPipe`** - Found in: `redis.rs`
+- **`RedisPubSubKey`** - Found in: `redis.rs`
+- **`RedisSink`** - Found in: `mod.rs`, `redis.rs`
+- **`RedisSinkPayloadWriter`** - Found in: `redis.rs`
+- **`RedisSinkPayloadWriterInput`** - Found in: `redis.rs`
+- **`RedisSinkWriter`** - Found in: `redis.rs`
+- **`Remote`** - Found in: `remote.rs`, `mod.rs`
+- **`RemoteCoordinator`** - Found in: `remote.rs`
+- **`RemoteLogSinker`** - Found in: `remote.rs`
+- **`RemoteSink`** - Found in: `remote.rs`
+- **`RemoteSinkTrait`** - Found in: `remote.rs`
+- **`ReplacingMergeTree`** - Found in: `clickhouse.rs`
+- **`ReplicatedAggregatingMergeTree`** - Found in: `clickhouse.rs`
+- **`ReplicatedCollapsingMergeTree`** - Found in: `clickhouse.rs`
+- **`ReplicatedGraphiteMergeTree`** - Found in: `clickhouse.rs`
+- **`ReplicatedMergeTree`** - Found in: `clickhouse.rs`
+- **`ReplicatedReplacingMergeTree`** - Found in: `clickhouse.rs`
+- **`ReplicatedSummingMergeTree`** - Found in: `clickhouse.rs`
+- **`ReplicatedVersionedCollapsingMergeTree`** - Found in: `clickhouse.rs`
+- **`RequestBuilder`** - Found in: `doris_starrocks_connector.rs`
+- **`RequestError`** - Found in: `big_query.rs`
+- **`Result`** - Found in: `mod.rs`
+- **`ReturnConsumedCapacity`** - Found in: `dynamodb.rs`
+- **`ReturnItemCollectionMetrics`** - Found in: `dynamodb.rs`
+- **`Right`** - Found in: `writer.rs`, `remote.rs`, `log_store.rs`
+- **`RisingWave`** - Found in: `test_sink.rs`, `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs` (and 22 more)
+- **`RowEncoder`** - Found in: `mqtt.rs`, `big_query.rs`, `doris.rs`, `starrocks.rs`, `mongodb.rs` (and 1 more)
+- **`RowEncoderWrapper`** - Found in: `mqtt.rs`
+- **`RowExt`** - Found in: `postgres.rs`
+- **`RowRef`** - Found in: `mqtt.rs`, `dynamodb.rs`, `sqlserver.rs`, `mongodb.rs`
+- **`RpcError`** - Found in: `remote.rs`, `mod.rs`, `mock_coordination_client.rs`
+- **`RwProducerContext`** - Found in: `kafka.rs`
+- **`r_req`** - Found in: `dynamodb.rs`
+- **`rate_limit`** - Found in: `log_store.rs`
+- **`rate_limited`** - Found in: `log_store.rs`
+- **`rate_limiter`** - Found in: `log_store.rs`
+- **`rdkafka_properties_common`** - Found in: `kafka.rs`
+- **`rdkafka_properties_consumer`** - Found in: `kafka.rs`
+- **`rdkafka_properties_producer`** - Found in: `kafka.rs`
+- **`read_data_time_ms`** - Found in: `doris.rs`, `starrocks.rs`
+- **`read_epoch`** - Found in: `log_store.rs`
+- **`read_json_by_line`** - Found in: `doris_starrocks_connector.rs`
+- **`read_model`** - Found in: `starrocks.rs`
+- **`read_to_string`** - Found in: `big_query.rs`
+- **`receiver_stream`** - Found in: `mock_coordination_client.rs`
+- **`record`** - Found in: `big_query.rs`
+- **`record_count`** - Found in: `kinesis.rs`
+- **`recv`** - Found in: `remote.rs`, `mock_coordination_client.rs`, `log_store.rs`
+- **`redirect`** - Found in: `doris_starrocks_connector.rs`
+- **`redirected_port`** - Found in: `doris_starrocks_connector.rs`
+- **`redis_sink_writer`** - Found in: `redis.rs`
+- **`redis_value_type`** - Found in: `redis.rs`
+- **`register_build_coordinated_sink`** - Found in: `test_sink.rs`
+- **`register_build_sink`** - Found in: `test_sink.rs`
+- **`register_build_sink_inner`** - Found in: `test_sink.rs`
+- **`register_guarded_histogram_vec_with_registry`** - Found in: `mod.rs`
+- **`register_guarded_int_counter_vec_with_registry`** - Found in: `mod.rs`
+- **`register_guarded_int_gauge_vec_with_registry`** - Found in: `mod.rs`
+- **`remaining_no_progress_retry_count`** - Found in: `kinesis.rs`
+- **`remaining_parameter`** - Found in: `postgres.rs`
+- **`remaining_resp_num`** - Found in: `big_query.rs`
+- **`remove`** - Found in: `clickhouse.rs`, `mod.rs`, `mongodb.rs`
+- **`replace`** - Found in: `test_sink.rs`, `doris_starrocks_connector.rs`, `postgres.rs`
+- **`req_items`** - Found in: `dynamodb.rs`
+- **`request_builder`** - Found in: `starrocks.rs`
+- **`request_for_redirection`** - Found in: `doris_starrocks_connector.rs`
+- **`request_items`** - Found in: `dynamodb.rs`
+- **`request_receiver`** - Found in: `remote.rs`
+- **`request_recv`** - Found in: `remote.rs`
+- **`request_required_acks`** - Found in: `kafka.rs`
+- **`request_rx`** - Found in: `remote.rs`
+- **`request_sender`** - Found in: `remote.rs`, `big_query.rs`
+- **`request_tx`** - Found in: `remote.rs`
+- **`required_permits`** - Found in: `log_store.rs`
+- **`resp_num`** - Found in: `big_query.rs`
+- **`resp_recv`** - Found in: `remote.rs`
+- **`resp_stream`** - Found in: `big_query.rs`
+- **`resp_to_stream`** - Found in: `big_query.rs`
+- **`response_body`** - Found in: `doris_starrocks_connector.rs`
+- **`response_err_stream_rx`** - Found in: `remote.rs`
+- **`response_receiver`** - Found in: `remote.rs`
+- **`response_rx`** - Found in: `remote.rs`, `mock_coordination_client.rs`
+- **`response_sender`** - Found in: `remote.rs`
+- **`response_stream`** - Found in: `remote.rs`
+- **`response_tx`** - Found in: `remote.rs`, `mock_coordination_client.rs`
+- **`response_tx_clone`** - Found in: `mock_coordination_client.rs`
+- **`result_entry`** - Found in: `kinesis.rs`
+- **`result_inner`** - Found in: `big_query.rs`
+- **`resume`** - Found in: `log_store.rs`
+- **`retain`** - Found in: `dynamodb.rs`, `clickhouse.rs`
+- **`retry_backoff_ms`** - Found in: `kafka.rs`
+- **`retry_interval`** - Found in: `kafka.rs`, `pulsar.rs`
+- **`retry_num`** - Found in: `pulsar.rs`
+- **`return`** - Found in: `big_query.rs`
+- **`return_consumed_capacity`** - Found in: `dynamodb.rs`
+- **`return_item_collection_metrics`** - Found in: `dynamodb.rs`
+- **`returns`** - Found in: `mqtt.rs`
+- **`rev`** - Found in: `clickhouse.rs`, `log_store.rs`
+- **`rewind`** - Found in: `log_store.rs`
+- **`risingwave_common`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs`, `dynamodb.rs` (and 18 more)
+- **`risingwave_common_estimate_size`** - Found in: `log_store.rs`
+- **`risingwave_common_rate_limit`** - Found in: `log_store.rs`
+- **`risingwave_jni_core`** - Found in: `remote.rs`
+- **`risingwave_pb`** - Found in: `coordinate.rs`, `remote.rs`, `mod.rs`, `mock_coordination_client.rs`, `boxed.rs` (and 1 more)
+- **`risingwave_rpc_client`** - Found in: `remote.rs`, `mod.rs`, `mock_coordination_client.rs`
+- **`rollback`** - Found in: `starrocks.rs`
+- **`row_encoder`** - Found in: `big_query.rs`, `doris.rs`, `starrocks.rs`, `mongodb.rs`
+- **`row_errors`** - Found in: `big_query.rs`
+- **`row_json_string`** - Found in: `doris.rs`, `starrocks.rs`
+- **`row_json_value`** - Found in: `doris.rs`, `starrocks.rs`
+- **`row_parameters`** - Found in: `postgres.rs`
+- **`rows`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `sqlserver.rs` (and 5 more)
+- **`rows_length`** - Found in: `postgres.rs`
+- **`run_command`** - Found in: `mongodb.rs`
+- **`rust_decimal`** - Found in: `sqlserver.rs`
+- **`rw_data_type`** - Found in: `big_query.rs`, `doris.rs`, `starrocks.rs`
+- **`rw_datatype`** - Found in: `big_query.rs`
+- **`rw_field`** - Found in: `big_query.rs`
+- **`rw_fields_name`** - Found in: `clickhouse.rs`, `big_query.rs`, `doris.rs`, `starrocks.rs`
+- **`rw_fields_name_after_calibration`** - Found in: `clickhouse.rs`
+- **`rw_futures_util`** - Found in: `writer.rs`, `remote.rs`
+- **`rw_is_pk`** - Found in: `sqlserver.rs`
+
+### S
+
+- **`ScalarAdapter`** - Found in: `postgres.rs`
+- **`ScalarRefImpl`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `sqlserver.rs`, `mongodb.rs`
+- **`SdkError`** - Found in: `dynamodb.rs`
+- **`Secret`** - Found in: `mod.rs`
+- **`SecretError`** - Found in: `mod.rs`
+- **`Self`** - Found in: `trivial.rs`, `log_store.rs`
+- **`SendBulkWriteCommandFuture`** - Found in: `mongodb.rs`
+- **`SendFuture`** - Found in: `pulsar.rs`
+- **`Sender`** - Found in: `doris_starrocks_connector.rs`
+- **`SequenceNumber`** - Found in: `kinesis.rs`
+- **`SerTo`** - Found in: `writer.rs`, `mqtt.rs`, `big_query.rs`, `pulsar.rs`
+- **`Serial`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`SerializeSeq`** - Found in: `clickhouse.rs`
+- **`SerializeStruct`** - Found in: `clickhouse.rs`
+- **`ServiceAccountKey`** - Found in: `big_query.rs`
+- **`ShardId`** - Found in: `kinesis.rs`
+- **`SharedAggregatingMergeTree`** - Found in: `clickhouse.rs`
+- **`SharedCollapsingMergeTree`** - Found in: `clickhouse.rs`
+- **`SharedGraphiteMergeTree`** - Found in: `clickhouse.rs`
+- **`SharedMergeTree`** - Found in: `clickhouse.rs`
+- **`SharedReplacingMergeTree`** - Found in: `clickhouse.rs`
+- **`SharedSummingMergeTree`** - Found in: `clickhouse.rs`
+- **`SharedVersionedCollapsingMergeTree`** - Found in: `clickhouse.rs`
+- **`Single`** - Found in: `redis.rs`
+- **`Sink`** - Found in: `mod.rs`
+- **`SinkCatalog`** - Found in: `mod.rs`
+- **`SinkCommitCoordinator`** - Found in: `remote.rs`, `mod.rs`, `boxed.rs`, `utils.rs`
+- **`SinkCommittedEpochSubscriber`** - Found in: `remote.rs`, `mod.rs`, `boxed.rs`, `utils.rs`
+- **`SinkCoordinationRpcClient`** - Found in: `mod.rs`, `mock_coordination_client.rs`
+- **`SinkCoordinationRpcClientEnum`** - Found in: `coordinate.rs`, `mod.rs`, `mock_coordination_client.rs`
+- **`SinkCoordinatorStreamHandle`** - Found in: `remote.rs`
+- **`SinkCoordinatorStreamRequest`** - Found in: `remote.rs`
+- **`SinkCoordinatorStreamResponse`** - Found in: `remote.rs`
+- **`SinkDecouple`** - Found in: `remote.rs`, `mod.rs`, `trivial.rs`
+- **`SinkDesc`** - Found in: `remote.rs`, `mod.rs`
+- **`SinkEncode`** - Found in: `mqtt.rs`, `redis.rs`
+- **`SinkError`** - Found in: `test_sink.rs`, `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs` (and 18 more)
+- **`SinkFormat`** - Found in: `mqtt.rs`, `kafka.rs`, `redis.rs`, `pulsar.rs`
+- **`SinkFormatDesc`** - Found in: `mqtt.rs`, `mod.rs`, `kafka.rs`, `redis.rs`, `kinesis.rs` (and 2 more)
+- **`SinkFormatter`** - Found in: `writer.rs`, `pulsar.rs`
+- **`SinkFormatterImpl`** - Found in: `kafka.rs`, `redis.rs`, `kinesis.rs`, `google_pubsub.rs`, `pulsar.rs`
+- **`SinkId`** - Found in: `mod.rs`
+- **`SinkImpl`** - Found in: `mod.rs`
+- **`SinkLogReader`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 5 more)
+- **`SinkMetaClient`** - Found in: `mod.rs`
+- **`SinkMetadata`** - Found in: `coordinate.rs`, `remote.rs`, `mod.rs`, `boxed.rs`, `utils.rs`
+- **`SinkMetrics`** - Found in: `mod.rs`
+- **`SinkParam`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs`, `dynamodb.rs` (and 17 more)
+- **`SinkParams`** - Found in: `mod.rs`
+- **`SinkRequest`** - Found in: `remote.rs`
+- **`SinkType`** - Found in: `mod.rs`
+- **`SinkWriter`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `mod.rs` (and 4 more)
+- **`SinkWriterExt`** - Found in: `writer.rs`, `sqlserver.rs`, `doris.rs`
+- **`SinkWriterMetrics`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `mod.rs` (and 4 more)
+- **`SinkWriterParam`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs`, `dynamodb.rs` (and 16 more)
+- **`SinkWriterStreamHandle`** - Found in: `remote.rs`
+- **`SinkWriterStreamRequest`** - Found in: `remote.rs`
+- **`SinkWriterStreamResponse`** - Found in: `remote.rs`
+- **`SinkWriters`** - Found in: `starrocks.rs`
+- **`SnowflakeSink`** - Found in: `mod.rs`
+- **`Some`** - Found in: `mqtt.rs`, `coordinate.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs` (and 15 more)
+- **`SourceEnumeratorContext`** - Found in: `kafka.rs`
+- **`SplitChunk`** - Found in: `log_store.rs`
+- **`SplitEnumerator`** - Found in: `kafka.rs`
+- **`SqlOp`** - Found in: `sqlserver.rs`
+- **`SqlServer`** - Found in: `mod.rs`, `sqlserver.rs`
+- **`SqlServerClient`** - Found in: `sqlserver.rs`
+- **`SqlServerConfig`** - Found in: `sqlserver.rs`
+- **`SqlServerSink`** - Found in: `mod.rs`, `sqlserver.rs`
+- **`SqlServerSinkWriter`** - Found in: `sqlserver.rs`
+- **`SslMode`** - Found in: `postgres.rs`
+- **`StarRocks`** - Found in: `doris_starrocks_connector.rs`, `decouple_checkpoint_log_sink.rs`, `starrocks.rs`
+- **`Starrocks`** - Found in: `mod.rs`, `starrocks.rs`
+- **`StarrocksClient`** - Found in: `starrocks.rs`
+- **`StarrocksCommon`** - Found in: `starrocks.rs`
+- **`StarrocksConfig`** - Found in: `starrocks.rs`
+- **`StarrocksInsertResultResponse`** - Found in: `starrocks.rs`
+- **`StarrocksSchemaClient`** - Found in: `starrocks.rs`
+- **`StarrocksSink`** - Found in: `mod.rs`, `starrocks.rs`
+- **`StarrocksSinkWriter`** - Found in: `starrocks.rs`
+- **`StarrocksTxnClient`** - Found in: `starrocks.rs`
+- **`StarrocksTxnRequestBuilder`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`Start`** - Found in: `remote.rs`
+- **`StartCoordinationRequest`** - Found in: `mock_coordination_client.rs`
+- **`StartCoordinationResponse`** - Found in: `mock_coordination_client.rs`
+- **`StartCoordinator`** - Found in: `remote.rs`
+- **`StartRequest`** - Found in: `mock_coordination_client.rs`
+- **`StartResponse`** - Found in: `mock_coordination_client.rs`
+- **`StartSink`** - Found in: `remote.rs`
+- **`StateError`** - Found in: `mqtt.rs`
+- **`StatusCode`** - Found in: `doris_starrocks_connector.rs`
+- **`StorageWriterClient`** - Found in: `big_query.rs`
+- **`StreamChunk`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `coordinate.rs`, `dynamodb.rs` (and 17 more)
+- **`StreamChunkConverter`** - Found in: `remote.rs`
+- **`StreamChunkTestExt`** - Found in: `remote.rs`
+- **`StreamExt`** - Found in: `remote.rs`, `big_query.rs`, `doris_starrocks_connector.rs`
+- **`StreamLoad`** - Found in: `starrocks.rs`
+- **`StreamLoadPlanTimeMs`** - Found in: `starrocks.rs`
+- **`StreamLoadPutTimeMs`** - Found in: `doris.rs`
+- **`StreamLoadResponse`** - Found in: `doris_starrocks_connector.rs`
+- **`StreamScanType`** - Found in: `mod.rs`
+- **`StreamingConfig`** - Found in: `mod.rs`
+- **`String`** - Found in: `clickhouse.rs`, `big_query.rs`, `sqlserver.rs`, `redis.rs`, `doris.rs` (and 1 more)
+- **`Struct`** - Found in: `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 3 more)
+- **`StructType`** - Found in: `mqtt.rs`, `big_query.rs`
+- **`SummingMergeTree`** - Found in: `clickhouse.rs`
+- **`SystemColumn`** - Found in: `clickhouse.rs`
+- **`scalar_adapter`** - Found in: `postgres.rs`
+- **`scalar_ref`** - Found in: `dynamodb.rs`
+- **`scale`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`scan_startup_mode`** - Found in: `kafka.rs`
+- **`schema`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs` (and 12 more)
+- **`schema_name`** - Found in: `postgres.rs`
+- **`schema_types`** - Found in: `postgres.rs`
+- **`sea_orm`** - Found in: `test_sink.rs`, `remote.rs`, `mod.rs`, `utils.rs`
+- **`secret_refs`** - Found in: `mod.rs`, `redis.rs`
+- **`select`** - Found in: `writer.rs`, `remote.rs`
+- **`select_result`** - Found in: `writer.rs`
+- **`send`** - Found in: `dynamodb.rs`, `remote.rs`, `big_query.rs`, `doris_starrocks_connector.rs`, `mock_coordination_client.rs` (and 4 more)
+- **`send_batch`** - Found in: `pulsar.rs`
+- **`send_bulk_write_command`** - Found in: `mongodb.rs`
+- **`send_bulk_write_command_future`** - Found in: `mongodb.rs`
+- **`send_bulk_write_commands`** - Found in: `mongodb.rs`
+- **`send_chunk`** - Found in: `doris_starrocks_connector.rs`
+- **`send_future`** - Found in: `pulsar.rs`
+- **`send_future_buffer`** - Found in: `pulsar.rs`
+- **`send_message`** - Found in: `pulsar.rs`
+- **`send_non_blocking`** - Found in: `pulsar.rs`
+- **`send_request`** - Found in: `remote.rs`
+- **`send_result`** - Found in: `kafka.rs`
+- **`send_stream_load_request`** - Found in: `doris_starrocks_connector.rs`
+- **`sent_offset`** - Found in: `remote.rs`
+- **`sent_offset_queue`** - Found in: `remote.rs`
+- **`ser_to`** - Found in: `writer.rs`, `mqtt.rs`, `big_query.rs`, `pulsar.rs`
+- **`serde`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 10 more)
+- **`serde_as`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 10 more)
+- **`serde_derive`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 9 more)
+- **`serde_json`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 11 more)
+- **`serde_with`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 10 more)
+- **`serialize`** - Found in: `clickhouse.rs`
+- **`serialize_all`** - Found in: `kafka.rs`
+- **`serialize_bool`** - Found in: `clickhouse.rs`
+- **`serialize_element`** - Found in: `clickhouse.rs`
+- **`serialize_f32`** - Found in: `clickhouse.rs`
+- **`serialize_f64`** - Found in: `clickhouse.rs`
+- **`serialize_field`** - Found in: `clickhouse.rs`
+- **`serialize_i128`** - Found in: `clickhouse.rs`
+- **`serialize_i16`** - Found in: `clickhouse.rs`
+- **`serialize_i32`** - Found in: `clickhouse.rs`
+- **`serialize_i64`** - Found in: `clickhouse.rs`
+- **`serialize_i8`** - Found in: `clickhouse.rs`
+- **`serialize_none`** - Found in: `clickhouse.rs`
+- **`serialize_seq`** - Found in: `clickhouse.rs`
+- **`serialize_some`** - Found in: `clickhouse.rs`
+- **`serialize_str`** - Found in: `clickhouse.rs`
+- **`serialize_struct`** - Found in: `clickhouse.rs`
+- **`serialized_rows`** - Found in: `big_query.rs`
+- **`service_account`** - Found in: `big_query.rs`
+- **`session_config`** - Found in: `remote.rs`, `mod.rs`, `trivial.rs`
+- **`set`** - Found in: `kafka.rs`, `redis.rs`, `log_store.rs`
+- **`set_all_source_col`** - Found in: `sqlserver.rs`
+- **`set_client`** - Found in: `kafka.rs`
+- **`set_columns_name`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`set_db`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`set_default_commit_checkpoint_interval`** - Found in: `mod.rs`
+- **`set_host`** - Found in: `doris_starrocks_connector.rs`
+- **`set_item`** - Found in: `dynamodb.rs`
+- **`set_key`** - Found in: `dynamodb.rs`
+- **`set_label`** - Found in: `doris_starrocks_connector.rs`
+- **`set_nodelay`** - Found in: `sqlserver.rs`
+- **`set_partial_columns`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`set_partial_update`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`set_records`** - Found in: `kinesis.rs`
+- **`set_request_items`** - Found in: `dynamodb.rs`
+- **`set_security_properties`** - Found in: `kafka.rs`
+- **`set_table`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`set_txn_id`** - Found in: `doris_starrocks_connector.rs`
+- **`set_user_password`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`shard_id`** - Found in: `kinesis.rs`
+- **`shutdown`** - Found in: `mongodb.rs`
+- **`sign_name`** - Found in: `clickhouse.rs`
+- **`simd_json`** - Found in: `big_query.rs`, `sqlserver.rs`, `postgres.rs`
+- **`sink`** - Found in: `clickhouse.rs`, `big_query.rs`, `kafka.rs`, `sqlserver.rs`, `doris.rs` (and 4 more)
+- **`sink_catalog`** - Found in: `mod.rs`
+- **`sink_column`** - Found in: `postgres.rs`
+- **`sink_columns`** - Found in: `postgres.rs`
+- **`sink_commit_duration`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `mod.rs`, `decouple_checkpoint_log_sink.rs`
+- **`sink_coordinate_client`** - Found in: `coordinate.rs`, `mod.rs`, `mock_coordination_client.rs`
+- **`sink_coordination_rpc_client`** - Found in: `mock_coordination_client.rs`
+- **`sink_coordinator_stream_request`** - Found in: `remote.rs`
+- **`sink_coordinator_stream_response`** - Found in: `remote.rs`
+- **`sink_decouple`** - Found in: `remote.rs`, `mod.rs`, `trivial.rs`, `starrocks.rs`
+- **`sink_from_name`** - Found in: `mod.rs`, `kafka.rs`, `redis.rs`, `kinesis.rs`, `google_pubsub.rs` (and 1 more)
+- **`sink_id`** - Found in: `coordinate.rs`, `mod.rs`, `log_store.rs`
+- **`sink_name`** - Found in: `mqtt.rs`, `remote.rs`, `mod.rs`, `log_store.rs`, `mongodb.rs` (and 1 more)
+- **`sink_param`** - Found in: `test_sink.rs`, `remote.rs`
+- **`sink_pk_names`** - Found in: `postgres.rs`
+- **`sink_proto`** - Found in: `remote.rs`
+- **`sink_type`** - Found in: `nats.rs`, `mqtt.rs`, `clickhouse.rs`, `remote.rs`, `big_query.rs` (and 7 more)
+- **`sink_type_name`** - Found in: `remote.rs`
+- **`sink_writer`** - Found in: `writer.rs`, `coordinate.rs`, `decouple_checkpoint_log_sink.rs`
+- **`sink_writer_metrics`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `decouple_checkpoint_log_sink.rs`
+- **`sink_writer_stream_request`** - Found in: `remote.rs`
+- **`sink_writer_stream_response`** - Found in: `remote.rs`
+- **`sinks`** - Found in: `decouple_checkpoint_log_sink.rs`
+- **`size`** - Found in: `kafka.rs`
+- **`size_count`** - Found in: `big_query.rs`
+- **`sleep`** - Found in: `mqtt.rs`, `kinesis.rs`, `pulsar.rs`
+- **`snake_case`** - Found in: `kafka.rs`
+- **`sort_key`** - Found in: `starrocks.rs`
+- **`spawn`** - Found in: `nats.rs`, `mqtt.rs`, `remote.rs`, `doris_starrocks_connector.rs`, `mock_coordination_client.rs` (and 2 more)
+- **`spawn_blocking`** - Found in: `remote.rs`
+- **`split`** - Found in: `mqtt.rs`, `clickhouse.rs`, `log_store.rs`
+- **`split_chunk`** - Found in: `log_store.rs`
+- **`sql_client`** - Found in: `sqlserver.rs`
+- **`sql_server`** - Found in: `sqlserver.rs`
+- **`sql_server_default_schema`** - Found in: `sqlserver.rs`
+- **`sql_server_is_pk`** - Found in: `sqlserver.rs`
+- **`sql_server_pk_count`** - Found in: `sqlserver.rs`
+- **`sql_server_table_metadata`** - Found in: `sqlserver.rs`
+- **`ssl_mode`** - Found in: `postgres.rs`
+- **`ssl_root_cert`** - Found in: `postgres.rs`
+- **`starrocks_columns_desc`** - Found in: `starrocks.rs`
+- **`starrocks_data_type`** - Found in: `starrocks.rs`
+- **`start_from`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 5 more)
+- **`start_idx`** - Found in: `kinesis.rs`
+- **`start_jvm_worker_thread`** - Found in: `remote.rs`
+- **`start_offset`** - Found in: `mod.rs`, `boxed.rs`, `log_store.rs`
+- **`start_sink_coordinator_stream`** - Found in: `remote.rs`
+- **`start_sink_writer_stream`** - Found in: `remote.rs`
+- **`start_time`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `decouple_checkpoint_log_sink.rs`, `log_store.rs`
+- **`start_write_chunk`** - Found in: `writer.rs`, `kafka.rs`, `redis.rs`, `log_store.rs`
+- **`statement_str`** - Found in: `postgres.rs`
+- **`status`** - Found in: `doris_starrocks_connector.rs`
+- **`stop`** - Found in: `coordinate.rs`
+- **`stopped_clone`** - Found in: `mqtt.rs`
+- **`store`** - Found in: `mqtt.rs`
+- **`stream_chunk_converter`** - Found in: `remote.rs`
+- **`stream_handle`** - Found in: `remote.rs`
+- **`stream_load`** - Found in: `starrocks.rs`
+- **`stream_load_http_timeout`** - Found in: `doris_starrocks_connector.rs`
+- **`stream_load_http_timeout_ms`** - Found in: `doris_starrocks_connector.rs`, `starrocks.rs`
+- **`stream_load_plan_time_ms`** - Found in: `starrocks.rs`
+- **`stream_load_put_time_ms`** - Found in: `doris.rs`
+- **`stream_name`** - Found in: `kinesis.rs`
+- **`stream_plan`** - Found in: `mod.rs`
+- **`streaming_config`** - Found in: `mod.rs`
+- **`string`** - Found in: `mqtt.rs`, `big_query.rs`
+- **`string_field`** - Found in: `mqtt.rs`
+- **`strip_outer_array`** - Found in: `doris_starrocks_connector.rs`
+- **`struct_ref`** - Found in: `mqtt.rs`
+- **`struct_vec`** - Found in: `clickhouse.rs`, `big_query.rs`
+- **`strum`** - Found in: `kafka.rs`
+- **`strum_macros`** - Found in: `kafka.rs`
+- **`sub_datum_ref`** - Found in: `dynamodb.rs`
+- **`sub_fields`** - Found in: `big_query.rs`
+- **`sub_proto`** - Found in: `big_query.rs`
+- **`success_flag`** - Found in: `kafka.rs`, `pulsar.rs`
+- **`suppressed_count`** - Found in: `mongodb.rs`
+
+### T
+
+- **`TODO`** - Found in: `mod.rs`, `trivial.rs`
+- **`Table`** - Found in: `mod.rs`
+- **`TableFieldSchema`** - Found in: `big_query.rs`
+- **`TableSchema`** - Found in: `remote.rs`, `big_query.rs`, `mod.rs`
+- **`TableSink`** - Found in: `mod.rs`, `trivial.rs`
+- **`TableSinkName`** - Found in: `trivial.rs`
+- **`TableStatus`** - Found in: `dynamodb.rs`
+- **`Target`** - Found in: `mongodb.rs`
+- **`TcpStream`** - Found in: `sqlserver.rs`
+- **`TemplateStringEncoder`** - Found in: `redis.rs`
+- **`TestFuture`** - Found in: `log_store.rs`
+- **`TestSink`** - Found in: `test_sink.rs`, `mod.rs`
+- **`TestSinkRegistry`** - Found in: `test_sink.rs`
+- **`TestSinkRegistryGuard`** - Found in: `test_sink.rs`
+- **`Time`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`TimeHandlingMode`** - Found in: `nats.rs`, `mqtt.rs`, `kafka.rs`
+- **`Timeout`** - Found in: `mqtt.rs`
+- **`Timestamp`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`TimestampHandlingMode`** - Found in: `nats.rs`, `mqtt.rs`, `kafka.rs`
+- **`Timestamptz`** - Found in: `clickhouse.rs`, `sqlserver.rs`
+- **`TimestamptzHandlingMode`** - Found in: `nats.rs`, `mqtt.rs`, `kafka.rs`
+- **`ToBytes`** - Found in: `kafka.rs`
+- **`ToText`** - Found in: `dynamodb.rs`
+- **`TokioAsyncWriteCompatExt`** - Found in: `sqlserver.rs`
+- **`TokioExecutor`** - Found in: `pulsar.rs`
+- **`TransformChunkLogReader`** - Found in: `log_store.rs`
+- **`TrivialSink`** - Found in: `trivial.rs`
+- **`TrivialSinkName`** - Found in: `trivial.rs`
+- **`TruncateOffset`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 5 more)
+- **`TryFrom`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 15 more)
+- **`TryFuture`** - Found in: `writer.rs`, `nats.rs`, `dynamodb.rs`, `kafka.rs`, `kinesis.rs` (and 4 more)
+- **`TryFutureExt`** - Found in: `dynamodb.rs`, `log_store.rs`, `mongodb.rs`, `google_pubsub.rs`, `pulsar.rs`
+- **`TryJoinAll`** - Found in: `dynamodb.rs`, `mongodb.rs`
+- **`TryStreamExt`** - Found in: `remote.rs`
+- **`TwoPhaseCommit`** - Found in: `doris.rs`
+- **`TxnId`** - Found in: `doris.rs`, `starrocks.rs`
+- **`table`** - Found in: `big_query.rs`
+- **`table_capabilities`** - Found in: `starrocks.rs`
+- **`table_design`** - Found in: `starrocks.rs`
+- **`table_field_schema`** - Found in: `big_query.rs`
+- **`table_id`** - Found in: `big_query.rs`
+- **`table_mode_pk`** - Found in: `starrocks.rs`
+- **`table_model`** - Found in: `starrocks.rs`
+- **`table_name`** - Found in: `dynamodb.rs`, `big_query.rs`, `starrocks.rs`, `postgres.rs`
+- **`table_schema`** - Found in: `remote.rs`, `big_query.rs`, `mod.rs`, `starrocks.rs`
+- **`table_status`** - Found in: `dynamodb.rs`
+- **`table_types`** - Found in: `starrocks.rs`
+- **`tables_config`** - Found in: `starrocks.rs`
+- **`take`** - Found in: `test_sink.rs`, `nats.rs`, `coordinate.rs`, `clickhouse.rs`, `doris_starrocks_connector.rs` (and 4 more)
+- **`test_connector`** - Found in: `mod.rs`
+- **`test_create_delete_sql`** - Found in: `postgres.rs`
+- **`test_create_insert_sql`** - Found in: `postgres.rs`
+- **`test_create_upsert_sql`** - Found in: `postgres.rs`
+- **`test_empty`** - Found in: `log_store.rs`
+- **`test_epoch`** - Found in: `log_store.rs`
+- **`test_epoch_check`** - Found in: `remote.rs`
+- **`test_format_write`** - Found in: `redis.rs`
+- **`test_future_delivery_manager_await_future`** - Found in: `log_store.rs`
+- **`test_future_delivery_manager_basic`** - Found in: `log_store.rs`
+- **`test_future_delivery_manager_compress_chunk`** - Found in: `log_store.rs`
+- **`test_histogram`** - Found in: `mod.rs`
+- **`test_int_counter`** - Found in: `mod.rs`
+- **`test_kafka_producer`** - Found in: `kafka.rs`
+- **`test_kinesis_entry_builder_save_unwrap`** - Found in: `kinesis.rs`
+- **`test_multiple_levels`** - Found in: `mqtt.rs`
+- **`test_nested_field_extraction`** - Found in: `mqtt.rs`
+- **`test_null_values_extraction`** - Found in: `mqtt.rs`
+- **`test_prelude`** - Found in: `remote.rs`
+- **`test_remote_sink`** - Found in: `remote.rs`
+- **`test_schema`** - Found in: `postgres.rs`
+- **`test_schema_check`** - Found in: `big_query.rs`
+- **`test_single_field_extraction`** - Found in: `mqtt.rs`
+- **`test_sink`** - Found in: `mod.rs`
+- **`test_table`** - Found in: `postgres.rs`
+- **`test_topic`** - Found in: `kafka.rs`
+- **`test_truncate_offset_cmp`** - Found in: `log_store.rs`
+- **`test_type_check`** - Found in: `big_query.rs`
+- **`test_write`** - Found in: `redis.rs`
+- **`thiserror_ext`** - Found in: `mqtt.rs`, `clickhouse.rs`, `remote.rs`, `mod.rs`, `kafka.rs` (and 5 more)
+- **`throttle_delay`** - Found in: `kinesis.rs`
+- **`tiberius_max_batch_rows`** - Found in: `sqlserver.rs`
+- **`time`** - Found in: `big_query.rs`
+- **`time_offset`** - Found in: `kafka.rs`
+- **`timeout`** - Found in: `remote.rs`, `doris_starrocks_connector.rs`
+- **`timeout_mut`** - Found in: `doris_starrocks_connector.rs`
+- **`timestamp`** - Found in: `big_query.rs`
+- **`timestamp_micros`** - Found in: `clickhouse.rs`, `sqlserver.rs`, `starrocks.rs`
+- **`timestamptz_mode`** - Found in: `mqtt.rs`
+- **`to_bytes`** - Found in: `kafka.rs`
+- **`to_guarded_slice`** - Found in: `remote.rs`
+- **`to_lowercase`** - Found in: `mod.rs`
+- **`to_owned`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `mod.rs`, `kafka.rs` (and 6 more)
+- **`to_proto`** - Found in: `remote.rs`, `mod.rs`, `mock_coordination_client.rs`
+- **`to_protobuf`** - Found in: `remote.rs`, `mod.rs`
+- **`to_report_string`** - Found in: `clickhouse.rs`, `mod.rs`
+- **`to_str`** - Found in: `doris_starrocks_connector.rs`
+- **`to_string`** - Found in: `clickhouse.rs`, `big_query.rs`, `mod.rs`, `kafka.rs`, `doris_starrocks_connector.rs` (and 4 more)
+- **`to_test_future`** - Found in: `log_store.rs`
+- **`to_text_with_type`** - Found in: `dynamodb.rs`
+- **`to_value`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 10 more)
+- **`to_vec`** - Found in: `sqlserver.rs`, `mongodb.rs`
+- **`tokio_postgres`** - Found in: `mod.rs`, `postgres.rs`
+- **`tokio_retry`** - Found in: `nats.rs`, `kinesis.rs`
+- **`tokio_stream`** - Found in: `remote.rs`, `big_query.rs`, `doris_starrocks_connector.rs`, `mock_coordination_client.rs`
+- **`tokio_util`** - Found in: `sqlserver.rs`
+- **`topic`** - Found in: `google_pubsub.rs`
+- **`topic_field`** - Found in: `mqtt.rs`
+- **`topic_index_path`** - Found in: `mqtt.rs`
+- **`total_count`** - Found in: `kinesis.rs`
+- **`total_payload_size`** - Found in: `kinesis.rs`
+- **`trace_id`** - Found in: `big_query.rs`
+- **`transaction`** - Found in: `postgres.rs`
+- **`transform_chunk`** - Found in: `log_store.rs`
+- **`transpose`** - Found in: `writer.rs`, `pulsar.rs`
+- **`trim`** - Found in: `clickhouse.rs`
+- **`truncate`** - Found in: `writer.rs`, `coordinate.rs`, `remote.rs`, `big_query.rs`, `mod.rs` (and 5 more)
+- **`truncate_matched_offset`** - Found in: `remote.rs`
+- **`truncate_offset`** - Found in: `log_store.rs`
+- **`trust_cert`** - Found in: `sqlserver.rs`
+- **`try_clone`** - Found in: `doris_starrocks_connector.rs`
+- **`try_fold`** - Found in: `mqtt.rs`
+- **`try_for_each`** - Found in: `remote.rs`
+- **`try_from`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 16 more)
+- **`try_from_sink_catalog`** - Found in: `mod.rs`
+- **`try_get_be_url`** - Found in: `doris_starrocks_connector.rs`
+- **`try_into`** - Found in: `mod.rs`
+- **`try_join_all`** - Found in: `dynamodb.rs`, `mongodb.rs`, `google_pubsub.rs`
+- **`try_next`** - Found in: `remote.rs`
+- **`try_poll_unpin`** - Found in: `log_store.rs`
+- **`try_recv`** - Found in: `remote.rs`, `mock_coordination_client.rs`
+- **`try_set_field`** - Found in: `big_query.rs`
+- **`try_stream`** - Found in: `big_query.rs`
+- **`ts_grpc`** - Found in: `big_query.rs`
+- **`two_phase_commit`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`
+- **`txn_client`** - Found in: `starrocks.rs`
+- **`txn_id`** - Found in: `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`txn_label`** - Found in: `starrocks.rs`
+- **`txn_label_res`** - Found in: `starrocks.rs`
+- **`txn_operation`** - Found in: `doris_starrocks_connector.rs`
+- **`txn_request_builder`** - Found in: `starrocks.rs`
+- **`type`** - Found in: `writer.rs`, `dynamodb.rs`
+- **`type_mapping`** - Found in: `postgres.rs`
+- **`type_name`** - Found in: `big_query.rs`, `mod.rs`
+
+### U
+
+- **`USING`** - Found in: `sqlserver.rs`
+- **`UnboundedReceiver`** - Found in: `mod.rs`, `log_store.rs`
+- **`UnboundedReceiverStream`** - Found in: `big_query.rs`, `doris_starrocks_connector.rs`
+- **`UnboundedSender`** - Found in: `test_sink.rs`, `remote.rs`, `big_query.rs`, `mod.rs`, `doris_starrocks_connector.rs` (and 1 more)
+- **`UpdateDelete`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `sqlserver.rs`, `doris.rs` (and 3 more)
+- **`UpdateInsert`** - Found in: `dynamodb.rs`, `clickhouse.rs`, `big_query.rs`, `sqlserver.rs`, `doris.rs` (and 3 more)
+- **`UpdateVnodeBitmap`** - Found in: `log_store.rs`
+- **`UpsertCommandBuilder`** - Found in: `mongodb.rs`
+- **`UpstreamChunkOffset`** - Found in: `log_store.rs`
+- **`UpstreamOnly`** - Found in: `mod.rs`
+- **`UtcString`** - Found in: `kafka.rs`
+- **`UtcWithoutSuffix`** - Found in: `nats.rs`
+- **`Utf8`** - Found in: `mqtt.rs`, `clickhouse.rs`, `sqlserver.rs`, `mongodb.rs`
+- **`unbounded_channel`** - Found in: `remote.rs`, `big_query.rs`, `doris_starrocks_connector.rs`
+- **`unconsumed_chunk_queue`** - Found in: `log_store.rs`
+- **`unknown_fields`** - Found in: `kafka.rs`
+- **`unnamed`** - Found in: `remote.rs`
+- **`unpack`** - Found in: `sqlserver.rs`
+- **`unsigned_abs`** - Found in: `clickhouse.rs`
+- **`unused_async`** - Found in: `mod.rs`
+- **`unwrap`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `remote.rs` (and 15 more)
+- **`unwrap_or`** - Found in: `mqtt.rs`, `kafka.rs`
+- **`unwrap_or_default`** - Found in: `dynamodb.rs`, `kinesis.rs`, `google_pubsub.rs`, `pulsar.rs`
+- **`unwrap_or_else`** - Found in: `doris_starrocks_connector.rs`
+- **`update`** - Found in: `log_store.rs`
+- **`update_parameters`** - Found in: `postgres.rs`
+- **`update_vnode_bitmap`** - Found in: `coordinate.rs`
+- **`upsert`** - Found in: `big_query.rs`, `doris.rs`, `starrocks.rs`, `mongodb.rs`
+- **`upsert_builder`** - Found in: `mongodb.rs`
+- **`upsert_document`** - Found in: `mongodb.rs`
+- **`upsert_one`** - Found in: `sqlserver.rs`
+- **`upstream_chunk_offset`** - Found in: `log_store.rs`
+- **`upstream_offset`** - Found in: `log_store.rs`
+- **`url`** - Found in: `doris_starrocks_connector.rs`
+- **`url_begin`** - Found in: `doris_starrocks_connector.rs`
+- **`url_commit`** - Found in: `doris_starrocks_connector.rs`
+- **`url_load`** - Found in: `doris_starrocks_connector.rs`
+- **`url_mut`** - Found in: `doris_starrocks_connector.rs`
+- **`url_prepare`** - Found in: `doris_starrocks_connector.rs`
+- **`url_rollback`** - Found in: `doris_starrocks_connector.rs`
+- **`user_specified`** - Found in: `remote.rs`, `mod.rs`, `trivial.rs`
+
+### V
+
+- **`VALUES`** - Found in: `sqlserver.rs`, `postgres.rs`
+- **`ValidateSinkRequest`** - Found in: `remote.rs`
+- **`ValidateSinkResponse`** - Found in: `remote.rs`
+- **`VecDeque`** - Found in: `remote.rs`, `big_query.rs`, `log_store.rs`
+- **`VersionedCollapsingMergeTree`** - Found in: `clickhouse.rs`
+- **`validate`** - Found in: `test_sink.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs` (and 15 more)
+- **`validate_alter_config`** - Found in: `clickhouse.rs`, `mod.rs`, `kafka.rs`, `starrocks.rs`, `utils.rs`
+- **`validate_pg_type_to_rw_type`** - Found in: `postgres.rs`
+- **`validate_remote_sink`** - Found in: `remote.rs`
+- **`validate_sink_request`** - Found in: `remote.rs`
+- **`validate_sink_request_bytes`** - Found in: `remote.rs`
+- **`validate_sink_response`** - Found in: `remote.rs`
+- **`validate_sink_response_bytes`** - Found in: `remote.rs`
+- **`value_format`** - Found in: `redis.rs`
+- **`values`** - Found in: `sqlserver.rs`
+- **`variant_name`** - Found in: `remote.rs`, `mod.rs`
+- **`visible_columns`** - Found in: `mod.rs`
+- **`vnode_bitmap`** - Found in: `coordinate.rs`, `mod.rs`, `mock_coordination_client.rs`
+
+### W
+
+- **`WHERE`** - Found in: `postgres.rs`
+- **`WebhdfsSink`** - Found in: `mod.rs`
+- **`WithOptions`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 9 more)
+- **`WithPropertiesExt`** - Found in: `mod.rs`
+- **`WithSome`** - Found in: `clickhouse.rs`
+- **`WithoutSome`** - Found in: `clickhouse.rs`
+- **`WriteChunkFuture`** - Found in: `dynamodb.rs`
+- **`WriteDataTimeMs`** - Found in: `doris.rs`, `starrocks.rs`
+- **`WriteRequest`** - Found in: `dynamodb.rs`
+- **`Writer`** - Found in: `log_store.rs`
+- **`wait`** - Found in: `log_store.rs`
+- **`wait_handle`** - Found in: `doris_starrocks_connector.rs`
+- **`wait_new_future_duration`** - Found in: `log_store.rs`
+- **`wait_new_future_duration_ns`** - Found in: `log_store.rs`
+- **`wait_new_future_start_time`** - Found in: `log_store.rs`
+- **`wait_timeout`** - Found in: `starrocks.rs`
+- **`which`** - Found in: `utils.rs`
+- **`will`** - Found in: `utils.rs`
+- **`with_audience`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`with_capacity`** - Found in: `dynamodb.rs`, `big_query.rs`, `doris_starrocks_connector.rs`, `kinesis.rs`, `google_pubsub.rs` (and 2 more)
+- **`with_context`** - Found in: `postgres.rs`
+- **`with_database`** - Found in: `clickhouse.rs`
+- **`with_guarded_label_values`** - Found in: `mod.rs`
+- **`with_name`** - Found in: `mqtt.rs`, `big_query.rs`
+- **`with_options`** - Found in: `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `clickhouse.rs`, `big_query.rs` (and 9 more)
+- **`with_password`** - Found in: `clickhouse.rs`
+- **`with_scopes`** - Found in: `big_query.rs`, `google_pubsub.rs`
+- **`with_topic`** - Found in: `pulsar.rs`
+- **`with_url`** - Found in: `clickhouse.rs`
+- **`with_user`** - Found in: `clickhouse.rs`
+- **`wrap_stream`** - Found in: `doris_starrocks_connector.rs`
+- **`write`** - Found in: `clickhouse.rs`, `doris_starrocks_connector.rs`, `doris.rs`, `starrocks.rs`
+- **`write_batch`** - Found in: `writer.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs`, `sqlserver.rs` (and 4 more)
+- **`write_batch_append_only`** - Found in: `postgres.rs`
+- **`write_batch_non_append_only`** - Found in: `postgres.rs`
+- **`write_chunk`** - Found in: `writer.rs`, `nats.rs`, `mqtt.rs`, `dynamodb.rs`, `big_query.rs` (and 7 more)
+- **`write_chunk_future`** - Found in: `dynamodb.rs`
+- **`write_chunk_inner`** - Found in: `dynamodb.rs`
+- **`write_concern_error`** - Found in: `mongodb.rs`
+- **`write_data_time_ms`** - Found in: `doris.rs`, `starrocks.rs`
+- **`write_errors`** - Found in: `mongodb.rs`
+- **`write_inner`** - Found in: `kafka.rs`, `pulsar.rs`
+- **`write_one`** - Found in: `writer.rs`, `kafka.rs`, `redis.rs`, `kinesis.rs`, `google_pubsub.rs` (and 1 more)
+- **`write_one_delete`** - Found in: `dynamodb.rs`
+- **`write_one_insert`** - Found in: `dynamodb.rs`
+- **`write_one_req`** - Found in: `dynamodb.rs`
+- **`write_stream`** - Found in: `big_query.rs`
+- **`writer`** - Found in: `big_query.rs`
+- **`writer_param`** - Found in: `test_sink.rs`, `mqtt.rs`, `coordinate.rs`, `clickhouse.rs`, `remote.rs` (and 5 more)
+- **`writer_pb_schema`** - Found in: `big_query.rs`
+- **`writer_schema`** - Found in: `big_query.rs`
+
+### Y
+
+- **`yield`** - Found in: `big_query.rs`
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `dynamodb.rs`, `redis.rs`
+- **`zip_eq_debug`** - Found in: `dynamodb.rs`, `redis.rs`
+- **`zrem`** - Found in: `redis.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

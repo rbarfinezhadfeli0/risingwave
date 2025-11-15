@@ -1,0 +1,1016 @@
+# Keyword Index: manager
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 933
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActiveModel`** - Found in: `notification_version.rs`
+- **`ActiveModelTrait`** - Found in: `notification_version.rs`
+- **`ActiveStreamingWorkerChange`** - Found in: `metadata.rs`
+- **`ActiveStreamingWorkerNodes`** - Found in: `metadata.rs`
+- **`ActiveValue`** - Found in: `notification_version.rs`
+- **`ActorId`** - Found in: `metadata.rs`
+- **`ActorTracesFormat`** - Found in: `diagnose.rs`
+- **`Add`** - Found in: `metadata.rs`
+- **`AddNodeProperty`** - Found in: `metadata.rs`
+- **`AsReport`** - Found in: `license.rs`, `diagnose.rs`, `notification.rs`, `metadata.rs`
+- **`AtomicUsize`** - Found in: `license.rs`
+- **`AutoSchemaChangeFail`** - Found in: `event_log.rs`
+- **`abort_all`** - Found in: `notification.rs`
+- **`active_actors`** - Found in: `metadata.rs`
+- **`actor_cnt`** - Found in: `metadata.rs`
+- **`actor_cnt_per_worker_parallelism_hard_limit`** - Found in: `env.rs`
+- **`actor_cnt_per_worker_parallelism_soft_limit`** - Found in: `env.rs`
+- **`actor_count`** - Found in: `diagnose.rs`
+- **`actor_id`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`actor_ids`** - Found in: `metadata.rs`
+- **`actor_maps`** - Found in: `metadata.rs`
+- **`actor_num`** - Found in: `diagnose.rs`
+- **`actor_traces_format`** - Found in: `diagnose.rs`
+- **`add_cell`** - Found in: `diagnose.rs`
+- **`add_compactor_stream`** - Found in: `iceberg_compaction.rs`
+- **`add_event_logs`** - Found in: `event_log.rs`
+- **`add_row`** - Found in: `diagnose.rs`
+- **`add_worker`** - Found in: `metadata.rs`
+- **`add_worker_node`** - Found in: `metadata.rs`
+- **`adhoc`** - Found in: `diagnose.rs`
+- **`advertise_addr`** - Found in: `env.rs`
+- **`all_active_actors`** - Found in: `metadata.rs`
+- **`allow`** - Found in: `streaming_job.rs`, `iceberg_compaction.rs`
+- **`and_then`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`any`** - Found in: `event_log.rs`, `notification.rs`, `env.rs`
+- **`as_millis`** - Found in: `event_log.rs`
+- **`as_ref`** - Found in: `license.rs`, `diagnose.rs`, `event_log.rs`, `notification_version.rs`, `metadata.rs`
+- **`as_report`** - Found in: `license.rs`, `diagnose.rs`, `notification.rs`, `metadata.rs`
+- **`as_secs_f64`** - Found in: `idle.rs`
+- **`as_str`** - Found in: `diagnose.rs`
+- **`as_str_name`** - Found in: `diagnose.rs`
+- **`assert_eq`** - Found in: `license.rs`, `streaming_job.rs`, `metadata.rs`
+
+### B
+
+- **`BarrierComplete`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`BatchParallelismChange`** - Found in: `notification.rs`
+- **`BinaryHeap`** - Found in: `diagnose.rs`
+- **`back_pressured_compaction_groups`** - Found in: `diagnose.rs`
+- **`backfill_actor_id`** - Found in: `metadata.rs`
+- **`backfill_types`** - Found in: `metadata.rs`
+- **`bail_not_implemented`** - Found in: `streaming_job.rs`
+- **`begin`** - Found in: `notification_version.rs`
+- **`build`** - Found in: `iceberg_compaction.rs`
+
+### C
+
+- **`CancellationToken`** - Found in: `idle.rs`
+- **`CatalogController`** - Found in: `metadata.rs`
+- **`CatalogControllerRef`** - Found in: `metadata.rs`
+- **`CatalogVersion`** - Found in: `notification_version.rs`
+- **`Channel`** - Found in: `event_log.rs`
+- **`ChannelId`** - Found in: `event_log.rs`
+- **`ClusterControllerRef`** - Found in: `metadata.rs`
+- **`ClusterId`** - Found in: `env.rs`, `metadata.rs`
+- **`CollectBarrierFail`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`CommitInfo`** - Found in: `iceberg_compaction.rs`
+- **`CompactTask`** - Found in: `iceberg_compaction.rs`
+- **`CompactionConfig`** - Found in: `env.rs`
+- **`CompactorChangeRx`** - Found in: `iceberg_compaction.rs`
+- **`CompactorChangeTx`** - Found in: `iceberg_compaction.rs`
+- **`CompatibleFormatEncode`** - Found in: `diagnose.rs`
+- **`ComputeClientPool`** - Found in: `diagnose.rs`
+- **`ComputeNode`** - Found in: `diagnose.rs`, `notification.rs`, `metadata.rs`
+- **`CreateSink`** - Found in: `diagnose.rs`
+- **`CreateSinkRequest`** - Found in: `streaming_job.rs`
+- **`CreateSource`** - Found in: `diagnose.rs`
+- **`CreateStreamJobFail`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`CreateTable`** - Found in: `diagnose.rs`
+- **`CreateType`** - Found in: `streaming_job.rs`
+- **`cached_traces_memory_limit_bytes`** - Found in: `env.rs`
+- **`cached_traces_num`** - Found in: `env.rs`
+- **`cancel`** - Found in: `idle.rs`
+- **`catalog_controller`** - Found in: `diagnose.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`catalog_id_not_found`** - Found in: `streaming_job.rs`
+- **`catalog_version`** - Found in: `notification_version.rs`
+- **`cdc_table_id`** - Found in: `metadata.rs`
+- **`cfg`** - Found in: `license.rs`, `event_log.rs`, `streaming_job.rs`, `idle.rs`, `notification.rs` (and 2 more)
+- **`cfg_attr`** - Found in: `license.rs`, `diagnose.rs`, `metadata.rs`
+- **`changed`** - Found in: `license.rs`, `metadata.rs`
+- **`changed_rx`** - Found in: `license.rs`
+- **`changed_tx`** - Found in: `license.rs`
+- **`channel`** - Found in: `license.rs`, `event_log.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`channel_id`** - Found in: `event_log.rs`
+- **`check_interval`** - Found in: `idle.rs`
+- **`clear`** - Found in: `notification.rs`
+- **`clear_iceberg_commits_by_sink_id`** - Found in: `iceberg_compaction.rs`
+- **`clear_local_sender`** - Found in: `notification.rs`
+- **`clone`** - Found in: `diagnose.rs`, `event_log.rs`, `streaming_job.rs`, `notification.rs`, `env.rs` (and 2 more)
+- **`cloned`** - Found in: `diagnose.rs`
+- **`cluster_controller`** - Found in: `metadata.rs`
+- **`cluster_first_launch`** - Found in: `env.rs`
+- **`cluster_id`** - Found in: `env.rs`, `metadata.rs`
+- **`cmp`** - Found in: `diagnose.rs`, `iceberg_compaction.rs`
+- **`collect`** - Found in: `event_log.rs`, `metadata.rs`
+- **`collect_vec`** - Found in: `diagnose.rs`
+- **`column`** - Found in: `streaming_job.rs`
+- **`comfy_table`** - Found in: `diagnose.rs`
+- **`commit`** - Found in: `notification_version.rs`
+- **`commit_info`** - Found in: `iceberg_compaction.rs`
+- **`compact_task_table_size_partition_threshold_high`** - Found in: `env.rs`
+- **`compact_task_table_size_partition_threshold_low`** - Found in: `env.rs`
+- **`compaction_config`** - Found in: `env.rs`
+- **`compaction_deterministic_test`** - Found in: `env.rs`
+- **`compaction_group`** - Found in: `diagnose.rs`
+- **`compaction_group_id`** - Found in: `diagnose.rs`
+- **`compaction_group_merge_dimension_threshold`** - Found in: `env.rs`
+- **`compaction_group_num`** - Found in: `diagnose.rs`
+- **`compaction_interval`** - Found in: `iceberg_compaction.rs`
+- **`compaction_stat_loop`** - Found in: `iceberg_compaction.rs`
+- **`compaction_task_max_heartbeat_interval_secs`** - Found in: `env.rs`
+- **`compaction_task_max_progress_interval_secs`** - Found in: `env.rs`
+- **`compactor_senders`** - Found in: `notification.rs`
+- **`compactor_streams_change_rx`** - Found in: `iceberg_compaction.rs`
+- **`compactor_streams_change_tx`** - Found in: `iceberg_compaction.rs`
+- **`compute_client_config`** - Found in: `env.rs`
+- **`compute_clients`** - Found in: `diagnose.rs`
+- **`compute_senders`** - Found in: `notification.rs`
+- **`config_max_idle_ms`** - Found in: `idle.rs`
+- **`conn_id`** - Found in: `mod.rs`
+- **`connection_id`** - Found in: `mod.rs`
+- **`connection_ids`** - Found in: `mod.rs`
+- **`connector_common`** - Found in: `iceberg_compaction.rs`
+- **`context`** - Found in: `license.rs`, `env.rs`
+- **`context_id`** - Found in: `iceberg_compaction.rs`
+- **`core_clone`** - Found in: `notification.rs`
+- **`core_guard`** - Found in: `notification.rs`
+- **`count_streaming_job`** - Found in: `metadata.rs`
+- **`count_worker_by_type`** - Found in: `metadata.rs`
+- **`count_worker_node`** - Found in: `metadata.rs`
+- **`coverage`** - Found in: `diagnose.rs`
+- **`cpu_core_limit`** - Found in: `license.rs`
+- **`create_type`** - Found in: `streaming_job.rs`
+- **`created_at`** - Found in: `diagnose.rs`
+- **`curr_worker_nodes`** - Found in: `metadata.rs`
+- **`current`** - Found in: `metadata.rs`
+- **`current_cluster_version`** - Found in: `diagnose.rs`
+- **`current_notification_version`** - Found in: `metadata.rs`
+- **`current_version`** - Found in: `notification_version.rs`, `notification.rs`
+
+### D
+
+- **`Database`** - Found in: `notification.rs`
+- **`DatabaseConnection`** - Found in: `notification_version.rs`
+- **`DatabaseId`** - Found in: `metadata.rs`
+- **`DatabaseTransaction`** - Found in: `streaming_job.rs`
+- **`DateTime`** - Found in: `diagnose.rs`
+- **`DdlServiceImpl`** - Found in: `streaming_job.rs`
+- **`DefaultParallelism`** - Found in: `env.rs`
+- **`DiagnoseCommand`** - Found in: `diagnose.rs`
+- **`DiagnoseCommandRef`** - Found in: `diagnose.rs`
+- **`DirtyStreamJobClear`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`database_id`** - Found in: `streaming_job.rs`, `metadata.rs`
+- **`ddl_service`** - Found in: `streaming_job.rs`
+- **`ddl_type`** - Found in: `diagnose.rs`
+- **`dead_code`** - Found in: `iceberg_compaction.rs`, `metadata.rs`
+- **`debug_assertions`** - Found in: `license.rs`, `metadata.rs`
+- **`debug_struct`** - Found in: `metadata.rs`
+- **`decode`** - Found in: `env.rs`
+- **`default`** - Found in: `license.rs`, `diagnose.rs`, `event_log.rs`, `streaming_job.rs`, `notification.rs` (and 3 more)
+- **`default_parallelism`** - Found in: `env.rs`
+- **`definition`** - Found in: `streaming_job.rs`
+- **`delete_ratio`** - Found in: `diagnose.rs`
+- **`delete_sender`** - Found in: `notification.rs`
+- **`dependent_connection_ids`** - Found in: `streaming_job.rs`
+- **`dependent_relations`** - Found in: `streaming_job.rs`
+- **`dependent_secret_ids`** - Found in: `streaming_job.rs`
+- **`deref`** - Found in: `env.rs`
+- **`derivable_impls`** - Found in: `streaming_job.rs`
+- **`derive`** - Found in: `diagnose.rs`, `mod.rs`, `streaming_job.rs`, `notification.rs`, `env.rs` (and 2 more)
+- **`disable_automatic_parallelism_control`** - Found in: `env.rs`
+- **`disabled`** - Found in: `idle.rs`
+- **`display`** - Found in: `license.rs`
+- **`dml_fragment_id`** - Found in: `streaming_job.rs`
+- **`do_not_config_object_storage_lifecycle`** - Found in: `env.rs`
+- **`drop`** - Found in: `iceberg_compaction.rs`, `metadata.rs`
+- **`dropping`** - Found in: `license.rs`
+- **`dump_await_tree_all`** - Found in: `diagnose.rs`
+- **`duration`** - Found in: `diagnose.rs`
+- **`duration_since`** - Found in: `event_log.rs`
+
+### E
+
+- **`EntityTrait`** - Found in: `notification_version.rs`, `env.rs`
+- **`EnumIs`** - Found in: `streaming_job.rs`
+- **`EnumTryAs`** - Found in: `streaming_job.rs`
+- **`Err`** - Found in: `license.rs`, `diagnose.rs`, `streaming_job.rs`, `notification.rs`, `metadata.rs`
+- **`EventLog`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`EventLogManagerRef`** - Found in: `diagnose.rs`, `mod.rs`, `event_log.rs`, `env.rs`
+- **`EventLogManger`** - Found in: `event_log.rs`
+- **`EventLogSender`** - Found in: `event_log.rs`
+- **`EventStoreRef`** - Found in: `event_log.rs`
+- **`elapsed`** - Found in: `metadata.rs`
+- **`enable_check_task_level_overlap`** - Found in: `env.rs`
+- **`enable_committed_sst_sanity_check`** - Found in: `env.rs`
+- **`enable_dropped_column_reclaim`** - Found in: `env.rs`
+- **`enable_hummock_data_archive`** - Found in: `env.rs`
+- **`enable_recovery`** - Found in: `env.rs`
+- **`enable_trivial_move`** - Found in: `env.rs`
+- **`entry`** - Found in: `event_log.rs`, `notification.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`event_log`** - Found in: `diagnose.rs`, `mod.rs`, `event_log.rs`, `env.rs`
+- **`event_log_channel_max_size`** - Found in: `event_log.rs`, `env.rs`
+- **`event_log_enabled`** - Found in: `env.rs`
+- **`event_log_manager`** - Found in: `diagnose.rs`, `env.rs`
+- **`event_log_manager_ref`** - Found in: `env.rs`
+- **`event_logs`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`event_logs_shared`** - Found in: `event_log.rs`
+- **`event_loop`** - Found in: `iceberg_compaction.rs`
+- **`event_loop_join_handle`** - Found in: `iceberg_compaction.rs`
+- **`event_loop_shutdown_tx`** - Found in: `iceberg_compaction.rs`
+- **`event_rx`** - Found in: `event_log.rs`
+- **`event_tx`** - Found in: `event_log.rs`
+- **`exec`** - Found in: `notification_version.rs`
+- **`expect`** - Found in: `streaming_job.rs`, `metadata.rs`
+
+### F
+
+- **`FragmentId`** - Found in: `notification.rs`, `metadata.rs`
+- **`FragmentMappingsDelete`** - Found in: `notification.rs`
+- **`FragmentMappingsUpsert`** - Found in: `notification.rs`
+- **`FragmentParallelismInfo`** - Found in: `metadata.rs`
+- **`FrontendClientPool`** - Found in: `env.rs`
+- **`FrontendClientPoolRef`** - Found in: `env.rs`
+- **`FutureExt`** - Found in: `event_log.rs`
+- **`fetch_add`** - Found in: `license.rs`
+- **`field`** - Found in: `metadata.rs`
+- **`filter`** - Found in: `diagnose.rs`, `iceberg_compaction.rs`
+- **`filter_map`** - Found in: `diagnose.rs`
+- **`find`** - Found in: `env.rs`
+- **`find_by_id`** - Found in: `notification_version.rs`, `streaming_job.rs`
+- **`finish`** - Found in: `metadata.rs`
+- **`flat_map`** - Found in: `event_log.rs`
+- **`fmt`** - Found in: `license.rs`, `metadata.rs`
+- **`for`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`for_test`** - Found in: `event_log.rs`, `notification.rs`, `env.rs`
+- **`for_test_opts`** - Found in: `license.rs`, `env.rs`
+- **`format_desc`** - Found in: `mod.rs`
+- **`format_encode`** - Found in: `diagnose.rs`
+- **`format_table`** - Found in: `diagnose.rs`
+- **`fragment_actors`** - Found in: `metadata.rs`
+- **`fragment_id`** - Found in: `diagnose.rs`, `streaming_job.rs`, `metadata.rs`
+- **`fragment_map`** - Found in: `metadata.rs`
+- **`fragment_to_database_map`** - Found in: `metadata.rs`
+- **`from`** - Found in: `diagnose.rs`, `event_log.rs`, `streaming_job.rs`, `notification.rs`, `iceberg_compaction.rs` (and 1 more)
+- **`from_btreemap`** - Found in: `iceberg_compaction.rs`
+- **`from_millis`** - Found in: `diagnose.rs`, `idle.rs`
+- **`from_secs`** - Found in: `license.rs`, `diagnose.rs`, `iceberg_compaction.rs`
+- **`frontend_client_config`** - Found in: `env.rs`
+- **`frontend_client_pool`** - Found in: `env.rs`
+- **`frontend_senders`** - Found in: `notification.rs`
+- **`full_gc_interval_sec`** - Found in: `env.rs`
+- **`full_gc_object_limit`** - Found in: `env.rs`
+- **`function_num`** - Found in: `diagnose.rs`
+- **`fuse`** - Found in: `event_log.rs`
+
+### G
+
+- **`gc_history_retention_time_sec`** - Found in: `env.rs`
+- **`get`** - Found in: `license.rs`, `diagnose.rs`, `notification.rs`, `metadata.rs`
+- **`get_all_table_options`** - Found in: `metadata.rs`
+- **`get_config_max_idle`** - Found in: `idle.rs`
+- **`get_create_type`** - Found in: `streaming_job.rs`
+- **`get_created_table_ids`** - Found in: `metadata.rs`
+- **`get_database_resource_group`** - Found in: `metadata.rs`
+- **`get_downstream_fragments`** - Found in: `metadata.rs`
+- **`get_event_info`** - Found in: `diagnose.rs`
+- **`get_existing_job_resource_group`** - Found in: `metadata.rs`
+- **`get_format_encode_secret_refs`** - Found in: `mod.rs`
+- **`get_info`** - Found in: `mod.rs`
+- **`get_inner_read_guard`** - Found in: `diagnose.rs`
+- **`get_inner_write_guard`** - Found in: `metadata.rs`
+- **`get_job_backfill_scan_types`** - Found in: `metadata.rs`
+- **`get_job_fragment_backfill_scan_type`** - Found in: `metadata.rs`
+- **`get_job_fragments_by_id`** - Found in: `metadata.rs`
+- **`get_job_fragments_by_ids`** - Found in: `metadata.rs`
+- **`get_job_id_to_internal_table_ids_mapping`** - Found in: `metadata.rs`
+- **`get_job_internal_table_ids`** - Found in: `metadata.rs`
+- **`get_job_max_parallelism`** - Found in: `metadata.rs`
+- **`get_max_parallelism_by_id`** - Found in: `metadata.rs`
+- **`get_mut`** - Found in: `iceberg_compaction.rs`
+- **`get_mv_depended_subscriptions`** - Found in: `metadata.rs`
+- **`get_params`** - Found in: `env.rs`
+- **`get_referred_connection_ids_from_sink`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`get_referred_connection_ids_from_source`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`get_referred_secret_ids_from_sink`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`get_referred_secret_ids_from_source`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`get_root_fragments`** - Found in: `metadata.rs`
+- **`get_running_actors_for_source_backfill`** - Found in: `metadata.rs`
+- **`get_running_actors_of_fragment`** - Found in: `metadata.rs`
+- **`get_secret_refs`** - Found in: `mod.rs`
+- **`get_sink_by_ids`** - Found in: `iceberg_compaction.rs`, `metadata.rs`
+- **`get_sink_catalog_by_ids`** - Found in: `metadata.rs`
+- **`get_sink_param`** - Found in: `iceberg_compaction.rs`
+- **`get_sink_state_table_ids`** - Found in: `metadata.rs`
+- **`get_state`** - Found in: `diagnose.rs`
+- **`get_streaming_cluster_info`** - Found in: `metadata.rs`
+- **`get_table_associated_source_id`** - Found in: `metadata.rs`
+- **`get_table_by_cdc_table_id`** - Found in: `metadata.rs`
+- **`get_table_by_ids`** - Found in: `metadata.rs`
+- **`get_table_catalog_by_cdc_table_id`** - Found in: `metadata.rs`
+- **`get_table_catalog_by_ids`** - Found in: `metadata.rs`
+- **`get_table_name_type_mapping`** - Found in: `metadata.rs`
+- **`get_top_n_iceberg_commit_sink_ids`** - Found in: `iceberg_compaction.rs`
+- **`get_type`** - Found in: `diagnose.rs`
+- **`get_upstream_root_fragments`** - Found in: `metadata.rs`
+- **`get_version`** - Found in: `streaming_job.rs`
+- **`get_worker_actor_ids`** - Found in: `metadata.rs`
+- **`get_worker_by_id`** - Found in: `metadata.rs`
+- **`get_worker_info_by_id`** - Found in: `metadata.rs`
+- **`group_id`** - Found in: `diagnose.rs`
+
+### H
+
+- **`HashMap`** - Found in: `diagnose.rs`, `event_log.rs`, `notification.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`HashSet`** - Found in: `mod.rs`, `streaming_job.rs`, `metadata.rs`
+- **`HostAddress`** - Found in: `notification.rs`, `metadata.rs`
+- **`HummockManagerRef`** - Found in: `diagnose.rs`
+- **`HummockSstableId`** - Found in: `diagnose.rs`
+- **`HummockVersionCheckpoint`** - Found in: `env.rs`
+- **`handle_success`** - Found in: `iceberg_compaction.rs`
+- **`has`** - Found in: `event_log.rs`
+- **`hash`** - Found in: `mod.rs`
+- **`hash_map`** - Found in: `notification.rs`
+- **`histogram_quantile`** - Found in: `diagnose.rs`
+- **`host_address`** - Found in: `metadata.rs`
+- **`hummock_gc_history_insert_batch_size`** - Found in: `env.rs`
+- **`hummock_manger`** - Found in: `diagnose.rs`
+- **`hummock_senders`** - Found in: `notification.rs`
+- **`hummock_seq`** - Found in: `env.rs`
+- **`hummock_time_travel_epoch_version_insert_batch_size`** - Found in: `env.rs`
+- **`hummock_time_travel_filter_out_objects_batch_size`** - Found in: `env.rs`
+- **`hummock_time_travel_filter_out_objects_list_delta_batch_size`** - Found in: `env.rs`
+- **`hummock_time_travel_filter_out_objects_list_version_batch_size`** - Found in: `env.rs`
+- **`hummock_time_travel_snapshot_interval`** - Found in: `env.rs`
+- **`hummock_time_travel_sst_info_fetch_batch_size`** - Found in: `env.rs`
+- **`hummock_time_travel_sst_info_insert_batch_size`** - Found in: `env.rs`
+- **`hummock_version_checkpoint_interval_sec`** - Found in: `env.rs`
+- **`hybrid_partition_node_count`** - Found in: `env.rs`
+- **`hybrid_partition_vnode_count`** - Found in: `env.rs`
+
+### I
+
+- **`IcebergCompactionEventDispatcher`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactionEventHandler`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactionEventLoop`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactionHandle`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactionManager`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactionManagerInner`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactionManagerRef`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactionTask`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactor`** - Found in: `iceberg_compaction.rs`
+- **`IcebergCompactorManagerRef`** - Found in: `iceberg_compaction.rs`
+- **`IcebergConfig`** - Found in: `iceberg_compaction.rs`
+- **`IcebergResponseEvent`** - Found in: `iceberg_compaction.rs`
+- **`IcebergSinkCompactionUpdate`** - Found in: `iceberg_compaction.rs`
+- **`IdGeneratorManager`** - Found in: `env.rs`
+- **`IdGeneratorManagerRef`** - Found in: `env.rs`
+- **`IdleManager`** - Found in: `idle.rs`, `env.rs`
+- **`IdleManagerRef`** - Found in: `idle.rs`, `env.rs`
+- **`Index`** - Found in: `streaming_job.rs`
+- **`InjectBarrierFail`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`IntoIterator`** - Found in: `diagnose.rs`
+- **`iceberg_commits`** - Found in: `iceberg_compaction.rs`
+- **`iceberg_compaction`** - Found in: `mod.rs`, `iceberg_compaction.rs`
+- **`iceberg_compaction_event_dispatcher`** - Found in: `iceberg_compaction.rs`
+- **`iceberg_compaction_event_handler`** - Found in: `iceberg_compaction.rs`
+- **`iceberg_compaction_event_loop`** - Found in: `iceberg_compaction.rs`
+- **`iceberg_compaction_manager`** - Found in: `iceberg_compaction.rs`
+- **`iceberg_compactor_manager`** - Found in: `iceberg_compaction.rs`
+- **`iceberg_config`** - Found in: `iceberg_compaction.rs`
+- **`id_filter`** - Found in: `metadata.rs`
+- **`id_gen_manager`** - Found in: `env.rs`
+- **`id_gen_manager_impl`** - Found in: `env.rs`
+- **`idle`** - Found in: `env.rs`
+- **`idle_manager`** - Found in: `idle.rs`, `env.rs`
+- **`idle_manager_ref`** - Found in: `env.rs`
+- **`ignore_irrelevant_info`** - Found in: `metadata.rs`
+- **`in_flight_barrier_nums`** - Found in: `env.rs`
+- **`increase_count`** - Found in: `iceberg_compaction.rs`
+- **`increase_version`** - Found in: `notification_version.rs`, `notification.rs`
+- **`index_num`** - Found in: `diagnose.rs`
+- **`index_table`** - Found in: `streaming_job.rs`
+- **`init`** - Found in: `license.rs`
+- **`init_session_config`** - Found in: `env.rs`
+- **`init_system_params`** - Found in: `env.rs`
+- **`initialize`** - Found in: `iceberg_compaction.rs`
+- **`inline`** - Found in: `notification.rs`
+- **`insert`** - Found in: `diagnose.rs`, `mod.rs`, `notification_version.rs`, `notification.rs`, `metadata.rs`
+- **`insert_local_sender`** - Found in: `notification.rs`
+- **`insert_sender`** - Found in: `notification.rs`
+- **`inspect_err`** - Found in: `diagnose.rs`, `notification.rs`
+- **`instant_base`** - Found in: `idle.rs`
+- **`instant_vec`** - Found in: `diagnose.rs`
+- **`internal_ids`** - Found in: `metadata.rs`
+- **`interval`** - Found in: `idle.rs`
+- **`into`** - Found in: `diagnose.rs`, `event_log.rs`, `streaming_job.rs`, `notification.rs`, `env.rs` (and 1 more)
+- **`into_inner`** - Found in: `diagnose.rs`
+- **`into_iter`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`into_sorted_vec`** - Found in: `diagnose.rs`
+- **`into_tuple`** - Found in: `streaming_job.rs`
+- **`is_access`** - Found in: `license.rs`
+- **`is_empty`** - Found in: `diagnose.rs`
+- **`is_err`** - Found in: `event_log.rs`, `notification.rs`
+- **`is_exceeding_max_idle`** - Found in: `idle.rs`
+- **`is_none`** - Found in: `notification_version.rs`
+- **`is_ok`** - Found in: `license.rs`, `notification.rs`, `iceberg_compaction.rs`
+- **`is_serving`** - Found in: `diagnose.rs`
+- **`is_some`** - Found in: `notification.rs`, `env.rs`
+- **`is_streaming`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`is_streaming_compute_node`** - Found in: `metadata.rs`
+- **`is_zero`** - Found in: `idle.rs`
+- **`iter`** - Found in: `diagnose.rs`, `event_log.rs`, `metadata.rs`
+- **`iter_mut`** - Found in: `iceberg_compaction.rs`
+
+### J
+
+- **`JobReschedulePostUpdates`** - Found in: `metadata.rs`
+- **`JoinHandle`** - Found in: `license.rs`, `event_log.rs`, `idle.rs`, `iceberg_compaction.rs`
+- **`job_id`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`job_ids`** - Found in: `metadata.rs`
+- **`job_internal_table_ids`** - Found in: `metadata.rs`
+- **`job_type`** - Found in: `streaming_job.rs`
+- **`job_type_str`** - Found in: `streaming_job.rs`
+- **`join`** - Found in: `diagnose.rs`
+- **`join_handle`** - Found in: `iceberg_compaction.rs`
+- **`join_handle_vec`** - Found in: `iceberg_compaction.rs`
+
+### K
+
+- **`keep_latest_n`** - Found in: `event_log.rs`
+- **`key_file`** - Found in: `license.rs`
+- **`keys`** - Found in: `metadata.rs`
+
+### L
+
+- **`Left`** - Found in: `metadata.rs`
+- **`LicenseManager`** - Found in: `license.rs`
+- **`LocalNotification`** - Found in: `mod.rs`, `notification.rs`, `metadata.rs`
+- **`last_active_offset_ms`** - Found in: `idle.rs`
+- **`last_offset_ms`** - Found in: `idle.rs`
+- **`len`** - Found in: `diagnose.rs`, `event_log.rs`, `metadata.rs`
+- **`let`** - Found in: `license.rs`, `event_log.rs`, `notification.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`license`** - Found in: `license.rs`
+- **`license_key`** - Found in: `license.rs`, `env.rs`
+- **`license_key_opt`** - Found in: `env.rs`
+- **`license_key_path`** - Found in: `license.rs`, `env.rs`
+- **`list_active_database_ids`** - Found in: `metadata.rs`
+- **`list_active_serving_compute_nodes`** - Found in: `metadata.rs`
+- **`list_active_serving_workers`** - Found in: `metadata.rs`
+- **`list_active_streaming_compute_nodes`** - Found in: `metadata.rs`
+- **`list_active_streaming_workers`** - Found in: `metadata.rs`
+- **`list_actor_info`** - Found in: `diagnose.rs`
+- **`list_background_creating_jobs`** - Found in: `metadata.rs`
+- **`list_background_creating_mviews`** - Found in: `metadata.rs`
+- **`list_event_logs`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`list_fragment_database_ids`** - Found in: `metadata.rs`
+- **`list_rate_limits`** - Found in: `metadata.rs`
+- **`list_rate_limits_response`** - Found in: `metadata.rs`
+- **`list_sinks`** - Found in: `diagnose.rs`
+- **`list_sources`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`list_stream_job_desc`** - Found in: `metadata.rs`
+- **`list_stream_job_desc_for_telemetry`** - Found in: `metadata.rs`
+- **`list_streaming_job_infos`** - Found in: `metadata.rs`
+- **`list_tables_by_type`** - Found in: `diagnose.rs`
+- **`list_worker_node`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`list_workers`** - Found in: `metadata.rs`
+- **`load`** - Found in: `license.rs`, `idle.rs`
+- **`load_iceberg_table`** - Found in: `iceberg_compaction.rs`
+- **`load_table`** - Found in: `iceberg_compaction.rs`
+- **`loaded_database_id`** - Found in: `metadata.rs`
+- **`local_senders`** - Found in: `notification.rs`
+- **`lock`** - Found in: `notification.rs`
+
+### M
+
+- **`MaterializedView`** - Found in: `diagnose.rs`, `streaming_job.rs`
+- **`MessageStatus`** - Found in: `mod.rs`, `notification.rs`
+- **`MetaError`** - Found in: `streaming_job.rs`
+- **`MetaMetrics`** - Found in: `iceberg_compaction.rs`
+- **`MetaNodeStart`** - Found in: `event_log.rs`
+- **`MetaOpts`** - Found in: `license.rs`, `env.rs`
+- **`MetaResult`** - Found in: `license.rs`, `diagnose.rs`, `mod.rs`, `notification_version.rs`, `streaming_job.rs` (and 3 more)
+- **`MetaSnapshot`** - Found in: `notification.rs`
+- **`MetaSrvEnv`** - Found in: `license.rs`, `mod.rs`, `env.rs`, `iceberg_compaction.rs`
+- **`MetaTelemetryJobDesc`** - Found in: `metadata.rs`
+- **`MetadataManager`** - Found in: `diagnose.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`macro_rules`** - Found in: `notification.rs`
+- **`map`** - Found in: `diagnose.rs`, `event_log.rs`, `notification_version.rs`, `env.rs`, `iceberg_compaction.rs` (and 1 more)
+- **`map_err`** - Found in: `metadata.rs`
+- **`max_get_task_probe_times`** - Found in: `env.rs`
+- **`max_idle_ms`** - Found in: `env.rs`
+- **`max_inflight_time_travel_query`** - Found in: `env.rs`
+- **`max_n`** - Found in: `event_log.rs`
+- **`max_trivial_move_task_count_per_loop`** - Found in: `env.rs`
+- **`may_redact`** - Found in: `diagnose.rs`
+- **`may_start_watch_license_key_file`** - Found in: `license.rs`
+- **`maybe_vnode_count`** - Found in: `streaming_job.rs`
+- **`merge_other`** - Found in: `diagnose.rs`
+- **`merge_prometheus_selector`** - Found in: `diagnose.rs`
+- **`meta_manager`** - Found in: `metadata.rs`
+- **`meta_snapshot`** - Found in: `notification.rs`
+- **`meta_store`** - Found in: `env.rs`
+- **`meta_store_impl`** - Found in: `notification_version.rs`, `notification.rs`, `env.rs`
+- **`meta_store_ref`** - Found in: `env.rs`
+- **`metadata_manager`** - Found in: `diagnose.rs`, `iceberg_compaction.rs`
+- **`metric`** - Found in: `diagnose.rs`
+- **`min_delta_log_num_for_hummock_version_checkpoint`** - Found in: `env.rs`
+- **`min_interval`** - Found in: `idle.rs`
+- **`min_sst_retention_time_sec`** - Found in: `env.rs`
+- **`monitor_service`** - Found in: `diagnose.rs`
+- **`mv_depended_subscriptions`** - Found in: `metadata.rs`
+- **`mv_table`** - Found in: `streaming_job.rs`
+- **`mview_num`** - Found in: `diagnose.rs`
+
+### N
+
+- **`NOTE`** - Found in: `notification.rs`
+- **`NamedTempFile`** - Found in: `license.rs`
+- **`NonRecursive`** - Found in: `license.rs`
+- **`Notification`** - Found in: `notification.rs`
+- **`NotificationManager`** - Found in: `notification.rs`, `env.rs`
+- **`NotificationManagerCore`** - Found in: `notification.rs`
+- **`NotificationManagerRef`** - Found in: `mod.rs`, `notification.rs`, `env.rs`
+- **`NotificationVersion`** - Found in: `notification.rs`, `metadata.rs`
+- **`NotificationVersionGenerator`** - Found in: `notification_version.rs`, `notification.rs`
+- **`name`** - Found in: `streaming_job.rs`
+- **`new`** - Found in: `license.rs`, `diagnose.rs`, `mod.rs`, `event_log.rs`, `notification_version.rs` (and 6 more)
+- **`new_offset_ms`** - Found in: `idle.rs`
+- **`new_props`** - Found in: `metadata.rs`
+- **`new_snapshot`** - Found in: `metadata.rs`
+- **`new_v4`** - Found in: `event_log.rs`
+- **`new_version`** - Found in: `streaming_job.rs`
+- **`next_compaction_time`** - Found in: `iceberg_compaction.rs`
+- **`node_map`** - Found in: `metadata.rs`
+- **`node_num_monitor_interval_sec`** - Found in: `env.rs`
+- **`not`** - Found in: `license.rs`, `metadata.rs`
+- **`notification_manager`** - Found in: `env.rs`
+- **`notification_manager_ref`** - Found in: `env.rs`
+- **`notification_version`** - Found in: `mod.rs`, `notification.rs`
+- **`notify`** - Found in: `notification.rs`
+- **`notify_all_without_version`** - Found in: `notification.rs`
+- **`notify_compactor`** - Found in: `notification.rs`
+- **`notify_compactor_object_info`** - Found in: `notification.rs`
+- **`notify_compactor_without_version`** - Found in: `notification.rs`
+- **`notify_compute`** - Found in: `notification.rs`
+- **`notify_compute_without_version`** - Found in: `notification.rs`
+- **`notify_finish_failed`** - Found in: `metadata.rs`
+- **`notify_frontend`** - Found in: `notification.rs`
+- **`notify_frontend_object_info`** - Found in: `notification.rs`
+- **`notify_frontend_without_version`** - Found in: `notification.rs`
+- **`notify_hummock`** - Found in: `notification.rs`
+- **`notify_hummock_object_info`** - Found in: `notification.rs`
+- **`notify_hummock_with_version`** - Found in: `notification.rs`
+- **`notify_hummock_without_version`** - Found in: `notification.rs`
+- **`notify_local_subscribers`** - Found in: `notification.rs`
+- **`notify_snapshot`** - Found in: `notification.rs`
+- **`notify_with_version`** - Found in: `notification.rs`
+- **`notify_without_version`** - Found in: `notification.rs`
+- **`now`** - Found in: `diagnose.rs`, `event_log.rs`, `idle.rs`, `iceberg_compaction.rs`, `metadata.rs`
+
+### O
+
+- **`ObjectGroup`** - Found in: `notification.rs`
+- **`ObjectId`** - Found in: `metadata.rs`
+- **`ObjectStoreConfig`** - Found in: `env.rs`
+- **`ObjectType`** - Found in: `streaming_job.rs`
+- **`Occupied`** - Found in: `notification.rs`
+- **`obj_id_to_name`** - Found in: `diagnose.rs`
+- **`obj_type`** - Found in: `diagnose.rs`
+- **`object_info`** - Found in: `notification.rs`
+- **`object_store_config`** - Found in: `env.rs`
+- **`object_store_operation_latency_bucket`** - Found in: `diagnose.rs`
+- **`object_store_operation_latency_count`** - Found in: `diagnose.rs`
+- **`object_store_read_bytes`** - Found in: `diagnose.rs`
+- **`object_store_write_bytes`** - Found in: `diagnose.rs`
+- **`object_type`** - Found in: `streaming_job.rs`
+- **`offset_ms_now`** - Found in: `idle.rs`
+- **`ok_or_else`** - Found in: `streaming_job.rs`, `metadata.rs`
+- **`on_current_version`** - Found in: `diagnose.rs`
+- **`one`** - Found in: `notification_version.rs`, `streaming_job.rs`, `env.rs`
+- **`or_default`** - Found in: `event_log.rs`, `metadata.rs`
+- **`or_insert`** - Found in: `iceberg_compaction.rs`
+- **`original_version`** - Found in: `streaming_job.rs`
+- **`output`** - Found in: `diagnose.rs`
+- **`owner`** - Found in: `streaming_job.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `diagnose.rs`, `mod.rs`, `streaming_job.rs`
+- **`PartialOrd`** - Found in: `diagnose.rs`
+- **`PathBuf`** - Found in: `env.rs`
+- **`PbDispatcherType`** - Found in: `metadata.rs`
+- **`PbEvent`** - Found in: `event_log.rs`
+- **`PbEventLog`** - Found in: `event_log.rs`
+- **`PbHostAddress`** - Found in: `mod.rs`
+- **`PbObject`** - Found in: `notification.rs`
+- **`PbObjectGroup`** - Found in: `notification.rs`
+- **`PbObjectInfo`** - Found in: `notification.rs`
+- **`PbResource`** - Found in: `metadata.rs`
+- **`PbSink`** - Found in: `mod.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`PbSource`** - Found in: `mod.rs`, `streaming_job.rs`, `metadata.rs`
+- **`PbStreamScanType`** - Found in: `metadata.rs`
+- **`PbTable`** - Found in: `metadata.rs`
+- **`PbWorkerNode`** - Found in: `metadata.rs`
+- **`PbWorkerType`** - Found in: `metadata.rs`
+- **`PullTaskEvent`** - Found in: `env.rs`
+- **`parallelism`** - Found in: `diagnose.rs`
+- **`parallelism_control_batch_size`** - Found in: `env.rs`
+- **`parallelism_control_trigger_first_delay_sec`** - Found in: `env.rs`
+- **`parallelism_control_trigger_period_sec`** - Found in: `env.rs`
+- **`parking_lot`** - Found in: `event_log.rs`, `iceberg_compaction.rs`
+- **`parse_sql`** - Found in: `diagnose.rs`
+- **`partial_cmp`** - Found in: `diagnose.rs`
+- **`partition_vnode_count`** - Found in: `env.rs`
+- **`path`** - Found in: `license.rs`
+- **`peek_mut`** - Found in: `diagnose.rs`
+- **`periodic_compaction_interval_sec`** - Found in: `env.rs`
+- **`periodic_scheduling_compaction_group_merge_interval_sec`** - Found in: `env.rs`
+- **`periodic_scheduling_compaction_group_split_interval_sec`** - Found in: `env.rs`
+- **`periodic_space_reclaim_compaction_interval_sec`** - Found in: `env.rs`
+- **`periodic_tombstone_reclaim_compaction_interval_sec`** - Found in: `env.rs`
+- **`periodic_ttl_reclaim_compaction_interval_sec`** - Found in: `env.rs`
+- **`permission_denied`** - Found in: `streaming_job.rs`
+- **`pop_front`** - Found in: `event_log.rs`
+- **`post_apply_reschedules`** - Found in: `metadata.rs`
+- **`post_updates`** - Found in: `metadata.rs`
+- **`prev_worker`** - Found in: `metadata.rs`
+- **`primary_table_id`** - Found in: `streaming_job.rs`
+- **`privatelink_endpoint_default_tags`** - Found in: `env.rs`
+- **`processing_ts`** - Found in: `event_log.rs`
+- **`prometheus_client`** - Found in: `diagnose.rs`
+- **`prometheus_endpoint`** - Found in: `env.rs`
+- **`prometheus_http_query`** - Found in: `diagnose.rs`
+- **`prometheus_selector`** - Found in: `diagnose.rs`, `env.rs`
+- **`prost_sink_catalog`** - Found in: `iceberg_compaction.rs`
+- **`pub`** - Found in: `metadata.rs`
+- **`push`** - Found in: `diagnose.rs`, `notification.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`push_back`** - Found in: `event_log.rs`
+
+### Q
+
+- **`QuerySelect`** - Found in: `streaming_job.rs`
+- **`query`** - Found in: `diagnose.rs`
+
+### R
+
+- **`RateLimitInfo`** - Found in: `metadata.rs`
+- **`Recovery`** - Found in: `event_log.rs`
+- **`RecursiveMode`** - Found in: `license.rs`
+- **`Remove`** - Found in: `metadata.rs`
+- **`Reverse`** - Found in: `diagnose.rs`
+- **`RiseCtl`** - Found in: `notification.rs`
+- **`RisingWave`** - Found in: `license.rs`, `diagnose.rs`, `mod.rs`, `event_log.rs`, `notification_version.rs` (and 6 more)
+- **`RpcClientConfig`** - Found in: `env.rs`
+- **`RwLock`** - Found in: `event_log.rs`, `iceberg_compaction.rs`
+- **`rate`** - Found in: `diagnose.rs`
+- **`rate_limit`** - Found in: `metadata.rs`
+- **`rate_limits`** - Found in: `metadata.rs`
+- **`read`** - Found in: `event_log.rs`
+- **`read_to_string`** - Found in: `license.rs`
+- **`recommended_watcher`** - Found in: `license.rs`
+- **`record_activity`** - Found in: `idle.rs`
+- **`recv`** - Found in: `event_log.rs`, `notification.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`redact_all_sql_options`** - Found in: `diagnose.rs`
+- **`register_finish_notifier`** - Found in: `metadata.rs`
+- **`remove`** - Found in: `notification.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`remove_entry`** - Found in: `notification.rs`
+- **`replace`** - Found in: `iceberg_compaction.rs`
+- **`report`** - Found in: `diagnose.rs`
+- **`req_stream`** - Found in: `iceberg_compaction.rs`
+- **`retain`** - Found in: `notification.rs`
+- **`retention_time`** - Found in: `metadata.rs`
+- **`reverse`** - Found in: `diagnose.rs`
+- **`risingwave_common`** - Found in: `license.rs`, `diagnose.rs`, `streaming_job.rs`, `idle.rs`, `notification.rs` (and 2 more)
+- **`risingwave_connector`** - Found in: `iceberg_compaction.rs`
+- **`risingwave_hummock_sdk`** - Found in: `diagnose.rs`
+- **`risingwave_license`** - Found in: `license.rs`
+- **`risingwave_meta_model`** - Found in: `diagnose.rs`, `mod.rs`, `notification_version.rs`, `streaming_job.rs`, `env.rs` (and 1 more)
+- **`risingwave_pb`** - Found in: `diagnose.rs`, `mod.rs`, `event_log.rs`, `streaming_job.rs`, `notification.rs` (and 3 more)
+- **`risingwave_rpc_client`** - Found in: `diagnose.rs`, `env.rs`
+- **`risingwave_sqlparser`** - Found in: `diagnose.rs`
+- **`row_count`** - Found in: `diagnose.rs`
+- **`row_options`** - Found in: `diagnose.rs`
+- **`run`** - Found in: `iceberg_compaction.rs`
+- **`running_fragment_parallelisms`** - Found in: `metadata.rs`
+- **`rw_version`** - Found in: `diagnose.rs`
+
+### S
+
+- **`SSTables`** - Found in: `diagnose.rs`
+- **`SenderMap`** - Found in: `notification.rs`
+- **`SequenceGenerator`** - Found in: `env.rs`
+- **`SessionConfig`** - Found in: `env.rs`
+- **`SessionParamsController`** - Found in: `env.rs`
+- **`SessionParamsControllerRef`** - Found in: `env.rs`
+- **`Set`** - Found in: `notification_version.rs`
+- **`ShutdownSender`** - Found in: `event_log.rs`
+- **`SingleQuotedString`** - Found in: `diagnose.rs`
+- **`Sink`** - Found in: `streaming_job.rs`
+- **`SinkCatalog`** - Found in: `iceberg_compaction.rs`
+- **`SinkFail`** - Found in: `event_log.rs`
+- **`SinkId`** - Found in: `iceberg_compaction.rs`, `metadata.rs`
+- **`SinkParam`** - Found in: `iceberg_compaction.rs`
+- **`Snapshot`** - Found in: `notification.rs`
+- **`Some`** - Found in: `license.rs`, `diagnose.rs`, `mod.rs`, `event_log.rs`, `streaming_job.rs` (and 4 more)
+- **`Source`** - Found in: `streaming_job.rs`
+- **`SourceId`** - Found in: `streaming_job.rs`, `metadata.rs`
+- **`SourceModel`** - Found in: `streaming_job.rs`
+- **`SplitAssignment`** - Found in: `metadata.rs`
+- **`SqlIdGeneratorManager`** - Found in: `env.rs`
+- **`SqlIdGeneratorManagerRef`** - Found in: `env.rs`
+- **`SqlMetaStore`** - Found in: `notification_version.rs`, `notification.rs`, `env.rs`
+- **`SstableSort`** - Found in: `diagnose.rs`
+- **`StackTraceRequest`** - Found in: `diagnose.rs`
+- **`StackTraceResponse`** - Found in: `diagnose.rs`
+- **`StackTraceResponseExt`** - Found in: `diagnose.rs`
+- **`StreamActor`** - Found in: `metadata.rs`
+- **`StreamClientPool`** - Found in: `env.rs`
+- **`StreamClientPoolRef`** - Found in: `env.rs`
+- **`StreamFragmentGraph`** - Found in: `streaming_job.rs`
+- **`StreamJobFragments`** - Found in: `metadata.rs`
+- **`StreamingClusterInfo`** - Found in: `metadata.rs`
+- **`StreamingJob`** - Found in: `streaming_job.rs`
+- **`StreamingJobType`** - Found in: `streaming_job.rs`
+- **`SubscribeIcebergCompactionEventRequest`** - Found in: `iceberg_compaction.rs`
+- **`SubscribeResponse`** - Found in: `notification.rs`
+- **`SubscribeType`** - Found in: `notification.rs`
+- **`SubscriptionId`** - Found in: `metadata.rs`
+- **`SystemParams`** - Found in: `env.rs`
+- **`SystemParamsChange`** - Found in: `notification.rs`
+- **`SystemParamsController`** - Found in: `env.rs`
+- **`SystemParamsControllerRef`** - Found in: `env.rs`
+- **`SystemParamsReader`** - Found in: `notification.rs`, `env.rs`
+- **`SystemTime`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`sample`** - Found in: `diagnose.rs`
+- **`schema_id`** - Found in: `diagnose.rs`, `streaming_job.rs`
+- **`sea_orm`** - Found in: `notification_version.rs`, `streaming_job.rs`, `env.rs`
+- **`secret_id`** - Found in: `mod.rs`
+- **`secret_ids`** - Found in: `mod.rs`
+- **`secret_ref`** - Found in: `mod.rs`
+- **`secret_store_private_key`** - Found in: `env.rs`
+- **`security_group_id`** - Found in: `env.rs`
+- **`select`** - Found in: `metadata.rs`
+- **`select_biased`** - Found in: `event_log.rs`
+- **`select_only`** - Found in: `streaming_job.rs`
+- **`send`** - Found in: `license.rs`, `notification.rs`, `iceberg_compaction.rs`
+- **`send_compact_task`** - Found in: `iceberg_compaction.rs`
+- **`send_event`** - Found in: `iceberg_compaction.rs`
+- **`senders_of`** - Found in: `notification.rs`
+- **`serde_json`** - Found in: `diagnose.rs`
+- **`session_config`** - Found in: `env.rs`
+- **`session_param_controller`** - Found in: `env.rs`
+- **`session_param_manager_impl`** - Found in: `env.rs`
+- **`session_params`** - Found in: `env.rs`
+- **`session_params_manager_impl_ref`** - Found in: `env.rs`
+- **`set_header`** - Found in: `diagnose.rs`
+- **`set_info_from_graph`** - Found in: `streaming_job.rs`
+- **`set_param`** - Found in: `license.rs`
+- **`set_processing`** - Found in: `iceberg_compaction.rs`
+- **`set_table_vnode_count`** - Found in: `streaming_job.rs`
+- **`shared`** - Found in: `event_log.rs`
+- **`shutdown_rx`** - Found in: `event_log.rs`, `iceberg_compaction.rs`
+- **`shutdown_rx_shared`** - Found in: `event_log.rs`
+- **`shutdown_tx`** - Found in: `event_log.rs`, `iceberg_compaction.rs`
+- **`sink_catalog`** - Found in: `iceberg_compaction.rs`
+- **`sink_coordination`** - Found in: `mod.rs`
+- **`sink_id`** - Found in: `iceberg_compaction.rs`, `metadata.rs`
+- **`sink_num`** - Found in: `diagnose.rs`
+- **`sink_param`** - Found in: `iceberg_compaction.rs`
+- **`sink_schema`** - Found in: `diagnose.rs`
+- **`size`** - Found in: `diagnose.rs`
+- **`sleep`** - Found in: `license.rs`, `idle.rs`, `metadata.rs`
+- **`sorted_by`** - Found in: `diagnose.rs`, `iceberg_compaction.rs`
+- **`source_backfill_fragment_id`** - Found in: `metadata.rs`
+- **`source_fragment_id`** - Found in: `metadata.rs`
+- **`source_id`** - Found in: `metadata.rs`
+- **`source_name`** - Found in: `diagnose.rs`
+- **`source_num`** - Found in: `diagnose.rs`
+- **`space_reclaim_compaction`** - Found in: `env.rs`
+- **`spawn`** - Found in: `license.rs`, `event_log.rs`, `idle.rs`, `notification.rs`, `iceberg_compaction.rs`
+- **`split_assignment`** - Found in: `metadata.rs`
+- **`split_fragment_map_by_database`** - Found in: `metadata.rs`
+- **`split_group_size_ratio`** - Found in: `env.rs`
+- **`sst_id`** - Found in: `diagnose.rs`
+- **`sst_num`** - Found in: `diagnose.rs`
+- **`sst_size`** - Found in: `diagnose.rs`
+- **`sst_total_file_size`** - Found in: `diagnose.rs`
+- **`stack_trace`** - Found in: `diagnose.rs`
+- **`stack_trace_request`** - Found in: `diagnose.rs`
+- **`stale_key_count`** - Found in: `diagnose.rs`
+- **`stale_objects`** - Found in: `env.rs`
+- **`start_event_log_manager`** - Found in: `event_log.rs`, `env.rs`
+- **`start_idle_checker`** - Found in: `idle.rs`
+- **`started_at`** - Found in: `diagnose.rs`
+- **`state_store_get_duration_bucket`** - Found in: `diagnose.rs`
+- **`state_store_iter_init_duration_bucket`** - Found in: `diagnose.rs`
+- **`stats`** - Found in: `diagnose.rs`
+- **`storage_commit_write_throughput`** - Found in: `diagnose.rs`
+- **`store`** - Found in: `idle.rs`
+- **`stream_client_config`** - Found in: `env.rs`
+- **`stream_client_pool`** - Found in: `env.rs`
+- **`stream_client_pool_ref`** - Found in: `env.rs`
+- **`stream_join_matched_join_keys_bucket`** - Found in: `diagnose.rs`
+- **`stream_mview_input_row_count`** - Found in: `diagnose.rs`
+- **`stream_plan`** - Found in: `metadata.rs`
+- **`stream_source_output_rows_counts`** - Found in: `diagnose.rs`
+- **`streaming_job`** - Found in: `mod.rs`
+- **`streaming_job_id`** - Found in: `metadata.rs`
+- **`streaming_job_is_finished`** - Found in: `metadata.rs`
+- **`streaming_job_num`** - Found in: `diagnose.rs`
+- **`streaming_read`** - Found in: `diagnose.rs`
+- **`streaming_read_read_bytes`** - Found in: `diagnose.rs`
+- **`streaming_upload_write_bytes`** - Found in: `diagnose.rs`
+- **`sub_levels`** - Found in: `diagnose.rs`
+- **`subscribe_active_streaming_compute_nodes`** - Found in: `metadata.rs`
+- **`subscribe_iceberg_compaction_event_response`** - Found in: `iceberg_compaction.rs`
+- **`subscribe_response`** - Found in: `notification.rs`
+- **`subscribe_type`** - Found in: `notification.rs`
+- **`subscription_id`** - Found in: `metadata.rs`
+- **`sum`** - Found in: `diagnose.rs`
+- **`system_param`** - Found in: `license.rs`, `notification.rs`, `env.rs`
+- **`system_param_controller`** - Found in: `env.rs`
+- **`system_param_manager_impl`** - Found in: `env.rs`
+- **`system_params_for_test`** - Found in: `env.rs`
+- **`system_params_manager_impl_ref`** - Found in: `license.rs`, `env.rs`
+- **`system_params_reader`** - Found in: `env.rs`
+
+### T
+
+- **`TODO`** - Found in: `streaming_job.rs`
+- **`Table`** - Found in: `streaming_job.rs`
+- **`TableId`** - Found in: `streaming_job.rs`, `metadata.rs`
+- **`TableJobType`** - Found in: `streaming_job.rs`
+- **`TableModel`** - Found in: `streaming_job.rs`
+- **`TableOption`** - Found in: `metadata.rs`
+- **`TableType`** - Found in: `diagnose.rs`
+- **`TableVersion`** - Found in: `streaming_job.rs`
+- **`TableVersionId`** - Found in: `streaming_job.rs`
+- **`Target`** - Found in: `notification.rs`
+- **`Task`** - Found in: `notification.rs`
+- **`TrackingJob`** - Found in: `metadata.rs`
+- **`TransactionTrait`** - Found in: `notification_version.rs`
+- **`table`** - Found in: `streaming_job.rs`
+- **`table_fragment_id`** - Found in: `streaming_job.rs`
+- **`table_fragments`** - Found in: `metadata.rs`
+- **`table_high_write_throughput_threshold`** - Found in: `env.rs`
+- **`table_id`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`table_ids`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`table_infos`** - Found in: `diagnose.rs`
+- **`table_low_write_throughput_threshold`** - Found in: `env.rs`
+- **`table_num`** - Found in: `diagnose.rs`
+- **`table_stat_high_write_throughput_ratio_for_split`** - Found in: `env.rs`
+- **`table_stat_low_write_throughput_ratio_for_merge`** - Found in: `env.rs`
+- **`table_stat_throuput_window_seconds_for_merge`** - Found in: `env.rs`
+- **`table_stat_throuput_window_seconds_for_split`** - Found in: `env.rs`
+- **`table_version_id`** - Found in: `streaming_job.rs`
+- **`take`** - Found in: `event_log.rs`, `iceberg_compaction.rs`
+- **`take_join_handle`** - Found in: `event_log.rs`
+- **`task_id`** - Found in: `iceberg_compaction.rs`
+- **`task_rx`** - Found in: `notification.rs`
+- **`task_tx`** - Found in: `notification.rs`
+- **`telemetry_enabled`** - Found in: `env.rs`
+- **`temp_secret_file_dir`** - Found in: `env.rs`
+- **`test`** - Found in: `license.rs`, `env.rs`
+- **`test_idle_manager`** - Found in: `idle.rs`
+- **`test_multiple_subscribers_one_worker`** - Found in: `notification.rs`
+- **`test_watch_license_key_file`** - Found in: `license.rs`
+- **`then_with`** - Found in: `iceberg_compaction.rs`
+- **`thiserror_ext`** - Found in: `license.rs`, `diagnose.rs`, `notification.rs`, `metadata.rs`
+- **`throughput`** - Found in: `diagnose.rs`
+- **`tick`** - Found in: `idle.rs`
+- **`time_travel_vacuum_interval_sec`** - Found in: `env.rs`
+- **`to_owned`** - Found in: `license.rs`, `event_log.rs`, `notification.rs`, `env.rs`, `metadata.rs`
+- **`to_path_buf`** - Found in: `license.rs`
+- **`to_protobuf`** - Found in: `streaming_job.rs`
+- **`to_report_string`** - Found in: `diagnose.rs`
+- **`to_string`** - Found in: `diagnose.rs`, `event_log.rs`, `env.rs`
+- **`tokio_util`** - Found in: `idle.rs`
+- **`tombstone_delete_ratio`** - Found in: `diagnose.rs`
+- **`tombstone_reclaim_compaction`** - Found in: `env.rs`
+- **`top_k`** - Found in: `diagnose.rs`
+- **`top_k_sstables`** - Found in: `diagnose.rs`
+- **`top_tombstone_delete_sst`** - Found in: `diagnose.rs`
+- **`topk`** - Found in: `diagnose.rs`
+- **`total_cpu_cores`** - Found in: `diagnose.rs`
+- **`total_key_count`** - Found in: `diagnose.rs`
+- **`total_memory_bytes`** - Found in: `diagnose.rs`
+- **`tracing_subscriber`** - Found in: `license.rs`
+- **`trim`** - Found in: `license.rs`
+- **`try_add_cell`** - Found in: `diagnose.rs`
+- **`try_from_sink_catalog`** - Found in: `iceberg_compaction.rs`
+- **`try_insert`** - Found in: `metadata.rs`
+- **`try_recv`** - Found in: `notification.rs`
+- **`try_send`** - Found in: `event_log.rs`
+- **`ttl_reclaim_compaction`** - Found in: `env.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `iceberg_compaction.rs`, `metadata.rs`
+- **`UnboundedSender`** - Found in: `notification.rs`, `iceberg_compaction.rs`
+- **`Update`** - Found in: `metadata.rs`
+- **`unbounded_channel`** - Found in: `notification.rs`, `iceberg_compaction.rs`, `metadata.rs`
+- **`uninitialized`** - Found in: `metadata.rs`
+- **`unique_id`** - Found in: `event_log.rs`
+- **`unwrap`** - Found in: `license.rs`, `diagnose.rs`, `event_log.rs`, `notification_version.rs`, `notification.rs` (and 3 more)
+- **`unwrap_or`** - Found in: `diagnose.rs`, `notification_version.rs`, `streaming_job.rs`
+- **`unwrap_or_default`** - Found in: `diagnose.rs`, `notification.rs`
+- **`unwrap_or_else`** - Found in: `diagnose.rs`
+- **`update`** - Found in: `notification_version.rs`
+- **`update_actor_splits`** - Found in: `metadata.rs`
+- **`update_actor_splits_by_split_assignment`** - Found in: `metadata.rs`
+- **`update_backfill_rate_limit_by_job_id`** - Found in: `metadata.rs`
+- **`update_backfill_rate_limit_by_table_id`** - Found in: `metadata.rs`
+- **`update_compaction_interval`** - Found in: `iceberg_compaction.rs`
+- **`update_dml_rate_limit_by_job_id`** - Found in: `metadata.rs`
+- **`update_dml_rate_limit_by_table_id`** - Found in: `metadata.rs`
+- **`update_fragment_rate_limit_by_fragment_id`** - Found in: `metadata.rs`
+- **`update_iceberg_commit_info`** - Found in: `iceberg_compaction.rs`
+- **`update_sink_props_by_sink_id`** - Found in: `metadata.rs`
+- **`update_sink_rate_limit_by_job_id`** - Found in: `metadata.rs`
+- **`update_sink_rate_limit_by_sink_id`** - Found in: `metadata.rs`
+- **`update_source_rate_limit_by_source_id`** - Found in: `metadata.rs`
+- **`upstream_root_fragments`** - Found in: `metadata.rs`
+- **`upstream_source_actor_id`** - Found in: `metadata.rs`
+- **`upstream_table_ids`** - Found in: `metadata.rs`
+- **`use_new_object_prefix_strategy`** - Found in: `env.rs`
+
+### V
+
+- **`Vacant`** - Found in: `notification.rs`
+- **`VecDeque`** - Found in: `event_log.rs`
+- **`Vector`** - Found in: `diagnose.rs`
+- **`VersionCategory`** - Found in: `notification_version.rs`
+- **`vacuum_interval_sec`** - Found in: `env.rs`
+- **`vacuum_spin_interval_ms`** - Found in: `env.rs`
+- **`validate_change`** - Found in: `metadata.rs`
+- **`value`** - Found in: `diagnose.rs`
+- **`values`** - Found in: `diagnose.rs`, `mod.rs`, `event_log.rs`, `metadata.rs`
+- **`verbose_fn`** - Found in: `metadata.rs`
+- **`verbose_internal`** - Found in: `metadata.rs`
+- **`verbose_timeout`** - Found in: `metadata.rs`
+- **`verify_version_for_replace`** - Found in: `streaming_job.rs`
+- **`version_generator`** - Found in: `notification.rs`
+- **`version_guard`** - Found in: `notification.rs`
+- **`visit_level`** - Found in: `diagnose.rs`
+- **`vnode_count`** - Found in: `streaming_job.rs`
+- **`vpc_id`** - Found in: `env.rs`
+
+### W
+
+- **`WorkerExtraInfo`** - Found in: `metadata.rs`
+- **`WorkerId`** - Found in: `metadata.rs`
+- **`WorkerKey`** - Found in: `mod.rs`, `notification.rs`
+- **`WorkerNode`** - Found in: `notification.rs`, `metadata.rs`
+- **`WorkerNodeActivated`** - Found in: `notification.rs`, `metadata.rs`
+- **`WorkerNodeDeleted`** - Found in: `notification.rs`, `metadata.rs`
+- **`WorkerNodePanic`** - Found in: `diagnose.rs`, `event_log.rs`
+- **`WorkerType`** - Found in: `diagnose.rs`, `notification.rs`, `metadata.rs`
+- **`wait_changed`** - Found in: `metadata.rs`
+- **`wait_streaming_job_finished`** - Found in: `metadata.rs`
+- **`warn_send_failure`** - Found in: `notification.rs`
+- **`watch`** - Found in: `license.rs`
+- **`with_capacity`** - Found in: `diagnose.rs`
+- **`with_max_level`** - Found in: `license.rs`
+- **`with_options`** - Found in: `diagnose.rs`
+- **`with_properties`** - Found in: `diagnose.rs`
+- **`worker_actor_count`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`worker_actors`** - Found in: `metadata.rs`
+- **`worker_id`** - Found in: `metadata.rs`
+- **`worker_join_handle`** - Found in: `event_log.rs`
+- **`worker_key`** - Found in: `notification.rs`
+- **`worker_loop`** - Found in: `event_log.rs`
+- **`worker_node`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`worker_nodes`** - Found in: `diagnose.rs`, `metadata.rs`
+- **`worker_state`** - Found in: `metadata.rs`
+- **`worker_type`** - Found in: `notification.rs`, `metadata.rs`
+- **`write`** - Found in: `license.rs`, `event_log.rs`, `iceberg_compaction.rs`
+- **`write_await_tree`** - Found in: `diagnose.rs`
+- **`write_catalog`** - Found in: `diagnose.rs`
+- **`write_catalog_inner`** - Found in: `diagnose.rs`
+- **`write_event_logs`** - Found in: `diagnose.rs`
+- **`write_event_logs_impl`** - Found in: `diagnose.rs`
+- **`write_instant_vector_impl`** - Found in: `diagnose.rs`
+- **`write_limits`** - Found in: `diagnose.rs`
+- **`write_storage`** - Found in: `diagnose.rs`
+- **`write_storage_prometheus`** - Found in: `diagnose.rs`
+- **`write_streaming_prometheus`** - Found in: `diagnose.rs`
+- **`write_table_definition`** - Found in: `diagnose.rs`
+- **`write_worker_nodes`** - Found in: `diagnose.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

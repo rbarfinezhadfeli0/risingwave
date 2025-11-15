@@ -1,0 +1,176 @@
+# Documentation: pause_resume.rs
+
+## File Metadata
+- **Path:** `src/ctl/src/cmd_impl/hummock/pause_resume.rs`
+- **Type:** .rs
+- **Size:** 3000 characters, 86 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use risingwave_hummock_sdk::HummockEpoch;
+use risingwave_hummock_sdk::version::HummockVersion;
+
+use crate::CtlContext;
+
+pub async fn disable_commit_epoch(context: &CtlContext) -> anyhow::Result<()> {
+    let meta_client = context.meta_client().await?;
+    let version = meta_client.disable_commit_epoch().await?;
+    println!(
+        "Disabled.\
+        Current version: id {}",
+        version.id,
+    );
+    Ok(())
+}
+
+pub async fn pause_version_checkpoint(context: &CtlContext) -> anyhow::Result<()> {
+    let meta_client = context.meta_client().await?;
+    meta_client
+        .risectl_pause_hummock_version_checkpoint()
+        .await?;
+    println!("Hummock version checkpoint is paused");
+    Ok(())
+}
+
+pub async fn resume_version_checkpoint(context: &CtlContext) -> anyhow::Result<()> {
+    let meta_client = context.meta_client().await?;
+    meta_client
+        .risectl_resume_hummock_version_checkpoint()
+        .await?;
+    println!("Hummock version checkpoint is resumed");
+    Ok(())
+}
+
+/// For now this function itself doesn't provide useful info.
+/// We can extend it to reveal interested info, e.g. at which hummock version is a user key
+/// added/removed for what reason (row deletion/compaction/etc.).
+pub async fn replay_version(context: &CtlContext) -> anyhow::Result<()> {
+    let meta_client = context.meta_client().await?;
+    let mut base_version = HummockVersion::from_rpc_protobuf(
+        &meta_client
+            .risectl_get_checkpoint_hummock_version()
+            .await?
+            .checkpoint_version
+            .unwrap(),
+    );
+    println!("replay starts");
+    println!("base version {}", base_version.id);
+    let delta_fetch_size = 100;
+    let mut current_delta_id = base_version.next_version_id();
+    loop {
+        let deltas = meta_client
+            .list_version_deltas(current_delta_id, delta_fetch_size, HummockEpoch::MAX)
+            .await
+            .unwrap();
+        if deltas.is_empty() {
+            break;
+        }
+        for delta in deltas {
+            if delta.prev_id != base_version.id {
+                eprintln!("missing delta log for version {}", base_version.id);
+                break;
+            }
+            base_version.apply_version_delta(&delta);
+            println!("replayed version {}", base_version.id);
+        }
+        current_delta_id = base_version.next_version_id();
+    }
+    println!("replay ends");
+    Ok(())
+}
+
+```
+
+## High-Level Overview
+
+This file (`pause_resume.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 86
+- Total characters: 3000
+- Identifiers found: 26
+
+### Extracted Identifiers
+
+The following 26 identifiers were extracted from this file:
+
+- `CtlContext`
+- `HummockEpoch`
+- `HummockVersion`
+- `RisingWave`
+- `apply_version_delta`
+- `base_version`
+- `checkpoint_version`
+- `current_delta_id`
+- `delta_fetch_size`
+- `disable_commit_epoch`
+- `from_rpc_protobuf`
+- `is_empty`
+- `itself`
+- `list_version_deltas`
+- `meta_client`
+- `next_version_id`
+- `pause_version_checkpoint`
+- `prev_id`
+- `reason`
+- `replay_version`
+- `resume_version_checkpoint`
+- `risectl_get_checkpoint_hummock_version`
+- `risectl_pause_hummock_version_checkpoint`
+- `risectl_resume_hummock_version_checkpoint`
+- `risingwave_hummock_sdk`
+- `unwrap`
+
+## Code Structure
+
+### Functions/Methods (4 found)
+
+- `disable_commit_epoch()`
+- `pause_version_checkpoint()`
+- `resume_version_checkpoint()`
+- `replay_version()`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

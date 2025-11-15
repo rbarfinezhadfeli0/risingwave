@@ -1,0 +1,300 @@
+# Documentation: alter_table_column.slt
+
+## File Metadata
+- **Path:** `e2e_test/ddl/alter_table_column.slt`
+- **Type:** .slt
+- **Size:** 3762 characters, 243 lines
+- **Language:** SLT
+
+## Original Source
+
+```slt
+statement ok
+SET RW_IMPLICIT_FLUSH TO true;
+
+statement ok
+create table t (v int);
+
+statement ok
+create materialized view mv as select * from t;
+
+statement ok
+insert into t values (1);
+
+# Errors
+statement error column .* already exists
+alter table t add column v int;
+
+statement error alter primary key
+alter table t add column v1 int primary key;
+
+statement error is not a table or cannot be altered
+alter table mv add column v1 int;
+
+statement error not exist
+alter table t drop column v1;
+
+statement ok
+alter table t drop column if exists v1;
+
+statement error not yet implemented
+alter table t drop column v cascade;
+
+# Add column
+statement ok
+alter table t add column r real;
+
+statement ok
+create materialized view mv2 as select * from t;
+
+query IR rowsort
+select v, r from t;
+----
+1 NULL
+
+query TT
+show create table t;
+----
+public.t CREATE TABLE t (v INT, r REAL)
+
+statement ok
+insert into t values (2, 2.2);
+
+query IR rowsort
+select v, r from t;
+----
+1 NULL
+2 2.2
+
+statement ok
+alter table t add column s varchar;
+
+statement ok
+create materialized view mv3 as select * from t;
+
+query IRT rowsort
+select v, r, s from t;
+----
+1 NULL NULL
+2 2.2 NULL
+
+query TT
+show create table t;
+----
+public.t CREATE TABLE t (v INT, r REAL, s CHARACTER VARYING)
+
+statement ok
+insert into t values (3, 3.3, '3-3');
+
+query IRT rowsort
+select v, r, s from t;
+----
+1 NULL NULL
+2 2.2 NULL
+3 3.3 3-3
+
+# All materialized views should keep the schema when it's created.
+query I rowsort
+select * from mv;
+----
+1
+2
+3
+
+query IR rowsort
+select * from mv2;
+----
+1 NULL
+2 2.2
+3 3.3
+
+query IRT rowsort
+select * from mv3;
+----
+1 NULL NULL
+2 2.2 NULL
+3 3.3 3-3
+
+statement ok
+update t set r = 1.1, s = '1-1' where v = 1;
+
+query IRT rowsort
+select v, r, s from t where v = 1;
+----
+1 1.1 1-1
+
+query IR rowsort
+select * from mv2;
+----
+1 1.1
+2 2.2
+3 3.3
+
+query IRT rowsort
+select * from mv3;
+----
+1 1.1 1-1
+2 2.2 NULL
+3 3.3 3-3
+
+# Drop column
+statement error being referenced
+alter table t drop column s;
+
+statement ok
+drop materialized view mv2;
+
+statement ok
+drop materialized view mv3;
+
+statement ok
+create materialized view mv5 as select v, s from t;
+
+# This should succeed as there's no materialized view referencing the column, including `mv5`. (#4529)
+statement ok
+alter table t drop column r;
+
+query TT
+show create table t;
+----
+public.t CREATE TABLE t (v INT, s CHARACTER VARYING)
+
+query IR rowsort
+select v, s from t;
+----
+1 1-1
+2 NULL
+3 3-3
+
+query IR rowsort
+select v, s from mv5;
+----
+1 1-1
+2 NULL
+3 3-3
+
+# Add column after dropping column, to test that the column ID is not reused.
+statement ok
+alter table t add column r real;
+
+query TT
+show create table t;
+----
+public.t CREATE TABLE t (v INT, s CHARACTER VARYING, r REAL)
+
+query ITR rowsort
+select v, s, r from t;
+----
+1 1-1 NULL
+2 NULL NULL
+3 3-3 NULL
+
+statement ok
+insert into t values (4, '4-4', 4.4);
+
+query ITR rowsort
+select v, s, r from t;
+----
+1 1-1 NULL
+2 NULL NULL
+3 3-3 NULL
+4 4-4 4.4
+
+statement ok
+update t set r = 2.2 where v = 2;
+
+query ITR rowsort
+select v, s, r from t;
+----
+1 1-1 NULL
+2 NULL 2.2
+3 3-3 NULL
+4 4-4 4.4
+
+# Clean up
+statement ok
+drop materialized view mv5;
+
+statement ok
+drop materialized view mv;
+
+statement ok
+drop table t;
+
+# Test the consistency of tables and indexes #https://github.com/risingwavelabs/risingwave/issues/8649
+statement ok
+create table t(id int primary key, a int, b varchar);
+
+statement ok
+create index idx on t(a, lower(b));
+
+statement ok
+alter table t add column c int;
+
+query IITI rowsort
+select * from t;
+----
+
+statement ok
+drop table t;
+
+statement ok
+create table t(id int primary key, a int, b varchar);
+
+statement ok
+create index idx on t(b) include(b);
+
+statement ok
+alter table t drop column a;
+
+query II rowsort
+select * from t where b = '1';
+
+statement ok
+drop table t;
+```
+
+## High-Level Overview
+
+This file (`alter_table_column.slt`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 243
+- Total characters: 3762
+- Identifiers found: 3
+
+### Extracted Identifiers
+
+The following 3 identifiers were extracted from this file:
+
+- `include`
+- `lower`
+- `values`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

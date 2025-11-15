@@ -1,0 +1,162 @@
+# Documentation: validate_sql.properties
+
+## File Metadata
+- **Path:** `java/connector-node/risingwave-connector-service/src/main/resources/validate_sql.properties`
+- **Type:** .properties
+- **Size:** 5528 characters, 56 lines
+- **Language:** PROPERTIES
+
+## Original Source
+
+```properties
+mysql.bin_log=show variables like 'log_bin'
+mysql.bin_format=show variables like 'binlog_format'
+mysql.bin_row_image=show variables like 'binlog_row_image'
+mysql.table=SELECT count(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ?
+mysql.table_schema=SELECT COLUMN_NAME, DATA_TYPE, COLUMN_KEY FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ? ORDER BY ORDINAL_POSITION
+mysql.grants=SHOW GRANTS FOR CURRENT_USER()
+mysql.check_db_exist=SELECT count(*) FROM information_schema.SCHEMATA WHERE SCHEMA_NAME = ?
+postgres.wal=show wal_level
+postgres.table=SELECT EXISTS ( SELECT FROM pg_tables WHERE schemaname = ? AND tablename = ?)
+postgres.pk=SELECT a.attname, format_type(a.atttypid, a.atttypmod) AS data_type FROM pg_index i JOIN pg_attribute a ON a.attrelid = i.indrelid AND a.attnum = ANY(i.indkey) WHERE i.indrelid = ?::regclass AND i.indisprimary
+postgres.table_schema=SELECT column_name, data_type FROM information_schema.columns WHERE table_schema = ? AND table_name = ? ORDER BY ordinal_position
+postgres.slot.check=SELECT slot_name FROM pg_replication_slots WHERE slot_name = ? and database = ?
+postgres.slot_limit.check=SELECT CASE WHEN (SELECT count(*) FROM pg_replication_slots) = (SELECT setting FROM pg_settings WHERE name='max_replication_slots')::int THEN 'true' ELSE 'false' END AS result;
+postgres.role.check=SELECT rolreplication OR rolsuper FROM pg_roles WHERE rolname = ?
+postgres.superuser.check=SELECT rolsuper FROM pg_roles WHERE rolname = ?
+postgres.rds.role.check=SELECT pg_has_role(?, 'rds_superuser', 'member') as is_rds_superuser, pg_has_role(?, 'rds_replication', 'member') as is_rds_replication;
+postgres.database_privilege.check=SELECT has_database_privilege(?, ?, 'create') FROM pg_roles WHERE rolname = ?
+postgres.table_read_privilege.check=SELECT has_table_privilege(?, ?, 'SELECT')
+postgres.table_owner=SELECT tableowner FROM pg_tables WHERE schemaname = ? and tablename = ?
+postgres.publication_att_exists=SELECT count(*) > 0 FROM information_schema.columns WHERE table_name = 'pg_publication_tables' AND column_name = 'attnames'
+postgres.publication_attnames=SELECT attnames FROM pg_publication_tables WHERE schemaname = ? AND tablename = ? AND pubname = ?
+postgres.publication_exist=SELECT count(*) > 0 from pg_publication WHERE pubname = ?
+postgres.publication_pubviaroot=SELECT pubviaroot from pg_publication WHERE pubname = ?
+postgres.publication_has_table=SELECT COUNT(*) > 0 AS count FROM pg_publication_tables WHERE schemaname = ? AND tablename = ? AND pubname = ?
+postgres.partition_names=SELECT c.relname AS partition_name FROM pg_inherits AS i JOIN pg_class AS c ON i.inhrelid = c.oid JOIN pg_class AS p ON i.inhparent = p.oid JOIN pg_namespace AS n ON p.relnamespace = n.oid WHERE n.nspname = ? AND p.relname = ?;
+postgres.partition_parent=SELECT parentrelid FROM pg_partition_tree(?) WHERE relid = ?::regclass AND parentrelid <> ?::regclass
+postgres.partition_descendants=SELECT relid FROM pg_partition_tree(?) WHERE relid <> ?::regclass
+postgres.partition_in_publication.check=SELECT count(*) > 0 FROM pg_publication_tables WHERE schemaname = ? AND tablename = ? AND pubname = ?
+postgres.users_of_group=WITH RECURSIVE base (g, m) AS (( \
+SELECT r1.rolname as group, ARRAY_AGG(DISTINCT(r2.rolname)) as members FROM pg_auth_members am \
+INNER JOIN pg_roles r1 ON r1.oid = am.roleid \
+INNER JOIN pg_roles r2 ON r2.oid = am.member \
+WHERE r1.rolname = ? \
+GROUP BY r1.rolname \
+) \
+UNION ALL ( \
+WITH groups AS (SELECT DISTINCT(UNNEST(m)) AS g FROM base) \
+SELECT r1.rolname as group, ARRAY_AGG(DISTINCT(r2.rolname)) as members FROM pg_auth_members am \
+INNER JOIN pg_roles r1 ON r1.oid = am.roleid \
+INNER JOIN pg_roles r2 ON r2.oid = am.member \
+INNER JOIN groups ON r1.rolname = groups.g \
+GROUP BY r1.rolname \
+) \
+), \
+tmp AS (SELECT DISTINCT(UNNEST(m)) AS members FROM base) \
+SELECT ARRAY_AGG(members) AS members FROM tmp
+sqlserver.db.cdc.enabled=SELECT name, is_cdc_enabled FROM sys.databases WHERE name = DB_NAME()
+sqlserver.table=SELECT count(*) FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ?
+sqlserver.table.cdc.enabled=SELECT COUNT(*) FROM cdc.change_tables AS ct INNER JOIN sys.tables AS t ON ct.source_object_id = t.object_id INNER JOIN sys.schemas AS s ON t.schema_id = s.schema_id WHERE s.name = ? AND t.name = ?
+sqlserver.pk=SELECT k.column_name FROM INFORMATION_SCHEMA.TABLE_CONSTRAINTS t INNER JOIN INFORMATION_SCHEMA.KEY_COLUMN_USAGE k ON t.constraint_name = k.constraint_name AND t.table_name = k.table_name WHERE t.constraint_type = 'PRIMARY KEY' AND t.table_schema = ? AND t.table_name = ?
+sqlserver.table_schema=SELECT COLUMN_NAME, DATA_TYPE FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ? ORDER BY ORDINAL_POSITION
+sqlserver.has.perms=SELECT HAS_PERMS_BY_NAME('cdc.' + ct.capture_instance + '_CT', 'OBJECT', 'SELECT') FROM cdc.change_tables AS ct INNER JOIN sys.tables AS t ON ct.source_object_id = t.object_id INNER JOIN sys.schemas AS s ON t.schema_id = s.schema_id WHERE s.name = ? AND t.name = ?
+sqlserver.sql.agent.enabled=SELECT sys.fn_cdc_get_max_lsn()
+sqlserver.case.sensitive=WITH collations AS (SELECT name, CASE WHEN description like '%case-insensitive%' THEN 0 WHEN description like '%case-sensitive%' THEN 1 END isCaseSensitive FROM sys.fn_helpcollations()) SELECT * FROM collations WHERE name = CONVERT(varchar, DATABASEPROPERTYEX( ? ,'collation'));
+citus.distributed_table=select citus_table_type from citus_tables where table_name=?::regclass
+
+```
+
+## High-Level Overview
+
+This file (`validate_sql.properties`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 56
+- Total characters: 5528
+- Identifiers found: 80
+
+### Extracted Identifiers
+
+The following 80 identifiers were extracted from this file:
+
+- `ALL`
+- `ANY`
+- `ARRAY_AGG`
+- `CONVERT`
+- `COUNT`
+- `CURRENT_USER`
+- `DATABASEPROPERTYEX`
+- `DB_NAME`
+- `DISTINCT`
+- `EXISTS`
+- `HAS_PERMS_BY_NAME`
+- `UNNEST`
+- `WHEN`
+- `base`
+- `bin_format`
+- `bin_log`
+- `bin_row_image`
+- `binlog_format`
+- `binlog_row_image`
+- `capture_instance`
+- `change_tables`
+- `check_db_exist`
+- `citus_table_type`
+- `citus_tables`
+- `column_name`
+- `constraint_name`
+- `constraint_type`
+- `count`
+- `data_type`
+- `database_privilege`
+- `distributed_table`
+- `fn_cdc_get_max_lsn`
+- `fn_helpcollations`
+- `format_type`
+- `has_database_privilege`
+- `has_table_privilege`
+- `information_schema`
+- `is_cdc_enabled`
+- `is_rds_replication`
+- `is_rds_superuser`
+- `log_bin`
+- `max_replication_slots`
+- `object_id`
+- `ordinal_position`
+- `partition_descendants`
+- `partition_in_publication`
+- `partition_name`
+- `partition_names`
+- `partition_parent`
+- `pg_attribute`
+
+_(... and 30 more)_
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

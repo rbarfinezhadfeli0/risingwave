@@ -1,0 +1,1036 @@
+# Keyword Index: util
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 950
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActorCount`** - Found in: `cluster_limit.rs`
+- **`ActorCountPerParallelism`** - Found in: `cluster_limit.rs`
+- **`AppendDataChunk`** - Found in: `chunk_coalesce.rs`
+- **`AppendOnlyDedup`** - Found in: `stream_graph_visitor.rs`
+- **`AppendOnlyGroupTopN`** - Found in: `stream_graph_visitor.rs`
+- **`AppendOnlyTopN`** - Found in: `stream_graph_visitor.rs`
+- **`Arrange`** - Found in: `stream_graph_visitor.rs`
+- **`ArrayBuilderImpl`** - Found in: `chunk_coalesce.rs`
+- **`ArrayImpl`** - Found in: `memcmp_encoding.rs`, `chunk_coalesce.rs`, `schema_check.rs`
+- **`ArrayRef`** - Found in: `schema_check.rs`
+- **`AsOf`** - Found in: `stream_graph_visitor.rs`
+- **`AsOfJoin`** - Found in: `stream_graph_visitor.rs`
+- **`AsOfJoinLeft`** - Found in: `stream_graph_visitor.rs`
+- **`AsOfJoinRight`** - Found in: `stream_graph_visitor.rs`
+- **`AsRef`** - Found in: `memcmp_encoding.rs`, `env_var.rs`
+- **`AsReport`** - Found in: `addr.rs`
+- **`abort`** - Found in: `panic.rs`
+- **`actor_count`** - Found in: `cluster_limit.rs`
+- **`actor_count_per_parallelism`** - Found in: `cluster_limit.rs`
+- **`actor_id`** - Found in: `prost.rs`
+- **`actor_traces`** - Found in: `prost.rs`
+- **`actual_vnodes`** - Found in: `row_id.rs`
+- **`add_mapping`** - Found in: `column_index_mapping.rs`
+- **`addr_iter`** - Found in: `addr.rs`
+- **`advance`** - Found in: `memcmp_encoding.rs`, `row_id.rs`, `epoch.rs`
+- **`agg_call_state`** - Found in: `stream_graph_visitor.rs`
+- **`agg_call_states`** - Found in: `stream_graph_visitor.rs`
+- **`agg_calls`** - Found in: `stream_graph_visitor.rs`
+- **`all`** - Found in: `scan_range.rs`, `chunk_coalesce.rs`, `panic.rs`, `recursive.rs`
+- **`allow`** - Found in: `row_id.rs`
+- **`allowing`** - Found in: `tracing.rs`
+- **`also`** - Found in: `stream_graph_visitor.rs`
+- **`and_then`** - Found in: `query_log.rs`, `column_index_mapping.rs`
+- **`any`** - Found in: `cluster_limit.rs`, `env_var.rs`
+- **`append`** - Found in: `chunk_coalesce.rs`
+- **`append_array_element`** - Found in: `chunk_coalesce.rs`
+- **`append_chunk`** - Found in: `chunk_coalesce.rs`
+- **`append_chunk_inner`** - Found in: `chunk_coalesce.rs`
+- **`append_one_row`** - Found in: `chunk_coalesce.rs`
+- **`append_one_row_from_array_elements`** - Found in: `chunk_coalesce.rs`
+- **`append_one_row_internal`** - Found in: `chunk_coalesce.rs`
+- **`append_one_row_no_finish`** - Found in: `chunk_coalesce.rs`
+- **`append_to`** - Found in: `row_serde.rs`
+- **`are`** - Found in: `epoch.rs`
+- **`array_builder`** - Found in: `chunk_coalesce.rs`
+- **`array_builders`** - Found in: `chunk_coalesce.rs`
+- **`array_ident`** - Found in: `schema_check.rs`
+- **`as_bytes`** - Found in: `memcmp_encoding.rs`
+- **`as_inner`** - Found in: `memcmp_encoding.rs`
+- **`as_millis`** - Found in: `row_id.rs`, `epoch.rs`
+- **`as_mut`** - Found in: `stream_graph_visitor.rs`
+- **`as_ref`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `stream_graph_visitor.rs`, `schema_check.rs`
+- **`as_scalar`** - Found in: `epoch.rs`
+- **`as_scalar_ref_impl`** - Found in: `memcmp_encoding.rs`
+- **`as_slice`** - Found in: `scan_range.rs`, `sort_util.rs`
+- **`as_str`** - Found in: `addr.rs`
+- **`as_system_time`** - Found in: `epoch.rs`
+- **`as_timestamptz`** - Found in: `epoch.rs`
+- **`as_unix_millis`** - Found in: `epoch.rs`
+- **`as_unix_secs`** - Found in: `epoch.rs`
+- **`ascending`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `row_serde.rs`
+- **`ascending_nulls_first`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`ascending_nulls_last`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`assert_eq`** - Found in: `scan_range.rs`, `addr.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `compress.rs` (and 9 more)
+- **`assert_ne`** - Found in: `row_id.rs`, `epoch.rs`
+- **`attach`** - Found in: `tracing.rs`
+
+### B
+
+- **`BackgroundShutdownRuntime`** - Found in: `runtime.rs`
+- **`Bool`** - Found in: `sort_util.rs`, `row_serde.rs`
+- **`Borrowed`** - Found in: `row_serde.rs`
+- **`BufMut`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`BuildHasher`** - Found in: `hash_util.rs`
+- **`Bytea`** - Found in: `memcmp_encoding.rs`
+- **`backoff_delay`** - Found in: `addr.rs`
+- **`barrier_worker_state`** - Found in: `prost.rs`
+- **`base_position`** - Found in: `memcmp_encoding.rs`
+- **`batch_plan`** - Found in: `scan_range.rs`, `prost.rs`
+- **`batch_size`** - Found in: `chunk_coalesce.rs`
+- **`binary`** - Found in: `pretty_bytes.rs`
+- **`bit_for_vnode`** - Found in: `row_id.rs`
+- **`block_on`** - Found in: `panic.rs`
+- **`borrow`** - Found in: `recursive.rs`
+- **`borrow_mut`** - Found in: `recursive.rs`
+- **`bound_vec_datum_to_proto`** - Found in: `scan_range.rs`
+- **`btree_map`** - Found in: `prost.rs`
+- **`bucket_state_table`** - Found in: `stream_graph_visitor.rs`
+- **`buffered_count`** - Found in: `chunk_coalesce.rs`
+- **`build_data_chunk`** - Found in: `chunk_coalesce.rs`
+- **`build_hasher`** - Found in: `hash_util.rs`
+
+### C
+
+- **`CatchUnwind`** - Found in: `panic.rs`
+- **`ClusterLimit`** - Found in: `cluster_limit.rs`
+- **`CmpFn`** - Found in: `sort_util.rs`
+- **`ColIndexMapping`** - Found in: `column_index_mapping.rs`
+- **`ColumnOrder`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`ColumnOrderDisplay`** - Found in: `sort_util.rs`
+- **`ContextInto`** - Found in: `meta_addr.rs`
+- **`Crc32FastBuilder`** - Found in: `hash_util.rs`
+- **`calculate_encoded_size`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`calculate_encoded_size_inner`** - Found in: `memcmp_encoding.rs`
+- **`call_idx`** - Found in: `stream_graph_visitor.rs`
+- **`can_append_update`** - Found in: `chunk_coalesce.rs`
+- **`capacity`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`
+- **`cardinality`** - Found in: `chunk_coalesce.rs`
+- **`case`** - Found in: `memcmp_encoding.rs`
+- **`catch_unwind`** - Found in: `panic.rs`
+- **`cfg`** - Found in: `scan_range.rs`, `runtime.rs`, `addr.rs`, `sort_util.rs`, `memcmp_encoding.rs` (and 10 more)
+- **`chain`** - Found in: `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_id.rs`
+- **`check_local`** - Found in: `addr.rs`
+- **`checked_add`** - Found in: `column_index_mapping.rs`
+- **`chunk`** - Found in: `sort_util.rs`
+- **`chunk_coalesce`** - Found in: `chunk_coalesce.rs`, `mod.rs`
+- **`chunk_idx`** - Found in: `sort_util.rs`
+- **`clear`** - Found in: `chunk_coalesce.rs`
+- **`clone`** - Found in: `scan_range.rs`, `addr.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs` (and 2 more)
+- **`clone_with_offset`** - Found in: `column_index_mapping.rs`
+- **`cloned`** - Found in: `scan_range.rs`, `column_index_mapping.rs`
+- **`cluster_limit`** - Found in: `cluster_limit.rs`, `mod.rs`
+- **`cmp`** - Found in: `sort_util.rs`, `row_id.rs`
+- **`cmp_by`** - Found in: `sort_util.rs`
+- **`cmp_column_len`** - Found in: `scan_range.rs`
+- **`cmp_datum`** - Found in: `sort_util.rs`
+- **`cmp_datum_iter`** - Found in: `sort_util.rs`
+- **`cmp_end`** - Found in: `scan_range.rs`
+- **`cmp_rows`** - Found in: `scan_range.rs`, `sort_util.rs`
+- **`cmp_start`** - Found in: `scan_range.rs`
+- **`col_prune_mapping`** - Found in: `column_index_mapping.rs`
+- **`collect`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_id.rs` (and 1 more)
+- **`collect_vec`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_id.rs` (and 1 more)
+- **`column_at`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`column_index`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`column_index_mapping`** - Found in: `mod.rs`
+- **`column_order`** - Found in: `sort_util.rs`
+- **`column_orders`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`common_compare_datum`** - Found in: `sort_util.rs`
+- **`common_compare_rows`** - Found in: `sort_util.rs`
+- **`compaction_task_traces`** - Found in: `prost.rs`
+- **`compare`** - Found in: `sort_util.rs`
+- **`compare_rows_in_chunk`** - Found in: `sort_util.rs`
+- **`compare_values_in_array`** - Found in: `sort_util.rs`
+- **`composite`** - Found in: `column_index_mapping.rs`
+- **`compress_data`** - Found in: `compress.rs`
+- **`compressed_data`** - Found in: `compress.rs`
+- **`compressed_original_indices`** - Found in: `compress.rs`
+- **`compresses`** - Found in: `compress.rs`
+- **`compute_row_for_test`** - Found in: `scan_range.rs`
+- **`compute_vnode_from_row_id`** - Found in: `row_id.rs`
+- **`consume_all`** - Found in: `chunk_coalesce.rs`
+- **`consumed_rows`** - Found in: `chunk_coalesce.rs`
+- **`contains`** - Found in: `column_index_mapping.rs`
+- **`context`** - Found in: `addr.rs`, `tracing.rs`
+- **`convert`** - Found in: `pretty_bytes.rs`
+- **`convert_to_range`** - Found in: `scan_range.rs`
+- **`copied`** - Found in: `row_serde.rs`
+- **`count_state_table`** - Found in: `stream_graph_visitor.rs`
+- **`create_array_builder`** - Found in: `chunk_coalesce.rs`
+- **`create_task`** - Found in: `tracing.rs`
+- **`curr_epoch`** - Found in: `epoch.rs`
+- **`current`** - Found in: `deployment.rs`, `tracing.rs`
+- **`current_span`** - Found in: `tracing.rs`
+- **`current_timestamp_ms`** - Found in: `row_id.rs`
+- **`cycle`** - Found in: `row_id.rs`
+
+### D
+
+- **`DataChunk`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`
+- **`DataChunkBuilder`** - Found in: `chunk_coalesce.rs`
+- **`DataChunkTestExt`** - Found in: `chunk_coalesce.rs`
+- **`DataType`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs`, `schema_check.rs`
+- **`Date`** - Found in: `sort_util.rs`
+- **`Decimal`** - Found in: `sort_util.rs`, `row_serde.rs`
+- **`DefaultOrdered`** - Found in: `sort_util.rs`
+- **`Deployment`** - Found in: `deployment.rs`
+- **`Depth`** - Found in: `recursive.rs`
+- **`DepthGuard`** - Found in: `recursive.rs`
+- **`DerefMut`** - Found in: `runtime.rs`
+- **`Direction`** - Found in: `sort_util.rs`
+- **`DynamicFilter`** - Found in: `stream_graph_visitor.rs`
+- **`DynamicFilterLeft`** - Found in: `stream_graph_visitor.rs`
+- **`DynamicFilterRight`** - Found in: `stream_graph_visitor.rs`
+- **`data_chunk`** - Found in: `chunk_coalesce.rs`
+- **`data_size`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`data_type`** - Found in: `chunk_coalesce.rs`, `row_serde.rs`, `schema_check.rs`
+- **`data_types`** - Found in: `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs`, `schema_check.rs`
+- **`datum_refs`** - Found in: `row_serde.rs`
+- **`debug_assert`** - Found in: `row_id.rs`
+- **`dec_epoch`** - Found in: `epoch.rs`
+- **`decimal_chunk`** - Found in: `row_serde.rs`
+- **`decode_row`** - Found in: `memcmp_encoding.rs`
+- **`decode_value`** - Found in: `memcmp_encoding.rs`
+- **`decoded_floats`** - Found in: `memcmp_encoding.rs`
+- **`decompress_data`** - Found in: `compress.rs`
+- **`decompressed_data`** - Found in: `compress.rs`
+- **`dedup_table`** - Found in: `stream_graph_visitor.rs`
+- **`default`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `row_serde.rs`
+- **`depth`** - Found in: `recursive.rs`
+- **`depth_reaches`** - Found in: `recursive.rs`
+- **`deref`** - Found in: `runtime.rs`, `memcmp_encoding.rs`, `prost.rs`
+- **`deref_mut`** - Found in: `runtime.rs`
+- **`derive`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `addr.rs`, `sort_util.rs`, `memcmp_encoding.rs` (and 8 more)
+- **`descending`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `row_serde.rs`
+- **`descending_nulls_first`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`descending_nulls_last`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`deserialize`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`deserialize_datum`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`deserialize_datum_in_composite`** - Found in: `memcmp_encoding.rs`
+- **`deserialize_decimal`** - Found in: `memcmp_encoding.rs`
+- **`deserialize_prefix_len`** - Found in: `row_serde.rs`
+- **`deserializer`** - Found in: `memcmp_encoding.rs`
+- **`direction`** - Found in: `sort_util.rs`
+- **`disallowed_methods`** - Found in: `panic.rs`, `row_id.rs`
+- **`dispatch_array_variants`** - Found in: `sort_util.rs`
+- **`display`** - Found in: `sort_util.rs`
+- **`dist_key`** - Found in: `scan_range.rs`
+- **`dist_key_idx_in_pk`** - Found in: `scan_range.rs`
+- **`distinct_col`** - Found in: `stream_graph_visitor.rs`
+- **`distinct_dedup_tables`** - Found in: `stream_graph_visitor.rs`
+- **`do_append_one_row_from_datums`** - Found in: `chunk_coalesce.rs`
+- **`drop`** - Found in: `runtime.rs`, `chunk_coalesce.rs`, `recursive.rs`
+- **`dynamic_size`** - Found in: `row_serde.rs`
+
+### E
+
+- **`EnumAsInner`** - Found in: `deployment.rs`
+- **`EowcOverWindow`** - Found in: `stream_graph_visitor.rs`
+- **`Epoch`** - Found in: `epoch.rs`
+- **`EpochExt`** - Found in: `epoch.rs`
+- **`EpochPair`** - Found in: `epoch.rs`
+- **`Err`** - Found in: `addr.rs`, `memcmp_encoding.rs`, `meta_addr.rs`, `schema_check.rs`
+- **`Error`** - Found in: `addr.rs`
+- **`EstimateSize`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`ExchangeNode`** - Found in: `prost.rs`
+- **`Excluded`** - Found in: `scan_range.rs`
+- **`ExponentialBackoff`** - Found in: `addr.rs`
+- **`easy_ext`** - Found in: `functional.rs`, `panic.rs`, `recursive.rs`, `prost.rs`, `tracing.rs` (and 1 more)
+- **`elapsed`** - Found in: `row_id.rs`, `epoch.rs`
+- **`elem_idx`** - Found in: `sort_util.rs`
+- **`empty`** - Found in: `column_index_mapping.rs`
+- **`encode_array`** - Found in: `memcmp_encoding.rs`
+- **`encode_chunk`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`encode_num`** - Found in: `memcmp_encoding.rs`
+- **`encode_row`** - Found in: `memcmp_encoding.rs`
+- **`encode_value`** - Found in: `memcmp_encoding.rs`
+- **`encoded_chunk`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`encoded_column`** - Found in: `memcmp_encoding.rs`
+- **`encoded_columns`** - Found in: `memcmp_encoding.rs`
+- **`encoded_data`** - Found in: `memcmp_encoding.rs`
+- **`encoded_row`** - Found in: `memcmp_encoding.rs`
+- **`encoded_value`** - Found in: `memcmp_encoding.rs`
+- **`encoding_data_size`** - Found in: `row_serde.rs`
+- **`encoding_for_comparison`** - Found in: `sort_util.rs`
+- **`end_bound`** - Found in: `scan_range.rs`
+- **`end_offset`** - Found in: `chunk_coalesce.rs`
+- **`ensure_builders`** - Found in: `chunk_coalesce.rs`
+- **`enter`** - Found in: `tracing.rs`
+- **`entry`** - Found in: `prost.rs`
+- **`enum_as_inner`** - Found in: `deployment.rs`
+- **`enumerate`** - Found in: `stream_graph_visitor.rs`, `schema_check.rs`, `column_index_mapping.rs`
+- **`env_var`** - Found in: `mod.rs`, `deployment.rs`
+- **`env_var_is_true`** - Found in: `env_var.rs`, `deployment.rs`
+- **`env_var_is_true_or`** - Found in: `env_var.rs`
+- **`epoch`** - Found in: `epoch.rs`
+- **`eq_conds`** - Found in: `scan_range.rs`
+- **`eq_ignore_ascii_case`** - Found in: `env_var.rs`
+- **`error`** - Found in: `meta_addr.rs`
+- **`estimated_heap_size`** - Found in: `sort_util.rs`
+- **`estimated_size`** - Found in: `sort_util.rs`
+- **`exactly_one`** - Found in: `meta_addr.rs`, `row_id.rs`
+- **`exceed_hard_limit`** - Found in: `cluster_limit.rs`
+- **`exceed_limit`** - Found in: `cluster_limit.rs`
+- **`exceed_soft_limit`** - Found in: `cluster_limit.rs`
+- **`execution`** - Found in: `panic.rs`
+- **`expect`** - Found in: `sort_util.rs`, `chunk_coalesce.rs`, `panic.rs`, `row_id.rs`, `epoch.rs`
+- **`expect_data`** - Found in: `compress.rs`
+- **`expect_original_indices`** - Found in: `compress.rs`
+- **`expected_vnodes`** - Found in: `row_id.rs`
+- **`ext`** - Found in: `functional.rs`, `panic.rs`, `recursive.rs`, `prost.rs`, `tracing.rs` (and 1 more)
+- **`extend`** - Found in: `memcmp_encoding.rs`, `prost.rs`, `row_id.rs`
+- **`extend_from_slice`** - Found in: `scan_range.rs`
+- **`extract`** - Found in: `tracing.rs`
+
+### F
+
+- **`FIRST`** - Found in: `memcmp_encoding.rs`
+- **`FieldDisplay`** - Found in: `sort_util.rs`
+- **`FixedBitSet`** - Found in: `column_index_mapping.rs`
+- **`Float32`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`Float64`** - Found in: `sort_util.rs`, `row_serde.rs`
+- **`FloatExt`** - Found in: `memcmp_encoding.rs`
+- **`FnMut`** - Found in: `stream_graph_visitor.rs`, `tracing.rs`
+- **`FnOnce`** - Found in: `functional.rs`, `panic.rs`, `recursive.rs`
+- **`FromIterator`** - Found in: `memcmp_encoding.rs`
+- **`FromStr`** - Found in: `addr.rs`, `meta_addr.rs`, `row_serde.rs`
+- **`FsFetch`** - Found in: `stream_graph_visitor.rs`
+- **`FusedIterator`** - Found in: `chunk_coalesce.rs`
+- **`FutureCatchUnwindExt`** - Found in: `panic.rs`
+- **`FutureExt`** - Found in: `panic.rs`
+- **`factor`** - Found in: `addr.rs`
+- **`filter`** - Found in: `column_index_mapping.rs`
+- **`filter_map`** - Found in: `column_index_mapping.rs`
+- **`finalize_hashers`** - Found in: `hash_util.rs`
+- **`finish`** - Found in: `chunk_coalesce.rs`, `hash_util.rs`
+- **`finished_array_builders`** - Found in: `chunk_coalesce.rs`
+- **`first`** - Found in: `meta_addr.rs`
+- **`first_timestamp`** - Found in: `row_id.rs`
+- **`first_timestamps`** - Found in: `row_id.rs`
+- **`fixed_size`** - Found in: `row_serde.rs`
+- **`fixed_type`** - Found in: `memcmp_encoding.rs`
+- **`flatten`** - Found in: `column_index_mapping.rs`
+- **`floats_clone`** - Found in: `memcmp_encoding.rs`
+- **`fmt`** - Found in: `addr.rs`, `sort_util.rs`, `prost.rs`, `meta_addr.rs`, `column_index_mapping.rs`
+- **`fold`** - Found in: `sort_util.rs`
+- **`for`** - Found in: `memcmp_encoding.rs`, `chunk_coalesce.rs`, `stream_graph_visitor.rs`, `recursive.rs`, `prost.rs` (and 5 more)
+- **`for_all_scalar_int_variants`** - Found in: `scan_range.rs`
+- **`for_all_variants`** - Found in: `schema_check.rs`
+- **`for_each`** - Found in: `compress.rs`
+- **`format`** - Found in: `meta_addr.rs`
+- **`forward_user`** - Found in: `epoch.rs`
+- **`from`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `runtime.rs`, `addr.rs`, `sort_util.rs` (and 3 more)
+- **`from_bools`** - Found in: `sort_util.rs`
+- **`from_current_span`** - Found in: `tracing.rs`
+- **`from_fn`** - Found in: `row_id.rs`
+- **`from_http_headers`** - Found in: `tracing.rs`
+- **`from_index`** - Found in: `row_id.rs`
+- **`from_iter`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`from_micros`** - Found in: `row_id.rs`, `epoch.rs`
+- **`from_millis`** - Found in: `query_log.rs`, `addr.rs`, `row_id.rs`, `epoch.rs`
+- **`from_physical_time`** - Found in: `epoch.rs`
+- **`from_pretty`** - Found in: `chunk_coalesce.rs`
+- **`from_protobuf`** - Found in: `sort_util.rs`, `tracing.rs`, `column_index_mapping.rs`
+- **`from_rows`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`from_secs`** - Found in: `query_log.rs`, `addr.rs`, `epoch.rs`
+- **`from_span`** - Found in: `tracing.rs`
+- **`from_str`** - Found in: `addr.rs`, `meta_addr.rs`, `row_serde.rs`
+- **`from_unix_millis`** - Found in: `epoch.rs`
+- **`from_unix_millis_or_earliest`** - Found in: `epoch.rs`
+- **`from_utc_datetime`** - Found in: `epoch.rs`
+- **`from_w3c`** - Found in: `tracing.rs`
+- **`full_range`** - Found in: `scan_range.rs`
+- **`full_table_scan`** - Found in: `scan_range.rs`
+
+### G
+
+- **`GlobalApproxPercentile`** - Found in: `stream_graph_visitor.rs`
+- **`GlobalApproxPercentileBucketState`** - Found in: `stream_graph_visitor.rs`
+- **`GlobalApproxPercentileCountState`** - Found in: `stream_graph_visitor.rs`
+- **`GroupTopN`** - Found in: `stream_graph_visitor.rs`
+- **`gen_iter`** - Found in: `row_id.rs`
+- **`generic_partial_cmp`** - Found in: `sort_util.rs`
+- **`get`** - Found in: `scan_range.rs`, `sort_util.rs`, `tracing.rs`, `column_index_mapping.rs`
+- **`get_current_timestamp_ms`** - Found in: `row_id.rs`
+- **`get_data_types`** - Found in: `row_serde.rs`
+- **`get_dist_key_in_pk_indices`** - Found in: `scan_range.rs`
+- **`get_host`** - Found in: `addr.rs`
+- **`get_ident`** - Found in: `sort_util.rs`, `schema_check.rs`
+- **`get_or_insert_with`** - Found in: `tracing.rs`
+- **`get_order_type`** - Found in: `sort_util.rs`
+- **`get_order_types`** - Found in: `row_serde.rs`
+- **`get_port`** - Found in: `addr.rs`
+
+### H
+
+- **`HashAgg`** - Found in: `stream_graph_visitor.rs`
+- **`HashAggCall`** - Found in: `stream_graph_visitor.rs`
+- **`HashAggDedupForCol`** - Found in: `stream_graph_visitor.rs`
+- **`HashAggState`** - Found in: `stream_graph_visitor.rs`
+- **`HashJoin`** - Found in: `stream_graph_visitor.rs`
+- **`HashJoinDegreeLeft`** - Found in: `stream_graph_visitor.rs`
+- **`HashJoinDegreeRight`** - Found in: `stream_graph_visitor.rs`
+- **`HashJoinLeft`** - Found in: `stream_graph_visitor.rs`
+- **`HashJoinRight`** - Found in: `stream_graph_visitor.rs`
+- **`HashMap`** - Found in: `cluster_limit.rs`, `tracing.rs`
+- **`Hasher`** - Found in: `hash_util.rs`
+- **`HeaderMap`** - Found in: `tracing.rs`
+- **`HeapElem`** - Found in: `sort_util.rs`
+- **`High`** - Found in: `epoch.rs`
+- **`HostAddr`** - Found in: `addr.rs`
+- **`handle_bound`** - Found in: `scan_range.rs`
+- **`hard_limit`** - Found in: `cluster_limit.rs`
+- **`has_eq_conds`** - Found in: `scan_range.rs`
+- **`hash_util`** - Found in: `mod.rs`
+- **`host`** - Found in: `addr.rs`
+
+### I
+
+- **`Included`** - Found in: `scan_range.rs`
+- **`InstrumentStream`** - Found in: `tracing.rs`
+- **`Int16`** - Found in: `sort_util.rs`, `row_serde.rs`
+- **`Int32`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`
+- **`Int64`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs`
+- **`Interval`** - Found in: `sort_util.rs`, `row_serde.rs`
+- **`IntoIter`** - Found in: `memcmp_encoding.rs`
+- **`IntoIterator`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `schema_check.rs`, `row_id.rs`, `column_index_mapping.rs`
+- **`InvalidTagEncoding`** - Found in: `memcmp_encoding.rs`
+- **`InvalidUri`** - Found in: `meta_addr.rs`
+- **`Item`** - Found in: `memcmp_encoding.rs`, `chunk_coalesce.rs`, `tracing.rs`
+- **`identity`** - Found in: `column_index_mapping.rs`
+- **`identity_or_none`** - Found in: `column_index_mapping.rs`
+- **`ilog2`** - Found in: `row_id.rs`
+- **`impl_split_small_range`** - Found in: `scan_range.rs`
+- **`inc_epoch`** - Found in: `epoch.rs`
+- **`inc_for_test`** - Found in: `epoch.rs`
+- **`index`** - Found in: `row_serde.rs`
+- **`infinity`** - Found in: `memcmp_encoding.rs`
+- **`inflight_barrier_traces`** - Found in: `prost.rs`
+- **`inject_context`** - Found in: `tracing.rs`
+- **`inline`** - Found in: `sort_util.rs`, `recursive.rs`
+- **`input_chunk`** - Found in: `chunk_coalesce.rs`
+- **`input_data_type`** - Found in: `memcmp_encoding.rs`
+- **`input_row_idx`** - Found in: `chunk_coalesce.rs`
+- **`input_schema`** - Found in: `sort_util.rs`
+- **`insert`** - Found in: `prost.rs`, `tracing.rs`
+- **`instrument`** - Found in: `tracing.rs`
+- **`instrument_with`** - Found in: `tracing.rs`
+- **`intermediate_state_table`** - Found in: `stream_graph_visitor.rs`
+- **`internal_tables_only`** - Found in: `stream_graph_visitor.rs`
+- **`into`** - Found in: `cluster_limit.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs` (and 1 more)
+- **`into_boxed_slice`** - Found in: `memcmp_encoding.rs`
+- **`into_float32`** - Found in: `memcmp_encoding.rs`
+- **`into_inner`** - Found in: `memcmp_encoding.rs`, `tracing.rs`
+- **`into_iter`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs` (and 3 more)
+- **`into_parts`** - Found in: `column_index_mapping.rs`
+- **`into_url_parse`** - Found in: `meta_addr.rs`
+- **`into_vec`** - Found in: `memcmp_encoding.rs`
+- **`inverse`** - Found in: `column_index_mapping.rs`
+- **`is_ascending`** - Found in: `scan_range.rs`, `sort_util.rs`
+- **`is_catching_unwind`** - Found in: `panic.rs`
+- **`is_compacted`** - Found in: `chunk_coalesce.rs`
+- **`is_compatibility_max_epoch`** - Found in: `epoch.rs`
+- **`is_descending`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`
+- **`is_empty`** - Found in: `scan_range.rs`, `compress.rs`, `chunk_coalesce.rs`, `stream_graph_visitor.rs`, `prost.rs` (and 2 more)
+- **`is_err`** - Found in: `addr.rs`, `panic.rs`, `meta_addr.rs`
+- **`is_full_range`** - Found in: `scan_range.rs`
+- **`is_full_table_scan`** - Found in: `scan_range.rs`
+- **`is_gt`** - Found in: `scan_range.rs`
+- **`is_identity`** - Found in: `column_index_mapping.rs`
+- **`is_injective`** - Found in: `column_index_mapping.rs`
+- **`is_local_address`** - Found in: `addr.rs`
+- **`is_max_epoch`** - Found in: `epoch.rs`
+- **`is_none`** - Found in: `scan_range.rs`, `chunk_coalesce.rs`, `column_index_mapping.rs`
+- **`is_ok`** - Found in: `panic.rs`
+- **`is_overlap`** - Found in: `scan_range.rs`
+- **`is_ready`** - Found in: `tracing.rs`
+- **`is_some`** - Found in: `chunk_coalesce.rs`, `column_index_mapping.rs`
+- **`is_sorted`** - Found in: `memcmp_encoding.rs`
+- **`iter`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `compress.rs`, `chunk_coalesce.rs` (and 6 more)
+- **`iter_mut`** - Found in: `memcmp_encoding.rs`, `chunk_coalesce.rs`, `stream_graph_visitor.rs`
+- **`iter_util`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `compress.rs`, `chunk_coalesce.rs`, `mod.rs` (and 1 more)
+
+### J
+
+- **`join`** - Found in: `column_index_mapping.rs`
+- **`jvm_stack_traces`** - Found in: `prost.rs`
+
+### L
+
+- **`LAST`** - Found in: `memcmp_encoding.rs`
+- **`LazyLock`** - Found in: `query_log.rs`, `epoch.rs`
+- **`List`** - Found in: `sort_util.rs`, `meta_addr.rs`
+- **`ListValue`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`LoadBalance`** - Found in: `meta_addr.rs`
+- **`LocalKey`** - Found in: `recursive.rs`
+- **`last`** - Found in: `compress.rs`
+- **`last_idx`** - Found in: `compress.rs`
+- **`last_max`** - Found in: `recursive.rs`
+- **`last_row_id`** - Found in: `row_id.rs`
+- **`last_timestamp`** - Found in: `row_id.rs`
+- **`last_timestamp_ms`** - Found in: `row_id.rs`
+- **`left`** - Found in: `schema_check.rs`
+- **`left_array_builder`** - Found in: `chunk_coalesce.rs`
+- **`left_arrays`** - Found in: `chunk_coalesce.rs`
+- **`left_degree_table`** - Found in: `stream_graph_visitor.rs`
+- **`left_end`** - Found in: `scan_range.rs`
+- **`left_end_vec`** - Found in: `scan_range.rs`
+- **`left_row_id`** - Found in: `chunk_coalesce.rs`
+- **`left_start`** - Found in: `scan_range.rs`
+- **`left_start_vec`** - Found in: `scan_range.rs`
+- **`left_table`** - Found in: `stream_graph_visitor.rs`
+- **`len`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `compress.rs`, `chunk_coalesce.rs` (and 5 more)
+- **`length`** - Found in: `memcmp_encoding.rs`
+- **`let`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `compress.rs`, `chunk_coalesce.rs` (and 1 more)
+- **`lhs_array`** - Found in: `sort_util.rs`
+- **`lhs_data_chunk`** - Found in: `sort_util.rs`
+- **`lhs_encoded_chunk`** - Found in: `sort_util.rs`
+- **`lhs_idx`** - Found in: `sort_util.rs`
+- **`lhs_inner`** - Found in: `sort_util.rs`
+- **`list_none`** - Found in: `memcmp_encoding.rs`
+- **`log_store_table`** - Found in: `stream_graph_visitor.rs`
+- **`long_original_data`** - Found in: `compress.rs`
+- **`lower_bound`** - Found in: `scan_range.rs`
+
+### M
+
+- **`ManuallyDrop`** - Found in: `runtime.rs`
+- **`Map`** - Found in: `memcmp_encoding.rs`
+- **`Materialize`** - Found in: `stream_graph_visitor.rs`
+- **`MaterializedExprs`** - Found in: `stream_graph_visitor.rs`
+- **`MaterializedInputState`** - Found in: `stream_graph_visitor.rs`
+- **`MemcmpEncoded`** - Found in: `memcmp_encoding.rs`
+- **`MetaAddressStrategy`** - Found in: `meta_addr.rs`
+- **`MetaAddressStrategyParseError`** - Found in: `meta_addr.rs`
+- **`MultipleLoadBalance`** - Found in: `meta_addr.rs`
+- **`macro_export`** - Found in: `recursive.rs`
+- **`macro_rules`** - Found in: `scan_range.rs`, `stream_graph_visitor.rs`, `recursive.rs`, `schema_check.rs`, `row_id.rs`
+- **`make_span`** - Found in: `tracing.rs`
+- **`map`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `query_log.rs`, `sort_util.rs`, `memcmp_encoding.rs` (and 7 more)
+- **`map_err`** - Found in: `meta_addr.rs`
+- **`map_or`** - Found in: `column_index_mapping.rs`
+- **`mapping_pairs`** - Found in: `column_index_mapping.rs`
+- **`match`** - Found in: `scan_range.rs`, `sort_util.rs`, `schema_check.rs`
+- **`max`** - Found in: `recursive.rs`, `column_index_mapping.rs`
+- **`max_by_key`** - Found in: `column_index_mapping.rs`
+- **`max_delay`** - Found in: `addr.rs`
+- **`max_gap`** - Found in: `scan_range.rs`
+- **`maybe_grow`** - Found in: `recursive.rs`
+- **`memcmp_encoding`** - Found in: `memcmp_encoding.rs`, `mod.rs`, `row_serde.rs`
+- **`memcmp_list_none`** - Found in: `memcmp_encoding.rs`
+- **`memcmp_none`** - Found in: `memcmp_encoding.rs`
+- **`memcmp_serialize`** - Found in: `row_serde.rs`
+- **`memcmp_struct_none`** - Found in: `memcmp_encoding.rs`
+- **`memo_table`** - Found in: `stream_graph_visitor.rs`
+- **`merge_other`** - Found in: `prost.rs`
+- **`meta_addr`** - Found in: `mod.rs`, `meta_addr.rs`
+- **`min`** - Found in: `scan_range.rs`, `chunk_coalesce.rs`
+- **`mismatched`** - Found in: `schema_check.rs`
+- **`monitor_service`** - Found in: `prost.rs`
+- **`must_use`** - Found in: `chunk_coalesce.rs`, `row_serde.rs`, `epoch.rs`, `column_index_mapping.rs`
+
+### N
+
+- **`NegativeInf`** - Found in: `row_serde.rs`
+- **`NodeBody`** - Found in: `stream_graph_visitor.rs`
+- **`Now`** - Found in: `stream_graph_visitor.rs`
+- **`NullsAre`** - Found in: `sort_util.rs`
+- **`NumberPrefix`** - Found in: `pretty_bytes.rs`
+- **`naive_utc`** - Found in: `epoch.rs`
+- **`name`** - Found in: `row_id.rs`
+- **`name_mul`** - Found in: `row_id.rs`
+- **`nan`** - Found in: `memcmp_encoding.rs`
+- **`neg`** - Found in: `memcmp_encoding.rs`
+- **`neg_infinity`** - Found in: `memcmp_encoding.rs`
+- **`neg_zero`** - Found in: `memcmp_encoding.rs`
+- **`new`** - Found in: `scan_range.rs`, `runtime.rs`, `query_log.rs`, `sort_util.rs`, `memcmp_encoding.rs` (and 10 more)
+- **`new_checked`** - Found in: `chunk_coalesce.rs`
+- **`new_left`** - Found in: `scan_range.rs`
+- **`new_offset`** - Found in: `chunk_coalesce.rs`
+- **`new_return_offset`** - Found in: `chunk_coalesce.rs`
+- **`new_right`** - Found in: `scan_range.rs`
+- **`new_test_epoch`** - Found in: `epoch.rs`
+- **`next`** - Found in: `addr.rs`, `sort_util.rs`, `chunk_coalesce.rs`, `row_id.rs`, `epoch.rs`
+- **`next_batch`** - Found in: `row_id.rs`
+- **`next_epoch`** - Found in: `epoch.rs`
+- **`next_power_of_two`** - Found in: `row_id.rs`
+- **`next_row_id_in_current_timestamp`** - Found in: `row_id.rs`
+- **`node_body`** - Found in: `stream_graph_visitor.rs`
+- **`node_inner`** - Found in: `stream_graph_visitor.rs`
+- **`none`** - Found in: `tracing.rs`
+- **`not`** - Found in: `runtime.rs`, `panic.rs`, `recursive.rs`, `row_id.rs`, `epoch.rs`
+- **`now`** - Found in: `epoch.rs`
+- **`null_tag`** - Found in: `memcmp_encoding.rs`
+- **`null_tag_none`** - Found in: `memcmp_encoding.rs`
+- **`null_tag_some`** - Found in: `memcmp_encoding.rs`
+- **`nulls_are`** - Found in: `sort_util.rs`
+- **`nulls_are_first`** - Found in: `sort_util.rs`
+- **`nulls_are_largest`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`nulls_are_last`** - Found in: `sort_util.rs`
+- **`nulls_are_smallest`** - Found in: `sort_util.rs`
+- **`nulls_first`** - Found in: `sort_util.rs`
+- **`nulls_last`** - Found in: `sort_util.rs`
+- **`num_bytes`** - Found in: `pretty_bytes.rs`
+- **`num_columns`** - Found in: `chunk_coalesce.rs`
+- **`num_rows_to_append`** - Found in: `chunk_coalesce.rs`
+- **`num_traits`** - Found in: `memcmp_encoding.rs`
+- **`number_prefix`** - Found in: `pretty_bytes.rs`
+
+### O
+
+- **`Occupied`** - Found in: `prost.rs`
+- **`OpenTelemetrySpanExt`** - Found in: `tracing.rs`
+- **`OrderType`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `row_serde.rs`
+- **`OrderedRowSerde`** - Found in: `row_serde.rs`
+- **`OsStr`** - Found in: `env_var.rs`
+- **`OverWindow`** - Found in: `stream_graph_visitor.rs`
+- **`Owned`** - Found in: `row_serde.rs`
+- **`OwnedRow`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `row_serde.rs`
+- **`old`** - Found in: `panic.rs`
+- **`old_offset`** - Found in: `chunk_coalesce.rs`
+- **`one`** - Found in: `memcmp_encoding.rs`
+- **`opentelemetry_sdk`** - Found in: `tracing.rs`
+- **`order_col_indices`** - Found in: `memcmp_encoding.rs`
+- **`order_type`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`order_types`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `row_serde.rs`
+- **`order_types_iter`** - Found in: `sort_util.rs`
+- **`original_data`** - Found in: `compress.rs`
+- **`original_indices`** - Found in: `compress.rs`
+- **`output`** - Found in: `prost.rs`
+- **`output_chunk`** - Found in: `chunk_coalesce.rs`
+- **`output_chunks`** - Found in: `chunk_coalesce.rs`
+- **`owned_row`** - Found in: `memcmp_encoding.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `scan_range.rs`, `addr.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `compress.rs` (and 3 more)
+- **`PartialOrd`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `epoch.rs`
+- **`PbActorCountPerParallelism`** - Found in: `cluster_limit.rs`
+- **`PbBound`** - Found in: `scan_range.rs`
+- **`PbClusterLimit`** - Found in: `cluster_limit.rs`
+- **`PbColIndexMapping`** - Found in: `column_index_mapping.rs`
+- **`PbColumnOrder`** - Found in: `sort_util.rs`
+- **`PbDirection`** - Found in: `sort_util.rs`
+- **`PbHostAddress`** - Found in: `addr.rs`
+- **`PbLimit`** - Found in: `cluster_limit.rs`
+- **`PbNullsAre`** - Found in: `sort_util.rs`
+- **`PbOrderType`** - Found in: `sort_util.rs`
+- **`PbScanRange`** - Found in: `scan_range.rs`
+- **`PbWorkerActorCount`** - Found in: `cluster_limit.rs`
+- **`PositiveInf`** - Found in: `row_serde.rs`
+- **`Prefixed`** - Found in: `pretty_bytes.rs`
+- **`Propagator`** - Found in: `tracing.rs`
+- **`parse`** - Found in: `query_log.rs`, `addr.rs`, `meta_addr.rs`
+- **`parse_display`** - Found in: `sort_util.rs`, `epoch.rs`
+- **`parsed_result`** - Found in: `meta_addr.rs`
+- **`partial_cmp`** - Found in: `sort_util.rs`
+- **`partial_cmp_by`** - Found in: `sort_util.rs`
+- **`partial_cmp_datum`** - Found in: `sort_util.rs`
+- **`partial_cmp_datum_iter`** - Found in: `sort_util.rs`
+- **`partial_cmp_rows`** - Found in: `sort_util.rs`
+- **`pb_actor_count_per_parallelism`** - Found in: `cluster_limit.rs`
+- **`pb_limit`** - Found in: `cluster_limit.rs`
+- **`pb_worker_actor_count`** - Found in: `cluster_limit.rs`
+- **`peekable`** - Found in: `meta_addr.rs`
+- **`peer_addr`** - Found in: `addr.rs`
+- **`pgwire_query_log`** - Found in: `query_log.rs`
+- **`pgwire_root_span`** - Found in: `query_log.rs`
+- **`pgwire_slow_query_log`** - Found in: `query_log.rs`
+- **`physical_now`** - Found in: `epoch.rs`
+- **`physical_time`** - Found in: `epoch.rs`
+- **`pin_project`** - Found in: `tracing.rs`
+- **`pin_project_lite`** - Found in: `tracing.rs`
+- **`poll_next`** - Found in: `tracing.rs`
+- **`port`** - Found in: `addr.rs`
+- **`position`** - Found in: `memcmp_encoding.rs`
+- **`prefix`** - Found in: `row_serde.rs`
+- **`prefix_len`** - Found in: `row_serde.rs`
+- **`prefix_slice`** - Found in: `row_serde.rs`
+- **`pretty_bytes`** - Found in: `mod.rs`
+- **`prev_epoch`** - Found in: `epoch.rs`
+- **`prev_physical_time`** - Found in: `epoch.rs`
+- **`project`** - Found in: `memcmp_encoding.rs`, `tracing.rs`
+- **`pub`** - Found in: `memcmp_encoding.rs`
+- **`push`** - Found in: `scan_range.rs`, `memcmp_encoding.rs`, `compress.rs`, `chunk_coalesce.rs`, `row_serde.rs`
+- **`put`** - Found in: `column_index_mapping.rs`
+
+### Q
+
+- **`query_log`** - Found in: `mod.rs`
+
+### R
+
+- **`RangeBounds`** - Found in: `scan_range.rs`
+- **`RefCell`** - Found in: `recursive.rs`
+- **`RefItem`** - Found in: `sort_util.rs`
+- **`RisingWave`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `runtime.rs`, `functional.rs`, `query_log.rs` (and 22 more)
+- **`RowExt`** - Found in: `memcmp_encoding.rs`
+- **`RowId`** - Found in: `row_id.rs`
+- **`RowIdGenerator`** - Found in: `row_id.rs`
+- **`range_left`** - Found in: `scan_range.rs`
+- **`range_overlap_check`** - Found in: `scan_range.rs`
+- **`range_right`** - Found in: `scan_range.rs`
+- **`recurse`** - Found in: `recursive.rs`
+- **`recursion`** - Found in: `recursive.rs`
+- **`relative_time_ms`** - Found in: `epoch.rs`
+- **`remaining_cols`** - Found in: `column_index_mapping.rs`
+- **`removed_cols`** - Found in: `column_index_mapping.rs`
+- **`reset`** - Found in: `recursive.rs`
+- **`resize`** - Found in: `compress.rs`
+- **`resource_util`** - Found in: `mod.rs`
+- **`returned_input`** - Found in: `chunk_coalesce.rs`
+- **`returned_input_chunk`** - Found in: `chunk_coalesce.rs`
+- **`returns`** - Found in: `sort_util.rs`
+- **`reverse`** - Found in: `scan_range.rs`, `sort_util.rs`
+- **`rhs_array`** - Found in: `sort_util.rs`
+- **`rhs_data_chunk`** - Found in: `sort_util.rs`
+- **`rhs_encoded_chunk`** - Found in: `sort_util.rs`
+- **`rhs_idx`** - Found in: `sort_util.rs`
+- **`rhs_inner`** - Found in: `sort_util.rs`
+- **`right`** - Found in: `schema_check.rs`
+- **`right_array_builder`** - Found in: `chunk_coalesce.rs`
+- **`right_arrays`** - Found in: `chunk_coalesce.rs`
+- **`right_degree_table`** - Found in: `stream_graph_visitor.rs`
+- **`right_end`** - Found in: `scan_range.rs`
+- **`right_end_vec`** - Found in: `scan_range.rs`
+- **`right_row_id`** - Found in: `chunk_coalesce.rs`
+- **`right_start`** - Found in: `scan_range.rs`
+- **`right_start_before_left_start`** - Found in: `scan_range.rs`
+- **`right_start_vec`** - Found in: `scan_range.rs`
+- **`right_table`** - Found in: `stream_graph_visitor.rs`
+- **`risingwave_common`** - Found in: `sort_util.rs`
+- **`risingwave_common_estimate_size`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`risingwave_dt`** - Found in: `epoch.rs`
+- **`risingwave_frontend`** - Found in: `column_index_mapping.rs`
+- **`risingwave_pb`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `addr.rs`, `sort_util.rs`, `stream_graph_visitor.rs` (and 2 more)
+- **`risingwave_rt`** - Found in: `panic.rs`
+- **`risingwave_st`** - Found in: `epoch.rs`
+- **`row_at`** - Found in: `chunk_coalesce.rs`
+- **`row_bytes`** - Found in: `row_serde.rs`
+- **`row_data`** - Found in: `memcmp_encoding.rs`
+- **`row_id`** - Found in: `chunk_coalesce.rs`, `mod.rs`, `row_id.rs`
+- **`row_ids`** - Found in: `row_id.rs`
+- **`row_idx`** - Found in: `chunk_coalesce.rs`
+- **`row_serde`** - Found in: `mod.rs`
+- **`row_value_encode_decode`** - Found in: `memcmp_encoding.rs`
+- **`rpc_traces`** - Found in: `prost.rs`
+- **`rusty_fork`** - Found in: `panic.rs`
+- **`rusty_fork_test`** - Found in: `panic.rs`
+- **`rw_catch_unwind`** - Found in: `panic.rs`
+- **`rw_iter_util`** - Found in: `mod.rs`
+- **`rw_resource_util`** - Found in: `mod.rs`
+
+### S
+
+- **`SameOrElseExt`** - Found in: `functional.rs`
+- **`ScalarImpl`** - Found in: `scan_range.rs`, `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs` (and 1 more)
+- **`ScanRange`** - Found in: `scan_range.rs`
+- **`Self`** - Found in: `runtime.rs`, `memcmp_encoding.rs`, `tracing.rs`, `epoch.rs`
+- **`SimpleAgg`** - Found in: `stream_graph_visitor.rs`
+- **`SimpleAggCall`** - Found in: `stream_graph_visitor.rs`
+- **`SimpleAggDedupForCol`** - Found in: `stream_graph_visitor.rs`
+- **`SimpleAggState`** - Found in: `stream_graph_visitor.rs`
+- **`Sink`** - Found in: `stream_graph_visitor.rs`
+- **`SliceRandom`** - Found in: `memcmp_encoding.rs`
+- **`SlicedDataChunk`** - Found in: `chunk_coalesce.rs`
+- **`SocketAddr`** - Found in: `addr.rs`
+- **`Some`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `addr.rs`, `sort_util.rs`, `memcmp_encoding.rs` (and 9 more)
+- **`Sort`** - Found in: `stream_graph_visitor.rs`
+- **`Source`** - Found in: `stream_graph_visitor.rs`
+- **`SourceBackfill`** - Found in: `stream_graph_visitor.rs`
+- **`StackTraceResponse`** - Found in: `prost.rs`
+- **`StackTraceResponseExt`** - Found in: `prost.rs`
+- **`StackTraceResponseOutput`** - Found in: `prost.rs`
+- **`Standalone`** - Found in: `pretty_bytes.rs`
+- **`StreamCdcScan`** - Found in: `stream_graph_visitor.rs`
+- **`StreamFragment`** - Found in: `stream_graph_visitor.rs`
+- **`StreamFsFetch`** - Found in: `stream_graph_visitor.rs`
+- **`StreamNode`** - Found in: `stream_graph_visitor.rs`
+- **`StreamScan`** - Found in: `stream_graph_visitor.rs`
+- **`StreamSyncLogStore`** - Found in: `stream_graph_visitor.rs`
+- **`Struct`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`StructType`** - Found in: `sort_util.rs`
+- **`StructValue`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`SyncLogStore`** - Found in: `stream_graph_visitor.rs`
+- **`SystemTime`** - Found in: `row_id.rs`, `epoch.rs`
+- **`same_or_else`** - Found in: `functional.rs`
+- **`saturating_mul`** - Found in: `cluster_limit.rs`
+- **`saturating_sub`** - Found in: `epoch.rs`
+- **`scalar_ref`** - Found in: `schema_check.rs`
+- **`scan_range`** - Found in: `scan_range.rs`, `mod.rs`
+- **`schema_check`** - Found in: `mod.rs`, `schema_check.rs`
+- **`scope`** - Found in: `panic.rs`, `epoch.rs`
+- **`sequence_bit`** - Found in: `row_id.rs`
+- **`sequence_upper_bound`** - Found in: `row_id.rs`
+- **`serialize`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`serialize_datum`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`serialize_datum_in_composite`** - Found in: `memcmp_encoding.rs`
+- **`serialize_datum_into`** - Found in: `scan_range.rs`
+- **`serialize_datums`** - Found in: `row_serde.rs`
+- **`server_addr`** - Found in: `addr.rs`
+- **`set_hook`** - Found in: `panic.rs`
+- **`set_panic_hook`** - Found in: `panic.rs`
+- **`set_parent`** - Found in: `tracing.rs`
+- **`set_reverse`** - Found in: `memcmp_encoding.rs`
+- **`shift_with_offset`** - Found in: `sort_util.rs`
+- **`should`** - Found in: `sort_util.rs`
+- **`should_implement_trait`** - Found in: `row_id.rs`
+- **`should_panic`** - Found in: `panic.rs`
+- **`shuffle`** - Found in: `memcmp_encoding.rs`
+- **`shutdown_background`** - Found in: `runtime.rs`
+- **`size_of`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`skip`** - Found in: `chunk_coalesce.rs`
+- **`skip_bytes`** - Found in: `memcmp_encoding.rs`
+- **`sleep`** - Found in: `addr.rs`, `row_id.rs`
+- **`soft_limit`** - Found in: `cluster_limit.rs`
+- **`sort`** - Found in: `memcmp_encoding.rs`, `row_serde.rs`
+- **`sort_util`** - Found in: `scan_range.rs`, `memcmp_encoding.rs`, `mod.rs`, `row_serde.rs`
+- **`sorted_by_key`** - Found in: `stream_graph_visitor.rs`
+- **`source_inner`** - Found in: `stream_graph_visitor.rs`
+- **`source_num`** - Found in: `column_index_mapping.rs`
+- **`source_size`** - Found in: `column_index_mapping.rs`
+- **`spin_loop`** - Found in: `row_id.rs`, `epoch.rs`
+- **`split`** - Found in: `meta_addr.rs`
+- **`split_last`** - Found in: `row_id.rs`
+- **`split_small_range`** - Found in: `scan_range.rs`
+- **`src_size`** - Found in: `column_index_mapping.rs`
+- **`start_bound`** - Found in: `scan_range.rs`
+- **`state_table`** - Found in: `stream_graph_visitor.rs`
+- **`stream_fragment_graph`** - Found in: `stream_graph_visitor.rs`
+- **`stream_graph_visitor`** - Found in: `mod.rs`
+- **`stream_node`** - Found in: `stream_graph_visitor.rs`
+- **`stream_plan`** - Found in: `stream_graph_visitor.rs`
+- **`strip_prefix`** - Found in: `meta_addr.rs`
+- **`struct_none`** - Found in: `memcmp_encoding.rs`
+- **`subtract_ms`** - Found in: `epoch.rs`
+- **`suffix_name`** - Found in: `schema_check.rs`
+- **`sum`** - Found in: `sort_util.rs`, `recursive.rs`
+- **`swap`** - Found in: `chunk_coalesce.rs`
+- **`sync_scope`** - Found in: `panic.rs`
+
+### T
+
+- **`TODO`** - Found in: `sort_util.rs`, `row_serde.rs`, `column_index_mapping.rs`
+- **`TableDistribution`** - Found in: `scan_range.rs`
+- **`Target`** - Found in: `runtime.rs`, `memcmp_encoding.rs`, `prost.rs`
+- **`TaskLocalFuture`** - Found in: `panic.rs`
+- **`TemporalJoin`** - Found in: `stream_graph_visitor.rs`
+- **`TemporalJoinMemo`** - Found in: `stream_graph_visitor.rs`
+- **`TextMapPropagator`** - Found in: `tracing.rs`
+- **`Time`** - Found in: `sort_util.rs`
+- **`TimeZone`** - Found in: `epoch.rs`
+- **`Timestamp`** - Found in: `sort_util.rs`, `row_serde.rs`
+- **`ToDatumRef`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs`
+- **`ToSocketAddrs`** - Found in: `addr.rs`
+- **`TopN`** - Found in: `stream_graph_visitor.rs`
+- **`TraceContextPropagator`** - Found in: `tracing.rs`
+- **`TracingContext`** - Found in: `tracing.rs`
+- **`Tracker`** - Found in: `recursive.rs`
+- **`TryFrom`** - Found in: `addr.rs`
+- **`TypeUrl`** - Found in: `prost.rs`
+- **`table_distribution`** - Found in: `scan_range.rs`
+- **`take`** - Found in: `runtime.rs`, `chunk_coalesce.rs`, `row_id.rs`
+- **`take_hook`** - Found in: `panic.rs`
+- **`tar_exists`** - Found in: `column_index_mapping.rs`
+- **`tar_value`** - Found in: `column_index_mapping.rs`
+- **`target_max`** - Found in: `column_index_mapping.rs`
+- **`target_size`** - Found in: `column_index_mapping.rs`
+- **`task_local`** - Found in: `panic.rs`, `epoch.rs`
+- **`test_append_chunk`** - Found in: `chunk_coalesce.rs`
+- **`test_append_chunk_iter`** - Found in: `chunk_coalesce.rs`
+- **`test_append_chunk_with_bitmap`** - Found in: `chunk_coalesce.rs`
+- **`test_append_one_row_from_array_elements`** - Found in: `chunk_coalesce.rs`
+- **`test_async_rw`** - Found in: `panic.rs`
+- **`test_bytes_convert`** - Found in: `pretty_bytes.rs`
+- **`test_compare_all_types`** - Found in: `sort_util.rs`
+- **`test_compare_datum`** - Found in: `sort_util.rs`
+- **`test_compare_rows`** - Found in: `sort_util.rs`
+- **`test_compare_rows_in_chunk`** - Found in: `sort_util.rs`
+- **`test_composite`** - Found in: `column_index_mapping.rs`
+- **`test_compress`** - Found in: `compress.rs`
+- **`test_consume_all`** - Found in: `chunk_coalesce.rs`
+- **`test_convert_to_range`** - Found in: `scan_range.rs`
+- **`test_decode_row`** - Found in: `memcmp_encoding.rs`
+- **`test_deserialize_with_column_indices`** - Found in: `row_serde.rs`
+- **`test_encode_chunk`** - Found in: `memcmp_encoding.rs`
+- **`test_encode_row`** - Found in: `memcmp_encoding.rs`
+- **`test_encoding_data_size`** - Found in: `row_serde.rs`
+- **`test_epoch`** - Found in: `epoch.rs`
+- **`test_epoch_generate`** - Found in: `epoch.rs`
+- **`test_fearless_recursion`** - Found in: `recursive.rs`
+- **`test_generator_multiple_vnodes_with_vnode_count`** - Found in: `row_id.rs`
+- **`test_generator_with_vnode_count`** - Found in: `row_id.rs`
+- **`test_host_addr_convert`** - Found in: `addr.rs`
+- **`test_identity`** - Found in: `column_index_mapping.rs`
+- **`test_is_local_address`** - Found in: `addr.rs`
+- **`test_issue_legacy_2057_ordered_float_memcomparable`** - Found in: `memcmp_encoding.rs`
+- **`test_max`** - Found in: `row_id.rs`
+- **`test_max_mul`** - Found in: `row_id.rs`
+- **`test_memcomparable`** - Found in: `memcmp_encoding.rs`
+- **`test_memcomparable_lists`** - Found in: `memcmp_encoding.rs`
+- **`test_memcomparable_structs`** - Found in: `memcmp_encoding.rs`
+- **`test_order_type`** - Found in: `sort_util.rs`
+- **`test_ordered_row_deserializer`** - Found in: `row_serde.rs`
+- **`test_ordered_row_serializer`** - Found in: `row_serde.rs`
+- **`test_parse_meta_addr`** - Found in: `meta_addr.rs`
+- **`test_partial_compare_datum`** - Found in: `sort_util.rs`
+- **`test_partial_compare_rows`** - Found in: `sort_util.rs`
+- **`test_prelude`** - Found in: `chunk_coalesce.rs`
+- **`test_range_overlap_check`** - Found in: `scan_range.rs`
+- **`test_risingwave_system_time`** - Found in: `epoch.rs`
+- **`test_shift_0`** - Found in: `column_index_mapping.rs`
+- **`test_shift_0_source`** - Found in: `column_index_mapping.rs`
+- **`test_subtract_ms`** - Found in: `epoch.rs`
+- **`test_sync_not_work`** - Found in: `panic.rs`
+- **`test_sync_rw`** - Found in: `panic.rs`
+- **`test_vnode_not_prefix`** - Found in: `scan_range.rs`
+- **`test_vnode_prefix`** - Found in: `scan_range.rs`
+- **`then`** - Found in: `chunk_coalesce.rs`
+- **`thiserror_ext`** - Found in: `addr.rs`, `meta_addr.rs`
+- **`thread_local`** - Found in: `recursive.rs`
+- **`thread_rng`** - Found in: `memcmp_encoding.rs`
+- **`timepoint`** - Found in: `epoch.rs`
+- **`to_be_bytes`** - Found in: `row_serde.rs`
+- **`to_datum_ref`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`to_http_headers`** - Found in: `tracing.rs`
+- **`to_index`** - Found in: `row_id.rs`
+- **`to_owned`** - Found in: `pretty_bytes.rs`, `tracing.rs`
+- **`to_parts`** - Found in: `column_index_mapping.rs`
+- **`to_protobuf`** - Found in: `scan_range.rs`, `addr.rs`, `sort_util.rs`, `tracing.rs`, `column_index_mapping.rs`
+- **`to_report_string`** - Found in: `addr.rs`
+- **`to_socket_addrs`** - Found in: `addr.rs`
+- **`to_str`** - Found in: `tracing.rs`
+- **`to_string`** - Found in: `addr.rs`
+- **`to_update`** - Found in: `row_id.rs`
+- **`to_vec`** - Found in: `row_serde.rs`
+- **`to_w3c`** - Found in: `tracing.rs`
+- **`tokio_retry`** - Found in: `addr.rs`
+- **`tokio_util`** - Found in: `mod.rs`
+- **`tracing_futures`** - Found in: `tracing.rs`
+- **`tracing_opentelemetry`** - Found in: `tracing.rs`
+- **`try_collect`** - Found in: `memcmp_encoding.rs`, `meta_addr.rs`
+- **`try_compute_vnode`** - Found in: `scan_range.rs`
+- **`try_compute_vnode_by_pk_prefix`** - Found in: `scan_range.rs`
+- **`try_fold`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`
+- **`try_for_each`** - Found in: `memcmp_encoding.rs`
+- **`try_from`** - Found in: `addr.rs`, `tracing.rs`, `column_index_mapping.rs`
+- **`try_into`** - Found in: `sort_util.rs`, `chunk_coalesce.rs`, `column_index_mapping.rs`
+- **`try_map`** - Found in: `column_index_mapping.rs`
+- **`try_map_all`** - Found in: `column_index_mapping.rs`
+- **`try_resolve_dns`** - Found in: `addr.rs`
+- **`try_update_timestamp`** - Found in: `row_id.rs`
+- **`try_with`** - Found in: `panic.rs`, `epoch.rs`
+- **`two_side_bound`** - Found in: `scan_range.rs`
+- **`twox_hash`** - Found in: `hash_util.rs`
+- **`type`** - Found in: `sort_util.rs`, `row_id.rs`
+- **`type_name`** - Found in: `scan_range.rs`
+- **`type_url`** - Found in: `prost.rs`
+- **`types`** - Found in: `memcmp_encoding.rs`
+
+### U
+
+- **`UnwindSafe`** - Found in: `panic.rs`
+- **`UrlParse`** - Found in: `meta_addr.rs`
+- **`Utf8`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `row_serde.rs`
+- **`union`** - Found in: `column_index_mapping.rs`
+- **`unique`** - Found in: `row_id.rs`
+- **`unnamed`** - Found in: `sort_util.rs`
+- **`unnecessary_fallible_conversions`** - Found in: `sort_util.rs`
+- **`unused_async`** - Found in: `row_id.rs`
+- **`unwind`** - Found in: `panic.rs`
+- **`unwrap`** - Found in: `scan_range.rs`, `cluster_limit.rs`, `addr.rs`, `sort_util.rs`, `memcmp_encoding.rs` (and 8 more)
+- **`unwrap_or`** - Found in: `query_log.rs`, `sort_util.rs`, `env_var.rs`
+- **`unwrap_or_default`** - Found in: `tracing.rs`
+- **`unwrap_or_else`** - Found in: `sort_util.rs`, `stream_graph_visitor.rs`
+- **`upper_bound`** - Found in: `scan_range.rs`
+
+### V
+
+- **`Vacant`** - Found in: `prost.rs`
+- **`ValueState`** - Found in: `stream_graph_visitor.rs`
+- **`VirtualNode`** - Found in: `scan_range.rs`, `row_id.rs`
+- **`value`** - Found in: `memcmp_encoding.rs`, `epoch.rs`
+- **`value_at`** - Found in: `sort_util.rs`
+- **`value_encoding`** - Found in: `scan_range.rs`, `mod.rs`
+- **`value_millis`** - Found in: `epoch.rs`
+- **`values`** - Found in: `cluster_limit.rs`, `memcmp_encoding.rs`
+- **`var`** - Found in: `query_log.rs`, `env_var.rs`
+- **`variant_name`** - Found in: `schema_check.rs`
+- **`visibility`** - Found in: `chunk_coalesce.rs`
+- **`visit_body`** - Found in: `stream_graph_visitor.rs`
+- **`visit_child_recursively`** - Found in: `stream_graph_visitor.rs`
+- **`visit_fragment`** - Found in: `stream_graph_visitor.rs`
+- **`visit_fragment_mut`** - Found in: `stream_graph_visitor.rs`
+- **`visit_inner`** - Found in: `stream_graph_visitor.rs`
+- **`visit_internal_tables`** - Found in: `stream_graph_visitor.rs`
+- **`visit_stream_node`** - Found in: `stream_graph_visitor.rs`
+- **`visit_stream_node_cont`** - Found in: `stream_graph_visitor.rs`
+- **`visit_stream_node_cont_mut`** - Found in: `stream_graph_visitor.rs`
+- **`visit_stream_node_internal_tables`** - Found in: `stream_graph_visitor.rs`
+- **`visit_stream_node_mut`** - Found in: `stream_graph_visitor.rs`
+- **`visit_stream_node_tables`** - Found in: `stream_graph_visitor.rs`
+- **`visit_stream_node_tables_inner`** - Found in: `stream_graph_visitor.rs`
+- **`visit_tables`** - Found in: `stream_graph_visitor.rs`
+- **`vnode_bit`** - Found in: `row_id.rs`
+- **`vnode_count`** - Found in: `row_id.rs`
+- **`vnode_index`** - Found in: `row_id.rs`
+- **`vnode_of`** - Found in: `row_id.rs`
+- **`vnode_part`** - Found in: `row_id.rs`
+- **`vnodes`** - Found in: `row_id.rs`
+- **`vnodes_index`** - Found in: `row_id.rs`
+
+### W
+
+- **`WatermarkFilter`** - Found in: `stream_graph_visitor.rs`
+- **`WithInstrumented`** - Found in: `tracing.rs`
+- **`WorkerActorCount`** - Found in: `cluster_limit.rs`
+- **`WorkerNodeId`** - Found in: `worker_util.rs`
+- **`will`** - Found in: `memcmp_encoding.rs`
+- **`with`** - Found in: `recursive.rs`
+- **`with_capacity`** - Found in: `memcmp_encoding.rs`, `compress.rs`, `row_serde.rs`, `row_id.rs`
+- **`with_context`** - Found in: `addr.rs`
+- **`with_included_columns`** - Found in: `column_index_mapping.rs`
+- **`with_new_offset_checked`** - Found in: `chunk_coalesce.rs`
+- **`with_offset_checked`** - Found in: `chunk_coalesce.rs`
+- **`with_remaining_columns`** - Found in: `column_index_mapping.rs`
+- **`with_removed_columns`** - Found in: `column_index_mapping.rs`
+- **`with_seed`** - Found in: `hash_util.rs`
+- **`with_shift_offset`** - Found in: `column_index_mapping.rs`
+- **`with_ymd_and_hms`** - Found in: `epoch.rs`
+- **`worker_actor_count`** - Found in: `cluster_limit.rs`
+- **`worker_id`** - Found in: `prost.rs`
+- **`worker_id_to_actor_count`** - Found in: `cluster_limit.rs`
+- **`worker_state`** - Found in: `prost.rs`
+- **`worker_util`** - Found in: `mod.rs`
+
+### X
+
+- **`XxHash64Builder`** - Found in: `hash_util.rs`
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs`
+- **`ZipEqFast`** - Found in: `memcmp_encoding.rs`, `compress.rs`, `row_serde.rs`
+- **`zero`** - Found in: `memcmp_encoding.rs`
+- **`zip`** - Found in: `row_id.rs`
+- **`zip_eq_debug`** - Found in: `sort_util.rs`, `memcmp_encoding.rs`, `chunk_coalesce.rs`, `row_serde.rs`
+- **`zip_eq_fast`** - Found in: `memcmp_encoding.rs`, `compress.rs`, `row_serde.rs`
+- **`zip_longest`** - Found in: `schema_check.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

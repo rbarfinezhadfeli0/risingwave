@@ -1,0 +1,251 @@
+# Documentation: input_ref_validator.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/optimizer/plan_visitor/input_ref_validator.rs`
+- **Type:** .rs
+- **Size:** 4319 characters, 136 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use paste::paste;
+use risingwave_common::catalog::{Field, Schema};
+
+use super::{DefaultBehavior, Merge};
+use crate::expr::ExprVisitor;
+use crate::optimizer::plan_node::generic::GenericPlanRef;
+use crate::optimizer::plan_node::{Explain, PlanRef, PlanTreeNodeUnary};
+use crate::optimizer::plan_visitor::PlanVisitor;
+
+struct ExprVis<'a> {
+    schema: &'a Schema,
+    string: Option<String>,
+}
+
+impl ExprVisitor for ExprVis<'_> {
+    fn visit_input_ref(&mut self, input_ref: &crate::expr::InputRef) {
+        if input_ref.data_type != self.schema[input_ref.index].data_type {
+            self.string.replace(format!(
+                "InputRef#{} has type {}, but its type is {} in the input schema",
+                input_ref.index, input_ref.data_type, self.schema[input_ref.index].data_type
+            ));
+        }
+    }
+}
+
+/// Validates that input references are consistent with the input schema.
+///
+/// Use `InputRefValidator::validate` as an assertion.
+#[derive(Debug, Clone, Default)]
+pub struct InputRefValidator;
+
+impl InputRefValidator {
+    #[track_caller]
+    pub fn validate(mut self, plan: PlanRef) {
+        if let Some(err) = self.visit(plan.clone()) {
+            panic!(
+                "Input references are inconsistent with the input schema: {}, plan:\n{}",
+                err,
+                plan.explain_to_string()
+            );
+        }
+    }
+}
+
+macro_rules! visit_filter {
+    ($($convention:ident),*) => {
+        $(
+            paste! {
+                fn [<visit_ $convention _filter>](&mut self, plan: &crate::optimizer::plan_node:: [<$convention:camel Filter>]) -> Option<String> {
+                    let input = plan.input();
+                    let mut vis = ExprVis {
+                        schema: input.schema(),
+                        string: None,
+                    };
+                    plan.predicate().visit_expr(&mut vis);
+                    vis.string.or_else(|| {
+                        self.visit(input)
+                    })
+                }
+            }
+        )*
+    };
+}
+
+macro_rules! visit_project {
+    ($($convention:ident),*) => {
+        $(
+            paste! {
+                fn [<visit_ $convention _project>](&mut self, plan: &crate::optimizer::plan_node:: [<$convention:camel Project>]) -> Option<String> {
+                    let input = plan.input();
+                    let mut vis = ExprVis {
+                        schema: input.schema(),
+                        string: None,
+                    };
+                    for expr in plan.exprs() {
+                        vis.visit_expr(expr);
+                        if vis.string.is_some() {
+                            return vis.string;
+                        }
+                    }
+                    self.visit(input)
+                }
+            }
+        )*
+    };
+}
+
+impl PlanVisitor for InputRefValidator {
+    type Result = Option<String>;
+
+    type DefaultBehavior = impl DefaultBehavior<Self::Result>;
+
+    visit_filter!(logical, batch, stream);
+
+    visit_project!(logical, batch, stream);
+
+    fn default_behavior() -> Self::DefaultBehavior {
+        Merge(|a: Option<String>, b| a.or(b))
+    }
+
+    fn visit_logical_scan(
+        &mut self,
+        plan: &crate::optimizer::plan_node::LogicalScan,
+    ) -> Option<String> {
+        let fields = plan
+            .table_desc()
+            .columns
+            .iter()
+            .map(|col| Field::from_with_table_name_prefix(col, plan.table_name()))
+            .collect();
+        let input_schema = Schema { fields };
+        let mut vis = ExprVis {
+            schema: &input_schema,
+            string: None,
+        };
+        plan.predicate().visit_expr(&mut vis);
+        vis.string
+    }
+
+    // TODO: add more checks
+}
+
+```
+
+## High-Level Overview
+
+This file (`input_ref_validator.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 136
+- Total characters: 4319
+- Identifiers found: 46
+
+### Extracted Identifiers
+
+The following 46 identifiers were extracted from this file:
+
+- `DefaultBehavior`
+- `ExprVis`
+- `ExprVisitor`
+- `GenericPlanRef`
+- `InputRef`
+- `InputRefValidator`
+- `LogicalScan`
+- `Merge`
+- `PlanRef`
+- `PlanTreeNodeUnary`
+- `PlanVisitor`
+- `Result`
+- `RisingWave`
+- `Some`
+- `clone`
+- `collect`
+- `data_type`
+- `default_behavior`
+- `derive`
+- `explain_to_string`
+- `exprs`
+- `from_with_table_name_prefix`
+- `input`
+- `input_ref`
+- `input_schema`
+- `is_some`
+- `iter`
+- `macro_rules`
+- `map`
+- `or_else`
+- `plan_node`
+- `plan_visitor`
+- `predicate`
+- `replace`
+- `risingwave_common`
+- `schema`
+- `table_desc`
+- `table_name`
+- `track_caller`
+- `validate`
+- `visit`
+- `visit_expr`
+- `visit_filter`
+- `visit_input_ref`
+- `visit_logical_scan`
+- `visit_project`
+
+## Code Structure
+
+### Functions/Methods (4 found)
+
+- `visit_input_ref()`
+- `validate()`
+- `default_behavior()`
+- `visit_logical_scan()`
+
+### Types/Classes (2 found)
+
+- `ExprVis`
+- `InputRefValidator`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

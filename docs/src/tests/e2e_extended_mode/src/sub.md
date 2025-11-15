@@ -1,0 +1,185 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 108
+
+## Keywords (A-Z)
+
+### A
+
+- **`allow`** - Found in: `lib.rs`
+- **`and_hms_opt`** - Found in: `test.rs`
+- **`assert_eq`** - Found in: `test.rs`
+
+### B
+
+- **`binary_param_and_result`** - Found in: `test.rs`
+- **`bind`** - Found in: `test.rs`
+
+### C
+
+- **`cancel_query`** - Found in: `test.rs`
+- **`cancel_token`** - Found in: `test.rs`
+- **`clap`** - Found in: `opts.rs`
+- **`complex_cancel`** - Found in: `test.rs`
+- **`connect`** - Found in: `test.rs`
+- **`create_client`** - Found in: `test.rs`
+- **`create_mview_with_parameter`** - Found in: `test.rs`
+- **`create_with_parameter`** - Found in: `test.rs`
+
+### D
+
+- **`DateTime`** - Found in: `test.rs`
+- **`db_name`** - Found in: `test.rs`, `lib.rs`
+- **`default_value`** - Found in: `opts.rs`
+- **`delete_statement`** - Found in: `test.rs`
+- **`derive`** - Found in: `opts.rs`
+- **`dql_dml_with_param`** - Found in: `test.rs`
+
+### E
+
+- **`EnvFilter`** - Found in: `test.rs`
+- **`Err`** - Found in: `test.rs`, `lib.rs`
+- **`enumerate`** - Found in: `test.rs`
+- **`execute`** - Found in: `test.rs`
+- **`exit`** - Found in: `main.rs`
+- **`expect_ans`** - Found in: `test.rs`
+- **`expect_id`** - Found in: `test.rs`
+
+### F
+
+- **`feature`** - Found in: `lib.rs`
+- **`first`** - Found in: `test.rs`
+- **`fmt`** - Found in: `test.rs`
+- **`for`** - Found in: `test.rs`
+- **`format_error`** - Found in: `lib.rs`
+- **`from_default_env`** - Found in: `test.rs`
+- **`from_hms_opt`** - Found in: `test.rs`
+- **`from_naive_utc_and_offset`** - Found in: `test.rs`
+- **`from_ymd_opt`** - Found in: `test.rs`
+
+### G
+
+- **`generate_series`** - Found in: `test.rs`
+- **`get`** - Found in: `test.rs`
+
+### I
+
+- **`init`** - Found in: `main.rs`
+- **`init_logger`** - Found in: `test.rs`
+- **`insert_statement`** - Found in: `test.rs`
+- **`is_distributed`** - Found in: `test.rs`
+- **`is_empty`** - Found in: `test.rs`
+- **`is_err`** - Found in: `test.rs`
+- **`iter`** - Found in: `test.rs`
+
+### J
+
+- **`JOIN`** - Found in: `test.rs`
+
+### L
+
+- **`left_val`** - Found in: `test.rs`
+- **`len`** - Found in: `test.rs`
+- **`let`** - Found in: `test.rs`
+
+### M
+
+- **`MAX`** - Found in: `test.rs`
+- **`macro_rules`** - Found in: `test.rs`
+- **`main`** - Found in: `main.rs`
+- **`match`** - Found in: `test.rs`
+- **`max_row`** - Found in: `test.rs`
+- **`multi_thread`** - Found in: `main.rs`
+- **`multiple_on_going_portal`** - Found in: `test.rs`
+
+### N
+
+- **`NaiveDate`** - Found in: `test.rs`
+- **`NaiveDateTime`** - Found in: `test.rs`
+- **`NaiveTime`** - Found in: `test.rs`
+- **`NoTls`** - Found in: `test.rs`
+- **`new`** - Found in: `test.rs`, `lib.rs`
+- **`new_client`** - Found in: `test.rs`
+
+### O
+
+- **`Opts`** - Found in: `opts.rs`
+
+### P
+
+- **`parse`** - Found in: `main.rs`
+- **`pg_db_name`** - Found in: `opts.rs`, `main.rs`
+- **`pg_interval`** - Found in: `test.rs`
+- **`pg_password`** - Found in: `opts.rs`, `main.rs`
+- **`pg_server_host`** - Found in: `opts.rs`, `main.rs`
+- **`pg_server_port`** - Found in: `opts.rs`, `main.rs`
+- **`pg_user_name`** - Found in: `opts.rs`, `main.rs`
+- **`prepare_typed`** - Found in: `test.rs`
+
+### Q
+
+- **`query`** - Found in: `test.rs`
+- **`query_handle`** - Found in: `test.rs`
+- **`query_mode`** - Found in: `test.rs`
+- **`query_portal`** - Found in: `test.rs`
+- **`query_sql`** - Found in: `test.rs`
+- **`query_statement`** - Found in: `test.rs`
+
+### R
+
+- **`RisingWave`** - Found in: `test.rs`, `opts.rs`, `lib.rs`, `main.rs`
+- **`register_tool`** - Found in: `lib.rs`
+- **`right_val`** - Found in: `test.rs`
+- **`rollback`** - Found in: `test.rs`
+- **`run_test_suit`** - Found in: `lib.rs`, `main.rs`
+- **`rust_decimal`** - Found in: `test.rs`
+
+### S
+
+- **`select`** - Found in: `test.rs`
+- **`server_host`** - Found in: `test.rs`, `lib.rs`
+- **`server_port`** - Found in: `test.rs`, `lib.rs`
+- **`simple_cancel`** - Found in: `test.rs`
+- **`spawn`** - Found in: `test.rs`
+- **`subquery_with_param`** - Found in: `test.rs`
+
+### T
+
+- **`TestSuite`** - Found in: `test.rs`, `lib.rs`
+- **`test`** - Found in: `test.rs`, `lib.rs`
+- **`test_eq`** - Found in: `test.rs`
+- **`test_suite`** - Found in: `lib.rs`
+- **`to_string`** - Found in: `test.rs`
+- **`tokio_postgres`** - Found in: `test.rs`
+- **`tracing_subscriber`** - Found in: `test.rs`, `main.rs`
+- **`transaction`** - Found in: `test.rs`
+- **`try_from`** - Found in: `test.rs`
+- **`try_get`** - Found in: `test.rs`
+- **`try_init`** - Found in: `test.rs`
+
+### U
+
+- **`unwrap`** - Found in: `test.rs`
+- **`update_statement`** - Found in: `test.rs`
+- **`user_name`** - Found in: `test.rs`, `lib.rs`
+
+### V
+
+- **`VALUES`** - Found in: `test.rs`
+- **`ValueHint`** - Found in: `opts.rs`
+- **`value_hint`** - Found in: `opts.rs`
+
+### W
+
+- **`with_ansi`** - Found in: `test.rs`
+- **`with_env_filter`** - Found in: `test.rs`
+- **`worker_threads`** - Found in: `main.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

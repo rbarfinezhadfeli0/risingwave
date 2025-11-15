@@ -1,0 +1,139 @@
+# Keywords: scalar_adapter.rs
+
+## File
+- **Path:** `src/connector/src/parser/scalar_adapter.rs`
+
+## Extracted Keywords
+
+This file contains 90 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`Array`** - Identifier found in this file
+- **`AsReport`** - Identifier found in this file
+- **`accepts`** - Identifier found in this file
+- **`and_then`** - Identifier found in this file
+- **`append`** - Identifier found in this file
+- **`as_bytes`** - Identifier found in this file
+- **`as_report`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+#### B
+
+- **`Builtin`** - Identifier found in this file
+- **`BytesMut`** - Identifier found in this file
+- **`big_decimal`** - Identifier found in this file
+- **`box`** - Identifier found in this file
+#### C
+
+- **`ConnectorResult`** - Identifier found in this file
+- **`contains`** - Identifier found in this file
+- **`create_array_builder`** - Identifier found in this file
+#### D
+
+- **`DataType`** - Identifier found in this file
+- **`Decimal`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`Enum`** - Identifier found in this file
+- **`EnumList`** - Identifier found in this file
+- **`EnumString`** - Identifier found in this file
+- **`Err`** - Identifier found in this file
+- **`extend_from_slice`** - Identifier found in this file
+#### F
+
+- **`FromSql`** - Identifier found in this file
+- **`FromStr`** - Identifier found in this file
+- **`failed`** - Identifier found in this file
+- **`finish`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_scalar`** - Identifier found in this file
+- **`from_sql`** - Identifier found in this file
+- **`from_str`** - Identifier found in this file
+- **`from_utf8_lossy`** - Identifier found in this file
+#### I
+
+- **`Int256`** - Identifier found in this file
+- **`IntervalList`** - Identifier found in this file
+- **`IsNull`** - Identifier found in this file
+- **`inner_type`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_owned`** - Identifier found in this file
+- **`into_scalar`** - Identifier found in this file
+- **`into_scalar_impl`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### K
+
+- **`kind`** - Identifier found in this file
+#### L
+
+- **`List`** - Identifier found in this file
+- **`ListValue`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+- **`match`** - Identifier found in this file
+#### N
+
+- **`NegativeInf`** - Identifier found in this file
+- **`Normalized`** - Identifier found in this file
+- **`Numeric`** - Identifier found in this file
+- **`NumericList`** - Identifier found in this file
+- **`name`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+#### P
+
+- **`PgNumeric`** - Identifier found in this file
+- **`PositiveInf`** - Identifier found in this file
+- **`parse`** - Identifier found in this file
+- **`pg_bigdecimal`** - Identifier found in this file
+- **`pg_name`** - Identifier found in this file
+- **`pg_numeric_is_special`** - Identifier found in this file
+- **`pg_numeric_to_rw_int256`** - Identifier found in this file
+- **`pg_numeric_to_rw_numeric`** - Identifier found in this file
+- **`pg_numeric_to_string`** - Identifier found in this file
+- **`pg_type`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`RustDecimal`** - Identifier found in this file
+- **`RwNumeric`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`rw_numeric_to_pg_numeric`** - Identifier found in this file
+- **`rw_type`** - Identifier found in this file
+#### S
+
+- **`ScalarAdapter`** - Identifier found in this file
+- **`ScalarImpl`** - Identifier found in this file
+- **`ScalarRefImpl`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`string_to_pg_numeric`** - Identifier found in this file
+#### T
+
+- **`TODO`** - Identifier found in this file
+- **`ToSql`** - Identifier found in this file
+- **`thiserror_ext`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_sql`** - Identifier found in this file
+- **`to_sql_checked`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`tokio_postgres`** - Identifier found in this file
+- **`transpose`** - Identifier found in this file
+- **`type`** - Identifier found in this file
+#### U
+
+- **`Utf8`** - Identifier found in this file
+- **`Uuid`** - Identifier found in this file
+- **`UuidList`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`validate_pg_type_to_rw_type`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

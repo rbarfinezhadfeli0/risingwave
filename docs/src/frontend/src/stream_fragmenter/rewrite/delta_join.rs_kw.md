@@ -1,0 +1,133 @@
+# Keywords: delta_join.rs
+
+## File
+- **Path:** `src/frontend/src/stream_fragmenter/rewrite/delta_join.rs`
+
+## Extracted Keywords
+
+This file contains 84 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`ArrangementTableId`** - Identifier found in this file
+- **`add_edge`** - Identifier found in this file
+- **`append_only`** - Identifier found in this file
+- **`arrange_key`** - Identifier found in this file
+- **`arrangement_table_id`** - Identifier found in this file
+- **`arrangement_table_info`** - Identifier found in this file
+- **`as_ref`** - Identifier found in this file
+#### B
+
+- **`BuildFragmentGraphState`** - Identifier found in this file
+- **`build_and_add_fragment`** - Identifier found in this file
+- **`build_consistent_hash_shuffle_exchange_for_delta_join`** - Identifier found in this file
+- **`build_delta_join_inner`** - Identifier found in this file
+- **`build_delta_join_without_arrange`** - Identifier found in this file
+- **`build_lookup_for_delta_join`** - Identifier found in this file
+- **`build_no_shuffle_exchange_for_delta_join`** - Identifier found in this file
+#### C
+
+- **`chain`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`column_mapping`** - Identifier found in this file
+- **`current_fragment`** - Identifier found in this file
+#### D
+
+- **`DeltaIndexJoin`** - Identifier found in this file
+- **`DispatchStrategy`** - Identifier found in this file
+- **`DispatcherType`** - Identifier found in this file
+- **`delta_join_node`** - Identifier found in this file
+- **`dispatch_consistent_hash_shuffle`** - Identifier found in this file
+- **`dispatch_no_shuffle`** - Identifier found in this file
+- **`dispatch_strategy`** - Identifier found in this file
+- **`dist_key_indices`** - Identifier found in this file
+#### E
+
+- **`Exchange`** - Identifier found in this file
+- **`ExchangeNode`** - Identifier found in this file
+- **`exchange_node_arrangement`** - Identifier found in this file
+- **`exchange_node_stream`** - Identifier found in this file
+#### F
+
+- **`fragment_graph`** - Identifier found in this file
+- **`fragment_id`** - Identifier found in this file
+#### G
+
+- **`gen_operator_id`** - Identifier found in this file
+- **`get_type`** - Identifier found in this file
+#### I
+
+- **`IndexId`** - Identifier found in this file
+- **`index`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`is_local_table_id`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### L
+
+- **`Lookup`** - Identifier found in this file
+- **`LookupNode`** - Identifier found in this file
+- **`LookupUnion`** - Identifier found in this file
+- **`LookupUnionNode`** - Identifier found in this file
+- **`left_info`** - Identifier found in this file
+- **`left_key`** - Identifier found in this file
+- **`left_table_id`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`link_id`** - Identifier found in this file
+- **`lookup_node`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+#### N
+
+- **`NoShuffle`** - Identifier found in this file
+- **`NodeBody`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`no_shuffle`** - Identifier found in this file
+- **`node_body`** - Identifier found in this file
+#### O
+
+- **`operator_id`** - Identifier found in this file
+- **`output_fields`** - Identifier found in this file
+- **`output_indices`** - Identifier found in this file
+- **`output_stream_key`** - Identifier found in this file
+#### P
+
+- **`PbField`** - Identifier found in this file
+- **`pass_through_exchange`** - Identifier found in this file
+- **`plan_common`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`remove`** - Identifier found in this file
+- **`right_info`** - Identifier found in this file
+- **`right_key`** - Identifier found in this file
+- **`right_table_id`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+#### S
+
+- **`Some`** - Identifier found in this file
+- **`StreamFragment`** - Identifier found in this file
+- **`StreamFragmentEdge`** - Identifier found in this file
+- **`StreamNode`** - Identifier found in this file
+- **`stream_fragmenter`** - Identifier found in this file
+- **`stream_key`** - Identifier found in this file
+- **`stream_node`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+#### T
+
+- **`TableId`** - Identifier found in this file
+- **`take`** - Identifier found in this file
+- **`try_into`** - Identifier found in this file
+#### U
+
+- **`unwrap`** - Identifier found in this file
+- **`use_current_epoch`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

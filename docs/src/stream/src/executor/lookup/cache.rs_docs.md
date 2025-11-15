@@ -1,0 +1,191 @@
+# Documentation: cache.rs
+
+## File Metadata
+- **Path:** `src/stream/src/executor/lookup/cache.rs`
+- **Type:** .rs
+- **Size:** 2851 characters, 83 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use risingwave_common::array::Op;
+use risingwave_common::row::RowExt;
+use risingwave_common_estimate_size::collections::{EstimatedHashSet, EstimatedVec};
+
+use crate::cache::ManagedLruCache;
+use crate::common::metrics::MetricsInfo;
+use crate::consistency::consistency_panic;
+use crate::executor::prelude::*;
+
+pub type LookupEntryState = EstimatedHashSet<OwnedRow>;
+
+/// A cache for lookup's arrangement side.
+pub struct LookupCache {
+    data: ManagedLruCache<OwnedRow, LookupEntryState>,
+}
+
+impl LookupCache {
+    /// Lookup a row in cache. If not found, return `None`.
+    pub fn lookup(&mut self, key: &OwnedRow) -> Option<&LookupEntryState> {
+        self.data.get(key)
+    }
+
+    /// Update a key after lookup cache misses.
+    pub fn batch_update(&mut self, key: OwnedRow, value: EstimatedVec<OwnedRow>) {
+        self.data.put(key, LookupEntryState::from_vec(value));
+    }
+
+    /// Apply a batch from the arrangement side
+    pub fn apply_batch(&mut self, chunk: StreamChunk, arrange_join_keys: &[usize]) {
+        for (op, row) in chunk.rows() {
+            let key = row.project(arrange_join_keys).into_owned_row();
+            if let Some(mut values) = self.data.get_mut(&key) {
+                // the item is in cache, update it
+                let row = row.into_owned_row();
+                match op {
+                    Op::Insert | Op::UpdateInsert => {
+                        if !values.insert(row) {
+                            consistency_panic!("inserting a duplicated value");
+                        }
+                    }
+                    Op::Delete | Op::UpdateDelete => {
+                        if !values.remove(&row) {
+                            consistency_panic!("row {:?} should be in the cache", row);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    pub fn evict(&mut self) {
+        self.data.evict()
+    }
+
+    pub fn len(&self) -> usize {
+        self.data.len()
+    }
+
+    /// Clear the cache.
+    pub fn clear(&mut self) {
+        self.data.clear();
+    }
+
+    pub fn new(watermark_sequence: AtomicU64Ref, metrics_info: MetricsInfo) -> Self {
+        let cache = ManagedLruCache::unbounded(watermark_sequence, metrics_info);
+        Self { data: cache }
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`cache.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 83
+- Total characters: 2851
+- Identifiers found: 37
+
+### Extracted Identifiers
+
+The following 37 identifiers were extracted from this file:
+
+- `EstimatedHashSet`
+- `EstimatedVec`
+- `LookupCache`
+- `LookupEntryState`
+- `ManagedLruCache`
+- `MetricsInfo`
+- `OwnedRow`
+- `RisingWave`
+- `RowExt`
+- `Some`
+- `StreamChunk`
+- `UpdateDelete`
+- `UpdateInsert`
+- `apply_batch`
+- `arrange_join_keys`
+- `batch_update`
+- `clear`
+- `consistency_panic`
+- `evict`
+- `for`
+- `from_vec`
+- `get`
+- `get_mut`
+- `insert`
+- `into_owned_row`
+- `len`
+- `lookup`
+- `metrics_info`
+- `new`
+- `project`
+- `put`
+- `remove`
+- `risingwave_common`
+- `risingwave_common_estimate_size`
+- `rows`
+- `unbounded`
+- `watermark_sequence`
+
+## Code Structure
+
+### Functions/Methods (7 found)
+
+- `lookup()`
+- `batch_update()`
+- `apply_batch()`
+- `evict()`
+- `len()`
+- `clear()`
+- `new()`
+
+### Types/Classes (1 found)
+
+- `LookupCache`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

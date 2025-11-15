@@ -1,0 +1,1316 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1236
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActivateWorkerNodeRequest`** - Found in: `cluster_service.rs`
+- **`ActivateWorkerNodeResponse`** - Found in: `cluster_service.rs`
+- **`ActorCount`** - Found in: `cluster_limit_service.rs`
+- **`ActorCountPerParallelism`** - Found in: `cluster_limit_service.rs`
+- **`ActorId`** - Found in: `stream_service.rs`
+- **`ActorInfo`** - Found in: `stream_service.rs`
+- **`ActorSplit`** - Found in: `stream_service.rs`
+- **`ActorState`** - Found in: `stream_service.rs`
+- **`AddEventLogRequest`** - Found in: `event_log_service.rs`
+- **`AddEventLogResponse`** - Found in: `event_log_service.rs`
+- **`AddWorkerNodeRequest`** - Found in: `cluster_service.rs`
+- **`AddWorkerNodeResponse`** - Found in: `cluster_service.rs`
+- **`AddressInfo`** - Found in: `lib.rs`
+- **`AlterConnectorPropsObject`** - Found in: `stream_service.rs`
+- **`AlterConnectorPropsRequest`** - Found in: `stream_service.rs`
+- **`AlterConnectorPropsResponse`** - Found in: `stream_service.rs`
+- **`AlterName`** - Found in: `ddl_service.rs`
+- **`AlterNameRequest`** - Found in: `ddl_service.rs`
+- **`AlterNameResponse`** - Found in: `ddl_service.rs`
+- **`AlterNonSharedSource`** - Found in: `ddl_service.rs`
+- **`AlterObjectOwner`** - Found in: `ddl_service.rs`
+- **`AlterOwnerRequest`** - Found in: `ddl_service.rs`
+- **`AlterOwnerResponse`** - Found in: `ddl_service.rs`
+- **`AlterParallelismRequest`** - Found in: `ddl_service.rs`
+- **`AlterParallelismResponse`** - Found in: `ddl_service.rs`
+- **`AlterResourceGroupRequest`** - Found in: `ddl_service.rs`
+- **`AlterResourceGroupResponse`** - Found in: `ddl_service.rs`
+- **`AlterSecret`** - Found in: `ddl_service.rs`
+- **`AlterSecretRequest`** - Found in: `ddl_service.rs`
+- **`AlterSecretResponse`** - Found in: `ddl_service.rs`
+- **`AlterSetSchema`** - Found in: `ddl_service.rs`
+- **`AlterSetSchemaRequest`** - Found in: `ddl_service.rs`
+- **`AlterSetSchemaResponse`** - Found in: `ddl_service.rs`
+- **`AlterSourceRequest`** - Found in: `ddl_service.rs`
+- **`AlterSourceResponse`** - Found in: `ddl_service.rs`
+- **`AlterSwapRename`** - Found in: `ddl_service.rs`
+- **`AlterSwapRenameRequest`** - Found in: `ddl_service.rs`
+- **`AlterSwapRenameResponse`** - Found in: `ddl_service.rs`
+- **`ApplyThrottleRequest`** - Found in: `stream_service.rs`
+- **`ApplyThrottleResponse`** - Found in: `stream_service.rs`
+- **`AsReport`** - Found in: `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `hosted_iceberg_catalog_service.rs`, `session_config.rs` (and 1 more)
+- **`AutoSchemaChangeFail`** - Found in: `ddl_service.rs`
+- **`AutoSchemaChangeRequest`** - Found in: `ddl_service.rs`
+- **`AutoSchemaChangeResponse`** - Found in: `ddl_service.rs`
+- **`activate_worker`** - Found in: `cluster_service.rs`
+- **`activate_worker_node`** - Found in: `cluster_service.rs`
+- **`active_limits`** - Found in: `cluster_limit_service.rs`
+- **`actor_cnt_per_worker_parallelism_hard_limit`** - Found in: `cluster_limit_service.rs`
+- **`actor_cnt_per_worker_parallelism_soft_limit`** - Found in: `cluster_limit_service.rs`
+- **`actor_count`** - Found in: `cluster_limit_service.rs`
+- **`actor_id`** - Found in: `scale_service.rs`, `stream_service.rs`
+- **`actor_location`** - Found in: `stream_service.rs`
+- **`actor_locations`** - Found in: `stream_service.rs`
+- **`actor_splits`** - Found in: `scale_service.rs`, `stream_service.rs`
+- **`actor_status`** - Found in: `stream_service.rs`
+- **`actor_to_apply`** - Found in: `stream_service.rs`
+- **`add_auto_schema_change_fail_event_log`** - Found in: `ddl_service.rs`
+- **`add_compactor`** - Found in: `hummock_service.rs`
+- **`add_compactor_stream`** - Found in: `hummock_service.rs`
+- **`add_event_log`** - Found in: `event_log_service.rs`
+- **`add_event_log_request`** - Found in: `event_log_service.rs`
+- **`add_event_logs`** - Found in: `ddl_service.rs`, `event_log_service.rs`
+- **`add_worker_node`** - Found in: `cluster_service.rs`
+- **`adhoc_recovery`** - Found in: `stream_service.rs`
+- **`advertise_addr`** - Found in: `lib.rs`
+- **`affected_table_change`** - Found in: `ddl_service.rs`
+- **`all`** - Found in: `hummock_service.rs`, `hosted_iceberg_catalog_service.rs`, `notification_service.rs`, `serving_service.rs`
+- **`all_running_fragment_mappings`** - Found in: `notification_service.rs`
+- **`all_table_ids`** - Found in: `hummock_service.rs`
+- **`allow`** - Found in: `ddl_service.rs`
+- **`alter_connector_props`** - Found in: `stream_service.rs`
+- **`alter_connector_props_request`** - Found in: `stream_service.rs`
+- **`alter_name`** - Found in: `ddl_service.rs`
+- **`alter_owner`** - Found in: `ddl_service.rs`
+- **`alter_parallelism`** - Found in: `ddl_service.rs`
+- **`alter_resource_group`** - Found in: `ddl_service.rs`
+- **`alter_secret`** - Found in: `ddl_service.rs`
+- **`alter_set_schema`** - Found in: `ddl_service.rs`
+- **`alter_source`** - Found in: `ddl_service.rs`
+- **`alter_swap_rename`** - Found in: `ddl_service.rs`
+- **`and_then`** - Found in: `stream_service.rs`
+- **`apply_throttle`** - Found in: `stream_service.rs`
+- **`as_ref`** - Found in: `ddl_service.rs`
+- **`as_report`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `hosted_iceberg_catalog_service.rs`, `session_config.rs`
+- **`as_slice`** - Found in: `hummock_service.rs`, `notification_service.rs`
+- **`as_str`** - Found in: `cloud_service.rs`
+- **`assert_eq`** - Found in: `hummock_service.rs`
+- **`async_trait`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs` (and 15 more)
+- **`auto_schema_change`** - Found in: `ddl_service.rs`
+- **`auto_schema_change_failure_cnt`** - Found in: `ddl_service.rs`
+- **`auto_schema_change_latency`** - Found in: `ddl_service.rs`
+- **`auto_schema_change_success_cnt`** - Found in: `ddl_service.rs`
+
+### B
+
+- **`BackupManagerRef`** - Found in: `hummock_service.rs`, `notification_service.rs`, `backup_service.rs`
+- **`BackupMetaRequest`** - Found in: `backup_service.rs`
+- **`BackupMetaResponse`** - Found in: `backup_service.rs`
+- **`BackupService`** - Found in: `backup_service.rs`
+- **`BackupServiceImpl`** - Found in: `backup_service.rs`
+- **`BarrierManagerRef`** - Found in: `scale_service.rs`, `ddl_service.rs`, `cluster_service.rs`, `stream_service.rs`
+- **`BarrierScheduler`** - Found in: `stream_service.rs`
+- **`BranchedObject`** - Found in: `hummock_service.rs`
+- **`BrokerTransportFailure`** - Found in: `cloud_service.rs`
+- **`backfill_fragments`** - Found in: `stream_service.rs`
+- **`backup_manager`** - Found in: `hummock_service.rs`, `notification_service.rs`, `backup_service.rs`
+- **`backup_meta`** - Found in: `backup_service.rs`
+- **`backup_restore`** - Found in: `hummock_service.rs`, `notification_service.rs`, `backup_service.rs`
+- **`backup_service`** - Found in: `lib.rs`, `notification_service.rs`, `backup_service.rs`
+- **`backup_service_server`** - Found in: `backup_service.rs`
+- **`barrier_manager`** - Found in: `scale_service.rs`, `ddl_service.rs`, `cluster_service.rs`, `stream_service.rs`
+- **`barrier_scheduler`** - Found in: `stream_service.rs`
+- **`boxed`** - Found in: `sink_coordination_service.rs`
+- **`branched_objects`** - Found in: `hummock_service.rs`
+
+### C
+
+- **`CancelCompactTaskRequest`** - Found in: `hummock_service.rs`
+- **`CancelCompactTaskResponse`** - Found in: `hummock_service.rs`
+- **`CancelCreatingJobsRequest`** - Found in: `stream_service.rs`
+- **`CancelCreatingJobsResponse`** - Found in: `stream_service.rs`
+- **`CatalogName`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`CdcTable`** - Found in: `stream_service.rs`
+- **`CloudService`** - Found in: `cloud_service.rs`
+- **`CloudServiceImpl`** - Found in: `cloud_service.rs`
+- **`ClusterId`** - Found in: `telemetry_service.rs`
+- **`ClusterLimit`** - Found in: `cluster_limit_service.rs`
+- **`ClusterLimitService`** - Found in: `cluster_limit_service.rs`
+- **`ClusterLimitServiceImpl`** - Found in: `cluster_limit_service.rs`
+- **`ClusterService`** - Found in: `cluster_service.rs`
+- **`ClusterServiceImpl`** - Found in: `cluster_service.rs`
+- **`ColIndexMapping`** - Found in: `ddl_service.rs`
+- **`ColumnCatalog`** - Found in: `ddl_service.rs`
+- **`CommentOn`** - Found in: `ddl_service.rs`
+- **`CommentOnRequest`** - Found in: `ddl_service.rs`
+- **`CommentOnResponse`** - Found in: `ddl_service.rs`
+- **`ComputeNode`** - Found in: `scale_service.rs`, `cluster_limit_service.rs`, `notification_service.rs`
+- **`ConnectionInfo`** - Found in: `ddl_service.rs`
+- **`ConnectionParams`** - Found in: `ddl_service.rs`
+- **`ConnectionTrait`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`ConnectorProperties`** - Found in: `cloud_service.rs`
+- **`ConnectorPropsChange`** - Found in: `stream_service.rs`
+- **`ConnectorSplit`** - Found in: `scale_service.rs`
+- **`ConnectorSplits`** - Found in: `scale_service.rs`
+- **`CoordinateRequest`** - Found in: `sink_coordination_service.rs`
+- **`CoordinateResponse`** - Found in: `sink_coordination_service.rs`
+- **`CoordinateStream`** - Found in: `sink_coordination_service.rs`
+- **`CreateConnection`** - Found in: `ddl_service.rs`
+- **`CreateConnectionRequest`** - Found in: `ddl_service.rs`
+- **`CreateConnectionResponse`** - Found in: `ddl_service.rs`
+- **`CreateDatabase`** - Found in: `ddl_service.rs`
+- **`CreateDatabaseRequest`** - Found in: `ddl_service.rs`
+- **`CreateDatabaseResponse`** - Found in: `ddl_service.rs`
+- **`CreateFunction`** - Found in: `ddl_service.rs`
+- **`CreateFunctionRequest`** - Found in: `ddl_service.rs`
+- **`CreateFunctionResponse`** - Found in: `ddl_service.rs`
+- **`CreateIndexRequest`** - Found in: `ddl_service.rs`
+- **`CreateIndexResponse`** - Found in: `ddl_service.rs`
+- **`CreateMaterializedViewRequest`** - Found in: `ddl_service.rs`
+- **`CreateMaterializedViewResponse`** - Found in: `ddl_service.rs`
+- **`CreateNonSharedSource`** - Found in: `ddl_service.rs`
+- **`CreateSchema`** - Found in: `ddl_service.rs`
+- **`CreateSchemaRequest`** - Found in: `ddl_service.rs`
+- **`CreateSchemaResponse`** - Found in: `ddl_service.rs`
+- **`CreateSecret`** - Found in: `ddl_service.rs`
+- **`CreateSecretRequest`** - Found in: `ddl_service.rs`
+- **`CreateSecretResponse`** - Found in: `ddl_service.rs`
+- **`CreateSinkRequest`** - Found in: `ddl_service.rs`
+- **`CreateSinkResponse`** - Found in: `ddl_service.rs`
+- **`CreateSourceRequest`** - Found in: `ddl_service.rs`
+- **`CreateSourceResponse`** - Found in: `ddl_service.rs`
+- **`CreateStreamingJob`** - Found in: `ddl_service.rs`
+- **`CreateSubscription`** - Found in: `ddl_service.rs`
+- **`CreateSubscriptionRequest`** - Found in: `ddl_service.rs`
+- **`CreateSubscriptionResponse`** - Found in: `ddl_service.rs`
+- **`CreateTableRequest`** - Found in: `ddl_service.rs`
+- **`CreateTableResponse`** - Found in: `ddl_service.rs`
+- **`CreateType`** - Found in: `ddl_service.rs`
+- **`CreateUserRequest`** - Found in: `user_service.rs`
+- **`CreateUserResponse`** - Found in: `user_service.rs`
+- **`CreateView`** - Found in: `ddl_service.rs`
+- **`CreateViewRequest`** - Found in: `ddl_service.rs`
+- **`CreateViewResponse`** - Found in: `ddl_service.rs`
+- **`cancel_compact_task`** - Found in: `hummock_service.rs`
+- **`cancel_creating_jobs`** - Found in: `stream_service.rs`
+- **`cancel_creating_jobs_request`** - Found in: `stream_service.rs`
+- **`cancel_streaming_jobs`** - Found in: `stream_service.rs`
+- **`canceled_jobs`** - Found in: `stream_service.rs`
+- **`catalog_controller`** - Found in: `scale_service.rs`, `ddl_service.rs`, `notification_service.rs`, `serving_service.rs`, `user_service.rs` (and 1 more)
+- **`catalog_guard`** - Found in: `notification_service.rs`
+- **`catalog_name`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`catalog_version`** - Found in: `notification_service.rs`
+- **`cdc_table_id`** - Found in: `ddl_service.rs`
+- **`cfg`** - Found in: `hummock_service.rs`, `cluster_service.rs`
+- **`cfg_attr`** - Found in: `scale_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `hosted_iceberg_catalog_service.rs`, `meta_member_service.rs` (and 5 more)
+- **`cg_id`** - Found in: `hummock_service.rs`
+- **`chain`** - Found in: `notification_service.rs`, `stream_service.rs`
+- **`changed_props`** - Found in: `stream_service.rs`
+- **`check`** - Found in: `health_service.rs`
+- **`check_context`** - Found in: `hummock_service.rs`
+- **`check_status_running`** - Found in: `scale_service.rs`
+- **`checkpoint_version`** - Found in: `hummock_service.rs`
+- **`choose`** - Found in: `ddl_service.rs`
+- **`clone`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `session_config.rs`, `notification_service.rs`, `cluster_service.rs` (and 2 more)
+- **`cloned`** - Found in: `ddl_service.rs`, `notification_service.rs`
+- **`cloud_service`** - Found in: `cloud_service.rs`, `lib.rs`
+- **`cloud_service_server`** - Found in: `cloud_service.rs`
+- **`cluster_controller`** - Found in: `notification_service.rs`, `heartbeat_service.rs`, `cluster_service.rs`
+- **`cluster_guard`** - Found in: `notification_service.rs`
+- **`cluster_id`** - Found in: `telemetry_service.rs`, `cluster_service.rs`
+- **`cluster_limit`** - Found in: `cluster_limit_service.rs`
+- **`cluster_limit_service`** - Found in: `lib.rs`
+- **`cluster_limit_service_server`** - Found in: `cluster_limit_service.rs`
+- **`cluster_service`** - Found in: `lib.rs`
+- **`cluster_service_server`** - Found in: `cluster_service.rs`
+- **`col_index_mapping`** - Found in: `ddl_service.rs`
+- **`collect`** - Found in: `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs` (and 6 more)
+- **`collect_vec`** - Found in: `hummock_service.rs`, `notification_service.rs`, `user_service.rs`, `stream_service.rs`
+- **`column_desc`** - Found in: `ddl_service.rs`
+- **`column_index`** - Found in: `ddl_service.rs`
+- **`column_index_mapping`** - Found in: `ddl_service.rs`
+- **`column_type`** - Found in: `ddl_service.rs`
+- **`comment_on`** - Found in: `ddl_service.rs`
+- **`compact_task`** - Found in: `hummock_service.rs`
+- **`compaction_group_id`** - Found in: `hummock_service.rs`
+- **`compaction_group_ids`** - Found in: `hummock_service.rs`
+- **`compaction_groups`** - Found in: `hummock_service.rs`
+- **`compaction_statuses`** - Found in: `hummock_service.rs`
+- **`compaction_task_max_heartbeat_interval_secs`** - Found in: `hummock_service.rs`
+- **`compactor_manager`** - Found in: `hummock_service.rs`
+- **`compactor_subscribe`** - Found in: `notification_service.rs`
+- **`compute_node_parallelism`** - Found in: `cluster_limit_service.rs`
+- **`compute_node_total_cpu_count`** - Found in: `notification_service.rs`
+- **`compute_nodes`** - Found in: `notification_service.rs`
+- **`compute_subscribe`** - Found in: `notification_service.rs`
+- **`connection_id`** - Found in: `ddl_service.rs`
+- **`connector_service`** - Found in: `sink_coordination_service.rs`
+- **`contains`** - Found in: `cloud_service.rs`
+- **`context`** - Found in: `notification_service.rs`
+- **`context_id`** - Found in: `hummock_service.rs`
+- **`coordinate`** - Found in: `sink_coordination_service.rs`
+- **`copied`** - Found in: `stream_service.rs`
+- **`coverage`** - Found in: `scale_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `hosted_iceberg_catalog_service.rs`, `meta_member_service.rs` (and 4 more)
+- **`coverage_attribute`** - Found in: `lib.rs`
+- **`create_connection`** - Found in: `ddl_service.rs`
+- **`create_connection_request`** - Found in: `ddl_service.rs`
+- **`create_database`** - Found in: `ddl_service.rs`
+- **`create_function`** - Found in: `ddl_service.rs`
+- **`create_index`** - Found in: `ddl_service.rs`
+- **`create_materialized_view`** - Found in: `ddl_service.rs`
+- **`create_schema`** - Found in: `ddl_service.rs`
+- **`create_secret`** - Found in: `ddl_service.rs`
+- **`create_sink`** - Found in: `ddl_service.rs`
+- **`create_source`** - Found in: `ddl_service.rs`
+- **`create_split_enumerator`** - Found in: `cloud_service.rs`
+- **`create_subscription`** - Found in: `ddl_service.rs`
+- **`create_table`** - Found in: `ddl_service.rs`
+- **`create_type`** - Found in: `ddl_service.rs`
+- **`create_user`** - Found in: `user_service.rs`
+- **`create_view`** - Found in: `ddl_service.rs`
+- **`current_version`** - Found in: `hummock_service.rs`, `notification_service.rs`
+
+### D
+
+- **`DataType`** - Found in: `ddl_service.rs`
+- **`DatabaseId`** - Found in: `stream_service.rs`
+- **`DdlCommand`** - Found in: `ddl_service.rs`
+- **`DdlController`** - Found in: `ddl_service.rs`
+- **`DdlService`** - Found in: `ddl_service.rs`
+- **`DdlServiceImpl`** - Found in: `ddl_service.rs`
+- **`DeleteMetaSnapshotRequest`** - Found in: `backup_service.rs`
+- **`DeleteMetaSnapshotResponse`** - Found in: `backup_service.rs`
+- **`DeleteWorkerNodeRequest`** - Found in: `cluster_service.rs`
+- **`DeleteWorkerNodeResponse`** - Found in: `cluster_service.rs`
+- **`DeriveIden`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`DisableCommitEpochRequest`** - Found in: `hummock_service.rs`
+- **`DisableCommitEpochResponse`** - Found in: `hummock_service.rs`
+- **`DropConnection`** - Found in: `ddl_service.rs`
+- **`DropConnectionRequest`** - Found in: `ddl_service.rs`
+- **`DropConnectionResponse`** - Found in: `ddl_service.rs`
+- **`DropDatabase`** - Found in: `ddl_service.rs`
+- **`DropDatabaseRequest`** - Found in: `ddl_service.rs`
+- **`DropDatabaseResponse`** - Found in: `ddl_service.rs`
+- **`DropFunction`** - Found in: `ddl_service.rs`
+- **`DropFunctionRequest`** - Found in: `ddl_service.rs`
+- **`DropFunctionResponse`** - Found in: `ddl_service.rs`
+- **`DropIndexRequest`** - Found in: `ddl_service.rs`
+- **`DropIndexResponse`** - Found in: `ddl_service.rs`
+- **`DropMaterializedViewRequest`** - Found in: `ddl_service.rs`
+- **`DropMaterializedViewResponse`** - Found in: `ddl_service.rs`
+- **`DropMode`** - Found in: `ddl_service.rs`
+- **`DropSchema`** - Found in: `ddl_service.rs`
+- **`DropSchemaRequest`** - Found in: `ddl_service.rs`
+- **`DropSchemaResponse`** - Found in: `ddl_service.rs`
+- **`DropSecret`** - Found in: `ddl_service.rs`
+- **`DropSecretRequest`** - Found in: `ddl_service.rs`
+- **`DropSecretResponse`** - Found in: `ddl_service.rs`
+- **`DropSinkRequest`** - Found in: `ddl_service.rs`
+- **`DropSinkResponse`** - Found in: `ddl_service.rs`
+- **`DropSource`** - Found in: `ddl_service.rs`
+- **`DropSourceRequest`** - Found in: `ddl_service.rs`
+- **`DropSourceResponse`** - Found in: `ddl_service.rs`
+- **`DropStreamingJob`** - Found in: `ddl_service.rs`
+- **`DropSubscription`** - Found in: `ddl_service.rs`
+- **`DropSubscriptionRequest`** - Found in: `ddl_service.rs`
+- **`DropSubscriptionResponse`** - Found in: `ddl_service.rs`
+- **`DropTableRequest`** - Found in: `ddl_service.rs`
+- **`DropTableResponse`** - Found in: `ddl_service.rs`
+- **`DropUserRequest`** - Found in: `user_service.rs`
+- **`DropUserResponse`** - Found in: `user_service.rs`
+- **`DropView`** - Found in: `ddl_service.rs`
+- **`DropViewRequest`** - Found in: `ddl_service.rs`
+- **`DropViewResponse`** - Found in: `ddl_service.rs`
+- **`dashboard_addr`** - Found in: `lib.rs`
+- **`data_type`** - Found in: `ddl_service.rs`
+- **`database_id`** - Found in: `scale_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`database_name`** - Found in: `ddl_service.rs`
+- **`ddl_controller`** - Found in: `ddl_service.rs`
+- **`ddl_progress`** - Found in: `ddl_service.rs`
+- **`ddl_service`** - Found in: `ddl_service.rs`, `lib.rs`
+- **`ddl_service_server`** - Found in: `ddl_service.rs`
+- **`decrypt`** - Found in: `notification_service.rs`
+- **`decrypt_secrets`** - Found in: `notification_service.rs`
+- **`decrypted_secret`** - Found in: `notification_service.rs`
+- **`decrypted_secrets`** - Found in: `notification_service.rs`
+- **`default`** - Found in: `scale_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `lib.rs`, `notification_service.rs` (and 2 more)
+- **`delete_backups`** - Found in: `backup_service.rs`
+- **`delete_meta_snapshot`** - Found in: `backup_service.rs`
+- **`delete_worker`** - Found in: `cluster_service.rs`
+- **`delete_worker_node`** - Found in: `cluster_service.rs`
+- **`deref`** - Found in: `backup_service.rs`
+- **`derive`** - Found in: `ddl_service.rs`, `cluster_limit_service.rs`, `hosted_iceberg_catalog_service.rs`, `meta_member_service.rs`, `lib.rs` (and 4 more)
+- **`deserialize`** - Found in: `notification_service.rs`
+- **`disable_commit_epoch`** - Found in: `hummock_service.rs`
+- **`distribution_type`** - Found in: `stream_service.rs`
+- **`do_not_config_object_storage_lifecycle`** - Found in: `hummock_service.rs`
+- **`drop_connection`** - Found in: `ddl_service.rs`
+- **`drop_database`** - Found in: `ddl_service.rs`
+- **`drop_function`** - Found in: `ddl_service.rs`
+- **`drop_index`** - Found in: `ddl_service.rs`
+- **`drop_materialized_view`** - Found in: `ddl_service.rs`
+- **`drop_mode`** - Found in: `ddl_service.rs`
+- **`drop_schema`** - Found in: `ddl_service.rs`
+- **`drop_secret`** - Found in: `ddl_service.rs`
+- **`drop_sink`** - Found in: `ddl_service.rs`
+- **`drop_source`** - Found in: `ddl_service.rs`
+- **`drop_subscription`** - Found in: `ddl_service.rs`
+- **`drop_table`** - Found in: `ddl_service.rs`
+- **`drop_table_request`** - Found in: `ddl_service.rs`
+- **`drop_user`** - Found in: `user_service.rs`
+- **`drop_view`** - Found in: `ddl_service.rs`
+- **`dropped_tables`** - Found in: `notification_service.rs`
+- **`dummy`** - Found in: `cloud_service.rs`
+
+### E
+
+- **`ElectionClientRef`** - Found in: `meta_member_service.rs`
+- **`EntityTrait`** - Found in: `telemetry_service.rs`
+- **`EnumIter`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`Err`** - Found in: `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `heartbeat_service.rs` (and 2 more)
+- **`ErrorType`** - Found in: `cloud_service.rs`
+- **`EventAutoSchemaChangeFail`** - Found in: `ddl_service.rs`
+- **`EventLogManagerRef`** - Found in: `ddl_service.rs`, `event_log_service.rs`
+- **`EventLogService`** - Found in: `event_log_service.rs`
+- **`EventLogServiceImpl`** - Found in: `event_log_service.rs`
+- **`election_client`** - Found in: `meta_member_service.rs`
+- **`encrypted_secret`** - Found in: `notification_service.rs`
+- **`end_id`** - Found in: `hummock_service.rs`
+- **`epoch_to_version`** - Found in: `hummock_service.rs`
+- **`error_message`** - Found in: `cloud_service.rs`
+- **`error_type`** - Found in: `cloud_service.rs`
+- **`event_log`** - Found in: `ddl_service.rs`, `event_log_service.rs`
+- **`event_log_manager`** - Found in: `ddl_service.rs`, `event_log_service.rs`
+- **`event_log_manager_ref`** - Found in: `ddl_service.rs`
+- **`event_log_service`** - Found in: `lib.rs`
+- **`event_log_service_server`** - Found in: `event_log_service.rs`
+- **`event_logs`** - Found in: `event_log_service.rs`
+- **`exceed_limit`** - Found in: `cluster_limit_service.rs`
+- **`expect`** - Found in: `ddl_service.rs`
+- **`extend`** - Found in: `notification_service.rs`
+- **`extract`** - Found in: `cloud_service.rs`
+- **`extract_replace_table_info`** - Found in: `ddl_service.rs`
+
+### F
+
+- **`Fixed`** - Found in: `stream_service.rs`
+- **`FlushRequest`** - Found in: `stream_service.rs`
+- **`FlushResponse`** - Found in: `stream_service.rs`
+- **`FragmentDesc`** - Found in: `stream_service.rs`
+- **`FragmentDistribution`** - Found in: `stream_service.rs`
+- **`FragmentId`** - Found in: `scale_service.rs`, `stream_service.rs`
+- **`FragmentInfo`** - Found in: `stream_service.rs`
+- **`FragmentType`** - Found in: `stream_service.rs`
+- **`FragmentWorkerSlotMapping`** - Found in: `notification_service.rs`, `serving_service.rs`
+- **`FrontendHummockVersion`** - Found in: `notification_service.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`fields_to_kvs`** - Found in: `hummock_service.rs`
+- **`filter_map`** - Found in: `ddl_service.rs`, `cluster_limit_service.rs`
+- **`find`** - Found in: `telemetry_service.rs`
+- **`find_by_statement`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`find_creating_streaming_job_ids`** - Found in: `stream_service.rs`
+- **`flat_map`** - Found in: `hummock_service.rs`, `stream_service.rs`
+- **`flush`** - Found in: `stream_service.rs`
+- **`for`** - Found in: `scale_service.rs`
+- **`fragment_desc`** - Found in: `stream_service.rs`
+- **`fragment_desc_to_distribution`** - Found in: `stream_service.rs`
+- **`fragment_descs`** - Found in: `stream_service.rs`
+- **`fragment_graph`** - Found in: `ddl_service.rs`
+- **`fragment_guard`** - Found in: `notification_service.rs`
+- **`fragment_id`** - Found in: `scale_service.rs`, `notification_service.rs`, `serving_service.rs`, `stream_service.rs`
+- **`fragment_ids`** - Found in: `scale_service.rs`, `stream_service.rs`
+- **`fragment_job_mapping`** - Found in: `serving_service.rs`
+- **`fragment_to_source`** - Found in: `stream_service.rs`
+- **`fragment_to_table`** - Found in: `serving_service.rs`
+- **`fragment_type`** - Found in: `stream_service.rs`
+- **`fragment_type_mask`** - Found in: `stream_service.rs`
+- **`from`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`from_error`** - Found in: `meta_member_service.rs`
+- **`from_iter`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`from_protobuf`** - Found in: `ddl_service.rs`
+- **`from_request_setting`** - Found in: `ddl_service.rs`
+- **`from_rpc_protobuf`** - Found in: `hummock_service.rs`
+- **`from_secs`** - Found in: `hummock_service.rs`
+- **`from_sql_and_values`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`from_version`** - Found in: `notification_service.rs`
+- **`frontend_client_pool`** - Found in: `ddl_service.rs`
+- **`frontend_service`** - Found in: `ddl_service.rs`
+- **`frontend_subscribe`** - Found in: `notification_service.rs`
+- **`full_gc_interval_sec`** - Found in: `hummock_service.rs`
+- **`function_id`** - Found in: `ddl_service.rs`
+
+### G
+
+- **`GetAssignedCompactTaskNumRequest`** - Found in: `hummock_service.rs`
+- **`GetAssignedCompactTaskNumResponse`** - Found in: `hummock_service.rs`
+- **`GetBackupJobStatusRequest`** - Found in: `backup_service.rs`
+- **`GetBackupJobStatusResponse`** - Found in: `backup_service.rs`
+- **`GetClusterInfoRequest`** - Found in: `scale_service.rs`
+- **`GetClusterInfoResponse`** - Found in: `scale_service.rs`
+- **`GetClusterLimitsRequest`** - Found in: `cluster_limit_service.rs`
+- **`GetClusterLimitsResponse`** - Found in: `cluster_limit_service.rs`
+- **`GetClusterRecoveryStatusRequest`** - Found in: `cluster_service.rs`
+- **`GetClusterRecoveryStatusResponse`** - Found in: `cluster_service.rs`
+- **`GetCompactionScoreRequest`** - Found in: `hummock_service.rs`
+- **`GetCompactionScoreResponse`** - Found in: `hummock_service.rs`
+- **`GetCurrentVersionRequest`** - Found in: `hummock_service.rs`
+- **`GetCurrentVersionResponse`** - Found in: `hummock_service.rs`
+- **`GetDdlProgressRequest`** - Found in: `ddl_service.rs`
+- **`GetDdlProgressResponse`** - Found in: `ddl_service.rs`
+- **`GetFragmentByIdRequest`** - Found in: `stream_service.rs`
+- **`GetFragmentByIdResponse`** - Found in: `stream_service.rs`
+- **`GetMetaSnapshotManifestRequest`** - Found in: `backup_service.rs`
+- **`GetMetaSnapshotManifestResponse`** - Found in: `backup_service.rs`
+- **`GetMetaStoreInfoRequest`** - Found in: `cluster_service.rs`
+- **`GetMetaStoreInfoResponse`** - Found in: `cluster_service.rs`
+- **`GetNewObjectIdsRequest`** - Found in: `hummock_service.rs`
+- **`GetNewObjectIdsResponse`** - Found in: `hummock_service.rs`
+- **`GetServerlessStreamingJobsStatusRequest`** - Found in: `scale_service.rs`
+- **`GetServerlessStreamingJobsStatusResponse`** - Found in: `scale_service.rs`
+- **`GetServingVnodeMappingsRequest`** - Found in: `serving_service.rs`
+- **`GetServingVnodeMappingsResponse`** - Found in: `serving_service.rs`
+- **`GetSessionParamsRequest`** - Found in: `session_config.rs`
+- **`GetSessionParamsResponse`** - Found in: `session_config.rs`, `notification_service.rs`
+- **`GetSystemParamsRequest`** - Found in: `system_params_service.rs`
+- **`GetSystemParamsResponse`** - Found in: `system_params_service.rs`
+- **`GetTableReplacePlanRequest`** - Found in: `ddl_service.rs`
+- **`GetTableRequest`** - Found in: `ddl_service.rs`
+- **`GetTableResponse`** - Found in: `ddl_service.rs`
+- **`GetTablesRequest`** - Found in: `ddl_service.rs`
+- **`GetTablesResponse`** - Found in: `ddl_service.rs`
+- **`GetTelemetryInfoRequest`** - Found in: `telemetry_service.rs`
+- **`GetVersionByEpochRequest`** - Found in: `hummock_service.rs`
+- **`GetVersionByEpochResponse`** - Found in: `hummock_service.rs`
+- **`GlobalStreamManagerRef`** - Found in: `scale_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`GrantPrivilegeRequest`** - Found in: `user_service.rs`
+- **`GrantPrivilegeResponse`** - Found in: `user_service.rs`
+- **`get`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `stream_service.rs`
+- **`get_active_actor_limit`** - Found in: `cluster_limit_service.rs`
+- **`get_affected_table_change`** - Found in: `ddl_service.rs`
+- **`get_assigned_compact_task_num`** - Found in: `hummock_service.rs`
+- **`get_backup_job_status`** - Found in: `backup_service.rs`
+- **`get_catalog_snapshot`** - Found in: `notification_service.rs`
+- **`get_checkpoint_version`** - Found in: `hummock_service.rs`
+- **`get_cluster_info`** - Found in: `scale_service.rs`
+- **`get_cluster_limits`** - Found in: `cluster_limit_service.rs`
+- **`get_cluster_recovery_status`** - Found in: `cluster_service.rs`
+- **`get_comment`** - Found in: `ddl_service.rs`
+- **`get_compaction_score`** - Found in: `hummock_service.rs`
+- **`get_compaction_score_response`** - Found in: `hummock_service.rs`
+- **`get_compaction_scores`** - Found in: `hummock_service.rs`
+- **`get_compute_node_total_cpu_count`** - Found in: `notification_service.rs`
+- **`get_create_type`** - Found in: `ddl_service.rs`
+- **`get_current_version`** - Found in: `hummock_service.rs`
+- **`get_database_backend`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`get_database_id`** - Found in: `ddl_service.rs`
+- **`get_db`** - Found in: `ddl_service.rs`
+- **`get_ddl_progress`** - Found in: `ddl_service.rs`
+- **`get_decrypted_secret_snapshot`** - Found in: `notification_service.rs`
+- **`get_deferred`** - Found in: `ddl_service.rs`
+- **`get_dependencies`** - Found in: `ddl_service.rs`
+- **`get_fragment_actor_dispatchers`** - Found in: `scale_service.rs`, `stream_service.rs`
+- **`get_fragment_by_id`** - Found in: `stream_service.rs`
+- **`get_fragment_desc_by_id`** - Found in: `stream_service.rs`
+- **`get_fragment_graph`** - Found in: `ddl_service.rs`
+- **`get_fragment_job_id`** - Found in: `scale_service.rs`
+- **`get_fragment_streaming_job_id`** - Found in: `stream_service.rs`
+- **`get_function`** - Found in: `ddl_service.rs`
+- **`get_host`** - Found in: `notification_service.rs`, `cluster_service.rs`
+- **`get_index`** - Found in: `ddl_service.rs`
+- **`get_index_table`** - Found in: `ddl_service.rs`
+- **`get_inner_read_guard`** - Found in: `notification_service.rs`
+- **`get_job_fragments_by_id`** - Found in: `hummock_service.rs`, `stream_service.rs`
+- **`get_job_type`** - Found in: `ddl_service.rs`
+- **`get_materialized_view`** - Found in: `ddl_service.rs`
+- **`get_members`** - Found in: `meta_member_service.rs`
+- **`get_meta_snapshot_manifest`** - Found in: `backup_service.rs`
+- **`get_meta_store_info`** - Found in: `cluster_service.rs`
+- **`get_mut`** - Found in: `stream_service.rs`
+- **`get_name`** - Found in: `ddl_service.rs`
+- **`get_new_object_ids`** - Found in: `hummock_service.rs`
+- **`get_object_database_id`** - Found in: `stream_service.rs`
+- **`get_owner_id`** - Found in: `ddl_service.rs`
+- **`get_parallelism`** - Found in: `ddl_service.rs`
+- **`get_param`** - Found in: `session_config.rs`
+- **`get_params`** - Found in: `session_config.rs`, `notification_service.rs`
+- **`get_pb_params`** - Found in: `system_params_service.rs`
+- **`get_plan`** - Found in: `ddl_service.rs`
+- **`get_privileges`** - Found in: `user_service.rs`
+- **`get_progress`** - Found in: `hummock_service.rs`
+- **`get_recovery_status`** - Found in: `cluster_service.rs`
+- **`get_running_info`** - Found in: `stream_service.rs`
+- **`get_schedulability`** - Found in: `cluster_service.rs`
+- **`get_schema`** - Found in: `ddl_service.rs`
+- **`get_schema_id`** - Found in: `ddl_service.rs`
+- **`get_secret_id`** - Found in: `ddl_service.rs`
+- **`get_serverless_streaming_jobs_status`** - Found in: `scale_service.rs`
+- **`get_serving_vnode_mappings`** - Found in: `notification_service.rs`, `serving_service.rs`
+- **`get_session_params`** - Found in: `session_config.rs`
+- **`get_sink`** - Found in: `ddl_service.rs`
+- **`get_source`** - Found in: `ddl_service.rs`
+- **`get_subscribe_type`** - Found in: `notification_service.rs`
+- **`get_subscription`** - Found in: `ddl_service.rs`
+- **`get_system_params`** - Found in: `system_params_service.rs`
+- **`get_table`** - Found in: `ddl_service.rs`
+- **`get_table_by_ids`** - Found in: `ddl_service.rs`
+- **`get_table_by_name`** - Found in: `ddl_service.rs`
+- **`get_table_catalog_by_cdc_table_id`** - Found in: `ddl_service.rs`
+- **`get_table_id`** - Found in: `ddl_service.rs`
+- **`get_table_replace_plan`** - Found in: `ddl_service.rs`
+- **`get_tables`** - Found in: `ddl_service.rs`
+- **`get_tables_snapshot`** - Found in: `notification_service.rs`
+- **`get_telemetry_info`** - Found in: `telemetry_service.rs`
+- **`get_tracking_id`** - Found in: `telemetry_service.rs`
+- **`get_user`** - Found in: `user_service.rs`
+- **`get_user_ids`** - Found in: `user_service.rs`
+- **`get_value`** - Found in: `ddl_service.rs`, `notification_service.rs`
+- **`get_version_by_epoch`** - Found in: `hummock_service.rs`
+- **`get_view`** - Found in: `ddl_service.rs`
+- **`get_view_id`** - Found in: `ddl_service.rs`
+- **`get_worker_id`** - Found in: `notification_service.rs`
+- **`get_worker_node_snapshot`** - Found in: `notification_service.rs`
+- **`get_worker_slot_mapping_snapshot`** - Found in: `notification_service.rs`
+- **`get_worker_type`** - Found in: `cluster_service.rs`
+- **`global`** - Found in: `notification_service.rs`
+- **`grant_privilege`** - Found in: `user_service.rs`
+- **`granted_by`** - Found in: `user_service.rs`
+- **`group_id`** - Found in: `hummock_service.rs`
+
+### H
+
+- **`HashMap`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `stream_service.rs`
+- **`HashSet`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`HealthCheckRequest`** - Found in: `health_service.rs`
+- **`HealthCheckResponse`** - Found in: `health_service.rs`
+- **`HealthServiceImpl`** - Found in: `health_service.rs`
+- **`HeartbeatRequest`** - Found in: `heartbeat_service.rs`
+- **`HeartbeatResponse`** - Found in: `heartbeat_service.rs`
+- **`HeartbeatService`** - Found in: `heartbeat_service.rs`
+- **`HeartbeatServiceImpl`** - Found in: `heartbeat_service.rs`
+- **`HostAddr`** - Found in: `meta_member_service.rs`
+- **`HostAddress`** - Found in: `meta_member_service.rs`, `cluster_service.rs`
+- **`HostedIcebergCatalogService`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`HostedIcebergCatalogServiceImpl`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`HummockManagerRef`** - Found in: `hummock_service.rs`, `notification_service.rs`
+- **`HummockManagerService`** - Found in: `hummock_service.rs`
+- **`HummockServiceImpl`** - Found in: `hummock_service.rs`
+- **`HummockVersionDelta`** - Found in: `hummock_service.rs`
+- **`HummockVersionId`** - Found in: `hummock_service.rs`
+- **`handle_new_request`** - Found in: `sink_coordination_service.rs`
+- **`hard_limit`** - Found in: `cluster_limit_service.rs`
+- **`health_check_response`** - Found in: `health_service.rs`
+- **`health_server`** - Found in: `health_service.rs`
+- **`health_service`** - Found in: `lib.rs`
+- **`heartbeat`** - Found in: `heartbeat_service.rs`
+- **`heartbeat_service`** - Found in: `lib.rs`
+- **`heartbeat_service_server`** - Found in: `heartbeat_service.rs`
+- **`host_addr`** - Found in: `meta_member_service.rs`
+- **`host_address`** - Found in: `notification_service.rs`
+- **`hosted_iceberg_catalog_service`** - Found in: `lib.rs`
+- **`hosted_iceberg_catalog_service_server`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`hummock_manager`** - Found in: `hummock_service.rs`, `notification_service.rs`
+- **`hummock_manager_service_server`** - Found in: `hummock_service.rs`
+- **`hummock_service`** - Found in: `lib.rs`
+- **`hummock_subscribe`** - Found in: `notification_service.rs`
+- **`hummock_version`** - Found in: `notification_service.rs`
+- **`hummock_version_checkpoint_interval_sec`** - Found in: `hummock_service.rs`
+- **`hummock_version_id`** - Found in: `stream_service.rs`
+- **`hummock_write_limits`** - Found in: `notification_service.rs`
+
+### I
+
+- **`IcebergCompactionManagerRef`** - Found in: `hummock_service.rs`
+- **`IcebergRequestEvent`** - Found in: `hummock_service.rs`
+- **`IcebergTable`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`IcebergTableCols`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`Ids`** - Found in: `stream_service.rs`
+- **`Index`** - Found in: `ddl_service.rs`
+- **`IndexedRandom`** - Found in: `ddl_service.rs`
+- **`Infos`** - Found in: `stream_service.rs`
+- **`InitMetadataForReplayRequest`** - Found in: `hummock_service.rs`
+- **`InitMetadataForReplayResponse`** - Found in: `hummock_service.rs`
+- **`Item`** - Found in: `lib.rs`
+- **`iceberg_compaction`** - Found in: `hummock_service.rs`
+- **`iceberg_compaction_manager`** - Found in: `hummock_service.rs`
+- **`iceberg_compactor_manager`** - Found in: `hummock_service.rs`
+- **`iceberg_tables`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`iceberg_type`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`idle_manager`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`impl_trait_in_assoc_type`** - Found in: `lib.rs`
+- **`inc`** - Found in: `ddl_service.rs`
+- **`include_dropped_tables`** - Found in: `ddl_service.rs`
+- **`include_starting_nodes`** - Found in: `cluster_service.rs`
+- **`index_id`** - Found in: `ddl_service.rs`
+- **`index_table`** - Found in: `ddl_service.rs`
+- **`init_metadata_for_replay`** - Found in: `hummock_service.rs`
+- **`init_metadata_for_version_replay`** - Found in: `hummock_service.rs`
+- **`init_secrets`** - Found in: `notification_service.rs`
+- **`inline`** - Found in: `cloud_service.rs`
+- **`inner`** - Found in: `hummock_service.rs`
+- **`insert`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`insert_sender`** - Found in: `notification_service.rs`
+- **`inspect`** - Found in: `ddl_service.rs`
+- **`inspect_err`** - Found in: `hummock_service.rs`
+- **`internal`** - Found in: `hosted_iceberg_catalog_service.rs`, `session_config.rs`, `cluster_service.rs`
+- **`internal_table_id`** - Found in: `hummock_service.rs`
+- **`into`** - Found in: `telemetry_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `cluster_limit_service.rs`, `meta_member_service.rs` (and 4 more)
+- **`into_inner`** - Found in: `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `session_config.rs` (and 9 more)
+- **`into_iter`** - Found in: `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs` (and 5 more)
+- **`into_u32_array`** - Found in: `stream_service.rs`
+- **`invalid_argument`** - Found in: `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`invalid_col_type`** - Found in: `ddl_service.rs`
+- **`invalid_parameter`** - Found in: `cluster_service.rs`
+- **`is_empty`** - Found in: `notification_service.rs`
+- **`is_err`** - Found in: `telemetry_service.rs`
+- **`is_generated`** - Found in: `ddl_service.rs`
+- **`is_hidden`** - Found in: `ddl_service.rs`
+- **`is_invalid_worker`** - Found in: `heartbeat_service.rs`
+- **`is_leader`** - Found in: `meta_member_service.rs`
+- **`is_match`** - Found in: `cloud_service.rs`
+- **`is_none`** - Found in: `ddl_service.rs`
+- **`is_rw_sys_column`** - Found in: `ddl_service.rs`
+- **`is_shared_source`** - Found in: `stream_service.rs`
+- **`is_subset`** - Found in: `ddl_service.rs`
+- **`is_superset`** - Found in: `ddl_service.rs`
+- **`iter`** - Found in: `scale_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `notification_service.rs`, `user_service.rs` (and 1 more)
+
+### J
+
+- **`JobParallelismTarget`** - Found in: `ddl_service.rs`
+- **`JobReschedulePlan`** - Found in: `scale_service.rs`
+- **`JobReschedulePostUpdates`** - Found in: `scale_service.rs`
+- **`JobRescheduleTarget`** - Found in: `ddl_service.rs`
+- **`JobResourceGroupTarget`** - Found in: `ddl_service.rs`
+- **`job_id`** - Found in: `ddl_service.rs`, `serving_service.rs`, `backup_service.rs`, `stream_service.rs`
+- **`job_ids`** - Found in: `stream_service.rs`
+- **`job_infos`** - Found in: `stream_service.rs`
+- **`job_status`** - Found in: `backup_service.rs`, `stream_service.rs`
+- **`job_type`** - Found in: `ddl_service.rs`
+
+### K
+
+- **`KafkaBrokerUnreachable`** - Found in: `cloud_service.rs`
+- **`KafkaInvalidProperties`** - Found in: `cloud_service.rs`
+- **`KafkaOther`** - Found in: `cloud_service.rs`
+- **`KafkaTopicNotFound`** - Found in: `cloud_service.rs`
+- **`KeyRange`** - Found in: `hummock_service.rs`
+- **`key_range`** - Found in: `hummock_service.rs`
+- **`keys`** - Found in: `scale_service.rs`
+- **`kind`** - Found in: `stream_service.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `cloud_service.rs`
+- **`ListActiveWriteLimitRequest`** - Found in: `hummock_service.rs`
+- **`ListActiveWriteLimitResponse`** - Found in: `hummock_service.rs`
+- **`ListActorSplitsRequest`** - Found in: `stream_service.rs`
+- **`ListActorSplitsResponse`** - Found in: `stream_service.rs`
+- **`ListActorStatesRequest`** - Found in: `stream_service.rs`
+- **`ListActorStatesResponse`** - Found in: `stream_service.rs`
+- **`ListAllNodesRequest`** - Found in: `cluster_service.rs`
+- **`ListAllNodesResponse`** - Found in: `cluster_service.rs`
+- **`ListBranchedObjectRequest`** - Found in: `hummock_service.rs`
+- **`ListBranchedObjectResponse`** - Found in: `hummock_service.rs`
+- **`ListCompactTaskAssignmentRequest`** - Found in: `hummock_service.rs`
+- **`ListCompactTaskAssignmentResponse`** - Found in: `hummock_service.rs`
+- **`ListCompactTaskProgressRequest`** - Found in: `hummock_service.rs`
+- **`ListCompactTaskProgressResponse`** - Found in: `hummock_service.rs`
+- **`ListConnectionsRequest`** - Found in: `ddl_service.rs`
+- **`ListConnectionsResponse`** - Found in: `ddl_service.rs`
+- **`ListEventLogRequest`** - Found in: `event_log_service.rs`
+- **`ListEventLogResponse`** - Found in: `event_log_service.rs`
+- **`ListFragmentDistributionRequest`** - Found in: `stream_service.rs`
+- **`ListFragmentDistributionResponse`** - Found in: `stream_service.rs`
+- **`ListHummockMetaConfigRequest`** - Found in: `hummock_service.rs`
+- **`ListHummockMetaConfigResponse`** - Found in: `hummock_service.rs`
+- **`ListIcebergTablesRequest`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`ListIcebergTablesResponse`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`ListObjectDependenciesRequest`** - Found in: `stream_service.rs`
+- **`ListObjectDependenciesResponse`** - Found in: `stream_service.rs`
+- **`ListRateLimitsRequest`** - Found in: `stream_service.rs`
+- **`ListRateLimitsResponse`** - Found in: `stream_service.rs`
+- **`ListStreamingJobStatesRequest`** - Found in: `stream_service.rs`
+- **`ListStreamingJobStatesResponse`** - Found in: `stream_service.rs`
+- **`ListTableFragmentsRequest`** - Found in: `stream_service.rs`
+- **`ListTableFragmentsResponse`** - Found in: `stream_service.rs`
+- **`ListVersionDeltasRequest`** - Found in: `hummock_service.rs`
+- **`ListVersionDeltasResponse`** - Found in: `hummock_service.rs`
+- **`LocalSecretManager`** - Found in: `notification_service.rs`
+- **`latency_timer`** - Found in: `ddl_service.rs`
+- **`left_group_id`** - Found in: `hummock_service.rs`
+- **`len`** - Found in: `scale_service.rs`, `hummock_service.rs`, `notification_service.rs`
+- **`let`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `notification_service.rs`, `backup_service.rs` (and 1 more)
+- **`let_chains`** - Found in: `lib.rs`
+- **`list_active_database_ids`** - Found in: `stream_service.rs`
+- **`list_active_write_limit`** - Found in: `hummock_service.rs`
+- **`list_actor_locations`** - Found in: `stream_service.rs`
+- **`list_actor_splits`** - Found in: `stream_service.rs`
+- **`list_actor_splits_response`** - Found in: `stream_service.rs`
+- **`list_actor_states`** - Found in: `stream_service.rs`
+- **`list_actor_states_response`** - Found in: `stream_service.rs`
+- **`list_all_nodes`** - Found in: `cluster_service.rs`
+- **`list_all_state_tables`** - Found in: `ddl_service.rs`, `notification_service.rs`
+- **`list_assignments`** - Found in: `scale_service.rs`
+- **`list_branched_object`** - Found in: `hummock_service.rs`
+- **`list_branched_objects`** - Found in: `hummock_service.rs`
+- **`list_compact_task_assignment`** - Found in: `hummock_service.rs`
+- **`list_compact_task_progress`** - Found in: `hummock_service.rs`
+- **`list_compaction_group`** - Found in: `hummock_service.rs`
+- **`list_compaction_status`** - Found in: `hummock_service.rs`
+- **`list_connections`** - Found in: `ddl_service.rs`
+- **`list_created_object_dependencies`** - Found in: `stream_service.rs`
+- **`list_event_log`** - Found in: `event_log_service.rs`
+- **`list_event_logs`** - Found in: `event_log_service.rs`
+- **`list_fragment_descs`** - Found in: `stream_service.rs`
+- **`list_fragment_distribution`** - Found in: `stream_service.rs`
+- **`list_hummock_meta_config`** - Found in: `hummock_service.rs`
+- **`list_iceberg_tables`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`list_iceberg_tables_response`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`list_object_dependencies`** - Found in: `stream_service.rs`
+- **`list_pinned_version`** - Found in: `hummock_service.rs`
+- **`list_rate_limits`** - Found in: `stream_service.rs`
+- **`list_secrets`** - Found in: `notification_service.rs`
+- **`list_source_actors`** - Found in: `stream_service.rs`
+- **`list_source_id_with_shared_types`** - Found in: `stream_service.rs`
+- **`list_sources`** - Found in: `scale_service.rs`
+- **`list_splits`** - Found in: `cloud_service.rs`
+- **`list_streaming_job_infos`** - Found in: `stream_service.rs`
+- **`list_streaming_job_states`** - Found in: `stream_service.rs`
+- **`list_streaming_job_states_response`** - Found in: `stream_service.rs`
+- **`list_table_fragments`** - Found in: `stream_service.rs`
+- **`list_table_fragments_response`** - Found in: `stream_service.rs`
+- **`list_version_deltas`** - Found in: `hummock_service.rs`
+- **`list_worker_node`** - Found in: `scale_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `cluster_service.rs`
+- **`list_workers`** - Found in: `hummock_service.rs`, `notification_service.rs`
+- **`listen_addr`** - Found in: `lib.rs`
+
+### M
+
+- **`ManualCompactionOption`** - Found in: `hummock_service.rs`
+- **`MaterializedView`** - Found in: `ddl_service.rs`
+- **`MembersRequest`** - Found in: `meta_member_service.rs`
+- **`MembersResponse`** - Found in: `meta_member_service.rs`
+- **`MergeCompactionGroupRequest`** - Found in: `hummock_service.rs`
+- **`MergeCompactionGroupResponse`** - Found in: `hummock_service.rs`
+- **`MetaBackupManifestId`** - Found in: `notification_service.rs`
+- **`MetaError`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `lib.rs`, `cluster_service.rs`
+- **`MetaMember`** - Found in: `meta_member_service.rs`
+- **`MetaMemberService`** - Found in: `meta_member_service.rs`
+- **`MetaMemberServiceImpl`** - Found in: `meta_member_service.rs`
+- **`MetaMetrics`** - Found in: `ddl_service.rs`
+- **`MetaResult`** - Found in: `telemetry_service.rs`, `cluster_limit_service.rs`, `notification_service.rs`
+- **`MetaSnapshot`** - Found in: `notification_service.rs`
+- **`MetaSrvEnv`** - Found in: `ddl_service.rs`, `cluster_limit_service.rs`, `hosted_iceberg_catalog_service.rs`, `notification_service.rs`, `stream_service.rs`
+- **`MetadataLocation`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`MetadataManager`** - Found in: `scale_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `notification_service.rs` (and 5 more)
+- **`macro_rules`** - Found in: `hummock_service.rs`
+- **`managed_license_key`** - Found in: `system_params_service.rs`
+- **`manifest`** - Found in: `notification_service.rs`, `backup_service.rs`
+- **`manifest_id`** - Found in: `notification_service.rs`
+- **`map`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs` (and 7 more)
+- **`map_err`** - Found in: `ddl_service.rs`, `hosted_iceberg_catalog_service.rs`, `meta_member_service.rs`, `session_config.rs`, `lib.rs` (and 1 more)
+- **`materialized_view`** - Found in: `ddl_service.rs`
+- **`max_parallelism`** - Found in: `stream_service.rs`
+- **`members`** - Found in: `meta_member_service.rs`
+- **`merge_compaction_group`** - Found in: `hummock_service.rs`
+- **`meta_backup_manifest_id`** - Found in: `notification_service.rs`
+- **`meta_member_service`** - Found in: `lib.rs`
+- **`meta_member_service_server`** - Found in: `meta_member_service.rs`
+- **`meta_metrics`** - Found in: `ddl_service.rs`
+- **`meta_snapshot`** - Found in: `notification_service.rs`
+- **`meta_store`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`meta_store_endpoint`** - Found in: `cluster_service.rs`
+- **`meta_store_impl`** - Found in: `telemetry_service.rs`
+- **`metadata_location`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`metadata_manager`** - Found in: `scale_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `notification_service.rs` (and 5 more)
+- **`metadata_manger`** - Found in: `hummock_service.rs`
+- **`min_delta_log_num_for_hummock_version_checkpoint`** - Found in: `hummock_service.rs`
+- **`min_sst_retention_time_sec`** - Found in: `hummock_service.rs`
+- **`modified_compaction_groups`** - Found in: `hummock_service.rs`
+- **`move_state_tables_to_dedicated_compaction_group`** - Found in: `hummock_service.rs`
+- **`mutable_config`** - Found in: `hummock_service.rs`
+
+### N
+
+- **`NonSharedSource`** - Found in: `stream_service.rs`
+- **`NotificationService`** - Found in: `notification_service.rs`
+- **`NotificationServiceImpl`** - Found in: `notification_service.rs`
+- **`NotificationVersion`** - Found in: `notification_service.rs`
+- **`new`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs` (and 16 more)
+- **`new_columns`** - Found in: `ddl_service.rs`
+- **`new_config`** - Found in: `stream_service.rs`
+- **`new_group_id`** - Found in: `hummock_service.rs`
+- **`new_name`** - Found in: `ddl_service.rs`
+- **`new_rwc_validate_fail_response`** - Found in: `cloud_service.rs`
+- **`new_schema_id`** - Found in: `ddl_service.rs`
+- **`next`** - Found in: `hummock_service.rs`
+- **`node_id`** - Found in: `heartbeat_service.rs`, `cluster_service.rs`
+- **`node_list`** - Found in: `cluster_service.rs`
+- **`not`** - Found in: `cluster_service.rs`
+- **`notification_manager`** - Found in: `notification_service.rs`
+- **`notification_service`** - Found in: `lib.rs`
+- **`notification_service_server`** - Found in: `notification_service.rs`
+- **`notification_version`** - Found in: `notification_service.rs`
+- **`notify_snapshot`** - Found in: `notification_service.rs`
+- **`num_limit`** - Found in: `hummock_service.rs`
+- **`num_tasks`** - Found in: `hummock_service.rs`
+
+### O
+
+- **`ObjectId`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`object_id`** - Found in: `hummock_service.rs`, `stream_service.rs`
+- **`object_id_range`** - Found in: `hummock_service.rs`
+- **`object_type`** - Found in: `stream_service.rs`
+- **`observe_duration`** - Found in: `ddl_service.rs`
+- **`ok_or_else`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `notification_service.rs`, `cluster_service.rs`
+- **`on_current_version`** - Found in: `hummock_service.rs`, `notification_service.rs`
+- **`one`** - Found in: `telemetry_service.rs`
+- **`original_columns`** - Found in: `ddl_service.rs`
+- **`owner_id`** - Found in: `ddl_service.rs`
+
+### P
+
+- **`PauseRequest`** - Found in: `stream_service.rs`
+- **`PauseResponse`** - Found in: `stream_service.rs`
+- **`PbActorState`** - Found in: `stream_service.rs`
+- **`PbFragmentDistributionType`** - Found in: `stream_service.rs`
+- **`PbHummockVersionDeltas`** - Found in: `hummock_service.rs`
+- **`PbSource`** - Found in: `ddl_service.rs`
+- **`PbSourceId`** - Found in: `ddl_service.rs`
+- **`PbState`** - Found in: `stream_service.rs`
+- **`PbTable`** - Found in: `ddl_service.rs`
+- **`PbTaskStatus`** - Found in: `hummock_service.rs`
+- **`PbWorkerReschedule`** - Found in: `scale_service.rs`
+- **`PickerInfo`** - Found in: `hummock_service.rs`
+- **`PinVersionRequest`** - Found in: `hummock_service.rs`
+- **`PinVersionResponse`** - Found in: `hummock_service.rs`
+- **`PinnedVersionsSummary`** - Found in: `hummock_service.rs`
+- **`PreviousMetadataLocation`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`PrivateLink`** - Found in: `ddl_service.rs`
+- **`parallelism_updates`** - Found in: `scale_service.rs`
+- **`param_value`** - Found in: `session_config.rs`
+- **`params_str`** - Found in: `session_config.rs`
+- **`parse`** - Found in: `lib.rs`
+- **`partition_vnode_count`** - Found in: `hummock_service.rs`
+- **`pause`** - Found in: `stream_service.rs`
+- **`pause_version_checkpoint`** - Found in: `hummock_service.rs`
+- **`pb_connection`** - Found in: `ddl_service.rs`
+- **`pb_key_range`** - Found in: `hummock_service.rs`
+- **`pb_secret`** - Found in: `ddl_service.rs`
+- **`periodic_compaction_interval_sec`** - Found in: `hummock_service.rs`
+- **`periodic_scheduling_compaction_group_merge_interval_sec`** - Found in: `hummock_service.rs`
+- **`periodic_scheduling_compaction_group_split_interval_sec`** - Found in: `hummock_service.rs`
+- **`periodic_space_reclaim_compaction_interval_sec`** - Found in: `hummock_service.rs`
+- **`periodic_tombstone_reclaim_compaction_interval_sec`** - Found in: `hummock_service.rs`
+- **`periodic_ttl_reclaim_compaction_interval_sec`** - Found in: `hummock_service.rs`
+- **`permission_denied`** - Found in: `system_params_service.rs`
+- **`picker_type`** - Found in: `hummock_service.rs`
+- **`pin_version`** - Found in: `hummock_service.rs`, `notification_service.rs`
+- **`pinned_version`** - Found in: `hummock_service.rs`
+- **`pinned_versions`** - Found in: `hummock_service.rs`
+- **`poll_next`** - Found in: `lib.rs`
+- **`poll_recv`** - Found in: `lib.rs`
+- **`post_updates`** - Found in: `scale_service.rs`
+- **`previous_metadata_location`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`prometheus_addr`** - Found in: `lib.rs`
+- **`push`** - Found in: `scale_service.rs`, `meta_member_service.rs`, `notification_service.rs`
+
+### R
+
+- **`ReceiverStream`** - Found in: `lib.rs`
+- **`RecoverRequest`** - Found in: `stream_service.rs`
+- **`RecoverResponse`** - Found in: `stream_service.rs`
+- **`Register`** - Found in: `hummock_service.rs`
+- **`ReplaceJob`** - Found in: `ddl_service.rs`
+- **`ReplaceJobPlan`** - Found in: `ddl_service.rs`
+- **`ReplaceJobPlanRequest`** - Found in: `ddl_service.rs`
+- **`ReplaceJobPlanResponse`** - Found in: `ddl_service.rs`
+- **`ReplaceSource`** - Found in: `ddl_service.rs`
+- **`ReplaceStreamJob`** - Found in: `ddl_service.rs`
+- **`ReplaceStreamJobInfo`** - Found in: `ddl_service.rs`
+- **`ReplaceTable`** - Found in: `ddl_service.rs`
+- **`ReplayVersionDeltaRequest`** - Found in: `hummock_service.rs`
+- **`ReplayVersionDeltaResponse`** - Found in: `hummock_service.rs`
+- **`ReportCompactionTaskRequest`** - Found in: `hummock_service.rs`
+- **`ReportCompactionTaskResponse`** - Found in: `hummock_service.rs`
+- **`RequestEvent`** - Found in: `hummock_service.rs`
+- **`RescheduleOptions`** - Found in: `scale_service.rs`
+- **`RescheduleRequest`** - Found in: `scale_service.rs`
+- **`RescheduleResponse`** - Found in: `scale_service.rs`
+- **`ResumeRequest`** - Found in: `stream_service.rs`
+- **`ResumeResponse`** - Found in: `stream_service.rs`
+- **`RevokePrivilegeRequest`** - Found in: `user_service.rs`
+- **`RevokePrivilegeResponse`** - Found in: `user_service.rs`
+- **`RiseCtlGetCheckpointVersionRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlGetCheckpointVersionResponse`** - Found in: `hummock_service.rs`
+- **`RiseCtlGetPinnedVersionsSummaryRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlGetPinnedVersionsSummaryResponse`** - Found in: `hummock_service.rs`
+- **`RiseCtlListCompactionGroupRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlListCompactionGroupResponse`** - Found in: `hummock_service.rs`
+- **`RiseCtlListCompactionStatusRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlListCompactionStatusResponse`** - Found in: `hummock_service.rs`
+- **`RiseCtlPauseVersionCheckpointRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlPauseVersionCheckpointResponse`** - Found in: `hummock_service.rs`
+- **`RiseCtlRebuildTableStatsRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlRebuildTableStatsResponse`** - Found in: `hummock_service.rs`
+- **`RiseCtlResumeVersionCheckpointRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlResumeVersionCheckpointResponse`** - Found in: `hummock_service.rs`
+- **`RiseCtlUpdateCompactionConfigRequest`** - Found in: `hummock_service.rs`
+- **`RiseCtlUpdateCompactionConfigResponse`** - Found in: `hummock_service.rs`
+- **`RisectlListStateTablesRequest`** - Found in: `ddl_service.rs`
+- **`RisectlListStateTablesResponse`** - Found in: `ddl_service.rs`
+- **`RisingWave`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs` (and 16 more)
+- **`RwCloudValidateSourceRequest`** - Found in: `cloud_service.rs`
+- **`RwCloudValidateSourceResponse`** - Found in: `cloud_service.rs`
+- **`RwReceiverStream`** - Found in: `hummock_service.rs`, `lib.rs`
+- **`rate_limits`** - Found in: `stream_service.rs`
+- **`rebuild_table_stats`** - Found in: `hummock_service.rs`
+- **`record_activity`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`recover`** - Found in: `stream_service.rs`
+- **`register_req`** - Found in: `hummock_service.rs`
+- **`remove`** - Found in: `stream_service.rs`
+- **`replace_job`** - Found in: `ddl_service.rs`
+- **`replace_job_plan`** - Found in: `ddl_service.rs`
+- **`replace_plan`** - Found in: `ddl_service.rs`
+- **`replace_res`** - Found in: `ddl_service.rs`
+- **`replace_streaming_job`** - Found in: `ddl_service.rs`
+- **`replay_version_delta`** - Found in: `hummock_service.rs`
+- **`report_compaction_task`** - Found in: `hummock_service.rs`
+- **`req_param`** - Found in: `session_config.rs`
+- **`request_id`** - Found in: `stream_service.rs`
+- **`request_stream`** - Found in: `hummock_service.rs`
+- **`reschedule`** - Found in: `scale_service.rs`
+- **`reschedule_actors`** - Found in: `scale_service.rs`
+- **`reschedule_lock_read_guard`** - Found in: `scale_service.rs`
+- **`reschedule_lock_write_guard`** - Found in: `scale_service.rs`
+- **`reschedule_streaming_job`** - Found in: `ddl_service.rs`
+- **`resolve_no_shuffle_upstream`** - Found in: `scale_service.rs`
+- **`resource_group`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`resource_group_updates`** - Found in: `scale_service.rs`
+- **`resume`** - Found in: `stream_service.rs`
+- **`resume_version_checkpoint`** - Found in: `hummock_service.rs`
+- **`revoke_by`** - Found in: `user_service.rs`
+- **`revoke_grant_option`** - Found in: `user_service.rs`
+- **`revoke_privilege`** - Found in: `user_service.rs`
+- **`right_exclusive`** - Found in: `hummock_service.rs`
+- **`right_group_id`** - Found in: `hummock_service.rs`
+- **`rise_ctl_get_checkpoint_version`** - Found in: `hummock_service.rs`
+- **`rise_ctl_get_pinned_versions_summary`** - Found in: `hummock_service.rs`
+- **`rise_ctl_list_compaction_group`** - Found in: `hummock_service.rs`
+- **`rise_ctl_list_compaction_status`** - Found in: `hummock_service.rs`
+- **`rise_ctl_pause_version_checkpoint`** - Found in: `hummock_service.rs`
+- **`rise_ctl_rebuild_table_stats`** - Found in: `hummock_service.rs`
+- **`rise_ctl_resume_version_checkpoint`** - Found in: `hummock_service.rs`
+- **`rise_ctl_update_compaction_config`** - Found in: `hummock_service.rs`
+- **`risectl_list_state_tables`** - Found in: `ddl_service.rs`
+- **`risingwave_common`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs` (and 5 more)
+- **`risingwave_connector`** - Found in: `cloud_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`risingwave_hummock_sdk`** - Found in: `hummock_service.rs`, `notification_service.rs`
+- **`risingwave_meta`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs` (and 12 more)
+- **`risingwave_meta_model`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `cluster_service.rs` (and 2 more)
+- **`risingwave_pb`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs` (and 15 more)
+- **`run_command`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`running_worker_parallelism`** - Found in: `cluster_limit_service.rs`
+- **`rw_cloud_validate_source`** - Found in: `cloud_service.rs`
+- **`rw_cloud_validate_source_response`** - Found in: `cloud_service.rs`
+
+### S
+
+- **`ScaleControllerRef`** - Found in: `scale_service.rs`
+- **`ScaleService`** - Found in: `scale_service.rs`
+- **`ScaleServiceImpl`** - Found in: `scale_service.rs`
+- **`SecretEncryption`** - Found in: `notification_service.rs`
+- **`ServingService`** - Found in: `serving_service.rs`
+- **`ServingServiceImpl`** - Found in: `serving_service.rs`
+- **`ServingStatus`** - Found in: `health_service.rs`
+- **`ServingVnodeMappingRef`** - Found in: `notification_service.rs`, `serving_service.rs`
+- **`SessionParamService`** - Found in: `session_config.rs`
+- **`SessionParamsControllerRef`** - Found in: `session_config.rs`
+- **`SessionParamsServiceImpl`** - Found in: `session_config.rs`
+- **`SetSessionParamRequest`** - Found in: `session_config.rs`
+- **`SetSessionParamResponse`** - Found in: `session_config.rs`
+- **`SetSystemParamRequest`** - Found in: `system_params_service.rs`
+- **`SetSystemParamResponse`** - Found in: `system_params_service.rs`
+- **`SharedSource`** - Found in: `stream_service.rs`
+- **`SharedSourceBackfill`** - Found in: `stream_service.rs`
+- **`Sink`** - Found in: `ddl_service.rs`
+- **`SinkCoordinationService`** - Found in: `sink_coordination_service.rs`
+- **`SinkCoordinationServiceImpl`** - Found in: `sink_coordination_service.rs`
+- **`SinkCoordinatorManager`** - Found in: `ddl_service.rs`, `sink_coordination_service.rs`
+- **`SinkFail`** - Found in: `event_log_service.rs`
+- **`SinkId`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`SnapshotVersion`** - Found in: `notification_service.rs`
+- **`SocketAddr`** - Found in: `lib.rs`
+- **`Some`** - Found in: `telemetry_service.rs`, `scale_service.rs`, `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs` (and 10 more)
+- **`Source`** - Found in: `ddl_service.rs`
+- **`SourceEnumeratorContext`** - Found in: `cloud_service.rs`
+- **`SourceId`** - Found in: `stream_service.rs`
+- **`SourceManagerRef`** - Found in: `scale_service.rs`, `ddl_service.rs`
+- **`SourceManagerRunningInfo`** - Found in: `stream_service.rs`
+- **`SourceType`** - Found in: `cloud_service.rs`
+- **`SplitCompactionGroupRequest`** - Found in: `hummock_service.rs`
+- **`SplitCompactionGroupResponse`** - Found in: `hummock_service.rs`
+- **`SplitMetaData`** - Found in: `stream_service.rs`
+- **`SqlMetaStore`** - Found in: `telemetry_service.rs`
+- **`StreamExt`** - Found in: `hummock_service.rs`, `sink_coordination_service.rs`
+- **`StreamManagerService`** - Found in: `stream_service.rs`
+- **`StreamServiceImpl`** - Found in: `stream_service.rs`
+- **`StreamingJob`** - Found in: `ddl_service.rs`
+- **`StreamingJobId`** - Found in: `ddl_service.rs`
+- **`StreamingJobInfo`** - Found in: `stream_service.rs`
+- **`StreamingJobState`** - Found in: `stream_service.rs`
+- **`StreamingParallelism`** - Found in: `stream_service.rs`
+- **`SubscribeCompactionEventRequest`** - Found in: `hummock_service.rs`
+- **`SubscribeCompactionEventResponse`** - Found in: `hummock_service.rs`
+- **`SubscribeCompactionEventStream`** - Found in: `hummock_service.rs`
+- **`SubscribeIcebergCompactionEventRequest`** - Found in: `hummock_service.rs`
+- **`SubscribeIcebergCompactionEventResponse`** - Found in: `hummock_service.rs`
+- **`SubscribeIcebergCompactionEventStream`** - Found in: `hummock_service.rs`
+- **`SubscribeRequest`** - Found in: `notification_service.rs`
+- **`SubscribeStream`** - Found in: `notification_service.rs`
+- **`SubscribeType`** - Found in: `notification_service.rs`
+- **`SystemParamsControllerRef`** - Found in: `system_params_service.rs`
+- **`SystemParamsService`** - Found in: `system_params_service.rs`
+- **`SystemParamsServiceImpl`** - Found in: `system_params_service.rs`
+- **`scale_service`** - Found in: `lib.rs`
+- **`scale_service_server`** - Found in: `scale_service.rs`
+- **`schema_change`** - Found in: `ddl_service.rs`
+- **`schema_id`** - Found in: `ddl_service.rs`
+- **`sea_orm`** - Found in: `telemetry_service.rs`, `hosted_iceberg_catalog_service.rs`
+- **`secret_id`** - Found in: `ddl_service.rs`
+- **`secret_store_private_key`** - Found in: `notification_service.rs`
+- **`select_level`** - Found in: `hummock_service.rs`
+- **`serde_json`** - Found in: `session_config.rs`, `notification_service.rs`
+- **`serving_service`** - Found in: `lib.rs`
+- **`serving_service_server`** - Found in: `serving_service.rs`
+- **`serving_vnode_mapping`** - Found in: `notification_service.rs`, `serving_service.rs`
+- **`serving_worker_slot_mappings`** - Found in: `notification_service.rs`
+- **`session_config`** - Found in: `lib.rs`
+- **`session_param_service_server`** - Found in: `session_config.rs`
+- **`session_params`** - Found in: `session_config.rs`, `notification_service.rs`
+- **`session_params_manager`** - Found in: `session_config.rs`
+- **`session_params_manager_impl_ref`** - Found in: `notification_service.rs`
+- **`set_param`** - Found in: `session_config.rs`, `system_params_service.rs`
+- **`set_session_param`** - Found in: `session_config.rs`
+- **`set_system_param`** - Found in: `system_params_service.rs`
+- **`sink_coordination`** - Found in: `ddl_service.rs`, `sink_coordination_service.rs`
+- **`sink_coordination_service`** - Found in: `lib.rs`
+- **`sink_coordination_service_server`** - Found in: `sink_coordination_service.rs`
+- **`sink_id`** - Found in: `ddl_service.rs`
+- **`sink_manager`** - Found in: `ddl_service.rs`, `sink_coordination_service.rs`
+- **`skip_create_new_actors`** - Found in: `scale_service.rs`
+- **`snapshot`** - Found in: `notification_service.rs`
+- **`snapshot_ids`** - Found in: `backup_service.rs`
+- **`socket_addr`** - Found in: `cluster_service.rs`
+- **`soft_limit`** - Found in: `cluster_limit_service.rs`
+- **`source_actors`** - Found in: `stream_service.rs`
+- **`source_cfg`** - Found in: `cloud_service.rs`
+- **`source_config`** - Found in: `cloud_service.rs`
+- **`source_fragments`** - Found in: `stream_service.rs`
+- **`source_id`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`source_infos`** - Found in: `scale_service.rs`
+- **`source_manager`** - Found in: `scale_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`source_type`** - Found in: `cloud_service.rs`, `stream_service.rs`
+- **`spawn`** - Found in: `hummock_service.rs`
+- **`specific_resource_group`** - Found in: `ddl_service.rs`
+- **`split_compaction_group`** - Found in: `hummock_service.rs`
+- **`split_fragment_map_by_database`** - Found in: `scale_service.rs`
+- **`split_id`** - Found in: `stream_service.rs`
+- **`sst_id`** - Found in: `hummock_service.rs`
+- **`sst_ids`** - Found in: `hummock_service.rs`
+- **`sst_retention_time_sec`** - Found in: `hummock_service.rs`
+- **`start_backup_job`** - Found in: `backup_service.rs`
+- **`start_full_gc`** - Found in: `hummock_service.rs`
+- **`start_id`** - Found in: `hummock_service.rs`
+- **`start_timer`** - Found in: `ddl_service.rs`
+- **`state_table_ids`** - Found in: `stream_service.rs`
+- **`stop_sink_coordinator`** - Found in: `ddl_service.rs`
+- **`stream_job`** - Found in: `ddl_service.rs`
+- **`stream_job_fragments`** - Found in: `scale_service.rs`
+- **`stream_job_id`** - Found in: `stream_service.rs`
+- **`stream_manager`** - Found in: `scale_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`stream_manager_service_server`** - Found in: `stream_service.rs`
+- **`stream_node`** - Found in: `stream_service.rs`
+- **`stream_service`** - Found in: `lib.rs`
+- **`streaming_job`** - Found in: `ddl_service.rs`
+- **`streaming_job_ids`** - Found in: `scale_service.rs`
+- **`streaming_worker_slot_mapping_version`** - Found in: `notification_service.rs`
+- **`streaming_worker_slot_mappings`** - Found in: `notification_service.rs`
+- **`subscribe`** - Found in: `notification_service.rs`
+- **`subscribe_compaction_event`** - Found in: `hummock_service.rs`
+- **`subscribe_compaction_event_request`** - Found in: `hummock_service.rs`
+- **`subscribe_iceberg_compaction_event`** - Found in: `hummock_service.rs`
+- **`subscribe_iceberg_compaction_event_request`** - Found in: `hummock_service.rs`
+- **`subscribe_type`** - Found in: `notification_service.rs`
+- **`subscription_id`** - Found in: `ddl_service.rs`
+- **`system_param`** - Found in: `system_params_service.rs`
+- **`system_params_manager`** - Found in: `system_params_service.rs`
+- **`system_params_service`** - Found in: `lib.rs`
+- **`system_params_service_server`** - Found in: `system_params_service.rs`
+
+### T
+
+- **`TODO`** - Found in: `ddl_service.rs`
+- **`Table`** - Found in: `ddl_service.rs`
+- **`TableDml`** - Found in: `stream_service.rs`
+- **`TableFragmentInfo`** - Found in: `stream_service.rs`
+- **`TableId`** - Found in: `scale_service.rs`, `hummock_service.rs`, `stream_service.rs`
+- **`TableJobType`** - Found in: `ddl_service.rs`
+- **`TableName`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`TableNamespace`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`TableParallelism`** - Found in: `scale_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`TableWithSource`** - Found in: `stream_service.rs`
+- **`TaskType`** - Found in: `hummock_service.rs`
+- **`TelemetryInfoResponse`** - Found in: `telemetry_service.rs`
+- **`TelemetryInfoService`** - Found in: `telemetry_service.rs`
+- **`TelemetryInfoServiceImpl`** - Found in: `telemetry_service.rs`
+- **`Throttle`** - Found in: `stream_service.rs`
+- **`ThrottleConfig`** - Found in: `stream_service.rs`
+- **`ThrottleTarget`** - Found in: `stream_service.rs`
+- **`TonicResponse`** - Found in: `stream_service.rs`
+- **`TriggerCompactionDeterministicRequest`** - Found in: `hummock_service.rs`
+- **`TriggerCompactionDeterministicResponse`** - Found in: `hummock_service.rs`
+- **`TriggerFullGcRequest`** - Found in: `hummock_service.rs`
+- **`TriggerFullGcResponse`** - Found in: `hummock_service.rs`
+- **`TriggerManualCompactionRequest`** - Found in: `hummock_service.rs`
+- **`TriggerManualCompactionResponse`** - Found in: `hummock_service.rs`
+- **`TryGetableMany`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`table`** - Found in: `ddl_service.rs`
+- **`table_change`** - Found in: `ddl_service.rs`
+- **`table_changes`** - Found in: `ddl_service.rs`
+- **`table_col_index_mapping`** - Found in: `ddl_service.rs`
+- **`table_fragment`** - Found in: `hummock_service.rs`
+- **`table_fragments`** - Found in: `scale_service.rs`, `stream_service.rs`
+- **`table_high_write_throughput_threshold`** - Found in: `hummock_service.rs`
+- **`table_id`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`table_ids`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `stream_service.rs`
+- **`table_low_write_throughput_threshold`** - Found in: `hummock_service.rs`
+- **`table_name`** - Found in: `ddl_service.rs`, `hosted_iceberg_catalog_service.rs`
+- **`table_namespace`** - Found in: `hosted_iceberg_catalog_service.rs`
+- **`table_parallelisms`** - Found in: `scale_service.rs`
+- **`target_level`** - Found in: `hummock_service.rs`
+- **`task_assignment`** - Found in: `hummock_service.rs`
+- **`task_id`** - Found in: `hummock_service.rs`
+- **`task_progress`** - Found in: `hummock_service.rs`
+- **`task_status`** - Found in: `hummock_service.rs`
+- **`telemetry_cluster_type_from_env_var`** - Found in: `telemetry_service.rs`
+- **`telemetry_info_service_server`** - Found in: `telemetry_service.rs`
+- **`telemetry_service`** - Found in: `lib.rs`
+- **`test_fields_to_kvs`** - Found in: `hummock_service.rs`
+- **`thiserror_ext`** - Found in: `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `hosted_iceberg_catalog_service.rs`, `session_config.rs` (and 1 more)
+- **`thread_rng`** - Found in: `ddl_service.rs`
+- **`to_owned`** - Found in: `hummock_service.rs`, `lib.rs`
+- **`to_protobuf`** - Found in: `scale_service.rs`, `hummock_service.rs`, `notification_service.rs`, `serving_service.rs`, `stream_service.rs`
+- **`to_report_string`** - Found in: `cloud_service.rs`, `heartbeat_service.rs`
+- **`to_string`** - Found in: `telemetry_service.rs`, `hummock_service.rs`, `ddl_service.rs`, `session_config.rs`, `notification_service.rs` (and 2 more)
+- **`to_u64`** - Found in: `stream_service.rs`
+- **`tokio_stream`** - Found in: `lib.rs`, `notification_service.rs`
+- **`too_many_arguments`** - Found in: `ddl_service.rs`
+- **`tracking_id`** - Found in: `telemetry_service.rs`
+- **`trigger_compaction_deterministic`** - Found in: `hummock_service.rs`
+- **`trigger_full_gc`** - Found in: `hummock_service.rs`
+- **`trigger_manual_compaction`** - Found in: `hummock_service.rs`
+- **`try_as_table`** - Found in: `ddl_service.rs`
+- **`try_from`** - Found in: `hummock_service.rs`, `ddl_service.rs`, `user_service.rs`
+- **`try_into`** - Found in: `cluster_service.rs`
+- **`try_resolve_dns`** - Found in: `cluster_service.rs`
+- **`try_send_compaction_request`** - Found in: `hummock_service.rs`
+- **`type`** - Found in: `cluster_service.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `hummock_service.rs`, `lib.rs`
+- **`UnboundedReceiverStream`** - Found in: `notification_service.rs`
+- **`UnknownWorker`** - Found in: `heartbeat_service.rs`
+- **`UnpinVersionBeforeRequest`** - Found in: `hummock_service.rs`
+- **`UnpinVersionBeforeResponse`** - Found in: `hummock_service.rs`
+- **`Update`** - Found in: `ddl_service.rs`
+- **`UpdateField`** - Found in: `user_service.rs`
+- **`UpdateStreamingJobNodeLabelsRequest`** - Found in: `scale_service.rs`
+- **`UpdateStreamingJobNodeLabelsResponse`** - Found in: `scale_service.rs`
+- **`UpdateUserRequest`** - Found in: `user_service.rs`
+- **`UpdateUserResponse`** - Found in: `user_service.rs`
+- **`UpdateWorkerNodeSchedulabilityRequest`** - Found in: `cluster_service.rs`
+- **`UpdateWorkerNodeSchedulabilityResponse`** - Found in: `cluster_service.rs`
+- **`UserId`** - Found in: `user_service.rs`
+- **`UserInfo`** - Found in: `notification_service.rs`
+- **`UserService`** - Found in: `user_service.rs`
+- **`UserServiceImpl`** - Found in: `user_service.rs`
+- **`unbounded_channel`** - Found in: `notification_service.rs`
+- **`unpin_version_before`** - Found in: `hummock_service.rs`
+- **`unwrap`** - Found in: `hummock_service.rs`, `cloud_service.rs`, `ddl_service.rs`, `lib.rs`, `cluster_service.rs` (and 2 more)
+- **`unwrap_or`** - Found in: `ddl_service.rs`, `stream_service.rs`
+- **`unwrap_or_default`** - Found in: `ddl_service.rs`, `cluster_service.rs`, `stream_service.rs`
+- **`update_backfill_rate_limit_by_table_id`** - Found in: `stream_service.rs`
+- **`update_compaction_config`** - Found in: `hummock_service.rs`
+- **`update_dml_rate_limit_by_table_id`** - Found in: `stream_service.rs`
+- **`update_fields`** - Found in: `user_service.rs`
+- **`update_fragment_rate_limit_by_fragment_id`** - Found in: `stream_service.rs`
+- **`update_schedulability`** - Found in: `cluster_service.rs`
+- **`update_sink_props_by_sink_id`** - Found in: `stream_service.rs`
+- **`update_sink_rate_limit_by_sink_id`** - Found in: `stream_service.rs`
+- **`update_source_rate_limit_by_source_id`** - Found in: `stream_service.rs`
+- **`update_streaming_job_node_labels`** - Found in: `scale_service.rs`
+- **`update_user`** - Found in: `user_service.rs`
+- **`update_user_request`** - Found in: `user_service.rs`
+- **`update_worker_node_schedulability`** - Found in: `cluster_service.rs`
+- **`upstraem_ddl`** - Found in: `ddl_service.rs`
+- **`upstream_ddl`** - Found in: `ddl_service.rs`
+- **`upstream_fragment_id`** - Found in: `stream_service.rs`
+- **`upstream_fragment_ids`** - Found in: `stream_service.rs`
+- **`upstream_fragments`** - Found in: `scale_service.rs`
+- **`user_id`** - Found in: `user_service.rs`
+- **`user_ids`** - Found in: `user_service.rs`
+- **`user_service`** - Found in: `lib.rs`
+- **`user_service_server`** - Found in: `user_service.rs`
+
+### V
+
+- **`vacuum_interval_sec`** - Found in: `hummock_service.rs`
+- **`vacuum_spin_interval_ms`** - Found in: `hummock_service.rs`
+- **`values`** - Found in: `notification_service.rs`
+- **`version_delta`** - Found in: `hummock_service.rs`
+- **`version_deltas`** - Found in: `hummock_service.rs`
+- **`version_id`** - Found in: `hummock_service.rs`, `stream_service.rs`
+- **`view_id`** - Found in: `ddl_service.rs`
+- **`vnode_count`** - Found in: `stream_service.rs`
+
+### W
+
+- **`WaitRequest`** - Found in: `ddl_service.rs`
+- **`WaitResponse`** - Found in: `ddl_service.rs`
+- **`WithOptionsSecResolved`** - Found in: `cloud_service.rs`
+- **`WorkerActorCount`** - Found in: `cluster_limit_service.rs`
+- **`WorkerId`** - Found in: `cluster_limit_service.rs`, `cluster_service.rs`
+- **`WorkerKey`** - Found in: `notification_service.rs`
+- **`WorkerNode`** - Found in: `notification_service.rs`
+- **`WorkerNodePanic`** - Found in: `event_log_service.rs`
+- **`WorkerReschedule`** - Found in: `scale_service.rs`
+- **`WorkerType`** - Found in: `scale_service.rs`, `ddl_service.rs`, `cluster_limit_service.rs`, `notification_service.rs`
+- **`WriteLimits`** - Found in: `notification_service.rs`
+- **`wait`** - Found in: `ddl_service.rs`
+- **`with_capacity`** - Found in: `scale_service.rs`, `notification_service.rs`
+- **`with_grant_option`** - Found in: `user_service.rs`
+- **`with_guarded_label_values`** - Found in: `ddl_service.rs`
+- **`without_secrets`** - Found in: `cloud_service.rs`
+- **`worker_actor_count`** - Found in: `cluster_limit_service.rs`
+- **`worker_actor_diff`** - Found in: `scale_service.rs`
+- **`worker_id`** - Found in: `scale_service.rs`, `cluster_limit_service.rs`, `cluster_service.rs`, `stream_service.rs`
+- **`worker_id_to_actor_count`** - Found in: `cluster_limit_service.rs`
+- **`worker_ids`** - Found in: `cluster_service.rs`
+- **`worker_key`** - Found in: `notification_service.rs`
+- **`worker_node`** - Found in: `ddl_service.rs`, `cluster_limit_service.rs`, `notification_service.rs`, `cluster_service.rs`
+- **`worker_node_version`** - Found in: `notification_service.rs`
+- **`worker_nodes`** - Found in: `scale_service.rs`, `notification_service.rs`
+- **`worker_reschedules`** - Found in: `scale_service.rs`
+- **`worker_slot_mappings`** - Found in: `notification_service.rs`, `serving_service.rs`
+- **`worker_states`** - Found in: `cluster_service.rs`
+- **`worker_type`** - Found in: `cluster_service.rs`
+- **`write_limits`** - Found in: `hummock_service.rs`, `notification_service.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

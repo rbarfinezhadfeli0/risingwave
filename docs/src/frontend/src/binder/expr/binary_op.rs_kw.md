@@ -1,0 +1,137 @@
+# Keywords: binary_op.rs
+
+## File
+- **Path:** `src/frontend/src/binder/expr/binary_op.rs`
+
+## Extracted Keywords
+
+This file contains 88 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AllOp`** - Identifier found in this file
+- **`ArrayAppend`** - Identifier found in this file
+- **`ArrayCat`** - Identifier found in this file
+- **`ArrayContained`** - Identifier found in this file
+- **`ArrayContains`** - Identifier found in this file
+- **`ArrayPrepend`** - Identifier found in this file
+#### B
+
+- **`BinaryOperator`** - Identifier found in this file
+- **`BindError`** - Identifier found in this file
+- **`BitwiseAnd`** - Identifier found in this file
+- **`BitwiseOr`** - Identifier found in this file
+- **`BitwiseShiftLeft`** - Identifier found in this file
+- **`BitwiseShiftRight`** - Identifier found in this file
+- **`BitwiseXor`** - Identifier found in this file
+- **`bail_not_implemented`** - Identifier found in this file
+- **`bind_binary_op`** - Identifier found in this file
+- **`bind_expr_inner`** - Identifier found in this file
+- **`bound_left`** - Identifier found in this file
+- **`bound_right`** - Identifier found in this file
+- **`bytea`** - Identifier found in this file
+#### C
+
+- **`ConcatOp`** - Identifier found in this file
+- **`concatenation`** - Identifier found in this file
+#### D
+
+- **`DataType`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`ErrorCode`** - Identifier found in this file
+- **`ExistsAll`** - Identifier found in this file
+- **`ExistsAny`** - Identifier found in this file
+- **`ExprImpl`** - Identifier found in this file
+- **`ExprType`** - Identifier found in this file
+- **`empty_object`** - Identifier found in this file
+- **`extend`** - Identifier found in this file
+#### F
+
+- **`FunctionCall`** - Identifier found in this file
+- **`final_type`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`func_types`** - Identifier found in this file
+#### G
+
+- **`GreaterThan`** - Identifier found in this file
+- **`GreaterThanOrEqual`** - Identifier found in this file
+- **`GtEq`** - Identifier found in this file
+#### H
+
+- **`HashArrow`** - Identifier found in this file
+- **`HashLongArrow`** - Identifier found in this file
+- **`HashMinus`** - Identifier found in this file
+#### I
+
+- **`into`** - Identifier found in this file
+- **`invalid`** - Identifier found in this file
+- **`is_untyped`** - Identifier found in this file
+#### J
+
+- **`JsonbAccess`** - Identifier found in this file
+- **`JsonbAccessStr`** - Identifier found in this file
+- **`JsonbConcat`** - Identifier found in this file
+- **`JsonbContained`** - Identifier found in this file
+- **`JsonbContains`** - Identifier found in this file
+- **`JsonbDeletePath`** - Identifier found in this file
+- **`JsonbExists`** - Identifier found in this file
+- **`JsonbExistsAll`** - Identifier found in this file
+- **`JsonbExistsAny`** - Identifier found in this file
+- **`JsonbExtractPathTextVariadic`** - Identifier found in this file
+- **`JsonbExtractPathVariadic`** - Identifier found in this file
+- **`JsonbPathExists`** - Identifier found in this file
+- **`JsonbPathMatch`** - Identifier found in this file
+- **`JsonbVal`** - Identifier found in this file
+- **`jsonb_path_exists`** - Identifier found in this file
+- **`jsonb_path_match`** - Identifier found in this file
+#### L
+
+- **`LessThan`** - Identifier found in this file
+- **`LessThanOrEqual`** - Identifier found in this file
+- **`LongArrow`** - Identifier found in this file
+- **`LtEq`** - Identifier found in this file
+- **`left_type`** - Identifier found in this file
+- **`literal_bool`** - Identifier found in this file
+- **`literal_jsonb`** - Identifier found in this file
+#### M
+
+- **`map_or_else`** - Identifier found in this file
+- **`match`** - Identifier found in this file
+#### N
+
+- **`NotEq`** - Identifier found in this file
+- **`NotEqual`** - Identifier found in this file
+- **`new_binary_op_func`** - Identifier found in this file
+- **`new_unchecked`** - Identifier found in this file
+#### P
+
+- **`PathExists`** - Identifier found in this file
+- **`PathMatch`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### R
+
+- **`RegexpEq`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`resolve_binary_operator`** - Identifier found in this file
+- **`return_type`** - Identifier found in this file
+- **`right_type`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+#### S
+
+- **`Some`** - Identifier found in this file
+- **`SomeOp`** - Identifier found in this file
+- **`StartsWith`** - Identifier found in this file
+#### T
+
+- **`then`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

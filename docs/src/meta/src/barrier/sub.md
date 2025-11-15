@@ -1,0 +1,1120 @@
+# Keyword Index: barrier
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1037
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActiveStreamingWorkerChange`** - Found in: `worker.rs`
+- **`ActiveStreamingWorkerNodes`** - Found in: `mod.rs`, `worker.rs`
+- **`ActorId`** - Found in: `info.rs`, `progress.rs`, `mod.rs`, `command.rs`, `edge_builder.rs` (and 2 more)
+- **`ActorInfo`** - Found in: `command.rs`, `edge_builder.rs`
+- **`ActorMapping`** - Found in: `command.rs`
+- **`ActorUpstreams`** - Found in: `command.rs`, `edge_builder.rs`
+- **`Add`** - Found in: `command.rs`, `worker.rs`, `rpc.rs`
+- **`AddMutation`** - Found in: `command.rs`, `rpc.rs`
+- **`AdhocRecovery`** - Found in: `manager.rs`, `mod.rs`, `worker.rs`
+- **`ArcSwap`** - Found in: `manager.rs`, `worker.rs`
+- **`AsReport`** - Found in: `worker.rs`, `rpc.rs`
+- **`abort_all`** - Found in: `progress.rs`
+- **`abort_and_mark_blocked`** - Found in: `schedule.rs`, `worker.rs`
+- **`ack_completed`** - Found in: `worker.rs`
+- **`active_streaming_nodes`** - Found in: `mod.rs`, `worker.rs`
+- **`actor_dispatchers`** - Found in: `command.rs`, `rpc.rs`
+- **`actor_fragment_mapping`** - Found in: `backfill_order_control.rs`
+- **`actor_id`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `edge_builder.rs`, `backfill_order_control.rs` (and 1 more)
+- **`actor_ids`** - Found in: `command.rs`, `worker.rs`
+- **`actor_ids_to_collect`** - Found in: `info.rs`, `rpc.rs`
+- **`actor_location`** - Found in: `edge_builder.rs`
+- **`actor_map`** - Found in: `progress.rs`
+- **`actor_new_dispatchers`** - Found in: `command.rs`
+- **`actor_splits`** - Found in: `command.rs`, `rpc.rs`
+- **`actor_status`** - Found in: `command.rs`
+- **`actor_throttle`** - Found in: `command.rs`
+- **`actor_to_apply`** - Found in: `command.rs`
+- **`actor_to_fragment_id`** - Found in: `backfill_order_control.rs`
+- **`actor_update_vnode_bitmap`** - Found in: `info.rs`, `command.rs`
+- **`actor_upstreams`** - Found in: `command.rs`, `edge_builder.rs`
+- **`actor_vnode_bitmap_update`** - Found in: `command.rs`
+- **`actors`** - Found in: `progress.rs`
+- **`actors_to_build`** - Found in: `rpc.rs`
+- **`actors_to_create`** - Found in: `command.rs`, `edge_builder.rs`, `worker.rs`, `rpc.rs`
+- **`add`** - Found in: `progress.rs`
+- **`add_edge`** - Found in: `edge_builder.rs`
+- **`add_event_logs`** - Found in: `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`add_partial_graph`** - Found in: `rpc.rs`
+- **`add_relations`** - Found in: `info.rs`, `edge_builder.rs`, `worker.rs`
+- **`add_worker`** - Found in: `worker.rs`, `rpc.rs`
+- **`added_actors`** - Found in: `command.rs`, `rpc.rs`
+- **`added_downstream_actor_id`** - Found in: `command.rs`
+- **`added_upstream_actors`** - Found in: `command.rs`, `edge_builder.rs`
+- **`adhoc_recovery`** - Found in: `manager.rs`, `worker.rs`
+- **`all`** - Found in: `rpc.rs`
+- **`all_table_ids`** - Found in: `command.rs`
+- **`and_then`** - Found in: `edge_builder.rs`, `rpc.rs`
+- **`any`** - Found in: `info.rs`, `schedule.rs`, `rpc.rs`
+- **`applied_graph_info`** - Found in: `rpc.rs`
+- **`apply_add`** - Found in: `info.rs`
+- **`apply_collected_command`** - Found in: `progress.rs`
+- **`arc_swap`** - Found in: `manager.rs`, `worker.rs`
+- **`as_mut`** - Found in: `command.rs`, `rpc.rs`
+- **`as_ref`** - Found in: `complete_task.rs`, `command.rs`, `worker.rs`, `rpc.rs`
+- **`as_report`** - Found in: `worker.rs`, `rpc.rs`
+- **`as_slice`** - Found in: `command.rs`
+- **`as_str`** - Found in: `schedule.rs`, `complete_task.rs`
+- **`as_str_name`** - Found in: `complete_task.rs`, `command.rs`
+- **`as_timestamptz`** - Found in: `command.rs`
+- **`as_unix_secs`** - Found in: `complete_task.rs`
+- **`assert_eq`** - Found in: `command.rs`, `worker.rs`, `rpc.rs`
+- **`assert_matches`** - Found in: `schedule.rs`
+- **`assert_ne`** - Found in: `progress.rs`, `rpc.rs`
+
+### B
+
+- **`BackfillExecutor`** - Found in: `progress.rs`
+- **`BackfillNode`** - Found in: `mod.rs`, `backfill_order_control.rs`
+- **`BackfillNodeFinished`** - Found in: `progress.rs`
+- **`BackfillOrderState`** - Found in: `progress.rs`, `mod.rs`, `backfill_order_control.rs`
+- **`BackfillState`** - Found in: `progress.rs`
+- **`BackfillUpstreamType`** - Found in: `progress.rs`
+- **`BarrierComplete`** - Found in: `complete_task.rs`
+- **`BarrierCompleteOutput`** - Found in: `complete_task.rs`, `worker.rs`
+- **`BarrierCompleteResponse`** - Found in: `command.rs`, `rpc.rs`, `utils.rs`
+- **`BarrierInfo`** - Found in: `info.rs`, `progress.rs`, `mod.rs`, `command.rs`, `rpc.rs`
+- **`BarrierKind`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `rpc.rs`
+- **`BarrierManagerRef`** - Found in: `manager.rs`, `mod.rs`
+- **`BarrierManagerRequest`** - Found in: `manager.rs`, `mod.rs`, `worker.rs`
+- **`BarrierManagerStatus`** - Found in: `manager.rs`, `mod.rs`, `worker.rs`
+- **`BarrierMutation`** - Found in: `command.rs`, `rpc.rs`
+- **`BarrierScheduler`** - Found in: `schedule.rs`, `mod.rs`
+- **`BarrierWorkerRuntimeInfoSnapshot`** - Found in: `mod.rs`, `worker.rs`
+- **`BarrierWorkerState`** - Found in: `rpc.rs`
+- **`Blocked`** - Found in: `schedule.rs`
+- **`BuildActorInfo`** - Found in: `rpc.rs`
+- **`backfill_actor_id`** - Found in: `progress.rs`
+- **`backfill_epoch`** - Found in: `command.rs`
+- **`backfill_nodes`** - Found in: `progress.rs`, `backfill_order_control.rs`
+- **`backfill_nodes_to_pause`** - Found in: `command.rs`, `rpc.rs`
+- **`backfill_order_control`** - Found in: `progress.rs`, `mod.rs`, `command.rs`
+- **`backfill_order_state`** - Found in: `progress.rs`
+- **`backfill_orders`** - Found in: `backfill_order_control.rs`
+- **`backfill_pinned_log_epoch`** - Found in: `command.rs`
+- **`backfill_splits`** - Found in: `command.rs`
+- **`backfill_upstream_tables`** - Found in: `command.rs`
+- **`backfill_upstream_type`** - Found in: `progress.rs`
+- **`backfill_upstream_types`** - Found in: `progress.rs`
+- **`background_jobs`** - Found in: `mod.rs`, `worker.rs`, `rpc.rs`
+- **`background_mviews`** - Found in: `rpc.rs`
+- **`backoff_delay`** - Found in: `rpc.rs`
+- **`barrier`** - Found in: `schedule.rs`
+- **`barrier_collected`** - Found in: `worker.rs`
+- **`barrier_complete_response`** - Found in: `progress.rs`
+- **`barrier_info`** - Found in: `progress.rs`, `complete_task.rs`, `command.rs`, `rpc.rs`
+- **`barrier_interval_ms`** - Found in: `worker.rs`
+- **`barrier_kind`** - Found in: `complete_task.rs`
+- **`barrier_mutation`** - Found in: `command.rs`, `rpc.rs`
+- **`barrier_send_latency`** - Found in: `schedule.rs`
+- **`barrier_wait_commit_latency`** - Found in: `complete_task.rs`
+- **`barrier_worker`** - Found in: `manager.rs`
+- **`blocked_databases`** - Found in: `schedule.rs`, `worker.rs`
+- **`bootstrap_recovery`** - Found in: `worker.rs`
+- **`build`** - Found in: `info.rs`, `edge_builder.rs`, `worker.rs`
+- **`build_actor_connector_splits`** - Found in: `command.rs`, `rpc.rs`
+- **`build_actor_info`** - Found in: `rpc.rs`
+- **`build_edge`** - Found in: `info.rs`
+- **`build_table_change_log_delta`** - Found in: `command.rs`
+
+### C
+
+- **`CancelStreamingJob`** - Found in: `command.rs`
+- **`Checkpoint`** - Found in: `command.rs`
+- **`CheckpointControl`** - Found in: `complete_task.rs`, `worker.rs`
+- **`CheckpointControlEvent`** - Found in: `worker.rs`
+- **`CollectBarrierFail`** - Found in: `worker.rs`
+- **`Combined`** - Found in: `command.rs`
+- **`CombinedMutation`** - Found in: `command.rs`
+- **`Command`** - Found in: `command.rs`
+- **`CommandContext`** - Found in: `complete_task.rs`, `command.rs`
+- **`CommandFragmentChanges`** - Found in: `info.rs`, `command.rs`
+- **`CommitEpochInfo`** - Found in: `complete_task.rs`, `command.rs`, `utils.rs`
+- **`CompleteBarrier`** - Found in: `worker.rs`
+- **`CompleteBarrierTask`** - Found in: `complete_task.rs`
+- **`CompletingTask`** - Found in: `complete_task.rs`, `worker.rs`
+- **`ConnectorPropsChange`** - Found in: `info.rs`, `command.rs`
+- **`ConnectorPropsChangeMutation`** - Found in: `command.rs`
+- **`ConnectorPropsInfo`** - Found in: `command.rs`
+- **`ConnectorSplit`** - Found in: `command.rs`
+- **`ConnectorSplits`** - Found in: `command.rs`
+- **`ConsumedRows`** - Found in: `progress.rs`
+- **`ConsumingUpstream`** - Found in: `progress.rs`
+- **`ControlStreamManager`** - Found in: `info.rs`, `complete_task.rs`, `command.rs`, `edge_builder.rs`, `worker.rs` (and 1 more)
+- **`ControlStreamNode`** - Found in: `rpc.rs`
+- **`CreateMviewProgress`** - Found in: `progress.rs`
+- **`CreateMviewProgressTracker`** - Found in: `progress.rs`, `rpc.rs`
+- **`CreatePartialGraph`** - Found in: `rpc.rs`
+- **`CreatePartialGraphRequest`** - Found in: `rpc.rs`
+- **`CreateStreamingJob`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `command.rs`, `worker.rs`
+- **`CreateStreamingJobCommandInfo`** - Found in: `progress.rs`, `mod.rs`, `command.rs`
+- **`CreateStreamingJobType`** - Found in: `info.rs`, `progress.rs`, `mod.rs`, `command.rs`
+- **`CreateSubscription`** - Found in: `info.rs`, `command.rs`
+- **`CreateSubscriptionMutation`** - Found in: `command.rs`
+- **`CreateType`** - Found in: `progress.rs`, `command.rs`
+- **`CreatingStreamingJobControl`** - Found in: `rpc.rs`
+- **`calculate_progress`** - Found in: `progress.rs`
+- **`calculate_total_key_count`** - Found in: `progress.rs`
+- **`can_inject_barrier`** - Found in: `worker.rs`
+- **`cancel`** - Found in: `command.rs`
+- **`cancel_command`** - Found in: `progress.rs`
+- **`catalog_controller`** - Found in: `progress.rs`, `manager.rs`, `worker.rs`
+- **`cfg`** - Found in: `worker.rs`
+- **`chain`** - Found in: `info.rs`, `command.rs`
+- **`change_log`** - Found in: `command.rs`
+- **`change_log_delta`** - Found in: `command.rs`
+- **`changed`** - Found in: `schedule.rs`, `worker.rs`
+- **`changed_tx`** - Found in: `schedule.rs`
+- **`changed_worker`** - Found in: `worker.rs`
+- **`channel`** - Found in: `schedule.rs`, `manager.rs`, `worker.rs`
+- **`check_available`** - Found in: `worker.rs`
+- **`check_status_running`** - Found in: `manager.rs`
+- **`checkpoint_control`** - Found in: `complete_task.rs`, `worker.rs`
+- **`checkpoint_frequency`** - Found in: `schedule.rs`, `worker.rs`
+- **`child_id`** - Found in: `backfill_order_control.rs`
+- **`child_node`** - Found in: `backfill_order_control.rs`
+- **`clear`** - Found in: `progress.rs`, `worker.rs`, `rpc.rs`
+- **`clear_on_err`** - Found in: `worker.rs`
+- **`clone`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `complete_task.rs` (and 5 more)
+- **`cloned`** - Found in: `info.rs`, `progress.rs`, `command.rs`, `backfill_order_control.rs`, `rpc.rs`
+- **`collect`** - Found in: `info.rs`, `progress.rs`, `manager.rs`, `complete_task.rs`, `command.rs` (and 5 more)
+- **`collect_actor_upstreams`** - Found in: `command.rs`
+- **`collect_actors_to_create`** - Found in: `command.rs`, `edge_builder.rs`, `rpc.rs`
+- **`collect_commit_epoch_info`** - Found in: `command.rs`
+- **`collect_creating_job_commit_epoch_info`** - Found in: `utils.rs`
+- **`collect_init_request`** - Found in: `rpc.rs`
+- **`collect_resp`** - Found in: `worker.rs`, `rpc.rs`
+- **`collect_resp_info`** - Found in: `command.rs`, `utils.rs`
+- **`collect_rx`** - Found in: `schedule.rs`
+- **`collect_snapshot_backfill_info_impl`** - Found in: `rpc.rs`
+- **`collect_tx`** - Found in: `schedule.rs`
+- **`collect_vec`** - Found in: `info.rs`, `schedule.rs`, `worker.rs`, `rpc.rs`, `utils.rs`
+- **`collected_databases`** - Found in: `worker.rs`
+- **`collecting_databases`** - Found in: `worker.rs`
+- **`command_context`** - Found in: `complete_task.rs`
+- **`command_ctx`** - Found in: `complete_task.rs`
+- **`commit_epoch`** - Found in: `complete_task.rs`
+- **`commit_info`** - Found in: `complete_task.rs`, `utils.rs`
+- **`committed_epoch`** - Found in: `rpc.rs`
+- **`committed_epochs`** - Found in: `mod.rs`
+- **`complete_barrier`** - Found in: `complete_task.rs`, `worker.rs`
+- **`complete_result`** - Found in: `worker.rs`
+- **`complete_task`** - Found in: `mod.rs`, `worker.rs`
+- **`completed_command`** - Found in: `complete_task.rs`
+- **`completing_command`** - Found in: `complete_task.rs`
+- **`completing_task`** - Found in: `worker.rs`
+- **`compose_dispatchers`** - Found in: `edge_builder.rs`
+- **`connected_nodes`** - Found in: `rpc.rs`
+- **`connector_props_change_mutation`** - Found in: `command.rs`
+- **`connector_props_info`** - Found in: `command.rs`
+- **`connector_props_infos`** - Found in: `command.rs`
+- **`consumed_epoch`** - Found in: `progress.rs`
+- **`consumed_rows`** - Found in: `progress.rs`
+- **`consumes`** - Found in: `notifier.rs`
+- **`contains`** - Found in: `schedule.rs`, `command.rs`, `worker.rs`
+- **`contains_job`** - Found in: `info.rs`
+- **`contains_key`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `worker.rs`, `rpc.rs`
+- **`contains_worker`** - Found in: `info.rs`
+- **`context`** - Found in: `schedule.rs`, `manager.rs`, `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`control`** - Found in: `worker.rs`
+- **`control_stream_manager`** - Found in: `info.rs`, `complete_task.rs`, `command.rs`, `edge_builder.rs`, `worker.rs`
+- **`copied`** - Found in: `progress.rs`, `command.rs`, `backfill_order_control.rs`
+- **`create_job_info`** - Found in: `progress.rs`
+- **`create_mview_progress`** - Found in: `progress.rs`
+- **`create_mview_tracker`** - Found in: `rpc.rs`
+- **`create_streaming_job`** - Found in: `worker.rs`
+- **`create_type`** - Found in: `progress.rs`, `command.rs`
+- **`created_at`** - Found in: `utils.rs`
+- **`creating_job_committed_epoch`** - Found in: `complete_task.rs`
+- **`creating_job_epochs`** - Found in: `complete_task.rs`
+- **`creating_job_id`** - Found in: `complete_task.rs`, `rpc.rs`
+- **`creating_job_ids`** - Found in: `rpc.rs`
+- **`creating_mv_id`** - Found in: `progress.rs`
+- **`creating_streaming_job_controls`** - Found in: `rpc.rs`
+- **`creating_table_id`** - Found in: `progress.rs`, `rpc.rs`
+- **`cross_db_snapshot_backfill_info`** - Found in: `command.rs`
+- **`cur_epoch`** - Found in: `complete_task.rs`, `rpc.rs`
+- **`curr_epoch`** - Found in: `info.rs`, `complete_task.rs`, `rpc.rs`
+- **`current`** - Found in: `schedule.rs`, `mod.rs`, `worker.rs`
+- **`current_backfill_nodes`** - Found in: `backfill_order_control.rs`
+
+### D
+
+- **`Database`** - Found in: `schedule.rs`, `worker.rs`
+- **`DatabaseCheckpointControl`** - Found in: `rpc.rs`
+- **`DatabaseFailureIsolation`** - Found in: `worker.rs`
+- **`DatabaseId`** - Found in: `schedule.rs`, `complete_task.rs`, `mod.rs`, `worker.rs`, `rpc.rs`
+- **`DatabaseInitialBarrierCollector`** - Found in: `rpc.rs`
+- **`DatabaseQueue`** - Found in: `schedule.rs`
+- **`DatabaseRuntimeInfoSnapshot`** - Found in: `mod.rs`
+- **`DatabaseScheduledQueue`** - Found in: `schedule.rs`
+- **`DdlProgress`** - Found in: `progress.rs`, `manager.rs`, `mod.rs`
+- **`Debug`** - Found in: `command.rs`
+- **`DispatchExecutor`** - Found in: `command.rs`
+- **`DispatcherId`** - Found in: `command.rs`
+- **`DispatcherUpdate`** - Found in: `command.rs`
+- **`DistributionType`** - Found in: `edge_builder.rs`
+- **`Done`** - Found in: `progress.rs`
+- **`DownstreamFragmentRelation`** - Found in: `edge_builder.rs`
+- **`DropStreamingJobs`** - Found in: `info.rs`, `schedule.rs`, `command.rs`
+- **`DropSubscription`** - Found in: `info.rs`, `schedule.rs`, `command.rs`
+- **`DropSubscriptions`** - Found in: `command.rs`, `rpc.rs`
+- **`DropSubscriptionsMutation`** - Found in: `command.rs`
+- **`database_blocked_reason`** - Found in: `schedule.rs`
+- **`database_graph_committed_epoch`** - Found in: `complete_task.rs`
+- **`database_id`** - Found in: `schedule.rs`, `complete_task.rs`, `mod.rs`, `worker.rs`, `rpc.rs`
+- **`database_job_infos`** - Found in: `mod.rs`, `worker.rs`
+- **`database_job_log_epochs`** - Found in: `rpc.rs`
+- **`database_jobs`** - Found in: `mod.rs`, `rpc.rs`
+- **`database_queue`** - Found in: `schedule.rs`
+- **`database_state`** - Found in: `rpc.rs`
+- **`databases_failed_at_worker_err`** - Found in: `worker.rs`
+- **`ddl_progress`** - Found in: `progress.rs`, `manager.rs`
+- **`ddl_service`** - Found in: `progress.rs`, `manager.rs`, `mod.rs`
+- **`dead_code`** - Found in: `progress.rs`, `complete_task.rs`
+- **`debug_assert`** - Found in: `progress.rs`
+- **`debug_assertions`** - Found in: `info.rs`, `schedule.rs`, `edge_builder.rs`, `worker.rs`
+- **`debug_struct`** - Found in: `command.rs`, `rpc.rs`
+- **`default`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `command.rs`, `edge_builder.rs` (and 2 more)
+- **`derive`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `mod.rs` (and 5 more)
+- **`dispatcher_id`** - Found in: `command.rs`
+- **`dispatcher_type`** - Found in: `edge_builder.rs`
+- **`dispatcher_update`** - Found in: `command.rs`
+- **`dist_key_indices`** - Found in: `edge_builder.rs`
+- **`distribution_type`** - Found in: `command.rs`, `edge_builder.rs`
+- **`done_count`** - Found in: `progress.rs`
+- **`downstream_actor`** - Found in: `edge_builder.rs`
+- **`downstream_actor_id`** - Found in: `command.rs`, `edge_builder.rs`
+- **`downstream_actor_ids`** - Found in: `command.rs`
+- **`downstream_fragment`** - Found in: `edge_builder.rs`
+- **`downstream_fragment_id`** - Found in: `command.rs`, `edge_builder.rs`
+- **`downstream_fragment_ids`** - Found in: `command.rs`
+- **`downstream_fragment_upstreams`** - Found in: `edge_builder.rs`
+- **`downstream_removed_actors`** - Found in: `command.rs`
+- **`downstream_reschedule`** - Found in: `command.rs`
+- **`dropped_actors`** - Found in: `command.rs`
+- **`duration_sec`** - Found in: `complete_task.rs`
+- **`duration_since`** - Found in: `schedule.rs`
+
+### E
+
+- **`EnteringInitializing`** - Found in: `worker.rs`
+- **`EnteringRunning`** - Found in: `worker.rs`
+- **`Epoch`** - Found in: `progress.rs`, `rpc.rs`
+- **`Err`** - Found in: `schedule.rs`, `manager.rs`, `complete_task.rs`, `mod.rs`, `worker.rs` (and 2 more)
+- **`EventBarrierComplete`** - Found in: `complete_task.rs`
+- **`EventCollectBarrierFail`** - Found in: `worker.rs`
+- **`EventInjectBarrierFail`** - Found in: `rpc.rs`
+- **`EventRecovery`** - Found in: `worker.rs`
+- **`ExponentialBackoff`** - Found in: `worker.rs`, `rpc.rs`
+- **`edge_builder`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `worker.rs`, `rpc.rs`
+- **`educe`** - Found in: `command.rs`
+- **`elapsed`** - Found in: `worker.rs`
+- **`empty`** - Found in: `info.rs`, `rpc.rs`
+- **`enable_per_database_isolation`** - Found in: `worker.rs`
+- **`enable_recovery`** - Found in: `worker.rs`
+- **`enqueue_time`** - Found in: `complete_task.rs`
+- **`enter`** - Found in: `worker.rs`
+- **`entering_initializing`** - Found in: `worker.rs`
+- **`entering_recovery`** - Found in: `worker.rs`
+- **`entering_running`** - Found in: `worker.rs`
+- **`entry`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `command.rs` (and 3 more)
+- **`epoch_infos`** - Found in: `complete_task.rs`
+- **`epochs_to_ack`** - Found in: `complete_task.rs`, `worker.rs`
+- **`err_msg`** - Found in: `worker.rs`
+- **`event_log`** - Found in: `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`event_log_manager_ref`** - Found in: `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`existing_fragment_ids`** - Found in: `info.rs`
+- **`existing_table_ids`** - Found in: `info.rs`, `mod.rs`, `rpc.rs`
+- **`expect`** - Found in: `info.rs`, `progress.rs`, `complete_task.rs`, `mod.rs`, `command.rs` (and 4 more)
+- **`expr_context`** - Found in: `rpc.rs`
+- **`extend`** - Found in: `info.rs`, `progress.rs`, `command.rs`, `rpc.rs`, `utils.rs`
+- **`extra_change`** - Found in: `command.rs`
+- **`extract_if`** - Found in: `command.rs`, `worker.rs`, `rpc.rs`
+
+### F
+
+- **`Failover`** - Found in: `manager.rs`, `mod.rs`, `worker.rs`
+- **`Finished`** - Found in: `progress.rs`
+- **`FlowControl`** - Found in: `command.rs`
+- **`FragmentActorDispatchers`** - Found in: `command.rs`, `edge_builder.rs`
+- **`FragmentBackfillOrder`** - Found in: `command.rs`
+- **`FragmentBuildActorInfo`** - Found in: `rpc.rs`
+- **`FragmentDownstreamRelation`** - Found in: `mod.rs`, `command.rs`, `edge_builder.rs`
+- **`FragmentEdgeBuildResult`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `rpc.rs`
+- **`FragmentEdgeBuilder`** - Found in: `info.rs`, `edge_builder.rs`, `worker.rs`
+- **`FragmentId`** - Found in: `info.rs`, `progress.rs`, `command.rs`, `edge_builder.rs`, `backfill_order_control.rs`
+- **`FragmentInfo`** - Found in: `edge_builder.rs`
+- **`FragmentReplaceUpstream`** - Found in: `command.rs`
+- **`FragmentTypeFlag`** - Found in: `backfill_order_control.rs`, `rpc.rs`
+- **`factor`** - Found in: `rpc.rs`
+- **`fail_point`** - Found in: `rpc.rs`
+- **`failed_database_id`** - Found in: `worker.rs`
+- **`failed_databases`** - Found in: `worker.rs`
+- **`failed_workers`** - Found in: `rpc.rs`
+- **`failure_recovery`** - Found in: `worker.rs`
+- **`field`** - Found in: `command.rs`, `rpc.rs`
+- **`filter`** - Found in: `info.rs`, `command.rs`
+- **`filter_map`** - Found in: `worker.rs`, `rpc.rs`
+- **`finish`** - Found in: `progress.rs`, `command.rs`, `worker.rs`, `rpc.rs`
+- **`finish_actor`** - Found in: `progress.rs`, `backfill_order_control.rs`
+- **`finish_backfilling_actor`** - Found in: `backfill_order_control.rs`
+- **`finish_creating_job`** - Found in: `complete_task.rs`
+- **`finish_fragment`** - Found in: `backfill_order_control.rs`
+- **`finish_streaming_job`** - Found in: `progress.rs`
+- **`finished`** - Found in: `schedule.rs`
+- **`finished_commands`** - Found in: `progress.rs`
+- **`finished_job`** - Found in: `progress.rs`, `complete_task.rs`
+- **`finished_jobs`** - Found in: `progress.rs`, `complete_task.rs`
+- **`first_epoch`** - Found in: `mod.rs`
+- **`first_table`** - Found in: `mod.rs`
+- **`first_table_id`** - Found in: `rpc.rs`
+- **`flat_map`** - Found in: `info.rs`, `progress.rs`, `complete_task.rs`, `mod.rs`, `command.rs` (and 2 more)
+- **`flatten`** - Found in: `progress.rs`, `command.rs`, `backfill_order_control.rs`, `worker.rs`, `rpc.rs`
+- **`flush`** - Found in: `schedule.rs`
+- **`fmt`** - Found in: `progress.rs`, `command.rs`, `rpc.rs`
+- **`fold`** - Found in: `rpc.rs`
+- **`for`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `mod.rs` (and 5 more)
+- **`for_each`** - Found in: `schedule.rs`, `complete_task.rs`, `rpc.rs`, `utils.rs`
+- **`force_checkpoint`** - Found in: `schedule.rs`
+- **`force_checkpoint_in_next_barrier`** - Found in: `schedule.rs`
+- **`fragment`** - Found in: `info.rs`, `command.rs`
+- **`fragment_actors`** - Found in: `command.rs`, `backfill_order_control.rs`
+- **`fragment_backfill_ordering`** - Found in: `progress.rs`, `command.rs`
+- **`fragment_change`** - Found in: `command.rs`
+- **`fragment_changes`** - Found in: `info.rs`, `command.rs`
+- **`fragment_dispatchers`** - Found in: `command.rs`
+- **`fragment_id`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `backfill_order_control.rs`, `rpc.rs`
+- **`fragment_ids`** - Found in: `command.rs`, `backfill_order_control.rs`
+- **`fragment_info`** - Found in: `command.rs`, `rpc.rs`
+- **`fragment_infos`** - Found in: `info.rs`, `mod.rs`, `edge_builder.rs`, `worker.rs`, `rpc.rs`
+- **`fragment_location`** - Found in: `info.rs`
+- **`fragment_merge_updates`** - Found in: `edge_builder.rs`
+- **`fragment_mut`** - Found in: `info.rs`
+- **`fragment_relations`** - Found in: `mod.rs`, `worker.rs`
+- **`fragment_replacement`** - Found in: `info.rs`
+- **`fragment_replacements`** - Found in: `command.rs`
+- **`fragment_type_mask`** - Found in: `backfill_order_control.rs`, `rpc.rs`
+- **`fragment_upstreams`** - Found in: `edge_builder.rs`, `rpc.rs`
+- **`fragments`** - Found in: `backfill_order_control.rs`, `rpc.rs`
+- **`from`** - Found in: `mod.rs`, `rpc.rs`, `utils.rs`
+- **`from_iter`** - Found in: `command.rs`
+- **`from_millis`** - Found in: `worker.rs`, `rpc.rs`
+- **`from_partial_graph_id`** - Found in: `rpc.rs`
+- **`from_prost_table_stats_map`** - Found in: `utils.rs`
+- **`from_secs`** - Found in: `command.rs`, `worker.rs`, `rpc.rs`
+- **`from_span`** - Found in: `rpc.rs`
+- **`from_unix_millis`** - Found in: `command.rs`
+
+### G
+
+- **`GetDdlProgress`** - Found in: `manager.rs`, `mod.rs`, `worker.rs`
+- **`GlobalBarrierManager`** - Found in: `manager.rs`, `mod.rs`
+- **`GlobalBarrierWorker`** - Found in: `schedule.rs`, `manager.rs`, `command.rs`, `worker.rs`
+- **`GlobalBarrierWorkerContext`** - Found in: `schedule.rs`, `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`GlobalBarrierWorkerContextImpl`** - Found in: `worker.rs`, `rpc.rs`
+- **`gen_ddl_progress`** - Found in: `progress.rs`, `worker.rs`
+- **`generate_update_mutation_for_replace_table`** - Found in: `command.rs`
+- **`get`** - Found in: `info.rs`, `progress.rs`, `mod.rs`, `command.rs`, `edge_builder.rs` (and 2 more)
+- **`get_actors_to_create`** - Found in: `command.rs`
+- **`get_ddl_progress`** - Found in: `manager.rs`
+- **`get_hummock_version_id`** - Found in: `manager.rs`
+- **`get_mut`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `command.rs`, `edge_builder.rs` (and 3 more)
+- **`get_nodes_with_backfill_dependencies`** - Found in: `command.rs`, `backfill_order_control.rs`
+- **`get_or_insert`** - Found in: `rpc.rs`
+- **`get_recovery_status`** - Found in: `manager.rs`
+- **`get_retry_backoff_future`** - Found in: `worker.rs`
+- **`get_retry_backoff_strategy`** - Found in: `worker.rs`
+- **`get_retry_strategy`** - Found in: `worker.rs`
+- **`get_truncate_epoch`** - Found in: `command.rs`
+- **`get_version_id`** - Found in: `schedule.rs`, `manager.rs`
+- **`global_recovery_failure`** - Found in: `worker.rs`
+- **`global_recovery_start`** - Found in: `worker.rs`
+- **`global_recovery_success`** - Found in: `worker.rs`
+- **`graph_info`** - Found in: `command.rs`
+
+### H
+
+- **`HashMap`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `mod.rs` (and 6 more)
+- **`HashSet`** - Found in: `info.rs`, `schedule.rs`, `command.rs`, `backfill_order_control.rs`, `worker.rs` (and 2 more)
+- **`HistogramTimer`** - Found in: `schedule.rs`, `complete_task.rs`
+- **`HostAddress`** - Found in: `edge_builder.rs`, `rpc.rs`
+- **`HummockManagerRef`** - Found in: `schedule.rs`, `manager.rs`, `worker.rs`
+- **`HummockSstableObjectId`** - Found in: `utils.rs`
+- **`HummockVersionId`** - Found in: `schedule.rs`, `manager.rs`
+- **`HummockVersionStats`** - Found in: `progress.rs`, `complete_task.rs`, `mod.rs`, `rpc.rs`
+- **`handle_new_barrier`** - Found in: `worker.rs`
+- **`has_any_streaming_jobs`** - Found in: `worker.rs`
+- **`has_pending_finished_jobs`** - Found in: `progress.rs`
+- **`hash_map`** - Found in: `progress.rs`, `schedule.rs`, `manager.rs`, `command.rs`, `worker.rs` (and 1 more)
+- **`hash_mapping`** - Found in: `command.rs`
+- **`host_addr`** - Found in: `command.rs`, `edge_builder.rs`, `rpc.rs`
+- **`hummock_manager`** - Found in: `schedule.rs`, `manager.rs`, `worker.rs`
+- **`hummock_manager_clone`** - Found in: `manager.rs`
+- **`hummock_version_stats`** - Found in: `complete_task.rs`, `mod.rs`, `worker.rs`, `rpc.rs`
+
+### I
+
+- **`InflightActorInfo`** - Found in: `info.rs`, `command.rs`
+- **`InflightDatabaseInfo`** - Found in: `info.rs`, `command.rs`, `rpc.rs`
+- **`InflightFragmentInfo`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `worker.rs`, `rpc.rs`
+- **`InflightStreamingJobInfo`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `rpc.rs`
+- **`InflightSubscriptionInfo`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `rpc.rs`
+- **`Init`** - Found in: `worker.rs`, `rpc.rs`
+- **`InjectBarrier`** - Found in: `rpc.rs`
+- **`InjectBarrierFail`** - Found in: `rpc.rs`
+- **`InjectBarrierRequest`** - Found in: `rpc.rs`
+- **`Inner`** - Found in: `schedule.rs`
+- **`IntoIter`** - Found in: `info.rs`
+- **`IntoIterator`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `rpc.rs`
+- **`Item`** - Found in: `info.rs`
+- **`in_flight_barrier_nums`** - Found in: `worker.rs`
+- **`inc`** - Found in: `worker.rs`
+- **`inflight_infos`** - Found in: `worker.rs`, `rpc.rs`
+- **`info_span`** - Found in: `schedule.rs`, `trace.rs`, `worker.rs`
+- **`init_request`** - Found in: `rpc.rs`
+- **`init_split_assignment`** - Found in: `command.rs`
+- **`initial_inflight_infos`** - Found in: `rpc.rs`
+- **`inject_barrier`** - Found in: `rpc.rs`
+- **`inject_barrier_err`** - Found in: `rpc.rs`
+- **`inject_barrier_request`** - Found in: `rpc.rs`
+- **`inject_command_ctx_barrier`** - Found in: `rpc.rs`
+- **`inject_database_initial_barrier`** - Found in: `worker.rs`, `rpc.rs`
+- **`injected_rx`** - Found in: `schedule.rs`
+- **`inline`** - Found in: `worker.rs`
+- **`insert`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `command.rs` (and 5 more)
+- **`insert_local_sender`** - Found in: `worker.rs`
+- **`inspect_err`** - Found in: `worker.rs`, `rpc.rs`
+- **`instrument`** - Found in: `worker.rs`
+- **`internal`** - Found in: `worker.rs`
+- **`internal_table_ids`** - Found in: `command.rs`
+- **`internal_tables`** - Found in: `command.rs`
+- **`interval`** - Found in: `schedule.rs`
+- **`into`** - Found in: `progress.rs`, `schedule.rs`, `manager.rs`, `mod.rs`, `command.rs` (and 3 more)
+- **`into_iter`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `command.rs` (and 2 more)
+- **`into_mut`** - Found in: `schedule.rs`, `rpc.rs`
+- **`into_values`** - Found in: `manager.rs`, `command.rs`, `edge_builder.rs`, `rpc.rs`
+- **`invalidate_all`** - Found in: `worker.rs`
+- **`is_blocked`** - Found in: `schedule.rs`
+- **`is_checkpoint`** - Found in: `progress.rs`, `command.rs`
+- **`is_collected`** - Found in: `worker.rs`, `rpc.rs`
+- **`is_connected`** - Found in: `worker.rs`, `rpc.rs`
+- **`is_currently_paused`** - Found in: `command.rs`
+- **`is_done`** - Found in: `progress.rs`
+- **`is_empty`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `edge_builder.rs`, `backfill_order_control.rs` (and 3 more)
+- **`is_err`** - Found in: `worker.rs`, `rpc.rs`
+- **`is_first_time`** - Found in: `utils.rs`
+- **`is_initial`** - Found in: `command.rs`
+- **`is_none`** - Found in: `progress.rs`, `schedule.rs`, `worker.rs`, `rpc.rs`
+- **`is_paused`** - Found in: `worker.rs`, `rpc.rs`
+- **`is_some`** - Found in: `info.rs`, `worker.rs`, `rpc.rs`
+- **`is_valid_after_worker_err`** - Found in: `worker.rs`, `rpc.rs`, `utils.rs`
+- **`iter`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `command.rs` (and 5 more)
+
+### J
+
+- **`JobReschedulePostUpdates`** - Found in: `command.rs`
+- **`JoinHandle`** - Found in: `manager.rs`, `complete_task.rs`, `worker.rs`
+- **`job_exist`** - Found in: `worker.rs`
+- **`job_id`** - Found in: `info.rs`, `progress.rs`, `manager.rs`, `mod.rs`, `rpc.rs`
+- **`job_ids`** - Found in: `worker.rs`
+- **`job_infos`** - Found in: `mod.rs`, `worker.rs`
+- **`job_type`** - Found in: `info.rs`, `progress.rs`, `command.rs`
+- **`jobs_to_merge`** - Found in: `command.rs`
+- **`join_all`** - Found in: `rpc.rs`
+- **`join_handle`** - Found in: `manager.rs`, `complete_task.rs`, `worker.rs`
+- **`join_result`** - Found in: `complete_task.rs`
+
+### K
+
+- **`keys`** - Found in: `info.rs`, `progress.rs`, `command.rs`, `worker.rs`, `rpc.rs`
+
+### L
+
+- **`LabelGuardedHistogram`** - Found in: `schedule.rs`
+- **`LocalBarrierManager`** - Found in: `worker.rs`
+- **`LocalNotification`** - Found in: `worker.rs`
+- **`LocalSstableInfo`** - Found in: `utils.rs`
+- **`last_committed_barrier_time`** - Found in: `complete_task.rs`
+- **`len`** - Found in: `progress.rs`, `schedule.rs`, `backfill_order_control.rs`, `rpc.rs`, `utils.rs`
+- **`let`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `mod.rs` (and 5 more)
+- **`list_background_creating_mviews`** - Found in: `manager.rs`
+- **`load`** - Found in: `manager.rs`
+- **`local_notification_rx`** - Found in: `worker.rs`
+- **`local_notification_tx`** - Found in: `worker.rs`
+- **`local_sst`** - Found in: `utils.rs`
+- **`lock`** - Found in: `schedule.rs`
+
+### M
+
+- **`MarkReadyOptions`** - Found in: `schedule.rs`, `worker.rs`
+- **`Merge`** - Found in: `info.rs`
+- **`MergeNode`** - Found in: `command.rs`
+- **`MergeSnapshotBackfillStreamingJobs`** - Found in: `info.rs`, `command.rs`
+- **`MergeUpdate`** - Found in: `command.rs`, `edge_builder.rs`
+- **`MetaError`** - Found in: `schedule.rs`, `complete_task.rs`, `mod.rs`, `worker.rs`, `notifier.rs` (and 1 more)
+- **`MetaErrorInner`** - Found in: `worker.rs`
+- **`MetaMetrics`** - Found in: `schedule.rs`
+- **`MetaResult`** - Found in: `progress.rs`, `schedule.rs`, `manager.rs`, `complete_task.rs`, `mod.rs` (and 3 more)
+- **`MetaSrvEnv`** - Found in: `manager.rs`, `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`MetadataManager`** - Found in: `progress.rs`, `manager.rs`, `worker.rs`
+- **`MissedTickBehavior`** - Found in: `schedule.rs`
+- **`map`** - Found in: `info.rs`, `progress.rs`, `complete_task.rs`, `mod.rs`, `command.rs` (and 5 more)
+- **`map_err`** - Found in: `rpc.rs`
+- **`map_or`** - Found in: `progress.rs`
+- **`mark_blocked`** - Found in: `schedule.rs`
+- **`mark_blocked_and_notify_failed`** - Found in: `schedule.rs`
+- **`mark_ready`** - Found in: `schedule.rs`, `worker.rs`
+- **`match`** - Found in: `progress.rs`
+- **`max`** - Found in: `command.rs`, `rpc.rs`
+- **`max_delay`** - Found in: `worker.rs`, `rpc.rs`
+- **`max_retention`** - Found in: `command.rs`
+- **`max_score`** - Found in: `rpc.rs`
+- **`max_scored`** - Found in: `rpc.rs`
+- **`merge_multiple_new_table_watermarks`** - Found in: `utils.rs`
+- **`merge_node_rpc_errors`** - Found in: `worker.rs`, `rpc.rs`
+- **`merge_update`** - Found in: `command.rs`
+- **`merge_updates`** - Found in: `command.rs`, `edge_builder.rs`
+- **`metadata_manager`** - Found in: `progress.rs`, `manager.rs`, `worker.rs`
+- **`metadata_manager_clone`** - Found in: `manager.rs`
+- **`min_interval`** - Found in: `schedule.rs`
+- **`must_match`** - Found in: `complete_task.rs`, `command.rs`
+- **`mv_backfill_consumed_rows`** - Found in: `progress.rs`
+- **`mv_count`** - Found in: `progress.rs`
+- **`mv_depended_subscriptions`** - Found in: `info.rs`, `command.rs`, `rpc.rs`
+- **`mv_log_store_truncate_epoch`** - Found in: `command.rs`
+- **`mv_progress`** - Found in: `progress.rs`
+- **`mv_table_id`** - Found in: `info.rs`, `command.rs`
+- **`mview_definition`** - Found in: `rpc.rs`
+
+### N
+
+- **`New`** - Found in: `progress.rs`
+- **`NewBarrier`** - Found in: `schedule.rs`
+- **`NewFragment`** - Found in: `info.rs`, `command.rs`
+- **`NewTableFragmentInfo`** - Found in: `command.rs`, `utils.rs`
+- **`NodeBody`** - Found in: `info.rs`
+- **`NodeToCollect`** - Found in: `rpc.rs`, `utils.rs`
+- **`Notifier`** - Found in: `notifier.rs`
+- **`need_checkpoint`** - Found in: `schedule.rs`, `command.rs`
+- **`new`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `command.rs` (and 6 more)
+- **`new_actors`** - Found in: `info.rs`, `command.rs`, `rpc.rs`
+- **`new_barrier`** - Found in: `worker.rs`
+- **`new_consumed_rows`** - Found in: `progress.rs`
+- **`new_control_stream`** - Found in: `rpc.rs`
+- **`new_control_stream_impl`** - Found in: `rpc.rs`
+- **`new_epoch`** - Found in: `rpc.rs`
+- **`new_fragment`** - Found in: `command.rs`
+- **`new_fragment_id`** - Found in: `command.rs`
+- **`new_fragment_info`** - Found in: `info.rs`, `command.rs`
+- **`new_fragment_infos`** - Found in: `info.rs`
+- **`new_fragments`** - Found in: `info.rs`, `command.rs`
+- **`new_pair`** - Found in: `schedule.rs`
+- **`new_state`** - Found in: `progress.rs`, `worker.rs`
+- **`new_table_fragment_infos`** - Found in: `command.rs`, `utils.rs`
+- **`new_table_watermarks`** - Found in: `command.rs`, `utils.rs`
+- **`new_tracking_job_info`** - Found in: `progress.rs`
+- **`new_upstream`** - Found in: `edge_builder.rs`
+- **`new_upstream_fragment_id`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`
+- **`new_upstreams`** - Found in: `edge_builder.rs`
+- **`new_v4`** - Found in: `worker.rs`, `rpc.rs`
+- **`new_vnodes`** - Found in: `info.rs`
+- **`newly_created_actors`** - Found in: `command.rs`
+- **`newly_scheduled`** - Found in: `backfill_order_control.rs`
+- **`next`** - Found in: `mod.rs`, `trace.rs`, `rpc.rs`
+- **`next_backfill_nodes`** - Found in: `progress.rs`
+- **`next_barrier`** - Found in: `schedule.rs`, `worker.rs`
+- **`next_complete_barrier_task`** - Found in: `complete_task.rs`, `worker.rs`
+- **`next_completed_barrier`** - Found in: `complete_task.rs`, `worker.rs`
+- **`next_completed_barrier_inner`** - Found in: `complete_task.rs`
+- **`next_completing_command_status`** - Found in: `complete_task.rs`
+- **`next_event`** - Found in: `worker.rs`
+- **`next_response`** - Found in: `worker.rs`, `rpc.rs`
+- **`next_scheduled`** - Found in: `schedule.rs`
+- **`node_actors`** - Found in: `rpc.rs`
+- **`node_host`** - Found in: `rpc.rs`
+- **`node_id`** - Found in: `command.rs`, `rpc.rs`
+- **`node_need_collect`** - Found in: `rpc.rs`
+- **`node_to_collect`** - Found in: `worker.rs`, `rpc.rs`, `utils.rs`
+- **`none`** - Found in: `schedule.rs`
+- **`normal_recovery`** - Found in: `worker.rs`
+- **`notification_manager`** - Found in: `worker.rs`
+- **`notify_collected`** - Found in: `schedule.rs`, `complete_task.rs`, `notifier.rs`
+- **`notify_collection_failed`** - Found in: `schedule.rs`, `complete_task.rs`, `notifier.rs`
+- **`notify_compute_without_version`** - Found in: `worker.rs`
+- **`notify_creating_job_failed`** - Found in: `worker.rs`
+- **`notify_frontend_without_version`** - Found in: `worker.rs`
+- **`notify_start_failed`** - Found in: `notifier.rs`
+- **`notify_started`** - Found in: `notifier.rs`
+- **`now`** - Found in: `schedule.rs`, `worker.rs`
+- **`num_uncheckpointed_barrier`** - Found in: `schedule.rs`
+
+### O
+
+- **`ObjectId`** - Found in: `progress.rs`
+- **`Occupied`** - Found in: `progress.rs`, `schedule.rs`, `command.rs`, `worker.rs`, `rpc.rs`
+- **`object_id`** - Found in: `utils.rs`
+- **`observe_duration`** - Found in: `schedule.rs`, `complete_task.rs`
+- **`ok_or_else`** - Found in: `mod.rs`, `rpc.rs`
+- **`old_consumed_rows`** - Found in: `progress.rs`
+- **`old_fragment_id`** - Found in: `command.rs`
+- **`old_fragments`** - Found in: `command.rs`
+- **`old_value_sst`** - Found in: `utils.rs`
+- **`old_value_sstables`** - Found in: `utils.rs`
+- **`old_value_ssts`** - Found in: `command.rs`, `utils.rs`
+- **`on_report_failure`** - Found in: `worker.rs`
+- **`on_reset_database_resp`** - Found in: `worker.rs`
+- **`ongoing_snapshot_backfill_jobs`** - Found in: `rpc.rs`
+- **`or_default`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `rpc.rs`
+- **`or_insert_with`** - Found in: `info.rs`, `schedule.rs`, `command.rs`, `edge_builder.rs`
+- **`original_upstream_fragment_id`** - Found in: `info.rs`, `edge_builder.rs`
+- **`output_indices`** - Found in: `edge_builder.rs`
+
+### P
+
+- **`Pause`** - Found in: `command.rs`
+- **`PauseMutation`** - Found in: `command.rs`
+- **`PbBarrierCompleteResponse`** - Found in: `progress.rs`
+- **`PbBarrierKind`** - Found in: `command.rs`
+- **`PbDatabaseInitialPartialGraph`** - Found in: `rpc.rs`
+- **`PbInitRequest`** - Found in: `rpc.rs`
+- **`PbInitialPartialGraph`** - Found in: `rpc.rs`
+- **`PbRecoveryStatus`** - Found in: `manager.rs`, `mod.rs`
+- **`PbSubscriptionUpstreamInfo`** - Found in: `info.rs`
+- **`PeriodicBarriers`** - Found in: `schedule.rs`, `complete_task.rs`, `worker.rs`
+- **`Progress`** - Found in: `progress.rs`
+- **`parking_lot`** - Found in: `schedule.rs`
+- **`partial_graph_id`** - Found in: `rpc.rs`
+- **`partial_graph_ids`** - Found in: `rpc.rs`
+- **`passed_actors`** - Found in: `rpc.rs`
+- **`pause`** - Found in: `command.rs`
+- **`pause_on_next_bootstrap`** - Found in: `worker.rs`
+- **`paused_reason`** - Found in: `worker.rs`
+- **`pending`** - Found in: `complete_task.rs`
+- **`pending_backfill_nodes`** - Found in: `progress.rs`
+- **`pending_finished_jobs`** - Found in: `progress.rs`
+- **`per_database_isolation`** - Found in: `worker.rs`
+- **`per_fragment`** - Found in: `command.rs`
+- **`period`** - Found in: `schedule.rs`
+- **`periodic_barriers`** - Found in: `complete_task.rs`, `worker.rs`
+- **`pin`** - Found in: `worker.rs`
+- **`poll_fn`** - Found in: `rpc.rs`
+- **`poll_next_response`** - Found in: `rpc.rs`
+- **`poll_next_unpin`** - Found in: `rpc.rs`
+- **`poll_result`** - Found in: `rpc.rs`
+- **`pop_front`** - Found in: `schedule.rs`
+- **`position`** - Found in: `schedule.rs`
+- **`post_apply`** - Found in: `info.rs`
+- **`post_collect`** - Found in: `command.rs`
+- **`post_collect_command`** - Found in: `complete_task.rs`
+- **`post_updates`** - Found in: `command.rs`
+- **`pre_applied_graph_info`** - Found in: `rpc.rs`
+- **`pre_apply`** - Found in: `info.rs`
+- **`pre_apply_drop_cancel`** - Found in: `schedule.rs`
+- **`pre_apply_drop_cancel_scheduled`** - Found in: `schedule.rs`
+- **`prev_blocked`** - Found in: `schedule.rs`
+- **`prev_epoch`** - Found in: `info.rs`, `complete_task.rs`, `command.rs`, `rpc.rs`
+- **`prev_retiontion`** - Found in: `info.rs`
+- **`prev_truncate_epoch`** - Found in: `command.rs`
+- **`progress`** - Found in: `progress.rs`
+- **`progress_map`** - Found in: `progress.rs`
+- **`pub`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `mod.rs` (and 6 more)
+- **`push`** - Found in: `progress.rs`, `schedule.rs`, `command.rs`, `edge_builder.rs`, `backfill_order_control.rs` (and 1 more)
+- **`push_back`** - Found in: `schedule.rs`
+
+### Q
+
+- **`QueueStatus`** - Found in: `schedule.rs`
+- **`queue_backfill`** - Found in: `progress.rs`
+
+### R
+
+- **`RateLimit`** - Found in: `command.rs`
+- **`Ready`** - Found in: `rpc.rs`
+- **`Recovered`** - Found in: `progress.rs`
+- **`RecoveredTrackingJob`** - Found in: `progress.rs`
+- **`RecoveredV2`** - Found in: `progress.rs`
+- **`Recovering`** - Found in: `manager.rs`, `mod.rs`
+- **`Recovery`** - Found in: `worker.rs`
+- **`RecoveryReason`** - Found in: `manager.rs`, `mod.rs`, `worker.rs`
+- **`RemoveFragment`** - Found in: `info.rs`, `command.rs`
+- **`RemovePartialGraph`** - Found in: `rpc.rs`
+- **`RemovePartialGraphRequest`** - Found in: `rpc.rs`
+- **`ReplaceNodeUpstream`** - Found in: `info.rs`, `command.rs`
+- **`ReplaceStreamJob`** - Found in: `info.rs`, `command.rs`
+- **`ReplaceStreamJobPlan`** - Found in: `progress.rs`, `mod.rs`, `command.rs`
+- **`ReportDatabaseFailure`** - Found in: `worker.rs`
+- **`Reschedule`** - Found in: `command.rs`
+- **`RescheduleFragment`** - Found in: `info.rs`, `command.rs`
+- **`ResetDatabase`** - Found in: `worker.rs`, `rpc.rs`
+- **`ResetDatabaseRequest`** - Found in: `rpc.rs`
+- **`Resume`** - Found in: `command.rs`
+- **`ResumeMutation`** - Found in: `command.rs`
+- **`RetryBackoffFuture`** - Found in: `worker.rs`
+- **`RetryBackoffStrategy`** - Found in: `worker.rs`
+- **`RisingWave`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `complete_task.rs` (and 9 more)
+- **`rate_limit`** - Found in: `command.rs`
+- **`reason_str`** - Found in: `worker.rs`
+- **`recover`** - Found in: `progress.rs`, `worker.rs`, `rpc.rs`
+- **`recover_progress`** - Found in: `progress.rs`
+- **`recovering_databases`** - Found in: `worker.rs`
+- **`recovery`** - Found in: `worker.rs`, `rpc.rs`
+- **`recovery_attempt`** - Found in: `worker.rs`
+- **`recovery_failure_cnt`** - Found in: `worker.rs`
+- **`recovery_inner`** - Found in: `worker.rs`
+- **`recovery_latency`** - Found in: `worker.rs`
+- **`recovery_reason`** - Found in: `worker.rs`
+- **`recovery_timer`** - Found in: `worker.rs`
+- **`recv`** - Found in: `worker.rs`
+- **`reload_database_runtime_info`** - Found in: `worker.rs`
+- **`reload_runtime_info`** - Found in: `worker.rs`
+- **`remaining_actor_count`** - Found in: `backfill_order_control.rs`
+- **`remaining_actors`** - Found in: `backfill_order_control.rs`
+- **`remaining_backfill_nodes`** - Found in: `backfill_order_control.rs`
+- **`remaining_dependencies`** - Found in: `backfill_order_control.rs`
+- **`remaining_dependency_count`** - Found in: `backfill_order_control.rs`
+- **`remaining_fragment_ids`** - Found in: `info.rs`
+- **`remove`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `command.rs`, `edge_builder.rs` (and 4 more)
+- **`remove_partial_graph`** - Found in: `rpc.rs`
+- **`removed_actors`** - Found in: `command.rs`
+- **`removed_downstream_actor_id`** - Found in: `command.rs`
+- **`removed_upstream_actor_id`** - Found in: `command.rs`, `edge_builder.rs`
+- **`replace`** - Found in: `complete_task.rs`, `worker.rs`
+- **`replace_job`** - Found in: `info.rs`
+- **`replace_map`** - Found in: `info.rs`, `command.rs`
+- **`replace_stream_job`** - Found in: `progress.rs`
+- **`replace_table`** - Found in: `command.rs`
+- **`replace_table_info`** - Found in: `progress.rs`
+- **`replace_upstream`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`
+- **`report_collect_failure`** - Found in: `worker.rs`
+- **`report_complete_event`** - Found in: `complete_task.rs`
+- **`report_event`** - Found in: `worker.rs`
+- **`request_id`** - Found in: `rpc.rs`
+- **`request_rx`** - Found in: `manager.rs`, `worker.rs`
+- **`request_sender`** - Found in: `rpc.rs`
+- **`request_tx`** - Found in: `manager.rs`
+- **`request_value`** - Found in: `rpc.rs`
+- **`reschedule_dispatcher_update`** - Found in: `command.rs`
+- **`reschedule_read_lock`** - Found in: `worker.rs`
+- **`reschedule_write_lock`** - Found in: `worker.rs`
+- **`reset`** - Found in: `schedule.rs`, `worker.rs`, `rpc.rs`
+- **`reset_database`** - Found in: `rpc.rs`
+- **`reset_request_id`** - Found in: `rpc.rs`
+- **`reset_start_time`** - Found in: `worker.rs`
+- **`resolve_jobs_committed_epoch`** - Found in: `rpc.rs`
+- **`resources`** - Found in: `worker.rs`
+- **`resp_result`** - Found in: `worker.rs`
+- **`response_stream`** - Found in: `rpc.rs`
+- **`result_tx`** - Found in: `worker.rs`
+- **`resume`** - Found in: `command.rs`
+- **`retain`** - Found in: `progress.rs`, `edge_builder.rs`
+- **`retention_second`** - Found in: `info.rs`, `command.rs`
+- **`retry_backoff_future`** - Found in: `worker.rs`
+- **`retry_strategy`** - Found in: `worker.rs`
+- **`risingwave_common`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `complete_task.rs` (and 7 more)
+- **`risingwave_connector`** - Found in: `mod.rs`, `command.rs`, `rpc.rs`
+- **`risingwave_hummock_sdk`** - Found in: `schedule.rs`, `manager.rs`, `command.rs`, `utils.rs`
+- **`risingwave_meta_model`** - Found in: `info.rs`, `progress.rs`, `command.rs`, `edge_builder.rs`, `worker.rs` (and 2 more)
+- **`risingwave_pb`** - Found in: `info.rs`, `progress.rs`, `manager.rs`, `complete_task.rs`, `mod.rs` (and 6 more)
+- **`risingwave_rpc_client`** - Found in: `rpc.rs`
+- **`risingwave_stream`** - Found in: `worker.rs`
+- **`root_err`** - Found in: `worker.rs`
+- **`run`** - Found in: `worker.rs`
+- **`run_command`** - Found in: `schedule.rs`
+- **`run_inner`** - Found in: `worker.rs`
+- **`run_multiple_commands`** - Found in: `schedule.rs`
+- **`running_databases`** - Found in: `worker.rs`
+- **`runtime_info`** - Found in: `worker.rs`
+- **`runtime_info_snapshot`** - Found in: `worker.rs`
+- **`rw_ddl_progress`** - Found in: `manager.rs`
+
+### S
+
+- **`ScaleControllerRef`** - Found in: `manager.rs`, `worker.rs`
+- **`Scheduled`** - Found in: `mod.rs`
+- **`ScheduledBarriers`** - Found in: `schedule.rs`, `manager.rs`, `worker.rs`
+- **`ScheduledQueue`** - Found in: `schedule.rs`
+- **`ScheduledQueueItem`** - Found in: `schedule.rs`
+- **`Score`** - Found in: `worker.rs`
+- **`ScoredError`** - Found in: `worker.rs`
+- **`Shutdown`** - Found in: `worker.rs`, `rpc.rs`
+- **`SinkCoordinatorManager`** - Found in: `manager.rs`, `worker.rs`
+- **`SinkIntoTable`** - Found in: `info.rs`, `progress.rs`, `command.rs`
+- **`SnapshotBackfill`** - Found in: `info.rs`, `progress.rs`, `command.rs`
+- **`SnapshotBackfillInfo`** - Found in: `mod.rs`, `command.rs`
+- **`SnapshotBackfillStreamScan`** - Found in: `rpc.rs`
+- **`Some`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `command.rs` (and 5 more)
+- **`SourceBackfill`** - Found in: `command.rs`
+- **`SourceBackfillExecutor`** - Found in: `command.rs`
+- **`SourceChangeSplit`** - Found in: `info.rs`, `command.rs`
+- **`SourceChangeSplitMutation`** - Found in: `command.rs`
+- **`SourceExecutor`** - Found in: `command.rs`
+- **`SourceManagerRef`** - Found in: `manager.rs`, `worker.rs`
+- **`SplitAssignment`** - Found in: `command.rs`
+- **`SplitImpl`** - Found in: `mod.rs`, `command.rs`, `rpc.rs`
+- **`Splits`** - Found in: `command.rs`
+- **`SstableInfo`** - Found in: `utils.rs`
+- **`StartFragmentBackfill`** - Found in: `info.rs`, `command.rs`
+- **`StartFragmentBackfillMutation`** - Found in: `command.rs`
+- **`StatusQueue`** - Found in: `schedule.rs`
+- **`StatusRecovering`** - Found in: `mod.rs`
+- **`StatusRunning`** - Found in: `mod.rs`
+- **`StatusStarting`** - Found in: `mod.rs`
+- **`Stop`** - Found in: `command.rs`
+- **`StopMutation`** - Found in: `command.rs`
+- **`StreamActor`** - Found in: `mod.rs`, `edge_builder.rs`, `rpc.rs`
+- **`StreamActorWithDispatchers`** - Found in: `command.rs`
+- **`StreamExt`** - Found in: `rpc.rs`
+- **`StreamFragmentGraph`** - Found in: `rpc.rs`
+- **`StreamJob`** - Found in: `progress.rs`
+- **`StreamJobActorsToCreate`** - Found in: `command.rs`, `edge_builder.rs`, `rpc.rs`
+- **`StreamJobFragments`** - Found in: `progress.rs`, `mod.rs`, `command.rs`, `backfill_order_control.rs`, `rpc.rs`
+- **`StreamJobFragmentsToCreate`** - Found in: `command.rs`
+- **`StreamNode`** - Found in: `edge_builder.rs`
+- **`StreamScan`** - Found in: `command.rs`, `backfill_order_control.rs`
+- **`StreamingControlHandle`** - Found in: `rpc.rs`
+- **`StreamingControlStreamRequest`** - Found in: `rpc.rs`
+- **`StreamingJob`** - Found in: `command.rs`
+- **`StreamingJobType`** - Found in: `progress.rs`, `command.rs`
+- **`SubscriptionId`** - Found in: `info.rs`
+- **`SubscriptionUpstreamInfo`** - Found in: `command.rs`, `rpc.rs`
+- **`SystemParamsChange`** - Found in: `worker.rs`
+- **`SystemParamsRead`** - Found in: `worker.rs`
+- **`scale_actor`** - Found in: `worker.rs`
+- **`scale_controller`** - Found in: `manager.rs`, `worker.rs`
+- **`scheduled_barriers`** - Found in: `manager.rs`, `worker.rs`
+- **`send`** - Found in: `schedule.rs`, `manager.rs`, `worker.rs`, `notifier.rs`, `rpc.rs`
+- **`send_latency`** - Found in: `schedule.rs`
+- **`send_latency_timer`** - Found in: `schedule.rs`
+- **`set`** - Found in: `complete_task.rs`
+- **`set_checkpoint_frequency`** - Found in: `schedule.rs`, `worker.rs`
+- **`set_min_interval`** - Found in: `schedule.rs`, `worker.rs`
+- **`set_missed_tick_behavior`** - Found in: `schedule.rs`
+- **`set_new_interval`** - Found in: `schedule.rs`
+- **`set_param`** - Found in: `worker.rs`
+- **`shutdown_rx`** - Found in: `worker.rs`
+- **`shutdown_tx`** - Found in: `manager.rs`, `worker.rs`
+- **`single_error`** - Found in: `rpc.rs`
+- **`sink_coordination`** - Found in: `manager.rs`, `worker.rs`
+- **`sink_into_table_replace_plan`** - Found in: `command.rs`
+- **`sink_manager`** - Found in: `manager.rs`, `worker.rs`
+- **`sleep`** - Found in: `worker.rs`, `rpc.rs`
+- **`snapshot_backfill_epoch`** - Found in: `command.rs`
+- **`snapshot_backfill_info`** - Found in: `command.rs`, `rpc.rs`
+- **`snapshot_backfill_jobs`** - Found in: `rpc.rs`
+- **`snapshot_epoch`** - Found in: `rpc.rs`
+- **`source_backfill_consumed_rows`** - Found in: `progress.rs`
+- **`source_count`** - Found in: `progress.rs`
+- **`source_manager`** - Found in: `manager.rs`, `worker.rs`
+- **`source_progress`** - Found in: `progress.rs`
+- **`source_split_assignments`** - Found in: `rpc.rs`
+- **`source_splits`** - Found in: `mod.rs`, `worker.rs`, `rpc.rs`
+- **`sources`** - Found in: `worker.rs`
+- **`span`** - Found in: `trace.rs`, `rpc.rs`
+- **`spawn`** - Found in: `complete_task.rs`, `worker.rs`
+- **`split_assignment`** - Found in: `command.rs`
+- **`sst_info`** - Found in: `command.rs`, `utils.rs`
+- **`sst_to_context`** - Found in: `command.rs`, `utils.rs`
+- **`sst_to_worker`** - Found in: `utils.rs`
+- **`sstable_info`** - Found in: `utils.rs`
+- **`ssts_iter`** - Found in: `utils.rs`
+- **`start`** - Found in: `manager.rs`, `worker.rs`
+- **`start_streaming_control`** - Found in: `rpc.rs`
+- **`start_timer`** - Found in: `schedule.rs`, `complete_task.rs`, `worker.rs`
+- **`started_rx`** - Found in: `schedule.rs`
+- **`started_tx`** - Found in: `schedule.rs`
+- **`stash_command_to_finish`** - Found in: `progress.rs`
+- **`state_table_committed_epochs`** - Found in: `mod.rs`, `worker.rs`, `rpc.rs`
+- **`state_table_id`** - Found in: `mod.rs`
+- **`state_table_ids`** - Found in: `info.rs`, `mod.rs`, `command.rs`
+- **`state_table_log_epochs`** - Found in: `mod.rs`, `worker.rs`, `rpc.rs`
+- **`status`** - Found in: `manager.rs`
+- **`stop_and_record`** - Found in: `complete_task.rs`, `worker.rs`
+- **`stream_actors`** - Found in: `mod.rs`, `worker.rs`, `rpc.rs`
+- **`stream_client_pool`** - Found in: `worker.rs`, `rpc.rs`
+- **`stream_graph_visitor`** - Found in: `info.rs`
+- **`stream_job_fragments`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `command.rs`, `backfill_order_control.rs` (and 2 more)
+- **`stream_job_id`** - Found in: `progress.rs`, `schedule.rs`, `command.rs`
+- **`stream_node`** - Found in: `info.rs`
+- **`stream_plan`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `backfill_order_control.rs`, `rpc.rs`
+- **`stream_service`** - Found in: `progress.rs`, `command.rs`, `worker.rs`, `rpc.rs`, `utils.rs`
+- **`streaming_control_stream_request`** - Found in: `rpc.rs`
+- **`streaming_control_stream_response`** - Found in: `worker.rs`, `rpc.rs`
+- **`streaming_job`** - Found in: `command.rs`
+- **`subscribe`** - Found in: `schedule.rs`
+- **`subscribe_response`** - Found in: `worker.rs`
+- **`subscriber_id`** - Found in: `info.rs`, `command.rs`
+- **`subscription_id`** - Found in: `info.rs`, `command.rs`
+- **`subscription_info`** - Found in: `mod.rs`, `command.rs`, `rpc.rs`
+- **`subscription_infos`** - Found in: `mod.rs`, `worker.rs`
+- **`subscriptions_to_add`** - Found in: `command.rs`, `rpc.rs`
+- **`subscriptions_to_remove`** - Found in: `rpc.rs`
+- **`sum`** - Found in: `progress.rs`
+- **`synced_sstables`** - Found in: `utils.rs`
+- **`synced_ssts`** - Found in: `command.rs`, `utils.rs`
+- **`system_enable_per_database_isolation`** - Found in: `worker.rs`
+- **`system_param`** - Found in: `worker.rs`
+- **`system_params_manager_impl_ref`** - Found in: `worker.rs`
+- **`system_params_reader`** - Found in: `worker.rs`
+
+### T
+
+- **`TODO`** - Found in: `rpc.rs`
+- **`TableFragments`** - Found in: `progress.rs`, `command.rs`
+- **`TableId`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `mod.rs` (and 3 more)
+- **`TableWatermarks`** - Found in: `utils.rs`
+- **`TelemetryEventStage`** - Found in: `worker.rs`
+- **`Throttle`** - Found in: `info.rs`, `command.rs`
+- **`ThrottleConfig`** - Found in: `command.rs`
+- **`ThrottleMutation`** - Found in: `command.rs`
+- **`TracedEpoch`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `trace.rs`, `rpc.rs`
+- **`TracingContext`** - Found in: `rpc.rs`
+- **`TrackingCommand`** - Found in: `progress.rs`
+- **`TrackingJob`** - Found in: `progress.rs`, `complete_task.rs`
+- **`TrackingJobs`** - Found in: `progress.rs`
+- **`TryFutureExt`** - Found in: `worker.rs`
+- **`table_count`** - Found in: `progress.rs`
+- **`table_fragments`** - Found in: `progress.rs`, `command.rs`
+- **`table_fragments_ids`** - Found in: `command.rs`
+- **`table_id`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `manager.rs`, `mod.rs` (and 3 more)
+- **`table_ids`** - Found in: `command.rs`, `utils.rs`
+- **`table_ids_to_commit`** - Found in: `command.rs`
+- **`table_ids_to_sync`** - Found in: `rpc.rs`
+- **`table_new_change_log`** - Found in: `command.rs`
+- **`table_stats`** - Found in: `progress.rs`, `utils.rs`
+- **`table_stats_map`** - Found in: `utils.rs`
+- **`table_to_create`** - Found in: `progress.rs`
+- **`table_watermark`** - Found in: `utils.rs`
+- **`table_watermarks`** - Found in: `utils.rs`
+- **`tables_to_commit`** - Found in: `command.rs`, `utils.rs`
+- **`tables_to_drop`** - Found in: `progress.rs`, `command.rs`
+- **`take`** - Found in: `progress.rs`, `notifier.rs`
+- **`take_finished_jobs`** - Found in: `progress.rs`
+- **`take_pause_on_bootstrap`** - Found in: `worker.rs`
+- **`take_pending_backfill_nodes`** - Found in: `progress.rs`
+- **`term_id`** - Found in: `worker.rs`, `rpc.rs`
+- **`then_some`** - Found in: `progress.rs`
+- **`thiserror_ext`** - Found in: `worker.rs`, `rpc.rs`
+- **`throttle_mutation`** - Found in: `command.rs`
+- **`tick`** - Found in: `schedule.rs`
+- **`timestamp`** - Found in: `command.rs`
+- **`timestamp_millis`** - Found in: `command.rs`
+- **`tmp_id`** - Found in: `command.rs`
+- **`to_drop_state_table_ids`** - Found in: `command.rs`
+- **`to_mutation`** - Found in: `command.rs`, `rpc.rs`
+- **`to_owned`** - Found in: `progress.rs`, `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`to_partial_graph_id`** - Found in: `rpc.rs`
+- **`to_protobuf`** - Found in: `command.rs`, `rpc.rs`
+- **`to_remove`** - Found in: `info.rs`, `command.rs`
+- **`to_report_string`** - Found in: `worker.rs`, `rpc.rs`
+- **`to_string`** - Found in: `schedule.rs`, `complete_task.rs`, `worker.rs`, `rpc.rs`
+- **`tokio_retry`** - Found in: `worker.rs`, `rpc.rs`
+- **`too_many_arguments`** - Found in: `rpc.rs`
+- **`total_actors`** - Found in: `progress.rs`
+- **`total_key_count`** - Found in: `progress.rs`
+- **`tracing_context`** - Found in: `rpc.rs`
+- **`tracing_span`** - Found in: `schedule.rs`
+- **`tracking_job`** - Found in: `progress.rs`
+- **`tracking_progress_actor_ids`** - Found in: `progress.rs`
+- **`truncate_epoch`** - Found in: `command.rs`
+- **`truncate_timestamptz`** - Found in: `command.rs`
+- **`try_cancel_scheduled_create`** - Found in: `schedule.rs`
+- **`try_for_each`** - Found in: `schedule.rs`, `rpc.rs`
+- **`try_get_checkpoint`** - Found in: `schedule.rs`
+- **`try_insert`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `rpc.rs`, `utils.rs`
+- **`try_join_all`** - Found in: `complete_task.rs`
+- **`try_reconnect_worker`** - Found in: `worker.rs`, `rpc.rs`
+- **`type_complexity`** - Found in: `complete_task.rs`, `command.rs`, `utils.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `worker.rs`
+- **`UnboundedSender`** - Found in: `manager.rs`
+- **`Update`** - Found in: `command.rs`, `worker.rs`
+- **`UpdateMutation`** - Found in: `command.rs`
+- **`UpdateProgressResult`** - Found in: `progress.rs`
+- **`UpstreamActors`** - Found in: `rpc.rs`
+- **`unavailable`** - Found in: `schedule.rs`
+- **`unbounded_channel`** - Found in: `manager.rs`, `worker.rs`
+- **`unconnected_worker`** - Found in: `worker.rs`
+- **`uninitialized`** - Found in: `worker.rs`
+- **`unregistered_fragment_ids`** - Found in: `command.rs`
+- **`unregistered_state_table_ids`** - Found in: `command.rs`
+- **`unwrap`** - Found in: `progress.rs`, `schedule.rs`, `command.rs`, `backfill_order_control.rs`, `worker.rs` (and 1 more)
+- **`unwrap_or`** - Found in: `info.rs`, `command.rs`, `worker.rs`, `rpc.rs`, `utils.rs`
+- **`unwrap_or_default`** - Found in: `command.rs`, `edge_builder.rs`, `worker.rs`, `rpc.rs`
+- **`unwrap_or_else`** - Found in: `complete_task.rs`, `edge_builder.rs`, `backfill_order_control.rs`
+- **`unzip`** - Found in: `edge_builder.rs`
+- **`update`** - Found in: `progress.rs`
+- **`update_barrier_nums_metrics`** - Found in: `worker.rs`
+- **`update_mutation`** - Found in: `command.rs`, `edge_builder.rs`
+- **`update_num_uncheckpointed_barrier`** - Found in: `schedule.rs`
+- **`update_tracking_jobs`** - Found in: `progress.rs`
+- **`update_truncate_epoch`** - Found in: `command.rs`
+- **`upstream_actor_host`** - Found in: `command.rs`
+- **`upstream_actor_id`** - Found in: `command.rs`
+- **`upstream_actor_ids`** - Found in: `command.rs`
+- **`upstream_actor_location`** - Found in: `command.rs`
+- **`upstream_actors`** - Found in: `command.rs`
+- **`upstream_dispatcher_mapping`** - Found in: `command.rs`
+- **`upstream_fragment`** - Found in: `command.rs`
+- **`upstream_fragment_dispatcher_ids`** - Found in: `command.rs`
+- **`upstream_fragment_downstreams`** - Found in: `info.rs`, `command.rs`
+- **`upstream_fragment_id`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`
+- **`upstream_mv_count`** - Found in: `progress.rs`
+- **`upstream_mv_table_id`** - Found in: `info.rs`, `command.rs`
+- **`upstream_mv_table_id_to_backfill_epoch`** - Found in: `command.rs`, `rpc.rs`
+- **`upstream_mv_table_ids`** - Found in: `command.rs`
+- **`upstream_mvs_total_key_count`** - Found in: `progress.rs`
+- **`upstream_reschedule`** - Found in: `command.rs`
+- **`upstream_table_counts`** - Found in: `progress.rs`
+- **`upstream_table_id`** - Found in: `command.rs`, `rpc.rs`
+- **`upstream_table_ids`** - Found in: `rpc.rs`
+- **`upstream_total_key_count`** - Found in: `progress.rs`
+
+### V
+
+- **`Vacant`** - Found in: `progress.rs`, `schedule.rs`, `manager.rs`, `command.rs`, `rpc.rs`
+- **`VecDeque`** - Found in: `schedule.rs`
+- **`validate`** - Found in: `mod.rs`, `worker.rs`
+- **`validate_change`** - Found in: `worker.rs`
+- **`validate_database_info`** - Found in: `mod.rs`
+- **`validate_item`** - Found in: `schedule.rs`
+- **`value`** - Found in: `info.rs`, `complete_task.rs`, `command.rs`, `trace.rs`, `rpc.rs`
+- **`values`** - Found in: `info.rs`, `progress.rs`, `schedule.rs`, `complete_task.rs`, `mod.rs` (and 4 more)
+- **`values_mut`** - Found in: `schedule.rs`, `rpc.rs`
+- **`version_id`** - Found in: `schedule.rs`
+- **`version_stats`** - Found in: `progress.rs`, `complete_task.rs`
+- **`visit_stream_node_mut`** - Found in: `info.rs`
+- **`vnode_bitmap`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `rpc.rs`
+- **`vnode_bitmap_updates`** - Found in: `command.rs`
+
+### W
+
+- **`WorkerId`** - Found in: `info.rs`, `command.rs`, `edge_builder.rs`, `worker.rs`, `rpc.rs` (and 1 more)
+- **`WorkerNode`** - Found in: `rpc.rs`
+- **`wait_commit_timer`** - Found in: `complete_task.rs`
+- **`wait_completing_task`** - Found in: `complete_task.rs`, `worker.rs`
+- **`with_capacity`** - Found in: `schedule.rs`, `utils.rs`
+- **`with_guarded_label_values`** - Found in: `schedule.rs`
+- **`with_label_values`** - Found in: `complete_task.rs`, `worker.rs`
+- **`worker_id`** - Found in: `info.rs`, `mod.rs`, `command.rs`, `edge_builder.rs`, `worker.rs` (and 2 more)
+- **`worker_ids`** - Found in: `worker.rs`
+- **`workers`** - Found in: `info.rs`, `worker.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

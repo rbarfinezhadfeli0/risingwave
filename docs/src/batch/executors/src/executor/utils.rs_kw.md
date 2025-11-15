@@ -1,0 +1,140 @@
+# Keywords: utils.rs
+
+## File
+- **Path:** `src/batch/executors/src/executor/utils.rs`
+
+## Extracted Keywords
+
+This file contains 87 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`as_ref`** - Identifier found in this file
+- **`as_slice`** - Identifier found in this file
+#### B
+
+- **`BatchError`** - Identifier found in this file
+- **`BatchTable`** - Identifier found in this file
+- **`BoxStream`** - Identifier found in this file
+- **`BoxedDataChunkListStream`** - Identifier found in this file
+- **`BoxedDataChunkStream`** - Identifier found in this file
+- **`BufferChunkExecutor`** - Identifier found in this file
+- **`batch_plan`** - Identifier found in this file
+- **`batch_read`** - Identifier found in this file
+- **`batch_table`** - Identifier found in this file
+- **`build_bound`** - Identifier found in this file
+- **`build_chunk`** - Identifier found in this file
+- **`build_scan_range_from_pb`** - Identifier found in this file
+- **`build_scan_ranges_from_pb`** - Identifier found in this file
+#### C
+
+- **`cardinality`** - Identifier found in this file
+- **`chunk_list`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`column_index`** - Identifier found in this file
+- **`column_type`** - Identifier found in this file
+- **`convert_to_range_bounds`** - Identifier found in this file
+#### D
+
+- **`DataChunk`** - Identifier found in this file
+- **`DataType`** - Identifier found in this file
+- **`DummyExecutor`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`deserialize_datum`** - Identifier found in this file
+- **`do_execute`** - Identifier found in this file
+- **`do_nothing`** - Identifier found in this file
+#### E
+
+- **`Excluded`** - Identifier found in this file
+- **`end_bound`** - Identifier found in this file
+- **`end_bound_is_bounded`** - Identifier found in this file
+- **`eq_conds`** - Identifier found in this file
+- **`execute`** - Identifier found in this file
+#### F
+
+- **`from`** - Identifier found in this file
+- **`full`** - Identifier found in this file
+- **`futures_async_stream`** - Identifier found in this file
+#### G
+
+- **`get`** - Identifier found in this file
+- **`get_order_types`** - Identifier found in this file
+#### I
+
+- **`Included`** - Identifier found in this file
+- **`identity`** - Identifier found in this file
+- **`is_ascending`** - Identifier found in this file
+- **`is_empty`** - Identifier found in this file
+- **`is_none`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### L
+
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`lower_bound`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+- **`match`** - Identifier found in this file
+#### N
+
+- **`new`** - Identifier found in this file
+- **`next`** - Identifier found in this file
+- **`next_col_bounds`** - Identifier found in this file
+- **`nulls_are_first`** - Identifier found in this file
+- **`nulls_are_last`** - Identifier found in this file
+#### O
+
+- **`OwnedRow`** - Identifier found in this file
+- **`order_type`** - Identifier found in this file
+- **`order_type_nulls`** - Identifier found in this file
+- **`other_bound_is_bounded`** - Identifier found in this file
+#### P
+
+- **`PbScanRange`** - Identifier found in this file
+- **`pk_prefix`** - Identifier found in this file
+- **`pk_serializer`** - Identifier found in this file
+- **`pk_types`** - Identifier found in this file
+- **`plan_common`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### R
+
+- **`RangeBounds`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`risingwave_storage`** - Identifier found in this file
+#### S
+
+- **`ScanRange`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`StateStore`** - Identifier found in this file
+- **`StorageTableDesc`** - Identifier found in this file
+- **`StreamExt`** - Identifier found in this file
+- **`scan_range`** - Identifier found in this file
+- **`scan_ranges`** - Identifier found in this file
+- **`schema`** - Identifier found in this file
+- **`start_bound`** - Identifier found in this file
+- **`start_bound_is_bounded`** - Identifier found in this file
+#### T
+
+- **`table_desc`** - Identifier found in this file
+- **`try_collect`** - Identifier found in this file
+- **`try_stream`** - Identifier found in this file
+#### U
+
+- **`unwrap`** - Identifier found in this file
+- **`upper_bound`** - Identifier found in this file
+#### V
+
+- **`value_encoding`** - Identifier found in this file
+#### W
+
+- **`WrapStreamExecutor`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

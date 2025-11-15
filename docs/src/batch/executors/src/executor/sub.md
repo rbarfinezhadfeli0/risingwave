@@ -1,0 +1,1280 @@
+# Keyword Index: executor
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1191
+
+## Keywords (A-Z)
+
+### A
+
+- **`AggCall`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`AggHashMap`** - Found in: `hash_agg.rs`
+- **`AggSpillManager`** - Found in: `hash_agg.rs`
+- **`AggregateState`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`AllocError`** - Found in: `hash_agg.rs`
+- **`ArrayBuilder`** - Found in: `delete.rs`, `insert.rs`, `filter.rs`, `update.rs`
+- **`ArrayBuilderImpl`** - Found in: `sort_agg.rs`
+- **`ArrayImpl`** - Found in: `table_function.rs`, `values.rs`, `insert.rs`, `filter.rs`, `sort_agg.rs`
+- **`ArrayRef`** - Found in: `limit.rs`, `project_set.rs`
+- **`AsOf`** - Found in: `row_seq_scan.rs`
+- **`AsOfType`** - Found in: `row_seq_scan.rs`
+- **`AsReport`** - Found in: `postgres_query.rs`
+- **`AtomicBool`** - Found in: `hash_agg.rs`
+- **`AzblobFileScan`** - Found in: `azblob_file_scan.rs`
+- **`AzblobFileScanExecutor`** - Found in: `azblob_file_scan.rs`
+- **`AzblobFileScanExecutorBuilder`** - Found in: `azblob_file_scan.rs`
+- **`account_key`** - Found in: `azblob_file_scan.rs`
+- **`account_name`** - Found in: `azblob_file_scan.rs`
+- **`actual_agg`** - Found in: `sort_agg.rs`
+- **`actual_cardinality`** - Found in: `test_utils.rs`
+- **`actual_exec`** - Found in: `hash_agg.rs`
+- **`add`** - Found in: `top_n.rs`, `limit.rs`, `hop_window.rs`, `merge_sort.rs`, `order_by.rs` (and 13 more)
+- **`add_scan_range`** - Found in: `test_utils.rs`
+- **`agg_builders`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`agg_call`** - Found in: `hash_agg.rs`
+- **`agg_calls`** - Found in: `hash_agg.rs`
+- **`agg_data_types`** - Found in: `hash_agg.rs`
+- **`agg_datums`** - Found in: `hash_agg.rs`
+- **`agg_identity`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`agg_prost`** - Found in: `hash_agg.rs`
+- **`agg_spill_manager`** - Found in: `hash_agg.rs`
+- **`agg_state`** - Found in: `hash_agg.rs`
+- **`agg_state_chunk_builder`** - Found in: `hash_agg.rs`
+- **`agg_state_file`** - Found in: `hash_agg.rs`
+- **`agg_state_partition_file_name`** - Found in: `hash_agg.rs`
+- **`agg_state_row`** - Found in: `hash_agg.rs`
+- **`agg_state_size`** - Found in: `hash_agg.rs`
+- **`agg_state_stream`** - Found in: `hash_agg.rs`
+- **`agg_state_writers`** - Found in: `hash_agg.rs`
+- **`agg_states`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`all`** - Found in: `filter.rs`
+- **`allocate`** - Found in: `hash_agg.rs`
+- **`allow`** - Found in: `hop_window.rs`, `hash_agg.rs`, `test_utils.rs`, `merge_sort_exchange.rs`, `insert.rs` (and 2 more)
+- **`and_then`** - Found in: `hop_window.rs`, `hash_agg.rs`, `sort_agg.rs`
+- **`any`** - Found in: `source.rs`, `iceberg_scan.rs`, `update.rs`
+- **`append`** - Found in: `merge_sort.rs`, `order_by.rs`, `delete.rs`, `hash_agg.rs`, `test_utils.rs` (and 5 more)
+- **`append_array`** - Found in: `values.rs`
+- **`append_chunk`** - Found in: `delete.rs`, `hash_agg.rs`, `insert.rs`, `filter.rs`, `expand.rs`
+- **`append_one_row`** - Found in: `mysql_query.rs`, `top_n.rs`, `order_by.rs`, `row_seq_scan.rs`, `hash_agg.rs` (and 5 more)
+- **`array_builder`** - Found in: `delete.rs`, `test_utils.rs`, `insert.rs`, `update.rs`
+- **`array_builders`** - Found in: `values.rs`
+- **`array_len`** - Found in: `merge_sort.rs`, `hash_agg.rs`
+- **`as_bool`** - Found in: `limit.rs`
+- **`as_float32`** - Found in: `order_by.rs`
+- **`as_inner`** - Found in: `sort_over_window.rs`
+- **`as_int32`** - Found in: `top_n.rs`, `limit.rs`, `order_by.rs`, `delete.rs`, `merge_sort_exchange.rs` (and 6 more)
+- **`as_int64`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`as_list`** - Found in: `filter.rs`
+- **`as_mut_slice`** - Found in: `project_set.rs`
+- **`as_of`** - Found in: `row_seq_scan.rs`
+- **`as_of_type`** - Found in: `row_seq_scan.rs`
+- **`as_ref`** - Found in: `generic_exchange.rs`, `table_function.rs`, `log_row_seq_scan.rs`, `merge_sort.rs`, `row_seq_scan.rs` (and 8 more)
+- **`as_report`** - Found in: `postgres_query.rs`
+- **`as_scalar_ref`** - Found in: `order_by.rs`, `filter.rs`
+- **`as_slice`** - Found in: `limit.rs`, `hash_agg.rs`, `test_utils.rs`, `group_top_n.rs`, `utils.rs`
+- **`as_str`** - Found in: `mysql_query.rs`, `postgres_query.rs`
+- **`as_stream_chunk`** - Found in: `delete.rs`, `update.rs`
+- **`as_u64_pair`** - Found in: `hash_agg.rs`
+- **`as_utf8`** - Found in: `order_by.rs`
+- **`ascending`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `group_top_n.rs`
+- **`assert_eq`** - Found in: `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `s3_file_scan.rs` (and 20 more)
+- **`assert_matches`** - Found in: `test_utils.rs`, `union.rs`, `insert.rs`, `filter.rs`, `sort_agg.rs`
+- **`assert_ne`** - Found in: `generic_exchange.rs`, `merge_sort.rs`
+- **`async_trait`** - Found in: `generic_exchange.rs`, `test_utils.rs`
+
+### B
+
+- **`BatchError`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 28 more)
+- **`BatchExternalSystemError`** - Found in: `mysql_query.rs`
+- **`BatchMetrics`** - Found in: `generic_exchange.rs`, `log_row_seq_scan.rs`, `row_seq_scan.rs`, `iceberg_scan.rs`
+- **`BatchQueryCommitted`** - Found in: `log_row_seq_scan.rs`
+- **`BatchQueryEpoch`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`BatchSpillMetrics`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`BatchTable`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`BatchTaskContext`** - Found in: `generic_exchange.rs`, `test_utils.rs`, `merge_sort_exchange.rs`
+- **`Begin`** - Found in: `insert.rs`
+- **`BinaryHeap`** - Found in: `sort_agg.rs`
+- **`Bool`** - Found in: `filter.rs`
+- **`BoolArray`** - Found in: `limit.rs`, `order_by.rs`
+- **`BoxStream`** - Found in: `utils.rs`
+- **`BoxedAggregateFunction`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`BoxedDataChunkListStream`** - Found in: `utils.rs`
+- **`BoxedDataChunkStream`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 27 more)
+- **`BoxedExecutor`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 28 more)
+- **`BoxedExecutorBuilder`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 26 more)
+- **`BoxedExpression`** - Found in: `hop_window.rs`, `values.rs`, `test_utils.rs`, `project_set.rs`, `project.rs` (and 4 more)
+- **`BoxedTableFunction`** - Found in: `table_function.rs`, `project_set.rs`
+- **`BufferChunkExecutor`** - Found in: `utils.rs`
+- **`BuildHasher`** - Found in: `hash_agg.rs`
+- **`base_data_chunk`** - Found in: `test_utils.rs`
+- **`batch_chunk_iter_with_pk_bounds`** - Found in: `row_seq_scan.rs`
+- **`batch_iter_log_with_pk_bounds`** - Found in: `log_row_seq_scan.rs`
+- **`batch_metrics`** - Found in: `generic_exchange.rs`, `log_row_seq_scan.rs`, `row_seq_scan.rs`, `iceberg_scan.rs`
+- **`batch_num`** - Found in: `test_utils.rs`
+- **`batch_plan`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 28 more)
+- **`batch_query_epoch`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`batch_read`** - Found in: `utils.rs`
+- **`batch_size`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `test_utils.rs`, `gcs_file_scan.rs`
+- **`batch_spill_write_bytes`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`batch_table`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`begin`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`block_on`** - Found in: `test_utils.rs`
+- **`boxed`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `s3_file_scan.rs`, `row_seq_scan.rs` (and 8 more)
+- **`buffered`** - Found in: `project.rs`
+- **`build_agg`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`build_batch_expr_from_prost`** - Found in: `project.rs`, `filter.rs`
+- **`build_bound`** - Found in: `utils.rs`
+- **`build_chunk`** - Found in: `utils.rs`
+- **`build_executor`** - Found in: `test_utils.rs`
+- **`build_from_pretty`** - Found in: `filter.rs`, `sort_agg.rs`
+- **`build_from_prost`** - Found in: `table_function.rs`, `hop_window.rs`, `values.rs`, `project_set.rs`, `insert.rs` (and 2 more)
+- **`build_many`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`build_scan_range_from_pb`** - Found in: `log_row_seq_scan.rs`, `utils.rs`
+- **`build_scan_ranges_from_pb`** - Found in: `row_seq_scan.rs`, `utils.rs`
+- **`build_stream`** - Found in: `source.rs`
+- **`by_ref`** - Found in: `values.rs`, `hash_agg.rs`
+
+### C
+
+- **`CachePolicy`** - Found in: `insert.rs`
+- **`ColumnDesc`** - Found in: `delete.rs`, `source.rs`, `insert.rs`, `update.rs`, `sys_row_seq_scan.rs`
+- **`ColumnId`** - Found in: `log_row_seq_scan.rs`, `delete.rs`, `row_seq_scan.rs`, `source.rs`, `insert.rs` (and 1 more)
+- **`ColumnOrder`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs` (and 2 more)
+- **`Committed`** - Found in: `log_row_seq_scan.rs`
+- **`ComputeClientPoolRef`** - Found in: `generic_exchange.rs`
+- **`ComputeNodeContext`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`ConnectorProperties`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`CountStar`** - Found in: `iceberg_scan.rs`
+- **`CreateSource`** - Found in: `generic_exchange.rs`, `test_utils.rs`, `merge_sort_exchange.rs`
+- **`cache_policy`** - Found in: `insert.rs`
+- **`cancel`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`capacity`** - Found in: `limit.rs`, `delete.rs`, `source.rs`, `test_utils.rs`, `project_set.rs` (and 4 more)
+- **`cardinality`** - Found in: `generic_exchange.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `merge_sort.rs` (and 8 more)
+- **`catalog_reader`** - Found in: `sys_row_seq_scan.rs`
+- **`cfg`** - Found in: `generic_exchange.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `order_by.rs` (and 14 more)
+- **`cfg_attr`** - Found in: `test_utils.rs`
+- **`chain`** - Found in: `log_row_seq_scan.rs`, `hop_window.rs`, `hash_agg.rs`, `project_set.rs`, `sort_over_window.rs` (and 1 more)
+- **`change_log_row`** - Found in: `log_row_seq_scan.rs`
+- **`check`** - Found in: `hash_agg.rs`, `sort_over_window.rs`, `sort_agg.rs`
+- **`check_chunk_schema`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`check_error`** - Found in: `table_function.rs`
+- **`check_group_key_column`** - Found in: `sort_agg.rs`
+- **`check_memory`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`checked_add`** - Found in: `row_seq_scan.rs`
+- **`checked_mul`** - Found in: `row_seq_scan.rs`
+- **`child_chunk`** - Found in: `sort_agg.rs`
+- **`child_data_types`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`child_idx`** - Found in: `merge_sort.rs`
+- **`child_schema`** - Found in: `order_by.rs`, `hash_agg.rs`, `group_top_n.rs`
+- **`chunk`** - Found in: `merge_sort.rs`
+- **`chunk_arr`** - Found in: `merge_sort.rs`
+- **`chunk_builder`** - Found in: `top_n.rs`, `order_by.rs`, `group_top_n.rs`, `sort_over_window.rs`
+- **`chunk_coalesce`** - Found in: `mysql_query.rs`, `top_n.rs`, `order_by.rs`, `delete.rs`, `row_seq_scan.rs` (and 9 more)
+- **`chunk_estimated_heap_size`** - Found in: `order_by.rs`
+- **`chunk_idx`** - Found in: `limit.rs`, `merge_sort.rs`
+- **`chunk_list`** - Found in: `utils.rs`
+- **`chunk_pb`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`chunk_ref`** - Found in: `merge_sort.rs`
+- **`chunk_size`** - Found in: `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs` (and 21 more)
+- **`chunk_stream`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`chunks`** - Found in: `update.rs`
+- **`clear`** - Found in: `generic_exchange.rs`
+- **`clear_partition`** - Found in: `hash_agg.rs`
+- **`client_pool`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`clone`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 29 more)
+- **`cloned`** - Found in: `limit.rs`, `hop_window.rs`, `hash_agg.rs`, `test_utils.rs`, `insert.rs` (and 1 more)
+- **`close`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`close_writers`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`cmp`** - Found in: `top_n.rs`, `order_by.rs`
+- **`col_idx`** - Found in: `sort_agg.rs`
+- **`col_num`** - Found in: `test_utils.rs`
+- **`collect`** - Found in: `log_row_seq_scan.rs`, `top_n.rs`, `hop_window.rs`, `merge_sort.rs`, `values.rs` (and 11 more)
+- **`collect_data_chunk`** - Found in: `log_row_seq_scan.rs`
+- **`collect_vec`** - Found in: `top_n.rs`, `limit.rs`, `hop_window.rs`, `merge_sort.rs`, `order_by.rs` (and 12 more)
+- **`column_at`** - Found in: `table_function.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `merge_sort.rs` (and 10 more)
+- **`column_desc`** - Found in: `source.rs`, `iceberg_scan.rs`, `sys_row_seq_scan.rs`
+- **`column_descs`** - Found in: `delete.rs`, `insert.rs`, `update.rs`, `sys_row_seq_scan.rs`
+- **`column_id`** - Found in: `source.rs`, `sys_row_seq_scan.rs`
+- **`column_ids`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `source.rs`
+- **`column_index`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `group_top_n.rs` (and 2 more)
+- **`column_indices`** - Found in: `insert.rs`, `expand.rs`, `sys_row_seq_scan.rs`
+- **`column_orders`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs` (and 1 more)
+- **`column_subsets`** - Found in: `expand.rs`
+- **`column_type`** - Found in: `source.rs`, `iceberg_scan.rs`, `utils.rs`
+- **`columns`** - Found in: `delete.rs`, `test_utils.rs`, `insert.rs`, `expand.rs`, `update.rs`
+- **`compact`** - Found in: `top_n.rs`, `limit.rs`, `order_by.rs`, `test_utils.rs`, `filter.rs` (and 1 more)
+- **`conn_str`** - Found in: `postgres_query.rs`
+- **`connect`** - Found in: `postgres_query.rs`
+- **`connector_message_buffer_size`** - Found in: `source.rs`
+- **`consume_all`** - Found in: `mysql_query.rs`, `top_n.rs`, `order_by.rs`, `delete.rs`, `row_seq_scan.rs` (and 9 more)
+- **`contains`** - Found in: `hop_window.rs`
+- **`content_length`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`context`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 21 more)
+- **`convert_stream_chunk_to_batch_chunk`** - Found in: `source.rs`
+- **`convert_to_range_bounds`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`copied`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`copy_from_slice`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`count`** - Found in: `limit.rs`, `update.rs`
+- **`count_star`** - Found in: `sort_agg.rs`
+- **`create`** - Found in: `generic_exchange.rs`, `order_by.rs`, `hash_agg.rs`
+- **`create_array_builder`** - Found in: `merge_sort.rs`, `hash_agg.rs`, `test_utils.rs`, `sort_agg.rs`
+- **`create_array_builders`** - Found in: `values.rs`
+- **`create_builders`** - Found in: `sort_agg.rs`
+- **`create_column`** - Found in: `limit.rs`
+- **`create_executor`** - Found in: `hop_window.rs`
+- **`create_executor_mem_context`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `group_top_n.rs`
+- **`create_order_by_executor`** - Found in: `hash_agg.rs`
+- **`create_source`** - Found in: `generic_exchange.rs`, `test_utils.rs`, `merge_sort_exchange.rs`
+- **`create_state`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`create_window_state`** - Found in: `sort_over_window.rs`
+- **`created_at`** - Found in: `hop_window.rs`
+- **`cur_chunk`** - Found in: `merge_sort.rs`
+- **`cur_row`** - Found in: `limit.rs`
+- **`curr_group`** - Found in: `sort_agg.rs`
+- **`curr_part_key`** - Found in: `sort_over_window.rs`
+- **`curr_part_rows`** - Found in: `sort_over_window.rs`
+- **`current_chunks`** - Found in: `merge_sort.rs`
+- **`cycle`** - Found in: `update.rs`
+
+### D
+
+- **`Data`** - Found in: `insert.rs`, `iceberg_scan.rs`
+- **`DataChunk`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 29 more)
+- **`DataChunkBuilder`** - Found in: `mysql_query.rs`, `top_n.rs`, `order_by.rs`, `delete.rs`, `row_seq_scan.rs` (and 9 more)
+- **`DataChunkTestExt`** - Found in: `top_n.rs`, `hop_window.rs`, `delete.rs`, `hash_agg.rs`, `test_utils.rs` (and 7 more)
+- **`DataType`** - Found in: `generic_exchange.rs`, `table_function.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs` (and 20 more)
+- **`DateArray`** - Found in: `order_by.rs`
+- **`DatumRef`** - Found in: `project_set.rs`
+- **`DecimalArray`** - Found in: `order_by.rs`
+- **`DefaultCreateSource`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`DeleteExecutor`** - Found in: `delete.rs`
+- **`DmlManager`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`DmlManagerRef`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`DummyExecutor`** - Found in: `utils.rs`
+- **`data_chunk`** - Found in: `generic_exchange.rs`, `limit.rs`, `hop_window.rs`, `s3_file_scan.rs`, `delete.rs` (and 8 more)
+- **`data_chunk_builder`** - Found in: `row_seq_scan.rs`, `filter.rs`, `expand.rs`
+- **`data_chunk_stream`** - Found in: `generic_exchange.rs`
+- **`data_file_scan_task`** - Found in: `iceberg_scan.rs`
+- **`data_file_scan_tasks`** - Found in: `iceberg_scan.rs`
+- **`data_gen`** - Found in: `test_utils.rs`
+- **`data_type`** - Found in: `mysql_query.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `merge_sort.rs` (and 15 more)
+- **`data_types`** - Found in: `mysql_query.rs`, `top_n.rs`, `order_by.rs`, `delete.rs`, `row_seq_scan.rs` (and 11 more)
+- **`database_opts`** - Found in: `mysql_query.rs`
+- **`datum_at`** - Found in: `hash_agg.rs`, `test_utils.rs`, `sort_agg.rs`
+- **`db_name`** - Found in: `mysql_query.rs`
+- **`dead_code`** - Found in: `generic_exchange.rs`, `table_function.rs`, `delete.rs`, `hash_agg.rs`, `test_utils.rs` (and 2 more)
+- **`deallocate`** - Found in: `hash_agg.rs`
+- **`debug_assertions`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`decode_state`** - Found in: `hash_agg.rs`
+- **`dedup`** - Found in: `generic_exchange.rs`
+- **`default`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `values.rs`, `source.rs`, `hash_agg.rs` (and 5 more)
+- **`default_columns`** - Found in: `insert.rs`
+- **`default_indices`** - Found in: `hop_window.rs`
+- **`delete`** - Found in: `hash_agg.rs`
+- **`delete_executor`** - Found in: `delete.rs`
+- **`delete_node`** - Found in: `delete.rs`
+- **`derive`** - Found in: `generic_exchange.rs`, `top_n.rs`, `s3_file_scan.rs`, `row_seq_scan.rs`, `azblob_file_scan.rs` (and 6 more)
+- **`descending`** - Found in: `order_by.rs`
+- **`deserialize`** - Found in: `hash_agg.rs`
+- **`deserialize_datum`** - Found in: `utils.rs`
+- **`deserialize_to_builders`** - Found in: `hash_agg.rs`
+- **`detect`** - Found in: `sort_agg.rs`
+- **`detect_inner`** - Found in: `sort_agg.rs`
+- **`diff_executor_output`** - Found in: `hash_agg.rs`, `test_utils.rs`
+- **`dimension`** - Found in: `values.rs`, `project.rs`
+- **`direct_args`** - Found in: `hash_agg.rs`
+- **`dispatch`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`dispatch_array_variants`** - Found in: `sort_agg.rs`
+- **`dispatch_impl`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`dispatch_state_store`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`dml_manager`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`do_execute`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 27 more)
+- **`do_nothing`** - Found in: `utils.rs`
+- **`drain`** - Found in: `order_by.rs`, `hash_agg.rs`, `sort_over_window.rs`
+- **`drop`** - Found in: `generic_exchange.rs`, `order_by.rs`, `hash_agg.rs`
+- **`drop_flag`** - Found in: `hash_agg.rs`
+- **`dummy_chunk`** - Found in: `table_function.rs`, `insert.rs`
+- **`dump`** - Found in: `top_n.rs`, `group_top_n.rs`
+
+### E
+
+- **`End`** - Found in: `insert.rs`
+- **`EqGroups`** - Found in: `sort_agg.rs`
+- **`EqGroupsIter`** - Found in: `sort_agg.rs`
+- **`EqualityDelete`** - Found in: `iceberg_scan.rs`
+- **`Err`** - Found in: `mysql_query.rs`, `log_row_seq_scan.rs`, `order_by.rs`, `row_seq_scan.rs`, `hash_agg.rs` (and 2 more)
+- **`Error`** - Found in: `row_seq_scan.rs`
+- **`EstimateSize`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`
+- **`ExchangeExecutor`** - Found in: `generic_exchange.rs`
+- **`ExchangeSource`** - Found in: `generic_exchange.rs`
+- **`ExchangeSourceImpl`** - Found in: `generic_exchange.rs`, `test_utils.rs`
+- **`Excluded`** - Found in: `utils.rs`
+- **`ExecutorBuilder`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 26 more)
+- **`ExecutorInner`** - Found in: `sort_over_window.rs`
+- **`ExpandExecutor`** - Found in: `expand.rs`
+- **`ExpectedOutput`** - Found in: `max_one_row.rs`
+- **`Expr`** - Found in: `project_set.rs`
+- **`ExprError`** - Found in: `hop_window.rs`
+- **`ExpressionBoxExt`** - Found in: `project_set.rs`
+- **`elem_idx`** - Found in: `merge_sort.rs`
+- **`empty`** - Found in: `top_n.rs`, `hash_agg.rs`, `group_top_n.rs`, `sort_over_window.rs`, `sort_agg.rs`
+- **`enable_spill`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`encode_chunk`** - Found in: `top_n.rs`, `order_by.rs`, `group_top_n.rs`
+- **`encode_order_key`** - Found in: `sort_over_window.rs`
+- **`encode_row`** - Found in: `sort_over_window.rs`
+- **`encode_state`** - Found in: `hash_agg.rs`
+- **`encode_to_vec`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`encoded_chunk`** - Found in: `order_by.rs`
+- **`encoded_row`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`encoded_rows`** - Found in: `order_by.rs`
+- **`end`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`end_bound`** - Found in: `utils.rs`
+- **`end_bound_is_bounded`** - Found in: `utils.rs`
+- **`entry`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`enumerate`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `delete.rs`, `hash_agg.rs` (and 6 more)
+- **`epoch`** - Found in: `row_seq_scan.rs`
+- **`eq_conds`** - Found in: `utils.rs`
+- **`equality_delete_file_scan_tasks`** - Found in: `iceberg_scan.rs`
+- **`estimate_partition_size`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`estimated_heap_size`** - Found in: `merge_sort.rs`, `order_by.rs`
+- **`estimated_size`** - Found in: `hash_agg.rs`
+- **`eval`** - Found in: `table_function.rs`, `hop_window.rs`, `values.rs`, `test_utils.rs`, `project_set.rs` (and 5 more)
+- **`exact_div`** - Found in: `hop_window.rs`
+- **`exchange_node`** - Found in: `merge_sort_exchange.rs`
+- **`exchange_recv_row_number`** - Found in: `generic_exchange.rs`
+- **`exchange_source`** - Found in: `generic_exchange.rs`, `test_utils.rs`
+- **`execute`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 29 more)
+- **`execute_count_star`** - Found in: `hash_agg.rs`
+- **`execute_count_star_int32`** - Found in: `sort_agg.rs`
+- **`execute_count_star_int32_grouped`** - Found in: `sort_agg.rs`
+- **`execute_int32_grouped`** - Found in: `hash_agg.rs`
+- **`execute_point_get`** - Found in: `row_seq_scan.rs`
+- **`execute_range`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`execute_sum_int32`** - Found in: `sort_agg.rs`
+- **`execute_sum_int32_grouped`** - Found in: `sort_agg.rs`
+- **`execute_sum_int32_grouped_exceed_limit`** - Found in: `sort_agg.rs`
+- **`executor_metrics`** - Found in: `generic_exchange.rs`, `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`expand_executor`** - Found in: `expand.rs`
+- **`expand_node`** - Found in: `expand.rs`
+- **`expand_schema`** - Found in: `expand.rs`
+- **`expect`** - Found in: `generic_exchange.rs`, `table_function.rs`, `delete.rs`, `hash_agg.rs`, `insert.rs`
+- **`expect_cardinality`** - Found in: `test_utils.rs`
+- **`expect_exec`** - Found in: `hash_agg.rs`
+- **`expected_chunk`** - Found in: `expand.rs`
+- **`expr_futs`** - Found in: `project.rs`
+- **`expr_node`** - Found in: `filter.rs`
+- **`expr_row`** - Found in: `values.rs`
+- **`expr_vec`** - Found in: `project.rs`
+- **`extend`** - Found in: `top_n.rs`, `order_by.rs`, `project_set.rs`, `expand.rs`
+- **`extract`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`extract_bucket_and_file_name`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+
+### F
+
+- **`Fake`** - Found in: `test_utils.rs`
+- **`FakeCreateSource`** - Found in: `generic_exchange.rs`, `test_utils.rs`, `merge_sort_exchange.rs`
+- **`FakeExchangeSource`** - Found in: `generic_exchange.rs`, `test_utils.rs`, `merge_sort_exchange.rs`
+- **`FakeInnerSideExecutorBuilder`** - Found in: `test_utils.rs`
+- **`FieldGeneratorImpl`** - Found in: `test_utils.rs`
+- **`FileFormat`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`FileScan`** - Found in: `s3_file_scan.rs`
+- **`FileScanBackend`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`FileScanExecutorBuilder`** - Found in: `s3_file_scan.rs`
+- **`Fill`** - Found in: `insert.rs`
+- **`FilterByBitmap`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`FilterExecutor`** - Found in: `filter.rs`
+- **`fake_create_source`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`fake_exchange_source`** - Found in: `generic_exchange.rs`, `test_utils.rs`, `merge_sort_exchange.rs`
+- **`field`** - Found in: `insert.rs`
+- **`field_generator`** - Found in: `test_utils.rs`
+- **`fields`** - Found in: `hop_window.rs`, `iceberg_scan.rs`
+- **`file_format`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`file_location`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`file_name`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`file_scan_node`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`file_scan_tasks`** - Found in: `iceberg_scan.rs`
+- **`fill`** - Found in: `limit.rs`
+- **`filter`** - Found in: `limit.rs`
+- **`filter_by_bitmap`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`filter_executor`** - Found in: `filter.rs`
+- **`filter_map`** - Found in: `hop_window.rs`, `delete.rs`
+- **`filter_node`** - Found in: `filter.rs`
+- **`find`** - Found in: `generic_exchange.rs`
+- **`finish`** - Found in: `merge_sort.rs`, `order_by.rs`, `values.rs`, `delete.rs`, `hash_agg.rs` (and 5 more)
+- **`first`** - Found in: `sort_agg.rs`
+- **`flat_map`** - Found in: `log_row_seq_scan.rs`, `update.rs`
+- **`for`** - Found in: `log_row_seq_scan.rs`, `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `values.rs` (and 8 more)
+- **`for_await`** - Found in: `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs` (and 23 more)
+- **`for_each`** - Found in: `limit.rs`, `test_utils.rs`, `sort_over_window.rs`, `sort_agg.rs`
+- **`for_spill_test`** - Found in: `order_by.rs`
+- **`for_test`** - Found in: `generic_exchange.rs`, `order_by.rs`, `delete.rs`, `hash_agg.rs`, `merge_sort_exchange.rs` (and 2 more)
+- **`from`** - Found in: `generic_exchange.rs`, `log_row_seq_scan.rs`, `order_by.rs`, `row_seq_scan.rs`, `source.rs` (and 6 more)
+- **`from_coroutine`** - Found in: `log_row_seq_scan.rs`
+- **`from_iter`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `limit.rs`, `s3_file_scan.rs`, `order_by.rs` (and 9 more)
+- **`from_minutes`** - Found in: `hop_window.rs`
+- **`from_month_day_usec`** - Found in: `order_by.rs`
+- **`from_parts`** - Found in: `delete.rs`, `hash_agg.rs`, `update.rs`
+- **`from_pretty`** - Found in: `top_n.rs`, `hop_window.rs`, `order_by.rs`, `delete.rs`, `hash_agg.rs` (and 10 more)
+- **`from_prost`** - Found in: `project_set.rs`
+- **`from_protobuf`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `group_top_n.rs` (and 2 more)
+- **`from_rows`** - Found in: `test_utils.rs`, `max_one_row.rs`
+- **`from_secs`** - Found in: `generic_exchange.rs`
+- **`from_unix_millis_or_earliest`** - Found in: `row_seq_scan.rs`
+- **`full`** - Found in: `log_row_seq_scan.rs`, `utils.rs`
+- **`full_range`** - Found in: `insert.rs`
+- **`full_row`** - Found in: `sort_over_window.rs`
+- **`futures_async_stream`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 28 more)
+- **`futures_util`** - Found in: `mysql_query.rs`, `log_row_seq_scan.rs`, `merge_sort.rs`, `s3_file_scan.rs`, `azblob_file_scan.rs` (and 4 more)
+
+### G
+
+- **`GcsFileScan`** - Found in: `gcs_file_scan.rs`
+- **`GcsFileScanExecutor`** - Found in: `gcs_file_scan.rs`
+- **`GcsFileScanExecutorBuilder`** - Found in: `gcs_file_scan.rs`
+- **`GenerateSeriesExecutor`** - Found in: `table_function.rs`
+- **`GenericExchangeExecutor`** - Found in: `generic_exchange.rs`
+- **`GenericExchangeExecutorBuilder`** - Found in: `generic_exchange.rs`
+- **`GroupTopNExecutor`** - Found in: `group_top_n.rs`
+- **`GroupTopNExecutorBuilder`** - Found in: `group_top_n.rs`
+- **`Grpc`** - Found in: `generic_exchange.rs`
+- **`GrpcExchangeSource`** - Found in: `generic_exchange.rs`
+- **`gcs_credential`** - Found in: `gcs_file_scan.rs`
+- **`gen_data`** - Found in: `test_utils.rs`
+- **`gen_data_chunks`** - Found in: `test_utils.rs`
+- **`gen_output_for_partition`** - Found in: `sort_over_window.rs`
+- **`gen_projected_data`** - Found in: `test_utils.rs`
+- **`gen_sorted_data`** - Found in: `test_utils.rs`
+- **`gen_txn_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`generate_datum`** - Found in: `test_utils.rs`
+- **`get`** - Found in: `hop_window.rs`, `sort_agg.rs`, `utils.rs`
+- **`get_agg_calls`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`get_by_addr`** - Found in: `generic_exchange.rs`
+- **`get_bytes_used`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`get_calls`** - Found in: `sort_over_window.rs`
+- **`get_cells`** - Found in: `values.rs`
+- **`get_column_desc`** - Found in: `source.rs`
+- **`get_config`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 20 more)
+- **`get_conn`** - Found in: `mysql_query.rs`
+- **`get_default_columns`** - Found in: `insert.rs`
+- **`get_exchange`** - Found in: `merge_sort_exchange.rs`
+- **`get_fields`** - Found in: `values.rs`
+- **`get_group_key`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`get_hash_values`** - Found in: `hash_agg.rs`
+- **`get_host`** - Found in: `generic_exchange.rs`
+- **`get_id`** - Found in: `sys_row_seq_scan.rs`
+- **`get_identity`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 25 more)
+- **`get_info`** - Found in: `source.rs`
+- **`get_input_chunk`** - Found in: `merge_sort.rs`
+- **`get_input_schema`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`get_limit`** - Found in: `top_n.rs`, `limit.rs`, `group_top_n.rs`
+- **`get_new_exprs`** - Found in: `update.rs`
+- **`get_node_body`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 26 more)
+- **`get_offset`** - Found in: `top_n.rs`, `limit.rs`, `group_top_n.rs`
+- **`get_old_exprs`** - Found in: `update.rs`
+- **`get_order_by`** - Found in: `sort_over_window.rs`
+- **`get_order_types`** - Found in: `utils.rs`
+- **`get_output_indices`** - Found in: `hop_window.rs`
+- **`get_partition_by`** - Found in: `sort_over_window.rs`
+- **`get_partition_key`** - Found in: `sort_over_window.rs`
+- **`get_result`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`get_row`** - Found in: `row_seq_scan.rs`
+- **`get_search_condition`** - Found in: `filter.rs`
+- **`get_select_list`** - Found in: `project_set.rs`, `project.rs`
+- **`get_sequential`** - Found in: `generic_exchange.rs`
+- **`get_sources`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`get_table_desc`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`get_table_id`** - Found in: `sys_row_seq_scan.rs`
+- **`get_task_id`** - Found in: `generic_exchange.rs`
+- **`get_task_output_id`** - Found in: `generic_exchange.rs`
+- **`get_time_col`** - Found in: `hop_window.rs`
+- **`get_tuples`** - Found in: `values.rs`
+- **`get_window_end_exprs`** - Found in: `hop_window.rs`
+- **`get_window_size`** - Found in: `hop_window.rs`
+- **`get_window_slide`** - Found in: `hop_window.rs`
+- **`get_window_start_exprs`** - Found in: `hop_window.rs`
+- **`get_with_ties`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`global_allocator`** - Found in: `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`, `group_top_n.rs`
+- **`greater_than`** - Found in: `filter.rs`
+- **`group_builders`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`group_columns`** - Found in: `sort_agg.rs`
+- **`group_exprs`** - Found in: `sort_agg.rs`
+- **`group_key`** - Found in: `hash_agg.rs`, `group_top_n.rs`, `sort_agg.rs`
+- **`group_key_columns`** - Found in: `hash_agg.rs`
+- **`group_key_indices`** - Found in: `hash_agg.rs`
+- **`group_key_types`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`grpc_exchange`** - Found in: `generic_exchange.rs`
+
+### H
+
+- **`HashAgg`** - Found in: `hash_agg.rs`
+- **`HashAggExecutor`** - Found in: `hash_agg.rs`
+- **`HashAggExecutorBuilder`** - Found in: `hash_agg.rs`
+- **`HashAggNode`** - Found in: `hash_agg.rs`
+- **`HashKey`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`HashKeyDispatcher`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`HashMap`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`HeapElem`** - Found in: `top_n.rs`, `merge_sort.rs`, `group_top_n.rs`
+- **`HopWindow`** - Found in: `hop_window.rs`
+- **`HopWindowExecutor`** - Found in: `hop_window.rs`
+- **`HostAddr`** - Found in: `generic_exchange.rs`
+- **`HummockReadEpoch`** - Found in: `log_row_seq_scan.rs`
+- **`HummockVersionId`** - Found in: `log_row_seq_scan.rs`
+- **`has_next`** - Found in: `hash_agg.rs`
+- **`hash_agg`** - Found in: `hash_agg.rs`
+- **`hash_agg_node`** - Found in: `hash_agg.rs`
+- **`hash_code`** - Found in: `hash_agg.rs`
+- **`hash_codes`** - Found in: `hash_agg.rs`
+- **`hash_map`** - Found in: `hash_agg.rs`
+- **`hash_one`** - Found in: `hash_agg.rs`
+- **`hop_window_node`** - Found in: `hop_window.rs`
+- **`hummock_version_id`** - Found in: `log_row_seq_scan.rs`
+
+### I
+
+- **`Iceberg`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`IcebergFileScanTask`** - Found in: `iceberg_scan.rs`
+- **`IcebergProperties`** - Found in: `iceberg_scan.rs`
+- **`IcebergScan`** - Found in: `iceberg_scan.rs`
+- **`IcebergScanExecutor`** - Found in: `iceberg_scan.rs`
+- **`IcebergScanExecutorBuilder`** - Found in: `iceberg_scan.rs`
+- **`IcebergScanOpts`** - Found in: `iceberg_scan.rs`
+- **`IcebergSplit`** - Found in: `iceberg_scan.rs`
+- **`Included`** - Found in: `utils.rs`
+- **`IndexAndExpr`** - Found in: `insert.rs`
+- **`InputRef`** - Found in: `hash_agg.rs`
+- **`InputRefExpression`** - Found in: `project_set.rs`, `project.rs`, `update.rs`
+- **`InsertExecutor`** - Found in: `insert.rs`
+- **`Int16`** - Found in: `values.rs`
+- **`Int32`** - Found in: `values.rs`
+- **`Int64`** - Found in: `values.rs`, `iceberg_scan.rs`
+- **`IntervalArray`** - Found in: `order_by.rs`
+- **`IntervalTestExt`** - Found in: `hop_window.rs`
+- **`IntoIter`** - Found in: `values.rs`
+- **`InvalidParam`** - Found in: `hop_window.rs`
+- **`Item`** - Found in: `limit.rs`, `sort_agg.rs`
+- **`iceberg_config`** - Found in: `iceberg_scan.rs`
+- **`iceberg_properties`** - Found in: `iceberg_scan.rs`
+- **`iceberg_scan_metrics`** - Found in: `iceberg_scan.rs`
+- **`identity`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 28 more)
+- **`inc_by`** - Found in: `generic_exchange.rs`, `order_by.rs`, `hash_agg.rs`
+- **`init_agg_state_executor`** - Found in: `hash_agg.rs`
+- **`init_agg_state_stream`** - Found in: `hash_agg.rs`
+- **`init_writers`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`inner`** - Found in: `top_n.rs`
+- **`input_chunk`** - Found in: `order_by.rs`
+- **`input_chunk_builders`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`input_chunks_file`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`input_idx`** - Found in: `merge_sort.rs`
+- **`input_partition_file_name`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`input_schema`** - Found in: `generic_exchange.rs`
+- **`input_size`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`input_stream`** - Found in: `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`
+- **`input_streams`** - Found in: `merge_sort.rs`
+- **`input_writers`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`inputs_num`** - Found in: `merge_sort.rs`
+- **`insert`** - Found in: `hash_agg.rs`, `insert.rs`
+- **`insert_executor`** - Found in: `insert.rs`
+- **`insert_node`** - Found in: `insert.rs`
+- **`inspect_err`** - Found in: `generic_exchange.rs`
+- **`intersect`** - Found in: `sort_agg.rs`
+- **`into`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `hop_window.rs` (and 14 more)
+- **`into_begin`** - Found in: `delete.rs`, `update.rs`
+- **`into_end`** - Found in: `delete.rs`, `update.rs`
+- **`into_fields`** - Found in: `hop_window.rs`, `expand.rs`
+- **`into_iter`** - Found in: `generic_exchange.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `merge_sort.rs` (and 11 more)
+- **`into_mut`** - Found in: `hash_agg.rs`
+- **`into_op_value_iter`** - Found in: `log_row_seq_scan.rs`
+- **`into_owned_row`** - Found in: `top_n.rs`, `sort_over_window.rs`
+- **`into_parts`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `project.rs`, `insert.rs`, `expand.rs` (and 1 more)
+- **`into_parts_v2`** - Found in: `hash_agg.rs`
+- **`into_ref`** - Found in: `generic_exchange.rs`, `limit.rs`, `order_by.rs`, `values.rs`, `delete.rs` (and 5 more)
+- **`into_sorted_vec`** - Found in: `top_n.rs`
+- **`into_stream`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`ip_or_hostname`** - Found in: `mysql_query.rs`
+- **`is_ascending`** - Found in: `utils.rs`
+- **`is_compacted`** - Found in: `limit.rs`, `hop_window.rs`, `source.rs`, `test_utils.rs`
+- **`is_data_chunk_eq`** - Found in: `test_utils.rs`
+- **`is_empty`** - Found in: `generic_exchange.rs`, `table_function.rs`, `log_row_seq_scan.rs`, `limit.rs`, `merge_sort.rs` (and 11 more)
+- **`is_err`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`is_generated`** - Found in: `delete.rs`
+- **`is_local_addr`** - Found in: `generic_exchange.rs`
+- **`is_none`** - Found in: `generic_exchange.rs`, `top_n.rs`, `values.rs`, `row_seq_scan.rs`, `merge_sort_exchange.rs` (and 2 more)
+- **`is_serving`** - Found in: `generic_exchange.rs`
+- **`is_some`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `group_top_n.rs` (and 1 more)
+- **`is_some_and`** - Found in: `generic_exchange.rs`
+- **`iter`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs` (and 26 more)
+- **`iter_mut`** - Found in: `limit.rs`, `merge_sort.rs`, `hash_agg.rs`, `project_set.rs`, `sort_over_window.rs` (and 1 more)
+- **`iter_util`** - Found in: `generic_exchange.rs`, `limit.rs`, `values.rs`, `hash_agg.rs`, `test_utils.rs` (and 5 more)
+
+### J
+
+- **`join_all`** - Found in: `project.rs`
+
+### K
+
+- **`keep_columns`** - Found in: `expand.rs`
+- **`key_datums`** - Found in: `test_utils.rs`
+- **`key_row`** - Found in: `hash_agg.rs`
+
+### L
+
+- **`LabelGuardedIntGauge`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`Left`** - Found in: `project_set.rs`
+- **`LimitExecutor`** - Found in: `limit.rs`
+- **`List`** - Found in: `order_by.rs`, `filter.rs`
+- **`ListArrayBuilder`** - Found in: `order_by.rs`, `filter.rs`
+- **`ListValue`** - Found in: `order_by.rs`, `filter.rs`
+- **`ListValues`** - Found in: `filter.rs`
+- **`LiteralExpression`** - Found in: `values.rs`, `project_set.rs`, `project.rs`, `iceberg_scan.rs`
+- **`Local`** - Found in: `generic_exchange.rs`
+- **`LocalExchangeSource`** - Found in: `generic_exchange.rs`
+- **`LocalExecutePlan`** - Found in: `generic_exchange.rs`
+- **`LogRowSeqScan`** - Found in: `log_row_seq_scan.rs`
+- **`LogRowSeqScanExecutor`** - Found in: `log_row_seq_scan.rs`
+- **`LogStore`** - Found in: `log_row_seq_scan.rs`
+- **`LogStoreRowSeqScanExecutorBuilder`** - Found in: `log_row_seq_scan.rs`
+- **`LookupExecutorBuilder`** - Found in: `test_utils.rs`
+- **`last`** - Found in: `sort_agg.rs`
+- **`left_capacity`** - Found in: `sort_agg.rs`
+- **`len`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs` (and 16 more)
+- **`len_bytes`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`let`** - Found in: `hop_window.rs`, `s3_file_scan.rs`, `row_seq_scan.rs`, `source.rs`, `azblob_file_scan.rs` (and 9 more)
+- **`limit_executor`** - Found in: `limit.rs`
+- **`limit_node`** - Found in: `limit.rs`
+- **`list_builder`** - Found in: `order_by.rs`
+- **`list_compute_nodes`** - Found in: `generic_exchange.rs`
+- **`load`** - Found in: `hash_agg.rs`
+- **`load_table`** - Found in: `iceberg_scan.rs`
+- **`local_exchange`** - Found in: `generic_exchange.rs`
+- **`local_execute_plan`** - Found in: `generic_exchange.rs`
+- **`log_store_seq_scan_node`** - Found in: `log_row_seq_scan.rs`
+- **`lower_bound`** - Found in: `utils.rs`
+
+### M
+
+- **`MaxOneRow`** - Found in: `max_one_row.rs`
+- **`MaxOneRowExecutor`** - Found in: `max_one_row.rs`
+- **`MemMonitoredHeap`** - Found in: `top_n.rs`, `merge_sort.rs`
+- **`MemcmpEncoded`** - Found in: `top_n.rs`, `sort_over_window.rs`
+- **`MemoryContext`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs` (and 1 more)
+- **`MemoryStateStore`** - Found in: `insert.rs`
+- **`MergeSortExchange`** - Found in: `merge_sort_exchange.rs`
+- **`MergeSortExchangeExecutor`** - Found in: `merge_sort_exchange.rs`
+- **`MergeSortExchangeExecutorBuilder`** - Found in: `merge_sort_exchange.rs`
+- **`MergeSortExchangeExecutorImpl`** - Found in: `merge_sort_exchange.rs`
+- **`MergeSortExecutor`** - Found in: `merge_sort.rs`, `order_by.rs`, `merge_sort_exchange.rs`
+- **`MockExecutor`** - Found in: `top_n.rs`, `limit.rs`, `hop_window.rs`, `order_by.rs`, `delete.rs` (and 12 more)
+- **`MockLimitIter`** - Found in: `limit.rs`
+- **`MonitoredGlobalAlloc`** - Found in: `merge_sort.rs`, `group_top_n.rs`
+- **`MrCroxx`** - Found in: `hash_agg.rs`
+- **`MyAlloc`** - Found in: `hash_agg.rs`
+- **`MyAllocInner`** - Found in: `hash_agg.rs`
+- **`MySql`** - Found in: `mysql_query.rs`
+- **`MySqlQuery`** - Found in: `mysql_query.rs`
+- **`MySqlQueryExecutor`** - Found in: `mysql_query.rs`
+- **`MySqlQueryExecutorBuilder`** - Found in: `mysql_query.rs`
+- **`MysqlQuery`** - Found in: `mysql_query.rs`
+- **`make_hop_window_expression`** - Found in: `hop_window.rs`
+- **`map`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs` (and 25 more)
+- **`map_err`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `source.rs`, `sys_row_seq_scan.rs`
+- **`mask_failed_serving_worker`** - Found in: `generic_exchange.rs`
+- **`mask_worker_node`** - Found in: `generic_exchange.rs`
+- **`mask_worker_temporary_secs`** - Found in: `generic_exchange.rs`
+- **`match`** - Found in: `max_one_row.rs`, `utils.rs`
+- **`max`** - Found in: `generic_exchange.rs`
+- **`mem_context`** - Found in: `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`
+- **`mem_ctx`** - Found in: `top_n.rs`, `merge_sort_exchange.rs`, `group_top_n.rs`
+- **`mem_limit`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`memcmp_encoding`** - Found in: `top_n.rs`, `order_by.rs`, `group_top_n.rs`, `sort_over_window.rs`
+- **`memory_upper_bound`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`memory_usage_diff`** - Found in: `hash_agg.rs`
+- **`merge_sort`** - Found in: `order_by.rs`
+- **`merge_sort_executor`** - Found in: `merge_sort_exchange.rs`
+- **`min`** - Found in: `top_n.rs`, `limit.rs`, `values.rs`, `row_seq_scan.rs`
+- **`min_heap`** - Found in: `merge_sort.rs`
+- **`mock_executor`** - Found in: `top_n.rs`, `limit.rs`, `hop_window.rs`, `order_by.rs`, `delete.rs` (and 8 more)
+- **`mock_schema`** - Found in: `expand.rs`
+- **`my_sql_query`** - Found in: `mysql_query.rs`
+- **`mysql_async`** - Found in: `mysql_query.rs`
+- **`mysql_datum_to_rw_datum`** - Found in: `mysql_query.rs`
+- **`mysql_query_executor`** - Found in: `mysql_query.rs`
+- **`mysql_query_node`** - Found in: `mysql_query.rs`
+- **`mysql_row_to_owned_row`** - Found in: `mysql_query.rs`
+
+### N
+
+- **`NoTls`** - Found in: `postgres_query.rs`
+- **`NodeBody`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 26 more)
+- **`NodeField`** - Found in: `generic_exchange.rs`
+- **`NonNull`** - Found in: `hash_agg.rs`
+- **`NonZeroUsize`** - Found in: `hop_window.rs`
+- **`need_file_path_and_pos`** - Found in: `iceberg_scan.rs`
+- **`need_seq_num`** - Found in: `iceberg_scan.rs`
+- **`need_to_spill`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`new`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 29 more)
+- **`new_azblob_operator`** - Found in: `azblob_file_scan.rs`
+- **`new_boxed_executor`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 26 more)
+- **`new_chunk`** - Found in: `hash_agg.rs`
+- **`new_chunk_size`** - Found in: `merge_sort.rs`
+- **`new_cols`** - Found in: `hop_window.rs`
+- **`new_dummy`** - Found in: `table_function.rs`, `values.rs`, `insert.rs`
+- **`new_epoch`** - Found in: `log_row_seq_scan.rs`
+- **`new_exprs`** - Found in: `update.rs`
+- **`new_gcs_operator`** - Found in: `gcs_file_scan.rs`
+- **`new_group`** - Found in: `hash_agg.rs`
+- **`new_in`** - Found in: `order_by.rs`
+- **`new_inner`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`new_partial`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`new_s3_operator`** - Found in: `s3_file_scan.rs`
+- **`new_source`** - Found in: `merge_sort_exchange.rs`
+- **`new_v4`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`new_vis`** - Found in: `limit.rs`, `hash_agg.rs`
+- **`new_with_mem_limit`** - Found in: `hash_agg.rs`
+- **`next`** - Found in: `generic_exchange.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `merge_sort.rs` (and 16 more)
+- **`next_col_bounds`** - Found in: `utils.rs`
+- **`next_multiple_of`** - Found in: `update.rs`
+- **`next_row_idx`** - Found in: `merge_sort.rs`
+- **`next_visible`** - Found in: `limit.rs`
+- **`next_visible_row_idx`** - Found in: `merge_sort.rs`
+- **`none`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`
+- **`not`** - Found in: `test_utils.rs`
+- **`nulls_are_first`** - Found in: `utils.rs`
+- **`nulls_are_last`** - Found in: `utils.rs`
+- **`num_columns`** - Found in: `project_set.rs`
+- **`num_sources`** - Found in: `merge_sort_exchange.rs`
+
+### O
+
+- **`Occupied`** - Found in: `hash_agg.rs`
+- **`OneRow`** - Found in: `max_one_row.rs`
+- **`OptsBuilder`** - Found in: `mysql_query.rs`
+- **`OrderType`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `group_top_n.rs` (and 1 more)
+- **`OutOfMemory`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`Output`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`OwnedRow`** - Found in: `mysql_query.rs`, `top_n.rs`, `row_seq_scan.rs`, `hash_agg.rs`, `postgres_query.rs` (and 2 more)
+- **`observe_duration`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`ok_or_else`** - Found in: `hop_window.rs`
+- **`old_data_chunk`** - Found in: `update.rs`
+- **`old_epoch`** - Found in: `log_row_seq_scan.rs`
+- **`old_exprs`** - Found in: `update.rs`
+- **`once`** - Found in: `project_set.rs`
+- **`one_row_chunk`** - Found in: `values.rs`
+- **`ones`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`ops`** - Found in: `delete.rs`, `source.rs`, `update.rs`
+- **`options_with_secret`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`or_insert_with`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`order_by`** - Found in: `hash_agg.rs`, `test_utils.rs`
+- **`order_by_executor`** - Found in: `order_by.rs`
+- **`order_by_node`** - Found in: `order_by.rs`
+- **`order_key`** - Found in: `sort_over_window.rs`
+- **`order_key_indices`** - Found in: `sort_over_window.rs`
+- **`order_key_order_types`** - Found in: `sort_over_window.rs`
+- **`order_type`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `group_top_n.rs` (and 2 more)
+- **`order_type_nulls`** - Found in: `utils.rs`
+- **`ordered_columns`** - Found in: `insert.rs`
+- **`original_schema`** - Found in: `hop_window.rs`
+- **`other_bound_is_bounded`** - Found in: `utils.rs`
+- **`output_agg_states`** - Found in: `sort_agg.rs`
+- **`output_chunk`** - Found in: `order_by.rs`, `hash_agg.rs`, `sort_over_window.rs`
+- **`output_indices`** - Found in: `hop_window.rs`
+- **`output_indices_schema`** - Found in: `hop_window.rs`
+- **`output_size_limit`** - Found in: `sort_agg.rs`
+- **`output_type`** - Found in: `hop_window.rs`
+- **`owned_row`** - Found in: `mysql_query.rs`, `postgres_query.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `top_n.rs`, `s3_file_scan.rs`, `row_seq_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`PartialOrd`** - Found in: `top_n.rs`
+- **`PbAggKind`** - Found in: `hash_agg.rs`
+- **`PbAsOf`** - Found in: `row_seq_scan.rs`
+- **`PbDataChunk`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`PbDataType`** - Found in: `hash_agg.rs`
+- **`PbExchangeSource`** - Found in: `generic_exchange.rs`, `test_utils.rs`, `merge_sort_exchange.rs`
+- **`PbKind`** - Found in: `hash_agg.rs`
+- **`PbProjectSetSelectItem`** - Found in: `project_set.rs`
+- **`PbScanRange`** - Found in: `utils.rs`
+- **`PbSelectItem`** - Found in: `project_set.rs`
+- **`PgNumeric`** - Found in: `postgres_query.rs`
+- **`PhantomData`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`PositionDelete`** - Found in: `iceberg_scan.rs`
+- **`PostgresQuery`** - Found in: `postgres_query.rs`
+- **`PostgresQueryExecutor`** - Found in: `postgres_query.rs`
+- **`PostgresQueryExecutorBuilder`** - Found in: `postgres_query.rs`
+- **`PrecomputedBuildHasher`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`PrefetchOptions`** - Found in: `row_seq_scan.rs`
+- **`PrimitiveArray`** - Found in: `limit.rs`
+- **`PrimitiveArrayBuilder`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`ProcessTime`** - Found in: `row_seq_scan.rs`
+- **`ProjectExecutor`** - Found in: `project.rs`
+- **`ProjectSet`** - Found in: `project_set.rs`
+- **`ProjectSetExecutor`** - Found in: `project_set.rs`
+- **`ProjectSetSelectItem`** - Found in: `project_set.rs`
+- **`parent_mem`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`parser_config`** - Found in: `source.rs`
+- **`part_key`** - Found in: `sort_over_window.rs`
+- **`partial_cmp`** - Found in: `top_n.rs`
+- **`partition`** - Found in: `row_seq_scan.rs`
+- **`partition_file_name`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`partition_key_indices`** - Found in: `sort_over_window.rs`
+- **`partition_num`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`partition_size`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`pass`** - Found in: `mysql_query.rs`
+- **`peek`** - Found in: `top_n.rs`, `project_set.rs`
+- **`peek_mut`** - Found in: `top_n.rs`
+- **`peer_addr`** - Found in: `generic_exchange.rs`
+- **`pin_mut`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`pk_indices`** - Found in: `row_seq_scan.rs`
+- **`pk_prefix`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`pk_serializer`** - Found in: `utils.rs`
+- **`pk_types`** - Found in: `utils.rs`
+- **`plan_common`** - Found in: `generic_exchange.rs`, `log_row_seq_scan.rs`, `row_seq_scan.rs`, `insert.rs`, `utils.rs`
+- **`plan_node`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 26 more)
+- **`point_get`** - Found in: `row_seq_scan.rs`
+- **`point_gets`** - Found in: `row_seq_scan.rs`
+- **`pop`** - Found in: `top_n.rs`, `merge_sort.rs`, `sort_agg.rs`
+- **`position_delete_file_scan_tasks`** - Found in: `iceberg_scan.rs`
+- **`possible_next_row_idx`** - Found in: `merge_sort.rs`
+- **`postgres_cell_to_scalar_impl`** - Found in: `postgres_query.rs`
+- **`postgres_query`** - Found in: `postgres_query.rs`
+- **`postgres_query_executor`** - Found in: `postgres_query.rs`
+- **`postgres_query_node`** - Found in: `postgres_query.rs`
+- **`postgres_row_to_owned_row`** - Found in: `postgres_query.rs`
+- **`probe_row`** - Found in: `test_utils.rs`
+- **`proj_executor`** - Found in: `project_set.rs`, `project.rs`
+- **`project`** - Found in: `sort_over_window.rs`, `sys_row_seq_scan.rs`
+- **`project_exprs`** - Found in: `project.rs`
+- **`project_node`** - Found in: `project.rs`
+- **`project_set_node`** - Found in: `project_set.rs`
+- **`project_set_select_item`** - Found in: `project_set.rs`
+- **`projected_row_id`** - Found in: `project_set.rs`
+- **`prost_source`** - Found in: `generic_exchange.rs`
+- **`proto_bytes`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`proto_len`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`proto_sources`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`pub`** - Found in: `limit.rs`, `values.rs`, `test_utils.rs`
+- **`push`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs` (and 15 more)
+- **`push_row_into_heap`** - Found in: `merge_sort.rs`
+
+### Q
+
+- **`query_epoch`** - Found in: `row_seq_scan.rs`
+- **`query_iter`** - Found in: `mysql_query.rs`
+- **`query_raw`** - Found in: `postgres_query.rs`
+
+### R
+
+- **`RandomFixedLength`** - Found in: `test_utils.rs`
+- **`RangeBounds`** - Found in: `utils.rs`
+- **`ReadOptions`** - Found in: `insert.rs`
+- **`RefItem`** - Found in: `sort_agg.rs`
+- **`Reverse`** - Found in: `sort_agg.rs`
+- **`Right`** - Found in: `project_set.rs`
+- **`RisingWave`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 29 more)
+- **`RowExt`** - Found in: `log_row_seq_scan.rs`, `hash_agg.rs`, `sort_over_window.rs`
+- **`RowSeqScan`** - Found in: `row_seq_scan.rs`
+- **`RowSeqScanExecutor`** - Found in: `row_seq_scan.rs`
+- **`RowSeqScanExecutorBuilder`** - Found in: `row_seq_scan.rs`
+- **`RpcError`** - Found in: `generic_exchange.rs`
+- **`random_range`** - Found in: `generic_exchange.rs`
+- **`range_bounds`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`range_scans`** - Found in: `row_seq_scan.rs`
+- **`ranges`** - Found in: `sort_agg.rs`
+- **`read_agg_state_partition`** - Found in: `hash_agg.rs`
+- **`read_input_partition`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`read_parquet_file`** - Found in: `s3_file_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`read_stream`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`read_table`** - Found in: `sys_row_seq_scan.rs`
+- **`reader_with`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`rechunk`** - Found in: `limit.rs`, `test_utils.rs`
+- **`register_reader`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`repeat`** - Found in: `project_set.rs`
+- **`repeat_n`** - Found in: `insert.rs`, `expand.rs`
+- **`replace`** - Found in: `hop_window.rs`, `merge_sort.rs`, `sort_agg.rs`
+- **`reserve`** - Found in: `insert.rs`
+- **`reset`** - Found in: `test_utils.rs`
+- **`restore_from_bytes`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`result`** - Found in: `sort_over_window.rs`
+- **`result_chunk`** - Found in: `project_set.rs`, `project.rs`
+- **`ret_chunk`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`return_type`** - Found in: `table_function.rs`, `values.rs`, `hash_agg.rs`, `project_set.rs`, `project.rs` (and 3 more)
+- **`returning_chunk`** - Found in: `insert.rs`
+- **`rev`** - Found in: `top_n.rs`
+- **`ri_next`** - Found in: `sort_agg.rs`
+- **`risingwave_batch`** - Found in: `test_utils.rs`
+- **`risingwave_common`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 29 more)
+- **`risingwave_common_estimate_size`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`
+- **`risingwave_connector`** - Found in: `mysql_query.rs`, `s3_file_scan.rs`, `source.rs`, `azblob_file_scan.rs`, `iceberg_scan.rs` (and 1 more)
+- **`risingwave_dml`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`risingwave_expr`** - Found in: `table_function.rs`, `hop_window.rs`, `values.rs`, `hash_agg.rs`, `test_utils.rs` (and 8 more)
+- **`risingwave_hummock_sdk`** - Found in: `log_row_seq_scan.rs`
+- **`risingwave_pb`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 28 more)
+- **`risingwave_rpc_client`** - Found in: `generic_exchange.rs`
+- **`risingwave_storage`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `insert.rs`, `utils.rs`
+- **`rng`** - Found in: `generic_exchange.rs`
+- **`root`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`round_robin_idx`** - Found in: `order_by.rs`
+- **`row`** - Found in: `top_n.rs`, `group_top_n.rs`, `max_one_row.rs`
+- **`row_at`** - Found in: `top_n.rs`, `hash_agg.rs`, `group_top_n.rs`
+- **`row_at_unchecked_vis`** - Found in: `order_by.rs`, `test_utils.rs`
+- **`row_delete`** - Found in: `update.rs`
+- **`row_id`** - Found in: `top_n.rs`, `order_by.rs`, `hash_agg.rs`, `group_top_n.rs`, `insert.rs`
+- **`row_id_col`** - Found in: `insert.rs`
+- **`row_id_index`** - Found in: `insert.rs`
+- **`row_idx`** - Found in: `merge_sort.rs`, `project_set.rs`
+- **`row_insert`** - Found in: `update.rs`
+- **`row_num`** - Found in: `limit.rs`
+- **`row_seq_scan_next_duration`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`row_stream`** - Found in: `mysql_query.rs`, `postgres_query.rs`
+- **`row_to_state_key`** - Found in: `sort_over_window.rs`
+- **`rows`** - Found in: `order_by.rs`, `test_utils.rs`, `max_one_row.rs`, `sort_over_window.rs`, `update.rs`
+- **`rows_deleted`** - Found in: `delete.rs`
+- **`rows_inserted`** - Found in: `insert.rs`
+- **`rows_updated`** - Found in: `update.rs`
+- **`rw_field`** - Found in: `mysql_query.rs`, `postgres_query.rs`
+- **`rw_futures_util`** - Found in: `generic_exchange.rs`, `union.rs`
+
+### S
+
+- **`S3FileScanExecutor`** - Found in: `s3_file_scan.rs`
+- **`Scalar`** - Found in: `project_set.rs`
+- **`ScalarAdapter`** - Found in: `postgres_query.rs`
+- **`ScalarImpl`** - Found in: `log_row_seq_scan.rs`, `values.rs`, `postgres_query.rs`, `iceberg_scan.rs`
+- **`ScanRange`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`SeqCst`** - Found in: `hash_agg.rs`
+- **`SerialArray`** - Found in: `insert.rs`
+- **`Set`** - Found in: `project_set.rs`
+- **`ShutdownToken`** - Found in: `hash_agg.rs`, `sort_over_window.rs`, `sort_agg.rs`
+- **`Some`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `limit.rs` (and 24 more)
+- **`SortAgg`** - Found in: `sort_agg.rs`
+- **`SortAggExecutor`** - Found in: `sort_agg.rs`
+- **`SortExecutor`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`SortOverWindow`** - Found in: `sort_over_window.rs`
+- **`SortOverWindowExecutor`** - Found in: `sort_over_window.rs`
+- **`SortSpillManager`** - Found in: `order_by.rs`
+- **`SourceColumnDesc`** - Found in: `source.rs`
+- **`SourceContext`** - Found in: `source.rs`
+- **`SourceCtrlOpts`** - Found in: `source.rs`
+- **`SourceExecutor`** - Found in: `source.rs`
+- **`SourceMetrics`** - Found in: `source.rs`
+- **`SourceReader`** - Found in: `source.rs`
+- **`SpecificParserConfig`** - Found in: `source.rs`
+- **`SpillBackend`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`SpillBuildHasher`** - Found in: `hash_agg.rs`
+- **`SpillOp`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`SplitImpl`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`SplitMetaData`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`StateKey`** - Found in: `sort_over_window.rs`
+- **`StateStore`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`StorageTableDesc`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`StreamChunk`** - Found in: `delete.rs`, `source.rs`, `hash_agg.rs`, `insert.rs`, `update.rs` (and 1 more)
+- **`StreamExt`** - Found in: `generic_exchange.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs`, `hop_window.rs` (and 23 more)
+- **`Struct`** - Found in: `table_function.rs`, `order_by.rs`, `values.rs`
+- **`StructArray`** - Found in: `values.rs`, `insert.rs`
+- **`StructArrayBuilder`** - Found in: `order_by.rs`
+- **`StructRef`** - Found in: `order_by.rs`
+- **`StructType`** - Found in: `order_by.rs`, `values.rs`, `insert.rs`
+- **`StructValue`** - Found in: `order_by.rs`, `values.rs`
+- **`SysCatalogReaderRef`** - Found in: `sys_row_seq_scan.rs`
+- **`SysRowSeqScan`** - Found in: `sys_row_seq_scan.rs`
+- **`SysRowSeqScanExecutor`** - Found in: `sys_row_seq_scan.rs`
+- **`SysRowSeqScanExecutorBuilder`** - Found in: `sys_row_seq_scan.rs`
+- **`SystemTable`** - Found in: `sys_row_seq_scan.rs`
+- **`same`** - Found in: `test_utils.rs`
+- **`scan`** - Found in: `insert.rs`
+- **`scan_range`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`scan_ranges`** - Found in: `row_seq_scan.rs`, `utils.rs`
+- **`scan_task_to_chunk`** - Found in: `iceberg_scan.rs`
+- **`schema`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 28 more)
+- **`schema_test_utils`** - Found in: `delete.rs`, `insert.rs`, `max_one_row.rs`, `update.rs`
+- **`schema_unnamed`** - Found in: `project_set.rs`, `project.rs`
+- **`secret_refs`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`select_all`** - Found in: `generic_exchange.rs`, `union.rs`
+- **`select_item`** - Found in: `project_set.rs`
+- **`select_list`** - Found in: `project_set.rs`
+- **`seq_scan_node`** - Found in: `row_seq_scan.rs`, `sys_row_seq_scan.rs`
+- **`session_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`should_panic`** - Found in: `hash_agg.rs`
+- **`shutdown_rx`** - Found in: `hash_agg.rs`, `sort_over_window.rs`, `sort_agg.rs`
+- **`shutdown_tx`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`single`** - Found in: `filter.rs`
+- **`single_with_len`** - Found in: `sort_agg.rs`
+- **`skip`** - Found in: `top_n.rs`
+- **`slide_no_evict_hint`** - Found in: `sort_over_window.rs`
+- **`snapshot_id`** - Found in: `iceberg_scan.rs`
+- **`sort_agg_node`** - Found in: `sort_agg.rs`
+- **`sort_merge_node`** - Found in: `merge_sort_exchange.rs`
+- **`sort_spill_manager`** - Found in: `order_by.rs`
+- **`sort_unstable_by`** - Found in: `order_by.rs`
+- **`sort_unstable_by_key`** - Found in: `insert.rs`
+- **`sort_util`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs` (and 2 more)
+- **`sorted_default_columns`** - Found in: `insert.rs`
+- **`sorted_inputs`** - Found in: `order_by.rs`
+- **`source_creator`** - Found in: `generic_exchange.rs`
+- **`source_creators`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`source_ctx`** - Found in: `source.rs`
+- **`source_id`** - Found in: `source.rs`
+- **`source_idx`** - Found in: `merge_sort_exchange.rs`
+- **`source_metrics`** - Found in: `source.rs`
+- **`source_node`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`source_reader`** - Found in: `source.rs`
+- **`spawn`** - Found in: `delete.rs`, `postgres_query.rs`, `insert.rs`, `update.rs`
+- **`spill_backend`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`spill_build_hasher`** - Found in: `hash_agg.rs`
+- **`spill_chunk_size`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`spill_metrics`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`spill_op`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`split_column_at`** - Found in: `table_function.rs`
+- **`split_list`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`split_txn`** - Found in: `source.rs`
+- **`src_exec`** - Found in: `hash_agg.rs`
+- **`start_bound`** - Found in: `utils.rs`
+- **`start_bound_is_bounded`** - Found in: `utils.rs`
+- **`start_timer`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`stat`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`state_store`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`store`** - Found in: `hash_agg.rs`
+- **`store_content`** - Found in: `insert.rs`
+- **`stream_chunk`** - Found in: `s3_file_scan.rs`, `delete.rs`, `azblob_file_scan.rs`, `insert.rs`, `update.rs` (and 1 more)
+- **`stream_reader`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`struct_array`** - Found in: `table_function.rs`
+- **`struct_builder`** - Found in: `order_by.rs`
+- **`struct_field`** - Found in: `insert.rs`
+- **`sub_hash_agg`** - Found in: `hash_agg.rs`
+- **`sub_hash_agg_executor`** - Found in: `hash_agg.rs`
+- **`sub_hash_agg_stream`** - Found in: `hash_agg.rs`
+- **`sub_sort`** - Found in: `order_by.rs`
+- **`sub_sort_executor`** - Found in: `order_by.rs`
+- **`suffix_uuid`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`sum_agg`** - Found in: `sort_agg.rs`
+- **`swap`** - Found in: `merge_sort.rs`, `group_top_n.rs`
+- **`sys_catalog_reader`** - Found in: `sys_row_seq_scan.rs`
+
+### T
+
+- **`TODO`** - Found in: `hash_agg.rs`, `postgres_query.rs`, `sort_over_window.rs`
+- **`TableDmlHandle`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`TableFunction`** - Found in: `table_function.rs`, `project_set.rs`
+- **`TableFunctionExecutor`** - Found in: `table_function.rs`
+- **`TableFunctionExecutorBuilder`** - Found in: `table_function.rs`
+- **`TableFunctionOutputIter`** - Found in: `project_set.rs`
+- **`TableId`** - Found in: `delete.rs`, `source.rs`, `insert.rs`, `update.rs`, `sys_row_seq_scan.rs`
+- **`TableVersionId`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`TaskId`** - Found in: `generic_exchange.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`
+- **`TimeArray`** - Found in: `order_by.rs`
+- **`TimeTravel`** - Found in: `row_seq_scan.rs`
+- **`Timestamp`** - Found in: `row_seq_scan.rs`
+- **`TimestampArray`** - Found in: `order_by.rs`
+- **`ToOwnedDatum`** - Found in: `merge_sort.rs`, `hash_agg.rs`, `test_utils.rs`
+- **`TopNExecutor`** - Found in: `top_n.rs`
+- **`TopNHeap`** - Found in: `top_n.rs`
+- **`TryFrom`** - Found in: `row_seq_scan.rs`
+- **`TxnId`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`TxnMsg`** - Found in: `insert.rs`
+- **`TypeName`** - Found in: `hash_agg.rs`
+- **`table_desc`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`, `utils.rs`
+- **`table_dml_handle`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`table_function`** - Found in: `table_function.rs`, `project_set.rs`
+- **`table_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`, `sys_row_seq_scan.rs`
+- **`table_schema`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`table_version_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`take`** - Found in: `merge_sort.rs`, `values.rs`, `hash_agg.rs`, `iceberg_scan.rs`, `update.rs` (and 1 more)
+- **`take_data`** - Found in: `generic_exchange.rs`
+- **`take_data_stream`** - Found in: `merge_sort_exchange.rs`
+- **`task_id`** - Found in: `generic_exchange.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`
+- **`task_output_id`** - Found in: `generic_exchange.rs`
+- **`tcp_port`** - Found in: `mysql_query.rs`
+- **`test_bsc_for_string`** - Found in: `order_by.rs`
+- **`test_case`** - Found in: `max_one_row.rs`
+- **`test_chunk_split_size`** - Found in: `values.rs`
+- **`test_delete_executor`** - Found in: `delete.rs`
+- **`test_empty`** - Found in: `max_one_row.rs`
+- **`test_encoding_for_boolean_int32_float64`** - Found in: `order_by.rs`
+- **`test_encoding_for_decimal_date_varchar`** - Found in: `order_by.rs`
+- **`test_encoding_for_float`** - Found in: `order_by.rs`
+- **`test_encoding_for_struct_list`** - Found in: `order_by.rs`
+- **`test_encoding_for_time_timestamp_interval`** - Found in: `order_by.rs`
+- **`test_error_1`** - Found in: `max_one_row.rs`
+- **`test_error_2`** - Found in: `max_one_row.rs`
+- **`test_exchange_multiple_sources`** - Found in: `generic_exchange.rs`, `merge_sort_exchange.rs`
+- **`test_execute`** - Found in: `hop_window.rs`
+- **`test_expand_executor`** - Found in: `expand.rs`
+- **`test_filter_executor`** - Found in: `filter.rs`
+- **`test_group_top_n_executor`** - Found in: `group_top_n.rs`
+- **`test_hashmap_into_iter_bug`** - Found in: `hash_agg.rs`
+- **`test_insert_executor`** - Found in: `insert.rs`
+- **`test_int_gauge`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`test_limit_0`** - Found in: `top_n.rs`
+- **`test_limit_all_visible`** - Found in: `limit.rs`
+- **`test_limit_executor`** - Found in: `limit.rs`
+- **`test_limit_executor_large`** - Found in: `limit.rs`
+- **`test_limit_executor_with_offset`** - Found in: `limit.rs`
+- **`test_limit_executor_with_visibility`** - Found in: `limit.rs`
+- **`test_limit_with_visibility`** - Found in: `limit.rs`
+- **`test_list_filter_executor`** - Found in: `filter.rs`
+- **`test_no_column_values_executor`** - Found in: `values.rs`
+- **`test_one_row`** - Found in: `max_one_row.rs`
+- **`test_output_indices`** - Found in: `hop_window.rs`
+- **`test_prelude`** - Found in: `top_n.rs`, `delete.rs`, `hash_agg.rs`, `project_set.rs`, `merge_sort_exchange.rs` (and 6 more)
+- **`test_project_dummy_chunk`** - Found in: `project.rs`
+- **`test_project_executor`** - Found in: `project.rs`
+- **`test_project_set_dummy_chunk`** - Found in: `project_set.rs`
+- **`test_project_set_executor`** - Found in: `project_set.rs`
+- **`test_shutdown`** - Found in: `hash_agg.rs`
+- **`test_shutdown_rx`** - Found in: `sort_agg.rs`
+- **`test_simple_order_by_executor`** - Found in: `order_by.rs`
+- **`test_simple_top_n_executor`** - Found in: `top_n.rs`
+- **`test_spill_hash_agg`** - Found in: `hash_agg.rs`
+- **`test_spill_out`** - Found in: `order_by.rs`
+- **`test_union_executor`** - Found in: `union.rs`
+- **`test_update_executor`** - Found in: `update.rs`
+- **`test_utils`** - Found in: `generic_exchange.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `order_by.rs` (and 14 more)
+- **`test_values_executor`** - Found in: `values.rs`
+- **`test_window_offset`** - Found in: `hop_window.rs`
+- **`test_window_offset_helper`** - Found in: `hop_window.rs`
+- **`than`** - Found in: `sort_agg.rs`
+- **`then_some`** - Found in: `delete.rs`
+- **`thiserror_ext`** - Found in: `postgres_query.rs`
+- **`ties_with_peek`** - Found in: `top_n.rs`
+- **`time_col`** - Found in: `hop_window.rs`
+- **`time_col_data_type`** - Found in: `hop_window.rs`
+- **`to_bitmap`** - Found in: `filter.rs`
+- **`to_le_bytes`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`to_owned`** - Found in: `generic_exchange.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `order_by.rs` (and 14 more)
+- **`to_owned_datum`** - Found in: `merge_sort.rs`, `hash_agg.rs`, `test_utils.rs`
+- **`to_owned_row`** - Found in: `top_n.rs`, `sort_over_window.rs`
+- **`to_protobuf`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`to_scalar_value`** - Found in: `order_by.rs`
+- **`to_string`** - Found in: `test_utils.rs`, `update.rs`
+- **`to_varchar`** - Found in: `log_row_seq_scan.rs`
+- **`to_vec`** - Found in: `generic_exchange.rs`, `limit.rs`, `delete.rs`, `merge_sort_exchange.rs`
+- **`tokio_postgres`** - Found in: `postgres_query.rs`
+- **`too_many_arguments`** - Found in: `hop_window.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `insert.rs`, `update.rs`
+- **`top_elem`** - Found in: `merge_sort.rs`
+- **`top_n`** - Found in: `group_top_n.rs`
+- **`top_n_executor`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`top_n_node`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`tot_row`** - Found in: `limit.rs`
+- **`transaction_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`transaction_message`** - Found in: `insert.rs`
+- **`transmute`** - Found in: `project_set.rs`
+- **`transpose`** - Found in: `row_seq_scan.rs`
+- **`try_collect`** - Found in: `hop_window.rs`, `values.rs`, `hash_agg.rs`, `project_set.rs`, `project.rs` (and 4 more)
+- **`try_from`** - Found in: `hop_window.rs`, `s3_file_scan.rs`, `row_seq_scan.rs`, `azblob_file_scan.rs`, `gcs_file_scan.rs`
+- **`try_get`** - Found in: `postgres_query.rs`
+- **`try_insert`** - Found in: `hash_agg.rs`
+- **`try_into`** - Found in: `generic_exchange.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs`, `order_by.rs` (and 12 more)
+- **`try_match_expand`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 26 more)
+- **`try_stream`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 27 more)
+- **`txn_id`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`txn_msg`** - Found in: `delete.rs`, `update.rs`
+- **`type_name`** - Found in: `hash_agg.rs`
+
+### U
+
+- **`UnionExecutor`** - Found in: `union.rs`
+- **`UpdateDelete`** - Found in: `update.rs`
+- **`UpdateExecutor`** - Found in: `update.rs`
+- **`UpdateInsert`** - Found in: `update.rs`
+- **`Utf8`** - Found in: `log_row_seq_scan.rs`
+- **`union_executor`** - Found in: `union.rs`
+- **`unix_timestamp_sec_to_epoch`** - Found in: `row_seq_scan.rs`
+- **`unnamed`** - Found in: `generic_exchange.rs`, `table_function.rs`, `top_n.rs`, `limit.rs`, `hop_window.rs` (and 15 more)
+- **`unwrap`** - Found in: `generic_exchange.rs`, `table_function.rs`, `mysql_query.rs`, `log_row_seq_scan.rs`, `top_n.rs` (and 29 more)
+- **`unwrap_or`** - Found in: `row_seq_scan.rs`
+- **`unwrap_or_else`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`unzip`** - Found in: `sort_over_window.rs`
+- **`update_agg_states`** - Found in: `sort_agg.rs`
+- **`update_executor`** - Found in: `update.rs`
+- **`update_node`** - Found in: `update.rs`
+- **`update_range`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`updated_data_chunk`** - Found in: `update.rs`
+- **`updated_rows`** - Found in: `update.rs`
+- **`upper_bound`** - Found in: `order_by.rs`, `hash_agg.rs`, `utils.rs`
+- **`user`** - Found in: `mysql_query.rs`
+
+### V
+
+- **`Vacant`** - Found in: `hash_agg.rs`
+- **`ValueRef`** - Found in: `order_by.rs`
+- **`ValuesExecutor`** - Found in: `values.rs`, `project_set.rs`, `project.rs`, `iceberg_scan.rs`
+- **`ValuesNode`** - Found in: `values.rs`
+- **`VarcharProperty`** - Found in: `test_utils.rs`
+- **`Version`** - Found in: `row_seq_scan.rs`
+- **`VnodeCountCompat`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`val_indices`** - Found in: `sort_over_window.rs`
+- **`value`** - Found in: `hash_agg.rs`
+- **`value_at`** - Found in: `limit.rs`, `merge_sort.rs`, `order_by.rs`, `project_set.rs`, `merge_sort_exchange.rs` (and 3 more)
+- **`value_encoding`** - Found in: `utils.rs`
+- **`value_node`** - Found in: `values.rs`
+- **`values_executor`** - Found in: `values.rs`
+- **`version_id`** - Found in: `log_row_seq_scan.rs`
+- **`vis_array`** - Found in: `filter.rs`
+- **`visibility`** - Found in: `limit.rs`, `hash_agg.rs`, `group_top_n.rs`, `update.rs`
+- **`visible_array`** - Found in: `limit.rs`
+- **`vnode_bitmap`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+- **`vnode_count`** - Found in: `log_row_seq_scan.rs`, `row_seq_scan.rs`
+
+### W
+
+- **`WindowFuncCall`** - Found in: `sort_over_window.rs`
+- **`WindowStates`** - Found in: `sort_over_window.rs`
+- **`WithOptionsSecResolved`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`WrapStreamExecutor`** - Found in: `order_by.rs`, `hash_agg.rs`, `merge_sort_exchange.rs`, `utils.rs`
+- **`WriteHandle`** - Found in: `update.rs`
+- **`want_to_produce`** - Found in: `merge_sort.rs`
+- **`window_end`** - Found in: `hop_window.rs`
+- **`window_end_col`** - Found in: `hop_window.rs`
+- **`window_end_col_index`** - Found in: `hop_window.rs`
+- **`window_end_exprs`** - Found in: `hop_window.rs`
+- **`window_function`** - Found in: `sort_over_window.rs`
+- **`window_of`** - Found in: `hop_window.rs`
+- **`window_offset`** - Found in: `hop_window.rs`
+- **`window_size`** - Found in: `hop_window.rs`
+- **`window_slide`** - Found in: `hop_window.rs`
+- **`window_start`** - Found in: `hop_window.rs`
+- **`window_start_col`** - Found in: `hop_window.rs`
+- **`window_start_col_index`** - Found in: `hop_window.rs`
+- **`window_start_exprs`** - Found in: `hop_window.rs`
+- **`with_capacity`** - Found in: `top_n.rs`, `merge_sort.rs`, `order_by.rs`, `values.rs`, `hash_agg.rs` (and 4 more)
+- **`with_capacity_in`** - Found in: `merge_sort.rs`, `order_by.rs`, `hash_agg.rs`
+- **`with_chunk`** - Found in: `hash_agg.rs`, `sort_agg.rs`
+- **`with_days_since_ce`** - Found in: `order_by.rs`
+- **`with_hasher_in`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`with_name`** - Found in: `log_row_seq_scan.rs`, `hop_window.rs`, `source.rs`, `project_set.rs`, `iceberg_scan.rs` (and 1 more)
+- **`with_number_random`** - Found in: `test_utils.rs`
+- **`with_number_sequence`** - Found in: `test_utils.rs`
+- **`with_op`** - Found in: `log_row_seq_scan.rs`
+- **`with_properties`** - Found in: `source.rs`, `iceberg_scan.rs`
+- **`with_secs_nano`** - Found in: `order_by.rs`
+- **`with_secs_nsecs`** - Found in: `order_by.rs`
+- **`with_ties`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`with_type`** - Found in: `order_by.rs`, `filter.rs`
+- **`with_visibility`** - Found in: `limit.rs`, `insert.rs`, `filter.rs`
+- **`worker_node_manager`** - Found in: `generic_exchange.rs`
+- **`write`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`write_agg_state_row`** - Found in: `hash_agg.rs`
+- **`write_chunk`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`write_handle`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`write_input_chunk`** - Found in: `order_by.rs`, `hash_agg.rs`
+- **`write_txn_data`** - Found in: `delete.rs`, `insert.rs`, `update.rs`
+- **`writer_with`** - Found in: `order_by.rs`, `hash_agg.rs`
+
+### Y
+
+- **`yield`** - Found in: `table_function.rs`
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `limit.rs`, `test_utils.rs`, `update.rs`
+- **`ZipEqFast`** - Found in: `generic_exchange.rs`, `values.rs`, `hash_agg.rs`, `test_utils.rs`, `project_set.rs` (and 3 more)
+- **`zip_eq_debug`** - Found in: `limit.rs`, `test_utils.rs`, `update.rs`
+- **`zip_eq_fast`** - Found in: `generic_exchange.rs`, `values.rs`, `hash_agg.rs`, `test_utils.rs`, `project_set.rs` (and 3 more)
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

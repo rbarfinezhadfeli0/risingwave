@@ -1,0 +1,1653 @@
+# Keyword Index: scalar
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1564
+
+## Keywords (A-Z)
+
+### A
+
+- **`AhoCorasick`** - Found in: `to_char.rs`
+- **`AhoCorasickBuilder`** - Found in: `to_char.rs`
+- **`Algorithm`** - Found in: `encrypt.rs`
+- **`Ambiguous`** - Found in: `timestamptz.rs`
+- **`Array`** - Found in: `jsonb_contains.rs`, `jsonb_concat.rs`, `jsonb_set.rs`, `jsonb_delete.rs`
+- **`ArrayBuilder`** - Found in: `vnode.rs`, `regexp.rs`, `in_.rs`
+- **`ArrayError`** - Found in: `array_sum.rs`
+- **`ArrayImpl`** - Found in: `vnode.rs`, `cmp.rs`, `field.rs`, `cast.rs`
+- **`ArrayRef`** - Found in: `vnode.rs`, `coalesce.rs`, `array_transform.rs`, `field.rs`, `in_.rs` (and 1 more)
+- **`ArrayTransformExpression`** - Found in: `array_transform.rs`
+- **`AsRef`** - Found in: `sha.rs`, `length.rs`
+- **`AsReport`** - Found in: `jsonb_path.rs`, `timestamptz.rs`, `regexp.rs`, `int256.rs`, `encdec.rs` (and 1 more)
+- **`aaa_aaa`** - Found in: `overlay.rs`
+- **`abs`** - Found in: `split_part.rs`, `arithmetic_op.rs`, `trigonometric.rs`
+- **`access_array_element`** - Found in: `jsonb_access.rs`
+- **`access_object_field`** - Found in: `jsonb_access.rs`
+- **`acos`** - Found in: `trigonometric.rs`
+- **`acos_0_5`** - Found in: `trigonometric.rs`
+- **`acos_f64`** - Found in: `trigonometric.rs`
+- **`acos_x`** - Found in: `trigonometric.rs`
+- **`acosd`** - Found in: `trigonometric.rs`
+- **`acosd_f64`** - Found in: `trigonometric.rs`
+- **`acosd_q1`** - Found in: `trigonometric.rs`
+- **`acosh`** - Found in: `trigonometric.rs`
+- **`acosh_f64`** - Found in: `trigonometric.rs`
+- **`add`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`
+- **`add_bool`** - Found in: `to_jsonb.rs`
+- **`add_f64`** - Found in: `to_jsonb.rs`
+- **`add_i64`** - Found in: `to_jsonb.rs`
+- **`add_null`** - Found in: `jsonb_object.rs`, `to_jsonb.rs`
+- **`add_string`** - Found in: `jsonb_object.rs`, `jsonb_set.rs`, `to_jsonb.rs`, `jsonb_delete.rs`
+- **`add_to`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`
+- **`add_value`** - Found in: `jsonb_set.rs`, `to_jsonb.rs`, `jsonb_delete.rs`
+- **`add_with_time_zone`** - Found in: `timestamptz.rs`
+- **`addresses`** - Found in: `inet.rs`
+- **`adjust_to_iso_year`** - Found in: `to_char.rs`
+- **`aes_128_cbc`** - Found in: `encrypt.rs`
+- **`aes_128_ecb`** - Found in: `encrypt.rs`
+- **`aes_192_cbc`** - Found in: `encrypt.rs`
+- **`aes_192_ecb`** - Found in: `encrypt.rs`
+- **`aes_256_cbc`** - Found in: `encrypt.rs`
+- **`aes_256_ecb`** - Found in: `encrypt.rs`
+- **`after_percent`** - Found in: `format.rs`
+- **`aho_corasick`** - Found in: `to_char.rs`
+- **`all`** - Found in: `jsonb_contains.rs`, `array_contain.rs`
+- **`all_indices`** - Found in: `vnode.rs`
+- **`allow`** - Found in: `array_to_string.rs`, `extract.rs`
+- **`alphabet_decode`** - Found in: `encdec.rs`
+- **`and`** - Found in: `trigonometric.rs`, `extract.rs`
+- **`and_hms_opt`** - Found in: `to_char.rs`
+- **`and_hms_uncheck`** - Found in: `tumble.rs`
+- **`and_local_timezone`** - Found in: `timestamptz.rs`, `date_trunc.rs`
+- **`and_time`** - Found in: `extract.rs`
+- **`and_utc`** - Found in: `date_bin.rs`, `extract.rs`, `tumble.rs`
+- **`any`** - Found in: `trim.rs`, `jsonb_contains.rs`, `string.rs`
+- **`append`** - Found in: `vnode.rs`, `coalesce.rs`, `regexp.rs`, `in_.rs`, `case.rs`
+- **`append_null`** - Found in: `coalesce.rs`, `case.rs`
+- **`arg_types`** - Found in: `jsonb_build.rs`, `array_concat.rs`, `array_to_string.rs`, `to_jsonb.rs`, `array_flatten.rs` (and 1 more)
+- **`argument`** - Found in: `vnode.rs`
+- **`argument_variant_of_arctangent`** - Found in: `trigonometric.rs`
+- **`arithmetic`** - Found in: `cmp.rs`
+- **`arithmetic_op`** - Found in: `to_char.rs`, `cmp.rs`, `mod.rs`
+- **`array`** - Found in: `jsonb_path.rs`, `jsonb_concat.rs`, `jsonb_access.rs`, `field.rs`, `array.rs` (and 1 more)
+- **`array_access`** - Found in: `array_access.rs`, `mod.rs`
+- **`array_append`** - Found in: `array_concat.rs`
+- **`array_cat`** - Found in: `array_concat.rs`
+- **`array_chunks`** - Found in: `jsonb_build.rs`, `jsonb_object.rs`, `case.rs`
+- **`array_concat`** - Found in: `mod.rs`
+- **`array_contain`** - Found in: `mod.rs`
+- **`array_contained`** - Found in: `array_contain.rs`
+- **`array_contains`** - Found in: `array_contain.rs`
+- **`array_dims`** - Found in: `array_length.rs`
+- **`array_distinct`** - Found in: `array_distinct.rs`, `mod.rs`
+- **`array_elements`** - Found in: `jsonb_record.rs`
+- **`array_flatten`** - Found in: `mod.rs`, `array_flatten.rs`
+- **`array_len`** - Found in: `jsonb_info.rs`, `jsonb_access.rs`
+- **`array_length`** - Found in: `mod.rs`, `array_length.rs`
+- **`array_length_of_dim`** - Found in: `array_length.rs`
+- **`array_max`** - Found in: `array_min_max.rs`
+- **`array_min`** - Found in: `array_min_max.rs`
+- **`array_min_max`** - Found in: `mod.rs`
+- **`array_position`** - Found in: `array_positions.rs`, `array.rs`
+- **`array_position_common`** - Found in: `array_positions.rs`
+- **`array_position_start`** - Found in: `array_positions.rs`
+- **`array_positions`** - Found in: `array_positions.rs`, `mod.rs`, `array.rs`
+- **`array_prepend`** - Found in: `array_concat.rs`
+- **`array_range_access`** - Found in: `array_range_access.rs`, `mod.rs`
+- **`array_remove`** - Found in: `mod.rs`, `array_remove.rs`
+- **`array_replace`** - Found in: `mod.rs`, `array_replace.rs`
+- **`array_sort`** - Found in: `array_sort.rs`, `mod.rs`
+- **`array_sum`** - Found in: `array_sum.rs`, `mod.rs`
+- **`array_sum_general`** - Found in: `array_sum.rs`
+- **`array_sum_int2`** - Found in: `array_sum.rs`
+- **`array_sum_int4`** - Found in: `array_sum.rs`
+- **`array_sum_int8`** - Found in: `array_sum.rs`
+- **`array_to_string`** - Found in: `array_to_string.rs`, `mod.rs`
+- **`array_to_string_with_null`** - Found in: `array_to_string.rs`
+- **`array_transform`** - Found in: `mod.rs`, `array_transform.rs`
+- **`as_bool`** - Found in: `jsonb_path.rs`, `case.rs`, `cast.rs`
+- **`as_bytes`** - Found in: `sha.rs`, `cmp.rs`, `md5.rs`, `hmac.rs`, `encdec.rs`
+- **`as_deref`** - Found in: `round.rs`
+- **`as_list_element_type`** - Found in: `jsonb_build.rs`, `array_concat.rs`, `to_jsonb.rs`, `array.rs`, `array_flatten.rs` (and 1 more)
+- **`as_map`** - Found in: `jsonb_record.rs`, `to_jsonb.rs`, `array.rs`, `cast.rs`
+- **`as_number`** - Found in: `cast.rs`
+- **`as_ref`** - Found in: `jsonb_path.rs`, `sha.rs`, `cmp.rs`, `round.rs`, `length.rs` (and 6 more)
+- **`as_report`** - Found in: `int256.rs`
+- **`as_scalar_ref`** - Found in: `array_distinct.rs`, `arithmetic_op.rs`, `cmp.rs`, `jsonb_record.rs`, `array_access.rs` (and 2 more)
+- **`as_slice`** - Found in: `hmac.rs`
+- **`as_str`** - Found in: `split_part.rs`, `jsonb_contains.rs`, `date_trunc.rs`, `to_jsonb.rs`, `encrypt.rs` (and 3 more)
+- **`as_str_name`** - Found in: `cmp.rs`
+- **`as_struct`** - Found in: `jsonb_record.rs`, `to_jsonb.rs`, `cast.rs`
+- **`as_timestamptz`** - Found in: `proctime.rs`
+- **`as_unix_millis`** - Found in: `proctime.rs`
+- **`ascii`** - Found in: `ascii.rs`
+- **`ascii_case_insensitive`** - Found in: `to_char.rs`
+- **`asin`** - Found in: `trigonometric.rs`
+- **`asin_0_5`** - Found in: `trigonometric.rs`
+- **`asin_f64`** - Found in: `trigonometric.rs`
+- **`asin_x`** - Found in: `trigonometric.rs`
+- **`asind`** - Found in: `trigonometric.rs`
+- **`asind_f64`** - Found in: `trigonometric.rs`
+- **`asind_q1`** - Found in: `trigonometric.rs`
+- **`asinh`** - Found in: `trigonometric.rs`
+- **`asinh_f64`** - Found in: `trigonometric.rs`
+- **`assert_eq`** - Found in: `concat.rs`, `array_distinct.rs`, `split_part.rs`, `upper.rs`, `trim.rs` (and 41 more)
+- **`assert_matches`** - Found in: `bitwise_op.rs`, `inet.rs`
+- **`assert_ne`** - Found in: `tumble.rs`
+- **`assert_similar`** - Found in: `trigonometric.rs`
+- **`async_trait`** - Found in: `vnode.rs`, `coalesce.rs`, `array_transform.rs`, `field.rs`, `in_.rs` (and 1 more)
+- **`at_time_zone`** - Found in: `timestamptz.rs`
+- **`atan`** - Found in: `trigonometric.rs`
+- **`atan2`** - Found in: `trigonometric.rs`
+- **`atan2_f64`** - Found in: `trigonometric.rs`
+- **`atan2d`** - Found in: `trigonometric.rs`
+- **`atan2d_f64`** - Found in: `trigonometric.rs`
+- **`atan_f64`** - Found in: `trigonometric.rs`
+- **`atand`** - Found in: `trigonometric.rs`
+- **`atand_f64`** - Found in: `trigonometric.rs`
+- **`atanh`** - Found in: `trigonometric.rs`
+- **`atanh_f64`** - Found in: `trigonometric.rs`
+- **`atm`** - Found in: `arithmetic_op.rs`, `bitwise_op.rs`
+- **`auto_enum`** - Found in: `string_to_array.rs`
+- **`auto_enums`** - Found in: `string_to_array.rs`
+
+### B
+
+- **`BIGINT`** - Found in: `inet.rs`
+- **`BitAnd`** - Found in: `coalesce.rs`, `bitwise_op.rs`
+- **`BitOr`** - Found in: `bitwise_op.rs`
+- **`BitXor`** - Found in: `bitwise_op.rs`
+- **`Bool`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`
+- **`BoolArray`** - Found in: `cmp.rs`, `cast.rs`
+- **`BoolArrayBuilder`** - Found in: `in_.rs`
+- **`BoxedExpression`** - Found in: `vnode.rs`, `coalesce.rs`, `array_transform.rs`, `field.rs`, `in_.rs` (and 1 more)
+- **`Bytea`** - Found in: `to_jsonb.rs`
+- **`batch_fn`** - Found in: `cmp.rs`
+- **`batch_is_not_null`** - Found in: `cmp.rs`
+- **`batch_is_null`** - Found in: `cmp.rs`
+- **`begin_array`** - Found in: `jsonb_build.rs`, `jsonb_set.rs`, `to_jsonb.rs`, `jsonb_delete.rs`
+- **`begin_object`** - Found in: `jsonb_build.rs`, `jsonb_object.rs`, `jsonb_set.rs`, `to_jsonb.rs`, `jsonb_delete.rs`
+- **`binned_source_us`** - Found in: `date_bin.rs`
+- **`bit_length`** - Found in: `length.rs`
+- **`bitand`** - Found in: `coalesce.rs`
+- **`bitwise_and`** - Found in: `bitwise_op.rs`
+- **`bitwise_not`** - Found in: `bitwise_op.rs`
+- **`bitwise_op`** - Found in: `mod.rs`
+- **`bitwise_or`** - Found in: `bitwise_op.rs`
+- **`bitwise_shift_left`** - Found in: `bitwise_op.rs`
+- **`bitwise_shift_right`** - Found in: `bitwise_op.rs`
+- **`bitwise_xor`** - Found in: `bitwise_op.rs`
+- **`block_size`** - Found in: `encrypt.rs`
+- **`bool_out`** - Found in: `cast.rs`
+- **`bool_to_varchar`** - Found in: `cast.rs`
+- **`boolarray_eq`** - Found in: `cmp.rs`
+- **`boolarray_ge`** - Found in: `cmp.rs`
+- **`boolarray_gt`** - Found in: `cmp.rs`
+- **`boolarray_is_distinct_from`** - Found in: `cmp.rs`
+- **`boolarray_is_false`** - Found in: `cmp.rs`
+- **`boolarray_is_not_distinct_from`** - Found in: `cmp.rs`
+- **`boolarray_is_not_false`** - Found in: `cmp.rs`
+- **`boolarray_is_not_true`** - Found in: `cmp.rs`
+- **`boolarray_is_true`** - Found in: `cmp.rs`
+- **`boolarray_le`** - Found in: `cmp.rs`
+- **`boolarray_lt`** - Found in: `cmp.rs`
+- **`boolarray_ne`** - Found in: `cmp.rs`
+- **`borrow_dependent`** - Found in: `to_char.rs`, `to_timestamp.rs`
+- **`borrow_owner`** - Found in: `to_char.rs`
+- **`boxed`** - Found in: `cast.rs`
+- **`build`** - Found in: `vnode.rs`, `to_char.rs`, `coalesce.rs`, `array_transform.rs`, `regexp.rs` (and 2 more)
+- **`build_case_expr`** - Found in: `case.rs`
+- **`build_constant_lookup_expr`** - Found in: `case.rs`
+- **`build_from_pretty`** - Found in: `concat.rs`, `vnode.rs`, `cmp.rs`, `coalesce.rs`, `array_transform.rs` (and 8 more)
+- **`build_func`** - Found in: `cast.rs`
+- **`build_function`** - Found in: `vnode.rs`, `coalesce.rs`, `array_transform.rs`, `field.rs`, `in_.rs` (and 1 more)
+- **`build_user`** - Found in: `vnode.rs`
+- **`by_ref`** - Found in: `case.rs`
+- **`byte_idx`** - Found in: `position.rs`
+
+### C
+
+- **`CaseExpression`** - Found in: `case.rs`
+- **`CastOutOfRange`** - Found in: `array_positions.rs`, `to_jsonb.rs`, `bitwise_op.rs`, `cast.rs`
+- **`CharacterSet`** - Found in: `encdec.rs`
+- **`CheckedAdd`** - Found in: `array_sum.rs`, `arithmetic_op.rs`, `timestamptz.rs`
+- **`CheckedDiv`** - Found in: `arithmetic_op.rs`
+- **`CheckedMul`** - Found in: `arithmetic_op.rs`
+- **`CheckedNeg`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`
+- **`CheckedRem`** - Found in: `arithmetic_op.rs`
+- **`CheckedShl`** - Found in: `bitwise_op.rs`
+- **`CheckedShr`** - Found in: `bitwise_op.rs`
+- **`CheckedSub`** - Found in: `arithmetic_op.rs`
+- **`ChronoPattern`** - Found in: `to_char.rs`, `to_timestamp.rs`
+- **`CipherConfig`** - Found in: `encrypt.rs`
+- **`CipherMode`** - Found in: `encrypt.rs`
+- **`CoalesceExpression`** - Found in: `coalesce.rs`
+- **`ConstantLookupExpression`** - Found in: `case.rs`
+- **`Context`** - Found in: `proctime.rs`
+- **`CryptographyError`** - Found in: `encrypt.rs`
+- **`CryptographyStage`** - Found in: `encrypt.rs`
+- **`calc_then_vis`** - Found in: `case.rs`
+- **`capacity`** - Found in: `vnode.rs`, `jsonb_set.rs`, `coalesce.rs`, `case.rs`, `jsonb_delete.rs`
+- **`capitalize_next`** - Found in: `string.rs`
+- **`capture_context`** - Found in: `make_time.rs`
+- **`captures`** - Found in: `encrypt.rs`, `regexp.rs`
+- **`captures_len`** - Found in: `regexp.rs`
+- **`cardinality`** - Found in: `cardinality.rs`
+- **`case`** - Found in: `overlay.rs`, `case.rs`
+- **`case_insensitive`** - Found in: `regexp.rs`
+- **`cases`** - Found in: `split_part.rs`
+- **`cast`** - Found in: `array.rs`, `cast.rs`
+- **`cast_with_time_zone`** - Found in: `timestamptz.rs`
+- **`cbrt`** - Found in: `arithmetic_op.rs`
+- **`cbrt_f64`** - Found in: `arithmetic_op.rs`
+- **`ceil`** - Found in: `round.rs`
+- **`ceil_decimal`** - Found in: `round.rs`
+- **`ceil_f64`** - Found in: `round.rs`
+- **`cfg`** - Found in: `concat.rs`, `array_distinct.rs`, `vnode.rs`, `split_part.rs`, `upper.rs` (and 45 more)
+- **`chain`** - Found in: `jsonb_concat.rs`, `array_concat.rs`
+- **`char_indices`** - Found in: `overlay.rs`, `regexp.rs`, `string_to_array.rs`
+- **`char_length`** - Found in: `length.rs`
+- **`char_map`** - Found in: `translate.rs`
+- **`char_to_date`** - Found in: `to_timestamp.rs`
+- **`char_to_timestamptz`** - Found in: `to_timestamp.rs`
+- **`character`** - Found in: `string.rs`
+- **`chars`** - Found in: `upper.rs`, `trim.rs`, `position.rs`, `ascii.rs`, `length.rs` (and 8 more)
+- **`check_available`** - Found in: `test_license.rs`
+- **`check_not_null`** - Found in: `cmp.rs`
+- **`checked_add`** - Found in: `array_sum.rs`, `arithmetic_op.rs`, `timestamptz.rs`, `overlay.rs`, `tumble.rs`
+- **`checked_add_signed`** - Found in: `arithmetic_op.rs`
+- **`checked_div`** - Found in: `arithmetic_op.rs`
+- **`checked_exp`** - Found in: `exp.rs`
+- **`checked_interval_to_micro_second`** - Found in: `tumble.rs`
+- **`checked_ln`** - Found in: `exp.rs`
+- **`checked_log10`** - Found in: `exp.rs`
+- **`checked_mul`** - Found in: `arithmetic_op.rs`, `tumble.rs`
+- **`checked_mul_int`** - Found in: `arithmetic_op.rs`
+- **`checked_neg`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`
+- **`checked_powd`** - Found in: `arithmetic_op.rs`
+- **`checked_rem`** - Found in: `arithmetic_op.rs`, `tumble.rs`
+- **`checked_shl`** - Found in: `bitwise_op.rs`
+- **`checked_shr`** - Found in: `bitwise_op.rs`
+- **`checked_sub`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`, `trim_array.rs`, `tumble.rs`
+- **`checked_sub_signed`** - Found in: `arithmetic_op.rs`
+- **`child_idx`** - Found in: `coalesce.rs`
+- **`children_array`** - Found in: `coalesce.rs`
+- **`chr`** - Found in: `string.rs`
+- **`chrono_tmpl`** - Found in: `to_char.rs`
+- **`chrono_tz`** - Found in: `timestamptz.rs`
+- **`clone`** - Found in: `vnode.rs`, `cmp.rs`, `coalesce.rs`, `field.rs`, `in_.rs` (and 3 more)
+- **`cloned`** - Found in: `split_part.rs`, `cmp.rs`, `cast.rs`
+- **`cmp`** - Found in: `split_part.rs`
+- **`coalesce`** - Found in: `coalesce.rs`
+- **`code_bytes`** - Found in: `hmac.rs`
+- **`col_name`** - Found in: `cmp.rs`
+- **`collect`** - Found in: `vnode.rs`, `substr.rs`, `array_contain.rs`, `in_.rs`, `array.rs` (and 1 more)
+- **`collect_vec`** - Found in: `vnode.rs`, `cast.rs`
+- **`column_at`** - Found in: `concat.rs`, `cmp.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs` (and 6 more)
+- **`compile`** - Found in: `to_char.rs`, `to_timestamp.rs`
+- **`compile_for_interval`** - Found in: `to_char.rs`
+- **`compile_inner`** - Found in: `to_char.rs`
+- **`compile_pattern_to_chrono`** - Found in: `to_char.rs`
+- **`compute`** - Found in: `md5.rs`
+- **`compute_chunk`** - Found in: `vnode.rs`
+- **`compute_row`** - Found in: `vnode.rs`
+- **`compute_xx`** - Found in: `vnode.rs`
+- **`concat`** - Found in: `concat.rs`, `jsonb_record.rs`, `array.rs`
+- **`concat_op`** - Found in: `mod.rs`, `concat_op.rs`
+- **`concat_ws`** - Found in: `mod.rs`, `concat_ws.rs`
+- **`const`** - Found in: `date_trunc.rs`
+- **`constant_lookup`** - Found in: `case.rs`
+- **`constant_time_eq`** - Found in: `cmp.rs`
+- **`contains`** - Found in: `vnode.rs`, `trigonometric.rs`, `regexp.rs`, `string.rs`, `array_contain.rs` (and 3 more)
+- **`contains_key`** - Found in: `jsonb_set.rs`, `jsonb_delete.rs`
+- **`context`** - Found in: `vnode.rs`, `test_license.rs`
+- **`convert_args`** - Found in: `substr.rs`
+- **`convert_from`** - Found in: `encdec.rs`
+- **`convert_to`** - Found in: `encdec.rs`
+- **`copied`** - Found in: `substr.rs`
+- **`cos`** - Found in: `trigonometric.rs`
+- **`cos_f64`** - Found in: `trigonometric.rs`
+- **`cosd`** - Found in: `trigonometric.rs`
+- **`cosd_0_to_60`** - Found in: `trigonometric.rs`
+- **`cosd_f64`** - Found in: `trigonometric.rs`
+- **`cosd_q1`** - Found in: `trigonometric.rs`
+- **`cosh`** - Found in: `trigonometric.rs`
+- **`cosh_f64`** - Found in: `trigonometric.rs`
+- **`cot`** - Found in: `trigonometric.rs`
+- **`cot_f64`** - Found in: `trigonometric.rs`
+- **`cotd`** - Found in: `trigonometric.rs`
+- **`cotd_45`** - Found in: `trigonometric.rs`
+- **`cotd_f64`** - Found in: `trigonometric.rs`
+- **`coth`** - Found in: `trigonometric.rs`
+- **`coth_f64`** - Found in: `trigonometric.rs`
+- **`count`** - Found in: `position.rs`, `length.rs`, `overlay.rs`, `string.rs`
+- **`create_array_builder`** - Found in: `coalesce.rs`, `case.rs`
+- **`create_if_missing`** - Found in: `jsonb_set.rs`
+- **`crypt_key`** - Found in: `encrypt.rs`
+- **`curr_epoch`** - Found in: `proctime.rs`
+
+### D
+
+- **`DataChunk`** - Found in: `concat.rs`, `vnode.rs`, `cmp.rs`, `coalesce.rs`, `array_transform.rs` (and 8 more)
+- **`DataChunkTestExt`** - Found in: `concat.rs`, `vnode.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs` (and 6 more)
+- **`DataType`** - Found in: `vnode.rs`, `to_jsonb.rs`, `coalesce.rs`, `array_length.rs`, `array_transform.rs` (and 6 more)
+- **`Date`** - Found in: `to_jsonb.rs`, `make_time.rs`
+- **`DateArray`** - Found in: `cmp.rs`, `cast.rs`
+- **`DateTime`** - Found in: `date_bin.rs`
+- **`DatumRef`** - Found in: `array.rs`
+- **`Decimal`** - Found in: `to_jsonb.rs`
+- **`DecimalArray`** - Found in: `cmp.rs`
+- **`DecimalPowError`** - Found in: `arithmetic_op.rs`
+- **`DefaultOrdered`** - Found in: `array_sort.rs`, `array_min_max.rs`
+- **`DivisionByZero`** - Found in: `arithmetic_op.rs`, `tumble.rs`
+- **`data`** - Found in: `cmp.rs`
+- **`data_bytes`** - Found in: `encdec.rs`
+- **`data_chunk`** - Found in: `cmp.rs`, `in_.rs`, `cast.rs`
+- **`data_type`** - Found in: `array_distinct.rs`, `array_sort.rs`, `array_range_access.rs`, `to_jsonb.rs`, `trim_array.rs` (and 2 more)
+- **`date`** - Found in: `to_jsonb.rs`, `extract.rs`
+- **`date_bin`** - Found in: `date_bin.rs`, `mod.rs`
+- **`date_bin_inner`** - Found in: `date_bin.rs`
+- **`date_bin_ts`** - Found in: `date_bin.rs`
+- **`date_bin_tstz`** - Found in: `date_bin.rs`
+- **`date_date_sub`** - Found in: `arithmetic_op.rs`
+- **`date_int_add`** - Found in: `arithmetic_op.rs`
+- **`date_int_sub`** - Found in: `arithmetic_op.rs`
+- **`date_interval_add`** - Found in: `arithmetic_op.rs`, `cmp.rs`
+- **`date_interval_sub`** - Found in: `arithmetic_op.rs`, `cmp.rs`
+- **`date_part`** - Found in: `extract.rs`
+- **`date_part_from_date`** - Found in: `extract.rs`
+- **`date_part_from_interval`** - Found in: `extract.rs`
+- **`date_part_from_time`** - Found in: `extract.rs`
+- **`date_part_from_timestamp`** - Found in: `extract.rs`
+- **`date_part_from_timestamptz`** - Found in: `extract.rs`
+- **`date_part_from_timestamptz_at_timezone`** - Found in: `extract.rs`
+- **`date_time`** - Found in: `make_time.rs`
+- **`date_time_add`** - Found in: `arithmetic_op.rs`
+- **`date_trunc`** - Found in: `date_trunc.rs`, `mod.rs`
+- **`date_trunc_interval`** - Found in: `date_trunc.rs`
+- **`date_trunc_timestamp`** - Found in: `date_trunc.rs`
+- **`date_trunc_timestamptz_at_timezone`** - Found in: `date_trunc.rs`
+- **`date_wrapper`** - Found in: `arithmetic_op.rs`
+- **`datum_at`** - Found in: `concat.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs`, `format.rs` (and 4 more)
+- **`datum_ref`** - Found in: `cast.rs`
+- **`day`** - Found in: `extract.rs`, `tumble.rs`
+- **`days`** - Found in: `to_char.rs`, `arithmetic_op.rs`, `timestamptz.rs`, `date_bin.rs`, `tumble.rs`
+- **`days_field`** - Found in: `to_char.rs`, `extract.rs`
+- **`debug_assert`** - Found in: `regexp.rs`
+- **`debug_struct`** - Found in: `to_char.rs`, `encrypt.rs`
+- **`dec`** - Found in: `arithmetic_op.rs`, `cmp.rs`, `round.rs`
+- **`decimal_abs`** - Found in: `arithmetic_op.rs`
+- **`decimal_min_scale`** - Found in: `arithmetic_op.rs`
+- **`decimal_scale`** - Found in: `arithmetic_op.rs`
+- **`decimal_trim_scale`** - Found in: `arithmetic_op.rs`
+- **`decode`** - Found in: `encdec.rs`
+- **`decrypt`** - Found in: `encrypt.rs`
+- **`decrypt_wrapper`** - Found in: `encrypt.rs`
+- **`default`** - Found in: `array_sum.rs`, `split_part.rs`, `to_jsonb.rs`, `extract.rs`, `regexp.rs`
+- **`default_window_start`** - Found in: `tumble.rs`
+- **`define_unit`** - Found in: `extract.rs`
+- **`defined`** - Found in: `jsonb_record.rs`
+- **`degrees`** - Found in: `trigonometric.rs`
+- **`degrees_f64`** - Found in: `trigonometric.rs`
+- **`delete`** - Found in: `array.rs`
+- **`delimiter_expr`** - Found in: `split_part.rs`
+- **`delta_usecs`** - Found in: `timestamptz.rs`
+- **`derive`** - Found in: `vnode.rs`, `coalesce.rs`, `extract.rs`, `encrypt.rs`, `array_transform.rs` (and 5 more)
+- **`dest_encoding`** - Found in: `encdec.rs`
+- **`digest`** - Found in: `sha.rs`
+- **`display`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`
+- **`div_euclid`** - Found in: `date_bin.rs`
+- **`div_float`** - Found in: `arithmetic_op.rs`
+- **`divide`** - Found in: `arithmetic_op.rs`
+- **`do_test`** - Found in: `round.rs`
+
+### E
+
+- **`EpochPair`** - Found in: `proctime.rs`
+- **`Err`** - Found in: `vnode.rs`, `jsonb_build.rs`, `split_part.rs`, `jsonb_path.rs`, `to_char.rs` (and 25 more)
+- **`Error`** - Found in: `format.rs`
+- **`ErrorStack`** - Found in: `encrypt.rs`
+- **`EvalError`** - Found in: `jsonb_path.rs`
+- **`Exponential_definitions`** - Found in: `trigonometric.rs`
+- **`ExprError`** - Found in: `array_sum.rs`, `jsonb_info.rs`, `jsonb_build.rs`, `split_part.rs`, `jsonb_path.rs` (and 37 more)
+- **`ExpressionBoxExt`** - Found in: `cast.rs`
+- **`early`** - Found in: `jsonb_delete.rs`
+- **`east_secs`** - Found in: `extract.rs`
+- **`elem_from`** - Found in: `array_replace.rs`
+- **`elem_to`** - Found in: `array_replace.rs`
+- **`elem_type`** - Found in: `to_jsonb.rs`
+- **`element_data_type`** - Found in: `array_to_string.rs`
+- **`else_clause`** - Found in: `case.rs`
+- **`else_expr`** - Found in: `case.rs`
+- **`else_res`** - Found in: `case.rs`
+- **`empty`** - Found in: `array_range_access.rs`, `string_to_array.rs`, `cast.rs`
+- **`empty_flag`** - Found in: `regexp.rs`
+- **`enable_padding`** - Found in: `encrypt.rs`
+- **`enabled`** - Found in: `regexp.rs`
+- **`encode`** - Found in: `md5.rs`, `hmac.rs`, `encdec.rs`
+- **`encode_bytes_base64`** - Found in: `encdec.rs`
+- **`encode_bytes_escape`** - Found in: `encdec.rs`
+- **`encodings`** - Found in: `string.rs`
+- **`encrypt`** - Found in: `encrypt.rs`
+- **`encrypt_testcase`** - Found in: `encrypt.rs`
+- **`encrypt_wrapper`** - Found in: `encrypt.rs`
+- **`end`** - Found in: `regexp.rs`
+- **`end_array`** - Found in: `jsonb_build.rs`, `jsonb_set.rs`, `to_jsonb.rs`, `jsonb_delete.rs`
+- **`end_object`** - Found in: `jsonb_build.rs`, `jsonb_object.rs`, `jsonb_set.rs`, `to_jsonb.rs`, `jsonb_delete.rs`
+- **`ensure_date`** - Found in: `extract.rs`
+- **`ensure_interval`** - Found in: `extract.rs`
+- **`ensure_time`** - Found in: `extract.rs`
+- **`ensure_timestamp`** - Found in: `extract.rs`
+- **`ensure_timestamptz`** - Found in: `extract.rs`
+- **`ensure_timestamptz_at_timezone`** - Found in: `extract.rs`
+- **`entry`** - Found in: `translate.rs`
+- **`enumerate`** - Found in: `jsonb_build.rs`, `split_part.rs`, `cmp.rs`, `jsonb_set.rs`, `array_positions.rs` (and 4 more)
+- **`epoch_in_micros`** - Found in: `extract.rs`
+- **`eq_ignore_ascii_case`** - Found in: `extract.rs`
+- **`equal`** - Found in: `cmp.rs`
+- **`err`** - Found in: `int256.rs`
+- **`err_logarithm_input`** - Found in: `exp.rs`
+- **`err_pow_negative_fract`** - Found in: `arithmetic_op.rs`
+- **`err_pow_zero_negative`** - Found in: `arithmetic_op.rs`
+- **`error`** - Found in: `encrypt.rs`, `format.rs`
+- **`errors`** - Found in: `array.rs`
+- **`esc_text`** - Found in: `similar_to_escape.rs`
+- **`eval`** - Found in: `concat.rs`, `vnode.rs`, `cmp.rs`, `coalesce.rs`, `encrypt.rs` (and 9 more)
+- **`eval_const`** - Found in: `vnode.rs`, `field.rs`, `case.rs`
+- **`eval_error`** - Found in: `jsonb_path.rs`
+- **`eval_fallback`** - Found in: `case.rs`
+- **`eval_inner`** - Found in: `encrypt.rs`
+- **`eval_result`** - Found in: `case.rs`
+- **`eval_row`** - Found in: `concat.rs`, `vnode.rs`, `cmp.rs`, `coalesce.rs`, `array_transform.rs` (and 7 more)
+- **`exists`** - Found in: `jsonb_path.rs`, `in_.rs`
+- **`exists_with_vars`** - Found in: `jsonb_path.rs`
+- **`exp`** - Found in: `exp.rs`
+- **`exp_decimal`** - Found in: `exp.rs`
+- **`exp_f64`** - Found in: `exp.rs`
+- **`expand`** - Found in: `regexp.rs`
+- **`expect`** - Found in: `to_char.rs`, `cmp.rs`, `hmac.rs`, `in_.rs`
+- **`expected_output`** - Found in: `round.rs`
+- **`expr_context`** - Found in: `vnode.rs`, `make_time.rs`
+- **`expr_node`** - Found in: `cmp.rs`, `cast.rs`
+- **`extract`** - Found in: `extract.rs`
+- **`extract_from_date`** - Found in: `extract.rs`
+- **`extract_from_datelike`** - Found in: `extract.rs`
+- **`extract_from_interval`** - Found in: `extract.rs`
+- **`extract_from_time`** - Found in: `extract.rs`
+- **`extract_from_timelike`** - Found in: `extract.rs`
+- **`extract_from_timestamp`** - Found in: `extract.rs`
+- **`extract_from_timestamptz`** - Found in: `extract.rs`
+- **`extract_from_timestamptz_at_timezone`** - Found in: `extract.rs`
+
+### F
+
+- **`FIXME`** - Found in: `jsonb_record.rs`
+- **`FieldExpression`** - Found in: `field.rs`
+- **`Fixed`** - Found in: `to_char.rs`
+- **`FixedOffset`** - Found in: `date_trunc.rs`
+- **`Float32`** - Found in: `to_jsonb.rs`
+- **`Float64`** - Found in: `to_jsonb.rs`
+- **`FloatExt`** - Found in: `arithmetic_op.rs`, `trigonometric.rs`, `make_time.rs`, `exp.rs`
+- **`FloatUnderflow`** - Found in: `exp.rs`
+- **`FnOnce`** - Found in: `arithmetic_op.rs`, `bitwise_op.rs`
+- **`FooBar`** - Found in: `string.rs`
+- **`Formatter`** - Found in: `format.rs`
+- **`FormatterNode`** - Found in: `format.rs`
+- **`FromBinary`** - Found in: `cast.rs`
+- **`FromIterator`** - Found in: `cmp.rs`
+- **`FromStr`** - Found in: `arithmetic_op.rs`, `cmp.rs`, `round.rs`, `extract.rs`, `regexp.rs` (and 2 more)
+- **`FuncCall`** - Found in: `field.rs`
+- **`FutureExt`** - Found in: `in_.rs`, `cast.rs`
+- **`f64_sec_to_timestamptz`** - Found in: `timestamptz.rs`
+- **`failed_result`** - Found in: `int256.rs`
+- **`fancy_regex`** - Found in: `regexp.rs`
+- **`field`** - Found in: `to_char.rs`, `encrypt.rs`, `field.rs`
+- **`field_at`** - Found in: `field.rs`
+- **`field_name`** - Found in: `to_jsonb.rs`
+- **`field_type`** - Found in: `to_jsonb.rs`
+- **`fields`** - Found in: `field.rs`
+- **`fill_len`** - Found in: `string.rs`
+- **`filter`** - Found in: `array_positions.rs`, `jsonb_delete.rs`, `array_remove.rs`
+- **`filter_map`** - Found in: `translate.rs`
+- **`finalize`** - Found in: `encrypt.rs`, `hmac.rs`
+- **`find`** - Found in: `position.rs`, `replace.rs`
+- **`finish`** - Found in: `vnode.rs`, `jsonb_build.rs`, `to_char.rs`, `jsonb_object.rs`, `jsonb_set.rs` (and 7 more)
+- **`fix`** - Found in: `date_trunc.rs`, `extract.rs`
+- **`fixed_length`** - Found in: `cast.rs`
+- **`flat_map`** - Found in: `array_concat.rs`, `array_flatten.rs`
+- **`flatten`** - Found in: `concat.rs`, `array_sum.rs`, `jsonb_contains.rs`, `cmp.rs`, `array_to_string.rs` (and 8 more)
+- **`flatten_input`** - Found in: `array_transform.rs`
+- **`flatten_len`** - Found in: `array_transform.rs`
+- **`float_abs`** - Found in: `arithmetic_op.rs`
+- **`float_interval_mul`** - Found in: `arithmetic_op.rs`
+- **`floor`** - Found in: `round.rs`
+- **`floor_decimal`** - Found in: `round.rs`
+- **`floor_f64`** - Found in: `round.rs`
+- **`fmt`** - Found in: `to_char.rs`, `to_jsonb.rs`, `encrypt.rs`
+- **`foo_bar`** - Found in: `string.rs`
+- **`for`** - Found in: `concat.rs`, `jsonb_build.rs`, `split_part.rs`, `upper.rs`, `trim.rs` (and 30 more)
+- **`for_each`** - Found in: `vnode.rs`, `timestamptz.rs`, `string.rs`, `case.rs`
+- **`force_str`** - Found in: `jsonb_access.rs`
+- **`format`** - Found in: `format.rs`
+- **`format_args`** - Found in: `to_jsonb.rs`
+- **`format_inner`** - Found in: `to_char.rs`
+- **`format_type`** - Found in: `mod.rs`, `format_type.rs`
+- **`format_with_items`** - Found in: `to_char.rs`
+- **`fract`** - Found in: `arithmetic_op.rs`
+- **`from`** - Found in: `vnode.rs`, `arithmetic_op.rs`, `jsonb_concat.rs`, `jsonb_set.rs`, `round.rs` (and 9 more)
+- **`from_be_bytes`** - Found in: `cast.rs`
+- **`from_datum_iter`** - Found in: `array_distinct.rs`, `array_sort.rs`, `array_range_access.rs`, `array_concat.rs`, `trim_array.rs` (and 4 more)
+- **`from_entries`** - Found in: `cast.rs`
+- **`from_hms_micro_opt`** - Found in: `make_time.rs`
+- **`from_hms_nano_opt`** - Found in: `make_time.rs`
+- **`from_i128_with_scale`** - Found in: `extract.rs`
+- **`from_iter`** - Found in: `array_distinct.rs`, `cmp.rs`, `array_access.rs`, `array_contain.rs`, `cast.rs`
+- **`from_json`** - Found in: `jsonb_access.rs`
+- **`from_micros`** - Found in: `timestamptz.rs`, `date_trunc.rs`, `date_bin.rs`, `delay.rs`, `tumble.rs`
+- **`from_millis`** - Found in: `proctime.rs`, `tumble.rs`
+- **`from_minutes`** - Found in: `tumble.rs`
+- **`from_month`** - Found in: `arithmetic_op.rs`
+- **`from_month_day_usec`** - Found in: `to_char.rs`, `arithmetic_op.rs`, `timestamptz.rs`, `tumble.rs`
+- **`from_num_days_from_ce_uncheck`** - Found in: `cmp.rs`, `cast.rs`
+- **`from_oid`** - Found in: `format_type.rs`
+- **`from_pattern`** - Found in: `regexp.rs`
+- **`from_pattern_flags`** - Found in: `regexp.rs`
+- **`from_pattern_flags_for_count`** - Found in: `regexp.rs`
+- **`from_pattern_replacement`** - Found in: `regexp.rs`
+- **`from_pattern_replacement_flags`** - Found in: `regexp.rs`
+- **`from_pretty`** - Found in: `concat.rs`, `vnode.rs`, `cmp.rs`, `coalesce.rs`, `array_transform.rs` (and 7 more)
+- **`from_secs_f64`** - Found in: `delay.rs`
+- **`from_str`** - Found in: `jsonb_info.rs`, `arithmetic_op.rs`, `cmp.rs`, `round.rs`, `replace.rs` (and 4 more)
+- **`from_str_hex`** - Found in: `int256.rs`
+- **`from_timestamp_micros`** - Found in: `date_bin.rs`
+- **`from_timestamp_uncheck`** - Found in: `tumble.rs`
+- **`from_u32`** - Found in: `string.rs`, `encdec.rs`
+- **`from_utf8`** - Found in: `encdec.rs`
+- **`from_ymd`** - Found in: `cmp.rs`
+- **`from_ymd_opt`** - Found in: `to_char.rs`, `make_time.rs`
+- **`from_ymd_uncheck`** - Found in: `arithmetic_op.rs`, `tumble.rs`, `cast.rs`
+- **`full_angle`** - Found in: `trigonometric.rs`
+- **`func_call_node`** - Found in: `field.rs`
+- **`function`** - Found in: `concat.rs`, `array_sum.rs`, `jsonb_info.rs`, `array_distinct.rs`, `jsonb_build.rs` (and 70 more)
+- **`function_inet`** - Found in: `inet.rs`
+- **`futures_util`** - Found in: `in_.rs`, `cast.rs`
+
+### G
+
+- **`GreaterThan`** - Found in: `cmp.rs`
+- **`GreaterThanOrEqual`** - Found in: `cmp.rs`
+- **`gen_test_data`** - Found in: `cmp.rs`
+- **`general_abs`** - Found in: `arithmetic_op.rs`
+- **`general_add`** - Found in: `arithmetic_op.rs`
+- **`general_atm`** - Found in: `arithmetic_op.rs`
+- **`general_bitand`** - Found in: `bitwise_op.rs`
+- **`general_bitnot`** - Found in: `bitwise_op.rs`
+- **`general_bitor`** - Found in: `bitwise_op.rs`
+- **`general_bitxor`** - Found in: `bitwise_op.rs`
+- **`general_div`** - Found in: `arithmetic_op.rs`
+- **`general_eq`** - Found in: `cmp.rs`
+- **`general_ge`** - Found in: `cmp.rs`
+- **`general_gt`** - Found in: `cmp.rs`
+- **`general_is_distinct_from`** - Found in: `cmp.rs`
+- **`general_is_not_distinct_from`** - Found in: `cmp.rs`
+- **`general_le`** - Found in: `cmp.rs`
+- **`general_lt`** - Found in: `cmp.rs`
+- **`general_mod`** - Found in: `arithmetic_op.rs`
+- **`general_mul`** - Found in: `arithmetic_op.rs`
+- **`general_ne`** - Found in: `cmp.rs`
+- **`general_neg`** - Found in: `arithmetic_op.rs`
+- **`general_shift`** - Found in: `bitwise_op.rs`
+- **`general_shl`** - Found in: `bitwise_op.rs`
+- **`general_shr`** - Found in: `bitwise_op.rs`
+- **`general_sub`** - Found in: `arithmetic_op.rs`
+- **`general_to_text`** - Found in: `cast.rs`
+- **`general_variadic_greatest`** - Found in: `cmp.rs`
+- **`general_variadic_least`** - Found in: `cmp.rs`
+- **`generate_series`** - Found in: `array_positions.rs`
+- **`get`** - Found in: `jsonb_contains.rs`, `jsonb_object.rs`, `jsonb_set.rs`, `array_access.rs`, `translate.rs` (and 6 more)
+- **`get_or_insert`** - Found in: `to_timestamp.rs`
+- **`get_window_start`** - Found in: `tumble.rs`
+- **`get_window_start_with_offset`** - Found in: `tumble.rs`
+- **`greater_than`** - Found in: `cmp.rs`
+- **`greater_than_or_equal`** - Found in: `cmp.rs`
+- **`greatest`** - Found in: `cmp.rs`
+
+### H
+
+- **`HashMap`** - Found in: `translate.rs`, `case.rs`
+- **`HashSet`** - Found in: `array_contain.rs`, `in_.rs`, `jsonb_delete.rs`
+- **`HelloWorld`** - Found in: `format.rs`
+- **`half_pi`** - Found in: `trigonometric.rs`
+- **`hex_to_int256`** - Found in: `int256.rs`
+- **`hmac`** - Found in: `hmac.rs`
+- **`hmac_sha1`** - Found in: `hmac.rs`
+- **`hmac_sha256`** - Found in: `hmac.rs`
+- **`hour`** - Found in: `extract.rs`, `tumble.rs`
+- **`hours`** - Found in: `timestamptz.rs`
+- **`hours_field`** - Found in: `to_char.rs`, `extract.rs`
+
+### I
+
+- **`IgnoredAny`** - Found in: `jsonb_info.rs`
+- **`InExpression`** - Found in: `in_.rs`
+- **`InputRef`** - Found in: `vnode.rs`, `field.rs`
+- **`InputRefExpression`** - Found in: `cast.rs`
+- **`Int16`** - Found in: `to_jsonb.rs`
+- **`Int256`** - Found in: `to_jsonb.rs`
+- **`Int32`** - Found in: `to_jsonb.rs`
+- **`Int64`** - Found in: `to_jsonb.rs`
+- **`Internal`** - Found in: `to_char.rs`, `timestamptz.rs`, `test_license.rs`
+- **`Interval`** - Found in: `to_jsonb.rs`
+- **`IntervalArray`** - Found in: `cmp.rs`
+- **`IntervalTestExt`** - Found in: `arithmetic_op.rs`, `cmp.rs`, `tumble.rs`
+- **`IntoOrdered`** - Found in: `timestamptz.rs`
+- **`InvalidParam`** - Found in: `jsonb_info.rs`, `jsonb_build.rs`, `split_part.rs`, `jsonb_path.rs`, `to_char.rs` (and 22 more)
+- **`IsNegative`** - Found in: `arithmetic_op.rs`
+- **`IsoDow`** - Found in: `extract.rs`
+- **`IsoWeek`** - Found in: `to_char.rs`
+- **`IsoYear`** - Found in: `to_char.rs`, `extract.rs`
+- **`ident`** - Found in: `cast.rs`
+- **`index`** - Found in: `jsonb_delete.rs`
+- **`inet_aton`** - Found in: `inet.rs`
+- **`inet_ntoa`** - Found in: `inet.rs`
+- **`inference`** - Found in: `vnode.rs`, `timestamptz.rs`
+- **`infinity`** - Found in: `exp.rs`
+- **`init_vis`** - Found in: `coalesce.rs`
+- **`initcap`** - Found in: `string.rs`
+- **`inline`** - Found in: `to_char.rs`, `arithmetic_op.rs`, `timestamptz.rs`, `bitwise_op.rs`, `to_timestamp.rs` (and 1 more)
+- **`inner_array`** - Found in: `array_flatten.rs`
+- **`inner_elem_type`** - Found in: `array_flatten.rs`
+- **`inner_err`** - Found in: `timestamptz.rs`
+- **`inner_type`** - Found in: `array_flatten.rs`
+- **`input_array`** - Found in: `in_.rs`
+- **`input_len`** - Found in: `case.rs`
+- **`input_vis`** - Found in: `case.rs`
+- **`input_x`** - Found in: `trigonometric.rs`
+- **`input_y`** - Found in: `trigonometric.rs`
+- **`inputs`** - Found in: `trigonometric.rs`
+- **`insert`** - Found in: `case.rs`, `array.rs`
+- **`instant_local`** - Found in: `timestamptz.rs`, `date_trunc.rs`, `to_jsonb.rs`, `extract.rs`
+- **`int256_abs`** - Found in: `arithmetic_op.rs`
+- **`int256_neg`** - Found in: `arithmetic_op.rs`
+- **`int_date_add`** - Found in: `arithmetic_op.rs`
+- **`int_interval_mul`** - Found in: `arithmetic_op.rs`
+- **`int_to_bool`** - Found in: `cast.rs`
+- **`integer_cast_to_bool`** - Found in: `cast.rs`
+- **`interval_date_add`** - Found in: `arithmetic_op.rs`
+- **`interval_float_div`** - Found in: `arithmetic_op.rs`
+- **`interval_float_mul`** - Found in: `arithmetic_op.rs`
+- **`interval_int_mul`** - Found in: `arithmetic_op.rs`
+- **`interval_time_add`** - Found in: `arithmetic_op.rs`
+- **`interval_timestamp_add`** - Found in: `arithmetic_op.rs`
+- **`interval_timestamptz_add_legacy`** - Found in: `timestamptz.rs`
+- **`interval_to_char`** - Found in: `to_char.rs`
+- **`interval_to_micro_second`** - Found in: `tumble.rs`
+- **`into`** - Found in: `array_sum.rs`, `jsonb_info.rs`, `vnode.rs`, `jsonb_build.rs`, `split_part.rs` (and 43 more)
+- **`into_array`** - Found in: `array_transform.rs`
+- **`into_bool`** - Found in: `case.rs`
+- **`into_boxed_str`** - Found in: `inet.rs`, `cast.rs`
+- **`into_bytes`** - Found in: `hmac.rs`
+- **`into_inner`** - Found in: `array.rs`, `cast.rs`
+- **`into_int16`** - Found in: `vnode.rs`
+- **`into_int32`** - Found in: `vnode.rs`, `field.rs`
+- **`into_iter`** - Found in: `vnode.rs`, `jsonb_path.rs`, `jsonb_concat.rs`, `array_concat.rs`, `in_.rs` (and 1 more)
+- **`into_kv`** - Found in: `array.rs`
+- **`into_list`** - Found in: `jsonb_object.rs`, `array_transform.rs`, `array.rs`, `array_flatten.rs`, `cast.rs`
+- **`into_ordered`** - Found in: `timestamptz.rs`
+- **`into_owned`** - Found in: `jsonb_path.rs`
+- **`into_owned_row`** - Found in: `case.rs`
+- **`into_ref`** - Found in: `cmp.rs`, `cast.rs`
+- **`into_remainder`** - Found in: `case.rs`
+- **`into_scalar_impl`** - Found in: `array.rs`, `cast.rs`
+- **`into_utf8`** - Found in: `jsonb_contains.rs`, `jsonb_object.rs`, `jsonb_set.rs`, `jsonb_access.rs`, `jsonb_delete.rs`
+- **`invalid_field_error`** - Found in: `date_trunc.rs`
+- **`invalid_pattern_err`** - Found in: `to_char.rs`
+- **`invalid_unit`** - Found in: `extract.rs`
+- **`is_array`** - Found in: `jsonb_access.rs`, `array_flatten.rs`
+- **`is_boolean`** - Found in: `jsonb_path.rs`
+- **`is_date_unit`** - Found in: `extract.rs`
+- **`is_distinct_from`** - Found in: `cmp.rs`
+- **`is_empty`** - Found in: `split_part.rs`, `replace.rs`, `regexp.rs`, `format.rs`, `string_to_array.rs` (and 2 more)
+- **`is_err`** - Found in: `arithmetic_op.rs`, `array_positions.rs`, `similar_to_escape.rs`, `encrypt.rs`, `substr.rs` (and 2 more)
+- **`is_false`** - Found in: `cmp.rs`
+- **`is_finite`** - Found in: `arithmetic_op.rs`, `make_time.rs`
+- **`is_infinite`** - Found in: `arithmetic_op.rs`, `trigonometric.rs`, `exp.rs`
+- **`is_interval_unit`** - Found in: `extract.rs`
+- **`is_json`** - Found in: `jsonb_info.rs`
+- **`is_json_type`** - Found in: `jsonb_info.rs`
+- **`is_json_value`** - Found in: `jsonb_info.rs`
+- **`is_jsonb_null`** - Found in: `jsonb_access.rs`
+- **`is_match`** - Found in: `regexp.rs`
+- **`is_nan`** - Found in: `arithmetic_op.rs`, `trigonometric.rs`, `to_jsonb.rs`, `exp.rs`
+- **`is_negative`** - Found in: `arithmetic_op.rs`
+- **`is_none`** - Found in: `array_sum.rs`, `cmp.rs`, `regexp.rs`, `to_timestamp.rs`, `in_.rs` (and 1 more)
+- **`is_not_distinct_from`** - Found in: `cmp.rs`
+- **`is_not_false`** - Found in: `cmp.rs`
+- **`is_not_null`** - Found in: `cmp.rs`
+- **`is_not_true`** - Found in: `cmp.rs`
+- **`is_null`** - Found in: `jsonb_path.rs`, `cmp.rs`
+- **`is_object`** - Found in: `jsonb_access.rs`
+- **`is_ok`** - Found in: `jsonb_info.rs`, `encdec.rs`
+- **`is_ok_and`** - Found in: `jsonb_info.rs`
+- **`is_positive`** - Found in: `delay.rs`
+- **`is_scalar`** - Found in: `jsonb_set.rs`, `jsonb_delete.rs`
+- **`is_set`** - Found in: `coalesce.rs`
+- **`is_sign_negative`** - Found in: `make_time.rs`, `exp.rs`
+- **`is_some`** - Found in: `jsonb_contains.rs`, `cmp.rs`, `coalesce.rs`, `similar_to_escape.rs`, `regexp.rs` (and 1 more)
+- **`is_some_and`** - Found in: `jsonb_contains.rs`, `similar_to_escape.rs`, `case.rs`
+- **`is_time_unit`** - Found in: `extract.rs`
+- **`is_timestamp_unit`** - Found in: `extract.rs`
+- **`is_timestamptz_at_timezone_unit`** - Found in: `extract.rs`
+- **`is_timestamptz_unit`** - Found in: `extract.rs`
+- **`is_true`** - Found in: `cmp.rs`
+- **`is_whitespace`** - Found in: `string.rs`
+- **`is_zero`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`, `exp.rs`
+- **`iso_week`** - Found in: `to_char.rs`, `extract.rs`
+- **`iso_year`** - Found in: `to_char.rs`
+- **`iter`** - Found in: `concat.rs`, `array_sum.rs`, `array_distinct.rs`, `vnode.rs`, `jsonb_build.rs` (and 34 more)
+- **`iter_fields_ref`** - Found in: `to_jsonb.rs`, `cast.rs`
+- **`iter_ones`** - Found in: `coalesce.rs`, `case.rs`
+- **`iter_util`** - Found in: `concat.rs`, `jsonb_build.rs`, `jsonb_object.rs`, `timestamptz.rs`, `to_jsonb.rs` (and 9 more)
+
+### J
+
+- **`JsonPath`** - Found in: `jsonb_path.rs`
+- **`Jsonb`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`
+- **`JsonbRef`** - Found in: `jsonb_info.rs`, `jsonb_path.rs`, `jsonb_contains.rs`, `jsonb_concat.rs`, `jsonb_set.rs` (and 5 more)
+- **`JsonbVal`** - Found in: `jsonb_build.rs`, `jsonb_path.rs`, `jsonb_concat.rs`, `jsonb_object.rs`, `jsonb_set.rs` (and 3 more)
+- **`join`** - Found in: `inet.rs`
+- **`jsonb_access`** - Found in: `jsonb_access.rs`, `mod.rs`
+- **`jsonb_access_str`** - Found in: `jsonb_access.rs`
+- **`jsonb_array_element`** - Found in: `jsonb_access.rs`
+- **`jsonb_array_element_str`** - Found in: `jsonb_access.rs`
+- **`jsonb_array_length`** - Found in: `jsonb_info.rs`
+- **`jsonb_build`** - Found in: `mod.rs`
+- **`jsonb_build_array`** - Found in: `jsonb_build.rs`
+- **`jsonb_build_object`** - Found in: `jsonb_build.rs`
+- **`jsonb_concat`** - Found in: `jsonb_concat.rs`, `mod.rs`
+- **`jsonb_contained`** - Found in: `jsonb_contains.rs`
+- **`jsonb_contains`** - Found in: `jsonb_contains.rs`, `mod.rs`
+- **`jsonb_delete`** - Found in: `mod.rs`
+- **`jsonb_delete_path`** - Found in: `jsonb_delete.rs`
+- **`jsonb_exists`** - Found in: `jsonb_contains.rs`
+- **`jsonb_exists_all`** - Found in: `jsonb_contains.rs`
+- **`jsonb_exists_any`** - Found in: `jsonb_contains.rs`
+- **`jsonb_extract_path`** - Found in: `jsonb_access.rs`
+- **`jsonb_extract_path_text`** - Found in: `jsonb_access.rs`
+- **`jsonb_info`** - Found in: `mod.rs`
+- **`jsonb_map`** - Found in: `jsonb_record.rs`
+- **`jsonb_object`** - Found in: `jsonb_object.rs`, `mod.rs`
+- **`jsonb_object_1d`** - Found in: `jsonb_object.rs`
+- **`jsonb_object_2d`** - Found in: `jsonb_object.rs`
+- **`jsonb_object_field`** - Found in: `jsonb_access.rs`
+- **`jsonb_object_field_str`** - Found in: `jsonb_access.rs`
+- **`jsonb_object_kv`** - Found in: `jsonb_object.rs`
+- **`jsonb_path`** - Found in: `mod.rs`
+- **`jsonb_path_exists`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_exists2`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_exists3`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_exists4`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_match`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_match2`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_match3`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_match4`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query2`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query3`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query4`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_array`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_array2`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_array3`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_array4`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_first`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_first2`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_first3`** - Found in: `jsonb_path.rs`
+- **`jsonb_path_query_first4`** - Found in: `jsonb_path.rs`
+- **`jsonb_populate_map`** - Found in: `jsonb_record.rs`
+- **`jsonb_populate_record`** - Found in: `jsonb_record.rs`
+- **`jsonb_populate_recordset`** - Found in: `jsonb_record.rs`
+- **`jsonb_pretty`** - Found in: `jsonb_info.rs`
+- **`jsonb_record`** - Found in: `mod.rs`
+- **`jsonb_remove`** - Found in: `jsonb_delete.rs`
+- **`jsonb_remove_index`** - Found in: `jsonb_delete.rs`
+- **`jsonb_remove_keys`** - Found in: `jsonb_delete.rs`
+- **`jsonb_set`** - Found in: `jsonb_set.rs`, `mod.rs`
+- **`jsonb_set3`** - Found in: `jsonb_set.rs`
+- **`jsonb_set4`** - Found in: `jsonb_set.rs`
+- **`jsonb_strip_nulls`** - Found in: `jsonb_delete.rs`
+- **`jsonb_to_bool`** - Found in: `cast.rs`
+- **`jsonb_to_number`** - Found in: `cast.rs`
+- **`jsonb_to_record`** - Found in: `jsonb_record.rs`
+- **`jsonb_to_recordset`** - Found in: `jsonb_record.rs`
+- **`jsonb_typeof`** - Found in: `jsonb_info.rs`
+- **`jsonbb_contains`** - Found in: `jsonb_contains.rs`
+- **`jsonbb_remove_path`** - Found in: `jsonb_delete.rs`
+- **`jsonbb_set_path`** - Found in: `jsonb_set.rs`
+- **`jsonbb_strip_nulls`** - Found in: `jsonb_delete.rs`
+- **`justify_hour`** - Found in: `timestamptz.rs`
+
+### K
+
+- **`key`** - Found in: `array.rs`, `jsonb_delete.rs`
+- **`key_len`** - Found in: `encrypt.rs`
+- **`keys_set`** - Found in: `jsonb_delete.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `to_char.rs`, `encrypt.rs`
+- **`Left`** - Found in: `jsonb_build.rs`
+- **`LeftmostLongest`** - Found in: `to_char.rs`
+- **`LessThan`** - Found in: `cmp.rs`
+- **`LessThanOrEqual`** - Found in: `cmp.rs`
+- **`LicenseManager`** - Found in: `test_license.rs`
+- **`List`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`, `array_transform.rs`, `array.rs`
+- **`ListRef`** - Found in: `array_sum.rs`, `array_distinct.rs`, `array_sort.rs`, `jsonb_contains.rs`, `jsonb_object.rs` (and 18 more)
+- **`ListValue`** - Found in: `array_distinct.rs`, `array_sort.rs`, `array_range_access.rs`, `array_concat.rs`, `array_positions.rs` (and 11 more)
+- **`Literal`** - Found in: `to_char.rs`, `format.rs`
+- **`LocalResult`** - Found in: `timestamptz.rs`
+- **`LongMonthName`** - Found in: `to_char.rs`
+- **`LongWeekdayName`** - Found in: `to_char.rs`
+- **`LowerAmPm`** - Found in: `to_char.rs`
+- **`l_name`** - Found in: `cmp.rs`
+- **`lambda_input`** - Found in: `array_transform.rs`
+- **`last_step`** - Found in: `jsonb_set.rs`
+- **`least`** - Found in: `cmp.rs`
+- **`left`** - Found in: `string.rs`
+- **`left_arr`** - Found in: `jsonb_contains.rs`
+- **`left_expected`** - Found in: `string.rs`
+- **`left_expr`** - Found in: `in_.rs`
+- **`left_obj`** - Found in: `jsonb_contains.rs`
+- **`left_val`** - Found in: `jsonb_contains.rs`
+- **`left_writer`** - Found in: `string.rs`
+- **`legal_input`** - Found in: `exp.rs`
+- **`len`** - Found in: `vnode.rs`, `jsonb_build.rs`, `jsonb_path.rs`, `jsonb_object.rs`, `cmp.rs` (and 19 more)
+- **`len_to_retain`** - Found in: `trim_array.rs`
+- **`len_to_trim`** - Found in: `trim_array.rs`
+- **`len_utf8`** - Found in: `string_to_array.rs`
+- **`length`** - Found in: `length.rs`
+- **`less_than`** - Found in: `cmp.rs`
+- **`less_than_or_equal`** - Found in: `cmp.rs`
+- **`let`** - Found in: `concat.rs`, `arithmetic_op.rs`, `cmp.rs`, `array_concat.rs`, `trigonometric.rs` (and 10 more)
+- **`license`** - Found in: `test_license.rs`
+- **`list_all_values`** - Found in: `array_range_access.rs`
+- **`list_cast`** - Found in: `cast.rs`
+- **`ln_decimal`** - Found in: `exp.rs`
+- **`ln_f64`** - Found in: `exp.rs`
+- **`local_minus_utc`** - Found in: `extract.rs`
+- **`log10`** - Found in: `exp.rs`
+- **`log10_decimal`** - Found in: `exp.rs`
+- **`log10_f64`** - Found in: `exp.rs`
+- **`lookup`** - Found in: `case.rs`
+- **`lookup_time_zone`** - Found in: `to_char.rs`, `timestamptz.rs`, `date_trunc.rs`, `extract.rs`
+- **`lower`** - Found in: `lower.rs`
+- **`lpad`** - Found in: `string.rs`
+- **`lpad_fill`** - Found in: `string.rs`
+- **`ltrim`** - Found in: `trim.rs`
+- **`ltrim_characters`** - Found in: `trim.rs`
+
+### M
+
+- **`Map`** - Found in: `to_jsonb.rs`
+- **`MapRef`** - Found in: `jsonb_record.rs`, `to_jsonb.rs`, `array.rs`, `cast.rs`
+- **`MapType`** - Found in: `array.rs`
+- **`MapValue`** - Found in: `jsonb_record.rs`, `array.rs`, `cast.rs`
+- **`MatchKind`** - Found in: `to_char.rs`
+- **`MathematicalOps`** - Found in: `arithmetic_op.rs`
+- **`Mode`** - Found in: `encrypt.rs`
+- **`macro_rules`** - Found in: `similar_to_escape.rs`, `extract.rs`, `cast.rs`
+- **`make_date`** - Found in: `make_time.rs`
+- **`make_naive_date`** - Found in: `make_time.rs`
+- **`make_naive_time`** - Found in: `make_time.rs`
+- **`make_replacement`** - Found in: `regexp.rs`
+- **`make_time`** - Found in: `make_time.rs`, `mod.rs`
+- **`make_timestamp`** - Found in: `make_time.rs`
+- **`make_timestamptz`** - Found in: `make_time.rs`
+- **`make_timestamptz_impl`** - Found in: `make_time.rs`
+- **`make_timestamptz_impl_captured`** - Found in: `make_time.rs`
+- **`make_timestamptz_with_time_zone`** - Found in: `make_time.rs`
+- **`map`** - Found in: `jsonb_info.rs`, `jsonb_path.rs`, `to_char.rs`, `array_sort.rs`, `jsonb_contains.rs` (and 21 more)
+- **`map_access`** - Found in: `array.rs`
+- **`map_cast`** - Found in: `cast.rs`
+- **`map_cat`** - Found in: `array.rs`
+- **`map_contains`** - Found in: `array.rs`
+- **`map_delete`** - Found in: `array.rs`
+- **`map_entries`** - Found in: `array.rs`
+- **`map_err`** - Found in: `jsonb_info.rs`, `jsonb_path.rs`, `to_char.rs`, `arithmetic_op.rs`, `jsonb_set.rs` (and 20 more)
+- **`map_from_entries`** - Found in: `array.rs`
+- **`map_from_entries_type_infer`** - Found in: `array.rs`
+- **`map_from_key_values`** - Found in: `array.rs`
+- **`map_from_key_values_type_infer`** - Found in: `array.rs`
+- **`map_inner`** - Found in: `array_transform.rs`
+- **`map_insert`** - Found in: `array.rs`
+- **`map_keys`** - Found in: `array.rs`
+- **`map_length`** - Found in: `array.rs`
+- **`map_values`** - Found in: `array.rs`
+- **`maps`** - Found in: `trigonometric.rs`
+- **`match`** - Found in: `jsonb_contains.rs`, `jsonb_concat.rs`, `cmp.rs`, `encrypt.rs`, `regexp.rs` (and 2 more)
+- **`match_c`** - Found in: `translate.rs`
+- **`match_chars`** - Found in: `translate.rs`
+- **`match_end`** - Found in: `regexp.rs`
+- **`match_kind`** - Found in: `to_char.rs`
+- **`match_start`** - Found in: `regexp.rs`
+- **`match_str`** - Found in: `translate.rs`
+- **`max`** - Found in: `cmp.rs`, `array_range_access.rs`, `array_positions.rs`, `substr.rs`, `array_min_max.rs`
+- **`max_value`** - Found in: `array_min_max.rs`, `int256.rs`
+- **`md5`** - Found in: `md5.rs`
+- **`md5_from_bytea`** - Found in: `md5.rs`
+- **`microseconds`** - Found in: `arithmetic_op.rs`
+- **`min`** - Found in: `cmp.rs`, `array_range_access.rs`, `round.rs`, `array_min_max.rs`
+- **`min_scale`** - Found in: `arithmetic_op.rs`
+- **`min_value`** - Found in: `array_min_max.rs`, `int256.rs`
+- **`minute`** - Found in: `extract.rs`, `tumble.rs`
+- **`minutes_field`** - Found in: `extract.rs`
+- **`modifier`** - Found in: `format_type.rs`
+- **`modulus`** - Found in: `arithmetic_op.rs`
+- **`month`** - Found in: `extract.rs`, `tumble.rs`
+- **`months`** - Found in: `to_char.rs`, `timestamptz.rs`, `date_bin.rs`, `tumble.rs`
+- **`months_field`** - Found in: `to_char.rs`, `extract.rs`
+- **`mul_float`** - Found in: `arithmetic_op.rs`
+- **`multiply`** - Found in: `arithmetic_op.rs`
+
+### N
+
+- **`NULL`** - Found in: `jsonb_record.rs`
+- **`NaiveDate`** - Found in: `to_char.rs`, `make_time.rs`, `extract.rs`
+- **`NaiveDateTime`** - Found in: `arithmetic_op.rs`, `make_time.rs`, `extract.rs`, `cast.rs`
+- **`NaiveTime`** - Found in: `make_time.rs`, `extract.rs`
+- **`NegativeFract`** - Found in: `arithmetic_op.rs`
+- **`NegativeInf`** - Found in: `arithmetic_op.rs`
+- **`Normalized`** - Found in: `arithmetic_op.rs`
+- **`NotEqual`** - Found in: `cmp.rs`
+- **`NotNullViolation`** - Found in: `cmp.rs`
+- **`NumDaysFromSun`** - Found in: `to_char.rs`
+- **`Numeric`** - Found in: `to_char.rs`
+- **`NumericOutOfRange`** - Found in: `array_sum.rs`, `arithmetic_op.rs`, `timestamptz.rs`, `overlay.rs`, `extract.rs` (and 3 more)
+- **`NumericOverflow`** - Found in: `arithmetic_op.rs`, `round.rs`, `timestamptz.rs`, `cardinality.rs`, `array_length.rs` (and 2 more)
+- **`NumericUnderflow`** - Found in: `arithmetic_op.rs`, `exp.rs`
+- **`naive_date`** - Found in: `make_time.rs`
+- **`naive_date_time`** - Found in: `make_time.rs`
+- **`naive_local`** - Found in: `timestamptz.rs`, `date_trunc.rs`, `extract.rs`
+- **`naive_time`** - Found in: `make_time.rs`
+- **`naive_utc`** - Found in: `date_bin.rs`
+- **`nan`** - Found in: `exp.rs`
+- **`nanos`** - Found in: `extract.rs`
+- **`nanosecond`** - Found in: `extract.rs`
+- **`necessary`** - Found in: `string.rs`
+- **`needs_quotes`** - Found in: `string.rs`
+- **`neg`** - Found in: `arithmetic_op.rs`
+- **`neg_zero`** - Found in: `arithmetic_op.rs`
+- **`negative`** - Found in: `split_part.rs`
+- **`new`** - Found in: `vnode.rs`, `jsonb_build.rs`, `split_part.rs`, `upper.rs`, `trim.rs` (and 31 more)
+- **`new_ctx`** - Found in: `cast.rs`
+- **`new_dummy`** - Found in: `in_.rs`
+- **`new_from_slice`** - Found in: `hmac.rs`
+- **`new_list`** - Found in: `array_transform.rs`
+- **`new_sub_str`** - Found in: `overlay.rs`
+- **`new_time`** - Found in: `arithmetic_op.rs`
+- **`new_vals`** - Found in: `array_transform.rs`
+- **`new_value`** - Found in: `jsonb_set.rs`
+- **`new_vis`** - Found in: `coalesce.rs`
+- **`next`** - Found in: `array_sum.rs`, `vnode.rs`, `jsonb_path.rs`, `ascii.rs`, `translate.rs` (and 8 more)
+- **`non_camel_case_types`** - Found in: `extract.rs`
+- **`normalize`** - Found in: `arithmetic_op.rs`
+- **`normalize_array_index`** - Found in: `jsonb_set.rs`, `jsonb_delete.rs`
+- **`not`** - Found in: `conjunction.rs`
+- **`not_equal`** - Found in: `cmp.rs`
+- **`now`** - Found in: `proctime.rs`
+- **`now_or_never`** - Found in: `in_.rs`, `cast.rs`
+- **`nth`** - Found in: `split_part.rs`, `overlay.rs`, `similar_to_escape.rs`, `regexp.rs`
+- **`nth_expr`** - Found in: `split_part.rs`
+- **`nth_val`** - Found in: `split_part.rs`
+- **`null`** - Found in: `format.rs`
+- **`null_bitmap`** - Found in: `cmp.rs`, `coalesce.rs`
+- **`null_string`** - Found in: `array_to_string.rs`
+- **`num_days`** - Found in: `arithmetic_op.rs`
+- **`num_days_from_ce`** - Found in: `extract.rs`
+- **`num_days_from_sunday`** - Found in: `extract.rs`
+- **`num_microseconds`** - Found in: `arithmetic_op.rs`
+- **`num_seconds_from_midnight`** - Found in: `extract.rs`
+- **`num_traits`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`, `bitwise_op.rs`, `exp.rs`, `tumble.rs`
+- **`number_from_monday`** - Found in: `extract.rs`
+- **`number_to_string`** - Found in: `cast.rs`
+
+### O
+
+- **`Object`** - Found in: `jsonb_contains.rs`, `jsonb_concat.rs`, `jsonb_set.rs`, `jsonb_delete.rs`
+- **`OwnedItem`** - Found in: `cmp.rs`, `cast.rs`
+- **`OwnedLiteral`** - Found in: `to_char.rs`
+- **`OwnedRow`** - Found in: `vnode.rs`, `cmp.rs`, `coalesce.rs`, `array_transform.rs`, `field.rs` (and 3 more)
+- **`OwnedSpace`** - Found in: `to_char.rs`
+- **`o_b`** - Found in: `similar_to_escape.rs`
+- **`object`** - Found in: `jsonb_concat.rs`, `jsonb_delete.rs`
+- **`octet_length`** - Found in: `length.rs`
+- **`offset`** - Found in: `date_trunc.rs`, `extract.rs`
+- **`offset_micro_second`** - Found in: `tumble.rs`
+- **`ok_or`** - Found in: `arithmetic_op.rs`, `round.rs`, `timestamptz.rs`, `overlay.rs`, `bitwise_op.rs` (and 5 more)
+- **`ok_or_else`** - Found in: `array_sum.rs`, `arithmetic_op.rs`, `jsonb_set.rs`, `timestamptz.rs`, `make_time.rs` (and 3 more)
+- **`once`** - Found in: `array_concat.rs`, `string_to_array.rs`
+- **`one_minus_cos_x`** - Found in: `trigonometric.rs`
+- **`one_minus_cosd_60`** - Found in: `trigonometric.rs`
+- **`ones`** - Found in: `cmp.rs`
+- **`or_else`** - Found in: `timestamptz.rs`
+- **`or_insert`** - Found in: `translate.rs`
+- **`order`** - Found in: `inet.rs`
+- **`ordinal`** - Found in: `extract.rs`
+- **`orig_vis`** - Found in: `coalesce.rs`
+- **`origin_us`** - Found in: `date_bin.rs`
+- **`outer_type`** - Found in: `array_flatten.rs`
+- **`output_array`** - Found in: `in_.rs`
+- **`output_name`** - Found in: `cmp.rs`
+- **`output_type`** - Found in: `jsonb_record.rs`
+- **`over`** - Found in: `trigonometric.rs`
+- **`overflow`** - Found in: `exp.rs`
+- **`overflowing_add_signed`** - Found in: `arithmetic_op.rs`
+- **`overflowing_sub_signed`** - Found in: `arithmetic_op.rs`
+- **`overlay`** - Found in: `overlay.rs`
+- **`overlay_for`** - Found in: `overlay.rs`
+- **`owned_row`** - Found in: `case.rs`
+
+### P
+
+- **`Padding`** - Found in: `encrypt.rs`
+- **`Parse`** - Found in: `jsonb_path.rs`, `timestamptz.rs`, `jsonb_record.rs`, `regexp.rs`, `format.rs` (and 3 more)
+- **`ParseError`** - Found in: `jsonb_path.rs`
+- **`ParseFormatError`** - Found in: `format.rs`
+- **`PartialEq`** - Found in: `cmp.rs`, `extract.rs`, `encrypt.rs`, `format.rs`, `cast.rs`
+- **`Pattern`** - Found in: `to_char.rs`
+- **`PbType`** - Found in: `cast.rs`
+- **`PositiveInf`** - Found in: `arithmetic_op.rs`
+- **`PowError`** - Found in: `arithmetic_op.rs`
+- **`pad`** - Found in: `encrypt.rs`
+- **`parse`** - Found in: `timestamptz.rs`, `jsonb_access.rs`, `extract.rs`, `to_timestamp.rs`, `cast.rs`
+- **`parse_bytes_base64`** - Found in: `encdec.rs`
+- **`parse_bytes_hex`** - Found in: `encdec.rs`
+- **`parse_bytes_traditional`** - Found in: `encdec.rs`
+- **`parse_cipher_config`** - Found in: `encrypt.rs`
+- **`parse_err`** - Found in: `jsonb_record.rs`
+- **`parse_error`** - Found in: `jsonb_path.rs`
+- **`parse_from_str`** - Found in: `arithmetic_op.rs`, `extract.rs`, `cast.rs`
+- **`partial_cmp`** - Found in: `arithmetic_op.rs`
+- **`path_elems`** - Found in: `jsonb_access.rs`
+- **`pattern`** - Found in: `to_char.rs`
+- **`peek`** - Found in: `overlay.rs`
+- **`peekable`** - Found in: `overlay.rs`
+- **`pg_sleep`** - Found in: `delay.rs`
+- **`pg_sleep_for`** - Found in: `delay.rs`
+- **`pgwire_recv`** - Found in: `cast.rs`
+- **`pgwire_send`** - Found in: `cast.rs`
+- **`populate_struct`** - Found in: `jsonb_record.rs`
+- **`position`** - Found in: `position.rs`, `array_positions.rs`
+- **`pow`** - Found in: `arithmetic_op.rs`
+- **`pow_decimal`** - Found in: `arithmetic_op.rs`
+- **`pow_f64`** - Found in: `arithmetic_op.rs`
+- **`powf`** - Found in: `arithmetic_op.rs`
+- **`powi`** - Found in: `trigonometric.rs`
+- **`precision`** - Found in: `trigonometric.rs`
+- **`pretty`** - Found in: `jsonb_info.rs`
+- **`probably`** - Found in: `trigonometric.rs`
+- **`proctime`** - Found in: `proctime.rs`
+- **`pub`** - Found in: `array_positions.rs`
+- **`push`** - Found in: `vnode.rs`, `cmp.rs`, `coalesce.rs`, `regexp.rs`, `format.rs` (and 4 more)
+- **`push_str`** - Found in: `to_char.rs`, `regexp.rs`
+
+### Q
+
+- **`quadrant`** - Found in: `trigonometric.rs`
+- **`query_first`** - Found in: `jsonb_path.rs`
+- **`query_first_with_vars`** - Found in: `jsonb_path.rs`
+- **`query_with_vars`** - Found in: `jsonb_path.rs`
+- **`quote_ident`** - Found in: `format.rs`, `string.rs`
+- **`quote_literal`** - Found in: `string.rs`
+- **`quote_nullable`** - Found in: `format.rs`, `string.rs`
+- **`quotes`** - Found in: `similar_to_escape.rs`, `format.rs`
+
+### R
+
+- **`RefItem`** - Found in: `cmp.rs`, `cast.rs`
+- **`RegexBuilder`** - Found in: `regexp.rs`
+- **`RegexpContext`** - Found in: `regexp.rs`
+- **`RegexpOptions`** - Found in: `regexp.rs`
+- **`Right`** - Found in: `jsonb_build.rs`
+- **`RisingWave`** - Found in: `concat.rs`, `array_sum.rs`, `jsonb_info.rs`, `array_distinct.rs`, `vnode.rs` (and 77 more)
+- **`r_name`** - Found in: `cmp.rs`
+- **`radians`** - Found in: `trigonometric.rs`
+- **`radians_f64`** - Found in: `trigonometric.rs`
+- **`recognize`** - Found in: `encdec.rs`
+- **`reduce`** - Found in: `cmp.rs`
+- **`regexp_count`** - Found in: `regexp.rs`
+- **`regexp_count_start0`** - Found in: `regexp.rs`
+- **`regexp_eq`** - Found in: `regexp.rs`
+- **`regexp_match`** - Found in: `regexp.rs`
+- **`regexp_replace`** - Found in: `regexp.rs`
+- **`regexp_replace0`** - Found in: `regexp.rs`
+- **`regexp_replace_with_start`** - Found in: `regexp.rs`
+- **`regexp_replace_with_start_n`** - Found in: `regexp.rs`
+- **`regexp_replace_with_start_n_flags`** - Found in: `regexp.rs`
+- **`regexp_split_to_array`** - Found in: `regexp.rs`
+- **`relation_name`** - Found in: `cmp.rs`
+- **`remaining_length`** - Found in: `string.rs`
+- **`remove`** - Found in: `case.rs`
+- **`repeat`** - Found in: `repeat.rs`
+- **`repeat_n`** - Found in: `jsonb_build.rs`
+- **`replace`** - Found in: `replace.rs`
+- **`replace_all`** - Found in: `regexp.rs`
+- **`replace_all_with`** - Found in: `to_char.rs`
+- **`replace_chars`** - Found in: `translate.rs`
+- **`replace_str`** - Found in: `translate.rs`
+- **`replacen`** - Found in: `regexp.rs`
+- **`res_bitmap`** - Found in: `coalesce.rs`
+- **`result_array`** - Found in: `case.rs`
+- **`return`** - Found in: `trigonometric.rs`
+- **`return_type`** - Found in: `vnode.rs`, `jsonb_record.rs`, `coalesce.rs`, `array_transform.rs`, `field.rs` (and 4 more)
+- **`rev`** - Found in: `split_part.rs`, `string.rs`, `inet.rs`
+- **`reverse`** - Found in: `string.rs`
+- **`right`** - Found in: `string.rs`
+- **`right_angle`** - Found in: `trigonometric.rs`
+- **`right_arr`** - Found in: `jsonb_contains.rs`
+- **`right_expected`** - Found in: `string.rs`
+- **`right_matches`** - Found in: `trim.rs`
+- **`right_obj`** - Found in: `jsonb_contains.rs`
+- **`right_val`** - Found in: `jsonb_contains.rs`
+- **`right_writer`** - Found in: `string.rs`
+- **`risingwave_common`** - Found in: `concat.rs`, `array_sum.rs`, `jsonb_info.rs`, `array_distinct.rs`, `vnode.rs` (and 54 more)
+- **`risingwave_expr`** - Found in: `concat.rs`, `array_sum.rs`, `jsonb_info.rs`, `array_distinct.rs`, `vnode.rs` (and 76 more)
+- **`risingwave_pb`** - Found in: `cmp.rs`, `cast.rs`
+- **`round`** - Found in: `round.rs`, `make_time.rs`
+- **`round_decimal`** - Found in: `round.rs`
+- **`round_digit`** - Found in: `round.rs`
+- **`round_digits`** - Found in: `round.rs`
+- **`round_dp_ties_away`** - Found in: `round.rs`
+- **`round_f64`** - Found in: `round.rs`
+- **`round_left_ties_away`** - Found in: `round.rs`
+- **`round_ties_even`** - Found in: `round.rs`, `make_time.rs`
+- **`rounded_value`** - Found in: `round.rs`
+- **`row`** - Found in: `jsonb_record.rs`, `array.rs`
+- **`row_`** - Found in: `array.rs`
+- **`row_at`** - Found in: `case.rs`
+- **`rows`** - Found in: `concat.rs`, `vnode.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs` (and 5 more)
+- **`rpad`** - Found in: `string.rs`
+- **`rpad_fill`** - Found in: `string.rs`
+- **`rtrim`** - Found in: `trim.rs`
+- **`rtrim_characters`** - Found in: `trim.rs`
+- **`rust_decimal`** - Found in: `arithmetic_op.rs`, `round.rs`
+- **`rw_vnode`** - Found in: `vnode.rs`
+
+### S
+
+- **`ScalarImpl`** - Found in: `array_transform.rs`, `field.rs`, `case.rs`
+- **`ScalarRef`** - Found in: `cmp.rs`, `array_concat.rs`, `array.rs`
+- **`ScalarRefImpl`** - Found in: `array_sum.rs`, `jsonb_build.rs`, `cmp.rs`, `array_concat.rs`, `array_positions.rs` (and 7 more)
+- **`ScalarRefType`** - Found in: `cmp.rs`
+- **`Serial`** - Found in: `to_jsonb.rs`
+- **`ShortMonthName`** - Found in: `to_char.rs`
+- **`ShortWeekdayName`** - Found in: `to_char.rs`
+- **`SimpleString`** - Found in: `format.rs`
+- **`Single`** - Found in: `timestamptz.rs`
+- **`Some`** - Found in: `array_sum.rs`, `vnode.rs`, `jsonb_build.rs`, `split_part.rs`, `jsonb_path.rs` (and 37 more)
+- **`Space`** - Found in: `to_char.rs`
+- **`Specifier`** - Found in: `format.rs`
+- **`SpecifierType`** - Found in: `format.rs`
+- **`SqlIdentifier`** - Found in: `format.rs`
+- **`SqlLiteral`** - Found in: `format.rs`
+- **`StrftimeItems`** - Found in: `to_char.rs`
+- **`String`** - Found in: `jsonb_contains.rs`
+- **`Struct`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`, `field.rs`, `cast.rs`
+- **`StructRef`** - Found in: `jsonb_record.rs`, `to_jsonb.rs`, `cast.rs`
+- **`StructType`** - Found in: `cast.rs`
+- **`StructValue`** - Found in: `jsonb_record.rs`, `array.rs`, `cast.rs`
+- **`s_len`** - Found in: `string.rs`
+- **`saturating_add`** - Found in: `substr.rs`
+- **`saturating_add_signed`** - Found in: `string.rs`
+- **`saturating_sub`** - Found in: `substr.rs`, `string.rs`
+- **`scalar_ref`** - Found in: `cast.rs`
+- **`scale`** - Found in: `arithmetic_op.rs`
+- **`scope`** - Found in: `vnode.rs`, `proctime.rs`
+- **`search_start`** - Found in: `regexp.rs`
+- **`sec_to_timestamptz`** - Found in: `timestamptz.rs`
+- **`second`** - Found in: `extract.rs`, `tumble.rs`
+- **`seconds_in_micros`** - Found in: `extract.rs`
+- **`secure_compare`** - Found in: `cmp.rs`
+- **`select`** - Found in: `jsonb_record.rs`
+- **`self_cell`** - Found in: `to_char.rs`
+- **`sequences`** - Found in: `encdec.rs`
+- **`serde_json`** - Found in: `jsonb_info.rs`
+- **`set_day`** - Found in: `to_timestamp.rs`
+- **`set_month`** - Found in: `to_timestamp.rs`
+- **`set_visibility`** - Found in: `coalesce.rs`, `case.rs`
+- **`set_year`** - Found in: `to_timestamp.rs`
+- **`sha1`** - Found in: `sha.rs`
+- **`sha224`** - Found in: `sha.rs`
+- **`sha256`** - Found in: `sha.rs`
+- **`sha384`** - Found in: `sha.rs`
+- **`sha512`** - Found in: `sha.rs`
+- **`sha_type`** - Found in: `hmac.rs`
+- **`should`** - Found in: `cmp.rs`
+- **`sign`** - Found in: `arithmetic_op.rs`
+- **`sign_dec`** - Found in: `arithmetic_op.rs`
+- **`sign_f64`** - Found in: `arithmetic_op.rs`
+- **`similar_escape_internal`** - Found in: `similar_to_escape.rs`
+- **`similar_to_escape`** - Found in: `mod.rs`, `similar_to_escape.rs`
+- **`similar_to_escape_default`** - Found in: `similar_to_escape.rs`
+- **`similar_to_escape_with_escape_text`** - Found in: `similar_to_escape.rs`
+- **`sin`** - Found in: `trigonometric.rs`
+- **`sin_f64`** - Found in: `trigonometric.rs`
+- **`sin_x`** - Found in: `trigonometric.rs`
+- **`sind`** - Found in: `trigonometric.rs`
+- **`sind_0_to_30`** - Found in: `trigonometric.rs`
+- **`sind_30`** - Found in: `trigonometric.rs`
+- **`sind_f64`** - Found in: `trigonometric.rs`
+- **`sind_q1`** - Found in: `trigonometric.rs`
+- **`single`** - Found in: `timestamptz.rs`
+- **`sinh`** - Found in: `trigonometric.rs`
+- **`sinh_f64`** - Found in: `trigonometric.rs`
+- **`size_hint`** - Found in: `in_.rs`
+- **`skip`** - Found in: `array_range_access.rs`, `timestamptz.rs`, `array_positions.rs`, `overlay.rs`, `regexp.rs` (and 2 more)
+- **`skip_first`** - Found in: `regexp.rs`
+- **`sleep`** - Found in: `delay.rs`
+- **`some`** - Found in: `string.rs`
+- **`sorted`** - Found in: `array_sort.rs`
+- **`source_elem_type`** - Found in: `cast.rs`
+- **`source_field_type`** - Found in: `cast.rs`
+- **`source_us`** - Found in: `date_bin.rs`
+- **`specifier`** - Found in: `format.rs`
+- **`split`** - Found in: `split_part.rs`, `string_to_array.rs`, `inet.rs`
+- **`split_column_at`** - Found in: `concat.rs`, `cmp.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs` (and 6 more)
+- **`split_part`** - Found in: `split_part.rs`, `mod.rs`
+- **`sql_json_path`** - Found in: `jsonb_path.rs`
+- **`sqrt`** - Found in: `arithmetic_op.rs`, `trigonometric.rs`
+- **`sqrt_decimal`** - Found in: `arithmetic_op.rs`
+- **`sqrt_f64`** - Found in: `arithmetic_op.rs`
+- **`src_encoding`** - Found in: `encdec.rs`
+- **`start`** - Found in: `regexp.rs`
+- **`start_right`** - Found in: `overlay.rs`
+- **`starts_with`** - Found in: `jsonb_info.rs`, `string.rs`
+- **`str_parse`** - Found in: `cast.rs`
+- **`str_to_bool`** - Found in: `cast.rs`
+- **`str_to_bytea`** - Found in: `cast.rs`
+- **`str_to_list`** - Found in: `cast.rs`
+- **`str_to_timestamptz`** - Found in: `timestamptz.rs`
+- **`straight_angle`** - Found in: `trigonometric.rs`
+- **`stride_us`** - Found in: `date_bin.rs`
+- **`string_expr`** - Found in: `split_part.rs`
+- **`string_iter`** - Found in: `concat_ws.rs`
+- **`string_to_array`** - Found in: `mod.rs`, `string_to_array.rs`
+- **`string_to_array2`** - Found in: `string_to_array.rs`
+- **`string_to_array3`** - Found in: `string_to_array.rs`
+- **`string_to_array_inner`** - Found in: `string_to_array.rs`
+- **`strpos`** - Found in: `position.rs`
+- **`struct_array`** - Found in: `field.rs`
+- **`struct_cast`** - Found in: `cast.rs`
+- **`struct_datum`** - Found in: `field.rs`
+- **`sub_len`** - Found in: `overlay.rs`
+- **`sub_str`** - Found in: `position.rs`
+- **`substr`** - Found in: `substr.rs`
+- **`substr_start`** - Found in: `overlay.rs`, `substr.rs`
+- **`substr_start_bytea`** - Found in: `substr.rs`
+- **`substr_start_for`** - Found in: `substr.rs`
+- **`substr_start_for_bytea`** - Found in: `substr.rs`
+- **`subtract`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`, `jsonb_delete.rs`
+- **`subtract_with_time_zone`** - Found in: `timestamptz.rs`
+- **`suppresses`** - Found in: `jsonb_path.rs`
+- **`system_functions`** - Found in: `extract.rs`
+
+### T
+
+- **`TODO`** - Found in: `timestamptz.rs`, `date_trunc.rs`, `extract.rs`
+- **`TestFrom`** - Found in: `cmp.rs`
+- **`TestPaid`** - Found in: `test_license.rs`
+- **`Time`** - Found in: `to_jsonb.rs`, `make_time.rs`
+- **`TimeZone`** - Found in: `timestamptz.rs`, `extract.rs`
+- **`Timestamp`** - Found in: `to_char.rs`, `timestamptz.rs`, `date_trunc.rs`, `date_bin.rs`, `to_jsonb.rs` (and 1 more)
+- **`TimestampArray`** - Found in: `cmp.rs`, `cast.rs`
+- **`Timestamptz`** - Found in: `to_jsonb.rs`
+- **`TimezoneName`** - Found in: `to_char.rs`
+- **`TimezoneOffset`** - Found in: `to_char.rs`
+- **`TimezoneOffsetColon`** - Found in: `to_char.rs`
+- **`TimezoneOffsetDoubleColon`** - Found in: `to_char.rs`
+- **`TimezoneOffsetTripleColon`** - Found in: `to_char.rs`
+- **`ToBinary`** - Found in: `cast.rs`
+- **`ToJsonb`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`
+- **`ToOwnedDatum`** - Found in: `concat.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs`, `format.rs` (and 4 more)
+- **`ToString`** - Found in: `round.rs`
+- **`ToText`** - Found in: `concat.rs`, `array_to_string.rs`, `to_jsonb.rs`, `concat_ws.rs`, `format.rs` (and 1 more)
+- **`ToTextDisplay`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`
+- **`TooFewArguments`** - Found in: `format.rs`
+- **`TryFrom`** - Found in: `array_sum.rs`, `cmp.rs`, `cardinality.rs`, `array_length.rs`, `format.rs` (and 2 more)
+- **`TryInto`** - Found in: `arithmetic_op.rs`, `bitwise_op.rs`, `cast.rs`
+- **`table_name`** - Found in: `cmp.rs`
+- **`take`** - Found in: `array_range_access.rs`, `trim_array.rs`, `substr.rs`, `format.rs`, `string.rs`
+- **`tan`** - Found in: `trigonometric.rs`
+- **`tan_f64`** - Found in: `trigonometric.rs`
+- **`tand`** - Found in: `trigonometric.rs`
+- **`tand_45`** - Found in: `trigonometric.rs`
+- **`tand_f64`** - Found in: `trigonometric.rs`
+- **`tanh`** - Found in: `trigonometric.rs`
+- **`tanh_f64`** - Found in: `trigonometric.rs`
+- **`target_elem_type`** - Found in: `cast.rs`
+- **`target_field_type`** - Found in: `cast.rs`
+- **`task_local`** - Found in: `proctime.rs`
+- **`test`** - Found in: `arithmetic_op.rs`, `timestamptz.rs`, `substr.rs`, `string.rs`
+- **`test_arithmetic`** - Found in: `arithmetic_op.rs`
+- **`test_arithmetic_int256`** - Found in: `arithmetic_op.rs`
+- **`test_array_distinct_array_of_primitives`** - Found in: `array_distinct.rs`
+- **`test_array_transform`** - Found in: `array_transform.rs`
+- **`test_ascii`** - Found in: `ascii.rs`
+- **`test_binary`** - Found in: `cmp.rs`
+- **`test_binary_decimal`** - Found in: `cmp.rs`
+- **`test_binary_i32`** - Found in: `cmp.rs`
+- **`test_binary_inner`** - Found in: `cmp.rs`
+- **`test_binary_interval`** - Found in: `cmp.rs`
+- **`test_bit_length`** - Found in: `length.rs`
+- **`test_bitwise`** - Found in: `bitwise_op.rs`
+- **`test_cases`** - Found in: `timestamptz.rs`
+- **`test_coalesce_expr`** - Found in: `coalesce.rs`
+- **`test_comparison`** - Found in: `cmp.rs`
+- **`test_concat`** - Found in: `concat.rs`
+- **`test_concat_op`** - Found in: `concat_op.rs`
+- **`test_concat_ws`** - Found in: `concat_ws.rs`
+- **`test_contains`** - Found in: `array_contain.rs`
+- **`test_decrypt`** - Found in: `encrypt.rs`
+- **`test_default_escape`** - Found in: `similar_to_escape.rs`
+- **`test_degrees`** - Found in: `trigonometric.rs`
+- **`test_degrees_and_radians`** - Found in: `trigonometric.rs`
+- **`test_encdec`** - Found in: `encdec.rs`
+- **`test_escape_with_escape_disabled`** - Found in: `similar_to_escape.rs`
+- **`test_escape_with_escape_text`** - Found in: `similar_to_escape.rs`
+- **`test_escape_with_escape_unicode`** - Found in: `similar_to_escape.rs`
+- **`test_eval_searched_case`** - Found in: `case.rs`
+- **`test_eval_without_else`** - Found in: `case.rs`
+- **`test_exact`** - Found in: `trigonometric.rs`
+- **`test_extract_from_date`** - Found in: `extract.rs`
+- **`test_extract_from_interval`** - Found in: `extract.rs`
+- **`test_extract_from_time`** - Found in: `extract.rs`
+- **`test_extract_from_timestamp`** - Found in: `extract.rs`
+- **`test_extract_from_timestamptz`** - Found in: `extract.rs`
+- **`test_failed`** - Found in: `int256.rs`
+- **`test_field_expr`** - Found in: `field.rs`
+- **`test_format`** - Found in: `format.rs`
+- **`test_format_type`** - Found in: `format_type.rs`
+- **`test_from`** - Found in: `cmp.rs`
+- **`test_hex_to_int256`** - Found in: `int256.rs`
+- **`test_hyperbolic_trigonometric_funcs`** - Found in: `trigonometric.rs`
+- **`test_i16_to_i32`** - Found in: `cast.rs`
+- **`test_in_expr`** - Found in: `in_.rs`
+- **`test_in_expr_null`** - Found in: `in_.rs`
+- **`test_inet_aton`** - Found in: `inet.rs`
+- **`test_inet_ntoa`** - Found in: `inet.rs`
+- **`test_int4_array_access`** - Found in: `array_access.rs`
+- **`test_invalid_str_to_list`** - Found in: `cast.rs`
+- **`test_inverse_trigonometric_funcs`** - Found in: `trigonometric.rs`
+- **`test_is_distinct_from`** - Found in: `cmp.rs`
+- **`test_is_not_distinct_from`** - Found in: `cmp.rs`
+- **`test_left_and_right`** - Found in: `string.rs`
+- **`test_length`** - Found in: `position.rs`, `length.rs`
+- **`test_license`** - Found in: `mod.rs`
+- **`test_lower`** - Found in: `lower.rs`
+- **`test_ltrim`** - Found in: `trim.rs`
+- **`test_ltrim_characters`** - Found in: `trim.rs`
+- **`test_md5`** - Found in: `md5.rs`
+- **`test_md5_bytea`** - Found in: `md5.rs`
+- **`test_naive_date_and_time`** - Found in: `make_time.rs`
+- **`test_neg`** - Found in: `cast.rs`
+- **`test_nested_array_access`** - Found in: `array_access.rs`
+- **`test_not`** - Found in: `conjunction.rs`
+- **`test_octet_length`** - Found in: `length.rs`
+- **`test_overlay`** - Found in: `overlay.rs`
+- **`test_paid_tier`** - Found in: `test_license.rs`
+- **`test_parse_cipher_config`** - Found in: `encrypt.rs`
+- **`test_prelude`** - Found in: `concat.rs`, `coalesce.rs`, `concat_ws.rs`, `format.rs`, `in_.rs` (and 3 more)
+- **`test_proctime`** - Found in: `proctime.rs`
+- **`test_remainder_necessary`** - Found in: `tumble.rs`
+- **`test_repeat`** - Found in: `repeat.rs`
+- **`test_replace`** - Found in: `replace.rs`
+- **`test_round_decimal`** - Found in: `round.rs`
+- **`test_round_digits`** - Found in: `round.rs`
+- **`test_round_f64`** - Found in: `round.rs`
+- **`test_row_expr`** - Found in: `array.rs`
+- **`test_rtrim`** - Found in: `trim.rs`
+- **`test_rtrim_characters`** - Found in: `trim.rs`
+- **`test_sha1`** - Found in: `sha.rs`
+- **`test_sha224`** - Found in: `sha.rs`
+- **`test_sha256`** - Found in: `sha.rs`
+- **`test_sha384`** - Found in: `sha.rs`
+- **`test_sha512`** - Found in: `sha.rs`
+- **`test_split_part`** - Found in: `split_part.rs`
+- **`test_str_to_int16`** - Found in: `cast.rs`
+- **`test_str_to_list`** - Found in: `cast.rs`
+- **`test_struct_cast`** - Found in: `cast.rs`
+- **`test_substr`** - Found in: `substr.rs`
+- **`test_time_zone_conversion`** - Found in: `timestamptz.rs`
+- **`test_time_zone_conversion_daylight_backward`** - Found in: `timestamptz.rs`
+- **`test_time_zone_conversion_daylight_forward`** - Found in: `timestamptz.rs`
+- **`test_timestamp`** - Found in: `cast.rs`
+- **`test_timestamptz_to_and_from_string`** - Found in: `timestamptz.rs`
+- **`test_to_timestamp_legacy`** - Found in: `to_timestamp.rs`
+- **`test_translate`** - Found in: `translate.rs`
+- **`test_trigonometric_funcs`** - Found in: `trigonometric.rs`
+- **`test_trim`** - Found in: `trim.rs`
+- **`test_trim_characters`** - Found in: `trim.rs`
+- **`test_tumble_start_date_time`** - Found in: `tumble.rs`
+- **`test_tumble_start_offset_date_time`** - Found in: `tumble.rs`
+- **`test_unary`** - Found in: `cast.rs`
+- **`test_unary_bool`** - Found in: `cast.rs`
+- **`test_unary_date`** - Found in: `cast.rs`
+- **`test_upper`** - Found in: `upper.rs`
+- **`test_utf8_array_access`** - Found in: `array_access.rs`
+- **`test_utils`** - Found in: `arithmetic_op.rs`, `cmp.rs`, `tumble.rs`
+- **`test_verify_signature_hmac_sha1`** - Found in: `hmac.rs`
+- **`test_verify_signature_hmac_sha256`** - Found in: `hmac.rs`
+- **`test_vnode_expr_eval`** - Found in: `vnode.rs`
+- **`test_window_start_overflow`** - Found in: `tumble.rs`
+- **`then_res`** - Found in: `case.rs`
+- **`thiserror_ext`** - Found in: `jsonb_path.rs`, `timestamptz.rs`, `regexp.rs`, `int256.rs`, `encdec.rs` (and 1 more)
+- **`time`** - Found in: `to_jsonb.rs`, `extract.rs`
+- **`time_date_add`** - Found in: `arithmetic_op.rs`
+- **`time_interval_add`** - Found in: `arithmetic_op.rs`
+- **`time_interval_sub`** - Found in: `arithmetic_op.rs`
+- **`time_time_sub`** - Found in: `arithmetic_op.rs`
+- **`time_zone`** - Found in: `timestamptz.rs`, `make_time.rs`, `extract.rs`
+- **`time_zone_err`** - Found in: `to_char.rs`, `timestamptz.rs`, `date_trunc.rs`, `mod.rs`, `extract.rs`
+- **`timestamp`** - Found in: `extract.rs`
+- **`timestamp_at_time_zone`** - Found in: `timestamptz.rs`, `date_trunc.rs`, `make_time.rs`, `to_timestamp.rs`
+- **`timestamp_at_time_zone_internal`** - Found in: `timestamptz.rs`
+- **`timestamp_bin`** - Found in: `tumble.rs`
+- **`timestamp_date`** - Found in: `tumble.rs`
+- **`timestamp_from_no_tz`** - Found in: `timestamptz.rs`
+- **`timestamp_interval_add`** - Found in: `to_char.rs`, `arithmetic_op.rs`
+- **`timestamp_interval_sub`** - Found in: `arithmetic_op.rs`
+- **`timestamp_micro_second`** - Found in: `tumble.rs`
+- **`timestamp_micros`** - Found in: `timestamptz.rs`, `date_trunc.rs`, `date_bin.rs`, `extract.rs`, `tumble.rs`
+- **`timestamp_nanos_opt`** - Found in: `extract.rs`
+- **`timestamp_timestamp_sub`** - Found in: `arithmetic_op.rs`
+- **`timestamp_to_char`** - Found in: `to_char.rs`
+- **`timestamptz_at_time_zone`** - Found in: `timestamptz.rs`, `to_timestamp.rs`
+- **`timestamptz_at_time_zone_internal`** - Found in: `timestamptz.rs`
+- **`timestamptz_bin`** - Found in: `tumble.rs`
+- **`timestamptz_interval_add`** - Found in: `timestamptz.rs`
+- **`timestamptz_interval_add_internal`** - Found in: `timestamptz.rs`, `mod.rs`
+- **`timestamptz_interval_add_legacy`** - Found in: `timestamptz.rs`
+- **`timestamptz_interval_quantitative`** - Found in: `timestamptz.rs`
+- **`timestamptz_interval_sub`** - Found in: `timestamptz.rs`
+- **`timestamptz_interval_sub_legacy`** - Found in: `timestamptz.rs`
+- **`timestamptz_timestamptz_sub`** - Found in: `timestamptz.rs`
+- **`timestamptz_to_char3`** - Found in: `to_char.rs`
+- **`timestamptz_to_string`** - Found in: `timestamptz.rs`
+- **`to_ascii`** - Found in: `string.rs`
+- **`to_ascii_lowercase`** - Found in: `date_trunc.rs`, `lower.rs`
+- **`to_ascii_uppercase`** - Found in: `upper.rs`
+- **`to_be_bytes`** - Found in: `cast.rs`
+- **`to_bitmap`** - Found in: `cmp.rs`, `case.rs`
+- **`to_char`** - Found in: `to_char.rs`, `mod.rs`, `to_timestamp.rs`
+- **`to_date`** - Found in: `to_timestamp.rs`
+- **`to_datetime`** - Found in: `to_timestamp.rs`
+- **`to_datetime_in_zone`** - Found in: `to_char.rs`, `timestamptz.rs`, `date_trunc.rs`, `extract.rs`
+- **`to_datetime_utc`** - Found in: `to_jsonb.rs`
+- **`to_degrees`** - Found in: `trigonometric.rs`
+- **`to_hex`** - Found in: `string.rs`
+- **`to_hex_i32`** - Found in: `string.rs`
+- **`to_hex_i64`** - Found in: `string.rs`
+- **`to_int256`** - Found in: `cast.rs`
+- **`to_jsonb`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`, `mod.rs`
+- **`to_lowercase`** - Found in: `string.rs`
+- **`to_map`** - Found in: `jsonb_record.rs`
+- **`to_naive_date`** - Found in: `to_timestamp.rs`
+- **`to_naive_datetime_with_offset`** - Found in: `to_timestamp.rs`
+- **`to_owned`** - Found in: `regexp.rs`, `format.rs`, `array.rs`, `cast.rs`
+- **`to_owned_datum`** - Found in: `concat.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs`, `format.rs` (and 4 more)
+- **`to_owned_row`** - Found in: `concat.rs`, `vnode.rs`, `coalesce.rs`, `array_transform.rs`, `concat_ws.rs` (and 5 more)
+- **`to_owned_scalar`** - Found in: `cmp.rs`, `array_concat.rs`, `array.rs`
+- **`to_radians`** - Found in: `trigonometric.rs`
+- **`to_report_string`** - Found in: `jsonb_path.rs`, `timestamptz.rs`, `regexp.rs`, `format.rs`, `encdec.rs` (and 1 more)
+- **`to_rfc3339`** - Found in: `to_jsonb.rs`
+- **`to_scalar`** - Found in: `vnode.rs`
+- **`to_scalar_value`** - Found in: `cmp.rs`, `in_.rs`, `cast.rs`
+- **`to_str`** - Found in: `replace.rs`
+- **`to_string`** - Found in: `round.rs`, `timestamptz.rs`, `make_time.rs`, `extract.rs`, `regexp.rs` (and 3 more)
+- **`to_struct`** - Found in: `jsonb_record.rs`
+- **`to_text`** - Found in: `to_jsonb.rs`
+- **`to_timestamp`** - Found in: `mod.rs`, `to_timestamp.rs`
+- **`to_timestamp_legacy`** - Found in: `to_timestamp.rs`
+- **`to_uppercase`** - Found in: `string.rs`, `encdec.rs`
+- **`to_value`** - Found in: `test_license.rs`
+- **`to_vec`** - Found in: `encrypt.rs`, `encdec.rs`
+- **`track_caller`** - Found in: `timestamptz.rs`, `overlay.rs`
+- **`translate`** - Found in: `translate.rs`
+- **`transpose`** - Found in: `field.rs`
+- **`trim`** - Found in: `trim.rs`, `cast.rs`
+- **`trim_array`** - Found in: `mod.rs`, `trim_array.rs`
+- **`trim_characters`** - Found in: `trim.rs`
+- **`trim_end`** - Found in: `trim.rs`
+- **`trim_end_matches`** - Found in: `trim.rs`
+- **`trim_left`** - Found in: `trim.rs`
+- **`trim_matches`** - Found in: `trim.rs`
+- **`trim_right`** - Found in: `trim.rs`
+- **`trim_scale`** - Found in: `arithmetic_op.rs`
+- **`trim_start`** - Found in: `jsonb_info.rs`, `trim.rs`
+- **`trim_start_matches`** - Found in: `trim.rs`
+- **`true`** - Found in: `jsonb_set.rs`
+- **`trunc`** - Found in: `round.rs`, `make_time.rs`
+- **`trunc_decimal`** - Found in: `round.rs`
+- **`trunc_f64`** - Found in: `round.rs`
+- **`truncate`** - Found in: `encrypt.rs`
+- **`truncate_century`** - Found in: `date_trunc.rs`
+- **`truncate_day`** - Found in: `timestamptz.rs`, `date_trunc.rs`
+- **`truncate_decade`** - Found in: `date_trunc.rs`
+- **`truncate_hour`** - Found in: `date_trunc.rs`
+- **`truncate_micros`** - Found in: `date_trunc.rs`
+- **`truncate_millennium`** - Found in: `date_trunc.rs`
+- **`truncate_millis`** - Found in: `date_trunc.rs`
+- **`truncate_minute`** - Found in: `date_trunc.rs`
+- **`truncate_month`** - Found in: `date_trunc.rs`
+- **`truncate_quarter`** - Found in: `date_trunc.rs`
+- **`truncate_second`** - Found in: `date_trunc.rs`
+- **`truncate_week`** - Found in: `date_trunc.rs`
+- **`truncate_year`** - Found in: `date_trunc.rs`
+- **`truncated_local`** - Found in: `date_trunc.rs`
+- **`truncated_naive`** - Found in: `date_trunc.rs`
+- **`try_cast`** - Found in: `cast.rs`
+- **`try_collect`** - Found in: `cast.rs`
+- **`try_from`** - Found in: `cmp.rs`, `round.rs`, `array_positions.rs`, `array_transform.rs`, `format.rs` (and 1 more)
+- **`try_from_entries`** - Found in: `array.rs`
+- **`try_from_kv`** - Found in: `array.rs`
+- **`try_into`** - Found in: `array_sum.rs`, `vnode.rs`, `timestamptz.rs`, `to_jsonb.rs`, `overlay.rs` (and 8 more)
+- **`try_unwrap`** - Found in: `cast.rs`
+- **`tumble_start`** - Found in: `tumble.rs`
+- **`tumble_start_date`** - Found in: `tumble.rs`
+- **`tumble_start_date_time`** - Found in: `tumble.rs`
+- **`tumble_start_offset_date`** - Found in: `tumble.rs`
+- **`tumble_start_offset_date_time`** - Found in: `tumble.rs`
+- **`tumble_start_offset_timestamptz`** - Found in: `tumble.rs`
+- **`tumble_start_timestamptz`** - Found in: `tumble.rs`
+- **`type_complexity`** - Found in: `cmp.rs`
+- **`type_infer`** - Found in: `jsonb_record.rs`, `coalesce.rs`, `field.rs`, `case.rs`, `array.rs` (and 1 more)
+- **`type_name`** - Found in: `jsonb_info.rs`, `bitwise_op.rs`, `cast.rs`
+- **`types`** - Found in: `cast.rs`
+
+### U
+
+- **`Unit`** - Found in: `extract.rs`
+- **`UnrecognizedSpecifierType`** - Found in: `format.rs`
+- **`UnsupportedFunction`** - Found in: `timestamptz.rs`, `date_trunc.rs`, `format.rs`
+- **`UnterminatedSpecifier`** - Found in: `format.rs`
+- **`UpperAmPm`** - Found in: `to_char.rs`
+- **`Utf8`** - Found in: `to_jsonb.rs`, `format.rs`
+- **`underflow`** - Found in: `exp.rs`
+- **`unique`** - Found in: `array_distinct.rs`
+- **`unit_arg`** - Found in: `array_to_string.rs`
+- **`unnest_list`** - Found in: `array_to_string.rs`
+- **`unsigned_abs`** - Found in: `split_part.rs`, `round.rs`
+- **`unsupported_unit`** - Found in: `extract.rs`
+- **`unwrap`** - Found in: `concat.rs`, `jsonb_info.rs`, `vnode.rs`, `split_part.rs`, `upper.rs` (and 46 more)
+- **`unwrap_err`** - Found in: `bitwise_op.rs`, `exp.rs`, `inet.rs`, `tumble.rs`
+- **`unwrap_or`** - Found in: `ascii.rs`
+- **`unwrap_or_clone`** - Found in: `array_transform.rs`
+- **`unwrap_or_default`** - Found in: `split_part.rs`
+- **`update`** - Found in: `encrypt.rs`, `hmac.rs`
+- **`upper`** - Found in: `upper.rs`
+- **`usecs`** - Found in: `to_char.rs`, `arithmetic_op.rs`, `timestamptz.rs`, `date_bin.rs`, `delay.rs` (and 1 more)
+
+### V
+
+- **`ValueRef`** - Found in: `jsonb_path.rs`, `jsonb_contains.rs`, `jsonb_concat.rs`, `jsonb_set.rs`, `jsonb_delete.rs`
+- **`VirtualNode`** - Found in: `vnode.rs`
+- **`VnodeExpression`** - Found in: `vnode.rs`
+- **`VnodeUser`** - Found in: `vnode.rs`
+- **`value`** - Found in: `to_jsonb.rs`, `array.rs`, `jsonb_delete.rs`
+- **`value_at`** - Found in: `coalesce.rs`, `in_.rs`, `case.rs`
+- **`value_type`** - Found in: `jsonb_build.rs`, `to_jsonb.rs`
+- **`values`** - Found in: `trigonometric.rs`
+- **`visibility`** - Found in: `vnode.rs`, `coalesce.rs`, `in_.rs`, `case.rs`
+- **`vnode`** - Found in: `vnode.rs`
+- **`vnode_count`** - Found in: `vnode.rs`
+- **`vnode_user`** - Found in: `vnode.rs`
+
+### W
+
+- **`WeekFromMon`** - Found in: `to_char.rs`
+- **`WeekFromSun`** - Found in: `to_char.rs`
+- **`WeekdayFromMon`** - Found in: `to_char.rs`
+- **`WhenClause`** - Found in: `case.rs`
+- **`week`** - Found in: `extract.rs`
+- **`week_from_mon`** - Found in: `to_timestamp.rs`
+- **`week_from_sun`** - Found in: `to_timestamp.rs`
+- **`weekday`** - Found in: `extract.rs`
+- **`when_clauses`** - Found in: `case.rs`
+- **`when_idx`** - Found in: `case.rs`
+- **`when_len`** - Found in: `case.rs`
+- **`whole_match`** - Found in: `regexp.rs`
+- **`will`** - Found in: `trigonometric.rs`, `string.rs`
+- **`window_size`** - Found in: `tumble.rs`
+- **`window_size_micro_second`** - Found in: `tumble.rs`
+- **`window_start`** - Found in: `tumble.rs`
+- **`window_start_micro_second`** - Found in: `tumble.rs`
+- **`with_capacity`** - Found in: `vnode.rs`, `jsonb_set.rs`, `coalesce.rs`, `regexp.rs`, `format.rs` (and 3 more)
+- **`write`** - Found in: `concat.rs`, `to_jsonb.rs`, `concat_ws.rs`, `format.rs`, `cast.rs`
+- **`write_char`** - Found in: `upper.rs`, `translate.rs`, `lower.rs`, `substr.rs`, `string.rs` (and 1 more)
+- **`write_date_time_tz`** - Found in: `timestamptz.rs`
+- **`write_str`** - Found in: `jsonb_info.rs`, `split_part.rs`, `trim.rs`, `to_char.rs`, `replace.rs` (and 7 more)
+- **`write_with_type`** - Found in: `array_to_string.rs`
+- **`wrong_cnt`** - Found in: `tumble.rs`
+
+### Y
+
+- **`year`** - Found in: `to_char.rs`, `extract.rs`, `tumble.rs`
+- **`years_field`** - Found in: `to_char.rs`, `extract.rs`
+- **`your_secret_key`** - Found in: `hmac.rs`
+- **`your_webhook_payload`** - Found in: `hmac.rs`
+
+### Z
+
+- **`ZeroNegative`** - Found in: `arithmetic_op.rs`
+- **`ZipEqDebug`** - Found in: `concat.rs`, `jsonb_build.rs`, `to_jsonb.rs`, `coalesce.rs`, `array_transform.rs` (and 6 more)
+- **`ZipEqFast`** - Found in: `jsonb_object.rs`, `timestamptz.rs`, `in_.rs`, `cast.rs`
+- **`zero`** - Found in: `tumble.rs`
+- **`zip_eq_debug`** - Found in: `concat.rs`, `jsonb_build.rs`, `to_jsonb.rs`, `coalesce.rs`, `array_transform.rs` (and 6 more)
+- **`zip_eq_fast`** - Found in: `jsonb_object.rs`, `timestamptz.rs`, `in_.rs`, `cast.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

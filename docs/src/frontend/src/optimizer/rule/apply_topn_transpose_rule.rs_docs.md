@@ -1,0 +1,200 @@
+# Documentation: apply_topn_transpose_rule.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/optimizer/rule/apply_topn_transpose_rule.rs`
+- **Type:** .rs
+- **Size:** 2796 characters, 92 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use itertools::Itertools;
+use risingwave_pb::plan_common::JoinType;
+
+use super::{BoxedRule, Rule};
+use crate::optimizer::PlanRef;
+use crate::optimizer::plan_node::{LogicalApply, LogicalFilter, LogicalTopN};
+use crate::utils::Condition;
+
+/// Transpose `LogicalApply` and `LogicalTopN`.
+///
+/// Before:
+///
+/// ```text
+///     LogicalApply
+///    /            \
+///  Domain      LogicalTopN
+///                  |
+///                Input
+/// ```
+///
+/// After:
+///
+/// ```text
+///      LogicalTopN
+///          |
+///     LogicalApply
+///    /            \
+///  Domain        Input
+/// ```
+pub struct ApplyTopNTransposeRule {}
+impl Rule for ApplyTopNTransposeRule {
+    fn apply(&self, plan: PlanRef) -> Option<PlanRef> {
+        let apply: &LogicalApply = plan.as_logical_apply()?;
+        let (left, right, on, join_type, correlated_id, correlated_indices, max_one_row) =
+            apply.clone().decompose();
+        assert_eq!(join_type, JoinType::Inner);
+        let topn: &LogicalTopN = right.as_logical_top_n()?;
+        let (topn_input, limit, offset, with_ties, mut order, mut group_key) =
+            topn.clone().decompose();
+
+        let apply_left_len = left.schema().len();
+
+        if max_one_row {
+            return None;
+        }
+
+        let new_apply = LogicalApply::create(
+            left,
+            topn_input,
+            JoinType::Inner,
+            Condition::true_cond(),
+            correlated_id,
+            correlated_indices,
+            false,
+        );
+
+        let new_topn = {
+            // shift index of topn's `InputRef` with `apply_left_len`.
+            order
+                .column_orders
+                .iter_mut()
+                .for_each(|ord| ord.column_index += apply_left_len);
+            group_key.iter_mut().for_each(|idx| *idx += apply_left_len);
+            let new_group_key = (0..apply_left_len).chain(group_key).collect_vec();
+            LogicalTopN::new(new_apply, limit, offset, with_ties, order, new_group_key)
+        };
+
+        let filter = LogicalFilter::create(new_topn.into(), on);
+        Some(filter)
+    }
+}
+
+impl ApplyTopNTransposeRule {
+    pub fn create() -> BoxedRule {
+        Box::new(ApplyTopNTransposeRule {})
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`apply_topn_transpose_rule.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 92
+- Total characters: 2796
+- Identifiers found: 42
+
+### Extracted Identifiers
+
+The following 42 identifiers were extracted from this file:
+
+- `ApplyTopNTransposeRule`
+- `BoxedRule`
+- `InputRef`
+- `JoinType`
+- `LogicalApply`
+- `LogicalFilter`
+- `PlanRef`
+- `RisingWave`
+- `Some`
+- `apply`
+- `apply_left_len`
+- `as_logical_apply`
+- `as_logical_top_n`
+- `assert_eq`
+- `chain`
+- `clone`
+- `collect_vec`
+- `column_index`
+- `column_orders`
+- `correlated_id`
+- `correlated_indices`
+- `create`
+- `decompose`
+- `for_each`
+- `group_key`
+- `into`
+- `iter_mut`
+- `join_type`
+- `len`
+- `let`
+- `max_one_row`
+- `new`
+- `new_apply`
+- `new_group_key`
+- `new_topn`
+- `plan_common`
+- `plan_node`
+- `risingwave_pb`
+- `schema`
+- `topn_input`
+- `true_cond`
+- `with_ties`
+
+## Code Structure
+
+### Functions/Methods (2 found)
+
+- `apply()`
+- `create()`
+
+### Types/Classes (1 found)
+
+- `ApplyTopNTransposeRule`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

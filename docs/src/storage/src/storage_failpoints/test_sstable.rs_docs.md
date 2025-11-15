@@ -1,0 +1,262 @@
+# Documentation: test_sstable.rs
+
+## File Metadata
+- **Path:** `src/storage/src/storage_failpoints/test_sstable.rs`
+- **Type:** .rs
+- **Size:** 4888 characters, 148 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::sync::Arc;
+
+use risingwave_common::catalog::TableId;
+use risingwave_common::hash::VirtualNode;
+use risingwave_hummock_sdk::key::FullKey;
+
+use crate::assert_bytes_eq;
+use crate::hummock::iterator::HummockIterator;
+use crate::hummock::iterator::test_utils::mock_sstable_store;
+use crate::hummock::sstable::SstableIteratorReadOptions;
+use crate::hummock::test_utils::{
+    TEST_KEYS_COUNT, default_builder_opt_for_test, default_writer_opt_for_test, gen_test_sstable,
+    gen_test_sstable_data, put_sst, test_key_of, test_value_of,
+};
+use crate::hummock::value::HummockValue;
+use crate::hummock::{SstableIterator, SstableIteratorType};
+use crate::monitor::StoreLocalStatistic;
+
+#[tokio::test]
+#[cfg(feature = "failpoints")]
+async fn test_failpoints_table_read() {
+    let mem_read_err_fp = "mem_read_err";
+    // build remote table
+    let sstable_store = mock_sstable_store().await;
+
+    // We should close buffer, so that table iterator must read in object_stores
+    let kv_iter =
+        (0..TEST_KEYS_COUNT).map(|i| (test_key_of(i), HummockValue::put(test_value_of(i))));
+    let (table, sstable_info) = gen_test_sstable(
+        default_builder_opt_for_test(),
+        0,
+        kv_iter,
+        sstable_store.clone(),
+    )
+    .await;
+
+    let mut sstable_iter = SstableIterator::create(
+        table,
+        sstable_store,
+        Arc::new(SstableIteratorReadOptions::default()),
+        &sstable_info,
+    );
+    sstable_iter.rewind().await.unwrap();
+
+    sstable_iter.seek(test_key_of(500).to_ref()).await.unwrap();
+    assert_eq!(sstable_iter.key(), test_key_of(500).to_ref());
+    // Injection failure to read object_store
+    fail::cfg(mem_read_err_fp, "return").unwrap();
+
+    let seek_key = FullKey::for_test(
+        TableId::default(),
+        [
+            VirtualNode::ZERO.to_be_bytes().as_slice(),
+            format!("key_test_{:05}", 600 * 2 - 1).as_bytes(),
+        ]
+        .concat(),
+        0,
+    );
+    let result = sstable_iter.seek(seek_key.to_ref()).await;
+    assert!(result.is_err());
+
+    assert_eq!(sstable_iter.key(), test_key_of(500).to_ref());
+    fail::remove(mem_read_err_fp);
+    sstable_iter.seek(seek_key.to_ref()).await.unwrap();
+    assert_eq!(sstable_iter.key(), test_key_of(600).to_ref());
+}
+
+#[tokio::test]
+#[cfg(feature = "failpoints")]
+async fn test_failpoints_vacuum_and_metadata() {
+    let data_upload_err = "data_upload_err";
+    let mem_upload_err = "mem_upload_err";
+    let mem_delete_err = "mem_delete_err";
+    let sstable_store = mock_sstable_store().await;
+    // when upload data is successful, but upload meta is fail and delete is fail
+
+    fail::cfg_callback(data_upload_err, move || {
+        fail::cfg(mem_upload_err, "return").unwrap();
+        fail::cfg(mem_delete_err, "return").unwrap();
+        fail::remove(data_upload_err);
+    })
+    .unwrap();
+
+    let table_id = 0;
+    let kv_iter =
+        (0..TEST_KEYS_COUNT).map(|i| (test_key_of(i), HummockValue::put(test_value_of(i))));
+    let (data, meta) = gen_test_sstable_data(default_builder_opt_for_test(), kv_iter).await;
+    let result = put_sst(
+        table_id,
+        data.clone(),
+        meta.clone(),
+        sstable_store.clone(),
+        default_writer_opt_for_test(),
+        vec![table_id as u32],
+    )
+    .await;
+    assert!(result.is_err());
+
+    fail::remove(data_upload_err);
+    fail::remove(mem_delete_err);
+    fail::remove(mem_upload_err);
+
+    let info = put_sst(
+        table_id,
+        data,
+        meta,
+        sstable_store.clone(),
+        default_writer_opt_for_test(),
+        vec![table_id as u32],
+    )
+    .await
+    .unwrap();
+
+    let mut stats = StoreLocalStatistic::default();
+
+    let mut sstable_iter = SstableIterator::create(
+        sstable_store.sstable(&info, &mut stats).await.unwrap(),
+        sstable_store,
+        Arc::new(SstableIteratorReadOptions::default()),
+        &info,
+    );
+    let mut cnt = 0;
+    sstable_iter.rewind().await.unwrap();
+    while sstable_iter.is_valid() {
+        let key = sstable_iter.key();
+        let value = sstable_iter.value();
+        assert_eq!(key, test_key_of(cnt).to_ref());
+        assert_bytes_eq!(value.into_user_value().unwrap(), test_value_of(cnt));
+        cnt += 1;
+        sstable_iter.next().await.unwrap();
+    }
+    assert_eq!(cnt, TEST_KEYS_COUNT);
+}
+
+```
+
+## High-Level Overview
+
+This file (`test_sstable.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 148
+- Total characters: 4888
+- Identifiers found: 64
+
+### Extracted Identifiers
+
+The following 64 identifiers were extracted from this file:
+
+- `FullKey`
+- `HummockIterator`
+- `HummockValue`
+- `RisingWave`
+- `SstableIterator`
+- `SstableIteratorReadOptions`
+- `SstableIteratorType`
+- `StoreLocalStatistic`
+- `TableId`
+- `VirtualNode`
+- `as_bytes`
+- `as_slice`
+- `assert_bytes_eq`
+- `assert_eq`
+- `cfg`
+- `cfg_callback`
+- `clone`
+- `concat`
+- `create`
+- `data_upload_err`
+- `default`
+- `default_builder_opt_for_test`
+- `default_writer_opt_for_test`
+- `for_test`
+- `gen_test_sstable`
+- `gen_test_sstable_data`
+- `into_user_value`
+- `is_err`
+- `is_valid`
+- `key`
+- `kv_iter`
+- `let`
+- `map`
+- `mem_delete_err`
+- `mem_read_err`
+- `mem_read_err_fp`
+- `mem_upload_err`
+- `mock_sstable_store`
+- `new`
+- `next`
+- `object_store`
+- `object_stores`
+- `put`
+- `put_sst`
+- `remove`
+- `rewind`
+- `risingwave_common`
+- `risingwave_hummock_sdk`
+- `seek`
+- `seek_key`
+
+_(... and 14 more)_
+
+## Code Structure
+
+### Functions/Methods (2 found)
+
+- `test_failpoints_table_read()`
+- `test_failpoints_vacuum_and_metadata()`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

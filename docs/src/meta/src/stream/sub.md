@@ -1,0 +1,1034 @@
+# Keyword Index: stream
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 951
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActorGraphBuildResult`** - Found in: `stream_graph.rs`, `test_fragmenter.rs`
+- **`ActorGraphBuilder`** - Found in: `stream_graph.rs`, `test_fragmenter.rs`
+- **`ActorId`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`ActorMapping`** - Found in: `test_scale.rs`, `scale.rs`
+- **`AdaptiveParallelismStrategy`** - Found in: `scale.rs`
+- **`AggCall`** - Found in: `test_fragmenter.rs`
+- **`AggCallState`** - Found in: `test_fragmenter.rs`
+- **`AsReport`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`abs`** - Found in: `scale.rs`
+- **`actor_bitmaps`** - Found in: `test_scale.rs`, `scale.rs`
+- **`actor_dispatchers`** - Found in: `scale.rs`
+- **`actor_graph_builder`** - Found in: `test_fragmenter.rs`
+- **`actor_group_map`** - Found in: `scale.rs`
+- **`actor_id`** - Found in: `test_scale.rs`, `scale.rs`, `source_manager.rs`
+- **`actor_id_to_worker_id`** - Found in: `scale.rs`
+- **`actor_ids`** - Found in: `test_scale.rs`, `scale.rs`
+- **`actor_info`** - Found in: `scale.rs`
+- **`actor_location`** - Found in: `scale.rs`
+- **`actor_map`** - Found in: `scale.rs`
+- **`actor_mapping`** - Found in: `test_scale.rs`
+- **`actor_splits`** - Found in: `scale.rs`, `source_manager.rs`
+- **`actor_status`** - Found in: `scale.rs`
+- **`actor_template`** - Found in: `scale.rs`
+- **`actor_to_create`** - Found in: `scale.rs`
+- **`actor_vnode`** - Found in: `scale.rs`
+- **`actor_worker_maps`** - Found in: `scale.rs`
+- **`actors`** - Found in: `test_fragmenter.rs`
+- **`actors_after_reschedule`** - Found in: `scale.rs`
+- **`actors_to_add`** - Found in: `test_scale.rs`
+- **`actors_to_create`** - Found in: `scale.rs`
+- **`actors_to_remove`** - Found in: `test_scale.rs`, `scale.rs`
+- **`adaptive_parallelism_strategy`** - Found in: `scale.rs`
+- **`add_job`** - Found in: `stream_manager.rs`
+- **`add_worker`** - Found in: `scale.rs`
+- **`added_actor_count`** - Found in: `scale.rs`
+- **`added_actors`** - Found in: `scale.rs`
+- **`added_backfill_fragments`** - Found in: `source_manager.rs`
+- **`added_source_fragments`** - Found in: `source_manager.rs`
+- **`agg_call`** - Found in: `test_fragmenter.rs`
+- **`agg_call_state`** - Found in: `test_fragmenter.rs`
+- **`agg_call_states`** - Found in: `test_fragmenter.rs`
+- **`agg_calls`** - Found in: `test_fragmenter.rs`
+- **`all`** - Found in: `test_scale.rs`
+- **`allocate_splits`** - Found in: `stream_manager.rs`
+- **`allocate_splits_for_backfill`** - Found in: `stream_manager.rs`
+- **`allocate_splits_for_replace_source`** - Found in: `stream_manager.rs`
+- **`analyze_reschedule_plan`** - Found in: `scale.rs`
+- **`and_then`** - Found in: `scale.rs`
+- **`any`** - Found in: `test_fragmenter.rs`
+- **`append_bitmap`** - Found in: `scale.rs`
+- **`applied_reschedules`** - Found in: `scale.rs`
+- **`apply_source_change`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`arrange_no_shuffle_relation`** - Found in: `scale.rs`
+- **`arrange_reschedules`** - Found in: `scale.rs`
+- **`as_mut`** - Found in: `scale.rs`
+- **`as_ref`** - Found in: `test_scale.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`as_report`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`as_secs`** - Found in: `scale.rs`
+- **`as_str`** - Found in: `scale.rs`
+- **`as_str_name`** - Found in: `scale.rs`
+- **`assert_eq`** - Found in: `test_scale.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`assert_ne`** - Found in: `scale.rs`, `source_manager.rs`
+- **`available_parallelism`** - Found in: `stream_manager.rs`
+- **`available_slot_count`** - Found in: `scale.rs`
+- **`available_worker_slots`** - Found in: `scale.rs`
+
+### B
+
+- **`Balance`** - Found in: `scale.rs`
+- **`BarrierManager`** - Found in: `stream_manager.rs`
+- **`BarrierScheduler`** - Found in: `stream_manager.rs`, `source_manager.rs`
+- **`BinaryHeap`** - Found in: `source_manager.rs`
+- **`BitmapBuilder`** - Found in: `scale.rs`
+- **`BorrowMut`** - Found in: `source_manager.rs`
+- **`backfill_fragments`** - Found in: `source_manager.rs`
+- **`backfill_order`** - Found in: `test_fragmenter.rs`
+- **`background_jobs`** - Found in: `stream_manager.rs`
+- **`background_streaming_jobs`** - Found in: `scale.rs`
+- **`bail_invalid_parameter`** - Found in: `stream_manager.rs`
+- **`balance`** - Found in: `scale.rs`
+- **`barrier_scheduler`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`batch_parallelism`** - Found in: `scale.rs`
+- **`batch_size`** - Found in: `scale.rs`
+- **`bitmap_a`** - Found in: `scale.rs`
+- **`bitmap_b`** - Found in: `scale.rs`
+- **`build_actor_connector_splits`** - Found in: `source_manager.rs`
+- **`build_actor_split_impls`** - Found in: `source_manager.rs`
+- **`build_fake_actors`** - Found in: `test_scale.rs`
+- **`build_fragment_dispatcher_index`** - Found in: `scale.rs`
+- **`build_index`** - Found in: `scale.rs`
+- **`build_no_shuffle_relation_index`** - Found in: `scale.rs`
+- **`build_reschedule_context`** - Found in: `scale.rs`
+- **`build_sink`** - Found in: `sink.rs`
+- **`builder_from_bitmap`** - Found in: `scale.rs`
+- **`building_locations`** - Found in: `stream_manager.rs`
+
+### C
+
+- **`CancelStreamJob`** - Found in: `stream_manager.rs`
+- **`ColumnCatalog`** - Found in: `test_fragmenter.rs`
+- **`ColumnDesc`** - Found in: `test_fragmenter.rs`
+- **`CompleteStreamFragmentGraph`** - Found in: `stream_graph.rs`, `test_fragmenter.rs`
+- **`ComputeNode`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`ConnectorProperties`** - Found in: `source_manager.rs`
+- **`ConnectorPropsChange`** - Found in: `source_manager.rs`
+- **`ConnectorResult`** - Found in: `source_manager.rs`
+- **`ConnectorSourceWorker`** - Found in: `source_manager.rs`
+- **`ConnectorSourceWorkerHandle`** - Found in: `source_manager.rs`
+- **`ConnectorSplit`** - Found in: `source_manager.rs`
+- **`ConnectorSplits`** - Found in: `source_manager.rs`
+- **`ConsistentHashRing`** - Found in: `scale.rs`
+- **`CreateJob`** - Found in: `source_manager.rs`
+- **`CreateJobFinished`** - Found in: `stream_manager.rs`, `source_manager.rs`
+- **`CreateSnapshotBackfillStreamingJob`** - Found in: `stream_manager.rs`
+- **`CreateStreamingJob`** - Found in: `stream_manager.rs`
+- **`CreateStreamingJobCommandInfo`** - Found in: `stream_manager.rs`
+- **`CreateStreamingJobContext`** - Found in: `stream_manager.rs`
+- **`CreateStreamingJobOption`** - Found in: `stream_manager.rs`
+- **`CreateStreamingJobType`** - Found in: `stream_manager.rs`
+- **`CreateSubscription`** - Found in: `stream_manager.rs`
+- **`CreateType`** - Found in: `stream_manager.rs`
+- **`CreatingState`** - Found in: `stream_manager.rs`
+- **`CreatingStreamingJobInfo`** - Found in: `stream_manager.rs`
+- **`CreatingStreamingJobInfoRef`** - Found in: `stream_manager.rs`
+- **`CustomActorInfo`** - Found in: `test_scale.rs`, `scale.rs`
+- **`CustomFragmentInfo`** - Found in: `scale.rs`
+- **`can`** - Found in: `scale.rs`
+- **`cancel`** - Found in: `stream_manager.rs`
+- **`cancel_jobs`** - Found in: `stream_manager.rs`
+- **`cancel_streaming_jobs`** - Found in: `stream_manager.rs`
+- **`cancelled`** - Found in: `stream_manager.rs`
+- **`cancelled_ids`** - Found in: `stream_manager.rs`
+- **`cancelled_recovered_ids`** - Found in: `stream_manager.rs`
+- **`catalog_controller`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`ceil`** - Found in: `scale.rs`
+- **`cfg`** - Found in: `test_scale.rs`, `scale.rs`, `mod.rs`
+- **`chain`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`change`** - Found in: `source_manager.rs`
+- **`channel`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`check_affinity_for_scale_in`** - Found in: `test_scale.rs`
+- **`check_bitmaps`** - Found in: `test_scale.rs`
+- **`check_period`** - Found in: `scale.rs`
+- **`chosen_target_worker_id`** - Found in: `scale.rs`
+- **`chunks`** - Found in: `scale.rs`
+- **`clone`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`cloned`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`cluster_controller`** - Found in: `scale.rs`
+- **`cmp`** - Found in: `scale.rs`
+- **`collect`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`collect_vec`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`column_desc`** - Found in: `test_fragmenter.rs`
+- **`column_id`** - Found in: `test_fragmenter.rs`
+- **`column_ids`** - Found in: `test_fragmenter.rs`
+- **`column_index`** - Found in: `test_fragmenter.rs`
+- **`column_orders`** - Found in: `test_fragmenter.rs`
+- **`column_type`** - Found in: `test_fragmenter.rs`
+- **`complete`** - Found in: `stream_manager.rs`
+- **`complete_dropped_tables`** - Found in: `stream_manager.rs`
+- **`compute_node_parallelism`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`compute_target_parallelism`** - Found in: `scale.rs`
+- **`connector_id`** - Found in: `source_manager.rs`
+- **`contains`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`contains_key`** - Found in: `scale.rs`
+- **`context`** - Found in: `source_manager.rs`, `sink.rs`
+- **`copied`** - Found in: `scale.rs`
+- **`core_guard`** - Found in: `source_manager.rs`
+- **`count`** - Found in: `scale.rs`
+- **`count_ones`** - Found in: `test_scale.rs`, `scale.rs`
+- **`create_source_worker`** - Found in: `source_manager.rs`
+- **`create_source_worker_async`** - Found in: `source_manager.rs`
+- **`create_streaming_job`** - Found in: `stream_manager.rs`
+- **`create_subscription`** - Found in: `stream_manager.rs`
+- **`create_type`** - Found in: `stream_manager.rs`
+- **`created`** - Found in: `source_manager.rs`
+- **`created_actors`** - Found in: `scale.rs`
+- **`created_balances`** - Found in: `scale.rs`
+- **`creating_job_info`** - Found in: `stream_manager.rs`
+- **`cross_db_snapshot_backfill_info`** - Found in: `stream_manager.rs`
+- **`curr_actor_ids`** - Found in: `scale.rs`
+- **`current_resource_group`** - Found in: `scale.rs`
+- **`current_slots`** - Found in: `scale.rs`
+- **`current_worker_ids`** - Found in: `scale.rs`
+
+### D
+
+- **`DataType`** - Found in: `test_fragmenter.rs`
+- **`DatabaseId`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`Debug`** - Found in: `scale.rs`
+- **`DefaultHasher`** - Found in: `scale.rs`
+- **`DispatchStrategy`** - Found in: `test_fragmenter.rs`
+- **`DispatcherId`** - Found in: `scale.rs`
+- **`DispatcherType`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`DropMv`** - Found in: `source_manager.rs`
+- **`DropSource`** - Found in: `source_manager.rs`
+- **`DropStreamingJobs`** - Found in: `stream_manager.rs`
+- **`DropSubscription`** - Found in: `stream_manager.rs`
+- **`DropSubscriptions`** - Found in: `stream_manager.rs`
+- **`DropTableConnectorContext`** - Found in: `stream_manager.rs`
+- **`data_type`** - Found in: `test_fragmenter.rs`
+- **`database_id`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`database_resource_group`** - Found in: `scale.rs`
+- **`ddl_service`** - Found in: `test_fragmenter.rs`
+- **`debug_assert`** - Found in: `source_manager.rs`
+- **`decreased_actor_count`** - Found in: `scale.rs`
+- **`dedup`** - Found in: `scale.rs`
+- **`default`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`delete_job`** - Found in: `stream_manager.rs`
+- **`dependent_table_id`** - Found in: `stream_manager.rs`
+- **`dependent_table_ids`** - Found in: `test_fragmenter.rs`
+- **`derive`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`detected`** - Found in: `source_manager.rs`
+- **`diff_worker_slot_changes`** - Found in: `scale.rs`
+- **`difference`** - Found in: `scale.rs`
+- **`direct_args`** - Found in: `test_fragmenter.rs`
+- **`dispatch_sink`** - Found in: `sink.rs`
+- **`dispatch_strategy`** - Found in: `test_fragmenter.rs`
+- **`dispatcher_id`** - Found in: `scale.rs`
+- **`dispatcher_type`** - Found in: `scale.rs`
+- **`dist_key_indices`** - Found in: `test_fragmenter.rs`
+- **`distribute_tasks`** - Found in: `scale.rs`
+- **`distribution`** - Found in: `scale.rs`
+- **`distribution_key`** - Found in: `test_fragmenter.rs`
+- **`distribution_type`** - Found in: `scale.rs`
+- **`div_rem`** - Found in: `scale.rs`
+- **`downstream_actor`** - Found in: `scale.rs`
+- **`downstream_actor_id`** - Found in: `scale.rs`
+- **`downstream_actors_to_create`** - Found in: `scale.rs`
+- **`downstream_actors_to_remove`** - Found in: `scale.rs`
+- **`downstream_fragment_actors_to_create`** - Found in: `scale.rs`
+- **`downstream_fragment_actors_to_remove`** - Found in: `scale.rs`
+- **`downstream_fragment_id`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`downstream_fragment_ids`** - Found in: `scale.rs`
+- **`downstream_fragment_relations`** - Found in: `test_fragmenter.rs`
+- **`downstream_fragments`** - Found in: `scale.rs`
+- **`downstream_id`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`downstream_table_ids`** - Found in: `scale.rs`
+- **`downstream_updated_bitmap`** - Found in: `scale.rs`
+- **`drop_fragments`** - Found in: `source_manager.rs`
+- **`drop_source_fragments`** - Found in: `source_manager.rs`
+- **`drop_streaming_jobs`** - Found in: `stream_manager.rs`
+- **`drop_subscription`** - Found in: `stream_manager.rs`
+- **`drop_table_connector_ctx`** - Found in: `stream_manager.rs`
+- **`dropped_actors`** - Found in: `scale.rs`, `source_manager.rs`
+- **`dropped_fragment_ids`** - Found in: `source_manager.rs`
+- **`dropped_fragments`** - Found in: `source_manager.rs`
+- **`dropped_ids`** - Found in: `source_manager.rs`
+- **`dropped_job_fragments`** - Found in: `source_manager.rs`
+- **`dropped_source_fragments`** - Found in: `source_manager.rs`
+- **`dropped_source_ids`** - Found in: `source_manager.rs`
+
+### E
+
+- **`Err`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`Exchange`** - Found in: `test_fragmenter.rs`
+- **`ExchangeExecutor`** - Found in: `test_fragmenter.rs`
+- **`ExchangeNode`** - Found in: `test_fragmenter.rs`
+- **`ExprContext`** - Found in: `test_fragmenter.rs`
+- **`ExprNode`** - Found in: `test_fragmenter.rs`
+- **`educe`** - Found in: `scale.rs`
+- **`entry`** - Found in: `test_scale.rs`, `scale.rs`, `source_manager.rs`
+- **`enumerate`** - Found in: `test_scale.rs`
+- **`exactly_one`** - Found in: `test_scale.rs`, `scale.rs`
+- **`exchange_node`** - Found in: `test_fragmenter.rs`
+- **`existing_locations`** - Found in: `stream_manager.rs`
+- **`expect`** - Found in: `scale.rs`
+- **`expr_context`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`expr_contexts`** - Found in: `scale.rs`
+- **`expr_node`** - Found in: `test_fragmenter.rs`
+- **`extend`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+
+### F
+
+- **`FIXME`** - Found in: `stream_manager.rs`
+- **`Filter`** - Found in: `test_fragmenter.rs`
+- **`FilterExecutor`** - Found in: `test_fragmenter.rs`
+- **`FilterNode`** - Found in: `test_fragmenter.rs`
+- **`Fixed`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`FragmentBackfillOrder`** - Found in: `stream_manager.rs`, `stream_graph.rs`
+- **`FragmentDistributionType`** - Found in: `scale.rs`
+- **`FragmentDownstreamRelation`** - Found in: `stream_manager.rs`
+- **`FragmentId`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`FragmentNewNoShuffle`** - Found in: `stream_manager.rs`
+- **`FragmentReplaceUpstream`** - Found in: `stream_manager.rs`
+- **`FragmentTypeFlag`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`FragmentUnspecified`** - Found in: `test_fragmenter.rs`
+- **`FragmentWorkerSlotMappings`** - Found in: `scale.rs`
+- **`FuncCall`** - Found in: `test_fragmenter.rs`
+- **`FunctionCall`** - Found in: `test_fragmenter.rs`
+- **`FutureExt`** - Found in: `stream_manager.rs`
+- **`fill_adaptive_split`** - Found in: `source_manager.rs`
+- **`fill_snapshot_backfill_epoch`** - Found in: `stream_graph.rs`
+- **`filter`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`filter_map`** - Found in: `scale.rs`
+- **`filter_node`** - Found in: `test_fragmenter.rs`
+- **`filter_workers_by_resource_group`** - Found in: `scale.rs`
+- **`filtered_worker_ids`** - Found in: `scale.rs`
+- **`find_source_backfill`** - Found in: `scale.rs`
+- **`find_stream_source`** - Found in: `scale.rs`
+- **`finish`** - Found in: `scale.rs`
+- **`finish_backfill`** - Found in: `source_manager.rs`
+- **`finish_tx`** - Found in: `stream_manager.rs`
+- **`finished_backfill_fragments`** - Found in: `stream_manager.rs`, `source_manager.rs`
+- **`first`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`flat_map`** - Found in: `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`flatten`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`for`** - Found in: `test_scale.rs`, `scale.rs`, `source_manager.rs`
+- **`for_test`** - Found in: `test_fragmenter.rs`
+- **`fragment`** - Found in: `scale.rs`
+- **`fragment_actor_bitmap`** - Found in: `scale.rs`
+- **`fragment_actor_id_map`** - Found in: `scale.rs`
+- **`fragment_actor_map`** - Found in: `scale.rs`
+- **`fragment_actor_splits`** - Found in: `scale.rs`
+- **`fragment_actors`** - Found in: `scale.rs`
+- **`fragment_actors_after_reschedule`** - Found in: `scale.rs`
+- **`fragment_actors_to_create`** - Found in: `scale.rs`
+- **`fragment_actors_to_remove`** - Found in: `scale.rs`
+- **`fragment_backfill_ordering`** - Found in: `stream_manager.rs`
+- **`fragment_bitmap`** - Found in: `scale.rs`
+- **`fragment_cache`** - Found in: `scale.rs`
+- **`fragment_created_actors`** - Found in: `scale.rs`
+- **`fragment_dispatcher_map`** - Found in: `scale.rs`
+- **`fragment_distribution_map`** - Found in: `scale.rs`
+- **`fragment_downstreams`** - Found in: `scale.rs`
+- **`fragment_graph`** - Found in: `test_fragmenter.rs`
+- **`fragment_id`** - Found in: `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`fragment_ids`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`fragment_map`** - Found in: `scale.rs`
+- **`fragment_replacements`** - Found in: `source_manager.rs`
+- **`fragment_slots`** - Found in: `scale.rs`
+- **`fragment_state`** - Found in: `scale.rs`
+- **`fragment_to_table`** - Found in: `scale.rs`
+- **`fragment_type_mask`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`fragment_updated_bitmap`** - Found in: `scale.rs`
+- **`fragment_upstreams`** - Found in: `scale.rs`
+- **`fragment_worker_slots`** - Found in: `scale.rs`
+- **`fragments`** - Found in: `test_fragmenter.rs`
+- **`from`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `sink.rs`
+- **`from_bitmaps`** - Found in: `test_scale.rs`, `scale.rs`
+- **`from_iter`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`from_secs`** - Found in: `scale.rs`, `source_manager.rs`
+- **`fulfill_index_by_fragment_ids`** - Found in: `scale.rs`
+- **`function_call`** - Found in: `test_fragmenter.rs`
+- **`function_type`** - Found in: `test_fragmenter.rs`
+
+### G
+
+- **`GlobalStreamManager`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`GlobalStreamManagerRef`** - Found in: `stream_manager.rs`
+- **`GreaterThan`** - Found in: `test_fragmenter.rs`
+- **`generate_actor_mapping`** - Found in: `test_scale.rs`
+- **`generate_graph`** - Found in: `test_fragmenter.rs`
+- **`generate_interval`** - Found in: `scale.rs`
+- **`generate_job_reschedule_plan`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`generate_table_resize_plan`** - Found in: `scale.rs`
+- **`get`** - Found in: `test_scale.rs`, `scale.rs`, `source_manager.rs`
+- **`get_all_streaming_parallelisms`** - Found in: `scale.rs`
+- **`get_existing_job_database_resource_group`** - Found in: `scale.rs`
+- **`get_existing_job_resource_group`** - Found in: `scale.rs`
+- **`get_fragment_type_mask`** - Found in: `scale.rs`
+- **`get_id`** - Found in: `source_manager.rs`
+- **`get_input`** - Found in: `test_fragmenter.rs`
+- **`get_job_fragments_by_id`** - Found in: `stream_manager.rs`
+- **`get_job_max_parallelism`** - Found in: `stream_manager.rs`
+- **`get_job_streaming_parallelisms`** - Found in: `scale.rs`
+- **`get_mut`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`get_node_body`** - Found in: `test_fragmenter.rs`
+- **`get_object_database_id`** - Found in: `stream_manager.rs`
+- **`get_params`** - Found in: `scale.rs`
+- **`get_running_actors_of_fragment`** - Found in: `scale.rs`
+- **`get_running_info`** - Found in: `source_manager.rs`
+- **`get_type`** - Found in: `scale.rs`
+
+### H
+
+- **`HashDistribution`** - Found in: `scale.rs`
+- **`HashMap`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`HashSet`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`handle_replace_job`** - Found in: `source_manager.rs`
+- **`hash`** - Found in: `scale.rs`
+- **`hash_map`** - Found in: `scale.rs`, `source_manager.rs`
+- **`hash_mapping`** - Found in: `scale.rs`
+
+### I
+
+- **`IdCategory`** - Found in: `scale.rs`
+- **`InputRef`** - Found in: `test_fragmenter.rs`
+- **`id_a`** - Found in: `scale.rs`
+- **`id_b`** - Found in: `scale.rs`
+- **`id_gen_manager`** - Found in: `scale.rs`
+- **`in_current_span`** - Found in: `stream_manager.rs`
+- **`in_degree_types`** - Found in: `scale.rs`
+- **`include_workers`** - Found in: `scale.rs`
+- **`incomplete_internal_tables`** - Found in: `test_fragmenter.rs`
+- **`increased_actor_count`** - Found in: `scale.rs`
+- **`init_split_assignment`** - Found in: `stream_manager.rs`
+- **`insert`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`insert_local_sender`** - Found in: `scale.rs`
+- **`inspect`** - Found in: `stream_manager.rs`
+- **`inspect_err`** - Found in: `stream_manager.rs`
+- **`integrity_check`** - Found in: `scale.rs`
+- **`intermediate_state_table`** - Found in: `test_fragmenter.rs`
+- **`internal_tables`** - Found in: `stream_manager.rs`, `test_fragmenter.rs`
+- **`intersection`** - Found in: `scale.rs`
+- **`interval`** - Found in: `source_manager.rs`
+- **`interval_at`** - Found in: `scale.rs`
+- **`into`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`into_iter`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`into_keys`** - Found in: `scale.rs`
+- **`into_option`** - Found in: `test_scale.rs`
+- **`into_u32_array`** - Found in: `scale.rs`
+- **`into_values`** - Found in: `stream_manager.rs`
+- **`invalid_parameter`** - Found in: `stream_manager.rs`
+- **`is_agg_value`** - Found in: `test_fragmenter.rs`
+- **`is_append_only`** - Found in: `test_fragmenter.rs`
+- **`is_created`** - Found in: `stream_manager.rs`
+- **`is_empty`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`is_hidden`** - Found in: `test_fragmenter.rs`
+- **`is_negative`** - Found in: `scale.rs`
+- **`is_ok`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`is_positive`** - Found in: `scale.rs`
+- **`is_reschedulable`** - Found in: `scale.rs`
+- **`is_set`** - Found in: `test_scale.rs`, `scale.rs`
+- **`is_some`** - Found in: `scale.rs`
+- **`is_source`** - Found in: `stream_manager.rs`
+- **`is_streaming`** - Found in: `scale.rs`
+- **`is_streaming_schedulable`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`is_unschedulable`** - Found in: `scale.rs`
+- **`iter`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`iter_mut`** - Found in: `test_scale.rs`, `scale.rs`
+- **`iter_util`** - Found in: `scale.rs`
+- **`iter_with_vnode`** - Found in: `test_scale.rs`
+
+### J
+
+- **`JobParallelismTarget`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`JobReschedulePlan`** - Found in: `scale.rs`
+- **`JobReschedulePolicy`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`JobReschedulePostUpdates`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`JobRescheduleTarget`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`JobResourceGroupTarget`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`JobUpdate`** - Found in: `scale.rs`
+- **`JoinHandle`** - Found in: `scale.rs`, `source_manager.rs`
+- **`job`** - Found in: `source_manager.rs`
+- **`job_definition`** - Found in: `scale.rs`
+- **`job_id`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`job_ids`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`job_parallelism_updates`** - Found in: `scale.rs`
+- **`job_reschedule_post_updates`** - Found in: `scale.rs`
+- **`job_resource_groups`** - Found in: `scale.rs`
+- **`job_status`** - Found in: `scale.rs`
+- **`job_type`** - Found in: `stream_manager.rs`
+- **`jobs`** - Found in: `stream_manager.rs`
+- **`join_all`** - Found in: `stream_manager.rs`
+- **`join_handle`** - Found in: `scale.rs`
+
+### K
+
+- **`keys`** - Found in: `scale.rs`, `test_fragmenter.rs`
+
+### L
+
+- **`LabelGuardedIntGauge`** - Found in: `source_manager.rs`
+- **`LocalNotification`** - Found in: `scale.rs`
+- **`len`** - Found in: `test_scale.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`let`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`
+- **`link_id`** - Found in: `test_fragmenter.rs`
+- **`list_active_serving_compute_nodes`** - Found in: `scale.rs`
+- **`list_active_streaming_compute_nodes`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`list_active_streaming_workers`** - Found in: `scale.rs`
+- **`list_assignments`** - Found in: `source_manager.rs`
+- **`list_background_creating_jobs`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`list_sources`** - Found in: `source_manager.rs`
+- **`list_table_fragments`** - Found in: `scale.rs`
+- **`load_actor_splits`** - Found in: `source_manager.rs`
+- **`load_backfill_fragment_ids`** - Found in: `source_manager.rs`
+- **`load_source_fragment_ids`** - Found in: `source_manager.rs`
+- **`local_notification_rx`** - Found in: `scale.rs`
+- **`local_notification_tx`** - Found in: `scale.rs`
+- **`lock`** - Found in: `stream_manager.rs`, `source_manager.rs`
+
+### M
+
+- **`Materialize`** - Found in: `test_fragmenter.rs`
+- **`MaterializeExecutor`** - Found in: `test_fragmenter.rs`
+- **`MaterializeNode`** - Found in: `test_fragmenter.rs`
+- **`Merge`** - Found in: `test_fragmenter.rs`
+- **`MergeNode`** - Found in: `test_fragmenter.rs`
+- **`MetaError`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`MetaMetrics`** - Found in: `source_manager.rs`
+- **`MetaResult`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `sink.rs`, `test_fragmenter.rs`
+- **`MetaSrvEnv`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`MetadataManager`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`MissedTickBehavior`** - Found in: `scale.rs`, `source_manager.rs`
+- **`MutexGuard`** - Found in: `source_manager.rs`
+- **`make_agg_call_result_state`** - Found in: `test_fragmenter.rs`
+- **`make_cluster_info`** - Found in: `test_fragmenter.rs`
+- **`make_column`** - Found in: `test_fragmenter.rs`
+- **`make_column_order`** - Found in: `test_fragmenter.rs`
+- **`make_empty_table`** - Found in: `test_fragmenter.rs`
+- **`make_field`** - Found in: `test_fragmenter.rs`
+- **`make_fragment_edges`** - Found in: `test_fragmenter.rs`
+- **`make_inputref`** - Found in: `test_fragmenter.rs`
+- **`make_internal_table`** - Found in: `test_fragmenter.rs`
+- **`make_materialize_table`** - Found in: `test_fragmenter.rs`
+- **`make_source_internal_table`** - Found in: `test_fragmenter.rs`
+- **`make_stream_fragments`** - Found in: `test_fragmenter.rs`
+- **`make_stream_graph`** - Found in: `test_fragmenter.rs`
+- **`make_sum_aggcall`** - Found in: `test_fragmenter.rs`
+- **`managed_fragment_ids`** - Found in: `source_manager.rs`
+- **`managed_sources`** - Found in: `source_manager.rs`
+- **`map`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`max_parallelism`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`max_serving_parallelism`** - Found in: `scale.rs`
+- **`merge_node`** - Found in: `test_fragmenter.rs`
+- **`metadata_manager`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`migrate_splits_for_backfill_actors`** - Found in: `scale.rs`
+- **`migrate_splits_for_source_actors`** - Found in: `scale.rs`
+- **`migration_count`** - Found in: `test_scale.rs`
+- **`min`** - Found in: `scale.rs`
+- **`minmax`** - Found in: `test_scale.rs`
+- **`modify_actor_upstream_and_downstream`** - Found in: `scale.rs`
+- **`mv_table_id`** - Found in: `stream_manager.rs`
+- **`mview_actor_ids`** - Found in: `test_fragmenter.rs`
+- **`mview_definition`** - Found in: `scale.rs`
+- **`mview_node`** - Found in: `test_fragmenter.rs`
+
+### N
+
+- **`NOTE`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`NoShuffle`** - Found in: `scale.rs`
+- **`NodeBody`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`NonZeroUsize`** - Found in: `test_fragmenter.rs`
+- **`NotificationVersion`** - Found in: `stream_manager.rs`
+- **`new`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`new_actor`** - Found in: `scale.rs`
+- **`new_actor_id`** - Found in: `scale.rs`
+- **`new_actor_ids`** - Found in: `scale.rs`
+- **`new_backfill_fragment_ids`** - Found in: `source_manager.rs`
+- **`new_created_actors`** - Found in: `scale.rs`
+- **`new_fragment_id`** - Found in: `source_manager.rs`
+- **`new_fragment_relation`** - Found in: `test_fragmenter.rs`
+- **`new_fragments`** - Found in: `stream_manager.rs`
+- **`new_no_shuffle`** - Found in: `stream_manager.rs`
+- **`new_strategy`** - Found in: `scale.rs`
+- **`new_uniform`** - Found in: `test_scale.rs`
+- **`newly_created_actors`** - Found in: `scale.rs`
+- **`no_shuffle`** - Found in: `scale.rs`
+- **`no_shuffle_downstream_actors_map`** - Found in: `scale.rs`
+- **`no_shuffle_downstreams`** - Found in: `scale.rs`
+- **`no_shuffle_reschedule`** - Found in: `scale.rs`
+- **`no_shuffle_source_fragment_ids`** - Found in: `scale.rs`
+- **`no_shuffle_target_fragment_ids`** - Found in: `scale.rs`
+- **`no_shuffle_upstream_actor_map`** - Found in: `scale.rs`
+- **`node_body`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`noshuffle_downstream`** - Found in: `scale.rs`
+- **`notification_manager`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`notify_compactor`** - Found in: `stream_manager.rs`
+- **`notify_frontend_without_version`** - Found in: `scale.rs`
+- **`notify_hummock`** - Found in: `stream_manager.rs`
+- **`now`** - Found in: `scale.rs`
+- **`nulls_are`** - Found in: `test_fragmenter.rs`
+- **`num_integer`** - Found in: `scale.rs`
+- **`num_traits`** - Found in: `scale.rs`
+
+### O
+
+- **`ObjectGroup`** - Found in: `stream_manager.rs`
+- **`ObjectId`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`Occupied`** - Found in: `source_manager.rs`
+- **`object_info`** - Found in: `stream_manager.rs`
+- **`ok_or_else`** - Found in: `scale.rs`
+- **`old_fragment_id`** - Found in: `source_manager.rs`
+- **`old_fragments`** - Found in: `stream_manager.rs`
+- **`once`** - Found in: `test_fragmenter.rs`
+- **`operator_id`** - Found in: `test_fragmenter.rs`
+- **`or_default`** - Found in: `test_scale.rs`, `scale.rs`, `source_manager.rs`
+- **`or_insert`** - Found in: `scale.rs`
+- **`order_by`** - Found in: `test_fragmenter.rs`
+- **`order_by_bitmap_desc`** - Found in: `scale.rs`
+- **`order_type`** - Found in: `test_fragmenter.rs`
+- **`original_reschedule_keys`** - Found in: `scale.rs`
+- **`output_indices`** - Found in: `test_fragmenter.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `scale.rs`
+- **`PbAggKind`** - Found in: `test_fragmenter.rs`
+- **`PbColumnOrder`** - Found in: `test_fragmenter.rs`
+- **`PbDirection`** - Found in: `test_fragmenter.rs`
+- **`PbDispatcher`** - Found in: `scale.rs`
+- **`PbDispatcherType`** - Found in: `scale.rs`
+- **`PbFragmentDistributionType`** - Found in: `scale.rs`
+- **`PbInfo`** - Found in: `stream_manager.rs`
+- **`PbInputRef`** - Found in: `test_fragmenter.rs`
+- **`PbKind`** - Found in: `test_fragmenter.rs`
+- **`PbNullsAre`** - Found in: `test_fragmenter.rs`
+- **`PbObject`** - Found in: `stream_manager.rs`
+- **`PbObjectGroup`** - Found in: `stream_manager.rs`
+- **`PbObjectInfo`** - Found in: `stream_manager.rs`
+- **`PbOrderType`** - Found in: `test_fragmenter.rs`
+- **`PbSink`** - Found in: `sink.rs`
+- **`PbState`** - Found in: `scale.rs`
+- **`PbTable`** - Found in: `test_fragmenter.rs`
+- **`Project`** - Found in: `test_fragmenter.rs`
+- **`ProjectExecutor`** - Found in: `test_fragmenter.rs`
+- **`ProjectNode`** - Found in: `test_fragmenter.rs`
+- **`panic_if_debug`** - Found in: `source_manager.rs`
+- **`parallel_degree`** - Found in: `test_fragmenter.rs`
+- **`parallelism_change`** - Found in: `stream_manager.rs`
+- **`parallelism_control_batch_size`** - Found in: `scale.rs`
+- **`parallelism_control_trigger_first_delay_sec`** - Found in: `scale.rs`
+- **`parallelism_control_trigger_period_sec`** - Found in: `scale.rs`
+- **`parallelism_update`** - Found in: `scale.rs`
+- **`parallelism_updates`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`partition`** - Found in: `scale.rs`
+- **`pause_tick`** - Found in: `scale.rs`, `source_manager.rs`
+- **`period`** - Found in: `scale.rs`
+- **`placeholder`** - Found in: `test_fragmenter.rs`
+- **`plan_common`** - Found in: `test_fragmenter.rs`
+- **`pop_back`** - Found in: `scale.rs`
+- **`pop_front`** - Found in: `scale.rs`
+- **`post_apply_reschedule`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`post_apply_reschedules`** - Found in: `scale.rs`
+- **`post_collect`** - Found in: `scale.rs`, `source_manager.rs`
+- **`post_dropping_streaming_jobs`** - Found in: `stream_manager.rs`
+- **`post_updates`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`pre_apply_reschedules`** - Found in: `scale.rs`
+- **`prepare_streaming_job`** - Found in: `stream_manager.rs`
+- **`prev_actor_ids`** - Found in: `scale.rs`
+- **`prev_bitmap`** - Found in: `test_scale.rs`, `scale.rs`
+- **`prev_expected`** - Found in: `scale.rs`
+- **`prev_remain`** - Found in: `scale.rs`
+- **`prev_worker`** - Found in: `scale.rs`
+- **`previous_adaptive_parallelism_strategy`** - Found in: `scale.rs`
+- **`project_node`** - Found in: `test_fragmenter.rs`
+- **`prost_sink_catalog`** - Found in: `sink.rs`
+- **`provides`** - Found in: `scale.rs`
+- **`pub`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`push`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`push_back`** - Found in: `scale.rs`
+- **`push_front`** - Found in: `scale.rs`
+
+### R
+
+- **`ReplaceJob`** - Found in: `source_manager.rs`
+- **`ReplaceStreamJob`** - Found in: `stream_manager.rs`
+- **`ReplaceStreamJobContext`** - Found in: `stream_manager.rs`
+- **`ReplaceStreamJobPlan`** - Found in: `stream_manager.rs`, `source_manager.rs`
+- **`RescheduleContext`** - Found in: `scale.rs`
+- **`RescheduleFragment`** - Found in: `scale.rs`
+- **`RescheduleOptions`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`RescheduleWorkingSet`** - Found in: `scale.rs`
+- **`RexNode`** - Found in: `test_fragmenter.rs`
+- **`RisingWave`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `mod.rs`, `source_manager.rs` (and 3 more)
+- **`RwLock`** - Found in: `scale.rs`
+- **`RwLockReadGuard`** - Found in: `scale.rs`
+- **`RwLockWriteGuard`** - Found in: `scale.rs`
+- **`range`** - Found in: `scale.rs`
+- **`read`** - Found in: `scale.rs`
+- **`reassign_splits`** - Found in: `source_manager.rs`
+- **`rebalance_actor_vnode`** - Found in: `test_scale.rs`, `scale.rs`
+- **`recovered_job_ids`** - Found in: `stream_manager.rs`
+- **`recv`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`register_source`** - Found in: `source_manager.rs`
+- **`register_source_with_handle`** - Found in: `source_manager.rs`
+- **`related_job`** - Found in: `scale.rs`
+- **`related_jobs`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`remove`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`removed_actor_count`** - Found in: `scale.rs`
+- **`removed_actors`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`removed_balances`** - Found in: `scale.rs`
+- **`replace_plan`** - Found in: `source_manager.rs`
+- **`replace_stream_job`** - Found in: `stream_manager.rs`
+- **`replace_table_command`** - Found in: `stream_manager.rs`
+- **`replace_table_job_info`** - Found in: `stream_manager.rs`
+- **`replace_upstream`** - Found in: `stream_manager.rs`
+- **`requires_singleton`** - Found in: `test_fragmenter.rs`
+- **`reschedule_actors`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`reschedule_fragment`** - Found in: `scale.rs`
+- **`reschedule_lock`** - Found in: `scale.rs`
+- **`reschedule_lock_read_guard`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`reschedule_lock_write_guard`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`reschedule_plan`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`reschedule_streaming_job`** - Found in: `stream_manager.rs`
+- **`reset`** - Found in: `scale.rs`
+- **`resolve_no_shuffle_upstream`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`resolve_no_shuffle_upstream_fragments`** - Found in: `scale.rs`
+- **`resolve_no_shuffle_upstream_tables`** - Found in: `scale.rs`
+- **`resolve_related_no_shuffle_jobs`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`resolve_working_set_for_reschedule_fragments`** - Found in: `scale.rs`
+- **`resolve_working_set_for_reschedule_tables`** - Found in: `scale.rs`
+- **`resource_group`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`resource_group_assignment`** - Found in: `stream_manager.rs`
+- **`resource_group_change`** - Found in: `stream_manager.rs`
+- **`resource_group_update`** - Found in: `scale.rs`
+- **`resource_group_updates`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`rest_balances`** - Found in: `scale.rs`
+- **`retain`** - Found in: `test_scale.rs`, `scale.rs`
+- **`retention_second`** - Found in: `stream_manager.rs`
+- **`retention_seconds`** - Found in: `stream_manager.rs`
+- **`return_type`** - Found in: `test_fragmenter.rs`
+- **`rev`** - Found in: `scale.rs`
+- **`reverse`** - Found in: `scale.rs`
+- **`rex_node`** - Found in: `test_fragmenter.rs`
+- **`ring_range`** - Found in: `scale.rs`
+- **`risingwave_common`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`risingwave_connector`** - Found in: `source_manager.rs`, `sink.rs`
+- **`risingwave_meta_model`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`risingwave_meta_service`** - Found in: `scale.rs`
+- **`risingwave_pb`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `sink.rs`, `test_fragmenter.rs`
+- **`root_actor_id`** - Found in: `scale.rs`
+- **`root_bitmap`** - Found in: `scale.rs`
+- **`root_fragment`** - Found in: `scale.rs`
+- **`run`** - Found in: `scale.rs`, `source_manager.rs`
+- **`run_command`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`run_command_notifier`** - Found in: `stream_manager.rs`
+- **`run_create_streaming_job_command`** - Found in: `stream_manager.rs`
+- **`running_fragment_parallelisms`** - Found in: `scale.rs`
+
+### S
+
+- **`ScaleController`** - Found in: `scale.rs`
+- **`ScaleControllerRef`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`ScaleService`** - Found in: `scale.rs`
+- **`SchemaId`** - Found in: `test_fragmenter.rs`
+- **`ServingVnodeMapping`** - Found in: `scale.rs`
+- **`ServingWorkerSlotMappings`** - Found in: `scale.rs`
+- **`SimpleAgg`** - Found in: `test_fragmenter.rs`
+- **`SimpleAggExecutor`** - Found in: `test_fragmenter.rs`
+- **`SimpleAggNode`** - Found in: `test_fragmenter.rs`
+- **`SinkCatalog`** - Found in: `sink.rs`
+- **`SinkIntoTable`** - Found in: `stream_manager.rs`
+- **`SinkParam`** - Found in: `sink.rs`
+- **`SnapshotBackfill`** - Found in: `stream_manager.rs`
+- **`SnapshotBackfillInfo`** - Found in: `stream_manager.rs`
+- **`Some`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`Source`** - Found in: `test_fragmenter.rs`
+- **`SourceBackfill`** - Found in: `source_manager.rs`
+- **`SourceChange`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`SourceChangeSplit`** - Found in: `source_manager.rs`
+- **`SourceEnumeratorContext`** - Found in: `source_manager.rs`
+- **`SourceEnumeratorInfo`** - Found in: `source_manager.rs`
+- **`SourceExecutor`** - Found in: `source_manager.rs`
+- **`SourceId`** - Found in: `source_manager.rs`
+- **`SourceManager`** - Found in: `source_manager.rs`
+- **`SourceManagerCore`** - Found in: `source_manager.rs`
+- **`SourceManagerRef`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`SourceManagerRunningInfo`** - Found in: `source_manager.rs`
+- **`SourceNode`** - Found in: `test_fragmenter.rs`
+- **`SourceScan`** - Found in: `scale.rs`
+- **`SplitAssignment`** - Found in: `source_manager.rs`
+- **`SplitChange`** - Found in: `source_manager.rs`
+- **`SplitId`** - Found in: `source_manager.rs`
+- **`SplitImpl`** - Found in: `source_manager.rs`
+- **`SplitMetaData`** - Found in: `source_manager.rs`
+- **`StreamActor`** - Found in: `scale.rs`
+- **`StreamActorWithDispatchers`** - Found in: `scale.rs`
+- **`StreamContext`** - Found in: `test_fragmenter.rs`
+- **`StreamFragment`** - Found in: `test_fragmenter.rs`
+- **`StreamFragmentEdge`** - Found in: `test_fragmenter.rs`
+- **`StreamFragmentGraph`** - Found in: `stream_graph.rs`, `test_fragmenter.rs`
+- **`StreamFragmentGraphProto`** - Found in: `test_fragmenter.rs`
+- **`StreamJobFragments`** - Found in: `stream_manager.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`StreamJobFragmentsToCreate`** - Found in: `stream_manager.rs`
+- **`StreamNode`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`StreamScan`** - Found in: `scale.rs`
+- **`StreamSource`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`StreamSourceBackfill`** - Found in: `scale.rs`
+- **`StreamingClusterInfo`** - Found in: `test_fragmenter.rs`
+- **`StreamingJob`** - Found in: `stream_manager.rs`, `test_fragmenter.rs`
+- **`StreamingJobExecution`** - Found in: `stream_manager.rs`
+- **`StreamingJobType`** - Found in: `stream_manager.rs`
+- **`SystemParamsChange`** - Found in: `scale.rs`
+- **`SystemParamsRead`** - Found in: `scale.rs`
+- **`saturating_sub`** - Found in: `scale.rs`
+- **`scale_controller`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`scale_service`** - Found in: `scale.rs`
+- **`scaling`** - Found in: `source_manager.rs`
+- **`schedulable_worker_ids`** - Found in: `scale.rs`
+- **`schedulable_workers`** - Found in: `test_fragmenter.rs`
+- **`schedule_units_for_slots`** - Found in: `scale.rs`
+- **`schema_id`** - Found in: `test_fragmenter.rs`
+- **`search_condition`** - Found in: `test_fragmenter.rs`
+- **`select_list`** - Found in: `test_fragmenter.rs`
+- **`send`** - Found in: `stream_manager.rs`
+- **`services`** - Found in: `source_manager.rs`
+- **`serving_worker_slot_mapping`** - Found in: `scale.rs`
+- **`session_params_manager_impl_ref`** - Found in: `scale.rs`
+- **`set`** - Found in: `scale.rs`
+- **`set_missed_tick_behavior`** - Found in: `scale.rs`, `source_manager.rs`
+- **`should_be_one`** - Found in: `scale.rs`
+- **`should_trigger`** - Found in: `scale.rs`
+- **`shutdown_rx`** - Found in: `scale.rs`
+- **`shutdown_tx`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`simple_agg_node`** - Found in: `test_fragmenter.rs`
+- **`simulated_parallelism`** - Found in: `test_scale.rs`
+- **`single_worker_id`** - Found in: `scale.rs`
+- **`sink_catalog`** - Found in: `sink.rs`
+- **`skip`** - Found in: `scale.rs`
+- **`skip_create_new_actors`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`skipped_jobs`** - Found in: `scale.rs`
+- **`smallest`** - Found in: `scale.rs`
+- **`snapshot_backfill_info`** - Found in: `stream_manager.rs`
+- **`soft_limits`** - Found in: `scale.rs`
+- **`sort`** - Found in: `scale.rs`
+- **`sort_by`** - Found in: `scale.rs`
+- **`source_backfill_fragment_id`** - Found in: `source_manager.rs`
+- **`source_backfill_fragments`** - Found in: `stream_manager.rs`
+- **`source_change`** - Found in: `stream_manager.rs`, `source_manager.rs`
+- **`source_fragments`** - Found in: `source_manager.rs`
+- **`source_id`** - Found in: `source_manager.rs`, `test_fragmenter.rs`
+- **`source_inner`** - Found in: `test_fragmenter.rs`
+- **`source_manager`** - Found in: `stream_manager.rs`, `scale.rs`, `mod.rs`
+- **`source_node`** - Found in: `test_fragmenter.rs`
+- **`spawn`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`specific_resource_group`** - Found in: `scale.rs`
+- **`split_assignment`** - Found in: `scale.rs`, `source_manager.rs`
+- **`split_fragment_map_by_database`** - Found in: `scale.rs`
+- **`start_auto_parallelism_monitor`** - Found in: `scale.rs`
+- **`state_table`** - Found in: `test_fragmenter.rs`
+- **`state_table_ids`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`store`** - Found in: `scale.rs`
+- **`stream_fragment_graph`** - Found in: `test_fragmenter.rs`
+- **`stream_graph`** - Found in: `mod.rs`
+- **`stream_graph_visitor`** - Found in: `scale.rs`
+- **`stream_job_fragments`** - Found in: `stream_manager.rs`, `test_fragmenter.rs`
+- **`stream_job_id`** - Found in: `stream_manager.rs`
+- **`stream_key`** - Found in: `test_fragmenter.rs`
+- **`stream_manager`** - Found in: `stream_manager.rs`, `mod.rs`
+- **`stream_node`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`stream_plan`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`stream_scan_type`** - Found in: `scale.rs`
+- **`stream_source_actor_splits`** - Found in: `scale.rs`
+- **`stream_source_backfill_fragment_ids`** - Found in: `scale.rs`
+- **`stream_source_dropped_actors`** - Found in: `scale.rs`
+- **`stream_source_fragment_ids`** - Found in: `scale.rs`
+- **`stream_source_fragments`** - Found in: `source_manager.rs`
+- **`streaming_job`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`streaming_job_ids`** - Found in: `stream_manager.rs`
+- **`streaming_jobs`** - Found in: `stream_manager.rs`
+- **`streaming_parallelisms`** - Found in: `scale.rs`
+- **`strict_mode`** - Found in: `test_fragmenter.rs`
+- **`subscribe_response`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`subscription_id`** - Found in: `stream_manager.rs`
+- **`sum`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`system_param`** - Found in: `scale.rs`
+- **`system_params_reader`** - Found in: `scale.rs`
+
+### T
+
+- **`Table`** - Found in: `stream_manager.rs`, `test_fragmenter.rs`
+- **`TableId`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`TableJobType`** - Found in: `test_fragmenter.rs`
+- **`TableParallelism`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`ThrottleConfig`** - Found in: `source_manager.rs`
+- **`TypeName`** - Found in: `test_fragmenter.rs`
+- **`table_fragment_id_map`** - Found in: `scale.rs`
+- **`table_fragments`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`table_fragments_ids`** - Found in: `stream_manager.rs`
+- **`table_id`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`table_ids`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`table_ids_cnt`** - Found in: `test_fragmenter.rs`
+- **`table_parallelism_assignment`** - Found in: `stream_manager.rs`
+- **`table_parallelisms`** - Found in: `scale.rs`
+- **`take`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`target_actor_count`** - Found in: `scale.rs`
+- **`target_bitmap`** - Found in: `test_scale.rs`
+- **`target_distribution`** - Found in: `scale.rs`
+- **`target_plan`** - Found in: `scale.rs`
+- **`target_slot_count`** - Found in: `scale.rs`
+- **`target_slots`** - Found in: `scale.rs`
+- **`target_worker_slots`** - Found in: `scale.rs`
+- **`task_count`** - Found in: `scale.rs`
+- **`task_distribution`** - Found in: `scale.rs`
+- **`task_hash`** - Found in: `scale.rs`
+- **`task_hashes`** - Found in: `scale.rs`
+- **`task_idx`** - Found in: `scale.rs`
+- **`task_limit`** - Found in: `scale.rs`
+- **`terminate`** - Found in: `source_manager.rs`
+- **`test_actor_mapping_from_bitmaps`** - Found in: `test_scale.rs`
+- **`test_balance_distribution`** - Found in: `scale.rs`
+- **`test_build_actor_mapping`** - Found in: `test_scale.rs`
+- **`test_fragmenter`** - Found in: `mod.rs`
+- **`test_graph_builder`** - Found in: `test_fragmenter.rs`
+- **`test_multiple_workers_even_distribution`** - Found in: `scale.rs`
+- **`test_over_capacity`** - Found in: `scale.rs`
+- **`test_rebalance_empty`** - Found in: `test_scale.rs`
+- **`test_rebalance_migration`** - Found in: `test_scale.rs`
+- **`test_rebalance_scale`** - Found in: `test_scale.rs`
+- **`test_rebalance_scale_in`** - Found in: `test_scale.rs`
+- **`test_rebalance_scale_out`** - Found in: `test_scale.rs`
+- **`test_rebalance_scale_real`** - Found in: `test_scale.rs`
+- **`test_scale`** - Found in: `mod.rs`
+- **`test_single_worker_capacity`** - Found in: `scale.rs`
+- **`test_weighted_distribution`** - Found in: `scale.rs`
+- **`then`** - Found in: `scale.rs`
+- **`thiserror_ext`** - Found in: `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`tick`** - Found in: `scale.rs`, `source_manager.rs`
+- **`time_zone`** - Found in: `test_fragmenter.rs`
+- **`tmp_id`** - Found in: `stream_manager.rs`
+- **`tmp_table_id`** - Found in: `stream_manager.rs`
+- **`to_bitmaps`** - Found in: `test_scale.rs`
+- **`to_create`** - Found in: `scale.rs`
+- **`to_deleted_fragment_worker_slot_mapping`** - Found in: `scale.rs`
+- **`to_drop_state_table_ids`** - Found in: `stream_manager.rs`
+- **`to_fragment_worker_slot_mapping`** - Found in: `scale.rs`
+- **`to_index`** - Found in: `test_scale.rs`
+- **`to_owned`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`to_protobuf`** - Found in: `scale.rs`, `source_manager.rs`
+- **`to_remove_state_table_id`** - Found in: `stream_manager.rs`
+- **`total_tasks`** - Found in: `scale.rs`
+- **`total_unit_size`** - Found in: `scale.rs`
+- **`total_weight`** - Found in: `scale.rs`
+- **`trigger_parallelism_control`** - Found in: `scale.rs`
+- **`try_abort_creating_streaming_job`** - Found in: `stream_manager.rs`
+- **`try_cancel_scheduled_create`** - Found in: `stream_manager.rs`
+- **`try_from`** - Found in: `source_manager.rs`
+- **`try_from_sink_catalog`** - Found in: `sink.rs`
+- **`try_insert`** - Found in: `scale.rs`
+- **`try_join_all`** - Found in: `scale.rs`
+- **`type`** - Found in: `scale.rs`
+- **`type_complexity`** - Found in: `scale.rs`
+- **`type_name`** - Found in: `test_fragmenter.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `source_manager.rs`
+- **`UnboundedSender`** - Found in: `source_manager.rs`
+- **`Update`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`unbounded_channel`** - Found in: `scale.rs`
+- **`unregistered_fragment_ids`** - Found in: `stream_manager.rs`
+- **`unregistered_state_table_ids`** - Found in: `stream_manager.rs`
+- **`unschedulable_worker_ids`** - Found in: `scale.rs`
+- **`unschedulable_workers`** - Found in: `test_fragmenter.rs`
+- **`unsigned_abs`** - Found in: `scale.rs`
+- **`unwrap`** - Found in: `test_scale.rs`, `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`unwrap_or`** - Found in: `scale.rs`
+- **`unwrap_or_default`** - Found in: `scale.rs`
+- **`unwrap_or_else`** - Found in: `source_manager.rs`
+- **`up_down_stream_fragment`** - Found in: `scale.rs`
+- **`up_id`** - Found in: `source_manager.rs`
+- **`updates`** - Found in: `scale.rs`
+- **`upsert`** - Found in: `scale.rs`
+- **`upstream_actor`** - Found in: `scale.rs`
+- **`upstream_actor_id`** - Found in: `scale.rs`
+- **`upstream_actor_ids`** - Found in: `scale.rs`
+- **`upstream_actors`** - Found in: `stream_manager.rs`
+- **`upstream_dispatcher_mapping`** - Found in: `scale.rs`
+- **`upstream_dispatcher_type`** - Found in: `scale.rs`
+- **`upstream_fragment`** - Found in: `scale.rs`
+- **`upstream_fragment_actor_map`** - Found in: `scale.rs`
+- **`upstream_fragment_bitmap`** - Found in: `scale.rs`
+- **`upstream_fragment_dispatcher_ids`** - Found in: `scale.rs`
+- **`upstream_fragment_dispatcher_set`** - Found in: `scale.rs`
+- **`upstream_fragment_downstreams`** - Found in: `stream_manager.rs`, `test_fragmenter.rs`
+- **`upstream_fragment_id`** - Found in: `scale.rs`, `source_manager.rs`, `test_fragmenter.rs`
+- **`upstream_id`** - Found in: `test_fragmenter.rs`
+- **`upstream_mv_table_id`** - Found in: `stream_manager.rs`
+- **`upstream_reschedule_plan`** - Found in: `scale.rs`
+- **`upstream_source_fragment_id`** - Found in: `scale.rs`, `source_manager.rs`
+- **`upstream_table_id`** - Found in: `scale.rs`
+- **`upstream_table_ids`** - Found in: `test_fragmenter.rs`
+- **`upstream_table_parallelism`** - Found in: `scale.rs`
+- **`upstream_worker_reverse_index`** - Found in: `scale.rs`
+
+### V
+
+- **`Vacant`** - Found in: `source_manager.rs`
+- **`ValueState`** - Found in: `test_fragmenter.rs`
+- **`VecDeque`** - Found in: `scale.rs`
+- **`VirtualNode`** - Found in: `test_scale.rs`, `test_fragmenter.rs`
+- **`VnodeCount`** - Found in: `scale.rs`
+- **`validate`** - Found in: `sink.rs`
+- **`validate_sink`** - Found in: `sink.rs`
+- **`values`** - Found in: `test_scale.rs`, `stream_manager.rs`, `scale.rs`, `source_manager.rs`
+- **`values_mut`** - Found in: `source_manager.rs`
+- **`virtual_node_key`** - Found in: `scale.rs`
+- **`virtual_nodes`** - Found in: `scale.rs`
+- **`virtual_nodes_count`** - Found in: `scale.rs`
+- **`visit_stream_node_cont`** - Found in: `scale.rs`
+- **`vnode_bitmap`** - Found in: `test_scale.rs`, `scale.rs`
+- **`vnode_bitmap_updates`** - Found in: `scale.rs`
+- **`vnode_count`** - Found in: `scale.rs`
+
+### W
+
+- **`WithOptionsSecResolved`** - Found in: `source_manager.rs`
+- **`WorkerId`** - Found in: `scale.rs`
+- **`WorkerNode`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`WorkerNodeActivated`** - Found in: `scale.rs`
+- **`WorkerNodeDeleted`** - Found in: `scale.rs`
+- **`WorkerReschedule`** - Found in: `scale.rs`
+- **`WorkerType`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`wait_streaming_job_finished`** - Found in: `stream_manager.rs`, `source_manager.rs`
+- **`will`** - Found in: `stream_manager.rs`, `scale.rs`
+- **`with_capacity`** - Found in: `scale.rs`
+- **`with_context`** - Found in: `scale.rs`
+- **`worker_actor_diff`** - Found in: `scale.rs`
+- **`worker_cache`** - Found in: `scale.rs`
+- **`worker_capacity`** - Found in: `scale.rs`
+- **`worker_id`** - Found in: `scale.rs`
+- **`worker_ids`** - Found in: `scale.rs`
+- **`worker_is_streaming_compute`** - Found in: `scale.rs`
+- **`worker_node`** - Found in: `scale.rs`, `test_fragmenter.rs`
+- **`worker_nodes`** - Found in: `stream_manager.rs`, `scale.rs`, `test_fragmenter.rs`
+- **`worker_reverse_index`** - Found in: `scale.rs`
+- **`worker_task_count`** - Found in: `scale.rs`
+- **`worker_to_actors`** - Found in: `scale.rs`
+- **`worker_util`** - Found in: `test_fragmenter.rs`
+- **`working_set`** - Found in: `scale.rs`
+- **`write`** - Found in: `scale.rs`
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `scale.rs`
+- **`zeroed`** - Found in: `scale.rs`
+- **`zip_eq_debug`** - Found in: `scale.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

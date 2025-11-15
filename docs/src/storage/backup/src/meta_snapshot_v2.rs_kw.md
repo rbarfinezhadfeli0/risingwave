@@ -1,0 +1,138 @@
+# Keywords: meta_snapshot_v2.rs
+
+## File
+- **Path:** `src/storage/backup/src/meta_snapshot_v2.rs`
+
+## Extracted Keywords
+
+This file contains 83 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`advance`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+#### B
+
+- **`BackupError`** - Identifier found in this file
+- **`BackupResult`** - Identifier found in this file
+- **`BufMut`** - Identifier found in this file
+#### C
+
+- **`catalog_version`** - Identifier found in this file
+- **`catalog_versions`** - Identifier found in this file
+- **`committed_epoch`** - Identifier found in this file
+- **`compaction_config`** - Identifier found in this file
+- **`compaction_configs`** - Identifier found in this file
+#### D
+
+- **`decode`** - Identifier found in this file
+- **`decode_metadata`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`define_decode_metadata`** - Identifier found in this file
+- **`define_encode_metadata`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`encode_metadata`** - Identifier found in this file
+- **`encode_to`** - Identifier found in this file
+- **`exactly_once_iceberg_sink`** - Identifier found in this file
+- **`exactly_once_iceberg_sinks`** - Identifier found in this file
+#### F
+
+- **`fmt`** - Identifier found in this file
+- **`fragment_relation`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_persisted_protobuf`** - Identifier found in this file
+- **`from_slice`** - Identifier found in this file
+#### G
+
+- **`get_1`** - Identifier found in this file
+- **`get_n`** - Identifier found in this file
+- **`get_u32_le`** - Identifier found in this file
+- **`get_with_len_prefix`** - Identifier found in this file
+#### H
+
+- **`HummockVersion`** - Identifier found in this file
+- **`hummock_sequence`** - Identifier found in this file
+- **`hummock_sequences`** - Identifier found in this file
+- **`hummock_version`** - Identifier found in this file
+- **`hummock_version_ref`** - Identifier found in this file
+- **`hummock_version_stats`** - Identifier found in this file
+#### I
+
+- **`iceberg_namespace_properties`** - Identifier found in this file
+- **`iceberg_tables`** - Identifier found in this file
+- **`info`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+#### L
+
+- **`len`** - Identifier found in this file
+#### M
+
+- **`MetaSnapshot`** - Identifier found in this file
+- **`MetaSnapshotV2`** - Identifier found in this file
+- **`MetadataV2`** - Identifier found in this file
+- **`macro_export`** - Identifier found in this file
+- **`macro_rules`** - Identifier found in this file
+- **`meta_snapshot`** - Identifier found in this file
+- **`mod_name`** - Identifier found in this file
+- **`mod_path`** - Identifier found in this file
+#### N
+
+- **`next`** - Identifier found in this file
+#### O
+
+- **`Other`** - Identifier found in this file
+- **`object_dependencies`** - Identifier found in this file
+- **`object_dependency`** - Identifier found in this file
+#### P
+
+- **`push`** - Identifier found in this file
+- **`put_1`** - Identifier found in this file
+- **`put_n`** - Identifier found in this file
+- **`put_slice`** - Identifier found in this file
+- **`put_u32_le`** - Identifier found in this file
+- **`put_with_len_prefix`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`risingwave_hummock_sdk`** - Identifier found in this file
+- **`risingwave_meta_model`** - Identifier found in this file
+#### S
+
+- **`seaql_migrations`** - Identifier found in this file
+- **`serde_json`** - Identifier found in this file
+- **`serde_seaql_migration`** - Identifier found in this file
+- **`session_parameter`** - Identifier found in this file
+- **`session_parameters`** - Identifier found in this file
+- **`state_table_info`** - Identifier found in this file
+- **`streaming_job`** - Identifier found in this file
+- **`streaming_jobs`** - Identifier found in this file
+- **`system_parameter`** - Identifier found in this file
+- **`system_parameters`** - Identifier found in this file
+#### T
+
+- **`to_protobuf`** - Identifier found in this file
+- **`to_vec`** - Identifier found in this file
+- **`try_into`** - Identifier found in this file
+#### U
+
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or_else`** - Identifier found in this file
+- **`user_privilege`** - Identifier found in this file
+- **`user_privileges`** - Identifier found in this file
+#### V
+
+- **`version_stats`** - Identifier found in this file
+#### W
+
+- **`with_capacity`** - Identifier found in this file
+- **`worker_properties`** - Identifier found in this file
+- **`worker_property`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

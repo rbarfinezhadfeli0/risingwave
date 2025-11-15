@@ -1,0 +1,194 @@
+# Documentation: top_n.rs
+
+## File Metadata
+- **Path:** `src/batch/executors/benches/top_n.rs`
+- **Type:** .rs
+- **Size:** 3092 characters, 99 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+pub mod utils;
+
+use criterion::{BatchSize, BenchmarkId, Criterion, criterion_group, criterion_main};
+use risingwave_batch_executors::{BoxedExecutor, TopNExecutor};
+use risingwave_common::enable_jemalloc;
+use risingwave_common::memory::MemoryContext;
+use risingwave_common::types::DataType;
+use risingwave_common::util::sort_util::{ColumnOrder, OrderType};
+use tokio::runtime::Runtime;
+use utils::{create_input, execute_executor};
+
+enable_jemalloc!();
+
+fn create_top_n_executor(
+    chunk_size: usize,
+    chunk_num: usize,
+    single_column: bool,
+    offset: usize,
+    limit: usize,
+) -> BoxedExecutor {
+    const CHUNK_SIZE: usize = 1024;
+    let (child, column_orders) = if single_column {
+        let input = create_input(&[DataType::Int64], chunk_size, chunk_num);
+        (input, vec![ColumnOrder::new(0, OrderType::ascending())])
+    } else {
+        let input = create_input(
+            &[
+                DataType::Int64,
+                DataType::Varchar,
+                DataType::Float32,
+                DataType::Timestamp,
+            ],
+            chunk_size,
+            chunk_num,
+        );
+        (
+            input,
+            vec![
+                ColumnOrder::new(0, OrderType::ascending()),
+                ColumnOrder::new(1, OrderType::descending()),
+                ColumnOrder::new(2, OrderType::ascending()),
+            ],
+        )
+    };
+
+    Box::new(TopNExecutor::new(
+        child,
+        column_orders,
+        offset,
+        limit,
+        false,
+        "TopNExecutor".into(),
+        CHUNK_SIZE,
+        MemoryContext::none(),
+    ))
+}
+
+fn bench_top_n(c: &mut Criterion) {
+    const SIZE: usize = 1024 * 1024;
+    let rt = Runtime::new().unwrap();
+
+    for single_column in [true, false] {
+        for chunk_size in &[32, 128, 512, 1024, 2048, 4096] {
+            c.bench_with_input(
+                BenchmarkId::new(
+                    "TopNExecutor",
+                    format!("{}(single_column: {})", chunk_size, single_column),
+                ),
+                chunk_size,
+                |b, &chunk_size| {
+                    let chunk_num = SIZE / chunk_size;
+                    b.to_async(&rt).iter_batched(
+                        || create_top_n_executor(chunk_size, chunk_num, single_column, 128, 128),
+                        execute_executor,
+                        BatchSize::SmallInput,
+                    );
+                },
+            );
+        }
+    }
+}
+
+criterion_group!(benches, bench_top_n);
+criterion_main!(benches);
+
+```
+
+## High-Level Overview
+
+This file (`top_n.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 99
+- Total characters: 3092
+- Identifiers found: 33
+
+### Extracted Identifiers
+
+The following 33 identifiers were extracted from this file:
+
+- `BatchSize`
+- `BenchmarkId`
+- `BoxedExecutor`
+- `ColumnOrder`
+- `DataType`
+- `MemoryContext`
+- `OrderType`
+- `RisingWave`
+- `SmallInput`
+- `ascending`
+- `bench_top_n`
+- `bench_with_input`
+- `chunk_num`
+- `chunk_size`
+- `column_orders`
+- `create_input`
+- `create_top_n_executor`
+- `criterion_group`
+- `criterion_main`
+- `descending`
+- `enable_jemalloc`
+- `execute_executor`
+- `into`
+- `iter_batched`
+- `let`
+- `new`
+- `none`
+- `risingwave_batch_executors`
+- `risingwave_common`
+- `single_column`
+- `sort_util`
+- `to_async`
+- `unwrap`
+
+## Code Structure
+
+### Functions/Methods (2 found)
+
+- `create_top_n_executor()`
+- `bench_top_n()`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

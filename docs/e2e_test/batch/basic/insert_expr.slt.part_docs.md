@@ -1,0 +1,329 @@
+# Documentation: insert_expr.slt.part
+
+## File Metadata
+- **Path:** `e2e_test/batch/basic/insert_expr.slt.part`
+- **Type:** .part
+- **Size:** 3721 characters, 274 lines
+- **Language:** PART
+
+## Original Source
+
+```part
+statement ok
+SET RW_IMPLICIT_FLUSH TO true;
+
+statement ok
+create table t (v1 int);
+
+statement ok
+insert into t values (3);
+
+query I rowsort
+select * from t;
+----
+3
+
+statement ok
+insert into t values (2+2);
+
+query I rowsort
+select * from t;
+----
+3
+4
+
+statement ok
+insert into t values (7), (8), (9);
+
+query I rowsort
+select * from t;
+----
+3
+4
+7
+8
+9
+
+statement ok
+insert into t values (2+3), (2+4), (3+4);
+
+query I rowsort
+select * from t;
+----
+3
+4
+5
+6
+7
+7
+8
+9
+
+statement ok
+insert into t values (12), (6+7), (44);
+
+query I rowsort
+select * from t;
+----
+12
+13
+3
+4
+44
+5
+6
+7
+7
+8
+9
+
+statement ok
+drop table t;
+
+# test inserts with defined columns
+
+statement ok
+create table t (v1 int, v2 int, v3 int);
+
+statement ok
+insert into t (v1, v3, v2) values (1, 2, 3);
+
+query I rowsort
+select * from t;
+----
+1 3 2
+
+statement ok
+insert into t (v1, v2, v3) values (1, 2, 3);
+
+query I rowsort
+select * from t;
+----
+1	2	3
+1	3	2
+
+statement ok
+insert into t (v2, v1, v3) values (1, 2, 3);
+
+query I rowsort
+select * from t;
+----
+1	2	3
+1	3	2
+2	1	3
+
+statement ok
+insert into t (v2, v3, v1) values (1, 2, 3);
+
+query I rowsort
+select * from t;
+----
+1	2	3
+1	3	2
+2	1	3
+3	1	2
+
+statement ok
+insert into t (v3, v1, v2) values (1, 2, 3);
+
+query I rowsort
+select * from t;
+----
+1	2	3
+1	3	2
+2	1	3
+2	3	1
+3	1	2
+
+statement ok
+insert into t (v3, v2, v1) values (1, 2, 3);
+
+query I rowsort
+select * from t;
+----
+1	2	3
+1	3	2
+2	1	3
+2	3	1
+3	1	2
+3	2	1
+
+# column and table names have to be case insensitive
+
+statement ok
+drop table t;
+
+# Bug https://github.com/risingwavelabs/risingwave/issues/6542
+# Test all permutations
+
+statement ok
+create table t (v1 int, v2 int, v3 int, v4 int);
+
+statement ok
+insert into t (v1, v2, v3, v4) values (1, 2, 3, 4);
+
+statement ok
+insert into t (v1, v2, v4, v3) values (1, 2, 4, 3);
+
+statement ok
+insert into t (v1, v3, v2, v4) values (1, 3, 2, 4);
+
+statement ok
+insert into t (v1, v3, v4, v2) values (1, 3, 4, 2);
+
+statement ok
+insert into t (v1, v4, v2, v3) values (1, 4, 2, 3);
+
+statement ok
+insert into t (v1, v4, v3, v2) values (1, 4, 3, 2);
+
+statement ok
+insert into t (v2, v1, v3, v4) values (2, 1, 3, 4);
+
+statement ok
+insert into t (v2, v1, v4, v3) values (2, 1, 4, 3);
+
+statement ok
+insert into t (v2, v3, v1, v4) values (2, 3, 1, 4);
+
+statement ok
+insert into t (v2, v3, v4, v1) values (2, 3, 4, 1);
+
+statement ok
+insert into t (v2, v4, v1, v3) values (2, 4, 1, 3);
+
+statement ok
+insert into t (v2, v4, v3, v1) values (2, 4, 3, 1);
+
+statement ok
+insert into t (v3, v1, v2, v4) values (3, 1, 2, 4);
+
+statement ok
+insert into t (v3, v1, v4, v2) values (3, 1, 4, 2);
+
+statement ok
+insert into t (v3, v2, v1, v4) values (3, 2, 1, 4);
+
+statement ok
+insert into t (v3, v2, v4, v1) values (3, 2, 4, 1);
+
+statement ok
+insert into t (v3, v4, v1, v2) values (3, 4, 1, 2);
+
+statement ok
+insert into t (v3, v4, v2, v1) values (3, 4, 2, 1);
+
+statement ok
+insert into t (v4, v1, v2, v3) values (4, 1, 2, 3);
+
+statement ok
+insert into t (v4, v1, v3, v2) values (4, 1, 3, 2);
+
+statement ok
+insert into t (v4, v2, v1, v3) values (4, 2, 1, 3);
+
+statement ok
+insert into t (v4, v2, v3, v1) values (4, 2, 3, 1);
+
+statement ok
+insert into t (v4, v3, v1, v2) values (4, 3, 1, 2);
+
+statement ok
+insert into t (v4, v3, v2, v1) values (4, 3, 2, 1);
+
+query I rowsort
+select * from t;
+----
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+1 2 3 4
+
+statement ok
+drop table t;
+
+
+
+statement ok
+create table t (v1 int, v2 int, v3 int);
+
+statement ok
+insert into T (V1, v3, v2) values (1, 2, 3);
+
+query I rowsort
+select * from T;
+----
+1 3 2
+
+query I rowsort
+select * from t;
+----
+1 3 2
+
+statement ok
+drop table t;
+
+```
+
+## High-Level Overview
+
+This file (`insert_expr.slt.part`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 274
+- Total characters: 3721
+- Identifiers found: 1
+
+### Extracted Identifiers
+
+The following 1 identifiers were extracted from this file:
+
+- `values`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

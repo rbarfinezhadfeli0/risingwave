@@ -1,0 +1,1116 @@
+# Keyword Index: hummock
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1027
+
+## Keywords (A-Z)
+
+### A
+
+- **`ArcSwap`** - Found in: `backup_reader.rs`, `write_limiter.rs`
+- **`AsRef`** - Found in: `value.rs`, `test_utils.rs`, `utils.rs`
+- **`AsReport`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `error.rs`, `object_id_manager.rs`, `iceberg_compactor_runner.rs`
+- **`AtomicBool`** - Found in: `utils.rs`
+- **`AtomicOrdering`** - Found in: `utils.rs`
+- **`AtomicUsize`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`add`** - Found in: `test_utils.rs`, `recent_filter.rs`
+- **`add_for_test`** - Found in: `test_utils.rs`
+- **`add_memory`** - Found in: `utils.rs`
+- **`all_data_file_size`** - Found in: `iceberg_compactor_runner.rs`
+- **`allow`** - Found in: `block_cache.rs`, `utils.rs`
+- **`any`** - Found in: `value.rs`, `mod.rs`, `sstable_store.rs`
+- **`arc_swap`** - Found in: `backup_reader.rs`, `write_limiter.rs`
+- **`as_bytes`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`as_mut`** - Found in: `object_id_manager.rs`, `utils.rs`
+- **`as_ref`** - Found in: `value.rs`, `observer_manager.rs`, `block_cache.rs`, `write_limiter.rs`, `test_utils.rs` (and 2 more)
+- **`as_report`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `object_id_manager.rs`, `iceberg_compactor_runner.rs`
+- **`as_secs_f64`** - Found in: `sstable_store.rs`
+- **`as_slice`** - Found in: `value.rs`, `test_utils.rs`, `sstable_store.rs`
+- **`as_str`** - Found in: `sstable_store.rs`
+- **`assert_eq`** - Found in: `value.rs`, `sstable_store.rs`, `utils.rs`
+- **`assert_pending`** - Found in: `utils.rs`
+- **`async_trait`** - Found in: `hummock_meta_client.rs`, `block_stream.rs`, `object_id_manager.rs`
+- **`available_object_ids`** - Found in: `object_id_manager.rs`
+- **`await_tree`** - Found in: `block_cache.rs`, `sstable_store.rs`
+
+### B
+
+- **`Backup`** - Found in: `test_utils.rs`
+- **`BackupError`** - Found in: `backup_reader.rs`
+- **`BackupReader`** - Found in: `backup_reader.rs`
+- **`BackupReaderRef`** - Found in: `backup_reader.rs`, `observer_manager.rs`
+- **`BatchUploadWriter`** - Found in: `sstable_store.rs`
+- **`Block`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`BlockCacheConfig`** - Found in: `block_cache.rs`
+- **`BlockCacheEventListener`** - Found in: `sstable_store.rs`
+- **`BlockDataStream`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`BlockEntry`** - Found in: `block_cache.rs`
+- **`BlockHolder`** - Found in: `block_cache.rs`, `sstable_store.rs`, `block_stream.rs`
+- **`BlockMeta`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`BlockResponse`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`BlockStream`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`BorrowMut`** - Found in: `validator.rs`
+- **`BoxStream`** - Found in: `hummock_meta_client.rs`
+- **`BufMut`** - Found in: `value.rs`
+- **`BytesMut`** - Found in: `block_stream.rs`
+- **`back`** - Found in: `recent_filter.rs`
+- **`backup_object_store`** - Found in: `backup_reader.rs`
+- **`backup_reader`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `mod.rs`
+- **`backup_reader_clone`** - Found in: `backup_reader.rs`
+- **`backup_storage_directory`** - Found in: `backup_reader.rs`
+- **`backup_storage_url`** - Found in: `backup_reader.rs`
+- **`batch_parallelism`** - Found in: `iceberg_compactor_runner.rs`
+- **`bergloom_core`** - Found in: `iceberg_compactor_runner.rs`
+- **`binary_search`** - Found in: `utils.rs`
+- **`blk_idx`** - Found in: `sstable_store.rs`
+- **`block_cache`** - Found in: `mod.rs`, `sstable_store.rs`, `utils.rs`
+- **`block_cache_capacity`** - Found in: `sstable_store.rs`
+- **`block_cache_capacity_mb`** - Found in: `test_utils.rs`
+- **`block_cache_eviction_config`** - Found in: `test_utils.rs`
+- **`block_capacity`** - Found in: `test_utils.rs`
+- **`block_data`** - Found in: `sstable_store.rs`
+- **`block_efficiency_histogram`** - Found in: `sstable_store.rs`
+- **`block_idx`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`block_index`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`block_meta`** - Found in: `test_utils.rs`, `sstable_store.rs`, `block_stream.rs`
+- **`block_metas`** - Found in: `test_utils.rs`, `sstable_store.rs`, `block_stream.rs`
+- **`block_response`** - Found in: `sstable_store.rs`
+- **`block_size_kb`** - Found in: `test_utils.rs`
+- **`block_size_vec`** - Found in: `block_stream.rs`
+- **`block_stream`** - Found in: `mod.rs`, `sstable_store.rs`
+- **`bloom_false_positive`** - Found in: `test_utils.rs`
+- **`bloom_filter`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`bloom_filter_check_counts`** - Found in: `mod.rs`
+- **`bloom_filter_true_negative_counts`** - Found in: `mod.rs`
+- **`borrow`** - Found in: `backup_reader.rs`
+- **`borrow_and_update`** - Found in: `utils.rs`
+- **`borrow_mut`** - Found in: `validator.rs`
+- **`borrowed_box`** - Found in: `sstable_store.rs`
+- **`bound_table_key_range`** - Found in: `utils.rs`
+- **`boxed`** - Found in: `backup_reader.rs`, `time_travel_version_cache.rs`, `utils.rs`
+- **`buf_reader`** - Found in: `block_stream.rs`
+- **`buff_offset`** - Found in: `block_stream.rs`
+- **`build`** - Found in: `test_utils.rs`, `sstable_store.rs`, `time_travel_version_cache.rs`
+- **`build_remote_object_store`** - Found in: `backup_reader.rs`
+- **`build_version_holder`** - Found in: `backup_reader.rs`
+- **`builder`** - Found in: `time_travel_version_cache.rs`
+- **`by_ref`** - Found in: `utils.rs`
+- **`byte_stream`** - Found in: `block_stream.rs`
+
+### C
+
+- **`CachePolicy`** - Found in: `test_utils.rs`, `sstable_store.rs`, `validator.rs`, `utils.rs`
+- **`CacheableEntry`** - Found in: `mod.rs`
+- **`ChecksumMismatch`** - Found in: `error.rs`
+- **`Committed`** - Found in: `test_utils.rs`
+- **`CompactionCatalogAgent`** - Found in: `test_utils.rs`
+- **`CompactionCatalogManagerRef`** - Found in: `observer_manager.rs`
+- **`CompactionConfig`** - Found in: `iceberg_compactor_runner.rs`
+- **`CompactionEventItem`** - Found in: `hummock_meta_client.rs`
+- **`CompactionExecutor`** - Found in: `error.rs`
+- **`CompactionGroup`** - Found in: `error.rs`
+- **`CompactionGroupError`** - Found in: `error.rs`
+- **`CompactionGroupId`** - Found in: `write_limiter.rs`
+- **`CompactionType`** - Found in: `iceberg_compactor_runner.rs`
+- **`ComputeNodeTotalCpuCount`** - Found in: `observer_manager.rs`
+- **`ConsistentOldValue`** - Found in: `utils.rs`
+- **`cache_data_block_miss`** - Found in: `sstable_store.rs`
+- **`cache_data_block_total`** - Found in: `sstable_store.rs`
+- **`cache_data_prefetch_block_count`** - Found in: `sstable_store.rs`
+- **`cache_data_prefetch_count`** - Found in: `sstable_store.rs`
+- **`cache_meta_block_miss`** - Found in: `sstable_store.rs`
+- **`cache_meta_block_total`** - Found in: `sstable_store.rs`
+- **`cache_policy`** - Found in: `test_utils.rs`, `validator.rs`, `utils.rs`
+- **`calculate_block_info`** - Found in: `sstable_store.rs`
+- **`calculate_task_parallelism`** - Found in: `iceberg_compactor_runner.rs`
+- **`can_concat`** - Found in: `utils.rs`
+- **`capacity`** - Found in: `utils.rs`
+- **`capacity_hint`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`cases`** - Found in: `sstable_store.rs`
+- **`catalog_version`** - Found in: `observer_manager.rs`
+- **`ceil`** - Found in: `sstable_store.rs`
+- **`cfg`** - Found in: `value.rs`, `mod.rs`, `sstable_store.rs`, `utils.rs`
+- **`changed`** - Found in: `backup_reader.rs`, `utils.rs`
+- **`channel`** - Found in: `object_id_manager.rs`, `utils.rs`
+- **`check_old_value`** - Found in: `utils.rs`
+- **`check_subset_preserve_order`** - Found in: `utils.rs`
+- **`checksum_mismatch`** - Found in: `error.rs`
+- **`chunk`** - Found in: `value.rs`
+- **`clear`** - Found in: `sstable_store.rs`, `utils.rs`
+- **`clear_block_cache`** - Found in: `sstable_store.rs`
+- **`clear_meta_cache`** - Found in: `sstable_store.rs`
+- **`clone`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `write_limiter.rs`, `mod.rs`, `test_utils.rs` (and 5 more)
+- **`cloned`** - Found in: `backup_reader.rs`, `test_utils.rs`, `validator.rs`
+- **`cmp`** - Found in: `validator.rs`, `utils.rs`
+- **`cmp_delete_range_left_bounds`** - Found in: `utils.rs`
+- **`collect`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `test_utils.rs`, `object_id_manager.rs`, `recent_filter.rs`
+- **`collect_local_statistic`** - Found in: `mod.rs`, `validator.rs`
+- **`collect_vec`** - Found in: `test_utils.rs`
+- **`commit_epoch`** - Found in: `hummock_meta_client.rs`
+- **`commit_epoch_with_change_log`** - Found in: `hummock_meta_client.rs`
+- **`committed_epoch`** - Found in: `backup_reader.rs`, `utils.rs`
+- **`compact`** - Found in: `iceberg_compactor_runner.rs`
+- **`compact_iceberg`** - Found in: `iceberg_compactor_runner.rs`
+- **`compact_task`** - Found in: `validator.rs`
+- **`compaction_catalog_agent_ref`** - Found in: `test_utils.rs`
+- **`compaction_catalog_manager`** - Found in: `observer_manager.rs`, `test_utils.rs`
+- **`compaction_config`** - Found in: `iceberg_compactor_runner.rs`
+- **`compaction_executor`** - Found in: `error.rs`, `iceberg_compactor_runner.rs`
+- **`compaction_group`** - Found in: `test_utils.rs`, `utils.rs`
+- **`compaction_group_error`** - Found in: `error.rs`
+- **`compaction_group_id`** - Found in: `hummock_meta_client.rs`
+- **`compactor_memory_limit_mb`** - Found in: `test_utils.rs`
+- **`compare_exchange`** - Found in: `utils.rs`
+- **`compute_node_total_cpu_count`** - Found in: `observer_manager.rs`
+- **`contains`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `recent_filter.rs`, `utils.rs`
+- **`contains_one`** - Found in: `recent_filter.rs`
+- **`content_type`** - Found in: `iceberg_compactor_runner.rs`
+- **`copy_from_slice`** - Found in: `value.rs`, `test_utils.rs`, `utils.rs`
+- **`copy_into`** - Found in: `test_utils.rs`
+- **`count_stream`** - Found in: `test_utils.rs`
+- **`create`** - Found in: `mod.rs`, `test_utils.rs`
+- **`create_catalog`** - Found in: `iceberg_compactor_runner.rs`
+- **`create_small_table_cache`** - Found in: `test_utils.rs`
+- **`create_snapshot_store`** - Found in: `backup_reader.rs`
+- **`create_sst_writer`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`create_streaming_uploader`** - Found in: `sstable_store.rs`
+- **`current_block`** - Found in: `block_stream.rs`
+- **`current_buffer_usage`** - Found in: `utils.rs`
+- **`current_key`** - Found in: `validator.rs`
+- **`current_quota`** - Found in: `utils.rs`
+- **`current_snapshot`** - Found in: `iceberg_compactor_runner.rs`
+- **`current_store`** - Found in: `backup_reader.rs`
+- **`cycle`** - Found in: `test_utils.rs`
+
+### D
+
+- **`DataContentType`** - Found in: `iceberg_compactor_runner.rs`
+- **`DecodeError`** - Found in: `error.rs`
+- **`Delete`** - Found in: `utils.rs`
+- **`DerefMut`** - Found in: `object_id_manager.rs`
+- **`DoubleEndedIterator`** - Found in: `utils.rs`
+- **`data_directory`** - Found in: `test_utils.rs`
+- **`data_file`** - Found in: `iceberg_compactor_runner.rs`
+- **`data_file_prefix`** - Found in: `iceberg_compactor_runner.rs`
+- **`data_len`** - Found in: `test_utils.rs`
+- **`data_path`** - Found in: `sstable_store.rs`
+- **`data_recent_filter`** - Found in: `sstable_store.rs`
+- **`dead_code`** - Found in: `block_cache.rs`, `utils.rs`
+- **`debug_assert`** - Found in: `utils.rs`
+- **`debug_assert_eq`** - Found in: `utils.rs`
+- **`debug_assertions`** - Found in: `utils.rs`
+- **`debug_struct`** - Found in: `utils.rs`
+- **`decode`** - Found in: `value.rs`, `sstable_store.rs`, `block_stream.rs`, `utils.rs`
+- **`decode_error`** - Found in: `value.rs`, `error.rs`
+- **`decode_with_copy`** - Found in: `sstable_store.rs`
+- **`default`** - Found in: `backup_reader.rs`, `write_limiter.rs`, `test_utils.rs`, `sstable_store.rs`, `block_stream.rs` (and 3 more)
+- **`default_builder_opt_for_test`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`default_opts_for_test`** - Found in: `test_utils.rs`
+- **`default_writer_opt_for_test`** - Found in: `test_utils.rs`
+- **`delete`** - Found in: `value.rs`, `sstable_store.rs`
+- **`delete_cache`** - Found in: `sstable_store.rs`
+- **`delete_ranges_iter`** - Found in: `utils.rs`
+- **`deref`** - Found in: `block_cache.rs`
+- **`deref_mut`** - Found in: `object_id_manager.rs`
+- **`derive`** - Found in: `value.rs`, `block_cache.rs`, `write_limiter.rs`, `test_utils.rs`, `sstable_store.rs` (and 2 more)
+- **`disable_block_cache`** - Found in: `sstable_store.rs`
+- **`disable_cache`** - Found in: `sstable_store.rs`
+- **`disable_remote_compactor`** - Found in: `test_utils.rs`
+- **`disable_sanity_check`** - Found in: `utils.rs`
+- **`dist_key_hash`** - Found in: `mod.rs`
+- **`div_ceil`** - Found in: `iceberg_compactor_runner.rs`
+- **`do_delete_sanity_check`** - Found in: `utils.rs`
+- **`do_insert_sanity_check`** - Found in: `utils.rs`
+- **`do_update_sanity_check`** - Found in: `utils.rs`
+- **`drop`** - Found in: `block_stream.rs`, `utils.rs`
+- **`duplicate_sst_object_id`** - Found in: `validator.rs`
+- **`duplicate_worker_id`** - Found in: `validator.rs`
+
+### E
+
+- **`EmptySliceRef`** - Found in: `utils.rs`
+- **`EncodeError`** - Found in: `error.rs`
+- **`Entry`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`EpochWithGap`** - Found in: `mod.rs`, `test_utils.rs`
+- **`EqualityDeletes`** - Found in: `iceberg_compactor_runner.rs`
+- **`Err`** - Found in: `backup_reader.rs`, `value.rs`, `sstable_store.rs`, `block_stream.rs`, `object_id_manager.rs` (and 3 more)
+- **`EventListener`** - Found in: `sstable_store.rs`
+- **`EvictionConfig`** - Found in: `block_cache.rs`, `test_utils.rs`
+- **`Excluded`** - Found in: `utils.rs`
+- **`ExpiredEpoch`** - Found in: `error.rs`
+- **`efficiency`** - Found in: `sstable_store.rs`
+- **`elapsed`** - Found in: `sstable_store.rs`, `recent_filter.rs`, `utils.rs`
+- **`encode`** - Found in: `value.rs`, `test_utils.rs`
+- **`encode_error`** - Found in: `error.rs`
+- **`encoded_len`** - Found in: `value.rs`
+- **`end_bound`** - Found in: `utils.rs`
+- **`end_id`** - Found in: `object_id_manager.rs`
+- **`end_index`** - Found in: `sstable_store.rs`
+- **`end_key`** - Found in: `utils.rs`
+- **`end_offset`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`end_pos`** - Found in: `sstable_store.rs`
+- **`end_table_idx`** - Found in: `utils.rs`
+- **`end_table_key`** - Found in: `test_utils.rs`
+- **`ends_with`** - Found in: `sstable_store.rs`
+- **`entries`** - Found in: `iceberg_compactor_runner.rs`
+- **`entry`** - Found in: `time_travel_version_cache.rs`
+- **`epoch_with_gap`** - Found in: `test_utils.rs`
+- **`error`** - Found in: `error.rs`
+- **`estimate_size`** - Found in: `sstable_store.rs`
+- **`estimated_size`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`event_handler`** - Found in: `observer_manager.rs`, `mod.rs`
+- **`expect`** - Found in: `observer_manager.rs`, `write_limiter.rs`, `sstable_store.rs`, `object_id_manager.rs`, `validator.rs` (and 1 more)
+- **`expect_manifest_id`** - Found in: `backup_reader.rs`
+- **`expired_epoch`** - Found in: `error.rs`
+- **`extend`** - Found in: `sstable_store.rs`, `object_id_manager.rs`, `recent_filter.rs`
+- **`extend_from_slice`** - Found in: `test_utils.rs`, `block_stream.rs`
+
+### F
+
+- **`FIXME`** - Found in: `sstable_store.rs`
+- **`FetchState`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`FileCache`** - Found in: `error.rs`
+- **`Fill`** - Found in: `test_utils.rs`, `sstable_store.rs`, `utils.rs`
+- **`FilterBuilder`** - Found in: `test_utils.rs`
+- **`FilterKeyExtractorImpl`** - Found in: `test_utils.rs`
+- **`FnMut`** - Found in: `utils.rs`
+- **`FoyerError`** - Found in: `error.rs`
+- **`Full`** - Found in: `iceberg_compactor_runner.rs`
+- **`FullKey`** - Found in: `mod.rs`, `test_utils.rs`, `validator.rs`, `utils.rs`
+- **`FullKeyFilterKeyExtractor`** - Found in: `test_utils.rs`
+- **`FutureExt`** - Found in: `backup_reader.rs`, `time_travel_version_cache.rs`, `utils.rs`
+- **`fail_point`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`fetch`** - Found in: `sstable_store.rs`
+- **`fetch_add`** - Found in: `sstable_store.rs`, `block_stream.rs`, `utils.rs`
+- **`fetch_block`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`fetch_sub`** - Found in: `block_stream.rs`, `utils.rs`
+- **`fetch_with_properties`** - Found in: `sstable_store.rs`
+- **`field`** - Found in: `utils.rs`
+- **`file_cache`** - Found in: `error.rs`
+- **`file_io`** - Found in: `iceberg_compactor_runner.rs`
+- **`file_size`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`file_size_in_bytes`** - Found in: `iceberg_compactor_runner.rs`
+- **`filter`** - Found in: `sstable_store.rs`, `utils.rs`
+- **`filter_builder`** - Found in: `test_utils.rs`
+- **`filter_single_sst`** - Found in: `utils.rs`
+- **`filter_with_delete_range`** - Found in: `utils.rs`
+- **`find`** - Found in: `backup_reader.rs`
+- **`finish`** - Found in: `test_utils.rs`, `utils.rs`
+- **`first_block_msg`** - Found in: `write_limiter.rs`
+- **`first_element`** - Found in: `object_id_manager.rs`
+- **`first_req`** - Found in: `utils.rs`
+- **`fmt`** - Found in: `value.rs`, `utils.rs`
+- **`for`** - Found in: `write_limiter.rs`, `test_utils.rs`, `utils.rs`
+- **`for_compactor`** - Found in: `sstable_store.rs`
+- **`for_test`** - Found in: `test_utils.rs`, `object_id_manager.rs`
+- **`format_version`** - Found in: `backup_reader.rs`
+- **`foyer_error`** - Found in: `block_cache.rs`, `sstable_store.rs`, `error.rs`
+- **`freeze`** - Found in: `block_stream.rs`
+- **`from`** - Found in: `backup_reader.rs`, `value.rs`, `test_utils.rs`, `sstable_store.rs`, `error.rs`
+- **`from_btreemap`** - Found in: `iceberg_compactor_runner.rs`
+- **`from_hybrid_cache_entry`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`from_iter`** - Found in: `test_utils.rs`, `iceberg_compactor_runner.rs`
+- **`from_millis`** - Found in: `utils.rs`
+- **`from_owned_block`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`from_pointee`** - Found in: `backup_reader.rs`
+- **`from_read_options`** - Found in: `mod.rs`
+- **`from_ref_block`** - Found in: `block_cache.rs`
+- **`from_rpc_protobuf`** - Found in: `observer_manager.rs`
+- **`from_secs`** - Found in: `backup_reader.rs`, `utils.rs`
+- **`from_slice`** - Found in: `value.rs`
+- **`front`** - Found in: `utils.rs`
+- **`full_iter`** - Found in: `utils.rs`
+- **`full_iter_item`** - Found in: `utils.rs`
+- **`full_key`** - Found in: `mod.rs`
+- **`full_key_range`** - Found in: `test_utils.rs`
+- **`full_table_name`** - Found in: `iceberg_compactor_runner.rs`
+- **`fuse`** - Found in: `utils.rs`
+
+### G
+
+- **`GenericCounter`** - Found in: `recent_filter.rs`
+- **`GenericCounterVec`** - Found in: `recent_filter.rs`
+- **`GetNewObjectIdsRequest`** - Found in: `object_id_manager.rs`
+- **`GetObjectId`** - Found in: `object_id_manager.rs`
+- **`GrpcCompactorProxyClient`** - Found in: `object_id_manager.rs`
+- **`gen_default_test_sstable`** - Found in: `test_utils.rs`
+- **`gen_dummy_batch`** - Found in: `test_utils.rs`
+- **`gen_dummy_batch_several_keys`** - Found in: `test_utils.rs`
+- **`gen_dummy_sst_info`** - Found in: `test_utils.rs`
+- **`gen_test_sstable`** - Found in: `test_utils.rs`
+- **`gen_test_sstable_data`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`gen_test_sstable_impl`** - Found in: `test_utils.rs`
+- **`gen_test_sstable_info`** - Found in: `test_utils.rs`
+- **`gen_test_sstable_with_range_tombstone`** - Found in: `test_utils.rs`
+- **`gen_test_sstable_with_table_ids`** - Found in: `test_utils.rs`
+- **`generate_table`** - Found in: `test_utils.rs`
+- **`get`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `write_limiter.rs`, `mod.rs`, `test_utils.rs` (and 2 more)
+- **`get_block_cache_memory_usage_ratio`** - Found in: `utils.rs`
+- **`get_block_response`** - Found in: `sstable_store.rs`
+- **`get_current_version`** - Found in: `hummock_meta_client.rs`
+- **`get_data_memory_usage`** - Found in: `utils.rs`
+- **`get_from_batch`** - Found in: `mod.rs`
+- **`get_from_sstable_info`** - Found in: `mod.rs`
+- **`get_from_state_store`** - Found in: `utils.rs`
+- **`get_hummock_value`** - Found in: `sstable_store.rs`
+- **`get_inner`** - Found in: `hummock_meta_client.rs`
+- **`get_keyed_row`** - Found in: `test_utils.rs`
+- **`get_memory_usage`** - Found in: `utils.rs`
+- **`get_meta_cache_memory_usage_ratio`** - Found in: `utils.rs`
+- **`get_meta_memory_usage`** - Found in: `utils.rs`
+- **`get_new_object_ids`** - Found in: `hummock_meta_client.rs`, `object_id_manager.rs`
+- **`get_new_sst_ids`** - Found in: `object_id_manager.rs`
+- **`get_new_sst_ids_counts`** - Found in: `hummock_meta_client.rs`
+- **`get_new_sst_ids_latency`** - Found in: `hummock_meta_client.rs`
+- **`get_new_sst_object_id`** - Found in: `object_id_manager.rs`
+- **`get_next_object_id`** - Found in: `object_id_manager.rs`
+- **`get_object_data_path`** - Found in: `sstable_store.rs`
+- **`get_object_id_from_path`** - Found in: `sstable_store.rs`
+- **`get_object_prefix`** - Found in: `sstable_store.rs`
+- **`get_or_insert`** - Found in: `time_travel_version_cache.rs`
+- **`get_prefetch_memory_usage`** - Found in: `sstable_store.rs`, `utils.rs`
+- **`get_read_epoch`** - Found in: `test_utils.rs`
+- **`get_shared_buffer_hit_counts`** - Found in: `mod.rs`
+- **`get_shared_buffer_usage_ratio`** - Found in: `utils.rs`
+- **`get_sst_data_path`** - Found in: `sstable_store.rs`
+- **`get_stream_err`** - Found in: `sstable_store.rs`
+- **`get_stream_for_blocks`** - Found in: `sstable_store.rs`
+- **`get_u8`** - Found in: `value.rs`
+- **`get_uploading_memory_usage`** - Found in: `utils.rs`
+- **`get_version_by_epoch`** - Found in: `hummock_meta_client.rs`
+- **`group_id`** - Found in: `write_limiter.rs`
+
+### H
+
+- **`HashMap`** - Found in: `backup_reader.rs`, `write_limiter.rs`, `test_utils.rs`, `validator.rs`
+- **`HashSet`** - Found in: `backup_reader.rs`, `recent_filter.rs`
+- **`HummockEpoch`** - Found in: `hummock_meta_client.rs`, `mod.rs`, `test_utils.rs`, `time_travel_version_cache.rs`
+- **`HummockError`** - Found in: `backup_reader.rs`, `value.rs`, `block_cache.rs`, `sstable_store.rs`, `error.rs` (and 3 more)
+- **`HummockErrorInner`** - Found in: `error.rs`
+- **`HummockIterator`** - Found in: `mod.rs`, `sstable_store.rs`, `validator.rs`
+- **`HummockMemoryCollector`** - Found in: `utils.rs`
+- **`HummockMetaClient`** - Found in: `hummock_meta_client.rs`, `object_id_manager.rs`
+- **`HummockMetaClientChangeLogInfo`** - Found in: `hummock_meta_client.rs`
+- **`HummockMetrics`** - Found in: `hummock_meta_client.rs`
+- **`HummockObjectId`** - Found in: `sstable_store.rs`
+- **`HummockObserverNode`** - Found in: `observer_manager.rs`
+- **`HummockRawObjectId`** - Found in: `object_id_manager.rs`
+- **`HummockReadEpoch`** - Found in: `test_utils.rs`
+- **`HummockResult`** - Found in: `value.rs`, `block_cache.rs`, `mod.rs`, `test_utils.rs`, `sstable_store.rs` (and 6 more)
+- **`HummockSstableObjectId`** - Found in: `test_utils.rs`, `sstable_store.rs`, `object_id_manager.rs`
+- **`HummockStateStoreMetrics`** - Found in: `sstable_store.rs`
+- **`HummockValue`** - Found in: `value.rs`, `mod.rs`, `test_utils.rs`, `sstable_store.rs`
+- **`HummockVersion`** - Found in: `hummock_meta_client.rs`, `observer_manager.rs`
+- **`HummockVersionDelta`** - Found in: `observer_manager.rs`
+- **`HummockVersionDeltas`** - Found in: `observer_manager.rs`
+- **`HummockVersionId`** - Found in: `hummock_meta_client.rs`
+- **`HummockVersionUpdate`** - Found in: `observer_manager.rs`
+- **`HummockWriteLimits`** - Found in: `observer_manager.rs`
+- **`HybridCache`** - Found in: `block_cache.rs`, `test_utils.rs`, `sstable_store.rs`
+- **`HybridCacheBuilder`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`HybridCacheEntry`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`HybridCacheProperties`** - Found in: `sstable_store.rs`
+- **`HybridCachedBlockEntry`** - Found in: `block_cache.rs`
+- **`HybridFetch`** - Found in: `block_cache.rs`
+- **`HybridKey`** - Found in: `test_utils.rs`
+- **`HybridValue`** - Found in: `test_utils.rs`
+- **`handle_catalog_notification`** - Found in: `observer_manager.rs`
+- **`handle_catalog_snapshot`** - Found in: `observer_manager.rs`
+- **`handle_initialization_notification`** - Found in: `observer_manager.rs`
+- **`handle_notification`** - Found in: `observer_manager.rs`
+- **`has_waiter`** - Found in: `utils.rs`
+- **`hit_count`** - Found in: `sstable_store.rs`
+- **`hit_sstable_bloom_filter`** - Found in: `mod.rs`
+- **`hummock_meta_client`** - Found in: `mod.rs`, `object_id_manager.rs`
+- **`hummock_version`** - Found in: `backup_reader.rs`, `observer_manager.rs`
+- **`hummock_version_deltas`** - Found in: `observer_manager.rs`
+- **`hummock_write_limits`** - Found in: `observer_manager.rs`
+- **`hybrid_cache_for_test`** - Found in: `test_utils.rs`
+
+### I
+
+- **`IcebergCompactionEventItem`** - Found in: `hummock_meta_client.rs`
+- **`IcebergCompactionTask`** - Found in: `iceberg_compactor_runner.rs`
+- **`IcebergCompactorRunner`** - Found in: `iceberg_compactor_runner.rs`
+- **`IcebergConfig`** - Found in: `iceberg_compactor_runner.rs`
+- **`ImmutableMemtable`** - Found in: `mod.rs`
+- **`InMemWriter`** - Found in: `test_utils.rs`
+- **`Included`** - Found in: `mod.rs`, `utils.rs`
+- **`InconsistentOperation`** - Found in: `utils.rs`
+- **`InflightRequest`** - Found in: `backup_reader.rs`
+- **`InflightResult`** - Found in: `time_travel_version_cache.rs`
+- **`Insert`** - Found in: `test_utils.rs`, `utils.rs`
+- **`InstrumentAwait`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`IntGauge`** - Found in: `recent_filter.rs`
+- **`IntoIterator`** - Found in: `test_utils.rs`, `recent_filter.rs`
+- **`InvalidBlock`** - Found in: `error.rs`
+- **`InvalidFormatVersion`** - Found in: `error.rs`
+- **`iceberg_compaction`** - Found in: `hummock_meta_client.rs`, `iceberg_compactor_runner.rs`
+- **`iceberg_compaction_task`** - Found in: `iceberg_compactor_runner.rs`
+- **`iceberg_compactor_runner`** - Found in: `mod.rs`
+- **`ignore`** - Found in: `validator.rs`
+- **`inc`** - Found in: `hummock_meta_client.rs`, `recent_filter.rs`
+- **`inc_by`** - Found in: `recent_filter.rs`
+- **`inclusive_end_key`** - Found in: `utils.rs`
+- **`inclusive_start_key`** - Found in: `utils.rs`
+- **`inflight_request`** - Found in: `backup_reader.rs`
+- **`inner`** - Found in: `sstable_store.rs`, `error.rs`
+- **`inner_key`** - Found in: `utils.rs`
+- **`inner_stream`** - Found in: `utils.rs`
+- **`insert`** - Found in: `backup_reader.rs`, `write_limiter.rs`, `sstable_store.rs`, `validator.rs`, `recent_filter.rs`
+- **`insert_block_cache`** - Found in: `sstable_store.rs`
+- **`insert_meta_cache`** - Found in: `sstable_store.rs`
+- **`insert_with_properties`** - Found in: `sstable_store.rs`
+- **`inspect`** - Found in: `mod.rs`
+- **`inspect_err`** - Found in: `backup_reader.rs`, `observer_manager.rs`
+- **`inspect_fn`** - Found in: `utils.rs`
+- **`instrument_await`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`internal`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`into`** - Found in: `backup_reader.rs`, `value.rs`, `write_limiter.rs`, `test_utils.rs`, `sstable_store.rs` (and 4 more)
+- **`into_inner`** - Found in: `object_id_manager.rs`
+- **`into_iter`** - Found in: `observer_manager.rs`, `object_id_manager.rs`, `iceberg_compactor_runner.rs`
+- **`into_parts`** - Found in: `iceberg_compactor_runner.rs`
+- **`into_user_value`** - Found in: `value.rs`
+- **`invalid_block`** - Found in: `error.rs`
+- **`invalid_format_version`** - Found in: `error.rs`
+- **`is_delete`** - Found in: `value.rs`
+- **`is_empty`** - Found in: `test_utils.rs`, `utils.rs`
+- **`is_err`** - Found in: `backup_reader.rs`, `time_travel_version_cache.rs`
+- **`is_expired_epoch`** - Found in: `error.rs`
+- **`is_meta_error`** - Found in: `error.rs`
+- **`is_new_user_key`** - Found in: `test_utils.rs`
+- **`is_none`** - Found in: `backup_reader.rs`, `write_limiter.rs`, `utils.rs`
+- **`is_object_error`** - Found in: `error.rs`
+- **`is_ok`** - Found in: `object_id_manager.rs`, `utils.rs`
+- **`is_pending`** - Found in: `utils.rs`
+- **`is_some`** - Found in: `test_utils.rs`
+- **`is_valid`** - Found in: `mod.rs`, `validator.rs`
+- **`iter`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `test_utils.rs`, `sstable_store.rs`, `recent_filter.rs` (and 1 more)
+- **`iterator_test_key_of`** - Found in: `sstable_store.rs`
+- **`iterator_test_table_key_of`** - Found in: `test_utils.rs`
+
+### J
+
+- **`join_all`** - Found in: `utils.rs`
+- **`join_handle`** - Found in: `sstable_store.rs`
+
+### K
+
+- **`Key`** - Found in: `sstable_store.rs`
+- **`KeyOp`** - Found in: `utils.rs`
+- **`KeyRange`** - Found in: `test_utils.rs`
+- **`key`** - Found in: `mod.rs`, `sstable_store.rs`, `validator.rs`
+- **`key_counts`** - Found in: `validator.rs`
+- **`key_op`** - Found in: `utils.rs`
+- **`key_range`** - Found in: `test_utils.rs`, `utils.rs`
+- **`kv_iter`** - Found in: `test_utils.rs`, `utils.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `recent_filter.rs`
+- **`LicenseManager`** - Found in: `observer_manager.rs`
+- **`LookupResult`** - Found in: `mod.rs`
+- **`LruCache`** - Found in: `mod.rs`, `test_utils.rs`
+- **`largest_key`** - Found in: `test_utils.rs`
+- **`last_key`** - Found in: `test_utils.rs`
+- **`last_refresh`** - Found in: `recent_filter.rs`
+- **`len`** - Found in: `value.rs`, `sstable_store.rs`, `block_stream.rs`, `recent_filter.rs`, `utils.rs`
+- **`let`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `object_id_manager.rs`, `iceberg_compactor_runner.rs`, `utils.rs`
+- **`list`** - Found in: `sstable_store.rs`
+- **`list_path`** - Found in: `sstable_store.rs`
+- **`list_sst_object_metadata_from_object_store`** - Found in: `sstable_store.rs`
+- **`load`** - Found in: `backup_reader.rs`, `write_limiter.rs`, `sstable_store.rs`, `utils.rs`
+- **`load_full`** - Found in: `backup_reader.rs`
+- **`load_manifest`** - Found in: `iceberg_compactor_runner.rs`
+- **`load_manifest_list`** - Found in: `iceberg_compactor_runner.rs`
+- **`load_table`** - Found in: `iceberg_compactor_runner.rs`
+- **`local_manager`** - Found in: `backup_reader.rs`
+- **`local_stats`** - Found in: `mod.rs`
+- **`local_version`** - Found in: `backup_reader.rs`, `mod.rs`, `time_travel_version_cache.rs`, `utils.rs`
+- **`lock`** - Found in: `backup_reader.rs`, `object_id_manager.rs`, `utils.rs`
+
+### M
+
+- **`MagicMismatch`** - Found in: `error.rs`
+- **`MayTraceSpan`** - Found in: `observer_manager.rs`
+- **`MemTableError`** - Found in: `utils.rs`
+- **`MemoryCollector`** - Found in: `utils.rs`
+- **`MemoryLimiter`** - Found in: `mod.rs`, `utils.rs`
+- **`MemoryLimiterInner`** - Found in: `utils.rs`
+- **`MemoryRequest`** - Found in: `utils.rs`
+- **`MemoryTracker`** - Found in: `utils.rs`
+- **`MemoryUsageTracker`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`MetaBackupManifestId`** - Found in: `observer_manager.rs`
+- **`MetaClient`** - Found in: `hummock_meta_client.rs`
+- **`MetaError`** - Found in: `error.rs`
+- **`MetaSnapshot`** - Found in: `backup_reader.rs`
+- **`MetaSnapshotId`** - Found in: `backup_reader.rs`
+- **`MetaSnapshotStorage`** - Found in: `backup_reader.rs`
+- **`MonitoredHummockMetaClient`** - Found in: `hummock_meta_client.rs`
+- **`MonitoredStreamingReader`** - Found in: `block_stream.rs`
+- **`MrCroxx`** - Found in: `sstable_store.rs`
+- **`magic_mismatch`** - Found in: `error.rs`
+- **`manifest`** - Found in: `backup_reader.rs`
+- **`manifest_file`** - Found in: `iceberg_compactor_runner.rs`
+- **`manifest_id`** - Found in: `backup_reader.rs`
+- **`manifest_list`** - Found in: `iceberg_compactor_runner.rs`
+- **`map`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `block_cache.rs`, `test_utils.rs`, `sstable_store.rs` (and 3 more)
+- **`map_err`** - Found in: `backup_reader.rs`, `block_cache.rs`, `sstable_store.rs`, `object_id_manager.rs`, `iceberg_compactor_runner.rs`
+- **`map_next_object_id`** - Found in: `object_id_manager.rs`
+- **`map_ok`** - Found in: `test_utils.rs`
+- **`match`** - Found in: `value.rs`, `utils.rs`
+- **`max_capacity`** - Found in: `time_travel_version_cache.rs`
+- **`max_epoch`** - Found in: `test_utils.rs`
+- **`max_prefetch_block_number`** - Found in: `sstable_store.rs`
+- **`max_preload_retry_times`** - Found in: `validator.rs`
+- **`max_table_key`** - Found in: `test_utils.rs`
+- **`may_exist`** - Found in: `mod.rs`
+- **`may_match_hash`** - Found in: `mod.rs`
+- **`may_notify_waiters`** - Found in: `utils.rs`
+- **`mem_table`** - Found in: `mod.rs`, `utils.rs`
+- **`mem_table_iter`** - Found in: `utils.rs`
+- **`mem_table_key`** - Found in: `utils.rs`
+- **`memory`** - Found in: `test_utils.rs`, `sstable_store.rs`, `utils.rs`
+- **`memory_limiter`** - Found in: `utils.rs`
+- **`memory_usage`** - Found in: `sstable_store.rs`
+- **`merge_stream`** - Found in: `utils.rs`
+- **`meta_backup_manifest_id`** - Found in: `observer_manager.rs`
+- **`meta_cache`** - Found in: `sstable_store.rs`, `utils.rs`
+- **`meta_cache_capacity`** - Found in: `sstable_store.rs`
+- **`meta_cache_capacity_mb`** - Found in: `test_utils.rs`
+- **`meta_client`** - Found in: `hummock_meta_client.rs`
+- **`meta_error`** - Found in: `error.rs`, `object_id_manager.rs`
+- **`meta_offset`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`meta_path`** - Found in: `sstable_store.rs`
+- **`meta_snapshot`** - Found in: `backup_reader.rs`
+- **`metadata`** - Found in: `iceberg_compactor_runner.rs`
+- **`min`** - Found in: `test_utils.rs`, `sstable_store.rs`, `block_stream.rs`
+- **`min_epoch`** - Found in: `test_utils.rs`
+- **`min_hit_index`** - Found in: `sstable_store.rs`
+- **`min_manifest_id`** - Found in: `backup_reader.rs`
+- **`min_table_key`** - Found in: `test_utils.rs`
+- **`mock_sst_writer`** - Found in: `test_utils.rs`
+- **`mock_sstable_store`** - Found in: `sstable_store.rs`
+- **`multi_thread`** - Found in: `utils.rs`
+- **`must_iterated_end_user_key`** - Found in: `validator.rs`
+- **`must_require_memory`** - Found in: `utils.rs`
+- **`mut`** - Found in: `utils.rs`
+
+### N
+
+- **`NewReadSnapshotOptions`** - Found in: `test_utils.rs`
+- **`NextEpoch`** - Found in: `error.rs`
+- **`NoWait`** - Found in: `test_utils.rs`
+- **`NotFill`** - Found in: `test_utils.rs`, `sstable_store.rs`, `validator.rs`
+- **`new`** - Found in: `hummock_meta_client.rs`, `backup_reader.rs`, `observer_manager.rs`, `write_limiter.rs`, `mod.rs` (and 9 more)
+- **`new_from_epoch`** - Found in: `test_utils.rs`
+- **`new_id`** - Found in: `object_id_manager.rs`
+- **`new_meta_message_span`** - Found in: `observer_manager.rs`
+- **`new_put`** - Found in: `test_utils.rs`
+- **`new_read_snapshot`** - Found in: `test_utils.rs`
+- **`new_sst_ids`** - Found in: `object_id_manager.rs`
+- **`new_store`** - Found in: `backup_reader.rs`
+- **`new_value`** - Found in: `utils.rs`
+- **`newtype`** - Found in: `error.rs`
+- **`next`** - Found in: `sstable_store.rs`, `validator.rs`, `utils.rs`
+- **`next_block`** - Found in: `block_stream.rs`
+- **`next_block_impl`** - Found in: `block_stream.rs`
+- **`next_block_index`** - Found in: `block_stream.rs`
+- **`next_epoch`** - Found in: `error.rs`
+- **`next_packet`** - Found in: `block_stream.rs`
+- **`notification`** - Found in: `observer_manager.rs`
+- **`notified`** - Found in: `write_limiter.rs`
+- **`notify_waiters`** - Found in: `write_limiter.rs`, `object_id_manager.rs`, `utils.rs`
+- **`now`** - Found in: `sstable_store.rs`, `recent_filter.rs`, `utils.rs`
+
+### O
+
+- **`ObjectError`** - Found in: `sstable_store.rs`, `error.rs`, `block_stream.rs`
+- **`ObjectGroup`** - Found in: `observer_manager.rs`
+- **`ObjectIdManager`** - Found in: `object_id_manager.rs`
+- **`ObjectIdManagerRef`** - Found in: `object_id_manager.rs`
+- **`ObjectIdRange`** - Found in: `hummock_meta_client.rs`, `object_id_manager.rs`
+- **`ObjectIoError`** - Found in: `error.rs`
+- **`ObjectMetadataIter`** - Found in: `sstable_store.rs`
+- **`ObjectResult`** - Found in: `sstable_store.rs`
+- **`ObjectStore`** - Found in: `error.rs`
+- **`ObjectStoreConfig`** - Found in: `backup_reader.rs`
+- **`ObjectStoreMetaSnapshotStorage`** - Found in: `backup_reader.rs`
+- **`ObjectStoreMetrics`** - Found in: `backup_reader.rs`
+- **`ObjectStoreRef`** - Found in: `sstable_store.rs`
+- **`ObjectStreamingUploader`** - Found in: `sstable_store.rs`
+- **`ObserverState`** - Found in: `observer_manager.rs`
+- **`OpConsistencyLevel`** - Found in: `utils.rs`
+- **`OrderedRowSerde`** - Found in: `test_utils.rs`
+- **`Other`** - Found in: `error.rs`
+- **`Owned`** - Found in: `block_cache.rs`
+- **`obj_prefix`** - Found in: `sstable_store.rs`
+- **`object_group`** - Found in: `observer_manager.rs`
+- **`object_id`** - Found in: `test_utils.rs`, `sstable_store.rs`, `validator.rs`
+- **`object_id_manager`** - Found in: `mod.rs`
+- **`object_info`** - Found in: `observer_manager.rs`
+- **`object_metrics`** - Found in: `backup_reader.rs`
+- **`object_store_config`** - Found in: `backup_reader.rs`
+- **`observe`** - Found in: `sstable_store.rs`
+- **`observe_duration`** - Found in: `hummock_meta_client.rs`
+- **`observer_manager`** - Found in: `mod.rs`
+- **`ok_or_else`** - Found in: `iceberg_compactor_runner.rs`
+- **`old_quota`** - Found in: `utils.rs`
+- **`old_value`** - Found in: `utils.rs`
+- **`old_value_checker`** - Found in: `utils.rs`
+- **`old_value_in_inner`** - Found in: `utils.rs`
+- **`on_key_value`** - Found in: `test_utils.rs`, `utils.rs`
+- **`on_leave`** - Found in: `sstable_store.rs`
+- **`op_consistency_level`** - Found in: `utils.rs`
+- **`operation`** - Found in: `observer_manager.rs`
+- **`or_insert_with_if`** - Found in: `time_travel_version_cache.rs`
+- **`other`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `error.rs`, `object_id_manager.rs`
+- **`output_object_ids`** - Found in: `object_id_manager.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `value.rs`, `sstable_store.rs`
+- **`PartialOrd`** - Found in: `sstable_store.rs`
+- **`PbHummockVersion`** - Found in: `hummock_meta_client.rs`
+- **`PbObjectInfo`** - Found in: `observer_manager.rs`
+- **`Pending`** - Found in: `utils.rs`
+- **`PinVersionAction`** - Found in: `backup_reader.rs`
+- **`PinnedVersion`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `time_travel_version_cache.rs`, `utils.rs`
+- **`PositionDeletes`** - Found in: `iceberg_compactor_runner.rs`
+- **`PrefetchBlockStream`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`PrefetchOptions`** - Found in: `test_utils.rs`
+- **`Put`** - Found in: `value.rs`
+- **`parking_lot`** - Found in: `backup_reader.rs`, `object_id_manager.rs`, `recent_filter.rs`, `utils.rs`
+- **`partition_point`** - Found in: `utils.rs`
+- **`peek`** - Found in: `time_travel_version_cache.rs`, `utils.rs`
+- **`peekable`** - Found in: `utils.rs`
+- **`periodic_debug_info`** - Found in: `utils.rs`
+- **`permit_quota`** - Found in: `utils.rs`
+- **`pin`** - Found in: `sstable_store.rs`
+- **`pin_mut`** - Found in: `utils.rs`
+- **`pinned_version`** - Found in: `backup_reader.rs`, `time_travel_version_cache.rs`, `utils.rs`
+- **`poll_fn`** - Found in: `utils.rs`
+- **`poll_unpin`** - Found in: `utils.rs`
+- **`pop_front`** - Found in: `block_stream.rs`, `object_id_manager.rs`, `recent_filter.rs`, `utils.rs`
+- **`prefetch_blocks`** - Found in: `sstable_store.rs`
+- **`prefetch_buffer_capacity`** - Found in: `sstable_store.rs`
+- **`prefetch_buffer_usage`** - Found in: `sstable_store.rs`
+- **`prefetch_for_large_query`** - Found in: `validator.rs`
+- **`prefetch_options`** - Found in: `test_utils.rs`
+- **`prefix_hash`** - Found in: `mod.rs`
+- **`prefix_hint`** - Found in: `test_utils.rs`
+- **`prev_committed_epoch`** - Found in: `utils.rs`
+- **`previous_id`** - Found in: `backup_reader.rs`
+- **`previous_key`** - Found in: `validator.rs`
+- **`prune_nonoverlapping_ssts`** - Found in: `utils.rs`
+- **`prune_overlapping_ssts`** - Found in: `utils.rs`
+- **`pub`** - Found in: `sstable_store.rs`, `utils.rs`
+- **`push`** - Found in: `test_utils.rs`, `object_id_manager.rs`, `utils.rs`
+- **`push_back`** - Found in: `sstable_store.rs`, `recent_filter.rs`, `utils.rs`
+- **`put`** - Found in: `value.rs`, `test_utils.rs`, `sstable_store.rs`
+- **`put_slice`** - Found in: `value.rs`
+- **`put_sst`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`put_sst_data`** - Found in: `sstable_store.rs`
+- **`put_u8`** - Found in: `value.rs`
+
+### Q
+
+- **`quota`** - Found in: `utils.rs`
+
+### R
+
+- **`RangeBounds`** - Found in: `utils.rs`
+- **`ReadBackupError`** - Found in: `error.rs`
+- **`ReadCurrentEpoch`** - Found in: `error.rs`
+- **`ReadOptions`** - Found in: `mod.rs`, `test_utils.rs`, `utils.rs`
+- **`ReadSnapshot`** - Found in: `test_utils.rs`
+- **`Ready`** - Found in: `utils.rs`
+- **`RecentFilter`** - Found in: `sstable_store.rs`, `recent_filter.rs`
+- **`RecentFilterInner`** - Found in: `recent_filter.rs`
+- **`RecentFilterMetrics`** - Found in: `recent_filter.rs`
+- **`RecvError`** - Found in: `error.rs`
+- **`RefEntry`** - Found in: `block_cache.rs`
+- **`ReportDebug`** - Found in: `error.rs`
+- **`RequestQueue`** - Found in: `utils.rs`
+- **`RevIter`** - Found in: `test_utils.rs`
+- **`RisingWave`** - Found in: `hummock_meta_client.rs`, `backup_reader.rs`, `value.rs`, `observer_manager.rs`, `block_cache.rs` (and 12 more)
+- **`RwLock`** - Found in: `backup_reader.rs`, `recent_filter.rs`
+- **`random_range`** - Found in: `utils.rs`
+- **`range_bound`** - Found in: `utils.rs`
+- **`range_end`** - Found in: `utils.rs`
+- **`range_overlap`** - Found in: `utils.rs`
+- **`range_start`** - Found in: `utils.rs`
+- **`raw`** - Found in: `sstable_store.rs`
+- **`raw_iter`** - Found in: `sstable_store.rs`
+- **`read`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `recent_filter.rs`
+- **`read_backup_error`** - Found in: `backup_reader.rs`, `error.rs`
+- **`read_buf`** - Found in: `block_stream.rs`
+- **`read_bytes`** - Found in: `block_stream.rs`
+- **`read_committed`** - Found in: `test_utils.rs`
+- **`read_current_epoch`** - Found in: `error.rs`
+- **`read_epoch`** - Found in: `mod.rs`
+- **`read_len`** - Found in: `block_stream.rs`
+- **`read_next_buf`** - Found in: `block_stream.rs`
+- **`read_options`** - Found in: `mod.rs`, `test_utils.rs`, `utils.rs`
+- **`read_size`** - Found in: `block_stream.rs`
+- **`read_version_from_backup`** - Found in: `test_utils.rs`
+- **`ready`** - Found in: `sstable_store.rs`
+- **`rearrange_chain`** - Found in: `utils.rs`
+- **`recent_filter`** - Found in: `mod.rs`, `sstable_store.rs`
+- **`recent_filter_inserts`** - Found in: `recent_filter.rs`
+- **`recent_filter_items`** - Found in: `recent_filter.rs`
+- **`recent_filter_ops`** - Found in: `recent_filter.rs`
+- **`recent_filter_queries`** - Found in: `recent_filter.rs`
+- **`recv`** - Found in: `backup_reader.rs`
+- **`refresh_interval`** - Found in: `recent_filter.rs`
+- **`refresh_manifest`** - Found in: `backup_reader.rs`
+- **`refresh_rx`** - Found in: `backup_reader.rs`
+- **`refresh_tx`** - Found in: `backup_reader.rs`
+- **`register_int_counter_vec_with_registry`** - Found in: `recent_filter.rs`
+- **`register_int_gauge_with_registry`** - Found in: `recent_filter.rs`
+- **`release_quota`** - Found in: `utils.rs`
+- **`remaining`** - Found in: `value.rs`
+- **`remote_fetch_number`** - Found in: `object_id_manager.rs`
+- **`remote_io_time`** - Found in: `sstable_store.rs`
+- **`remove`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `sstable_store.rs`
+- **`repeat`** - Found in: `test_utils.rs`
+- **`req_guard`** - Found in: `backup_reader.rs`
+- **`require_memory`** - Found in: `utils.rs`
+- **`restart_interval`** - Found in: `test_utils.rs`
+- **`retain`** - Found in: `backup_reader.rs`
+- **`retention_seconds`** - Found in: `test_utils.rs`, `utils.rs`
+- **`rev`** - Found in: `recent_filter.rs`
+- **`rev_iter`** - Found in: `test_utils.rs`
+- **`reverse`** - Found in: `utils.rs`
+- **`rewind`** - Found in: `sstable_store.rs`, `validator.rs`
+- **`right_exclusive`** - Found in: `test_utils.rs`, `utils.rs`
+- **`risingwave_backup`** - Found in: `backup_reader.rs`
+- **`risingwave_common`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `block_cache.rs`, `write_limiter.rs`, `mod.rs` (and 4 more)
+- **`risingwave_common_service`** - Found in: `observer_manager.rs`
+- **`risingwave_connector`** - Found in: `iceberg_compactor_runner.rs`
+- **`risingwave_expr`** - Found in: `utils.rs`
+- **`risingwave_hummock_sdk`** - Found in: `hummock_meta_client.rs`, `observer_manager.rs`, `write_limiter.rs`, `mod.rs`, `test_utils.rs` (and 5 more)
+- **`risingwave_hummock_trace`** - Found in: `observer_manager.rs`, `sstable_store.rs`
+- **`risingwave_object_store`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `error.rs`, `block_stream.rs`
+- **`risingwave_pb`** - Found in: `hummock_meta_client.rs`, `observer_manager.rs`, `write_limiter.rs`, `object_id_manager.rs`, `iceberg_compactor_runner.rs`
+- **`risingwave_rpc_client`** - Found in: `hummock_meta_client.rs`, `object_id_manager.rs`
+- **`row_serde`** - Found in: `test_utils.rs`
+
+### S
+
+- **`SeqCst`** - Found in: `block_stream.rs`, `utils.rs`
+- **`SharedBuffer`** - Found in: `error.rs`
+- **`SharedBufferBatch`** - Found in: `test_utils.rs`
+- **`SharedBufferError`** - Found in: `error.rs`
+- **`SharedBufferItem`** - Found in: `test_utils.rs`
+- **`SharedBufferValue`** - Found in: `test_utils.rs`
+- **`SharedComapctorObjectIdManager`** - Found in: `object_id_manager.rs`
+- **`SharedComapctorObjectIdManagerCore`** - Found in: `object_id_manager.rs`
+- **`SimpleTimeTravelVersionCache`** - Found in: `time_travel_version_cache.rs`
+- **`Snapshot`** - Found in: `observer_manager.rs`
+- **`Some`** - Found in: `backup_reader.rs`, `value.rs`, `observer_manager.rs`, `write_limiter.rs`, `mod.rs` (and 9 more)
+- **`SpanExt`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`SstObjectIdTracker`** - Found in: `error.rs`
+- **`SstObjectIdTrackerError`** - Found in: `error.rs`
+- **`Sstable`** - Found in: `sstable_store.rs`
+- **`SstableBlockIndex`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`SstableBuilder`** - Found in: `test_utils.rs`
+- **`SstableBuilderOptions`** - Found in: `test_utils.rs`
+- **`SstableInfo`** - Found in: `mod.rs`, `test_utils.rs`, `sstable_store.rs`, `utils.rs`
+- **`SstableInfoInner`** - Found in: `test_utils.rs`
+- **`SstableIterator`** - Found in: `mod.rs`, `sstable_store.rs`, `validator.rs`
+- **`SstableIteratorReadOptions`** - Found in: `mod.rs`, `sstable_store.rs`, `validator.rs`
+- **`SstableMeta`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`SstableStore`** - Found in: `sstable_store.rs`
+- **`SstableStoreConfig`** - Found in: `sstable_store.rs`
+- **`SstableStoreRef`** - Found in: `mod.rs`, `test_utils.rs`, `sstable_store.rs`, `validator.rs`, `utils.rs`
+- **`SstableUpload`** - Found in: `error.rs`
+- **`SstableUploadError`** - Found in: `error.rs`
+- **`SstableWriter`** - Found in: `test_utils.rs`
+- **`SstableWriterOptions`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`StateStore`** - Found in: `test_utils.rs`
+- **`StateStoreGet`** - Found in: `test_utils.rs`, `utils.rs`
+- **`StateStoreGetTestExt`** - Found in: `test_utils.rs`
+- **`StateStoreIter`** - Found in: `test_utils.rs`
+- **`StateStoreKeyedRow`** - Found in: `test_utils.rs`, `utils.rs`
+- **`StateStoreRead`** - Found in: `test_utils.rs`, `utils.rs`
+- **`StateStoreReadTestExt`** - Found in: `test_utils.rs`
+- **`StateStoreTestReadOptions`** - Found in: `test_utils.rs`
+- **`StateTableId`** - Found in: `test_utils.rs`, `utils.rs`
+- **`StorageError`** - Found in: `backup_reader.rs`, `utils.rs`
+- **`StorageFuture`** - Found in: `test_utils.rs`
+- **`StorageKey`** - Found in: `test_utils.rs`
+- **`StorageMemoryConfig`** - Found in: `utils.rs`
+- **`StorageOpts`** - Found in: `test_utils.rs`
+- **`StorageResult`** - Found in: `backup_reader.rs`, `test_utils.rs`, `utils.rs`
+- **`StorageValue`** - Found in: `test_utils.rs`
+- **`StoreConfig`** - Found in: `backup_reader.rs`
+- **`StoreLocalStatistic`** - Found in: `mod.rs`, `test_utils.rs`, `sstable_store.rs`, `validator.rs`
+- **`StreamExt`** - Found in: `sstable_store.rs`, `utils.rs`
+- **`SubscribeCompactionEventRequest`** - Found in: `hummock_meta_client.rs`
+- **`SubscribeIcebergCompactionEventRequest`** - Found in: `hummock_meta_client.rs`
+- **`SubscribeResponse`** - Found in: `observer_manager.rs`
+- **`SubscribeType`** - Found in: `observer_manager.rs`
+- **`SyncResult`** - Found in: `hummock_meta_client.rs`
+- **`SystemParamsRead`** - Found in: `backup_reader.rs`
+- **`SystemParamsReaderRef`** - Found in: `backup_reader.rs`
+- **`safe_epoch`** - Found in: `error.rs`
+- **`sanity_check_enabled`** - Found in: `utils.rs`
+- **`saturating_sub`** - Found in: `utils.rs`
+- **`scan`** - Found in: `test_utils.rs`
+- **`search_key_range`** - Found in: `utils.rs`
+- **`search_sst_idx`** - Found in: `utils.rs`
+- **`seek`** - Found in: `mod.rs`
+- **`send`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `object_id_manager.rs`, `utils.rs`
+- **`set_store`** - Found in: `backup_reader.rs`
+- **`shard_num`** - Found in: `block_cache.rs`
+- **`share_buffer_compaction_worker_threads_number`** - Found in: `test_utils.rs`
+- **`share_buffer_upload_concurrency`** - Found in: `test_utils.rs`
+- **`share_buffers_sync_parallelism`** - Found in: `test_utils.rs`
+- **`shared`** - Found in: `backup_reader.rs`, `time_travel_version_cache.rs`
+- **`shared_buffer`** - Found in: `mod.rs`, `test_utils.rs`
+- **`shared_buffer_batch`** - Found in: `test_utils.rs`
+- **`shared_buffer_capacity_mb`** - Found in: `test_utils.rs`, `utils.rs`
+- **`shared_buffer_error`** - Found in: `error.rs`
+- **`shutdown_rx`** - Found in: `iceberg_compactor_runner.rs`
+- **`size`** - Found in: `test_utils.rs`
+- **`skip`** - Found in: `test_utils.rs`
+- **`sleep`** - Found in: `backup_reader.rs`, `utils.rs`
+- **`sleep_time`** - Found in: `utils.rs`
+- **`slice`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`smallest_key`** - Found in: `test_utils.rs`
+- **`snapshot_id`** - Found in: `backup_reader.rs`
+- **`snapshot_metadata`** - Found in: `backup_reader.rs`
+- **`snapshot_version`** - Found in: `observer_manager.rs`
+- **`snapshots`** - Found in: `backup_reader.rs`
+- **`spawn`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `utils.rs`
+- **`sst_id`** - Found in: `test_utils.rs`, `sstable_store.rs`, `validator.rs`
+- **`sst_id_to_worker_id`** - Found in: `validator.rs`
+- **`sst_ids`** - Found in: `hummock_meta_client.rs`
+- **`sst_info`** - Found in: `test_utils.rs`
+- **`sst_infos`** - Found in: `validator.rs`
+- **`sst_meta`** - Found in: `block_stream.rs`
+- **`sst_obj_id`** - Found in: `sstable_store.rs`
+- **`sst_object_id`** - Found in: `test_utils.rs`
+- **`sst_object_id_tracker_error`** - Found in: `error.rs`
+- **`sst_retention_time_sec`** - Found in: `hummock_meta_client.rs`
+- **`sst_size`** - Found in: `test_utils.rs`
+- **`sstable`** - Found in: `mod.rs`, `test_utils.rs`, `sstable_store.rs`, `validator.rs`
+- **`sstable_cached`** - Found in: `sstable_store.rs`
+- **`sstable_id_remote_fetch_number`** - Found in: `test_utils.rs`, `object_id_manager.rs`
+- **`sstable_info`** - Found in: `mod.rs`, `test_utils.rs`, `sstable_store.rs`, `validator.rs`, `utils.rs`
+- **`sstable_info_ref`** - Found in: `sstable_store.rs`
+- **`sstable_ref`** - Found in: `mod.rs`
+- **`sstable_size_mb`** - Found in: `test_utils.rs`
+- **`sstable_store`** - Found in: `mod.rs`, `test_utils.rs`, `sstable_store.rs`, `validator.rs`, `utils.rs`
+- **`sstable_store_ref`** - Found in: `mod.rs`
+- **`sstable_upload_error`** - Found in: `error.rs`
+- **`start_after`** - Found in: `sstable_store.rs`
+- **`start_bound`** - Found in: `utils.rs`
+- **`start_id`** - Found in: `object_id_manager.rs`
+- **`start_manifest_refresher`** - Found in: `backup_reader.rs`
+- **`start_offset`** - Found in: `sstable_store.rs`
+- **`start_pos`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`start_table_idx`** - Found in: `utils.rs`
+- **`start_table_key`** - Found in: `test_utils.rs`
+- **`start_time`** - Found in: `utils.rs`
+- **`start_timer`** - Found in: `hummock_meta_client.rs`
+- **`state`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`state_store`** - Found in: `validator.rs`, `utils.rs`
+- **`state_store_metrics`** - Found in: `sstable_store.rs`
+- **`state_table_info`** - Found in: `backup_reader.rs`
+- **`stats_ptr`** - Found in: `sstable_store.rs`
+- **`storage`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`storage_directory`** - Found in: `backup_reader.rs`
+- **`storage_memory_config`** - Found in: `utils.rs`
+- **`storage_url`** - Found in: `backup_reader.rs`
+- **`storage_value`** - Found in: `test_utils.rs`
+- **`store`** - Found in: `backup_reader.rs`, `write_limiter.rs`, `sstable_store.rs`, `utils.rs`
+- **`stored_value`** - Found in: `utils.rs`
+- **`stream`** - Found in: `block_stream.rs`
+- **`stream_read_err`** - Found in: `block_stream.rs`
+- **`streaming_read`** - Found in: `sstable_store.rs`
+- **`streaming_upload`** - Found in: `sstable_store.rs`
+- **`sub`** - Found in: `recent_filter.rs`
+- **`sub_iter`** - Found in: `utils.rs`
+- **`sub_iter_item`** - Found in: `utils.rs`
+- **`subscribe`** - Found in: `utils.rs`
+- **`subscribe_compaction_event`** - Found in: `hummock_meta_client.rs`
+- **`subscribe_iceberg_compaction_event`** - Found in: `hummock_meta_client.rs`
+- **`subscribe_response`** - Found in: `observer_manager.rs`
+- **`subscribe_type`** - Found in: `observer_manager.rs`
+- **`switch_block`** - Found in: `test_utils.rs`
+- **`sync`** - Found in: `observer_manager.rs`
+- **`sync_point`** - Found in: `object_id_manager.rs`
+- **`system_param`** - Found in: `backup_reader.rs`
+
+### T
+
+- **`TODO`** - Found in: `sstable_store.rs`, `error.rs`
+- **`Table`** - Found in: `observer_manager.rs`
+- **`TableHolder`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`TableId`** - Found in: `backup_reader.rs`, `write_limiter.rs`, `test_utils.rs`, `error.rs`, `utils.rs`
+- **`TableIdent`** - Found in: `iceberg_compactor_runner.rs`
+- **`TableKey`** - Found in: `mod.rs`, `test_utils.rs`, `utils.rs`
+- **`TableKeyRange`** - Found in: `test_utils.rs`
+- **`TableOption`** - Found in: `utils.rs`
+- **`TablePrefix`** - Found in: `mod.rs`
+- **`Target`** - Found in: `block_cache.rs`
+- **`ToString`** - Found in: `error.rs`
+- **`TraceSpan`** - Found in: `observer_manager.rs`
+- **`TracedCachePolicy`** - Found in: `sstable_store.rs`
+- **`TryFutureExt`** - Found in: `test_utils.rs`
+- **`table_catalog`** - Found in: `observer_manager.rs`
+- **`table_committed_epoch`** - Found in: `utils.rs`
+- **`table_end`** - Found in: `utils.rs`
+- **`table_holder`** - Found in: `sstable_store.rs`
+- **`table_id`** - Found in: `hummock_meta_client.rs`, `backup_reader.rs`, `write_limiter.rs`, `test_utils.rs`, `error.rs` (and 2 more)
+- **`table_id_to_vnode`** - Found in: `test_utils.rs`
+- **`table_id_to_watermark_serde`** - Found in: `test_utils.rs`
+- **`table_ident`** - Found in: `iceberg_compactor_runner.rs`
+- **`table_ids`** - Found in: `write_limiter.rs`, `test_utils.rs`, `utils.rs`
+- **`table_key`** - Found in: `mod.rs`, `test_utils.rs`, `utils.rs`
+- **`table_key_range`** - Found in: `utils.rs`
+- **`table_option`** - Found in: `utils.rs`
+- **`table_range`** - Found in: `utils.rs`
+- **`table_start`** - Found in: `utils.rs`
+- **`take`** - Found in: `test_utils.rs`, `sstable_store.rs`, `object_id_manager.rs`, `validator.rs`, `utils.rs`
+- **`target_file_size`** - Found in: `iceberg_compactor_runner.rs`
+- **`target_partitions`** - Found in: `iceberg_compactor_runner.rs`
+- **`task_id`** - Found in: `iceberg_compactor_runner.rs`
+- **`test`** - Found in: `utils.rs`
+- **`test_basic`** - Found in: `sstable_store.rs`
+- **`test_batch_upload`** - Found in: `sstable_store.rs`
+- **`test_epoch`** - Found in: `test_utils.rs`
+- **`test_key_of`** - Found in: `test_utils.rs`
+- **`test_loose_memory_limiter`** - Found in: `utils.rs`
+- **`test_multi_thread_acquire_memory`** - Found in: `utils.rs`
+- **`test_slice_decode_encode`** - Found in: `value.rs`
+- **`test_streaming_upload`** - Found in: `sstable_store.rs`
+- **`test_user_key`** - Found in: `test_utils.rs`
+- **`test_user_key_of`** - Found in: `test_utils.rs`
+- **`test_utils`** - Found in: `mod.rs`, `test_utils.rs`, `sstable_store.rs`
+- **`test_value_of`** - Found in: `test_utils.rs`
+- **`test_vec_decode_encode`** - Found in: `value.rs`
+- **`then`** - Found in: `utils.rs`
+- **`thiserror_ext`** - Found in: `backup_reader.rs`, `sstable_store.rs`, `error.rs`, `object_id_manager.rs`, `iceberg_compactor_runner.rs`
+- **`time_travel_version_cache`** - Found in: `mod.rs`
+- **`timeout`** - Found in: `utils.rs`
+- **`to_be_bytes`** - Found in: `test_utils.rs`
+- **`to_bytes`** - Found in: `value.rs`
+- **`to_not_found_error`** - Found in: `backup_reader.rs`
+- **`to_owned`** - Found in: `backup_reader.rs`, `observer_manager.rs`, `test_utils.rs`, `validator.rs`
+- **`to_ref`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`to_report_string`** - Found in: `error.rs`
+- **`to_string`** - Found in: `error.rs`
+- **`to_vec`** - Found in: `value.rs`, `test_utils.rs`, `sstable_store.rs`, `validator.rs`
+- **`too_left`** - Found in: `utils.rs`
+- **`too_right`** - Found in: `utils.rs`
+- **`total_size`** - Found in: `utils.rs`
+- **`total_usage`** - Found in: `block_stream.rs`
+- **`trigger_full_gc`** - Found in: `hummock_meta_client.rs`
+- **`trigger_manual_compaction`** - Found in: `hummock_meta_client.rs`
+- **`try_find`** - Found in: `write_limiter.rs`
+- **`try_get_hummock_version`** - Found in: `backup_reader.rs`
+- **`try_increase_memory`** - Found in: `utils.rs`
+- **`try_next`** - Found in: `test_utils.rs`
+- **`try_refresh_manifest`** - Found in: `backup_reader.rs`, `observer_manager.rs`
+- **`try_require_memory`** - Found in: `utils.rs`
+- **`try_rotate`** - Found in: `recent_filter.rs`
+- **`try_stream`** - Found in: `utils.rs`
+- **`try_write`** - Found in: `recent_filter.rs`
+- **`type_complexity`** - Found in: `utils.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `backup_reader.rs`
+- **`UnboundedSender`** - Found in: `hummock_meta_client.rs`, `backup_reader.rs`, `observer_manager.rs`
+- **`Update`** - Found in: `utils.rs`
+- **`UserKey`** - Found in: `test_utils.rs`, `utils.rs`
+- **`UserKeyRangeRef`** - Found in: `mod.rs`
+- **`unbounded_channel`** - Found in: `backup_reader.rs`
+- **`uncompressed_capacity`** - Found in: `sstable_store.rs`
+- **`uncompressed_file_size`** - Found in: `test_utils.rs`
+- **`uncompressed_size`** - Found in: `sstable_store.rs`, `block_stream.rs`
+- **`unlimit`** - Found in: `utils.rs`
+- **`unpin_version_before`** - Found in: `hummock_meta_client.rs`
+- **`unused`** - Found in: `backup_reader.rs`, `write_limiter.rs`
+- **`unwrap`** - Found in: `backup_reader.rs`, `value.rs`, `observer_manager.rs`, `test_utils.rs`, `sstable_store.rs` (and 3 more)
+- **`unwrap_err`** - Found in: `utils.rs`
+- **`unwrap_or`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`unwrap_or_else`** - Found in: `block_stream.rs`
+- **`update`** - Found in: `observer_manager.rs`
+- **`update_cpu_core_count`** - Found in: `observer_manager.rs`
+- **`update_write_limits`** - Found in: `observer_manager.rs`, `write_limiter.rs`
+- **`upload`** - Found in: `sstable_store.rs`
+- **`usage`** - Found in: `utils.rs`
+- **`use_new_object_prefix_strategy`** - Found in: `sstable_store.rs`
+- **`user_key`** - Found in: `mod.rs`, `test_utils.rs`, `utils.rs`
+- **`user_key_range`** - Found in: `mod.rs`, `utils.rs`
+- **`user_value`** - Found in: `mod.rs`
+
+### V
+
+- **`ValidationTask`** - Found in: `validator.rs`
+- **`Value`** - Found in: `sstable_store.rs`
+- **`VecDeque`** - Found in: `sstable_store.rs`, `block_stream.rs`, `object_id_manager.rs`, `recent_filter.rs`, `utils.rs`
+- **`VersionDeltas`** - Found in: `observer_manager.rs`
+- **`VersionHolder`** - Found in: `backup_reader.rs`
+- **`VirtualNode`** - Found in: `test_utils.rs`
+- **`VnodePrefix`** - Found in: `mod.rs`
+- **`validate_delete_range`** - Found in: `utils.rs`
+- **`validate_sst`** - Found in: `sstable_store.rs`
+- **`validate_ssts`** - Found in: `validator.rs`
+- **`value`** - Found in: `block_cache.rs`, `sstable_store.rs`, `time_travel_version_cache.rs`
+- **`verbose`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`version_clone`** - Found in: `backup_reader.rs`
+- **`version_deltas`** - Found in: `observer_manager.rs`
+- **`version_holder`** - Found in: `backup_reader.rs`
+- **`version_update_sender`** - Found in: `observer_manager.rs`
+- **`visited_keys`** - Found in: `validator.rs`
+
+### W
+
+- **`WaitEpoch`** - Found in: `error.rs`
+- **`WriteLimit`** - Found in: `write_limiter.rs`
+- **`WriteLimiter`** - Found in: `write_limiter.rs`
+- **`WriteLimiterRef`** - Found in: `observer_manager.rs`, `write_limiter.rs`
+- **`wait`** - Found in: `block_cache.rs`, `sstable_store.rs`
+- **`wait_epoch`** - Found in: `error.rs`, `utils.rs`
+- **`wait_for_epoch`** - Found in: `utils.rs`
+- **`wait_for_update`** - Found in: `utils.rs`
+- **`wait_pending_fetch_block`** - Found in: `block_cache.rs`
+- **`wait_permission`** - Found in: `write_limiter.rs`
+- **`wait_queue`** - Found in: `object_id_manager.rs`
+- **`watch_config_change`** - Found in: `backup_reader.rs`
+- **`with_capacity`** - Found in: `test_utils.rs`, `block_stream.rs`
+- **`with_hint`** - Found in: `sstable_store.rs`
+- **`with_label_values`** - Found in: `recent_filter.rs`
+- **`with_shards`** - Found in: `sstable_store.rs`
+- **`with_store`** - Found in: `backup_reader.rs`
+- **`with_weighter`** - Found in: `sstable_store.rs`
+- **`worker_id`** - Found in: `validator.rs`
+- **`worker_threads`** - Found in: `utils.rs`
+- **`write`** - Found in: `backup_reader.rs`, `recent_filter.rs`
+- **`write_block`** - Found in: `test_utils.rs`
+- **`write_conflict_detection_enabled`** - Found in: `test_utils.rs`
+- **`write_limiter`** - Found in: `observer_manager.rs`, `mod.rs`
+- **`write_limits`** - Found in: `observer_manager.rs`, `write_limiter.rs`
+- **`writer_opts`** - Found in: `test_utils.rs`, `sstable_store.rs`
+- **`writer_output`** - Found in: `test_utils.rs`
+
+### X
+
+- **`x_range`** - Found in: `sstable_store.rs`
+
+### Y
+
+- **`yield`** - Found in: `utils.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

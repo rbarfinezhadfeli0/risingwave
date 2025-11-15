@@ -1,0 +1,843 @@
+# Keyword Index: kv_log_store
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 760
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActorId`** - Found in: `mod.rs`
+- **`Aligned`** - Found in: `writer.rs`, `state.rs`, `mod.rs`
+- **`AlignedLogStoreOp`** - Found in: `serde.rs`
+- **`AlignedLogStoreRow`** - Found in: `serde.rs`
+- **`AllConsumingRow`** - Found in: `serde.rs`
+- **`ArrayVec`** - Found in: `mod.rs`
+- **`AutoRebuildStateStoreReadIter`** - Found in: `reader.rs`
+- **`actor_id`** - Found in: `mod.rs`
+- **`actor_id_str`** - Found in: `mod.rs`
+- **`actual_is_checkpoint`** - Found in: `serde.rs`
+- **`actual_new_value`** - Found in: `serde.rs`
+- **`actual_old_value`** - Found in: `serde.rs`
+- **`actual_op`** - Found in: `serde.rs`
+- **`actual_row`** - Found in: `serde.rs`
+- **`add_flushed`** - Found in: `buffer.rs`, `writer.rs`
+- **`add_item`** - Found in: `buffer.rs`
+- **`add_truncate_offset`** - Found in: `buffer.rs`
+- **`align_init_epoch`** - Found in: `mod.rs`
+- **`aligned_range_start`** - Found in: `reader.rs`
+- **`aligned_vnodes`** - Found in: `serde.rs`
+- **`all`** - Found in: `mod.rs`
+- **`all_vnode`** - Found in: `state.rs`
+- **`allow`** - Found in: `serde.rs`
+- **`append_one_row`** - Found in: `serde.rs`, `test_utils.rs`
+- **`apply_aligned`** - Found in: `mod.rs`
+- **`apply_per_vnode`** - Found in: `mod.rs`
+- **`apply_to_progress_map`** - Found in: `mod.rs`
+- **`as_int16`** - Found in: `serde.rs`
+- **`as_int32`** - Found in: `serde.rs`
+- **`as_int64`** - Found in: `serde.rs`
+- **`as_millis`** - Found in: `reader.rs`
+- **`as_mut`** - Found in: `state.rs`, `mod.rs`
+- **`as_ref`** - Found in: `serde.rs`, `reader.rs`
+- **`as_secs`** - Found in: `reader.rs`
+- **`as_secs_f64`** - Found in: `reader.rs`
+- **`as_str`** - Found in: `mod.rs`, `test_utils.rs`
+- **`assert_eq`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 1 more)
+- **`assert_ne`** - Found in: `serde.rs`
+- **`assert_progress_increase`** - Found in: `mod.rs`
+- **`assert_stream_chunk_eq`** - Found in: `test_utils.rs`
+- **`assert_value_eq`** - Found in: `serde.rs`
+- **`auto_trait`** - Found in: `serde.rs`
+- **`await_tree`** - Found in: `buffer.rs`, `reader.rs`
+
+### B
+
+- **`BarrierAligning`** - Found in: `serde.rs`
+- **`BarrierEmitted`** - Found in: `serde.rs`
+- **`BasicSerde`** - Found in: `serde.rs`
+- **`BitmapBuilder`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`BoxFuture`** - Found in: `reader.rs`
+- **`back`** - Found in: `buffer.rs`
+- **`back_mut`** - Found in: `buffer.rs`
+- **`backoff_policy`** - Found in: `reader.rs`
+- **`barrier`** - Found in: `buffer.rs`, `writer.rs`
+- **`barrier_streams`** - Found in: `serde.rs`
+- **`borrow_and_update`** - Found in: `reader.rs`
+- **`boxed`** - Found in: `serde.rs`, `writer.rs`, `reader.rs`
+- **`buffer_unconsumed_epoch_count`** - Found in: `buffer.rs`, `mod.rs`
+- **`buffer_unconsumed_item_count`** - Found in: `buffer.rs`, `mod.rs`
+- **`buffer_unconsumed_min_epoch`** - Found in: `buffer.rs`, `mod.rs`
+- **`buffer_unconsumed_row_count`** - Found in: `buffer.rs`, `mod.rs`
+- **`build`** - Found in: `mod.rs`
+- **`build_bitmap`** - Found in: `state.rs`, `mod.rs`
+
+### C
+
+- **`CachePolicy`** - Found in: `reader.rs`
+- **`ChunkId`** - Found in: `buffer.rs`, `mod.rs`, `reader.rs`
+- **`ColumnDesc`** - Found in: `serde.rs`, `test_utils.rs`
+- **`ColumnId`** - Found in: `test_utils.rs`
+- **`Count`** - Found in: `reader.rs`
+- **`cache_policy`** - Found in: `reader.rs`
+- **`calculate_vnode_bitmap`** - Found in: `mod.rs`, `test_utils.rs`
+- **`can_add_stream_chunk`** - Found in: `buffer.rs`
+- **`can_append_update`** - Found in: `serde.rs`
+- **`cardinality`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`
+- **`cfg`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`chain`** - Found in: `serde.rs`, `buffer.rs`, `state.rs`, `mod.rs`
+- **`changed`** - Found in: `reader.rs`
+- **`channel`** - Found in: `serde.rs`, `mod.rs`
+- **`check_count`** - Found in: `reader.rs`
+- **`check_is_checkpoint`** - Found in: `serde.rs`
+- **`check_next_item_epoch`** - Found in: `reader.rs`
+- **`check_reader`** - Found in: `mod.rs`
+- **`check_reader_inner`** - Found in: `mod.rs`
+- **`check_reader_last_unsealed`** - Found in: `mod.rs`
+- **`check_rows_eq`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`check_stream_chunk_eq`** - Found in: `state.rs`, `mod.rs`, `test_utils.rs`
+- **`chunk_coalesce`** - Found in: `serde.rs`, `test_utils.rs`
+- **`chunk_id`** - Found in: `buffer.rs`, `mod.rs`, `reader.rs`
+- **`chunk_ids`** - Found in: `mod.rs`
+- **`chunk_offset`** - Found in: `buffer.rs`
+- **`chunk_size`** - Found in: `serde.rs`
+- **`clear`** - Found in: `buffer.rs`, `writer.rs`
+- **`clear_shared_buffer`** - Found in: `mod.rs`
+- **`clone`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`collect`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`collect_vec`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`column_desc`** - Found in: `serde.rs`
+- **`column_descs`** - Found in: `test_utils.rs`
+- **`commit_epoch`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`compute_pk`** - Found in: `serde.rs`, `mod.rs`
+- **`compute_row_for_test`** - Found in: `test_utils.rs`
+- **`compute_vnode`** - Found in: `serde.rs`
+- **`consume_all`** - Found in: `serde.rs`, `test_utils.rs`
+- **`consumed_queue`** - Found in: `buffer.rs`
+- **`copy_from_slice`** - Found in: `reader.rs`
+- **`count_mut_ref`** - Found in: `reader.rs`
+- **`curr_epoch`** - Found in: `serde.rs`, `buffer.rs`
+- **`curr_is_checkpoint`** - Found in: `serde.rs`
+- **`curr_iter_item_count`** - Found in: `reader.rs`
+- **`current_is_checkpoint`** - Found in: `serde.rs`
+
+### D
+
+- **`DataChunkBuilder`** - Found in: `serde.rs`, `test_utils.rs`
+- **`DataType`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`DerefMut`** - Found in: `buffer.rs`
+- **`data_builder`** - Found in: `test_utils.rs`
+- **`data_chunk`** - Found in: `serde.rs`, `test_utils.rs`
+- **`data_chunk_builder`** - Found in: `serde.rs`
+- **`data_type`** - Found in: `serde.rs`, `test_utils.rs`
+- **`data_types`** - Found in: `serde.rs`
+- **`datum_at`** - Found in: `test_utils.rs`
+- **`debug_assertions`** - Found in: `serde.rs`
+- **`decode_epoch`** - Found in: `serde.rs`
+- **`decoded_epoch`** - Found in: `serde.rs`
+- **`default`** - Found in: `state.rs`, `reader.rs`
+- **`deref_mut`** - Found in: `buffer.rs`
+- **`derive`** - Found in: `serde.rs`, `buffer.rs`, `mod.rs`, `reader.rs`
+- **`deserialize`** - Found in: `serde.rs`
+- **`deserialize_stream`** - Found in: `serde.rs`
+- **`deserialize_stream_chunk`** - Found in: `serde.rs`, `reader.rs`
+- **`deserialized_op`** - Found in: `serde.rs`
+- **`deserialized_row`** - Found in: `serde.rs`
+- **`dist_index`** - Found in: `serde.rs`
+- **`dist_key_indices`** - Found in: `serde.rs`
+- **`distribution_key`** - Found in: `serde.rs`
+- **`drain`** - Found in: `serde.rs`, `mod.rs`
+- **`drop`** - Found in: `state.rs`, `mod.rs`
+
+### E
+
+- **`Epoch`** - Found in: `mod.rs`
+- **`EpochExt`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`EpochPair`** - Found in: `writer.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`Err`** - Found in: `serde.rs`, `writer.rs`, `reader.rs`
+- **`EstimateSize`** - Found in: `state.rs`
+- **`Excluded`** - Found in: `reader.rs`
+- **`ExponentialBackoff`** - Found in: `reader.rs`
+- **`elapsed`** - Found in: `reader.rs`
+- **`empty`** - Found in: `serde.rs`, `mod.rs`
+- **`encode_epoch`** - Found in: `serde.rs`
+- **`encoded_barrier`** - Found in: `serde.rs`
+- **`encoded_checkpoint_barrier`** - Found in: `serde.rs`
+- **`encoded_epoch`** - Found in: `serde.rs`, `mod.rs`
+- **`encoded_epochs`** - Found in: `serde.rs`
+- **`end_bound`** - Found in: `reader.rs`
+- **`end_seq_id`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `reader.rs`
+- **`entry`** - Found in: `mod.rs`
+- **`enumerate`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`epoch`** - Found in: `writer.rs`, `state.rs`, `reader.rs`
+- **`epoch_col_idx`** - Found in: `serde.rs`
+- **`epoch_column_index`** - Found in: `serde.rs`, `mod.rs`
+- **`epoch_count`** - Found in: `buffer.rs`
+- **`epoch_serde`** - Found in: `serde.rs`
+- **`estimated_size`** - Found in: `state.rs`
+- **`expect`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 1 more)
+- **`expected_chunk`** - Found in: `mod.rs`
+- **`expected_epoch`** - Found in: `serde.rs`, `mod.rs`
+- **`expected_is_checkpoint`** - Found in: `serde.rs`, `mod.rs`
+- **`expected_item`** - Found in: `mod.rs`
+- **`expected_new_value`** - Found in: `serde.rs`
+- **`expected_old_value`** - Found in: `serde.rs`
+- **`expected_op`** - Found in: `serde.rs`
+- **`expected_row`** - Found in: `serde.rs`
+- **`extend`** - Found in: `serde.rs`, `test_utils.rs`
+- **`extended_row`** - Found in: `serde.rs`
+- **`extended_row_for_vnode`** - Found in: `serde.rs`
+
+### F
+
+- **`Fill`** - Found in: `reader.rs`
+- **`FlushCurrentEpochOptions`** - Found in: `writer.rs`, `test_utils.rs`
+- **`FlushInfo`** - Found in: `state.rs`, `mod.rs`
+- **`FlushedSnapshotReader`** - Found in: `state.rs`, `mod.rs`
+- **`FnMut`** - Found in: `buffer.rs`, `reader.rs`
+- **`FnOnce`** - Found in: `reader.rs`
+- **`FromStreamStateStoreIter`** - Found in: `serde.rs`
+- **`FullKey`** - Found in: `serde.rs`, `reader.rs`
+- **`FutureExt`** - Found in: `writer.rs`, `reader.rs`
+- **`FuturesUnordered`** - Found in: `serde.rs`
+- **`factor`** - Found in: `reader.rs`
+- **`filter`** - Found in: `state.rs`, `mod.rs`
+- **`finish`** - Found in: `serde.rs`, `writer.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`first_barrier`** - Found in: `serde.rs`
+- **`first_write_epoch`** - Found in: `reader.rs`
+- **`flat_map`** - Found in: `state.rs`
+- **`flatten`** - Found in: `serde.rs`
+- **`flush`** - Found in: `state.rs`, `reader.rs`
+- **`flush_all_unflushed`** - Found in: `buffer.rs`, `writer.rs`
+- **`flush_count`** - Found in: `writer.rs`, `mod.rs`
+- **`flush_current_epoch`** - Found in: `writer.rs`, `test_utils.rs`
+- **`flush_current_epoch_for_test`** - Found in: `mod.rs`, `test_utils.rs`
+- **`flush_fn`** - Found in: `buffer.rs`
+- **`flush_info`** - Found in: `writer.rs`, `state.rs`
+- **`flush_one`** - Found in: `state.rs`, `mod.rs`
+- **`flush_size`** - Found in: `writer.rs`, `mod.rs`
+- **`flushed_buffer`** - Found in: `mod.rs`
+- **`flushed_buffer_read_count`** - Found in: `mod.rs`
+- **`flushed_buffer_read_metrics`** - Found in: `mod.rs`, `reader.rs`
+- **`flushed_buffer_read_size`** - Found in: `mod.rs`
+- **`flushed_reader`** - Found in: `state.rs`
+- **`for`** - Found in: `serde.rs`, `buffer.rs`, `state.rs`, `mod.rs`, `test_utils.rs` (and 1 more)
+- **`for_test`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`fragment_id`** - Found in: `mod.rs`
+- **`from`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`from_array_len`** - Found in: `mod.rs`
+- **`from_iter`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`from_millis`** - Found in: `reader.rs`
+- **`from_parts`** - Found in: `serde.rs`, `test_utils.rs`
+- **`from_secs`** - Found in: `reader.rs`
+- **`front`** - Found in: `buffer.rs`
+- **`front_mut`** - Found in: `buffer.rs`
+- **`future_state`** - Found in: `reader.rs`
+- **`futures_async_stream`** - Found in: `serde.rs`
+
+### G
+
+- **`gen_multi_test_stream`** - Found in: `serde.rs`
+- **`gen_multi_vnode_stream_chunks`** - Found in: `state.rs`, `mod.rs`, `test_utils.rs`
+- **`gen_pbtable_with_dist_key`** - Found in: `test_utils.rs`
+- **`gen_row_stream`** - Found in: `serde.rs`
+- **`gen_single_test_stream`** - Found in: `serde.rs`
+- **`gen_sized_test_data`** - Found in: `test_utils.rs`
+- **`gen_stream_chunk`** - Found in: `mod.rs`
+- **`gen_stream_chunk_with_info`** - Found in: `mod.rs`, `test_utils.rs`
+- **`gen_test_data`** - Found in: `serde.rs`, `test_utils.rs`
+- **`gen_test_log_store_table`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`get_future`** - Found in: `reader.rs`
+- **`get_pinned_version`** - Found in: `state.rs`, `mod.rs`
+
+### H
+
+- **`HashMap`** - Found in: `serde.rs`, `mod.rs`
+- **`HashSet`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`HummockEpoch`** - Found in: `serde.rs`
+- **`HummockReadEpoch`** - Found in: `reader.rs`
+- **`hash_map`** - Found in: `mod.rs`
+- **`here`** - Found in: `reader.rs`
+
+### I
+
+- **`Included`** - Found in: `reader.rs`
+- **`InitOptions`** - Found in: `state.rs`
+- **`InstrumentAwait`** - Found in: `buffer.rs`, `reader.rs`
+- **`Int16`** - Found in: `serde.rs`
+- **`Int64`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`IntoIterator`** - Found in: `serde.rs`, `mod.rs`
+- **`id_str`** - Found in: `mod.rs`
+- **`inc`** - Found in: `reader.rs`
+- **`inc_by`** - Found in: `serde.rs`, `mod.rs`
+- **`inc_epoch`** - Found in: `serde.rs`
+- **`init`** - Found in: `serde.rs`, `writer.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`init_epoch`** - Found in: `reader.rs`
+- **`init_epoch_rx`** - Found in: `mod.rs`, `reader.rs`
+- **`init_epoch_tx`** - Found in: `writer.rs`, `mod.rs`
+- **`init_for_test`** - Found in: `reader.rs`
+- **`initial_rewind_backoff_policy`** - Found in: `reader.rs`
+- **`initial_start_time`** - Found in: `reader.rs`
+- **`inner`** - Found in: `buffer.rs`
+- **`inner_guard`** - Found in: `buffer.rs`
+- **`input_value_indices`** - Found in: `serde.rs`
+- **`insert`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`instrument_await`** - Found in: `buffer.rs`, `reader.rs`
+- **`into`** - Found in: `serde.rs`, `state.rs`, `mod.rs`
+- **`into_future`** - Found in: `serde.rs`
+- **`into_int64`** - Found in: `test_utils.rs`
+- **`into_iter`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`into_mut`** - Found in: `mod.rs`
+- **`into_stream`** - Found in: `serde.rs`
+- **`into_vnode_log_store_item_stream`** - Found in: `serde.rs`
+- **`into_write_chunk_future`** - Found in: `state.rs`
+- **`is_checkpoint`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`is_empty`** - Found in: `serde.rs`, `mod.rs`
+- **`is_none`** - Found in: `serde.rs`, `buffer.rs`, `test_utils.rs`, `reader.rs`
+- **`is_pause`** - Found in: `reader.rs`
+- **`is_paused`** - Found in: `writer.rs`, `reader.rs`
+- **`is_pending`** - Found in: `serde.rs`, `mod.rs`
+- **`is_replicated`** - Found in: `state.rs`, `mod.rs`
+- **`is_set`** - Found in: `mod.rs`
+- **`is_singleton`** - Found in: `serde.rs`
+- **`is_sorted`** - Found in: `serde.rs`
+- **`is_stop`** - Found in: `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`item_epoch`** - Found in: `buffer.rs`, `mod.rs`, `reader.rs`
+- **`item_name`** - Found in: `reader.rs`
+- **`iter`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`iter_exist_time_secs`** - Found in: `reader.rs`
+- **`iter_mut`** - Found in: `buffer.rs`
+- **`iter_ones`** - Found in: `mod.rs`
+- **`iter_vnodes`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`iter_with_timeout_rebuild`** - Found in: `reader.rs`
+- **`iterator_test_table_key_of`** - Found in: `reader.rs`
+- **`iterator_test_value_of`** - Found in: `reader.rs`
+
+### K
+
+- **`KeyPayloadType`** - Found in: `reader.rs`
+- **`KvLogStore`** - Found in: `writer.rs`
+- **`KvLogStoreFactory`** - Found in: `mod.rs`
+- **`KvLogStoreItem`** - Found in: `serde.rs`, `state.rs`, `reader.rs`
+- **`KvLogStoreMetrics`** - Found in: `buffer.rs`, `writer.rs`, `mod.rs`, `reader.rs`
+- **`KvLogStorePkInfo`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`KvLogStorePkRow`** - Found in: `mod.rs`
+- **`KvLogStoreReadMetrics`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`KvLogStoreReader`** - Found in: `mod.rs`, `reader.rs`
+- **`KvLogStoreReaderFutureState`** - Found in: `reader.rs`
+- **`KvLogStoreWriter`** - Found in: `writer.rs`, `mod.rs`
+- **`key_bytes`** - Found in: `serde.rs`
+- **`key_count`** - Found in: `reader.rs`
+- **`key_range`** - Found in: `reader.rs`
+- **`kv_iter`** - Found in: `reader.rs`
+- **`kv_log_store`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`kv_log_store_buffer_unconsumed_epoch_count`** - Found in: `mod.rs`
+- **`kv_log_store_buffer_unconsumed_item_count`** - Found in: `mod.rs`
+- **`kv_log_store_buffer_unconsumed_min_epoch`** - Found in: `mod.rs`
+- **`kv_log_store_buffer_unconsumed_row_count`** - Found in: `mod.rs`
+- **`kv_log_store_rewind_count`** - Found in: `mod.rs`
+- **`kv_log_store_rewind_delay`** - Found in: `mod.rs`
+- **`kv_log_store_storage_read_count`** - Found in: `mod.rs`
+- **`kv_log_store_storage_read_size`** - Found in: `mod.rs`
+- **`kv_log_store_storage_write_count`** - Found in: `mod.rs`
+- **`kv_log_store_storage_write_size`** - Found in: `mod.rs`
+
+### L
+
+- **`LabelGuardedHistogram`** - Found in: `mod.rs`, `reader.rs`
+- **`LabelGuardedIntCounter`** - Found in: `mod.rs`, `reader.rs`
+- **`LabelGuardedIntGauge`** - Found in: `mod.rs`
+- **`LastPersistedEpoch`** - Found in: `reader.rs`
+- **`LazyLock`** - Found in: `mod.rs`
+- **`LocalStateStore`** - Found in: `writer.rs`, `state.rs`, `mod.rs`
+- **`LocalStateStoreTestExt`** - Found in: `reader.rs`
+- **`LogReader`** - Found in: `mod.rs`, `reader.rs`
+- **`LogStoreBufferInner`** - Found in: `buffer.rs`
+- **`LogStoreBufferItem`** - Found in: `buffer.rs`, `reader.rs`
+- **`LogStoreBufferReceiver`** - Found in: `buffer.rs`, `reader.rs`
+- **`LogStoreBufferSender`** - Found in: `buffer.rs`, `writer.rs`
+- **`LogStoreFactory`** - Found in: `mod.rs`
+- **`LogStoreItemMergeStream`** - Found in: `serde.rs`, `reader.rs`
+- **`LogStoreItemStream`** - Found in: `serde.rs`
+- **`LogStoreOp`** - Found in: `serde.rs`
+- **`LogStorePostSealCurrentEpoch`** - Found in: `state.rs`
+- **`LogStoreReadItem`** - Found in: `mod.rs`, `reader.rs`
+- **`LogStoreReadState`** - Found in: `state.rs`, `reader.rs`
+- **`LogStoreReadStateStreamRangeStart`** - Found in: `state.rs`, `reader.rs`
+- **`LogStoreResult`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `test_utils.rs` (and 1 more)
+- **`LogStoreRow`** - Found in: `serde.rs`
+- **`LogStoreRowOp`** - Found in: `serde.rs`
+- **`LogStoreRowOpStream`** - Found in: `serde.rs`
+- **`LogStoreRowSerde`** - Found in: `serde.rs`, `state.rs`, `mod.rs`
+- **`LogStoreStateWriteChunkFuture`** - Found in: `state.rs`
+- **`LogStoreStateWriter`** - Found in: `state.rs`
+- **`LogStoreVnodeProgress`** - Found in: `writer.rs`, `state.rs`, `mod.rs`
+- **`LogStoreWriteState`** - Found in: `writer.rs`, `state.rs`
+- **`LogWriter`** - Found in: `writer.rs`, `mod.rs`, `test_utils.rs`
+- **`LogWriterPostFlushCurrentEpoch`** - Found in: `writer.rs`
+- **`LogWriterTestExt`** - Found in: `mod.rs`, `test_utils.rs`
+- **`last`** - Found in: `serde.rs`
+- **`last_epoch`** - Found in: `state.rs`
+- **`last_item`** - Found in: `state.rs`
+- **`last_persisted_epoch`** - Found in: `reader.rs`
+- **`last_rewind_truncate_offset`** - Found in: `reader.rs`
+- **`last_sealed`** - Found in: `mod.rs`
+- **`latest_offset`** - Found in: `buffer.rs`, `reader.rs`
+- **`len`** - Found in: `serde.rs`, `buffer.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`let`** - Found in: `serde.rs`, `writer.rs`, `state.rs`, `mod.rs`, `test_utils.rs` (and 1 more)
+- **`local_state_store`** - Found in: `mod.rs`
+- **`local_state_store_test_utils`** - Found in: `reader.rs`
+- **`lock`** - Found in: `buffer.rs`
+- **`log_reader`** - Found in: `reader.rs`
+- **`log_store`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`log_store_data_type`** - Found in: `serde.rs`
+- **`log_store_impl`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`log_store_rewind_start_epoch`** - Found in: `buffer.rs`
+
+### M
+
+- **`MutexGuard`** - Found in: `buffer.rs`
+- **`MySql`** - Found in: `mod.rs`
+- **`macro_export`** - Found in: `test_utils.rs`
+- **`macro_rules`** - Found in: `test_utils.rs`, `reader.rs`
+- **`map`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`map_err`** - Found in: `serde.rs`, `writer.rs`, `reader.rs`
+- **`map_ok`** - Found in: `reader.rs`
+- **`match`** - Found in: `serde.rs`, `mod.rs`, `reader.rs`
+- **`max_count`** - Found in: `test_utils.rs`
+- **`max_delay`** - Found in: `reader.rs`
+- **`max_row_count`** - Found in: `buffer.rs`, `mod.rs`
+- **`may_init_epoch`** - Found in: `serde.rs`
+- **`may_merge_update`** - Found in: `serde.rs`
+- **`merge_log_store_item_stream`** - Found in: `serde.rs`, `reader.rs`
+- **`merged_row_meta`** - Found in: `serde.rs`
+- **`must_match`** - Found in: `reader.rs`
+- **`must_use`** - Found in: `state.rs`
+
+### N
+
+- **`NewLocalOptions`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`NewReadSnapshotOptions`** - Found in: `reader.rs`
+- **`NoWait`** - Found in: `reader.rs`
+- **`new`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`new_flushed_snapshot_reader`** - Found in: `state.rs`
+- **`new_inner`** - Found in: `mod.rs`
+- **`new_iter`** - Found in: `reader.rs`
+- **`new_local`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`new_log_store_buffer`** - Found in: `buffer.rs`, `mod.rs`
+- **`new_log_store_state`** - Found in: `state.rs`, `mod.rs`
+- **`new_read_snapshot`** - Found in: `reader.rs`
+- **`new_test_epoch`** - Found in: `state.rs`, `mod.rs`
+- **`new_value`** - Found in: `serde.rs`
+- **`new_vnode_bitmap`** - Found in: `buffer.rs`, `writer.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`new_vnodes`** - Found in: `writer.rs`, `state.rs`
+- **`next`** - Found in: `serde.rs`, `reader.rs`
+- **`next_chunk_id`** - Found in: `buffer.rs`, `reader.rs`
+- **`next_epoch`** - Found in: `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs`, `test_utils.rs` (and 1 more)
+- **`next_item`** - Found in: `serde.rs`, `buffer.rs`, `mod.rs`, `reader.rs`
+- **`next_key`** - Found in: `serde.rs`
+- **`next_op`** - Found in: `serde.rs`
+- **`next_row_meta`** - Found in: `serde.rs`
+- **`next_seq_id`** - Found in: `serde.rs`
+- **`next_u32`** - Found in: `test_utils.rs`
+- **`not_started_streams`** - Found in: `serde.rs`
+- **`notified`** - Found in: `buffer.rs`
+- **`notify_waiters`** - Found in: `buffer.rs`
+- **`now`** - Found in: `reader.rs`
+
+### O
+
+- **`Occupied`** - Found in: `mod.rs`
+- **`OpConsistencyLevel`** - Found in: `state.rs`, `mod.rs`
+- **`OrderType`** - Found in: `mod.rs`
+- **`OrderedRowSerde`** - Found in: `serde.rs`
+- **`OwnedRow`** - Found in: `serde.rs`, `test_utils.rs`
+- **`observe`** - Found in: `reader.rs`
+- **`ok_or_else`** - Found in: `reader.rs`
+- **`old_state`** - Found in: `serde.rs`
+- **`old_value`** - Found in: `serde.rs`
+- **`on_post_seal`** - Found in: `state.rs`
+- **`once`** - Found in: `serde.rs`
+- **`ones`** - Found in: `serde.rs`
+- **`op_code`** - Found in: `serde.rs`
+- **`op_consistency_level`** - Found in: `state.rs`, `mod.rs`
+- **`op_list`** - Found in: `serde.rs`
+- **`order_types`** - Found in: `test_utils.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `serde.rs`
+- **`PbTable`** - Found in: `test_utils.rs`
+- **`PeekableLogStoreItemStream`** - Found in: `serde.rs`
+- **`PerVnode`** - Found in: `state.rs`, `mod.rs`
+- **`PkPrefix`** - Found in: `state.rs`
+- **`PrefetchOptions`** - Found in: `reader.rs`
+- **`parking_lot`** - Found in: `buffer.rs`
+- **`pause`** - Found in: `writer.rs`
+- **`pause_read_on_bootstrap`** - Found in: `writer.rs`
+- **`pause_rx`** - Found in: `mod.rs`
+- **`pause_tx`** - Found in: `mod.rs`
+- **`paused_notifier`** - Found in: `writer.rs`
+- **`payload_row`** - Found in: `serde.rs`
+- **`payload_schema`** - Found in: `serde.rs`
+- **`peek`** - Found in: `serde.rs`
+- **`peekable`** - Found in: `serde.rs`
+- **`persisted_epoch`** - Found in: `reader.rs`
+- **`persistent_log`** - Found in: `mod.rs`
+- **`persistent_log_read_count`** - Found in: `mod.rs`
+- **`persistent_log_read_metrics`** - Found in: `mod.rs`, `reader.rs`
+- **`persistent_log_read_size`** - Found in: `mod.rs`
+- **`pin`** - Found in: `reader.rs`
+- **`pin_mut`** - Found in: `serde.rs`
+- **`pk_index`** - Found in: `test_utils.rs`
+- **`pk_info`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`pk_len`** - Found in: `mod.rs`, `test_utils.rs`
+- **`pk_orderings`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`pk_serde`** - Found in: `serde.rs`
+- **`pk_types`** - Found in: `serde.rs`, `mod.rs`
+- **`poll`** - Found in: `mod.rs`
+- **`poll_fn`** - Found in: `serde.rs`, `mod.rs`
+- **`poll_next_unpin`** - Found in: `serde.rs`
+- **`pop`** - Found in: `serde.rs`, `state.rs`
+- **`pop_back`** - Found in: `buffer.rs`
+- **`pop_front`** - Found in: `buffer.rs`
+- **`pop_item`** - Found in: `buffer.rs`
+- **`pop_truncation`** - Found in: `buffer.rs`, `writer.rs`
+- **`post_flush`** - Found in: `test_utils.rs`
+- **`post_seal_epoch`** - Found in: `writer.rs`
+- **`post_yield_barrier`** - Found in: `writer.rs`, `state.rs`, `test_utils.rs`
+- **`predefined_column_len`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`predefined_columns`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`prefetch_for_large_range_scan`** - Found in: `reader.rs`
+- **`prefetch_for_small_range_scan`** - Found in: `reader.rs`
+- **`prefetch_options`** - Found in: `reader.rs`
+- **`prefixed_range_with_vnode`** - Found in: `reader.rs`
+- **`prepare_hummock_test_env`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`prepare_state`** - Found in: `state.rs`
+- **`prev_end_seq_id`** - Found in: `buffer.rs`
+- **`prev_epoch`** - Found in: `serde.rs`, `buffer.rs`, `mod.rs`, `reader.rs`
+- **`prev_iter_item_count`** - Found in: `reader.rs`
+- **`prev_progress`** - Found in: `mod.rs`
+- **`prev_rewind_truncate_offset`** - Found in: `reader.rs`
+- **`prev_seq_id`** - Found in: `buffer.rs`, `mod.rs`
+- **`prev_vnodes`** - Found in: `mod.rs`
+- **`previous_seq_id`** - Found in: `serde.rs`
+- **`progress_map`** - Found in: `mod.rs`
+- **`pub`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`push`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`push_back`** - Found in: `buffer.rs`
+- **`push_front`** - Found in: `buffer.rs`
+
+### R
+
+- **`RawLogStoreRow`** - Found in: `serde.rs`
+- **`ReadFlushedChunk`** - Found in: `reader.rs`
+- **`ReadInfo`** - Found in: `serde.rs`
+- **`ReadOptions`** - Found in: `reader.rs`
+- **`ReadStateStoreStream`** - Found in: `reader.rs`
+- **`Reader`** - Found in: `mod.rs`
+- **`ReaderTruncationOffsetType`** - Found in: `serde.rs`, `buffer.rs`, `mod.rs`
+- **`Ready`** - Found in: `serde.rs`, `mod.rs`
+- **`Reset`** - Found in: `reader.rs`
+- **`RewindBackoffPolicy`** - Found in: `reader.rs`
+- **`RewindDelay`** - Found in: `reader.rs`
+- **`RisingWave`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`RngCore`** - Found in: `test_utils.rs`
+- **`RowExt`** - Found in: `serde.rs`
+- **`RowMeta`** - Found in: `serde.rs`
+- **`RowOpCodeType`** - Found in: `serde.rs`, `mod.rs`
+- **`RowRef`** - Found in: `test_utils.rs`
+- **`range_end`** - Found in: `reader.rs`
+- **`range_start`** - Found in: `reader.rs`
+- **`read_chunk`** - Found in: `state.rs`
+- **`read_count`** - Found in: `serde.rs`
+- **`read_flushed_chunk`** - Found in: `state.rs`, `reader.rs`
+- **`read_flushed_chunk_future`** - Found in: `reader.rs`
+- **`read_info`** - Found in: `serde.rs`
+- **`read_metrics`** - Found in: `reader.rs`
+- **`read_one_row`** - Found in: `serde.rs`
+- **`read_options`** - Found in: `reader.rs`
+- **`read_persisted_log_store`** - Found in: `state.rs`, `reader.rs`
+- **`read_prefix_len_hint`** - Found in: `test_utils.rs`
+- **`read_row`** - Found in: `serde.rs`
+- **`read_size`** - Found in: `serde.rs`
+- **`read_state`** - Found in: `state.rs`, `mod.rs`
+- **`read_stream_chunk`** - Found in: `mod.rs`
+- **`read_update`** - Found in: `serde.rs`
+- **`rebuild_count`** - Found in: `reader.rs`
+- **`rebuild_count_mut_ref`** - Found in: `reader.rs`
+- **`rebuild_period`** - Found in: `reader.rs`
+- **`record_vnode`** - Found in: `state.rs`
+- **`record_vnodes`** - Found in: `writer.rs`
+- **`recv`** - Found in: `reader.rs`
+- **`register_table`** - Found in: `state.rs`, `mod.rs`
+- **`register_table_id`** - Found in: `reader.rs`
+- **`remove_vnode_prefix`** - Found in: `serde.rs`
+- **`replace`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`report`** - Found in: `serde.rs`, `writer.rs`, `mod.rs`
+- **`resume`** - Found in: `writer.rs`
+- **`retention_seconds`** - Found in: `mod.rs`
+- **`rewind`** - Found in: `buffer.rs`, `mod.rs`, `reader.rs`
+- **`rewind_backoff_policy`** - Found in: `reader.rs`
+- **`rewind_count`** - Found in: `mod.rs`, `reader.rs`
+- **`rewind_delay`** - Found in: `mod.rs`, `reader.rs`
+- **`rewind_start_epoch`** - Found in: `buffer.rs`
+- **`rewind_start_offset`** - Found in: `reader.rs`
+- **`risingwave_common`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`risingwave_common_estimate_size`** - Found in: `state.rs`
+- **`risingwave_connector`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`risingwave_hummock_sdk`** - Found in: `serde.rs`, `state.rs`, `reader.rs`
+- **`risingwave_hummock_test`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`risingwave_pb`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`risingwave_storage`** - Found in: `serde.rs`, `writer.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`rng`** - Found in: `test_utils.rs`
+- **`row_count`** - Found in: `buffer.rs`
+- **`row_data`** - Found in: `serde.rs`
+- **`row_list`** - Found in: `serde.rs`
+- **`row_meta`** - Found in: `serde.rs`
+- **`row_op`** - Found in: `serde.rs`
+- **`row_op_code`** - Found in: `serde.rs`
+- **`row_op_column_index`** - Found in: `serde.rs`, `mod.rs`
+- **`row_read_size`** - Found in: `serde.rs`
+- **`row_serde`** - Found in: `serde.rs`
+- **`row_serde_util`** - Found in: `serde.rs`
+- **`row_size`** - Found in: `serde.rs`
+- **`row_stream`** - Found in: `serde.rs`
+- **`row_streams`** - Found in: `serde.rs`
+- **`rows`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`rw_futures_util`** - Found in: `serde.rs`
+
+### S
+
+- **`ScalarImpl`** - Found in: `serde.rs`, `mod.rs`, `test_utils.rs`
+- **`ScalarRef`** - Found in: `test_utils.rs`
+- **`SealCurrentEpochOptions`** - Found in: `state.rs`, `reader.rs`
+- **`Self`** - Found in: `buffer.rs`
+- **`SeqId`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 1 more)
+- **`SeqIdType`** - Found in: `mod.rs`
+- **`SharedMutex`** - Found in: `buffer.rs`
+- **`SinkParam`** - Found in: `mod.rs`
+- **`SliceRandom`** - Found in: `serde.rs`
+- **`Some`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`StateStore`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`StateStoreIter`** - Found in: `reader.rs`
+- **`StateStoreIterExt`** - Found in: `serde.rs`
+- **`StateStoreKeyedRow`** - Found in: `serde.rs`
+- **`StateStoreKeyedRowRef`** - Found in: `reader.rs`
+- **`StateStoreRead`** - Found in: `state.rs`, `reader.rs`
+- **`StateStoreReadIter`** - Found in: `serde.rs`
+- **`StorageResult`** - Found in: `serde.rs`, `reader.rs`
+- **`StreamChunk`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs` (and 2 more)
+- **`StreamExt`** - Found in: `serde.rs`, `reader.rs`
+- **`StreamFuture`** - Found in: `serde.rs`
+- **`StreamState`** - Found in: `serde.rs`
+- **`StreamingMetrics`** - Found in: `mod.rs`
+- **`schema_data_type`** - Found in: `serde.rs`
+- **`seal_and_sync_epoch`** - Found in: `mod.rs`
+- **`seal_current_epoch`** - Found in: `writer.rs`, `state.rs`, `reader.rs`
+- **`select_all`** - Found in: `serde.rs`
+- **`send`** - Found in: `serde.rs`, `writer.rs`
+- **`seq_id`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `mod.rs`
+- **`seq_id_column_index`** - Found in: `serde.rs`, `mod.rs`
+- **`serialize`** - Found in: `serde.rs`
+- **`serialize_barrier`** - Found in: `serde.rs`, `state.rs`
+- **`serialize_data_row`** - Found in: `serde.rs`, `state.rs`
+- **`serialize_log_store_pk`** - Found in: `serde.rs`, `reader.rs`
+- **`serialize_pk`** - Found in: `serde.rs`
+- **`serialize_pk_epoch_prefix`** - Found in: `serde.rs`, `reader.rs`
+- **`serialize_pk_with_vnode`** - Found in: `serde.rs`
+- **`serialize_truncation_offset_watermark`** - Found in: `serde.rs`, `state.rs`
+- **`serialized_keys`** - Found in: `serde.rs`
+- **`set`** - Found in: `serde.rs`, `buffer.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`set_and_drive_future`** - Found in: `reader.rs`
+- **`should_rebuild`** - Found in: `reader.rs`
+- **`shuffle`** - Found in: `serde.rs`
+- **`singleton_arc`** - Found in: `serde.rs`
+- **`sink_id`** - Found in: `mod.rs`
+- **`sink_name`** - Found in: `mod.rs`
+- **`sink_param`** - Found in: `mod.rs`
+- **`size_bound`** - Found in: `serde.rs`
+- **`sleep`** - Found in: `reader.rs`
+- **`slice`** - Found in: `serde.rs`
+- **`sort_by_key`** - Found in: `serde.rs`
+- **`sort_util`** - Found in: `mod.rs`
+- **`sorted_by_key`** - Found in: `test_utils.rs`
+- **`split`** - Found in: `state.rs`
+- **`split_size`** - Found in: `state.rs`
+- **`start_bound`** - Found in: `reader.rs`
+- **`start_epoch`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`start_from`** - Found in: `mod.rs`, `reader.rs`
+- **`start_index`** - Found in: `serde.rs`
+- **`start_offset`** - Found in: `reader.rs`
+- **`start_seq_id`** - Found in: `serde.rs`, `buffer.rs`, `writer.rs`, `state.rs`, `reader.rs`
+- **`start_time`** - Found in: `reader.rs`
+- **`start_writer`** - Found in: `writer.rs`, `state.rs`
+- **`state_store`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`state_store_stream`** - Found in: `reader.rs`
+- **`step_by`** - Found in: `mod.rs`
+- **`storage_read_count`** - Found in: `serde.rs`, `mod.rs`
+- **`storage_read_size`** - Found in: `serde.rs`, `mod.rs`
+- **`storage_write_count`** - Found in: `mod.rs`
+- **`storage_write_size`** - Found in: `mod.rs`
+- **`stream_chunk`** - Found in: `serde.rs`, `mod.rs`
+- **`stream_de`** - Found in: `serde.rs`
+- **`stream_epoch`** - Found in: `serde.rs`
+- **`stream_state`** - Found in: `serde.rs`
+- **`streams_future`** - Found in: `reader.rs`
+- **`switch_op_consistency_level`** - Found in: `state.rs`
+- **`sync_result`** - Found in: `mod.rs`
+
+### T
+
+- **`TableId`** - Found in: `state.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`TableKey`** - Found in: `serde.rs`, `reader.rs`
+- **`TableKeyRange`** - Found in: `reader.rs`
+- **`TableOption`** - Found in: `mod.rs`
+- **`TimeoutAutoRebuildIter`** - Found in: `reader.rs`
+- **`TruncateOffset`** - Found in: `buffer.rs`, `mod.rs`, `reader.rs`
+- **`TryFutureExt`** - Found in: `reader.rs`
+- **`TryStreamExt`** - Found in: `serde.rs`, `state.rs`
+- **`table_catalog`** - Found in: `serde.rs`, `mod.rs`
+- **`table_columns`** - Found in: `serde.rs`
+- **`table_committed_epoch`** - Found in: `state.rs`, `mod.rs`
+- **`table_id`** - Found in: `state.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`table_key`** - Found in: `serde.rs`, `reader.rs`
+- **`table_option`** - Found in: `state.rs`, `mod.rs`
+- **`table_watermark`** - Found in: `state.rs`
+- **`table_watermarks`** - Found in: `state.rs`
+- **`take`** - Found in: `serde.rs`, `writer.rs`, `mod.rs`, `reader.rs`
+- **`test_auto_rebuild_iter`** - Found in: `reader.rs`
+- **`test_basic`** - Found in: `mod.rs`
+- **`test_basic_inner`** - Found in: `mod.rs`
+- **`test_cancellation_safe`** - Found in: `mod.rs`
+- **`test_data`** - Found in: `test_utils.rs`
+- **`test_deserialize_stream_chunk_inner`** - Found in: `serde.rs`
+- **`test_deserialize_stream_chunk_v1`** - Found in: `serde.rs`
+- **`test_deserialize_stream_chunk_v2`** - Found in: `serde.rs`
+- **`test_empty_stream`** - Found in: `serde.rs`
+- **`test_encode_epoch`** - Found in: `serde.rs`
+- **`test_env`** - Found in: `state.rs`, `mod.rs`, `reader.rs`
+- **`test_epoch`** - Found in: `serde.rs`, `reader.rs`
+- **`test_histogram`** - Found in: `mod.rs`
+- **`test_int_counter`** - Found in: `mod.rs`
+- **`test_int_gauge`** - Found in: `mod.rs`
+- **`test_log_store_stream_basic_inner`** - Found in: `serde.rs`
+- **`test_log_store_stream_basic_v1`** - Found in: `serde.rs`
+- **`test_log_store_stream_basic_v2`** - Found in: `serde.rs`
+- **`test_log_store_table_schema`** - Found in: `test_utils.rs`
+- **`test_payload_schema`** - Found in: `test_utils.rs`
+- **`test_recovery`** - Found in: `mod.rs`
+- **`test_recovery_inner`** - Found in: `mod.rs`
+- **`test_rewind_on_consuming_persisted_log`** - Found in: `mod.rs`
+- **`test_row_stream_basic_inner`** - Found in: `serde.rs`
+- **`test_row_stream_basic_v1`** - Found in: `serde.rs`
+- **`test_row_stream_basic_v2`** - Found in: `serde.rs`
+- **`test_serde_inner`** - Found in: `serde.rs`
+- **`test_serde_v1`** - Found in: `serde.rs`
+- **`test_serde_v2`** - Found in: `serde.rs`
+- **`test_truncate`** - Found in: `mod.rs`
+- **`test_truncate_historical`** - Found in: `mod.rs`
+- **`test_truncate_historical_inner`** - Found in: `mod.rs`
+- **`test_truncate_inner`** - Found in: `mod.rs`
+- **`test_update_vnode_bitmap`** - Found in: `state.rs`
+- **`test_update_vnode_recover`** - Found in: `mod.rs`
+- **`test_utils`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`thread_rng`** - Found in: `serde.rs`
+- **`timeout_auto_rebuild`** - Found in: `reader.rs`
+- **`to_datum`** - Found in: `mod.rs`
+- **`to_index`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`to_owned_row`** - Found in: `serde.rs`, `test_utils.rs`
+- **`to_owned_scalar`** - Found in: `test_utils.rs`
+- **`to_ref`** - Found in: `reader.rs`
+- **`to_string`** - Found in: `mod.rs`
+- **`to_vec`** - Found in: `serde.rs`, `test_utils.rs`
+- **`tokio_retry`** - Found in: `reader.rs`
+- **`tokio_stream`** - Found in: `reader.rs`
+- **`total_count`** - Found in: `reader.rs`
+- **`total_iter_item_count`** - Found in: `reader.rs`
+- **`truncate`** - Found in: `mod.rs`, `reader.rs`
+- **`truncate_buffer`** - Found in: `buffer.rs`, `reader.rs`
+- **`truncate_historical`** - Found in: `buffer.rs`, `reader.rs`
+- **`truncate_offset`** - Found in: `writer.rs`, `reader.rs`
+- **`truncation_list`** - Found in: `buffer.rs`
+- **`try_add_item`** - Found in: `buffer.rs`
+- **`try_add_stream_chunk`** - Found in: `buffer.rs`, `writer.rs`
+- **`try_collect`** - Found in: `state.rs`
+- **`try_into`** - Found in: `state.rs`, `test_utils.rs`
+- **`try_join_all`** - Found in: `reader.rs`
+- **`try_lock`** - Found in: `buffer.rs`
+- **`try_next`** - Found in: `serde.rs`, `reader.rs`
+- **`try_stream`** - Found in: `serde.rs`
+- **`type_complexity`** - Found in: `serde.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `reader.rs`
+- **`UnboundedSender`** - Found in: `writer.rs`
+- **`UpdateDelete`** - Found in: `serde.rs`, `test_utils.rs`
+- **`UpdateInsert`** - Found in: `serde.rs`, `test_utils.rs`
+- **`Utf8`** - Found in: `test_utils.rs`
+- **`unbounded_channel`** - Found in: `mod.rs`
+- **`uncommitted_ssts`** - Found in: `mod.rs`
+- **`unconsumed_queue`** - Found in: `buffer.rs`
+- **`unnamed`** - Found in: `test_utils.rs`
+- **`unwrap`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`unwrap_or`** - Found in: `buffer.rs`, `writer.rs`
+- **`unwrap_or_default`** - Found in: `buffer.rs`
+- **`update_notify`** - Found in: `buffer.rs`
+- **`update_unconsumed_buffer_metrics`** - Found in: `buffer.rs`
+- **`update_vnode_bitmap`** - Found in: `serde.rs`, `state.rs`, `reader.rs`
+- **`update_vnode_bitmap_rx`** - Found in: `mod.rs`, `reader.rs`
+- **`update_vnode_bitmap_tx`** - Found in: `writer.rs`, `mod.rs`
+- **`user_key`** - Found in: `serde.rs`, `reader.rs`
+
+### V
+
+- **`Vacant`** - Found in: `mod.rs`
+- **`ValueRowDeserializer`** - Found in: `serde.rs`
+- **`ValueRowSerdeNew`** - Found in: `serde.rs`
+- **`ValueRowSerializer`** - Found in: `serde.rs`
+- **`VecDeque`** - Found in: `buffer.rs`
+- **`VirtualNode`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`, `reader.rs`
+- **`VnodeBitmapExt`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `reader.rs`
+- **`VnodeWatermark`** - Found in: `state.rs`
+- **`validate`** - Found in: `reader.rs`
+- **`validate_reader`** - Found in: `mod.rs`
+- **`value_bytes`** - Found in: `serde.rs`
+- **`value_encoding`** - Found in: `serde.rs`
+- **`value_indices`** - Found in: `serde.rs`
+- **`value_serde`** - Found in: `serde.rs`
+- **`vnode_bitmap`** - Found in: `buffer.rs`, `writer.rs`, `state.rs`, `reader.rs`
+- **`vnodes`** - Found in: `serde.rs`, `writer.rs`, `state.rs`, `mod.rs`, `reader.rs`
+
+### W
+
+- **`WatermarkDirection`** - Found in: `state.rs`
+- **`WatermarkSerdeType`** - Found in: `state.rs`
+- **`Writer`** - Found in: `mod.rs`
+- **`with_capacity`** - Found in: `serde.rs`
+- **`with_guarded_label_values`** - Found in: `mod.rs`
+- **`write_barrier`** - Found in: `writer.rs`, `state.rs`
+- **`write_chunk`** - Found in: `writer.rs`, `state.rs`, `mod.rs`
+- **`write_epoch`** - Found in: `reader.rs`
+- **`write_row`** - Found in: `state.rs`
+- **`write_row_vnode`** - Found in: `state.rs`
+- **`write_state`** - Found in: `state.rs`, `mod.rs`
+- **`written_vnodes`** - Found in: `state.rs`
+
+### Y
+
+- **`yield`** - Found in: `serde.rs`
+
+### Z
+
+- **`zeroed`** - Found in: `serde.rs`, `state.rs`, `mod.rs`, `test_utils.rs`
+- **`zip_eq`** - Found in: `serde.rs`, `test_utils.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,380 @@
+# Documentation: mod.rs
+
+## File Metadata
+- **Path:** `src/tests/sqlsmith/src/sql_gen/mod.rs`
+- **Type:** .rs
+- **Size:** 6604 characters, 245 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+//! Provides Data structures for query generation,
+//! and the interface for generating
+//! stream (MATERIALIZED VIEW) and batch query statements.
+
+use std::vec;
+
+use rand::Rng;
+use risingwave_common::types::DataType;
+use risingwave_frontend::bind_data_type;
+use risingwave_sqlparser::ast::{ColumnDef, Expr, Ident, ObjectName, Statement};
+
+mod agg;
+mod cast;
+mod expr;
+pub use expr::print_function_table;
+
+use crate::config::{Configuration, Feature};
+
+mod dml;
+mod functions;
+mod query;
+mod relation;
+mod scalar;
+mod table_functions;
+mod time_window;
+mod types;
+mod utils;
+
+#[derive(Clone, Debug)]
+pub struct Table {
+    pub name: String,
+    pub columns: Vec<Column>,
+    pub pk_indices: Vec<usize>,
+    pub is_base_table: bool,
+}
+
+impl Table {
+    pub fn new(name: String, columns: Vec<Column>) -> Self {
+        Self {
+            name,
+            columns,
+            pk_indices: vec![],
+            is_base_table: false,
+        }
+    }
+
+    pub fn new_for_base_table(name: String, columns: Vec<Column>, pk_indices: Vec<usize>) -> Self {
+        Self {
+            name,
+            columns,
+            pk_indices,
+            is_base_table: true,
+        }
+    }
+
+    pub fn get_qualified_columns(&self) -> Vec<Column> {
+        self.columns
+            .iter()
+            .map(|c| Column {
+                name: format!("{}.{}", self.name, c.name),
+                data_type: c.data_type.clone(),
+            })
+            .collect()
+    }
+}
+
+/// Sqlsmith Column definition
+#[derive(Clone, Debug)]
+pub struct Column {
+    pub(crate) name: String,
+    pub(crate) data_type: DataType,
+}
+
+impl From<ColumnDef> for Column {
+    fn from(c: ColumnDef) -> Self {
+        Self {
+            name: c.name.real_value(),
+            data_type: bind_data_type(&c.data_type.expect("data type should not be none")).unwrap(),
+        }
+    }
+}
+
+#[derive(Copy, Clone)]
+pub(crate) struct SqlGeneratorContext {
+    can_agg: bool, // This is used to disable agg expr totally,
+    // Used in top level, where we want to test queries
+    // without aggregates.
+    inside_agg: bool,
+}
+
+impl SqlGeneratorContext {
+    pub fn new() -> Self {
+        SqlGeneratorContext {
+            can_agg: true,
+            inside_agg: false,
+        }
+    }
+
+    pub fn new_with_can_agg(can_agg: bool) -> Self {
+        Self {
+            can_agg,
+            inside_agg: false,
+        }
+    }
+
+    pub fn set_inside_agg(self) -> Self {
+        Self {
+            inside_agg: true,
+            ..self
+        }
+    }
+
+    pub fn can_gen_agg(self) -> bool {
+        self.can_agg && !self.inside_agg
+    }
+
+    pub fn is_inside_agg(self) -> bool {
+        self.inside_agg
+    }
+}
+
+pub(crate) struct SqlGenerator<'a, R: Rng> {
+    tables: Vec<Table>,
+    rng: &'a mut R,
+
+    /// Relation ID used to generate table names and aliases
+    relation_id: u32,
+
+    /// Relations bound in generated query.
+    /// We might not read from all tables.
+    bound_relations: Vec<Table>,
+
+    /// Columns bound in generated query.
+    /// May not contain all columns from `Self::bound_relations`.
+    /// e.g. GROUP BY clause will constrain `bound_columns`.
+    bound_columns: Vec<Column>,
+
+    /// `SqlGenerator` can be used in two execution modes:
+    /// 1. Generating Query Statements.
+    /// 2. Generating queries for CREATE MATERIALIZED VIEW.
+    ///    Under this mode certain restrictions and workarounds are applied
+    ///    for unsupported stream executors.
+    is_mview: bool,
+
+    recursion_weight: f64,
+
+    /// Configuration to control weight.
+    config: Configuration,
+    // /// Count number of subquery.
+    // /// We don't want too many per query otherwise it is hard to debug.
+    // with_statements: u64,
+}
+
+/// Generators
+impl<'a, R: Rng> SqlGenerator<'a, R> {
+    pub(crate) fn new(rng: &'a mut R, tables: Vec<Table>, config: Configuration) -> Self {
+        SqlGenerator {
+            tables,
+            rng,
+            relation_id: 0,
+            bound_relations: vec![],
+            bound_columns: vec![],
+            is_mview: false,
+            recursion_weight: 0.3,
+            config,
+        }
+    }
+
+    pub(crate) fn new_for_mview(rng: &'a mut R, tables: Vec<Table>, config: Configuration) -> Self {
+        // distinct aggregate is not allowed for MV
+        SqlGenerator {
+            tables,
+            rng,
+            relation_id: 0,
+            bound_relations: vec![],
+            bound_columns: vec![],
+            is_mview: true,
+            recursion_weight: 0.3,
+            config,
+        }
+    }
+
+    pub(crate) fn gen_batch_query_stmt(&mut self) -> Statement {
+        let (query, _) = self.gen_query();
+        Statement::Query(Box::new(query))
+    }
+
+    pub(crate) fn gen_mview_stmt(&mut self, name: &str) -> (Statement, Table) {
+        let (query, schema) = self.gen_query();
+        let query = Box::new(query);
+        let table = Table::new(name.to_owned(), schema);
+        let name = ObjectName(vec![Ident::new_unchecked(name)]);
+        let mview = Statement::CreateView {
+            or_replace: false,
+            materialized: true,
+            if_not_exists: false,
+            name,
+            columns: vec![],
+            query,
+            with_options: vec![],
+            emit_mode: None,
+        };
+        (mview, table)
+    }
+
+    /// 50/50 chance to be true/false.
+    fn flip_coin(&mut self) -> bool {
+        self.rng.random_bool(0.5)
+    }
+
+    /// Provide recursion bounds.
+    pub(crate) fn can_recurse(&mut self) -> bool {
+        if self.recursion_weight <= 0.0 {
+            return false;
+        }
+        let can_recurse = self.rng.random_bool(self.recursion_weight);
+        if can_recurse {
+            self.recursion_weight *= 0.9;
+            if self.recursion_weight < 0.05 {
+                self.recursion_weight = 0.0;
+            }
+        }
+        can_recurse
+    }
+
+    /// Decide whether to generate on config.
+    pub(crate) fn should_generate(&mut self, feature: Feature) -> bool {
+        self.config.should_generate(feature, self.rng)
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`mod.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 245
+- Total characters: 6604
+- Identifiers found: 63
+
+### Extracted Identifiers
+
+The following 63 identifiers were extracted from this file:
+
+- `Column`
+- `ColumnDef`
+- `CreateView`
+- `DataType`
+- `ObjectName`
+- `Query`
+- `RisingWave`
+- `SqlGenerator`
+- `SqlGeneratorContext`
+- `Table`
+- `bind_data_type`
+- `bound_columns`
+- `bound_relations`
+- `can_agg`
+- `can_gen_agg`
+- `can_recurse`
+- `clone`
+- `collect`
+- `data_type`
+- `derive`
+- `emit_mode`
+- `expect`
+- `flip_coin`
+- `for`
+- `from`
+- `gen_batch_query_stmt`
+- `gen_mview_stmt`
+- `gen_query`
+- `get_qualified_columns`
+- `if_not_exists`
+- `inside_agg`
+- `is_base_table`
+- `is_inside_agg`
+- `is_mview`
+- `iter`
+- `let`
+- `map`
+- `new`
+- `new_for_base_table`
+- `new_for_mview`
+- `new_unchecked`
+- `new_with_can_agg`
+- `or_replace`
+- `pk_indices`
+- `print_function_table`
+- `pub`
+- `random_bool`
+- `real_value`
+- `recursion_weight`
+- `relation_id`
+
+_(... and 13 more)_
+
+## Code Structure
+
+### Functions/Methods (16 found)
+
+- `new()`
+- `new_for_base_table()`
+- `get_qualified_columns()`
+- `from()`
+- `new()`
+- `new_with_can_agg()`
+- `set_inside_agg()`
+- `can_gen_agg()`
+- `is_inside_agg()`
+- `new()`
+- `new_for_mview()`
+- `gen_batch_query_stmt()`
+- `gen_mview_stmt()`
+- `flip_coin()`
+- `can_recurse()`
+- `should_generate()`
+
+### Types/Classes (4 found)
+
+- `Table`
+- `Column`
+- `SqlGeneratorContext`
+- `SqlGenerator`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,184 @@
+# Documentation: monitored_partition_writer.rs
+
+## File Metadata
+- **Path:** `src/connector/src/sink/iceberg/prometheus/monitored_partition_writer.rs`
+- **Type:** .rs
+- **Size:** 2933 characters, 86 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use iceberg::Result;
+use iceberg::spec::DataFile;
+use iceberg::writer::function_writer::fanout_partition_writer::{
+    FanoutPartitionWriter, FanoutPartitionWriterBuilder,
+};
+use iceberg::writer::{IcebergWriter, IcebergWriterBuilder};
+use risingwave_common::array::arrow::arrow_array_iceberg;
+use risingwave_common::metrics::LabelGuardedIntGauge;
+
+#[derive(Clone)]
+pub struct MonitoredFanoutPartitionedWriterBuilder<B: IcebergWriterBuilder> {
+    inner: FanoutPartitionWriterBuilder<B>,
+    partition_num_metrics: LabelGuardedIntGauge,
+}
+
+impl<B: IcebergWriterBuilder> MonitoredFanoutPartitionedWriterBuilder<B> {
+    #[expect(dead_code)]
+    pub fn new(
+        inner: FanoutPartitionWriterBuilder<B>,
+        partition_num: LabelGuardedIntGauge,
+    ) -> Self {
+        Self {
+            inner,
+            partition_num_metrics: partition_num,
+        }
+    }
+}
+
+#[async_trait::async_trait]
+impl<B: IcebergWriterBuilder> IcebergWriterBuilder for MonitoredFanoutPartitionedWriterBuilder<B> {
+    type R = MonitoredFanoutPartitionedWriter<B>;
+
+    async fn build(self) -> Result<Self::R> {
+        let writer = self.inner.build().await?;
+        Ok(MonitoredFanoutPartitionedWriter {
+            inner: writer,
+            partition_num_metrics: self.partition_num_metrics,
+            last_partition_num: 0,
+        })
+    }
+}
+
+pub struct MonitoredFanoutPartitionedWriter<B: IcebergWriterBuilder> {
+    inner: FanoutPartitionWriter<B>,
+    partition_num_metrics: LabelGuardedIntGauge,
+    last_partition_num: usize,
+}
+
+impl<B: IcebergWriterBuilder> MonitoredFanoutPartitionedWriter<B> {
+    pub fn update_metrics(&mut self) {
+        let current_partition_num = self.inner.partition_num();
+        let delta = current_partition_num as i64 - self.last_partition_num as i64;
+        self.partition_num_metrics.add(delta);
+        self.last_partition_num = current_partition_num;
+    }
+}
+
+#[async_trait::async_trait]
+impl<B: IcebergWriterBuilder> IcebergWriter for MonitoredFanoutPartitionedWriter<B> {
+    async fn write(&mut self, batch: arrow_array_iceberg::RecordBatch) -> Result<()> {
+        self.inner.write(batch).await?;
+        self.update_metrics();
+        Ok(())
+    }
+
+    async fn close(&mut self) -> Result<Vec<DataFile>> {
+        self.update_metrics();
+        let res = self.inner.close().await?;
+        Ok(res)
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`monitored_partition_writer.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 86
+- Total characters: 2933
+- Identifiers found: 28
+
+### Extracted Identifiers
+
+The following 28 identifiers were extracted from this file:
+
+- `DataFile`
+- `FanoutPartitionWriter`
+- `FanoutPartitionWriterBuilder`
+- `IcebergWriter`
+- `IcebergWriterBuilder`
+- `LabelGuardedIntGauge`
+- `MonitoredFanoutPartitionedWriter`
+- `MonitoredFanoutPartitionedWriterBuilder`
+- `RecordBatch`
+- `RisingWave`
+- `add`
+- `arrow_array_iceberg`
+- `async_trait`
+- `build`
+- `close`
+- `current_partition_num`
+- `dead_code`
+- `derive`
+- `expect`
+- `fanout_partition_writer`
+- `function_writer`
+- `last_partition_num`
+- `new`
+- `partition_num`
+- `partition_num_metrics`
+- `risingwave_common`
+- `update_metrics`
+- `write`
+
+## Code Structure
+
+### Functions/Methods (5 found)
+
+- `new()`
+- `build()`
+- `update_metrics()`
+- `write()`
+- `close()`
+
+### Types/Classes (2 found)
+
+- `MonitoredFanoutPartitionedWriterBuilder`
+- `MonitoredFanoutPartitionedWriter`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

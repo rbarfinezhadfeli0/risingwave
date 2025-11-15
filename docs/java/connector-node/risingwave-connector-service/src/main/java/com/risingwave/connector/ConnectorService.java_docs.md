@@ -1,0 +1,184 @@
+# Documentation: ConnectorService.java
+
+## File Metadata
+- **Path:** `java/connector-node/risingwave-connector-service/src/main/java/com/risingwave/connector/ConnectorService.java`
+- **Type:** .java
+- **Size:** 2853 characters, 65 lines
+- **Language:** JAVA
+
+## Original Source
+
+```java
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+package com.risingwave.connector;
+
+import com.risingwave.metrics.ConnectorNodeMetrics;
+import io.grpc.Server;
+import io.grpc.ServerBuilder;
+import org.apache.commons.cli.*;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class ConnectorService {
+    private static final Logger LOG = LoggerFactory.getLogger(ConnectorService.class);
+    static final int DEFAULT_PORT = 50051;
+    static final String DEFAULT_PROMETHEUS_HOST = "0.0.0.0";
+    static final int DEFAULT_PROMETHEUS_PORT = 50052;
+    static final String PORT_ENV_NAME = "RW_CONNECTOR_NODE_PORT";
+    static final String PROMETHEUS_PORT_ENV_NAME = "RW_CONNECTOR_NODE_PROMETHEUS_PORT";
+
+    public static void main(String[] args) throws Exception {
+        Options options = new Options();
+        options.addOption("p", "port", true, "listening port of connector service");
+        options.addOption("P", "prometheus-http-host", true, "host of prometheus HTTP server");
+        CommandLineParser parser = new DefaultParser();
+        CommandLine cmd = parser.parse(options, args);
+
+        int port = DEFAULT_PORT;
+        String prometheusHttpHost = DEFAULT_PROMETHEUS_HOST;
+        if (cmd.hasOption("p")) {
+            var portVal = cmd.getOptionValue("p");
+            port = Integer.parseInt(portVal);
+        } else if (cmd.hasOption("prometheus-http-host")) {
+            prometheusHttpHost = cmd.getOptionValue("prometheus-http-host");
+        } else if (System.getenv().containsKey(PORT_ENV_NAME)) {
+            port = Integer.parseInt(System.getenv(PORT_ENV_NAME));
+        }
+        Server server =
+                ServerBuilder.forPort(port).addService(new ConnectorServiceImpl()).build().start();
+        LOG.info("Server started, listening on {}", server.getPort());
+
+        int prometheusPort = DEFAULT_PROMETHEUS_PORT;
+        if (System.getenv().containsKey(PROMETHEUS_PORT_ENV_NAME)) {
+            prometheusPort = Integer.parseInt(System.getenv(PROMETHEUS_PORT_ENV_NAME));
+        }
+        ConnectorNodeMetrics.startHTTPServer(prometheusHttpHost, prometheusPort);
+        LOG.info(
+                "Prometheus metrics server started, https://{}:{}",
+                prometheusHttpHost,
+                prometheusPort);
+        server.awaitTermination();
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`ConnectorService.java`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 65
+- Total characters: 2853
+- Identifiers found: 27
+
+### Extracted Identifiers
+
+The following 27 identifiers were extracted from this file:
+
+- `CommandLine`
+- `CommandLineParser`
+- `ConnectorNodeMetrics`
+- `ConnectorService`
+- `ConnectorServiceImpl`
+- `DefaultParser`
+- `LoggerFactory`
+- `Options`
+- `RisingWave`
+- `ServerBuilder`
+- `addOption`
+- `addService`
+- `awaitTermination`
+- `build`
+- `containsKey`
+- `forPort`
+- `getLogger`
+- `getOptionValue`
+- `getPort`
+- `getenv`
+- `hasOption`
+- `info`
+- `main`
+- `parse`
+- `parseInt`
+- `start`
+- `startHTTPServer`
+
+## Code Structure
+
+### Functions/Methods (35 found)
+
+- `0()`
+- `getLogger()`
+- `main()`
+- `Options()`
+- `addOption()`
+- `addOption()`
+- `DefaultParser()`
+- `parse()`
+- `if()`
+- `hasOption()`
+- `getOptionValue()`
+- `parseInt()`
+- `if()`
+- `hasOption()`
+- `getOptionValue()`
+- `if()`
+- `getenv()`
+- `containsKey()`
+- `parseInt()`
+- `getenv()`
+- `forPort()`
+- `addService()`
+- `ConnectorServiceImpl()`
+- `build()`
+- `start()`
+- `info()`
+- `getPort()`
+- `if()`
+- `getenv()`
+- `containsKey()`
+
+_(... and 5 more)_
+
+### Types/Classes (1 found)
+
+- `ConnectorService`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

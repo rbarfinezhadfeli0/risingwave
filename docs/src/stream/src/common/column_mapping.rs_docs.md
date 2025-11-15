@@ -1,0 +1,174 @@
+# Documentation: column_mapping.rs
+
+## File Metadata
+- **Path:** `src/stream/src/common/column_mapping.rs`
+- **Type:** .rs
+- **Size:** 3014 characters, 81 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::collections::HashMap;
+
+#[derive(Clone)]
+pub struct StateTableColumnMapping {
+    /// index: state table column index, value: upstream column index
+    included_upstream_indices: Vec<usize>,
+    /// key: upstream column index, value: state table value index
+    mapping: HashMap<usize, usize>,
+}
+
+impl StateTableColumnMapping {
+    /// Creates a new column mapping with the upstream columns included in state table.
+    pub fn new(
+        included_upstream_indices: Vec<usize>,
+        table_value_indices: Option<Vec<usize>>,
+    ) -> Self {
+        let mapping = table_value_indices
+            .unwrap_or_else(|| (0..included_upstream_indices.len()).collect())
+            .into_iter()
+            .map(|value_idx| included_upstream_indices[value_idx])
+            .enumerate()
+            .map(|(i, upstream_idx)| (upstream_idx, i))
+            .collect();
+        Self {
+            included_upstream_indices,
+            mapping,
+        }
+    }
+
+    /// Convert upstream chunk column index to state table column index.
+    pub fn upstream_to_state_table(&self, idx: usize) -> Option<usize> {
+        self.mapping.get(&idx).copied()
+    }
+
+    /// Return slice of all upstream columns.
+    pub fn upstream_columns(&self) -> &[usize] {
+        &self.included_upstream_indices
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_column_mapping() {
+        let mapping = StateTableColumnMapping::new(vec![2, 3, 0, 1], None);
+        assert_eq!(mapping.upstream_to_state_table(2), Some(0));
+        assert_eq!(mapping.upstream_to_state_table(3), Some(1));
+        assert_eq!(mapping.upstream_to_state_table(0), Some(2));
+        assert_eq!(mapping.upstream_to_state_table(1), Some(3));
+        assert_eq!(mapping.upstream_to_state_table(4), None);
+        assert_eq!(mapping.upstream_columns(), &[2, 3, 0, 1]);
+    }
+
+    #[test]
+    fn test_column_mapping_with_value_indices() {
+        let mapping = StateTableColumnMapping::new(vec![2, 3, 0, 1], Some(vec![0, 1, 3]));
+        assert_eq!(mapping.upstream_to_state_table(2), Some(0));
+        assert_eq!(mapping.upstream_to_state_table(3), Some(1));
+        assert_eq!(mapping.upstream_to_state_table(0), None); // not in value indices
+        assert_eq!(mapping.upstream_to_state_table(1), Some(2));
+        assert_eq!(mapping.upstream_to_state_table(4), None);
+        assert_eq!(mapping.upstream_columns(), &[2, 3, 0, 1]);
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`column_mapping.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 81
+- Total characters: 3014
+- Identifiers found: 24
+
+### Extracted Identifiers
+
+The following 24 identifiers were extracted from this file:
+
+- `HashMap`
+- `RisingWave`
+- `Some`
+- `StateTableColumnMapping`
+- `assert_eq`
+- `cfg`
+- `collect`
+- `copied`
+- `derive`
+- `enumerate`
+- `get`
+- `included_upstream_indices`
+- `into_iter`
+- `len`
+- `map`
+- `new`
+- `table_value_indices`
+- `test_column_mapping`
+- `test_column_mapping_with_value_indices`
+- `unwrap_or_else`
+- `upstream_columns`
+- `upstream_idx`
+- `upstream_to_state_table`
+- `value_idx`
+
+## Code Structure
+
+### Functions/Methods (5 found)
+
+- `new()`
+- `upstream_to_state_table()`
+- `upstream_columns()`
+- `test_column_mapping()`
+- `test_column_mapping_with_value_indices()`
+
+### Types/Classes (1 found)
+
+- `StateTableColumnMapping`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,358 @@
+# Documentation: mod.rs
+
+## File Metadata
+- **Path:** `src/meta/src/hummock/compaction/mod.rs`
+- **Type:** .rs
+- **Size:** 7885 characters, 229 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+#![expect(clippy::arc_with_non_send_sync, reason = "FIXME: later")]
+
+pub mod compaction_config;
+mod overlap_strategy;
+use risingwave_common::catalog::{TableId, TableOption};
+use risingwave_hummock_sdk::compact_task::CompactTask;
+use risingwave_hummock_sdk::level::Levels;
+use risingwave_pb::hummock::compact_task::{self};
+
+mod picker;
+pub mod selector;
+use std::collections::{BTreeSet, HashMap};
+use std::fmt::{Debug, Formatter};
+use std::sync::Arc;
+
+use picker::{LevelCompactionPicker, TierCompactionPicker};
+use risingwave_hummock_sdk::table_watermark::TableWatermarks;
+use risingwave_hummock_sdk::version::HummockVersionStateTableInfo;
+use risingwave_hummock_sdk::{CompactionGroupId, HummockCompactionTaskId};
+use risingwave_pb::hummock::CompactionConfig;
+use risingwave_pb::hummock::compaction_config::CompactionMode;
+pub use selector::{CompactionSelector, CompactionSelectorContext};
+
+use self::selector::{EmergencySelector, LocalSelectorStatistic};
+use super::GroupStateValidator;
+use crate::MetaOpts;
+use crate::hummock::compaction::overlap_strategy::{OverlapStrategy, RangeOverlapStrategy};
+use crate::hummock::compaction::picker::CompactionInput;
+use crate::hummock::level_handler::LevelHandler;
+use crate::hummock::model::CompactionGroup;
+
+#[derive(Clone)]
+pub struct CompactStatus {
+    pub compaction_group_id: CompactionGroupId,
+    pub level_handlers: Vec<LevelHandler>,
+}
+
+impl Debug for CompactStatus {
+    fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("CompactStatus")
+            .field("compaction_group_id", &self.compaction_group_id)
+            .field("level_handlers", &self.level_handlers)
+            .finish()
+    }
+}
+
+impl PartialEq for CompactStatus {
+    fn eq(&self, other: &Self) -> bool {
+        self.level_handlers.eq(&other.level_handlers)
+            && self.compaction_group_id == other.compaction_group_id
+    }
+}
+
+pub struct CompactionTask {
+    pub input: CompactionInput,
+    pub base_level: usize,
+    pub compression_algorithm: String,
+    pub target_file_size: u64,
+    pub compaction_task_type: compact_task::TaskType,
+}
+
+pub fn create_overlap_strategy(compaction_mode: CompactionMode) -> Arc<dyn OverlapStrategy> {
+    match compaction_mode {
+        CompactionMode::Range => Arc::new(RangeOverlapStrategy::default()),
+        CompactionMode::Unspecified => unreachable!(),
+    }
+}
+
+impl CompactStatus {
+    pub fn new(compaction_group_id: CompactionGroupId, max_level: u64) -> CompactStatus {
+        let mut level_handlers = vec![];
+        for level in 0..=max_level {
+            level_handlers.push(LevelHandler::new(level as u32));
+        }
+        CompactStatus {
+            compaction_group_id,
+            level_handlers,
+        }
+    }
+
+    #[allow(clippy::too_many_arguments)]
+    pub fn get_compact_task(
+        &mut self,
+        levels: &Levels,
+        member_table_ids: &BTreeSet<TableId>,
+        task_id: HummockCompactionTaskId,
+        group: &CompactionGroup,
+        stats: &mut LocalSelectorStatistic,
+        selector: &mut Box<dyn CompactionSelector>,
+        table_id_to_options: &HashMap<u32, TableOption>,
+        developer_config: Arc<CompactionDeveloperConfig>,
+        table_watermarks: &HashMap<TableId, Arc<TableWatermarks>>,
+        state_table_info: &HummockVersionStateTableInfo,
+    ) -> Option<CompactionTask> {
+        let selector_context = CompactionSelectorContext {
+            group,
+            levels,
+            member_table_ids,
+            level_handlers: &mut self.level_handlers,
+            selector_stats: stats,
+            table_id_to_options,
+            developer_config: developer_config.clone(),
+            table_watermarks,
+            state_table_info,
+        };
+        // When we compact the files, we must make the result of compaction meet the following
+        // conditions, for any user key, the epoch of it in the file existing in the lower
+        // layer must be larger.
+        match selector.pick_compaction(task_id, selector_context) {
+            Some(task) => {
+                return Some(task);
+            }
+            _ => {
+                let compaction_group_config = &group.compaction_config;
+                let group_state =
+                    GroupStateValidator::group_state(levels, compaction_group_config.as_ref());
+                if (group_state.is_write_stop() || group_state.is_emergency())
+                    && compaction_group_config.enable_emergency_picker
+                {
+                    let selector_context = CompactionSelectorContext {
+                        group,
+                        levels,
+                        member_table_ids,
+                        level_handlers: &mut self.level_handlers,
+                        selector_stats: stats,
+                        table_id_to_options,
+                        developer_config,
+                        table_watermarks,
+                        state_table_info,
+                    };
+                    return EmergencySelector::default().pick_compaction(task_id, selector_context);
+                }
+            }
+        }
+
+        None
+    }
+
+    pub fn report_compact_task(&mut self, compact_task: &CompactTask) {
+        for level in &compact_task.input_ssts {
+            self.level_handlers[level.level_idx as usize].remove_task(compact_task.task_id);
+        }
+    }
+
+    pub fn compaction_group_id(&self) -> CompactionGroupId {
+        self.compaction_group_id
+    }
+}
+
+pub fn create_compaction_task(
+    compaction_config: &CompactionConfig,
+    input: CompactionInput,
+    base_level: usize,
+    compaction_task_type: compact_task::TaskType,
+) -> CompactionTask {
+    let target_file_size = if input.target_level == 0 {
+        compaction_config.target_file_size_base
+    } else {
+        assert!(input.target_level >= base_level);
+        let step = (input.target_level - base_level) / 2;
+        compaction_config.target_file_size_base << step
+    };
+
+    CompactionTask {
+        compression_algorithm: get_compression_algorithm(
+            compaction_config,
+            base_level,
+            input.target_level,
+        ),
+        base_level,
+        input,
+        target_file_size,
+        compaction_task_type,
+    }
+}
+
+pub fn get_compression_algorithm(
+    compaction_config: &CompactionConfig,
+    base_level: usize,
+    level: usize,
+) -> String {
+    if level == 0 || level < base_level {
+        compaction_config.compression_algorithm[0].clone()
+    } else {
+        let idx = level - base_level + 1;
+        compaction_config.compression_algorithm[idx].clone()
+    }
+}
+
+pub struct CompactionDeveloperConfig {
+    /// l0 picker whether to select trivial move task
+    pub enable_trivial_move: bool,
+
+    /// l0 multi level picker whether to check the overlap accuracy between sub levels
+    pub enable_check_task_level_overlap: bool,
+}
+
+impl CompactionDeveloperConfig {
+    pub fn new_from_meta_opts(opts: &MetaOpts) -> Self {
+        Self {
+            enable_trivial_move: opts.enable_trivial_move,
+            enable_check_task_level_overlap: opts.enable_check_task_level_overlap,
+        }
+    }
+}
+
+impl Default for CompactionDeveloperConfig {
+    fn default() -> Self {
+        Self {
+            enable_trivial_move: true,
+            enable_check_task_level_overlap: true,
+        }
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`mod.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 229
+- Total characters: 7885
+- Identifiers found: 87
+
+### Extracted Identifiers
+
+The following 87 identifiers were extracted from this file:
+
+- `CompactStatus`
+- `CompactTask`
+- `CompactionConfig`
+- `CompactionDeveloperConfig`
+- `CompactionGroup`
+- `CompactionGroupId`
+- `CompactionInput`
+- `CompactionMode`
+- `CompactionSelector`
+- `CompactionSelectorContext`
+- `CompactionTask`
+- `EmergencySelector`
+- `GroupStateValidator`
+- `HashMap`
+- `HummockCompactionTaskId`
+- `HummockVersionStateTableInfo`
+- `LevelCompactionPicker`
+- `LevelHandler`
+- `LocalSelectorStatistic`
+- `MetaOpts`
+- `OverlapStrategy`
+- `PartialEq`
+- `RangeOverlapStrategy`
+- `RisingWave`
+- `Some`
+- `TableId`
+- `TableOption`
+- `TableWatermarks`
+- `TaskType`
+- `TierCompactionPicker`
+- `allow`
+- `arc_with_non_send_sync`
+- `as_ref`
+- `base_level`
+- `clone`
+- `compact_task`
+- `compaction_config`
+- `compaction_group_config`
+- `compaction_group_id`
+- `compaction_mode`
+- `compaction_task_type`
+- `compression_algorithm`
+- `create_compaction_task`
+- `create_overlap_strategy`
+- `debug_struct`
+- `default`
+- `derive`
+- `developer_config`
+- `enable_check_task_level_overlap`
+- `enable_emergency_picker`
+
+_(... and 37 more)_
+
+## Code Structure
+
+### Functions/Methods (11 found)
+
+- `fmt()`
+- `eq()`
+- `create_overlap_strategy()`
+- `new()`
+- `get_compact_task()`
+- `report_compact_task()`
+- `compaction_group_id()`
+- `create_compaction_task()`
+- `get_compression_algorithm()`
+- `new_from_meta_opts()`
+- `default()`
+
+### Types/Classes (3 found)
+
+- `CompactStatus`
+- `CompactionTask`
+- `CompactionDeveloperConfig`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

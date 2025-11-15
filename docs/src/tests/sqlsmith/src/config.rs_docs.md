@@ -1,0 +1,210 @@
+# Documentation: config.rs
+
+## File Metadata
+- **Path:** `src/tests/sqlsmith/src/config.rs`
+- **Type:** .rs
+- **Size:** 3014 characters, 109 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::collections::BTreeMap;
+use std::fmt;
+
+use rand::Rng;
+use serde::Deserialize;
+
+#[derive(Debug, Clone, Copy, Ord, PartialOrd, PartialEq, Eq, Hash, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Feature {
+    Where,
+    Agg,
+    Join,
+}
+
+impl fmt::Display for Feature {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        let s = match self {
+            Feature::Where => "where",
+            Feature::Agg => "agg",
+            Feature::Join => "join",
+        };
+        write!(f, "{}", s)
+    }
+}
+
+#[derive(Clone, Debug, Deserialize)]
+pub struct Configuration {
+    pub config: BTreeMap<Feature, Status>,
+}
+
+#[derive(Clone, Debug, Deserialize)]
+pub struct Status {
+    pub weight: u8,
+    #[serde(default = "default_enabled")]
+    pub enabled: bool,
+}
+
+fn default_enabled() -> bool {
+    true
+}
+
+impl Default for Configuration {
+    fn default() -> Self {
+        Self::new("config.yml")
+    }
+}
+
+impl Configuration {
+    pub fn new(path: &str) -> Configuration {
+        let data = std::fs::read_to_string(path).unwrap();
+        let config: Configuration = serde_yaml::from_str(&data).unwrap();
+
+        for (feature, status) in &config.config {
+            if status.weight > 100 {
+                panic!(
+                    "Invalid weight {} for feature '{}': weight must be in [0, 100]",
+                    status.weight, feature
+                );
+            }
+        }
+
+        config
+    }
+
+    /// Returns true if the feature is enabled and passes the random check.
+    /// If the feature is not configured, defaults to 50% chance.
+    pub fn should_generate<R: Rng>(&self, feature: Feature, rng: &mut R) -> bool {
+        match self.config.get(&feature) {
+            Some(status) if status.enabled => rng.random_range(0..100) < status.weight,
+            Some(_) => false,
+            None => rng.random_bool(0.5),
+        }
+    }
+
+    pub fn set_weight(&mut self, feature: Feature, weight: u8) {
+        self.config
+            .entry(feature)
+            .or_insert_with(|| Status {
+                weight: 0,
+                enabled: true,
+            })
+            .weight = weight;
+    }
+
+    pub fn set_enabled(&mut self, feature: Feature, enabled: bool) {
+        self.config
+            .entry(feature)
+            .or_insert_with(|| Status {
+                weight: 0,
+                enabled: true,
+            })
+            .enabled = enabled;
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`config.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 109
+- Total characters: 3014
+- Identifiers found: 28
+
+### Extracted Identifiers
+
+The following 28 identifiers were extracted from this file:
+
+- `Configuration`
+- `Feature`
+- `PartialEq`
+- `PartialOrd`
+- `RisingWave`
+- `Some`
+- `Status`
+- `default`
+- `default_enabled`
+- `derive`
+- `entry`
+- `fmt`
+- `for`
+- `from_str`
+- `get`
+- `new`
+- `or_insert_with`
+- `random_bool`
+- `random_range`
+- `read_to_string`
+- `rename_all`
+- `serde`
+- `serde_yaml`
+- `set_enabled`
+- `set_weight`
+- `should_generate`
+- `snake_case`
+- `unwrap`
+
+## Code Structure
+
+### Functions/Methods (7 found)
+
+- `fmt()`
+- `default_enabled()`
+- `default()`
+- `new()`
+- `should_generate()`
+- `set_weight()`
+- `set_enabled()`
+
+### Types/Classes (3 found)
+
+- `Feature`
+- `Configuration`
+- `Status`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

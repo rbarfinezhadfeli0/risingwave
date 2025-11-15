@@ -1,0 +1,234 @@
+# Documentation: lib.rs
+
+## File Metadata
+- **Path:** `src/tests/compaction_test/src/lib.rs`
+- **Type:** .rs
+- **Size:** 4178 characters, 125 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+#![warn(clippy::dbg_macro)]
+#![warn(clippy::disallowed_methods)]
+#![warn(clippy::doc_markdown)]
+#![warn(clippy::explicit_into_iter_loop)]
+#![warn(clippy::explicit_iter_loop)]
+#![warn(clippy::inconsistent_struct_constructor)]
+#![warn(clippy::map_flatten)]
+#![warn(clippy::await_holding_lock)]
+#![deny(rustdoc::broken_intra_doc_links)]
+#![feature(register_tool)]
+#![register_tool(rw)]
+#![allow(rw::format_error)] // test code
+
+mod compaction_test_runner;
+
+use clap::Parser;
+
+use crate::compaction_test_runner::compaction_test_main;
+
+/// Command-line arguments for compute-node.
+#[derive(Parser, Debug)]
+pub struct CompactionTestOpts {
+    #[clap(long, default_value = "127.0.0.1:6660")]
+    pub host: String,
+
+    // Optional, we will use listen_addr if not specified.
+    #[clap(long)]
+    pub client_address: Option<String>,
+
+    /// The state store string e.g. `hummock+s3://test-bucket`
+    #[clap(short, long)]
+    pub state_store: String,
+
+    #[clap(long, default_value = "http://127.0.0.1:5790")]
+    pub meta_address: String,
+
+    /// The data of this table will be checked after compaction
+    #[clap(short, long, default_value = "0")]
+    pub table_id: u32,
+
+    /// Whether runs in the CI environment
+    #[clap(long, default_value = "false")]
+    pub ci_mode: bool,
+
+    /// The number of version deltas needed to be replayed before triggering a compaction
+    #[clap(long, default_value = "10")]
+    pub num_trigger_frequency: u64,
+
+    /// The number of rounds to trigger compactions
+    #[clap(long, default_value = "5")]
+    pub num_trigger_rounds: u32,
+
+    /// The path of `risingwave.toml` configuration file.
+    ///
+    /// If empty, default configuration values will be used.
+    ///
+    /// Note that internal system parameters should be defined in the configuration file at
+    /// [`risingwave_common::config`] instead of command line arguments.
+    #[clap(long, default_value = "")]
+    pub config_path: String,
+
+    /// The path to the configuration file used for the embedded meta node.
+    #[clap(long, default_value = "src/config/ci-compaction-test-meta.toml")]
+    pub config_path_for_meta: String,
+}
+
+use std::future::Future;
+use std::pin::Pin;
+
+pub fn start(opts: CompactionTestOpts) -> Pin<Box<dyn Future<Output = ()> + Send>> {
+    // WARNING: don't change the function signature. Making it `async fn` will cause
+    // slow compile in release mode.
+    Box::pin(async move {
+        tracing::info!("Compaction test start with options {:?}", opts);
+        let prefix = opts.state_store.strip_prefix("hummock+");
+        match prefix {
+            Some(s) => {
+                assert!(
+                    s.starts_with("s3://") || s.starts_with("minio://"),
+                    "Only support S3 and MinIO object store"
+                );
+            }
+            None => {
+                panic!("Invalid state store");
+            }
+        }
+        let listen_addr = opts.host.parse().unwrap();
+        tracing::info!("Server Listening at {}", listen_addr);
+
+        let client_address = opts
+            .client_address
+            .as_ref()
+            .unwrap_or_else(|| {
+                tracing::warn!("Client address is not specified, defaulting to host address");
+                &opts.host
+            })
+            .parse()
+            .unwrap();
+
+        let ret = compaction_test_main(listen_addr, client_address, opts).await;
+        match ret {
+            Ok(_) => {
+                tracing::info!("Success");
+            }
+            Err(e) => {
+                tracing::error!("Failure {}", e);
+            }
+        }
+    })
+}
+
+```
+
+## High-Level Overview
+
+This file (`lib.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 125
+- Total characters: 4178
+- Identifiers found: 44
+
+### Extracted Identifiers
+
+The following 44 identifiers were extracted from this file:
+
+- `CompactionTestOpts`
+- `Err`
+- `RisingWave`
+- `Some`
+- `allow`
+- `as_ref`
+- `await_holding_lock`
+- `broken_intra_doc_links`
+- `ci_mode`
+- `clap`
+- `client_address`
+- `compaction_test_main`
+- `compaction_test_runner`
+- `config_path`
+- `config_path_for_meta`
+- `dbg_macro`
+- `default_value`
+- `deny`
+- `derive`
+- `disallowed_methods`
+- `doc_markdown`
+- `explicit_into_iter_loop`
+- `explicit_iter_loop`
+- `feature`
+- `format_error`
+- `inconsistent_struct_constructor`
+- `listen_addr`
+- `map_flatten`
+- `meta_address`
+- `num_trigger_frequency`
+- `num_trigger_rounds`
+- `parse`
+- `pin`
+- `register_tool`
+- `risingwave_common`
+- `signature`
+- `start`
+- `starts_with`
+- `state_store`
+- `strip_prefix`
+- `table_id`
+- `unwrap`
+- `unwrap_or_else`
+- `warn`
+
+## Code Structure
+
+### Functions/Methods (1 found)
+
+- `start()`
+
+### Types/Classes (1 found)
+
+- `CompactionTestOpts`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

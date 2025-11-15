@@ -1,0 +1,224 @@
+# Documentation: test_right_outer.slt.part
+
+## File Metadata
+- **Path:** `e2e_test/batch/duckdb/join/right_outer/test_right_outer.slt.part`
+- **Type:** .part
+- **Size:** 3592 characters, 161 lines
+- **Language:** PART
+
+## Original Source
+
+```part
+# Copied from https://github.com/duckdb/duckdb (MIT licensed).
+# Copyright 2018-2022 Stichting DuckDB Foundation
+
+# description: Test RIGHT OUTER JOIN
+
+statement ok
+SET RW_IMPLICIT_FLUSH TO true;
+
+statement ok
+CREATE TABLE integers(i INTEGER, j INTEGER);
+
+statement ok
+INSERT INTO integers VALUES (1, 2), (2, 3), (3, 4);
+
+statement ok
+CREATE TABLE integers2(k INTEGER, l INTEGER);
+
+statement ok
+INSERT INTO integers2 VALUES (1, 10), (2, 20);
+
+# all these tests are equivalent to the tests in test_left_outer.test
+# but with the tables reversed and using a right outer join instead
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON integers.i=integers2.k ORDER BY i;
+----
+1	2	1	10
+2	3	2	20
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON integers.i=integers2.k  WHERE k IS NOT NULL ORDER BY i;
+----
+1	2	1	10
+2	3	2	20
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON integers.i=integers2.k AND integers2.k IS NOT NULL ORDER BY i;
+----
+1	2	1	10
+2	3	2	20
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON i=1 ORDER BY i, k;
+----
+1	2	1	10
+1	2	2	20
+2	3	NULL	NULL
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON 1=1 ORDER BY i, k;
+----
+1	2	1	10
+1	2	2	20
+2	3	1	10
+2	3	2	20
+3	4	1	10
+3	4	2	20
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON 1=2 ORDER BY i;
+----
+1	2	NULL	NULL
+2	3	NULL	NULL
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON NULL<>NULL ORDER BY i;
+----
+1	2	NULL	NULL
+2	3	NULL	NULL
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON i=1 ORDER BY i, k;
+----
+1	2	1	10
+1	2	2	20
+2	3	NULL	NULL
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON l=20 ORDER BY i, k;
+----
+1	2	2	20
+2	3	2	20
+3	4	2	20
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON l>0 ORDER BY i, k;
+----
+1	2	1	10
+1	2	2	20
+2	3	1	10
+2	3	2	20
+3	4	1	10
+3	4	2	20
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON i=1 OR l=20 ORDER BY i, k;
+----
+1	2	1	10
+1	2	2	20
+2	3	2	20
+3	4	2	20
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON i=4 OR l=17 ORDER BY i;
+----
+1	2	NULL	NULL
+2	3	NULL	NULL
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON i+l=21 ORDER BY i;
+----
+1	2	2	20
+2	3	NULL	NULL
+3	4	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON i+l>12 ORDER BY i, k;
+----
+1	2	2	20
+2	3	2	20
+3	4	1	10
+3	4	2	20
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON integers.i<integers2.k WHERE integers.i <= 2 ORDER BY i;
+----
+1	2	2	20
+2	3	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM integers2 RIGHT OUTER JOIN integers ON integers.i<integers2.k AND integers.i<integers2.l WHERE integers.i <= 2 ORDER BY i;
+----
+1	2	2	20
+2	3	NULL	NULL
+
+query IIII
+SELECT integers.*, integers2.* FROM (SELECT * FROM integers2 WHERE k=100) integers2 RIGHT OUTER JOIN integers ON integers.i<integers2.k ORDER BY i;
+----
+1	2	NULL	NULL
+2	3	NULL	NULL
+3	4	NULL	NULL
+
+query II
+select t1.*, t2.* from (values (2), (3)) t2(i) right join (values(1), (2)) t1(i) on t1.i=t2.i AND t1.i+t2.i=4 ORDER BY 1, 2;
+----
+1	NULL
+2	2
+
+statement ok
+DROP TABLE integers
+
+statement ok
+DROP TABLE integers2
+
+```
+
+## High-Level Overview
+
+This file (`test_right_outer.slt.part`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 161
+- Total characters: 3592
+- Identifiers found: 9
+
+### Extracted Identifiers
+
+The following 9 identifiers were extracted from this file:
+
+- `FROM`
+- `VALUES`
+- `duckdb`
+- `from`
+- `integers`
+- `integers2`
+- `join`
+- `test_left_outer`
+- `values`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

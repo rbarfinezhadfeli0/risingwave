@@ -1,0 +1,958 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 875
+
+## Keywords (A-Z)
+
+### A
+
+- **`AddAssign`** - Found in: `lib.rs`
+- **`AsRef`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `key.rs`
+- **`add`** - Found in: `lib.rs`, `table_stats.rs`
+- **`add_assign`** - Found in: `lib.rs`
+- **`add_change_log`** - Found in: `change_log.rs`
+- **`add_epoch_watermark`** - Found in: `table_watermark.rs`
+- **`add_new_epoch_watermarks`** - Found in: `table_watermark.rs`
+- **`add_prost_table_stats`** - Found in: `table_stats.rs`
+- **`add_prost_table_stats_map`** - Found in: `table_stats.rs`
+- **`add_table_stats_map`** - Found in: `table_stats.rs`
+- **`advance`** - Found in: `key.rs`
+- **`advance_mut`** - Found in: `key.rs`
+- **`all`** - Found in: `compact_task.rs`, `time_travel.rs`
+- **`allow`** - Found in: `table_watermark.rs`, `lib.rs`
+- **`any`** - Found in: `compact_task.rs`, `lib.rs`, `time_travel.rs`, `sstable_info.rs`, `version.rs`
+- **`append_sstable_info_to_string`** - Found in: `compact.rs`
+- **`apply_change_log_delta`** - Found in: `frontend_version.rs`
+- **`apply_committed_watermarks`** - Found in: `table_watermark.rs`
+- **`apply_delta`** - Found in: `frontend_version.rs`, `version.rs`
+- **`apply_new_table_watermarks`** - Found in: `table_watermark.rs`
+- **`as_bytes`** - Found in: `key.rs`
+- **`as_mut`** - Found in: `time_travel.rs`
+- **`as_mut_ptr`** - Found in: `key.rs`
+- **`as_raw`** - Found in: `lib.rs`
+- **`as_ref`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `key.rs`, `level.rs`, `change_log.rs` (and 3 more)
+- **`as_slice`** - Found in: `key.rs`
+- **`as_u64`** - Found in: `lib.rs`, `key.rs`
+- **`assert_eq`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `lib.rs`, `prost_key_range.rs`, `key.rs` (and 3 more)
+
+### B
+
+- **`Backup`** - Found in: `lib.rs`
+- **`BatchQueryCommitted`** - Found in: `lib.rs`
+- **`BatchQueryEpoch`** - Found in: `lib.rs`
+- **`BitmapBuilder`** - Found in: `table_watermark.rs`
+- **`BlockStream`** - Found in: `compact.rs`
+- **`BufMut`** - Found in: `key.rs`
+- **`BytesMut`** - Found in: `key.rs`
+- **`back`** - Found in: `change_log.rs`
+- **`base_level`** - Found in: `compact_task.rs`
+- **`batch_query_epoch`** - Found in: `lib.rs`
+- **`bitmap`** - Found in: `table_watermark.rs`
+- **`bitmap_builder`** - Found in: `table_watermark.rs`
+- **`block_builder`** - Found in: `compact.rs`
+- **`block_size`** - Found in: `compact.rs`
+- **`bloom_filter_kind`** - Found in: `compact.rs`, `sstable_info.rs`
+- **`borrow`** - Found in: `lib.rs`, `key.rs`, `table_stats.rs`
+- **`bound_table_key_range`** - Found in: `key.rs`
+- **`btree_cursors`** - Found in: `lib.rs`
+- **`build_and_test_watermark_index`** - Found in: `table_watermark.rs`
+- **`build_bitmap`** - Found in: `table_watermark.rs`
+- **`build_compact_table_ids`** - Found in: `compact_task.rs`
+- **`build_compaction_group_member_tables`** - Found in: `version.rs`
+- **`build_initial_compaction_group_levels`** - Found in: `version.rs`
+- **`build_table_change_log_delta`** - Found in: `change_log.rs`
+- **`build_table_compaction_group_id`** - Found in: `version.rs`
+- **`build_table_watermark`** - Found in: `table_watermark.rs`
+- **`build_watermark_range`** - Found in: `table_watermark.rs`
+
+### C
+
+- **`ChangeLogDelta`** - Found in: `change_log.rs`, `time_travel.rs`
+- **`ChangeLogDeltaCommon`** - Found in: `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`Committed`** - Found in: `lib.rs`
+- **`CompactTask`** - Found in: `compact_task.rs`, `compact.rs`
+- **`CompactTaskStatistics`** - Found in: `compact.rs`
+- **`CompactionConfig`** - Found in: `version.rs`
+- **`CompactionGroupId`** - Found in: `lib.rs`, `time_travel.rs`, `version.rs`
+- **`CopyFromSlice`** - Found in: `key.rs`
+- **`Current`** - Found in: `lib.rs`
+- **`can_concat`** - Found in: `lib.rs`
+- **`cfg`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `lib.rs`, `prost_key_range.rs`, `key.rs` (and 2 more)
+- **`cfg_attr`** - Found in: `lib.rs`, `sstable_info.rs`
+- **`cg_id`** - Found in: `time_travel.rs`, `version.rs`
+- **`chain`** - Found in: `compact_task.rs`, `table_watermark.rs`, `level.rs`, `change_log.rs`, `time_travel.rs` (and 1 more)
+- **`change_log`** - Found in: `lib.rs`, `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`change_log_delta`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`change_log_into_iter`** - Found in: `change_log.rs`, `version.rs`
+- **`change_log_iter`** - Found in: `version.rs`
+- **`change_log_iter_mut`** - Found in: `change_log.rs`, `version.rs`
+- **`change_logs`** - Found in: `change_log.rs`, `frontend_version.rs`
+- **`changed_table`** - Found in: `version.rs`
+- **`changed_table_info`** - Found in: `frontend_version.rs`
+- **`check_watermark_range`** - Found in: `table_watermark.rs`
+- **`checked_add`** - Found in: `key.rs`
+- **`checked_div`** - Found in: `compact.rs`
+- **`checked_sub`** - Found in: `key.rs`
+- **`checkpoint_epoch`** - Found in: `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`checkpoint_path`** - Found in: `lib.rs`
+- **`chunk_mut`** - Found in: `key.rs`
+- **`clear`** - Found in: `key.rs`
+- **`clear_stale_epoch_watermark`** - Found in: `table_watermark.rs`
+- **`clone`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `prost_key_range.rs`, `key.rs` (and 8 more)
+- **`cloned`** - Found in: `table_watermark.rs`, `key.rs`, `change_log.rs`
+- **`cmp`** - Found in: `key_cmp.rs`, `prost_key_range.rs`, `key.rs`, `key_range.rs`
+- **`cmp_datum`** - Found in: `table_watermark.rs`
+- **`collect`** - Found in: `compact_task.rs`, `table_watermark.rs`, `compact.rs`, `change_log.rs`, `time_travel.rs` (and 3 more)
+- **`collect_vec`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `level.rs`, `change_log.rs` (and 1 more)
+- **`committed_epoch`** - Found in: `table_watermark.rs`, `lib.rs`, `state_table_info.rs`, `version.rs`
+- **`committed_watermark`** - Found in: `table_watermark.rs`
+- **`committed_watermarks`** - Found in: `table_watermark.rs`
+- **`compact_task`** - Found in: `compact_task.rs`, `lib.rs`, `compact.rs`
+- **`compact_task_output_to_string`** - Found in: `compact.rs`
+- **`compact_task_to_string`** - Found in: `compact.rs`
+- **`compact_task_type`** - Found in: `compact_task.rs`
+- **`compaction_filter_mask`** - Found in: `compact_task.rs`
+- **`compaction_group`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `time_travel.rs`, `version.rs`
+- **`compaction_group_id`** - Found in: `compact_task.rs`, `table_watermark.rs`, `state_table_info.rs`, `compact.rs`, `version.rs`
+- **`compaction_group_member_table_ids`** - Found in: `version.rs`
+- **`compaction_group_member_tables`** - Found in: `version.rs`
+- **`compaction_group_version_id`** - Found in: `compact_task.rs`, `level.rs`, `version.rs`
+- **`compaction_group_version_id_expected`** - Found in: `compact_task.rs`
+- **`compaction_group_version_id_in_task`** - Found in: `compact_task.rs`
+- **`compare`** - Found in: `prost_key_range.rs`
+- **`compare_encoded_full_key`** - Found in: `key_cmp.rs`, `lib.rs`, `key_range.rs`
+- **`compare_right_with`** - Found in: `lib.rs`, `key_range.rs`
+- **`compare_right_with_user_key`** - Found in: `key_range.rs`
+- **`compare_user_key_cross_format`** - Found in: `key_cmp.rs`
+- **`compares`** - Found in: `key_cmp.rs`
+- **`compression_algorithm`** - Found in: `compact_task.rs`
+- **`concat`** - Found in: `key.rs`
+- **`contains`** - Found in: `compact_task.rs`, `table_watermark.rs`, `compact.rs`, `time_travel.rs`, `version.rs`
+- **`contains_key`** - Found in: `table_stats.rs`
+- **`contains_range_tombstone`** - Found in: `compact_task.rs`
+- **`contains_split_sst`** - Found in: `compact_task.rs`
+- **`contains_ttl`** - Found in: `compact_task.rs`
+- **`copy_from_slice`** - Found in: `key.rs`, `key_range.rs`
+- **`copy_into`** - Found in: `key.rs`
+- **`copy_nonoverlapping`** - Found in: `key.rs`
+- **`count_ssts`** - Found in: `level.rs`
+- **`create_init_version`** - Found in: `version.rs`
+- **`created_at`** - Found in: `lib.rs`
+- **`cur_level_max_sst_meta_size`** - Found in: `compact.rs`
+- **`curr_epoch_with_gap`** - Found in: `key.rs`
+- **`current_epoch_time`** - Found in: `compact_task.rs`
+
+### D
+
+- **`DeltaType`** - Found in: `time_travel.rs`, `version.rs`
+- **`DerefMut`** - Found in: `key.rs`
+- **`datum_filter_by_watermark`** - Found in: `table_watermark.rs`
+- **`debug_assert`** - Found in: `lib.rs`, `key.rs`, `change_log.rs`, `time_travel.rs`
+- **`debug_assert_eq`** - Found in: `version.rs`
+- **`debug_assertions`** - Found in: `table_watermark.rs`, `lib.rs`
+- **`decode`** - Found in: `key_cmp.rs`, `key.rs`, `key_range.rs`
+- **`decode_length_prefixed`** - Found in: `key.rs`
+- **`decode_reverse_epoch`** - Found in: `key.rs`
+- **`dedup`** - Found in: `compact_task.rs`
+- **`default`** - Found in: `table_watermark.rs`, `lib.rs`, `key.rs`, `compact.rs`, `time_travel.rs` (and 3 more)
+- **`default_compaction_config`** - Found in: `version.rs`
+- **`delta_type`** - Found in: `time_travel.rs`, `version.rs`
+- **`deref`** - Found in: `key.rs`, `sstable_info.rs`, `version.rs`
+- **`deref_mut`** - Found in: `key.rs`
+- **`derive`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `state_table_info.rs`, `key.rs` (and 8 more)
+- **`deserialize`** - Found in: `lib.rs`
+- **`direction`** - Found in: `table_watermark.rs`
+- **`drain`** - Found in: `table_watermark.rs`
+- **`dropped_table_ids`** - Found in: `compact.rs`
+
+### E
+
+- **`EmptySliceRef`** - Found in: `key.rs`
+- **`EpochExt`** - Found in: `table_watermark.rs`
+- **`EpochNewChangeLog`** - Found in: `change_log.rs`
+- **`EpochNewChangeLogCommon`** - Found in: `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`EpochWithGap`** - Found in: `lib.rs`, `key.rs`
+- **`Err`** - Found in: `lib.rs`, `change_log.rs`
+- **`EstimateSize`** - Found in: `table_watermark.rs`, `key.rs`
+- **`Excluded`** - Found in: `table_watermark.rs`, `key.rs`
+- **`earliest_epoch`** - Found in: `table_watermark.rs`
+- **`empty`** - Found in: `version.rs`
+- **`empty_slice_ref`** - Found in: `key.rs`
+- **`encode`** - Found in: `key_cmp.rs`, `key.rs`, `compact.rs`
+- **`encode_into`** - Found in: `key.rs`
+- **`encode_into_without_table_id`** - Found in: `key.rs`
+- **`encode_length_prefixed`** - Found in: `key.rs`
+- **`encode_reverse_epoch`** - Found in: `key.rs`
+- **`encode_table_key_into`** - Found in: `key.rs`
+- **`encoded_full_key_less_than`** - Found in: `key_cmp.rs`
+- **`encoded_greater_than_unencoded`** - Found in: `key_cmp.rs`
+- **`encoded_len`** - Found in: `key.rs`
+- **`encoded_less_equal_unencoded`** - Found in: `key_cmp.rs`
+- **`encoded_less_than_unencoded`** - Found in: `key_cmp.rs`
+- **`end_bound`** - Found in: `key.rs`
+- **`end_bound_index`** - Found in: `key.rs`
+- **`end_bound_inf`** - Found in: `prost_key_range.rs`, `key_range.rs`
+- **`end_bound_of_prefix`** - Found in: `key.rs`
+- **`end_bound_of_vnode`** - Found in: `key.rs`
+- **`end_id`** - Found in: `lib.rs`
+- **`end_key`** - Found in: `table_watermark.rs`
+- **`entry`** - Found in: `table_watermark.rs`, `table_stats.rs`, `version.rs`
+- **`epoch_change_log`** - Found in: `change_log.rs`
+- **`epoch_new_change_log`** - Found in: `version.rs`
+- **`epoch_new_change_logs`** - Found in: `version.rs`
+- **`epoch_new_watermark`** - Found in: `table_watermark.rs`
+- **`epoch_pos`** - Found in: `key.rs`
+- **`epoch_watermark`** - Found in: `table_watermark.rs`
+- **`epoch_watermarks`** - Found in: `table_watermark.rs`
+- **`epoch_with_gap`** - Found in: `lib.rs`, `key.rs`
+- **`epochs`** - Found in: `change_log.rs`, `frontend_version.rs`
+- **`estimate_memory_for_compact_task`** - Found in: `compact.rs`
+- **`estimated_encode_len`** - Found in: `compact_task.rs`, `table_watermark.rs`, `level.rs`, `sstable_info.rs`, `version.rs`
+- **`estimated_heap_size`** - Found in: `key.rs`
+- **`estimated_meta_size`** - Found in: `compact.rs`
+- **`estimated_size`** - Found in: `table_watermark.rs`
+- **`exclude_table_change_log`** - Found in: `version.rs`
+- **`exist_table_ids`** - Found in: `compact_task.rs`
+- **`existing_epoch`** - Found in: `change_log.rs`
+- **`existing_epochs`** - Found in: `change_log.rs`
+- **`existing_table_ids`** - Found in: `compact_task.rs`, `compact.rs`
+- **`existing_vnode_count`** - Found in: `table_watermark.rs`
+- **`expect`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `key.rs`, `level.rs` (and 4 more)
+- **`expected_table_change_log`** - Found in: `change_log.rs`
+- **`extend`** - Found in: `table_watermark.rs`
+- **`extend_from_slice`** - Found in: `key.rs`
+
+### F
+
+- **`FromStr`** - Found in: `lib.rs`
+- **`FrontendHummockVersion`** - Found in: `lib.rs`, `frontend_version.rs`
+- **`FrontendHummockVersionDelta`** - Found in: `lib.rs`, `frontend_version.rs`
+- **`FullKey`** - Found in: `key_cmp.rs`, `key.rs`, `key_range.rs`
+- **`FullKeyRange`** - Found in: `key.rs`
+- **`FullKeyTracker`** - Found in: `key.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`file_size`** - Found in: `lib.rs`, `compact.rs`, `sstable_info.rs`
+- **`filter`** - Found in: `compact_task.rs`, `compact.rs`, `change_log.rs`
+- **`filter_epoch`** - Found in: `change_log.rs`
+- **`filter_map`** - Found in: `change_log.rs`, `time_travel.rs`
+- **`filter_regress_watermarks`** - Found in: `table_watermark.rs`
+- **`finish`** - Found in: `table_watermark.rs`
+- **`first`** - Found in: `table_watermark.rs`, `change_log.rs`
+- **`first_epoch`** - Found in: `table_watermark.rs`, `change_log.rs`
+- **`first_log`** - Found in: `change_log.rs`
+- **`first_vnode_watermark`** - Found in: `table_watermark.rs`
+- **`flat_map`** - Found in: `compact_task.rs`, `table_watermark.rs`, `change_log.rs`, `time_travel.rs`, `version.rs`
+- **`flatten`** - Found in: `version.rs`
+- **`fmt`** - Found in: `table_watermark.rs`, `lib.rs`, `key.rs`
+- **`fold`** - Found in: `key.rs`
+- **`for`** - Found in: `table_watermark.rs`, `key.rs`, `table_stats.rs`, `version.rs`
+- **`for_all_object_suffix`** - Found in: `lib.rs`
+- **`for_each`** - Found in: `compact.rs`
+- **`for_test`** - Found in: `key_cmp.rs`, `lib.rs`, `key.rs`
+- **`freeze`** - Found in: `key.rs`
+- **`from`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `prost_key_range.rs`, `state_table_info.rs` (and 8 more)
+- **`from_be_bytes`** - Found in: `key.rs`
+- **`from_delta`** - Found in: `frontend_version.rs`
+- **`from_index`** - Found in: `table_watermark.rs`, `key.rs`
+- **`from_iter`** - Found in: `compact_task.rs`, `table_watermark.rs`, `version.rs`
+- **`from_persisted_protobuf`** - Found in: `version.rs`
+- **`from_prost_table_stats_map`** - Found in: `table_stats.rs`
+- **`from_protobuf`** - Found in: `table_watermark.rs`, `level.rs`, `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`from_rpc_protobuf`** - Found in: `table_watermark.rs`, `version.rs`
+- **`from_slice_without_table_id`** - Found in: `key.rs`
+- **`from_static`** - Found in: `table_watermark.rs`
+- **`from_str`** - Found in: `lib.rs`
+- **`from_u64`** - Found in: `lib.rs`, `key.rs`
+- **`from_user_key`** - Found in: `key.rs`
+- **`from_version`** - Found in: `frontend_version.rs`
+- **`front`** - Found in: `table_watermark.rs`, `change_log.rs`
+- **`front_mut`** - Found in: `change_log.rs`
+- **`frontend_version`** - Found in: `lib.rs`
+- **`full_key`** - Found in: `key_cmp.rs`, `key.rs`, `key_range.rs`
+- **`full_key_can_concat`** - Found in: `lib.rs`
+- **`full_key_extend`** - Found in: `prost_key_range.rs`, `key_range.rs`
+- **`full_key_overlap`** - Found in: `prost_key_range.rs`, `key_range.rs`
+- **`full_key_with_larger_epoch`** - Found in: `key.rs`
+- **`full_key_with_smaller_user_key`** - Found in: `key.rs`
+- **`fully_filtered`** - Found in: `table_watermark.rs`
+
+### G
+
+- **`GroupConstruct`** - Found in: `version.rs`
+- **`GroupDelta`** - Found in: `version.rs`
+- **`GroupDeltaCommon`** - Found in: `version.rs`
+- **`GroupDeltas`** - Found in: `version.rs`
+- **`GroupDeltasCommon`** - Found in: `version.rs`
+- **`GroupDestroy`** - Found in: `version.rs`
+- **`GroupMerge`** - Found in: `version.rs`
+- **`gc_delete_keys`** - Found in: `compact_task.rs`
+- **`gen_key_from_bytes`** - Found in: `key.rs`
+- **`gen_key_from_str`** - Found in: `key.rs`
+- **`get`** - Found in: `table_watermark.rs`, `time_travel.rs`, `version.rs`
+- **`get_epoch`** - Found in: `lib.rs`
+- **`get_inner`** - Found in: `sstable_info.rs`
+- **`get_level`** - Found in: `level.rs`
+- **`get_level_mut`** - Found in: `level.rs`
+- **`get_mut`** - Found in: `change_log.rs`, `version.rs`
+- **`get_next_object_id`** - Found in: `lib.rs`
+- **`get_non_empty_epochs`** - Found in: `change_log.rs`
+- **`get_object_data_path`** - Found in: `lib.rs`
+- **`get_object_id_from_path`** - Found in: `lib.rs`
+- **`get_or_insert_with`** - Found in: `table_watermark.rs`
+- **`get_stale_object_ids`** - Found in: `lib.rs`
+- **`get_table_id`** - Found in: `key.rs`
+- **`get_table_ids_from_input_ssts`** - Found in: `compact_task.rs`
+- **`get_u32`** - Found in: `key.rs`
+- **`get_u64`** - Found in: `key.rs`
+- **`get_user_key`** - Found in: `key.rs`
+- **`get_vnode_id`** - Found in: `key.rs`
+- **`group_delta`** - Found in: `time_travel.rs`, `version.rs`
+- **`group_deltas`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`group_id`** - Found in: `level.rs`, `time_travel.rs`, `version.rs`
+
+### H
+
+- **`HashMap`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `change_log.rs`, `time_travel.rs` (and 3 more)
+- **`HashSet`** - Found in: `compact_task.rs`, `table_watermark.rs`, `compact.rs`, `time_travel.rs`, `frontend_version.rs` (and 1 more)
+- **`HummockCompactionTaskId`** - Found in: `lib.rs`
+- **`HummockContextId`** - Found in: `lib.rs`
+- **`HummockEpoch`** - Found in: `table_watermark.rs`, `lib.rs`, `key.rs`, `version.rs`
+- **`HummockObjectId`** - Found in: `lib.rs`, `version.rs`
+- **`HummockRawObjectId`** - Found in: `lib.rs`
+- **`HummockReadEpoch`** - Found in: `lib.rs`
+- **`HummockRefCount`** - Found in: `lib.rs`
+- **`HummockSstableId`** - Found in: `lib.rs`, `time_travel.rs`, `sstable_info.rs`, `version.rs`
+- **`HummockSstableObjectId`** - Found in: `compact_task.rs`, `lib.rs`, `time_travel.rs`, `sstable_info.rs`, `version.rs`
+- **`HummockVersion`** - Found in: `table_watermark.rs`, `time_travel.rs`, `table_stats.rs`, `frontend_version.rs`, `version.rs`
+- **`HummockVersionCommon`** - Found in: `time_travel.rs`, `version.rs`
+- **`HummockVersionDelta`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`HummockVersionDeltaCommon`** - Found in: `time_travel.rs`, `version.rs`
+- **`HummockVersionId`** - Found in: `lib.rs`, `frontend_version.rs`, `version.rs`
+- **`HummockVersionStateTableInfo`** - Found in: `frontend_version.rs`, `version.rs`
+- **`has_bumped_committed_epoch`** - Found in: `version.rs`
+- **`hash_map`** - Found in: `table_watermark.rs`, `version.rs`
+- **`hummock_version`** - Found in: `level.rs`, `time_travel.rs`, `table_stats.rs`
+- **`hummock_version_checkpoint`** - Found in: `lib.rs`
+- **`hummock_version_delta`** - Found in: `change_log.rs`, `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`hummock_version_ext`** - Found in: `version.rs`
+- **`hummock_version_id`** - Found in: `lib.rs`
+
+### I
+
+- **`Included`** - Found in: `table_watermark.rs`, `key.rs`
+- **`IncompleteHummockVersion`** - Found in: `time_travel.rs`
+- **`IncompleteHummockVersionDelta`** - Found in: `time_travel.rs`
+- **`InputLevel`** - Found in: `compact_task.rs`, `level.rs`
+- **`IntoIterator`** - Found in: `table_watermark.rs`, `change_log.rs`
+- **`IntraLevel`** - Found in: `version.rs`
+- **`IntraLevelDelta`** - Found in: `version.rs`
+- **`IntraLevelDeltaCommon`** - Found in: `version.rs`
+- **`impl_key_range_common`** - Found in: `prost_key_range.rs`, `key_range.rs`
+- **`impl_primitive`** - Found in: `lib.rs`
+- **`impl_trait_in_assoc_type`** - Found in: `lib.rs`
+- **`inf`** - Found in: `prost_key_range.rs`, `key_range.rs`, `sstable_info.rs`
+- **`inf_key_range`** - Found in: `key_range.rs`, `sstable_info.rs`
+- **`info`** - Found in: `table_stats.rs`, `version.rs`
+- **`info_in_release`** - Found in: `lib.rs`
+- **`information`** - Found in: `compact.rs`
+- **`init_full_key`** - Found in: `key.rs`
+- **`init_version`** - Found in: `version.rs`
+- **`inline`** - Found in: `key_cmp.rs`, `key.rs`
+- **`inner`** - Found in: `compact_task.rs`, `lib.rs`, `time_travel.rs`, `sstable_info.rs`, `version.rs`
+- **`inner_key`** - Found in: `key.rs`
+- **`input_level`** - Found in: `compact_task.rs`, `level.rs`
+- **`input_sst_table_ids`** - Found in: `compact.rs`
+- **`input_ssts`** - Found in: `compact_task.rs`, `compact.rs`
+- **`insert`** - Found in: `table_watermark.rs`, `compact.rs`, `version.rs`
+- **`inserted_table_infos`** - Found in: `time_travel.rs`, `version.rs`
+- **`into`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `state_table_info.rs`, `key.rs` (and 6 more)
+- **`into_bytes`** - Found in: `key.rs`
+- **`into_iter`** - Found in: `compact_task.rs`, `table_watermark.rs`, `level.rs`, `compact.rs`, `change_log.rs` (and 2 more)
+- **`into_mut`** - Found in: `table_watermark.rs`
+- **`intra_level_delta`** - Found in: `version.rs`
+- **`is_ascending`** - Found in: `table_watermark.rs`
+- **`is_compaction_task_expired`** - Found in: `compact_task.rs`
+- **`is_empty`** - Found in: `compact_task.rs`, `table_watermark.rs`, `prost_key_range.rs`, `key.rs`, `compact.rs` (and 4 more)
+- **`is_empty_key_range`** - Found in: `table_watermark.rs`, `key.rs`
+- **`is_exclude_left_key`** - Found in: `key.rs`
+- **`is_expired`** - Found in: `compact_task.rs`
+- **`is_ge`** - Found in: `lib.rs`
+- **`is_gt`** - Found in: `table_watermark.rs`, `lib.rs`
+- **`is_last_level`** - Found in: `level.rs`
+- **`is_lt`** - Found in: `table_watermark.rs`
+- **`is_max_epoch`** - Found in: `lib.rs`
+- **`is_non_pk_prefix`** - Found in: `table_watermark.rs`
+- **`is_none`** - Found in: `version.rs`
+- **`is_read_committed`** - Found in: `lib.rs`
+- **`is_regress`** - Found in: `table_watermark.rs`
+- **`is_set`** - Found in: `table_watermark.rs`
+- **`is_some`** - Found in: `version.rs`
+- **`is_some_and`** - Found in: `compact_task.rs`, `level.rs`
+- **`is_sorted`** - Found in: `table_watermark.rs`, `change_log.rs`, `sstable_info.rs`
+- **`is_sorted_by`** - Found in: `table_watermark.rs`
+- **`is_trivial_move_task`** - Found in: `compact_task.rs`
+- **`is_trivial_reclaim`** - Found in: `compact_task.rs`
+- **`iter`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `key.rs`, `level.rs` (and 6 more)
+- **`iter_mut`** - Found in: `change_log.rs`, `time_travel.rs`
+- **`iter_ones`** - Found in: `table_watermark.rs`
+- **`iter_vnodes`** - Found in: `table_watermark.rs`
+
+### K
+
+- **`KeyComparator`** - Found in: `key_cmp.rs`, `lib.rs`, `prost_key_range.rs`, `key_range.rs`
+- **`KeyPayloadType`** - Found in: `key.rs`
+- **`KeyPrefix`** - Found in: `key.rs`
+- **`KeyRange`** - Found in: `compact_task.rs`, `lib.rs`, `prost_key_range.rs`, `compact.rs`, `key_range.rs` (and 1 more)
+- **`KeyRangeCommon`** - Found in: `lib.rs`, `prost_key_range.rs`, `key_range.rs`
+- **`KeyRangeExt`** - Found in: `prost_key_range.rs`
+- **`key`** - Found in: `key.rs`
+- **`key_cmp`** - Found in: `lib.rs`, `key_range.rs`
+- **`key_filter_by_watermark`** - Found in: `table_watermark.rs`
+- **`key_part`** - Found in: `table_watermark.rs`, `key.rs`
+- **`key_range`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `prost_key_range.rs`, `key.rs` (and 2 more)
+- **`key_range_cmp`** - Found in: `prost_key_range.rs`, `key_range.rs`
+- **`key_with_epoch`** - Found in: `prost_key_range.rs`, `key.rs`, `key_range.rs`
+- **`kr_inf`** - Found in: `prost_key_range.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `version.rs`
+- **`Level`** - Found in: `level.rs`
+- **`LevelCommon`** - Found in: `level.rs`
+- **`LevelType`** - Found in: `compact_task.rs`, `compact.rs`
+- **`Levels`** - Found in: `level.rs`
+- **`LevelsCommon`** - Found in: `level.rs`, `version.rs`
+- **`LocalHummockVersion`** - Found in: `version.rs`
+- **`LocalHummockVersionDelta`** - Found in: `version.rs`
+- **`LocalSstableInfo`** - Found in: `lib.rs`
+- **`l_p`** - Found in: `key_cmp.rs`
+- **`l_s`** - Found in: `key_cmp.rs`
+- **`last`** - Found in: `table_watermark.rs`, `level.rs`, `change_log.rs`
+- **`last_epoch`** - Found in: `table_watermark.rs`
+- **`last_mut`** - Found in: `table_watermark.rs`
+- **`last_observed_epoch_with_gap`** - Found in: `key.rs`
+- **`last_watermarks`** - Found in: `table_watermark.rs`
+- **`later_epochs`** - Found in: `change_log.rs`
+- **`latest_epoch`** - Found in: `table_watermark.rs`
+- **`latest_full_key`** - Found in: `key.rs`
+- **`latest_user_key`** - Found in: `key.rs`
+- **`latest_watermark`** - Found in: `table_watermark.rs`
+- **`left_bound`** - Found in: `key.rs`
+- **`left_str`** - Found in: `compact.rs`
+- **`left_user_key`** - Found in: `key.rs`
+- **`len`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `key.rs`, `level.rs` (and 6 more)
+- **`let`** - Found in: `compact_task.rs`, `table_watermark.rs`, `key_cmp.rs`, `key.rs`, `change_log.rs` (and 2 more)
+- **`let_chains`** - Found in: `lib.rs`
+- **`level0`** - Found in: `level.rs`
+- **`level_entry`** - Found in: `compact.rs`
+- **`level_idx`** - Found in: `compact_task.rs`, `level.rs`, `compact.rs`, `version.rs`
+- **`level_type`** - Found in: `compact_task.rs`, `level.rs`, `compact.rs`
+- **`local_version`** - Found in: `version.rs`
+- **`log_delta`** - Found in: `time_travel.rs`, `version.rs`
+- **`log_epoch`** - Found in: `change_log.rs`
+- **`log_store_table_ids`** - Found in: `change_log.rs`
+
+### M
+
+- **`MaterializedView`** - Found in: `version.rs`
+- **`macro_export`** - Found in: `lib.rs`, `key_range.rs`
+- **`macro_rules`** - Found in: `lib.rs`, `key_range.rs`
+- **`map`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `key.rs`, `level.rs` (and 6 more)
+- **`map_table_key_range`** - Found in: `key.rs`
+- **`max`** - Found in: `compact.rs`, `version.rs`
+- **`max_committed_epoch`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`max_committed_epoch_for_migration`** - Found in: `version.rs`
+- **`max_count`** - Found in: `change_log.rs`
+- **`max_epoch`** - Found in: `change_log.rs`, `sstable_info.rs`
+- **`max_epoch_with_gap`** - Found in: `key.rs`
+- **`max_input_stream_estimated_memory`** - Found in: `compact.rs`
+- **`max_sub_compaction`** - Found in: `compact_task.rs`
+- **`max_table_committed_epoch`** - Found in: `version.rs`
+- **`max_vnode`** - Found in: `key.rs`
+- **`may_fill_backward_compatible_state_table_info_delta`** - Found in: `version.rs`
+- **`may_table_change_delta`** - Found in: `version.rs`
+- **`member_table_ids`** - Found in: `level.rs`, `version.rs`
+- **`member_tables`** - Found in: `version.rs`
+- **`merge_multiple_new_table_watermarks`** - Found in: `table_watermark.rs`
+- **`meta_offset`** - Found in: `compact.rs`, `sstable_info.rs`
+- **`meta_size`** - Found in: `compact.rs`
+- **`min_epoch`** - Found in: `change_log.rs`, `sstable_info.rs`
+- **`min_epoch_with_gap`** - Found in: `key.rs`
+
+### N
+
+- **`NewL0SubLevel`** - Found in: `time_travel.rs`, `version.rs`
+- **`NoWait`** - Found in: `lib.rs`
+- **`NonPkPrefix`** - Found in: `table_watermark.rs`
+- **`name`** - Found in: `lib.rs`
+- **`need_fill_backward_compatible_state_table_info_delta`** - Found in: `version.rs`
+- **`new`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `lib.rs`, `prost_key_range.rs`, `key.rs` (and 6 more)
+- **`new_change_log`** - Found in: `change_log.rs`
+- **`new_committed`** - Found in: `table_watermark.rs`
+- **`new_epoch`** - Found in: `table_watermark.rs`
+- **`new_epoch_watermarks`** - Found in: `table_watermark.rs`
+- **`new_first_epoch`** - Found in: `table_watermark.rs`
+- **`new_from_epoch`** - Found in: `lib.rs`, `key.rs`
+- **`new_info`** - Found in: `version.rs`
+- **`new_log`** - Found in: `change_log.rs`, `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`new_max_epoch`** - Found in: `lib.rs`
+- **`new_min_epoch`** - Found in: `lib.rs`
+- **`new_set_vnode`** - Found in: `table_watermark.rs`
+- **`new_sub_level`** - Found in: `time_travel.rs`, `version.rs`
+- **`new_table_watermarks`** - Found in: `table_watermark.rs`, `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`new_value`** - Found in: `change_log.rs`, `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`new_value_empty`** - Found in: `change_log.rs`
+- **`new_value_ssts`** - Found in: `change_log.rs`
+- **`new_vnode_watermarks`** - Found in: `table_watermark.rs`
+- **`new_watermarks`** - Found in: `table_watermark.rs`
+- **`new_with_gap_epoch`** - Found in: `key.rs`
+- **`newly_added_object_ids`** - Found in: `version.rs`
+- **`newly_added_sst_ids`** - Found in: `version.rs`
+- **`newly_added_sst_infos`** - Found in: `version.rs`
+- **`newly_added_watermarks`** - Found in: `table_watermark.rs`
+- **`next`** - Found in: `table_watermark.rs`, `lib.rs`, `key.rs`, `change_log.rs`, `version.rs`
+- **`next_epoch`** - Found in: `table_watermark.rs`, `key.rs`, `change_log.rs`
+- **`next_full_key`** - Found in: `key.rs`
+- **`next_id`** - Found in: `lib.rs`
+- **`next_key`** - Found in: `key.rs`
+- **`next_key_no_alloc`** - Found in: `key.rs`
+- **`next_table_id`** - Found in: `key.rs`
+- **`next_user_key`** - Found in: `key.rs`
+- **`next_version_id`** - Found in: `version.rs`
+- **`non_checkpoint_epochs`** - Found in: `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`non_pk_prefix_table_watermarks`** - Found in: `compact_task.rs`
+- **`not`** - Found in: `lib.rs`
+
+### O
+
+- **`ObjectIdRange`** - Found in: `lib.rs`
+- **`ObjectIdReader`** - Found in: `time_travel.rs`, `sstable_info.rs`, `version.rs`
+- **`Occupied`** - Found in: `table_watermark.rs`, `version.rs`
+- **`OrderType`** - Found in: `table_watermark.rs`
+- **`Output`** - Found in: `lib.rs`
+- **`OverlappingLevel`** - Found in: `level.rs`
+- **`OverlappingLevelCommon`** - Found in: `level.rs`
+- **`obj_id`** - Found in: `compact.rs`
+- **`obj_prefix`** - Found in: `lib.rs`
+- **`object_id`** - Found in: `compact_task.rs`, `lib.rs`, `compact.rs`, `time_travel.rs`, `sstable_info.rs` (and 1 more)
+- **`object_size`** - Found in: `compact.rs`
+- **`object_timestamps`** - Found in: `compact_task.rs`
+- **`observe`** - Found in: `key.rs`
+- **`observe_multi_version`** - Found in: `key.rs`
+- **`offset`** - Found in: `lib.rs`
+- **`old_epoch`** - Found in: `table_watermark.rs`
+- **`old_value`** - Found in: `change_log.rs`, `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`old_value_empty`** - Found in: `change_log.rs`
+- **`old_value_ssts`** - Found in: `lib.rs`, `change_log.rs`
+- **`once`** - Found in: `key.rs`
+- **`or_default`** - Found in: `table_stats.rs`, `version.rs`
+- **`or_insert_with`** - Found in: `table_watermark.rs`
+- **`order_type`** - Found in: `table_watermark.rs`
+- **`origin_table_change_log`** - Found in: `change_log.rs`
+- **`output_range`** - Found in: `table_watermark.rs`
+- **`overlapping_level`** - Found in: `level.rs`
+- **`overwrite_end_key`** - Found in: `table_watermark.rs`
+- **`overwrite_start_key`** - Found in: `table_watermark.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `key.rs`, `level.rs` (and 4 more)
+- **`PartialOrd`** - Found in: `lib.rs`, `key.rs`, `key_range.rs`
+- **`PbBloomFilterType`** - Found in: `sstable_info.rs`
+- **`PbChangeLogDelta`** - Found in: `change_log.rs`, `time_travel.rs`, `frontend_version.rs`
+- **`PbCompactTask`** - Found in: `compact_task.rs`
+- **`PbDeltaType`** - Found in: `version.rs`
+- **`PbEpochNewChangeLog`** - Found in: `change_log.rs`, `frontend_version.rs`
+- **`PbEpochNewWatermarks`** - Found in: `table_watermark.rs`
+- **`PbGroupConstruct`** - Found in: `version.rs`
+- **`PbGroupDelta`** - Found in: `version.rs`
+- **`PbGroupDeltas`** - Found in: `time_travel.rs`, `version.rs`
+- **`PbGroupDestroy`** - Found in: `version.rs`
+- **`PbGroupMerge`** - Found in: `version.rs`
+- **`PbHummockVersion`** - Found in: `table_watermark.rs`, `frontend_version.rs`, `version.rs`
+- **`PbHummockVersionDelta`** - Found in: `frontend_version.rs`, `version.rs`
+- **`PbInputLevel`** - Found in: `level.rs`
+- **`PbIntraLevelDelta`** - Found in: `version.rs`
+- **`PbKeyRange`** - Found in: `compact_task.rs`, `sstable_info.rs`
+- **`PbLevel`** - Found in: `level.rs`, `time_travel.rs`
+- **`PbLevelType`** - Found in: `level.rs`
+- **`PbLevels`** - Found in: `level.rs`, `time_travel.rs`
+- **`PbOverlappingLevel`** - Found in: `level.rs`
+- **`PbReportTask`** - Found in: `compact_task.rs`
+- **`PbSstableInfo`** - Found in: `level.rs`, `change_log.rs`, `time_travel.rs`, `frontend_version.rs`, `sstable_info.rs` (and 1 more)
+- **`PbStaleObjects`** - Found in: `lib.rs`
+- **`PbStateTableInfo`** - Found in: `state_table_info.rs`, `version.rs`
+- **`PbTableChangeLog`** - Found in: `change_log.rs`, `frontend_version.rs`
+- **`PbTableOption`** - Found in: `compact_task.rs`
+- **`PbTableSchema`** - Found in: `compact_task.rs`
+- **`PbTableStats`** - Found in: `compact_task.rs`, `table_stats.rs`
+- **`PbTableStatsMap`** - Found in: `table_stats.rs`
+- **`PbTableWatermarks`** - Found in: `table_watermark.rs`
+- **`PbTaskStatus`** - Found in: `compact_task.rs`
+- **`PbTaskType`** - Found in: `compact_task.rs`
+- **`PbValidationTask`** - Found in: `compact_task.rs`
+- **`PbVnodeWatermark`** - Found in: `table_watermark.rs`
+- **`PkPrefix`** - Found in: `compact_task.rs`, `table_watermark.rs`
+- **`PkPrefixTableWatermarksIndex`** - Found in: `table_watermark.rs`
+- **`PointRange`** - Found in: `key.rs`
+- **`parent_group_id`** - Found in: `level.rs`
+- **`partial_cmp`** - Found in: `key.rs`, `key_range.rs`
+- **`partition`** - Found in: `compact_task.rs`
+- **`partition_point`** - Found in: `change_log.rs`
+- **`path_prefix`** - Found in: `lib.rs`
+- **`pb_compact_task`** - Found in: `compact_task.rs`
+- **`pb_group_construct`** - Found in: `version.rs`
+- **`pb_group_delta`** - Found in: `version.rs`
+- **`pb_group_deltas`** - Found in: `time_travel.rs`, `version.rs`
+- **`pb_group_destroy`** - Found in: `version.rs`
+- **`pb_group_merge`** - Found in: `version.rs`
+- **`pb_input_level`** - Found in: `level.rs`
+- **`pb_intra_level_delta`** - Found in: `version.rs`
+- **`pb_key_range`** - Found in: `sstable_info.rs`
+- **`pb_keyrange`** - Found in: `compact_task.rs`, `sstable_info.rs`
+- **`pb_level`** - Found in: `level.rs`
+- **`pb_levels`** - Found in: `level.rs`
+- **`pb_new_sub_level`** - Found in: `version.rs`
+- **`pb_overlapping_level`** - Found in: `level.rs`
+- **`pb_sstable_info`** - Found in: `sstable_info.rs`
+- **`pb_table_watermark`** - Found in: `compact_task.rs`
+- **`pb_validation_task`** - Found in: `compact_task.rs`
+- **`pb_version`** - Found in: `version.rs`
+- **`pb_version_delta`** - Found in: `version.rs`
+- **`peek_next_object_id`** - Found in: `lib.rs`
+- **`pk_prefix_table_watermarks`** - Found in: `compact_task.rs`
+- **`pop`** - Found in: `table_watermark.rs`
+- **`pop_front`** - Found in: `table_watermark.rs`, `change_log.rs`
+- **`position`** - Found in: `change_log.rs`
+- **`prefix_slice_with_vnode`** - Found in: `table_watermark.rs`, `key.rs`
+- **`prefixed`** - Found in: `key.rs`
+- **`prefixed_range_with_vnode`** - Found in: `table_watermark.rs`, `key.rs`
+- **`prev_committed_epoch`** - Found in: `table_watermark.rs`
+- **`prev_count`** - Found in: `table_stats.rs`
+- **`prev_epoch`** - Found in: `table_watermark.rs`, `key.rs`
+- **`prev_epoch_with_gap`** - Found in: `key.rs`
+- **`prev_full_key`** - Found in: `key.rs`
+- **`prev_id`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`prev_info`** - Found in: `version.rs`
+- **`prev_key`** - Found in: `key.rs`
+- **`prev_last_epoch`** - Found in: `table_watermark.rs`
+- **`prev_log`** - Found in: `change_log.rs`
+- **`prev_user_key`** - Found in: `key.rs`
+- **`prev_watermark`** - Found in: `table_watermark.rs`
+- **`prost_key_range`** - Found in: `lib.rs`, `prost_key_range.rs`
+- **`pub`** - Found in: `compact_task.rs`, `lib.rs`, `change_log.rs`, `version.rs`
+- **`pure_epoch`** - Found in: `lib.rs`, `key.rs`
+- **`purge_prost_table_stats`** - Found in: `table_stats.rs`
+- **`push`** - Found in: `table_watermark.rs`, `lib.rs`, `key.rs`, `change_log.rs`
+- **`push_back`** - Found in: `table_watermark.rs`, `change_log.rs`
+- **`push_str`** - Found in: `lib.rs`, `compact.rs`
+- **`put_slice`** - Found in: `key.rs`
+- **`put_u32`** - Found in: `key.rs`
+- **`put_u64`** - Found in: `key.rs`
+- **`put_u8`** - Found in: `key.rs`
+
+### Q
+
+- **`query_range`** - Found in: `table_watermark.rs`
+
+### R
+
+- **`RangeBounds`** - Found in: `key.rs`
+- **`ReadOptions`** - Found in: `key.rs`
+- **`ReadTableWatermark`** - Found in: `table_watermark.rs`
+- **`ReportTask`** - Found in: `compact_task.rs`
+- **`RisingWave`** - Found in: `compact_task.rs`, `table_watermark.rs`, `key_cmp.rs`, `lib.rs`, `prost_key_range.rs` (and 11 more)
+- **`r_exclusive`** - Found in: `key.rs`
+- **`r_p`** - Found in: `key_cmp.rs`
+- **`r_s`** - Found in: `key_cmp.rs`
+- **`range`** - Found in: `change_log.rs`
+- **`range_delete_backward_compatibility_serde_struct`** - Found in: `key.rs`
+- **`range_of_prefix`** - Found in: `key.rs`
+- **`range_tombstone_count`** - Found in: `compact_task.rs`, `sstable_info.rs`
+- **`read`** - Found in: `compact.rs`
+- **`read_watermark`** - Found in: `table_watermark.rs`
+- **`recv_buffer_size`** - Found in: `compact.rs`
+- **`refill_level`** - Found in: `time_travel.rs`
+- **`refill_sstable_info`** - Found in: `time_travel.rs`
+- **`refill_version`** - Found in: `time_travel.rs`
+- **`regress_vnodes`** - Found in: `table_watermark.rs`
+- **`remove`** - Found in: `version.rs`
+- **`remove_key_range`** - Found in: `sstable_info.rs`
+- **`remove_table_from_compaction_group`** - Found in: `version.rs`
+- **`removed_table_id`** - Found in: `frontend_version.rs`, `version.rs`
+- **`removed_table_ids`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`replace`** - Found in: `version.rs`
+- **`reserve`** - Found in: `key.rs`
+- **`resolve_pb_log_epochs`** - Found in: `change_log.rs`, `frontend_version.rs`
+- **`result_epoch_watermark`** - Found in: `table_watermark.rs`
+- **`result_unit_err`** - Found in: `change_log.rs`
+- **`retain`** - Found in: `change_log.rs`, `time_travel.rs`, `table_stats.rs`
+- **`retention_seconds`** - Found in: `compact_task.rs`
+- **`rev`** - Found in: `table_watermark.rs`, `time_travel.rs`
+- **`reverse`** - Found in: `table_watermark.rs`
+- **`rewrite_group_deltas`** - Found in: `time_travel.rs`
+- **`rewrite_level`** - Found in: `time_travel.rs`
+- **`rewrite_levels`** - Found in: `time_travel.rs`
+- **`rewrite_range_with_table_watermark`** - Found in: `table_watermark.rs`
+- **`right_bound`** - Found in: `key.rs`
+- **`right_exclusive`** - Found in: `compact_task.rs`, `lib.rs`, `prost_key_range.rs`, `key_range.rs`, `sstable_info.rs`
+- **`right_str`** - Found in: `compact.rs`
+- **`risingwave_common`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `lib.rs`, `key.rs`, `change_log.rs` (and 3 more)
+- **`risingwave_common_estimate_size`** - Found in: `table_watermark.rs`, `key.rs`
+- **`risingwave_hummock_sdk`** - Found in: `key.rs`
+- **`risingwave_pb`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `prost_key_range.rs`, `state_table_info.rs` (and 9 more)
+- **`root_dir`** - Found in: `lib.rs`
+- **`rposition`** - Found in: `key.rs`
+
+### S
+
+- **`Self`** - Found in: `lib.rs`, `change_log.rs`, `sstable_info.rs`
+- **`SetSlice`** - Found in: `key.rs`
+- **`Some`** - Found in: `table_watermark.rs`, `lib.rs`, `key.rs`, `level.rs`, `change_log.rs` (and 5 more)
+- **`Sstable`** - Found in: `lib.rs`, `version.rs`
+- **`SstableIdInVersion`** - Found in: `time_travel.rs`
+- **`SstableIdReader`** - Found in: `time_travel.rs`, `sstable_info.rs`, `version.rs`
+- **`SstableInfo`** - Found in: `compact_task.rs`, `lib.rs`, `level.rs`, `compact.rs`, `change_log.rs` (and 3 more)
+- **`SstableInfoInner`** - Found in: `lib.rs`, `sstable_info.rs`
+- **`SstableMeta`** - Found in: `compact.rs`
+- **`SstableStreamIterator`** - Found in: `compact.rs`
+- **`StateDefault`** - Found in: `table_watermark.rs`, `version.rs`
+- **`StateTableId`** - Found in: `compact_task.rs`, `time_travel.rs`
+- **`StateTableInfo`** - Found in: `table_watermark.rs`, `state_table_info.rs`, `version.rs`
+- **`StateTableInfoDelta`** - Found in: `frontend_version.rs`, `version.rs`
+- **`StaticCompactionGroupId`** - Found in: `table_watermark.rs`, `version.rs`
+- **`SyncResult`** - Found in: `lib.rs`
+- **`safe_epoch`** - Found in: `table_watermark.rs`
+- **`second_epoch`** - Found in: `table_watermark.rs`
+- **`second_max_vnode`** - Found in: `key.rs`
+- **`second_table_watermark`** - Found in: `table_watermark.rs`
+- **`serde`** - Found in: `state_table_info.rs`
+- **`serialize`** - Found in: `lib.rs`
+- **`serialize_u64`** - Found in: `lib.rs`
+- **`set`** - Found in: `table_watermark.rs`, `key.rs`
+- **`set_vnode`** - Found in: `table_watermark.rs`
+- **`single_epoch`** - Found in: `table_watermark.rs`
+- **`size_of`** - Found in: `compact_task.rs`, `table_watermark.rs`, `key.rs`, `level.rs`, `sstable_info.rs` (and 1 more)
+- **`skip_while`** - Found in: `change_log.rs`
+- **`slice_without_table_id`** - Found in: `key.rs`
+- **`sort_util`** - Found in: `table_watermark.rs`
+- **`sorted`** - Found in: `compact_task.rs`
+- **`sorted_output_ssts`** - Found in: `compact_task.rs`, `compact.rs`
+- **`space_reclaim`** - Found in: `compact_task.rs`
+- **`spill_offset`** - Found in: `lib.rs`, `key.rs`
+- **`split`** - Found in: `lib.rs`
+- **`split_at`** - Found in: `key.rs`
+- **`split_by_state_table`** - Found in: `compact_task.rs`
+- **`split_change_log`** - Found in: `version.rs`
+- **`split_first_chunk`** - Found in: `key.rs`
+- **`split_key_epoch`** - Found in: `key_cmp.rs`, `key.rs`
+- **`split_vnode`** - Found in: `key.rs`
+- **`split_weight_by_vnode`** - Found in: `compact_task.rs`
+- **`sst_capacity`** - Found in: `compact.rs`
+- **`sst_id`** - Found in: `compact_task.rs`, `lib.rs`, `compact.rs`, `time_travel.rs`, `sstable_info.rs` (and 1 more)
+- **`sst_id_to_info`** - Found in: `time_travel.rs`
+- **`sst_id_to_worker_id`** - Found in: `compact_task.rs`
+- **`sst_info`** - Found in: `lib.rs`
+- **`sst_infos`** - Found in: `compact_task.rs`
+- **`sst_size`** - Found in: `lib.rs`, `compact.rs`, `sstable_info.rs`
+- **`sst_slice`** - Found in: `version.rs`
+- **`sstable_id`** - Found in: `sstable_info.rs`
+- **`sstable_info`** - Found in: `compact_task.rs`, `lib.rs`, `level.rs`, `compact.rs`, `change_log.rs` (and 3 more)
+- **`sstable_overlap`** - Found in: `key_range.rs`
+- **`sstable_syncable`** - Found in: `compact.rs`
+- **`staging_watermarks`** - Found in: `table_watermark.rs`
+- **`stale_key_count`** - Found in: `compact.rs`, `sstable_info.rs`
+- **`stale_objects`** - Found in: `lib.rs`
+- **`stale_ratio`** - Found in: `compact.rs`
+- **`start_bound`** - Found in: `key.rs`
+- **`start_bound_inf`** - Found in: `prost_key_range.rs`, `key_range.rs`
+- **`start_bound_of_excluded_prefix`** - Found in: `key.rs`
+- **`start_id`** - Found in: `lib.rs`
+- **`start_key`** - Found in: `table_watermark.rs`
+- **`state_table_info`** - Found in: `table_watermark.rs`, `lib.rs`, `time_travel.rs`, `table_stats.rs`, `frontend_version.rs` (and 1 more)
+- **`state_table_info_delta`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`statistics_compact_task`** - Found in: `compact.rs`
+- **`strict_overflow_ops`** - Found in: `lib.rs`
+- **`sub`** - Found in: `lib.rs`
+- **`sub_level`** - Found in: `time_travel.rs`
+- **`sub_level_id`** - Found in: `level.rs`
+- **`sub_levels`** - Found in: `level.rs`, `time_travel.rs`
+- **`subscribe_compaction_event_request`** - Found in: `compact_task.rs`
+- **`suffix`** - Found in: `lib.rs`
+- **`sum`** - Found in: `level.rs`
+- **`sync_size`** - Found in: `lib.rs`
+
+### T
+
+- **`TableChangeLog`** - Found in: `change_log.rs`, `version.rs`
+- **`TableChangeLogCommon`** - Found in: `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`TableId`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `lib.rs`, `key.rs`, `change_log.rs` (and 3 more)
+- **`TableKey`** - Found in: `table_watermark.rs`, `key.rs`
+- **`TableKeyRange`** - Found in: `table_watermark.rs`, `key.rs`
+- **`TableStats`** - Found in: `table_stats.rs`
+- **`TableStatsMap`** - Found in: `lib.rs`, `table_stats.rs`
+- **`TableWatermarks`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `version.rs`
+- **`Target`** - Found in: `key.rs`, `sstable_info.rs`
+- **`TaskStatus`** - Found in: `compact_task.rs`
+- **`TaskType`** - Found in: `compact_task.rs`
+- **`TimeTravel`** - Found in: `lib.rs`
+- **`ToDatumRef`** - Found in: `table_watermark.rs`
+- **`TypedPrimitive`** - Found in: `lib.rs`
+- **`table_change_log`** - Found in: `change_log.rs`, `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`table_change_logs`** - Found in: `frontend_version.rs`, `version.rs`
+- **`table_committed_epoch`** - Found in: `version.rs`
+- **`table_id`** - Found in: `compact_task.rs`, `table_watermark.rs`, `key.rs`, `change_log.rs`, `time_travel.rs` (and 3 more)
+- **`table_ids`** - Found in: `compact_task.rs`, `compact.rs`, `change_log.rs`, `time_travel.rs`, `sstable_info.rs`
+- **`table_infos`** - Found in: `compact_task.rs`, `level.rs`, `compact.rs`, `time_travel.rs`
+- **`table_key`** - Found in: `key.rs`
+- **`table_key_range`** - Found in: `key.rs`
+- **`table_option`** - Found in: `compact_task.rs`
+- **`table_options`** - Found in: `compact_task.rs`
+- **`table_schemas`** - Found in: `compact_task.rs`
+- **`table_stats`** - Found in: `lib.rs`, `table_stats.rs`
+- **`table_stats_change`** - Found in: `compact_task.rs`
+- **`table_vnode_partition`** - Found in: `compact_task.rs`, `compact.rs`
+- **`table_watermark`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `version.rs`
+- **`table_watermark_checkpoint`** - Found in: `table_watermark.rs`
+- **`table_watermarke`** - Found in: `compact_task.rs`
+- **`table_watermarks`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `time_travel.rs`, `frontend_version.rs` (and 1 more)
+- **`table_watermarks_checkpoint`** - Found in: `table_watermark.rs`
+- **`table_watermarks_list`** - Found in: `table_watermark.rs`
+- **`take`** - Found in: `change_log.rs`, `version.rs`
+- **`target_file_size`** - Found in: `compact_task.rs`, `compact.rs`
+- **`target_level`** - Found in: `compact_task.rs`, `compact.rs`
+- **`target_sub_level_id`** - Found in: `compact_task.rs`, `compact.rs`
+- **`task_id`** - Found in: `compact_task.rs`, `compact.rs`
+- **`task_max_sst_meta_ratio`** - Found in: `compact.rs`
+- **`task_status`** - Found in: `compact_task.rs`, `compact.rs`
+- **`task_type`** - Found in: `compact_task.rs`, `compact.rs`
+- **`test_apply_committed_index`** - Found in: `table_watermark.rs`
+- **`test_apply_new_table_watermark`** - Found in: `table_watermark.rs`
+- **`test_batch_query_epoch`** - Found in: `lib.rs`
+- **`test_bound_table_key_range`** - Found in: `key.rs`
+- **`test_clear_stale_epoch_watmermark`** - Found in: `table_watermark.rs`
+- **`test_cmp`** - Found in: `prost_key_range.rs`
+- **`test_cmp_encoded_full_key`** - Found in: `key_cmp.rs`
+- **`test_cmp_user_key_cross_format`** - Found in: `key_cmp.rs`
+- **`test_encode_decode`** - Found in: `key.rs`
+- **`test_epoch`** - Found in: `table_watermark.rs`, `key_cmp.rs`, `key.rs`
+- **`test_filter_epoch`** - Found in: `change_log.rs`
+- **`test_filter_regress_watermark`** - Found in: `table_watermark.rs`
+- **`test_full_key_concat`** - Found in: `lib.rs`
+- **`test_full_key_overlap`** - Found in: `prost_key_range.rs`
+- **`test_key_cmp`** - Found in: `key.rs`
+- **`test_key_range_compare`** - Found in: `key_range.rs`
+- **`test_merge_multiple_new_table_watermarks`** - Found in: `table_watermark.rs`
+- **`test_next_full_key`** - Found in: `key.rs`
+- **`test_object_id_decimal_max_length`** - Found in: `lib.rs`
+- **`test_prefixed_range_with_vnode`** - Found in: `key.rs`
+- **`test_prev_full_key`** - Found in: `key.rs`
+- **`test_prev_key`** - Found in: `key.rs`
+- **`test_single_vnode_range`** - Found in: `key.rs`
+- **`test_table_id`** - Found in: `table_watermark.rs`
+- **`test_truncate`** - Found in: `change_log.rs`
+- **`test_uesr_key_order`** - Found in: `key.rs`
+- **`test_watermark_index_ascending`** - Found in: `table_watermark.rs`
+- **`test_watermark_index_descending`** - Found in: `table_watermark.rs`
+- **`then_with`** - Found in: `key_cmp.rs`, `key.rs`
+- **`this_epoch`** - Found in: `change_log.rs`
+- **`time_travel`** - Found in: `lib.rs`
+- **`time_travel_table_ids`** - Found in: `time_travel.rs`
+- **`to_be`** - Found in: `key.rs`
+- **`to_be_bytes`** - Found in: `key.rs`
+- **`to_datum_ref`** - Found in: `table_watermark.rs`
+- **`to_index`** - Found in: `table_watermark.rs`, `key.rs`
+- **`to_owned`** - Found in: `lib.rs`, `key.rs`, `compact.rs`
+- **`to_prost_table_stats_map`** - Found in: `table_stats.rs`
+- **`to_protobuf`** - Found in: `table_watermark.rs`, `level.rs`, `change_log.rs`, `frontend_version.rs`, `sstable_info.rs` (and 1 more)
+- **`to_ref`** - Found in: `key.rs`
+- **`to_string`** - Found in: `lib.rs`
+- **`to_u64`** - Found in: `lib.rs`, `frontend_version.rs`
+- **`to_vec`** - Found in: `compact_task.rs`, `table_watermark.rs`, `key_cmp.rs`, `lib.rs`, `key.rs` (and 2 more)
+- **`total_compressed_size`** - Found in: `table_stats.rs`
+- **`total_file_count`** - Found in: `compact.rs`
+- **`total_file_size`** - Found in: `level.rs`, `compact.rs`, `time_travel.rs`
+- **`total_key_count`** - Found in: `compact.rs`, `table_stats.rs`, `sstable_info.rs`
+- **`total_key_size`** - Found in: `table_stats.rs`
+- **`total_uncompressed_file_size`** - Found in: `compact.rs`
+- **`total_value_size`** - Found in: `table_stats.rs`
+- **`trim_end_matches`** - Found in: `lib.rs`
+- **`trivial_move`** - Found in: `time_travel.rs`, `frontend_version.rs`, `version.rs`
+- **`truncate`** - Found in: `change_log.rs`
+- **`truncate_epoch`** - Found in: `change_log.rs`, `frontend_version.rs`, `version.rs`
+- **`try_from`** - Found in: `compact_task.rs`, `level.rs`, `sstable_info.rs`
+- **`type_alias_impl_trait`** - Found in: `lib.rs`
+- **`type_complexity`** - Found in: `table_watermark.rs`
+- **`type_name`** - Found in: `lib.rs`
+
+### U
+
+- **`UserKey`** - Found in: `key_cmp.rs`, `key.rs`, `key_range.rs`
+- **`UserKeyRange`** - Found in: `key.rs`
+- **`UserKeyRangeRef`** - Found in: `key.rs`
+- **`uncommitted_ssts`** - Found in: `lib.rs`
+- **`uncompressed_file_size`** - Found in: `level.rs`, `compact.rs`, `sstable_info.rs`
+- **`unused_variables`** - Found in: `lib.rs`
+- **`unwrap`** - Found in: `compact_task.rs`, `table_watermark.rs`, `lib.rs`, `key.rs`, `level.rs` (and 5 more)
+- **`unwrap_or`** - Found in: `compact.rs`, `change_log.rs`
+- **`unwrap_or_else`** - Found in: `key.rs`, `time_travel.rs`, `version.rs`
+- **`user_key`** - Found in: `key_cmp.rs`, `key.rs`, `key_range.rs`
+
+### V
+
+- **`Vacant`** - Found in: `table_watermark.rs`, `version.rs`
+- **`ValidationTask`** - Found in: `compact_task.rs`
+- **`VecDeque`** - Found in: `table_watermark.rs`, `change_log.rs`
+- **`VirtualNode`** - Found in: `table_watermark.rs`, `key.rs`
+- **`VnodeBitmapExt`** - Found in: `table_watermark.rs`
+- **`VnodeWatermark`** - Found in: `compact_task.rs`, `table_watermark.rs`
+- **`validation_task`** - Found in: `compact_task.rs`
+- **`value`** - Found in: `key.rs`
+- **`values`** - Found in: `compact_task.rs`, `version.rs`
+- **`values_mut`** - Found in: `time_travel.rs`
+- **`version_archive_dir`** - Found in: `lib.rs`
+- **`version_checkpoint_dir`** - Found in: `lib.rs`
+- **`version_checkpoint_path`** - Found in: `lib.rs`
+- **`version_delta`** - Found in: `version.rs`
+- **`version_delta_after`** - Found in: `version.rs`
+- **`vnode`** - Found in: `table_watermark.rs`, `key.rs`
+- **`vnode_bitmap`** - Found in: `table_watermark.rs`
+- **`vnode_count`** - Found in: `table_watermark.rs`
+- **`vnode_index`** - Found in: `table_watermark.rs`
+- **`vnode_is_set`** - Found in: `table_watermark.rs`
+- **`vnode_part`** - Found in: `key.rs`
+- **`vnode_partition_count`** - Found in: `level.rs`, `version.rs`
+- **`vnode_range`** - Found in: `key.rs`
+- **`vnode_watermark`** - Found in: `table_watermark.rs`
+- **`vnode_watermark_list`** - Found in: `table_watermark.rs`
+- **`vnode_watermarks`** - Found in: `table_watermark.rs`
+
+### W
+
+- **`WatermarkDirection`** - Found in: `table_watermark.rs`
+- **`WatermarkSerdeType`** - Found in: `compact_task.rs`, `table_watermark.rs`
+- **`WriteOptions`** - Found in: `key.rs`
+- **`wait_epoch`** - Found in: `lib.rs`
+- **`watermark`** - Found in: `table_watermark.rs`
+- **`watermark_col_in_pk`** - Found in: `table_watermark.rs`
+- **`watermark_direction`** - Found in: `table_watermark.rs`
+- **`watermark_epoch`** - Found in: `table_watermark.rs`
+- **`watermark_key`** - Found in: `table_watermark.rs`
+- **`watermark_type`** - Found in: `compact_task.rs`, `table_watermark.rs`
+- **`will`** - Found in: `key.rs`
+- **`with_capacity`** - Found in: `table_watermark.rs`, `lib.rs`, `key.rs`
+- **`worker_id`** - Found in: `compact_task.rs`
+- **`writer`** - Found in: `compact.rs`
+
+### Z
+
+- **`zeroed`** - Found in: `table_watermark.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

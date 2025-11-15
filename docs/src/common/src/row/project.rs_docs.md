@@ -1,0 +1,219 @@
+# Documentation: project.rs
+
+## File Metadata
+- **Path:** `src/common/src/row/project.rs`
+- **Type:** .rs
+- **Size:** 3171 characters, 114 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::hash::Hash;
+
+use super::Row;
+use crate::types::DatumRef;
+
+/// Row for the [`project`](super::RowExt::project) method.
+#[derive(Debug, Clone, Copy)]
+pub struct Project<'i, R> {
+    row: R,
+    indices: &'i [usize],
+}
+
+impl<R: Row> PartialEq for Project<'_, R> {
+    fn eq(&self, other: &Self) -> bool {
+        self.iter().eq(other.iter())
+    }
+}
+impl<R: Row> Eq for Project<'_, R> {}
+
+impl<R: Row> Row for Project<'_, R> {
+    #[inline]
+    fn datum_at(&self, index: usize) -> DatumRef<'_> {
+        // SAFETY: we have checked that `self.indices` are all valid in `new`.
+        unsafe { self.row.datum_at_unchecked(self.indices[index]) }
+    }
+
+    #[inline]
+    unsafe fn datum_at_unchecked(&self, index: usize) -> DatumRef<'_> {
+        unsafe {
+            self.row
+                .datum_at_unchecked(*self.indices.get_unchecked(index))
+        }
+    }
+
+    #[inline]
+    fn len(&self) -> usize {
+        self.indices.len()
+    }
+
+    #[inline]
+    fn iter(&self) -> impl ExactSizeIterator<Item = DatumRef<'_>> {
+        self.indices
+            .iter()
+            // SAFETY: we have checked that `self.indices` are all valid in `new`.
+            .map(|&i| unsafe { self.row.datum_at_unchecked(i) })
+    }
+}
+
+impl<'i, R: Row> Project<'i, R> {
+    pub(crate) fn new(row: R, indices: &'i [usize]) -> Self {
+        if let Some(index) = indices.iter().find(|&&i| i >= row.len()) {
+            panic!(
+                "index {} out of bounds for row of length {}, row {:?}",
+                index,
+                row.len(),
+                row
+            );
+        }
+        Self { row, indices }
+    }
+
+    pub fn row(&self) -> &R {
+        &self.row
+    }
+}
+
+impl<R: Row> Hash for Project<'_, R> {
+    fn hash<H: std::hash::Hasher>(&self, state: &mut H) {
+        self.hash_datums_into(state);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::row::{OwnedRow, RowExt};
+    use crate::types::{ScalarImpl, ScalarRefImpl};
+
+    #[test]
+    fn test_project_row() {
+        let r0 = OwnedRow::new((0..=8).map(|i| Some(ScalarImpl::Int64(i))).collect());
+        let indices = vec![1, 1, 4, 5, 1, 4];
+
+        let r_expected = OwnedRow::new(
+            indices
+                .iter()
+                .map(|&i| Some(ScalarImpl::Int64(i as _)))
+                .collect(),
+        );
+
+        let r = r0.project(&indices);
+        assert_eq!(r.len(), 6);
+        assert!(r.iter().eq(r_expected.iter()));
+
+        for (i, &v) in indices.iter().enumerate() {
+            assert_eq!(r.datum_at(i), Some(ScalarRefImpl::Int64(v as _)));
+        }
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`project.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 114
+- Total characters: 3171
+- Identifiers found: 32
+
+### Extracted Identifiers
+
+The following 32 identifiers were extracted from this file:
+
+- `DatumRef`
+- `ExactSizeIterator`
+- `Int64`
+- `OwnedRow`
+- `PartialEq`
+- `Project`
+- `RisingWave`
+- `RowExt`
+- `ScalarImpl`
+- `ScalarRefImpl`
+- `Some`
+- `assert_eq`
+- `cfg`
+- `collect`
+- `datum_at`
+- `datum_at_unchecked`
+- `derive`
+- `enumerate`
+- `find`
+- `for`
+- `get_unchecked`
+- `hash`
+- `hash_datums_into`
+- `iter`
+- `len`
+- `map`
+- `new`
+- `project`
+- `pub`
+- `r_expected`
+- `row`
+- `test_project_row`
+
+## Code Structure
+
+### Functions/Methods (9 found)
+
+- `eq()`
+- `datum_at()`
+- `datum_at_unchecked()`
+- `len()`
+- `iter()`
+- `new()`
+- `row()`
+- `hash()`
+- `test_project_row()`
+
+### Types/Classes (1 found)
+
+- `Project`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

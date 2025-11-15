@@ -1,0 +1,888 @@
+# Keyword Index: sstable
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 802
+
+## Keywords (A-Z)
+
+### A
+
+- **`AsMut`** - Found in: `bloom.rs`
+- **`AsRef`** - Found in: `bloom.rs`, `mod.rs`
+- **`AsReport`** - Found in: `forward_sstable_iterator.rs`
+- **`add`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs` (and 2 more)
+- **`add_for_test`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`add_full_key`** - Found in: `multi_builder.rs`
+- **`add_full_key_for_test`** - Found in: `multi_builder.rs`
+- **`add_impl`** - Found in: `builder.rs`
+- **`add_key`** - Found in: `bloom.rs`, `xor_filter.rs`, `builder.rs`, `filter.rs`
+- **`add_key_counts`** - Found in: `builder.rs`
+- **`add_raw_block`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`add_raw_data`** - Found in: `xor_filter.rs`, `builder.rs`, `filter.rs`
+- **`advance`** - Found in: `xor_filter.rs`, `utils.rs`
+- **`all_key_to_test`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`allow`** - Found in: `bloom.rs`, `multi_builder.rs`, `block.rs`
+- **`allow_split`** - Found in: `multi_builder.rs`
+- **`approximate_building_memory`** - Found in: `bloom.rs`, `xor_filter.rs`, `filter.rs`
+- **`approximate_len`** - Found in: `bloom.rs`, `xor_filter.rs`, `builder.rs`, `filter.rs`, `block.rs`
+- **`as_bytes`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs` (and 2 more)
+- **`as_mut`** - Found in: `bloom.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `multi_builder.rs`
+- **`as_ptr`** - Found in: `utils.rs`
+- **`as_ref`** - Found in: `bloom.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 3 more)
+- **`as_report`** - Found in: `forward_sstable_iterator.rs`
+- **`as_secs`** - Found in: `builder.rs`
+- **`as_slice`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`assert_bytes_eq`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`assert_eq`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 5 more)
+- **`assmut_serde`** - Found in: `block.rs`
+- **`async_trait`** - Found in: `writer.rs`, `multi_builder.rs`
+- **`avg_key_size`** - Found in: `builder.rs`
+- **`avg_value_size`** - Found in: `builder.rs`
+- **`await_tree`** - Found in: `forward_sstable_iterator.rs`, `multi_builder.rs`
+
+### B
+
+- **`BackwardSstableIterator`** - Found in: `backward_sstable_iterator.rs`
+- **`BatchSstableWriter`** - Found in: `writer.rs`
+- **`BatchSstableWriterFactory`** - Found in: `writer.rs`
+- **`BatchUploadWriter`** - Found in: `writer.rs`, `multi_builder.rs`
+- **`BitSlice`** - Found in: `bloom.rs`
+- **`BitSliceMut`** - Found in: `bloom.rs`
+- **`BitXor`** - Found in: `bloom.rs`, `mod.rs`
+- **`Block`** - Found in: `block.rs`
+- **`BlockBasedXor16Filter`** - Found in: `xor_filter.rs`
+- **`BlockBuilder`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`BlockBuilderOptions`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`BlockHolder`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`BlockIterator`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `block_iterator.rs` (and 1 more)
+- **`BlockMeta`** - Found in: `writer.rs`, `xor_filter.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs`
+- **`BlockStream`** - Found in: `forward_sstable_iterator.rs`
+- **`BlockXor16`** - Found in: `xor_filter.rs`
+- **`BlockedXor16FilterBuilder`** - Found in: `xor_filter.rs`
+- **`BloomFilterBuilder`** - Found in: `bloom.rs`, `mod.rs`
+- **`BloomFilterReader`** - Found in: `bloom.rs`
+- **`BloomFilterType`** - Found in: `builder.rs`
+- **`BufMut`** - Found in: `bloom.rs`, `xor_filter.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`BytesMut`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`backward_sstable_iterator`** - Found in: `mod.rs`
+- **`batch_uploader_writer`** - Found in: `writer.rs`
+- **`bi_direction_seek`** - Found in: `block_iterator.rs`
+- **`bit_len`** - Found in: `bloom.rs`
+- **`bit_pos`** - Found in: `bloom.rs`
+- **`bits_per_key`** - Found in: `bloom.rs`
+- **`bitxor`** - Found in: `bloom.rs`, `mod.rs`
+- **`block`** - Found in: `mod.rs`
+- **`block_builder`** - Found in: `builder.rs`
+- **`block_cache`** - Found in: `writer.rs`
+- **`block_capacity`** - Found in: `writer.rs`, `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`block_count`** - Found in: `xor_filter.rs`, `backward_sstable_iterator.rs`, `mod.rs`
+- **`block_data`** - Found in: `writer.rs`
+- **`block_end_idx_inclusive`** - Found in: `forward_sstable_iterator.rs`
+- **`block_filter`** - Found in: `xor_filter.rs`
+- **`block_id`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`block_idx`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`block_index`** - Found in: `xor_filter.rs`, `mod.rs`
+- **`block_info`** - Found in: `writer.rs`
+- **`block_iter`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`block_iterator`** - Found in: `mod.rs`
+- **`block_length`** - Found in: `xor_filter.rs`
+- **`block_meta`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs`
+- **`block_meta_count`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `mod.rs`
+- **`block_metas`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 1 more)
+- **`block_metas_len`** - Found in: `mod.rs`
+- **`block_seek`** - Found in: `forward_sstable_iterator.rs`
+- **`block_size`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`block_size_kb`** - Found in: `builder.rs`
+- **`block_size_vec`** - Found in: `builder.rs`
+- **`block_start_idx_inclusive`** - Found in: `forward_sstable_iterator.rs`
+- **`block_stream`** - Found in: `forward_sstable_iterator.rs`
+- **`block_table_id`** - Found in: `builder.rs`
+- **`bloom_bits_per_key`** - Found in: `bloom.rs`
+- **`bloom_false_positive`** - Found in: `bloom.rs`, `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`bloom_filter`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`bloom_filter_kind`** - Found in: `builder.rs`
+- **`bloom_filter_size`** - Found in: `builder.rs`
+- **`buf_len`** - Found in: `block.rs`
+- **`buf_reserve_size`** - Found in: `block.rs`
+- **`build`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`build_block`** - Found in: `builder.rs`
+- **`build_from_xor16`** - Found in: `xor_filter.rs`
+- **`build_iterator_for_test`** - Found in: `block_iterator.rs`
+- **`builder_factory`** - Found in: `multi_builder.rs`
+- **`builder_output`** - Found in: `multi_builder.rs`
+- **`byte`** - Found in: `xor_filter.rs`
+- **`bytes_diff_below_max_key_length`** - Found in: `block.rs`, `utils.rs`
+
+### C
+
+- **`CachePolicy`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 2 more)
+- **`CapacitySplitTableBuilder`** - Found in: `multi_builder.rs`
+- **`CompactionCatalogAgent`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`CompactionCatalogAgentRef`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`CompactorMetrics`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`CompressionAlgorithm`** - Found in: `builder.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`cache_policy`** - Found in: `forward_sstable_iterator.rs`, `mod.rs`
+- **`calculate_block_idx_by_key`** - Found in: `forward_sstable_iterator.rs`
+- **`calculate_block_info`** - Found in: `mod.rs`
+- **`capacity`** - Found in: `writer.rs`, `block.rs`
+- **`capacity_hint`** - Found in: `writer.rs`, `xor_filter.rs`, `multi_builder.rs`
+- **`ceil`** - Found in: `bloom.rs`
+- **`cfg`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 5 more)
+- **`change`** - Found in: `block.rs`
+- **`check_hash`** - Found in: `bloom.rs`
+- **`check_switch_builder`** - Found in: `multi_builder.rs`
+- **`checked_add`** - Found in: `builder.rs`
+- **`checked_into_u32`** - Found in: `builder.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`checked_sub`** - Found in: `builder.rs`
+- **`checksum`** - Found in: `mod.rs`, `block.rs`
+- **`checksum_mismatch`** - Found in: `utils.rs`
+- **`clamp`** - Found in: `bloom.rs`
+- **`clear`** - Found in: `bloom.rs`, `xor_filter.rs`, `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`clone`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 4 more)
+- **`cmp`** - Found in: `xor_filter.rs`, `backward_sstable_iterator.rs`, `block_iterator.rs`
+- **`collect`** - Found in: `bloom.rs`, `builder.rs`
+- **`collect_local_statistic`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`collect_vec`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`compaction_catalog_agent_ref`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`compaction_catalog_manager`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`compaction_group`** - Found in: `builder.rs`
+- **`compactor_max_sst_size`** - Found in: `builder.rs`
+- **`compactor_metrics`** - Found in: `multi_builder.rs`
+- **`compare_encoded_full_key`** - Found in: `block.rs`
+- **`compress`** - Found in: `block.rs`
+- **`compress_block`** - Found in: `block.rs`
+- **`compress_buf`** - Found in: `block.rs`
+- **`compress_writer`** - Found in: `block.rs`
+- **`compressed_data`** - Found in: `block.rs`
+- **`compression_algorithm`** - Found in: `builder.rs`, `block.rs`
+- **`concat`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`concurrent_upload_join_handle`** - Found in: `multi_builder.rs`
+- **`concurrent_uploading_sst_count`** - Found in: `multi_builder.rs`
+- **`construct_full_key_struct_for_test`** - Found in: `block_iterator.rs`, `block.rs`
+- **`consume_budget`** - Found in: `forward_sstable_iterator.rs`
+- **`contains`** - Found in: `xor_filter.rs`
+- **`contains_key`** - Found in: `multi_builder.rs`
+- **`copy_from_slice`** - Found in: `block.rs`
+- **`could_switch_block`** - Found in: `builder.rs`
+- **`count`** - Found in: `mod.rs`
+- **`create`** - Found in: `bloom.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `filter.rs`
+- **`create_sst_writer`** - Found in: `writer.rs`, `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`create_streaming_uploader`** - Found in: `writer.rs`
+- **`cur_idx`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`current_block_size`** - Found in: `builder.rs`
+- **`current_builder`** - Found in: `multi_builder.rs`
+- **`current_table_id`** - Found in: `block.rs`
+
+### D
+
+- **`Direction`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`Dummy`** - Found in: `builder.rs`
+- **`DummyFilterKeyExtractor`** - Found in: `builder.rs`
+- **`data`** - Found in: `block_iterator.rs`, `block.rs`
+- **`data_checksum`** - Found in: `utils.rs`
+- **`data_len`** - Found in: `writer.rs`, `builder.rs`, `block.rs`
+- **`data_upload_err`** - Found in: `writer.rs`
+- **`dead_code`** - Found in: `bloom.rs`
+- **`debug_assert`** - Found in: `multi_builder.rs`, `block.rs`
+- **`debug_assert_eq`** - Found in: `block.rs`
+- **`debug_assertions`** - Found in: `block.rs`
+- **`debug_struct`** - Found in: `mod.rs`, `block.rs`
+- **`debug_valid`** - Found in: `block.rs`
+- **`dec_epoch`** - Found in: `multi_builder.rs`
+- **`decode`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 4 more)
+- **`decode_error`** - Found in: `block.rs`, `utils.rs`
+- **`decode_from_raw`** - Found in: `block.rs`
+- **`decode_from_v1`** - Found in: `mod.rs`
+- **`decode_length_prefixed`** - Found in: `mod.rs`
+- **`decode_prefix_at`** - Found in: `block_iterator.rs`
+- **`decode_with_copy`** - Found in: `block.rs`
+- **`decoded_meta`** - Found in: `mod.rs`
+- **`dedup`** - Found in: `xor_filter.rs`
+- **`default`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 4 more)
+- **`default_builder_opt_for_test`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs`
+- **`derive`** - Found in: `bloom.rs`, `builder.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`deserialize`** - Found in: `mod.rs`, `block.rs`
+- **`dest_key`** - Found in: `forward_sstable_iterator.rs`
+- **`diff_key`** - Found in: `block.rs`
+- **`diff_key_range`** - Found in: `block_iterator.rs`, `block.rs`
+- **`dist_key`** - Found in: `mod.rs`, `filter.rs`
+- **`dist_key_hash`** - Found in: `mod.rs`
+- **`div_ceil`** - Found in: `bloom.rs`
+- **`div_rem`** - Found in: `multi_builder.rs`
+- **`drop`** - Found in: `block_iterator.rs`
+- **`dummy`** - Found in: `multi_builder.rs`
+- **`duration_since`** - Found in: `builder.rs`
+
+### E
+
+- **`EncoderBuilder`** - Found in: `block.rs`
+- **`EpochExt`** - Found in: `multi_builder.rs`
+- **`EpochWithGap`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`Err`** - Found in: `forward_sstable_iterator.rs`, `mod.rs`, `utils.rs`
+- **`Error`** - Found in: `utils.rs`
+- **`Excluded`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`
+- **`efficiency`** - Found in: `block.rs`
+- **`encode`** - Found in: `xor_filter.rs`, `builder.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`encode_error`** - Found in: `block.rs`
+- **`encode_into`** - Found in: `builder.rs`
+- **`encode_into_without_table_id`** - Found in: `block.rs`
+- **`encode_length_prefixed`** - Found in: `mod.rs`
+- **`encode_to`** - Found in: `writer.rs`, `mod.rs`
+- **`encode_to_bytes`** - Found in: `writer.rs`, `mod.rs`
+- **`encoded_len`** - Found in: `builder.rs`
+- **`encoded_size`** - Found in: `builder.rs`, `mod.rs`
+- **`encoding_value`** - Found in: `block.rs`
+- **`end_idx`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`end_key`** - Found in: `forward_sstable_iterator.rs`
+- **`end_pos`** - Found in: `xor_filter.rs`
+- **`entry`** - Found in: `block.rs`
+- **`entry_count`** - Found in: `block.rs`
+- **`entry_len`** - Found in: `block_iterator.rs`, `block.rs`
+- **`enumerate`** - Found in: `writer.rs`
+- **`epoch`** - Found in: `block.rs`
+- **`epoch_count`** - Found in: `xor_filter.rs`, `builder.rs`
+- **`epoch_set`** - Found in: `builder.rs`
+- **`epoch_with_gap`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `block.rs`
+- **`estimate_size`** - Found in: `xor_filter.rs`, `mod.rs`
+- **`estimated_size`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`event_key`** - Found in: `mod.rs`
+- **`events`** - Found in: `mod.rs`
+- **`exclude_left_key_flag`** - Found in: `mod.rs`
+- **`expect`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 1 more)
+- **`expected_false_positive_rate`** - Found in: `bloom.rs`
+- **`extend`** - Found in: `writer.rs`, `xor_filter.rs`
+- **`extend_from_slice`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs` (and 2 more)
+- **`extract`** - Found in: `builder.rs`
+- **`extract_key`** - Found in: `builder.rs`
+
+### F
+
+- **`Fill`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`Filter`** - Found in: `multi_builder.rs`
+- **`FilterBuilder`** - Found in: `bloom.rs`, `xor_filter.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs` (and 1 more)
+- **`FilterKeyExtractorImpl`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`FnMut`** - Found in: `block.rs`
+- **`FullKey`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 3 more)
+- **`FullKeyFilterKeyExtractor`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`FuturesUnordered`** - Found in: `multi_builder.rs`
+- **`fail_point`** - Found in: `writer.rs`
+- **`false_positive_rate`** - Found in: `bloom.rs`
+- **`false_positive_rate_case`** - Found in: `bloom.rs`
+- **`fetch_add`** - Found in: `multi_builder.rs`
+- **`field`** - Found in: `mod.rs`, `block.rs`
+- **`file_size`** - Found in: `builder.rs`
+- **`fill`** - Found in: `writer.rs`
+- **`fill_with_range`** - Found in: `block_iterator.rs`
+- **`filter_builder`** - Found in: `builder.rs`
+- **`filter_data`** - Found in: `builder.rs`, `mod.rs`, `multi_builder.rs`
+- **`filter_reader`** - Found in: `xor_filter.rs`, `mod.rs`
+- **`finalize_last_table_stats`** - Found in: `builder.rs`
+- **`finish`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `builder.rs`, `mod.rs` (and 3 more)
+- **`first`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`fmt`** - Found in: `mod.rs`, `block.rs`
+- **`for`** - Found in: `writer.rs`, `xor_filter.rs`
+- **`for_each`** - Found in: `xor_filter.rs`
+- **`for_large_query`** - Found in: `mod.rs`
+- **`for_test`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`, `block_iterator.rs` (and 1 more)
+- **`forward_sstable_iterator`** - Found in: `mod.rs`
+- **`freeze`** - Found in: `block.rs`
+- **`from`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 6 more)
+- **`from_be_bytes`** - Found in: `block.rs`
+- **`from_index`** - Found in: `multi_builder.rs`
+- **`from_iter`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`from_owned_block`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`from_read_options`** - Found in: `mod.rs`
+- **`from_slice`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`from_slice_without_table_id`** - Found in: `block_iterator.rs`
+- **`from_user_key`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`from_utf8`** - Found in: `forward_sstable_iterator.rs`
+- **`full_key`** - Found in: `builder.rs`, `multi_builder.rs`, `block.rs`
+- **`full_probe_key`** - Found in: `block_iterator.rs`
+
+### G
+
+- **`gen_default_test_sstable`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`gen_test_sstable_data`** - Found in: `mod.rs`
+- **`gen_test_sstable_impl`** - Found in: `builder.rs`
+- **`gen_test_sstable_info`** - Found in: `forward_sstable_iterator.rs`
+- **`gen_test_sstable_with_table_ids`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`get`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `multi_builder.rs`, `block.rs`
+- **`get2`** - Found in: `block.rs`
+- **`get_algorithm`** - Found in: `block.rs`
+- **`get_bit`** - Found in: `bloom.rs`
+- **`get_block_raw_filter`** - Found in: `xor_filter.rs`
+- **`get_block_response`** - Found in: `xor_filter.rs`
+- **`get_fn`** - Found in: `block.rs`
+- **`get_last_key`** - Found in: `block.rs`
+- **`get_length_prefixed_slice`** - Found in: `mod.rs`, `utils.rs`
+- **`get_memory_usage`** - Found in: `writer.rs`
+- **`get_mut`** - Found in: `builder.rs`
+- **`get_raw_data`** - Found in: `bloom.rs`
+- **`get_sst`** - Found in: `writer.rs`
+- **`get_sst_data_path`** - Found in: `writer.rs`
+- **`get_u16`** - Found in: `block.rs`
+- **`get_u16_le`** - Found in: `xor_filter.rs`
+- **`get_u32`** - Found in: `block.rs`
+- **`get_u32_le`** - Found in: `xor_filter.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`get_u64_le`** - Found in: `xor_filter.rs`, `mod.rs`, `block.rs`
+- **`get_u8`** - Found in: `mod.rs`, `block.rs`, `utils.rs`
+- **`get_unchecked`** - Found in: `utils.rs`
+- **`get_vnode_id`** - Found in: `multi_builder.rs`
+
+### H
+
+- **`HashMap`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`HashSet`** - Found in: `mod.rs`
+- **`HummockEpoch`** - Found in: `builder.rs`, `mod.rs`
+- **`HummockError`** - Found in: `mod.rs`, `multi_builder.rs`, `block.rs`, `utils.rs`
+- **`HummockIterator`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`HummockResult`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 3 more)
+- **`HummockSstableObjectId`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`HummockValue`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 1 more)
+- **`HybridCacheProperties`** - Found in: `writer.rs`
+- **`has_bloom_filter`** - Found in: `builder.rs`, `mod.rs`
+- **`hash_for_bloom_filter`** - Found in: `xor_filter.rs`, `builder.rs`, `mod.rs`
+- **`hash_for_bloom_filter_u32`** - Found in: `bloom.rs`, `mod.rs`
+- **`hit_cache`** - Found in: `forward_sstable_iterator.rs`
+- **`hitmap`** - Found in: `block_iterator.rs`, `block.rs`
+
+### I
+
+- **`InMemWriter`** - Found in: `writer.rs`
+- **`Included`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `builder.rs`
+- **`InstrumentAwait`** - Found in: `forward_sstable_iterator.rs`, `multi_builder.rs`
+- **`inc_num_pending_write_io`** - Found in: `multi_builder.rs`
+- **`inc_ssts_sealed`** - Found in: `multi_builder.rs`
+- **`index_data_len`** - Found in: `block.rs`
+- **`index_key_vec`** - Found in: `block.rs`
+- **`init_block_prefetch_range`** - Found in: `forward_sstable_iterator.rs`
+- **`inline`** - Found in: `mod.rs`
+- **`inner`** - Found in: `builder.rs`
+- **`inner_test_compressed`** - Found in: `block.rs`
+- **`inner_test_forward_iterator`** - Found in: `forward_sstable_iterator.rs`
+- **`input_table_id`** - Found in: `block.rs`
+- **`insert`** - Found in: `writer.rs`, `builder.rs`
+- **`insert_meta_cache`** - Found in: `writer.rs`
+- **`insert_with_properties`** - Found in: `writer.rs`
+- **`instrument_await`** - Found in: `forward_sstable_iterator.rs`, `multi_builder.rs`
+- **`into`** - Found in: `writer.rs`, `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`into_boxed_slice`** - Found in: `xor_filter.rs`
+- **`into_inner`** - Found in: `block.rs`
+- **`into_iter`** - Found in: `bloom.rs`, `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 1 more)
+- **`into_user_value`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`invalid_format_version`** - Found in: `mod.rs`
+- **`invalidate`** - Found in: `block_iterator.rs`
+- **`is_block_based_filter`** - Found in: `xor_filter.rs`
+- **`is_block_full`** - Found in: `builder.rs`
+- **`is_delete`** - Found in: `builder.rs`
+- **`is_empty`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `builder.rs`, `mod.rs` (and 2 more)
+- **`is_exclude_left_key`** - Found in: `mod.rs`
+- **`is_kv_count_too_large`** - Found in: `xor_filter.rs`
+- **`is_new_table`** - Found in: `builder.rs`
+- **`is_new_user_key`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`is_none`** - Found in: `forward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`
+- **`is_ok`** - Found in: `forward_sstable_iterator.rs`
+- **`is_some`** - Found in: `multi_builder.rs`
+- **`is_some_and`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`is_valid`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `block_iterator.rs` (and 1 more)
+- **`iter`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 1 more)
+- **`iter_util`** - Found in: `writer.rs`
+- **`iterator_test_key_of`** - Found in: `mod.rs`
+
+### J
+
+- **`JoinHandle`** - Found in: `writer.rs`, `multi_builder.rs`
+- **`join_handle`** - Found in: `writer.rs`
+
+### K
+
+- **`KeyComparator`** - Found in: `block.rs`
+- **`KeyPayloadType`** - Found in: `mod.rs`
+- **`KeyPrefix`** - Found in: `block_iterator.rs`, `block.rs`
+- **`KeyRange`** - Found in: `builder.rs`
+- **`k_type`** - Found in: `block.rs`
+- **`key`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `block_iterator.rs` (and 1 more)
+- **`key_count`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`key_hash_entries`** - Found in: `bloom.rs`, `xor_filter.rs`
+- **`key_len_type`** - Found in: `block_iterator.rs`, `block.rs`
+- **`key_part`** - Found in: `forward_sstable_iterator.rs`
+- **`key_range`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`key_ref`** - Found in: `builder.rs`
+- **`key_vnode`** - Found in: `multi_builder.rs`
+- **`kv_count`** - Found in: `xor_filter.rs`
+- **`kv_iter`** - Found in: `forward_sstable_iterator.rs`
+- **`kv_pairs`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+
+### L
+
+- **`LenType`** - Found in: `block_iterator.rs`, `block.rs`
+- **`LocalHitmap`** - Found in: `block_iterator.rs`
+- **`LocalSstableInfo`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`LocalTableBuilderFactory`** - Found in: `multi_builder.rs`
+- **`large_key`** - Found in: `block.rs`
+- **`large_key_value_len`** - Found in: `builder.rs`
+- **`large_value_len`** - Found in: `builder.rs`
+- **`largest_key`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 1 more)
+- **`largest_vnode_in_current_partition`** - Found in: `multi_builder.rs`
+- **`last`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `block.rs`
+- **`last_full_key`** - Found in: `builder.rs`
+- **`last_key`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `block.rs`
+- **`last_key_len_type`** - Found in: `block_iterator.rs`, `block.rs`
+- **`last_modified`** - Found in: `builder.rs`
+- **`last_mut`** - Found in: `builder.rs`
+- **`last_table_id`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`last_table_stats`** - Found in: `builder.rs`
+- **`last_value_len_type`** - Found in: `block_iterator.rs`, `block.rs`
+- **`left_user_key`** - Found in: `mod.rs`
+- **`len`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 6 more)
+- **`len_type`** - Found in: `block.rs`
+- **`len_without_is_empty`** - Found in: `block.rs`
+- **`let`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 2 more)
+- **`level`** - Found in: `block.rs`
+
+### M
+
+- **`MemoryLimiter`** - Found in: `bloom.rs`, `xor_filter.rs`, `builder.rs`, `multi_builder.rs`, `filter.rs`
+- **`MemoryTracker`** - Found in: `writer.rs`
+- **`MonotonicDeleteEvent`** - Found in: `mod.rs`
+- **`Multi`** - Found in: `builder.rs`
+- **`MultiFilterKeyExtractor`** - Found in: `builder.rs`
+- **`macro_rules`** - Found in: `multi_builder.rs`, `block.rs`
+- **`magic`** - Found in: `mod.rs`
+- **`magic_mismatch`** - Found in: `mod.rs`
+- **`map`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 3 more)
+- **`map_err`** - Found in: `writer.rs`, `multi_builder.rs`, `block.rs`
+- **`max`** - Found in: `bloom.rs`
+- **`max_epoch`** - Found in: `builder.rs`
+- **`max_preload_retry_times`** - Found in: `forward_sstable_iterator.rs`, `mod.rs`
+- **`max_sst_size`** - Found in: `builder.rs`
+- **`may_exist`** - Found in: `xor_filter.rs`
+- **`may_match`** - Found in: `bloom.rs`, `xor_filter.rs`, `mod.rs`
+- **`may_match_hash`** - Found in: `builder.rs`, `mod.rs`
+- **`medium_key`** - Found in: `block.rs`
+- **`memory_limit`** - Found in: `bloom.rs`, `xor_filter.rs`
+- **`memory_limiter`** - Found in: `bloom.rs`, `xor_filter.rs`, `builder.rs`, `filter.rs`
+- **`meta_encode_size`** - Found in: `builder.rs`
+- **`meta_encoded_size`** - Found in: `builder.rs`
+- **`meta_offset`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`meta_size`** - Found in: `builder.rs`
+- **`method`** - Found in: `block.rs`
+- **`min`** - Found in: `builder.rs`, `block_iterator.rs`, `utils.rs`
+- **`min_block_size`** - Found in: `builder.rs`
+- **`min_epoch`** - Found in: `builder.rs`
+- **`mock_sst_writer`** - Found in: `builder.rs`
+- **`mock_sstable_store`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`
+- **`monotonic_tombstone_event`** - Found in: `mod.rs`
+- **`monotonic_tombstone_events`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`monotonic_tombstone_events_len`** - Found in: `mod.rs`
+- **`multi_builder`** - Found in: `writer.rs`, `mod.rs`
+- **`must_iterated_end_user_key`** - Found in: `forward_sstable_iterator.rs`, `mod.rs`
+- **`must_match`** - Found in: `xor_filter.rs`
+- **`must_require_memory`** - Found in: `bloom.rs`, `xor_filter.rs`
+
+### N
+
+- **`NotFill`** - Found in: `writer.rs`, `builder.rs`, `multi_builder.rs`
+- **`n_index`** - Found in: `block.rs`
+- **`n_restarts`** - Found in: `block.rs`
+- **`need_flush`** - Found in: `multi_builder.rs`
+- **`need_seal_current`** - Found in: `multi_builder.rs`
+- **`new`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 5 more)
+- **`new_epoch`** - Found in: `mod.rs`
+- **`new_from_epoch`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`new_restart_point_index`** - Found in: `block_iterator.rs`
+- **`new_vnode_partition_count`** - Found in: `multi_builder.rs`
+- **`new_without_len`** - Found in: `block.rs`
+- **`next`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs` (and 2 more)
+- **`next_block`** - Found in: `forward_sstable_iterator.rs`
+- **`next_block_index`** - Found in: `forward_sstable_iterator.rs`
+- **`next_id`** - Found in: `multi_builder.rs`
+- **`next_inner`** - Found in: `block_iterator.rs`
+- **`next_offset`** - Found in: `block_iterator.rs`
+- **`next_to_start_idx`** - Found in: `forward_sstable_iterator.rs`
+- **`next_u64`** - Found in: `xor_filter.rs`
+- **`next_until_key`** - Found in: `block_iterator.rs`
+- **`next_until_prev_offset`** - Found in: `block_iterator.rs`
+- **`non_camel_case_types`** - Found in: `block.rs`
+- **`now`** - Found in: `builder.rs`
+- **`num_integer`** - Found in: `multi_builder.rs`
+
+### O
+
+- **`ObjectStreamingUploader`** - Found in: `writer.rs`
+- **`OrderedRowSerde`** - Found in: `builder.rs`
+- **`Output`** - Found in: `writer.rs`
+- **`object_id`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`object_uploader`** - Found in: `writer.rs`
+- **`observe`** - Found in: `builder.rs`
+- **`offset`** - Found in: `builder.rs`, `mod.rs`
+- **`open_builder`** - Found in: `multi_builder.rs`
+- **`origin_offset`** - Found in: `block_iterator.rs`
+- **`output_data`** - Found in: `writer.rs`
+- **`overlap_len`** - Found in: `block_iterator.rs`, `block.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `mod.rs`, `block.rs`, `utils.rs`
+- **`PointRange`** - Found in: `mod.rs`
+- **`Put`** - Found in: `builder.rs`
+- **`partition_point`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `block.rs`
+- **`powi`** - Found in: `bloom.rs`
+- **`prefetch_blocks`** - Found in: `forward_sstable_iterator.rs`
+- **`prefetch_for_large_query`** - Found in: `forward_sstable_iterator.rs`, `mod.rs`
+- **`prefetch_options`** - Found in: `mod.rs`
+- **`preload_end_block_idx`** - Found in: `forward_sstable_iterator.rs`
+- **`preload_retry_times`** - Found in: `forward_sstable_iterator.rs`
+- **`preload_stream`** - Found in: `forward_sstable_iterator.rs`
+- **`preset_key_count`** - Found in: `bloom.rs`
+- **`prev`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `block_iterator.rs`
+- **`prev_inner`** - Found in: `block_iterator.rs`
+- **`prev_until_key`** - Found in: `block_iterator.rs`
+- **`primary_key`** - Found in: `block.rs`
+- **`probe_key`** - Found in: `block_iterator.rs`
+- **`pub`** - Found in: `builder.rs`
+- **`pure_epoch`** - Found in: `builder.rs`, `block.rs`
+- **`push`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `builder.rs`, `mod.rs` (and 2 more)
+- **`put`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 2 more)
+- **`put2`** - Found in: `block.rs`
+- **`put_fn`** - Found in: `block.rs`
+- **`put_length_prefixed_slice`** - Found in: `mod.rs`, `utils.rs`
+- **`put_slice`** - Found in: `xor_filter.rs`, `block.rs`, `utils.rs`
+- **`put_sst_data`** - Found in: `writer.rs`
+- **`put_u16`** - Found in: `block.rs`
+- **`put_u16_le`** - Found in: `xor_filter.rs`
+- **`put_u32`** - Found in: `block.rs`
+- **`put_u32_le`** - Found in: `xor_filter.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`put_u64_le`** - Found in: `xor_filter.rs`, `mod.rs`, `block.rs`
+- **`put_u8`** - Found in: `bloom.rs`, `xor_filter.rs`, `mod.rs`, `block.rs`, `utils.rs`
+
+### R
+
+- **`ReadOptions`** - Found in: `mod.rs`
+- **`RestartPoint`** - Found in: `block_iterator.rs`, `block.rs`
+- **`RisingWave`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 7 more)
+- **`RngCore`** - Found in: `xor_filter.rs`
+- **`range_delete_backward_compatibility_serde_struct`** - Found in: `mod.rs`
+- **`range_tombstone_count`** - Found in: `builder.rs`
+- **`ratio`** - Found in: `block.rs`
+- **`raw`** - Found in: `block.rs`
+- **`raw_key`** - Found in: `builder.rs`
+- **`raw_value`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`reach_capacity`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`read_block_meta_range`** - Found in: `backward_sstable_iterator.rs`
+- **`read_bound`** - Found in: `xor_filter.rs`
+- **`read_options`** - Found in: `forward_sstable_iterator.rs`, `mod.rs`
+- **`read_size`** - Found in: `block.rs`
+- **`read_table_id_range`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`read_to_end`** - Found in: `block.rs`
+- **`read_u32`** - Found in: `utils.rs`
+- **`read_u64`** - Found in: `utils.rs`
+- **`read_unaligned`** - Found in: `utils.rs`
+- **`reader`** - Found in: `block.rs`
+- **`recent_filter`** - Found in: `writer.rs`
+- **`register`** - Found in: `builder.rs`
+- **`report`** - Found in: `block_iterator.rs`
+- **`report_stats`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`require_memory`** - Found in: `multi_builder.rs`
+- **`resize`** - Found in: `bloom.rs`, `builder.rs`
+- **`restart_count`** - Found in: `block.rs`
+- **`restart_interval`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`, `block.rs`
+- **`restart_point`** - Found in: `block_iterator.rs`, `block.rs`
+- **`restart_point_index`** - Found in: `block_iterator.rs`
+- **`restart_point_len`** - Found in: `block_iterator.rs`, `block.rs`
+- **`restart_points`** - Found in: `block.rs`
+- **`restart_points_buf`** - Found in: `block.rs`
+- **`restart_points_len`** - Found in: `block.rs`
+- **`restart_points_type_index`** - Found in: `block.rs`
+- **`restart_points_type_index_buf`** - Found in: `block.rs`
+- **`restart_points_type_index_len`** - Found in: `block.rs`
+- **`restart_points_type_indices`** - Found in: `block.rs`
+- **`restart_points_type_indics`** - Found in: `block.rs`
+- **`restarts_end`** - Found in: `block.rs`
+- **`result_buf`** - Found in: `block.rs`
+- **`rev`** - Found in: `backward_sstable_iterator.rs`
+- **`rewind`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`right_exclusive`** - Found in: `builder.rs`
+- **`risingwave_common`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 4 more)
+- **`risingwave_hummock_sdk`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 5 more)
+- **`risingwave_object_store`** - Found in: `writer.rs`
+- **`risingwave_pb`** - Found in: `builder.rs`
+- **`rng`** - Found in: `xor_filter.rs`
+- **`rotate_left`** - Found in: `bloom.rs`
+- **`row_serde`** - Found in: `builder.rs`
+
+### S
+
+- **`SeedableRng`** - Found in: `writer.rs`
+- **`SeqCst`** - Found in: `multi_builder.rs`
+- **`SerdeSstable`** - Found in: `mod.rs`
+- **`Some`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs` (and 1 more)
+- **`SpanExt`** - Found in: `forward_sstable_iterator.rs`, `multi_builder.rs`
+- **`Sstable`** - Found in: `mod.rs`
+- **`SstableBlockIndex`** - Found in: `writer.rs`
+- **`SstableBuilder`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`SstableBuilderOptions`** - Found in: `writer.rs`, `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`SstableBuilderOutput`** - Found in: `builder.rs`
+- **`SstableBuilderOutputStats`** - Found in: `builder.rs`
+- **`SstableInfo`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`SstableInfoInner`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`SstableIterator`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`SstableIteratorReadOptions`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `mod.rs`
+- **`SstableIteratorType`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`SstableMeta`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`SstableStore`** - Found in: `writer.rs`
+- **`SstableStoreRef`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `multi_builder.rs`
+- **`SstableWriter`** - Found in: `writer.rs`, `builder.rs`, `multi_builder.rs`
+- **`SstableWriterFactory`** - Found in: `writer.rs`
+- **`SstableWriterOptions`** - Found in: `writer.rs`, `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`StateTableId`** - Found in: `builder.rs`
+- **`StdRng`** - Found in: `writer.rs`
+- **`StorageOpts`** - Found in: `builder.rs`
+- **`StoreLocalStatistic`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`StreamExt`** - Found in: `multi_builder.rs`
+- **`StreamingSstableWriter`** - Found in: `writer.rs`
+- **`StreamingSstableWriterFactory`** - Found in: `writer.rs`
+- **`StreamingUploadWriter`** - Found in: `writer.rs`
+- **`SystemTime`** - Found in: `builder.rs`
+- **`saturating_sub`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `block_iterator.rs`
+- **`seal_current`** - Found in: `multi_builder.rs`
+- **`search_restart_partition_point`** - Found in: `block_iterator.rs`, `block.rs`
+- **`search_restart_point_index_by_key`** - Found in: `block_iterator.rs`
+- **`seed_from_u64`** - Found in: `writer.rs`
+- **`seek`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `block_iterator.rs`
+- **`seek_idx`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`seek_key`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`seek_le`** - Found in: `backward_sstable_iterator.rs`, `block_iterator.rs`
+- **`seek_restart_point_by_index`** - Found in: `block_iterator.rs`
+- **`seek_restart_point_by_key`** - Found in: `block_iterator.rs`
+- **`seek_to_first`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`seek_to_last`** - Found in: `backward_sstable_iterator.rs`, `block_iterator.rs`
+- **`serde`** - Found in: `mod.rs`
+- **`serde_bytes`** - Found in: `block.rs`
+- **`serialize`** - Found in: `mod.rs`, `block.rs`
+- **`set_bit`** - Found in: `bloom.rs`
+- **`shuffle`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`size`** - Found in: `mod.rs`
+- **`size_of`** - Found in: `xor_filter.rs`, `block.rs`
+- **`slice`** - Found in: `writer.rs`, `block.rs`
+- **`small_segments_area`** - Found in: `multi_builder.rs`
+- **`smallest_key`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 2 more)
+- **`sort`** - Found in: `xor_filter.rs`
+- **`spawn`** - Found in: `writer.rs`
+- **`split_weight_by_vnode`** - Found in: `multi_builder.rs`
+- **`sst_id`** - Found in: `writer.rs`, `builder.rs`
+- **`sst_info`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`
+- **`sst_object_id`** - Found in: `builder.rs`
+- **`sst_outputs`** - Found in: `multi_builder.rs`
+- **`sst_size`** - Found in: `builder.rs`
+- **`sstable`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `builder.rs`
+- **`sstable_avg_key_size`** - Found in: `builder.rs`
+- **`sstable_avg_value_size`** - Found in: `builder.rs`
+- **`sstable_block_size`** - Found in: `builder.rs`
+- **`sstable_bloom_filter_size`** - Found in: `builder.rs`
+- **`sstable_distinct_epoch_count`** - Found in: `builder.rs`
+- **`sstable_file_size`** - Found in: `builder.rs`
+- **`sstable_id`** - Found in: `builder.rs`
+- **`sstable_info`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`sstable_info_ref`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`sstable_iter`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`sstable_object_id`** - Found in: `forward_sstable_iterator.rs`
+- **`sstable_size_mb`** - Found in: `builder.rs`
+- **`sstable_store`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 1 more)
+- **`sstable_upload_error`** - Found in: `multi_builder.rs`
+- **`stale_key_count`** - Found in: `builder.rs`, `mod.rs`
+- **`start_idx`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`store`** - Found in: `writer.rs`
+- **`streaming_uploader_writer`** - Found in: `writer.rs`
+- **`sum`** - Found in: `xor_filter.rs`, `builder.rs`
+- **`support_blocked_raw_data`** - Found in: `xor_filter.rs`, `builder.rs`, `filter.rs`
+- **`support_streaming_upload`** - Found in: `writer.rs`
+- **`switch_block`** - Found in: `xor_filter.rs`, `builder.rs`, `filter.rs`
+- **`switch_builder`** - Found in: `multi_builder.rs`
+
+### T
+
+- **`TODO`** - Found in: `multi_builder.rs`
+- **`TableBuilderFactory`** - Found in: `multi_builder.rs`
+- **`TableHolder`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`TableId`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs` (and 2 more)
+- **`TableKey`** - Found in: `forward_sstable_iterator.rs`
+- **`TableStats`** - Found in: `builder.rs`
+- **`TableStatsMap`** - Found in: `builder.rs`
+- **`TaskProgress`** - Found in: `multi_builder.rs`
+- **`TryFrom`** - Found in: `utils.rs`
+- **`TryInto`** - Found in: `utils.rs`
+- **`table_capacity`** - Found in: `multi_builder.rs`
+- **`table_id`** - Found in: `bloom.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 5 more)
+- **`table_id_to_vnode`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`table_id_to_watermark_serde`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+- **`table_ids`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`table_key`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`, `block_iterator.rs` (and 1 more)
+- **`table_key_len`** - Found in: `builder.rs`
+- **`table_partition_vnode`** - Found in: `multi_builder.rs`
+- **`table_stats`** - Found in: `builder.rs`
+- **`table_value_len`** - Found in: `builder.rs`
+- **`table_vnode_partition`** - Found in: `multi_builder.rs`
+- **`tables`** - Found in: `mod.rs`
+- **`take`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs` (and 1 more)
+- **`target_compression`** - Found in: `block.rs`
+- **`task_progress`** - Found in: `multi_builder.rs`
+- **`test_backward_iterate`** - Found in: `block_iterator.rs`
+- **`test_backward_sstable_iterator`** - Found in: `backward_sstable_iterator.rs`
+- **`test_backward_sstable_seek`** - Found in: `backward_sstable_iterator.rs`
+- **`test_basic`** - Found in: `builder.rs`
+- **`test_block_enc_dec`** - Found in: `block.rs`
+- **`test_block_enc_large_key`** - Found in: `block.rs`
+- **`test_block_restart_point`** - Found in: `block.rs`
+- **`test_block_serde`** - Found in: `block.rs`
+- **`test_blocked_bloom_filter`** - Found in: `xor_filter.rs`
+- **`test_bloom_filter`** - Found in: `builder.rs`
+- **`test_check_table_and_vnode_change`** - Found in: `multi_builder.rs`
+- **`test_compressed_block_enc_dec`** - Found in: `block.rs`
+- **`test_empty`** - Found in: `builder.rs`, `multi_builder.rs`
+- **`test_epoch`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs` (and 2 more)
+- **`test_false_positive_rate`** - Found in: `bloom.rs`
+- **`test_forward_iterate`** - Found in: `block_iterator.rs`
+- **`test_in_mem_writer`** - Found in: `writer.rs`
+- **`test_initial_not_allowed_split`** - Found in: `multi_builder.rs`
+- **`test_key_count`** - Found in: `bloom.rs`
+- **`test_key_of`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`
+- **`test_lots_of_tables`** - Found in: `multi_builder.rs`
+- **`test_no_bloom_filter_block`** - Found in: `builder.rs`
+- **`test_prefetch_table_read`** - Found in: `forward_sstable_iterator.rs`
+- **`test_read_table_id_range`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`test_seek_first`** - Found in: `block_iterator.rs`
+- **`test_seek_forward_backward_iterate`** - Found in: `block_iterator.rs`
+- **`test_seek_last`** - Found in: `block_iterator.rs`
+- **`test_seek_none_back`** - Found in: `block_iterator.rs`
+- **`test_seek_none_front`** - Found in: `block_iterator.rs`
+- **`test_small_bloom_filter`** - Found in: `bloom.rs`
+- **`test_sstable_meta_enc_dec`** - Found in: `mod.rs`
+- **`test_sstable_serde`** - Found in: `mod.rs`
+- **`test_table_iterator`** - Found in: `forward_sstable_iterator.rs`
+- **`test_table_seal`** - Found in: `multi_builder.rs`
+- **`test_table_seek`** - Found in: `forward_sstable_iterator.rs`
+- **`test_user_key_of`** - Found in: `xor_filter.rs`, `multi_builder.rs`
+- **`test_utils`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 1 more)
+- **`test_value_of`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`
+- **`test_with_bloom_filter`** - Found in: `builder.rs`
+- **`thiserror_ext`** - Found in: `forward_sstable_iterator.rs`
+- **`thread_rng`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`tmp_full_key`** - Found in: `mod.rs`
+- **`to_be_bytes`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`
+- **`to_block_xor16`** - Found in: `xor_filter.rs`
+- **`to_index`** - Found in: `multi_builder.rs`
+- **`to_le_bytes`** - Found in: `writer.rs`
+- **`to_ref`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`
+- **`to_vec`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs` (and 6 more)
+- **`to_xor16`** - Found in: `xor_filter.rs`
+- **`to_xor8`** - Found in: `xor_filter.rs`
+- **`tomb_event_count`** - Found in: `mod.rs`
+- **`too_many_arguments`** - Found in: `multi_builder.rs`
+- **`total_compressed_size`** - Found in: `builder.rs`
+- **`total_key_count`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs`
+- **`total_key_size`** - Found in: `builder.rs`
+- **`total_value_size`** - Found in: `builder.rs`
+- **`true_count`** - Found in: `bloom.rs`
+- **`truncate`** - Found in: `block_iterator.rs`
+- **`try_from`** - Found in: `utils.rs`
+- **`try_increase_memory`** - Found in: `writer.rs`
+- **`try_into`** - Found in: `block.rs`, `utils.rs`
+- **`try_join_all`** - Found in: `multi_builder.rs`
+- **`try_next`** - Found in: `forward_sstable_iterator.rs`, `block_iterator.rs`
+- **`try_next_inner`** - Found in: `block_iterator.rs`
+- **`try_prev`** - Found in: `backward_sstable_iterator.rs`, `block_iterator.rs`
+- **`try_prev_inner`** - Found in: `block_iterator.rs`
+- **`type_index`** - Found in: `block.rs`
+- **`type_mismatch`** - Found in: `block.rs`
+
+### U
+
+- **`UnifiedSstableWriter`** - Found in: `writer.rs`
+- **`UnifiedSstableWriterFactory`** - Found in: `writer.rs`
+- **`UploadJoinHandle`** - Found in: `writer.rs`, `multi_builder.rs`
+- **`UserKey`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs`, `multi_builder.rs`
+- **`UserKeyRangeRef`** - Found in: `xor_filter.rs`, `mod.rs`
+- **`uncompressed_block_size`** - Found in: `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`uncompressed_capacity`** - Found in: `mod.rs`, `block.rs`
+- **`uncompressed_file_size`** - Found in: `builder.rs`
+- **`uncompressed_size`** - Found in: `writer.rs`, `builder.rs`, `mod.rs`
+- **`unused`** - Found in: `multi_builder.rs`
+- **`unused_parens`** - Found in: `block.rs`
+- **`unwrap`** - Found in: `writer.rs`, `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs` (and 4 more)
+- **`unwrap_or`** - Found in: `writer.rs`, `forward_sstable_iterator.rs`, `multi_builder.rs`
+- **`unwrap_or_else`** - Found in: `builder.rs`, `mod.rs`, `block.rs`, `utils.rs`
+- **`update_restart_point`** - Found in: `block_iterator.rs`
+- **`uploader_memory_usage`** - Found in: `writer.rs`
+- **`user_key`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `mod.rs` (and 2 more)
+- **`user_key_range`** - Found in: `xor_filter.rs`, `mod.rs`
+
+### V
+
+- **`ValueMeta`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`VirtualNode`** - Found in: `xor_filter.rs`, `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `multi_builder.rs`
+- **`v_type`** - Found in: `block.rs`
+- **`value`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`, `builder.rs`, `block_iterator.rs`, `block.rs`
+- **`value_len_type`** - Found in: `block_iterator.rs`, `block.rs`
+- **`value_meta`** - Found in: `forward_sstable_iterator.rs`, `backward_sstable_iterator.rs`
+- **`value_range`** - Found in: `block_iterator.rs`, `block.rs`
+- **`values`** - Found in: `builder.rs`
+- **`verbose`** - Found in: `forward_sstable_iterator.rs`, `multi_builder.rs`
+- **`version`** - Found in: `mod.rs`
+- **`vnode_count`** - Found in: `multi_builder.rs`
+
+### W
+
+- **`WriteBuf`** - Found in: `writer.rs`
+- **`Writer`** - Found in: `writer.rs`, `multi_builder.rs`
+- **`wait`** - Found in: `xor_filter.rs`
+- **`will`** - Found in: `multi_builder.rs`
+- **`with_blooms`** - Found in: `builder.rs`
+- **`with_capacity`** - Found in: `bloom.rs`, `writer.rs`, `xor_filter.rs`, `builder.rs`, `mod.rs` (and 1 more)
+- **`with_hint`** - Found in: `writer.rs`
+- **`wmk1`** - Found in: `mod.rs`
+- **`wmk2`** - Found in: `mod.rs`
+- **`wrapping_add`** - Found in: `bloom.rs`
+- **`write_all`** - Found in: `block.rs`
+- **`write_block`** - Found in: `writer.rs`, `builder.rs`
+- **`write_block_bytes`** - Found in: `writer.rs`, `builder.rs`
+- **`write_bytes`** - Found in: `writer.rs`
+- **`writer`** - Found in: `block.rs`
+- **`writer_data_len`** - Found in: `builder.rs`
+- **`writer_options`** - Found in: `multi_builder.rs`
+- **`writer_opts`** - Found in: `xor_filter.rs`, `builder.rs`
+- **`writer_output`** - Found in: `xor_filter.rs`, `builder.rs`, `multi_builder.rs`
+
+### X
+
+- **`Xor16`** - Found in: `xor_filter.rs`
+- **`Xor16FilterBuilder`** - Found in: `xor_filter.rs`
+- **`Xor8`** - Found in: `xor_filter.rs`
+- **`Xor8FilterBuilder`** - Found in: `xor_filter.rs`
+- **`XorFilter`** - Found in: `xor_filter.rs`
+- **`XorFilterReader`** - Found in: `xor_filter.rs`, `mod.rs`
+- **`XxHash`** - Found in: `utils.rs`
+- **`xlarge_key`** - Found in: `block.rs`
+- **`xor_filter`** - Found in: `xor_filter.rs`, `builder.rs`, `mod.rs`
+- **`xor_filter_block_length`** - Found in: `xor_filter.rs`
+- **`xor_filter_fingerprints`** - Found in: `xor_filter.rs`
+- **`xor_filter_seed`** - Found in: `xor_filter.rs`
+- **`xxh32`** - Found in: `bloom.rs`, `mod.rs`
+- **`xxh64`** - Found in: `mod.rs`, `utils.rs`
+- **`xxhash64_checksum`** - Found in: `mod.rs`, `block.rs`, `utils.rs`
+- **`xxhash64_verify`** - Found in: `mod.rs`, `block.rs`, `utils.rs`
+- **`xxhash_rust`** - Found in: `bloom.rs`, `mod.rs`, `utils.rs`
+
+### Z
+
+- **`ZipEqFast`** - Found in: `writer.rs`
+- **`zip_eq_fast`** - Found in: `writer.rs`
+- **`zstd_safe`** - Found in: `writer.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

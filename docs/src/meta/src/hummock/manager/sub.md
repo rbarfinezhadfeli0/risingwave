@@ -1,0 +1,1326 @@
+# Keyword Index: manager
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1243
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActiveModel`** - Found in: `sequence.rs`, `time_travel.rs`, `gc.rs`
+- **`ActiveModelTrait`** - Found in: `sequence.rs`
+- **`ActiveValue`** - Found in: `sequence.rs`, `time_travel.rs`, `gc.rs`
+- **`AsRef`** - Found in: `table_write_throughput_statistic.rs`, `context.rs`
+- **`AsReport`** - Found in: `checkpoint.rs`, `timer_task.rs`, `tests.rs`, `worker.rs`, `gc.rs`
+- **`AtomicBool`** - Found in: `mod.rs`, `gc.rs`
+- **`accumulated_size`** - Found in: `commit_epoch.rs`
+- **`active_context_id`** - Found in: `context.rs`
+- **`active_context_ids`** - Found in: `context.rs`
+- **`active_model`** - Found in: `sequence.rs`
+- **`actual_epoch`** - Found in: `time_travel.rs`
+- **`actual_tz`** - Found in: `time_travel.rs`
+- **`actual_version`** - Found in: `time_travel.rs`
+- **`actual_version_id`** - Found in: `time_travel.rs`
+- **`add`** - Found in: `time_travel.rs`
+- **`add_compactor`** - Found in: `tests.rs`
+- **`add_level_to_l0`** - Found in: `versioning.rs`
+- **`add_may_delete_object_ids`** - Found in: `checkpoint.rs`, `time_travel.rs`, `gc.rs`
+- **`add_prost_table_stats_map`** - Found in: `versioning.rs`, `commit_epoch.rs`
+- **`add_table_throughput_with_ts`** - Found in: `table_write_throughput_statistic.rs`, `commit_epoch.rs`
+- **`add_test_tables`** - Found in: `tests.rs`, `gc.rs`
+- **`add_worker`** - Found in: `tests.rs`
+- **`after_metadata_backup`** - Found in: `gc.rs`
+- **`after_min_object_id`** - Found in: `gc.rs`
+- **`after_time_travel`** - Found in: `gc.rs`
+- **`after_version`** - Found in: `gc.rs`
+- **`after_version_count`** - Found in: `gc.rs`
+- **`all`** - Found in: `mod.rs`, `tests.rs`, `time_travel.rs`
+- **`all_group_ids`** - Found in: `versioning.rs`
+- **`all_object_ids`** - Found in: `tests.rs`
+- **`allow`** - Found in: `worker.rs`
+- **`any`** - Found in: `mod.rs`, `versioning.rs`, `context.rs`, `time_travel.rs`, `gc.rs`
+- **`applied_delta_count`** - Found in: `mod.rs`
+- **`apply_to_txn`** - Found in: `transaction.rs`, `utils.rs`
+- **`apply_version_delta`** - Found in: `mod.rs`, `transaction.rs`, `time_travel.rs`
+- **`archive_path`** - Found in: `checkpoint.rs`
+- **`as_mut`** - Found in: `transaction.rs`
+- **`as_raw`** - Found in: `time_travel.rs`, `gc.rs`
+- **`as_ref`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `mod.rs`, `transaction.rs`, `versioning.rs` (and 4 more)
+- **`as_report`** - Found in: `checkpoint.rs`, `timer_task.rs`, `tests.rs`, `worker.rs`, `gc.rs`
+- **`as_secs`** - Found in: `gc.rs`
+- **`as_timestamptz`** - Found in: `time_travel.rs`
+- **`assert_eq`** - Found in: `mod.rs`, `sequence.rs`, `versioning.rs`, `tests.rs`, `gc.rs` (and 1 more)
+- **`assert_eq_gc_stats`** - Found in: `tests.rs`
+- **`assert_ne`** - Found in: `versioning.rs`, `tests.rs`
+- **`atomic_write_dir`** - Found in: `mod.rs`
+- **`avg_throuput`** - Found in: `timer_task.rs`
+- **`avg_write_throughput`** - Found in: `table_write_throughput_statistic.rs`, `timer_task.rs`
+
+### B
+
+- **`BackupManagerRef`** - Found in: `timer_task.rs`, `gc.rs`
+- **`BoxStream`** - Found in: `timer_task.rs`
+- **`BranchedSstInfo`** - Found in: `versioning.rs`
+- **`backup_manager`** - Found in: `timer_task.rs`, `gc.rs`
+- **`backup_pinned`** - Found in: `gc.rs`
+- **`backup_restore`** - Found in: `timer_task.rs`, `gc.rs`
+- **`barrier_interval_ms`** - Found in: `commit_epoch.rs`
+- **`base_level`** - Found in: `tests.rs`
+- **`batch_object_count`** - Found in: `gc.rs`
+- **`batch_object_size`** - Found in: `gc.rs`
+- **`batch_size`** - Found in: `time_travel.rs`, `gc.rs`
+- **`begin`** - Found in: `sequence.rs`, `time_travel.rs`, `commit_epoch.rs`, `utils.rs`
+- **`branch_sst`** - Found in: `commit_epoch.rs`
+- **`buffer_unordered`** - Found in: `context.rs`
+- **`build`** - Found in: `versioning.rs`, `tests.rs`
+- **`build_branched_sst_info`** - Found in: `versioning.rs`
+- **`build_remote_object_store`** - Found in: `mod.rs`
+- **`build_table_compaction_group_id`** - Found in: `commit_epoch.rs`
+
+### C
+
+- **`CatalogControllerRef`** - Found in: `mod.rs`
+- **`ChangeLogDelta`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`CheckDeadTask`** - Found in: `timer_task.rs`
+- **`ClusterControllerRef`** - Found in: `mod.rs`
+- **`ClusterId`** - Found in: `mod.rs`
+- **`ClusterManager`** - Found in: `context.rs`
+- **`ColumnTrait`** - Found in: `time_travel.rs`, `gc.rs`
+- **`CommitEpochInfo`** - Found in: `mod.rs`, `commit_epoch.rs`
+- **`CompactStatus`** - Found in: `mod.rs`
+- **`CompactTask`** - Found in: `tests.rs`
+- **`CompactTaskProgress`** - Found in: `tests.rs`
+- **`CompactionConfig`** - Found in: `mod.rs`, `commit_epoch.rs`
+- **`CompactionConfigBuilder`** - Found in: `versioning.rs`, `tests.rs`
+- **`CompactionGroup`** - Found in: `transaction.rs`, `versioning.rs`, `commit_epoch.rs`
+- **`CompactionGroupId`** - Found in: `mod.rs`, `transaction.rs`, `versioning.rs`, `tests.rs`, `time_travel.rs` (and 1 more)
+- **`CompactionGroupManager`** - Found in: `mod.rs`, `commit_epoch.rs`
+- **`CompactionHeartBeat`** - Found in: `timer_task.rs`
+- **`CompactionHeartBeatExpiredCheck`** - Found in: `timer_task.rs`
+- **`CompactionState`** - Found in: `mod.rs`
+- **`CompactorManagerRef`** - Found in: `mod.rs`
+- **`CompatibilityVersion`** - Found in: `transaction.rs`
+- **`ComputeNode`** - Found in: `tests.rs`
+- **`ContextInfo`** - Found in: `mod.rs`, `versioning.rs`, `context.rs`, `utils.rs`
+- **`calc_new_write_limits`** - Found in: `versioning.rs`
+- **`calculate_compaction_group_statistic`** - Found in: `timer_task.rs`
+- **`cancel_compact_task`** - Found in: `tests.rs`
+- **`cancel_compact_tasks`** - Found in: `timer_task.rs`
+- **`candidate_object_number`** - Found in: `gc.rs`
+- **`catalog_controller`** - Found in: `mod.rs`, `commit_epoch.rs`
+- **`ceil`** - Found in: `versioning.rs`
+- **`cfg`** - Found in: `mod.rs`, `sequence.rs`, `versioning.rs`, `tests.rs`, `context.rs` (and 3 more)
+- **`cfg_attr`** - Found in: `versioning.rs`
+- **`cg_id`** - Found in: `timer_task.rs`, `transaction.rs`, `commit_epoch.rs`
+- **`cg_id_from_meta`** - Found in: `commit_epoch.rs`
+- **`cg_manager`** - Found in: `versioning.rs`
+- **`chain`** - Found in: `versioning.rs`, `tests.rs`
+- **`change_log`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`change_log_delta`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`channel`** - Found in: `timer_task.rs`
+- **`check_compact_trigger`** - Found in: `timer_task.rs`
+- **`check_compact_trigger_interval`** - Found in: `timer_task.rs`
+- **`check_context`** - Found in: `context.rs`
+- **`check_context_with_meta_node`** - Found in: `context.rs`
+- **`check_dead_task`** - Found in: `timer_task.rs`
+- **`check_gc_history`** - Found in: `context.rs`
+- **`check_single_group_write_stop`** - Found in: `versioning.rs`
+- **`check_sst_retention`** - Found in: `context.rs`
+- **`check_state_consistency`** - Found in: `context.rs`, `commit_epoch.rs`, `gc.rs`, `utils.rs`
+- **`check_tasks_status`** - Found in: `timer_task.rs`
+- **`checked_add`** - Found in: `sequence.rs`
+- **`checkpoint_frequency`** - Found in: `commit_epoch.rs`
+- **`checkpoint_secs`** - Found in: `commit_epoch.rs`
+- **`checkpoint_version`** - Found in: `mod.rs`
+- **`checkpoint_version_id`** - Found in: `checkpoint.rs`
+- **`clear`** - Found in: `versioning.rs`, `commit_epoch.rs`
+- **`client_pool`** - Found in: `gc.rs`
+- **`clone`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs`, `transaction.rs` (and 7 more)
+- **`cloned`** - Found in: `mod.rs`, `timer_task.rs`, `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`cluster_controller`** - Found in: `mod.rs`
+- **`cluster_ctl`** - Found in: `tests.rs`
+- **`cluster_id`** - Found in: `mod.rs`
+- **`cluster_id_dir`** - Found in: `mod.rs`
+- **`cluster_id_full_path`** - Found in: `mod.rs`
+- **`cmp`** - Found in: `tests.rs`
+- **`collect`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs` (and 5 more)
+- **`collect_min_uncommitted_object_id`** - Found in: `gc.rs`
+- **`collect_table_write_throughput`** - Found in: `commit_epoch.rs`
+- **`collect_vec`** - Found in: `mod.rs`, `timer_task.rs`, `versioning.rs`, `tests.rs`, `context.rs` (and 2 more)
+- **`column`** - Found in: `time_travel.rs`, `gc.rs`
+- **`commit`** - Found in: `sequence.rs`, `transaction.rs`, `time_travel.rs`, `utils.rs`
+- **`commit_epoch`** - Found in: `mod.rs`, `tests.rs`, `commit_epoch.rs`, `gc.rs`
+- **`commit_epoch_sanity_check`** - Found in: `context.rs`, `commit_epoch.rs`
+- **`commit_info`** - Found in: `commit_epoch.rs`
+- **`commit_log_count`** - Found in: `tests.rs`
+- **`commit_multi_var`** - Found in: `mod.rs`, `versioning.rs`, `context.rs`, `utils.rs`
+- **`commit_multi_var_with_provided_txn`** - Found in: `commit_epoch.rs`, `utils.rs`
+- **`commit_object_id_vec`** - Found in: `commit_epoch.rs`
+- **`commit_one`** - Found in: `tests.rs`
+- **`commit_sst`** - Found in: `commit_epoch.rs`
+- **`commit_sstables`** - Found in: `commit_epoch.rs`
+- **`committed_epoch`** - Found in: `mod.rs`, `transaction.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`committed_epochs`** - Found in: `tests.rs`
+- **`committed_object_ids`** - Found in: `gc.rs`
+- **`committed_tables`** - Found in: `tests.rs`
+- **`compact_statuses_copy`** - Found in: `utils.rs`
+- **`compact_table_stats_change`** - Found in: `tests.rs`
+- **`compact_task`** - Found in: `timer_task.rs`, `tests.rs`, `commit_epoch.rs`
+- **`compact_task_assignment`** - Found in: `mod.rs`, `context.rs`, `utils.rs`
+- **`compact_task_assignment_copy`** - Found in: `utils.rs`
+- **`compact_task_to_string`** - Found in: `tests.rs`
+- **`compact_time`** - Found in: `timer_task.rs`
+- **`compaction_config`** - Found in: `timer_task.rs`, `transaction.rs`, `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`compaction_deterministic_test`** - Found in: `mod.rs`, `timer_task.rs`, `commit_epoch.rs`
+- **`compaction_event_loop`** - Found in: `mod.rs`
+- **`compaction_group`** - Found in: `checkpoint.rs`, `timer_task.rs`, `sequence.rs`, `transaction.rs`, `versioning.rs` (and 4 more)
+- **`compaction_group_config`** - Found in: `timer_task.rs`, `commit_epoch.rs`
+- **`compaction_group_count`** - Found in: `timer_task.rs`
+- **`compaction_group_file_count`** - Found in: `timer_task.rs`
+- **`compaction_group_id`** - Found in: `mod.rs`, `timer_task.rs`, `transaction.rs`, `tests.rs`, `commit_epoch.rs` (and 1 more)
+- **`compaction_group_ids`** - Found in: `mod.rs`, `timer_task.rs`
+- **`compaction_group_manager`** - Found in: `mod.rs`, `versioning.rs`, `commit_epoch.rs`
+- **`compaction_group_manager_guard`** - Found in: `commit_epoch.rs`
+- **`compaction_group_manager_txn`** - Found in: `commit_epoch.rs`
+- **`compaction_group_member_table_ids`** - Found in: `versioning.rs`, `tests.rs`
+- **`compaction_group_size`** - Found in: `timer_task.rs`
+- **`compaction_group_throughput`** - Found in: `timer_task.rs`
+- **`compaction_groups`** - Found in: `commit_epoch.rs`
+- **`compaction_guard`** - Found in: `mod.rs`, `timer_task.rs`, `context.rs`, `utils.rs`
+- **`compaction_heartbeat_interval`** - Found in: `timer_task.rs`
+- **`compaction_heartbeat_trigger`** - Found in: `timer_task.rs`
+- **`compaction_state`** - Found in: `mod.rs`, `timer_task.rs`
+- **`compaction_status`** - Found in: `mod.rs`
+- **`compaction_statuses`** - Found in: `mod.rs`, `timer_task.rs`, `utils.rs`
+- **`compaction_task`** - Found in: `mod.rs`, `tests.rs`
+- **`compactor_manager`** - Found in: `mod.rs`, `timer_task.rs`, `tests.rs`, `context.rs`
+- **`compactor_manager_ref`** - Found in: `tests.rs`
+- **`compactor_streams_change_tx`** - Found in: `mod.rs`
+- **`compare_exchange`** - Found in: `gc.rs`
+- **`complete_gc_batch`** - Found in: `tests.rs`, `gc.rs`
+- **`concat`** - Found in: `gc.rs`
+- **`configure_bucket_lifecycle`** - Found in: `mod.rs`
+- **`contains`** - Found in: `mod.rs`, `versioning.rs`, `tests.rs`, `time_travel.rs`, `gc.rs`
+- **`contains_key`** - Found in: `transaction.rs`
+- **`context_id`** - Found in: `mod.rs`, `versioning.rs`, `tests.rs`, `context.rs`
+- **`context_ids`** - Found in: `versioning.rs`, `context.rs`
+- **`context_info`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`, `context.rs`, `time_travel.rs` (and 2 more)
+- **`context_info_guard`** - Found in: `mod.rs`, `utils.rs`
+- **`context_pinned_version`** - Found in: `context.rs`
+- **`copied`** - Found in: `checkpoint.rs`, `sequence.rs`, `gc.rs`
+- **`correct_commit_ssts`** - Found in: `commit_epoch.rs`
+- **`count`** - Found in: `mod.rs`, `time_travel.rs`
+- **`count_ssts`** - Found in: `timer_task.rs`
+- **`coverage`** - Found in: `versioning.rs`
+- **`create_init_version`** - Found in: `mod.rs`
+- **`create_version_checkpoint`** - Found in: `checkpoint.rs`, `tests.rs`
+- **`created_at`** - Found in: `tests.rs`, `context.rs`
+- **`created_tables`** - Found in: `timer_task.rs`, `tests.rs`
+- **`current_epoch_time`** - Found in: `gc.rs`
+- **`current_version`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs` (and 3 more)
+- **`current_version_id`** - Found in: `transaction.rs`
+- **`current_version_levels`** - Found in: `timer_task.rs`
+- **`current_version_object_count`** - Found in: `tests.rs`
+- **`current_version_object_size`** - Found in: `tests.rs`
+
+### D
+
+- **`DatabaseConnection`** - Found in: `sequence.rs`, `context.rs`
+- **`DatabaseTransaction`** - Found in: `time_travel.rs`
+- **`DateTime`** - Found in: `gc.rs`
+- **`DerefMut`** - Found in: `checkpoint.rs`, `mod.rs`, `transaction.rs`, `gc.rs`
+- **`DropSafePoint`** - Found in: `context.rs`, `worker.rs`
+- **`DynamicCompactionTrigger`** - Found in: `timer_task.rs`
+- **`data_directory`** - Found in: `mod.rs`
+- **`dead_code`** - Found in: `worker.rs`
+- **`debug_assert`** - Found in: `time_travel.rs`
+- **`decode`** - Found in: `checkpoint.rs`
+- **`default`** - Found in: `mod.rs`, `timer_task.rs`, `versioning.rs`, `tests.rs`, `time_travel.rs` (and 2 more)
+- **`default_compaction_config`** - Found in: `mod.rs`, `commit_epoch.rs`
+- **`default_compaction_selector`** - Found in: `tests.rs`
+- **`default_interval`** - Found in: `tests.rs`
+- **`delete_batch`** - Found in: `gc.rs`
+- **`delete_many`** - Found in: `time_travel.rs`, `gc.rs`
+- **`delete_objects`** - Found in: `gc.rs`
+- **`delete_sst_batch_size`** - Found in: `time_travel.rs`
+- **`delete_sst_in_batch`** - Found in: `time_travel.rs`
+- **`delete_time_travel_metadata`** - Found in: `gc.rs`
+- **`delete_version_deltas`** - Found in: `tests.rs`, `gc.rs`
+- **`delete_worker`** - Found in: `tests.rs`
+- **`deleted_object_ids`** - Found in: `gc.rs`
+- **`delta_id_to_delete`** - Found in: `time_travel.rs`
+- **`delta_ids_to_delete`** - Found in: `time_travel.rs`
+- **`delta_log_count`** - Found in: `transaction.rs`
+- **`delta_to_delete`** - Found in: `time_travel.rs`
+- **`deref`** - Found in: `checkpoint.rs`, `mod.rs`, `transaction.rs`
+- **`deref_mut`** - Found in: `checkpoint.rs`, `mod.rs`, `transaction.rs`, `gc.rs`
+- **`derive`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `versioning.rs`, `context.rs`, `commit_epoch.rs`
+- **`deterministic_mode`** - Found in: `mod.rs`
+- **`disable_apply_to_txn`** - Found in: `transaction.rs`
+- **`disable_commit_epoch`** - Found in: `mod.rs`
+- **`disable_commit_epochs`** - Found in: `mod.rs`, `versioning.rs`, `commit_epoch.rs`
+- **`do_not_config_object_storage_lifecycle`** - Found in: `mod.rs`
+- **`do_nothing`** - Found in: `time_travel.rs`
+- **`drain`** - Found in: `time_travel.rs`, `gc.rs`
+- **`drop`** - Found in: `checkpoint.rs`, `transaction.rs`, `tests.rs`, `context.rs`, `commit_epoch.rs` (and 1 more)
+- **`duration_since`** - Found in: `gc.rs`
+- **`dynamic_tick_trigger`** - Found in: `timer_task.rs`
+
+### E
+
+- **`EntityTrait`** - Found in: `mod.rs`, `sequence.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`Epoch`** - Found in: `time_travel.rs`
+- **`EpochExt`** - Found in: `tests.rs`
+- **`Err`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `context.rs`, `time_travel.rs` (and 2 more)
+- **`Excluded`** - Found in: `checkpoint.rs`, `versioning.rs`
+- **`ExecuteFailed`** - Found in: `tests.rs`
+- **`elapsed`** - Found in: `gc.rs`
+- **`enable_committed_sst_sanity_check`** - Found in: `context.rs`
+- **`enable_hummock_data_archive`** - Found in: `checkpoint.rs`
+- **`encode`** - Found in: `tests.rs`
+- **`encode_to_vec`** - Found in: `checkpoint.rs`
+- **`ends_with`** - Found in: `gc.rs`
+- **`entry`** - Found in: `table_write_throughput_statistic.rs`, `mod.rs`, `transaction.rs`, `versioning.rs`, `commit_epoch.rs`
+- **`enumerate`** - Found in: `timer_task.rs`, `tests.rs`, `commit_epoch.rs`
+- **`epoch_recorded_in_frontend`** - Found in: `tests.rs`
+- **`epoch_to_version`** - Found in: `time_travel.rs`
+- **`epoch_watermark`** - Found in: `time_travel.rs`, `gc.rs`
+- **`epoch_watermark_version_id`** - Found in: `time_travel.rs`
+- **`err`** - Found in: `tests.rs`
+- **`estimate_table_stats`** - Found in: `versioning.rs`
+- **`estimated_encode_len`** - Found in: `transaction.rs`
+- **`estimated_key_size`** - Found in: `versioning.rs`
+- **`estimated_total_key_size`** - Found in: `versioning.rs`
+- **`estimated_total_value_size`** - Found in: `versioning.rs`
+- **`event_sender`** - Found in: `mod.rs`, `context.rs`
+- **`event_stream`** - Found in: `mod.rs`, `timer_task.rs`
+- **`event_streams`** - Found in: `mod.rs`
+- **`exclude_table_change_log`** - Found in: `time_travel.rs`
+- **`exec`** - Found in: `sequence.rs`, `time_travel.rs`, `gc.rs`
+- **`expect`** - Found in: `transaction.rs`, `commit_epoch.rs`, `gc.rs`, `utils.rs`
+- **`expired_object_ids`** - Found in: `context.rs`
+- **`expired_tasks`** - Found in: `timer_task.rs`
+- **`extend`** - Found in: `versioning.rs`, `tests.rs`, `context.rs`, `time_travel.rs`, `gc.rs`
+
+### F
+
+- **`FnMut`** - Found in: `versioning.rs`
+- **`FnOnce`** - Found in: `transaction.rs`
+- **`FrontendHummockVersionDelta`** - Found in: `transaction.rs`
+- **`FullGc`** - Found in: `timer_task.rs`
+- **`FullGcState`** - Found in: `mod.rs`, `gc.rs`
+- **`FullKey`** - Found in: `tests.rs`
+- **`FutureExt`** - Found in: `timer_task.rs`
+- **`fail_point`** - Found in: `context.rs`
+- **`fake_parallelism`** - Found in: `tests.rs`
+- **`file_count`** - Found in: `timer_task.rs`
+- **`file_size`** - Found in: `checkpoint.rs`, `tests.rs`
+- **`files`** - Found in: `timer_task.rs`
+- **`filter`** - Found in: `versioning.rs`, `time_travel.rs`, `gc.rs`
+- **`filter_by_time_travel_start_time`** - Found in: `gc.rs`
+- **`filter_map`** - Found in: `checkpoint.rs`, `versioning.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+- **`filter_out_objects_by_time_travel`** - Found in: `time_travel.rs`, `gc.rs`
+- **`filter_out_objects_by_time_travel_v1`** - Found in: `time_travel.rs`
+- **`finalize_objects_to_delete`** - Found in: `tests.rs`, `gc.rs`
+- **`find`** - Found in: `mod.rs`, `tests.rs`, `time_travel.rs`
+- **`find_by_id`** - Found in: `sequence.rs`, `context.rs`, `time_travel.rs`, `gc.rs`
+- **`first`** - Found in: `tests.rs`
+- **`flat_map`** - Found in: `transaction.rs`, `versioning.rs`, `tests.rs`
+- **`flatten`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `tests.rs`, `context.rs`, `gc.rs`
+- **`for`** - Found in: `checkpoint.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs`, `context.rs` (and 2 more)
+- **`for_test`** - Found in: `sequence.rs`, `tests.rs`
+- **`from`** - Found in: `checkpoint.rs`, `mod.rs`, `tests.rs`, `time_travel.rs`
+- **`from_delta`** - Found in: `transaction.rs`
+- **`from_iter`** - Found in: `timer_task.rs`, `versioning.rs`, `tests.rs`
+- **`from_millis`** - Found in: `tests.rs`, `gc.rs`
+- **`from_persisted_protobuf`** - Found in: `checkpoint.rs`, `mod.rs`, `time_travel.rs`
+- **`from_physical_time`** - Found in: `gc.rs`
+- **`from_protobuf`** - Found in: `checkpoint.rs`
+- **`from_secs`** - Found in: `timer_task.rs`, `tests.rs`, `gc.rs`
+- **`from_timestamp`** - Found in: `gc.rs`
+- **`from_utf8`** - Found in: `mod.rs`
+- **`front`** - Found in: `table_write_throughput_statistic.rs`
+- **`full_gc_candidate_object_count`** - Found in: `gc.rs`
+- **`full_gc_interval`** - Found in: `timer_task.rs`
+- **`full_gc_interval_sec`** - Found in: `timer_task.rs`
+- **`full_gc_object_limit`** - Found in: `gc.rs`
+- **`full_gc_selected_object_count`** - Found in: `gc.rs`
+- **`full_gc_state`** - Found in: `mod.rs`, `gc.rs`
+- **`full_gc_trigger`** - Found in: `timer_task.rs`
+- **`full_gc_trigger_count`** - Found in: `gc.rs`
+- **`full_key_l`** - Found in: `tests.rs`
+- **`full_key_r`** - Found in: `tests.rs`
+- **`func_name`** - Found in: `mod.rs`
+
+### G
+
+- **`GcManager`** - Found in: `mod.rs`, `gc.rs`
+- **`GetMinUncommittedObjectIdRequest`** - Found in: `gc.rs`
+- **`GroupConstruct`** - Found in: `transaction.rs`
+- **`GroupDelta`** - Found in: `transaction.rs`
+- **`GroupDeltaCommon`** - Found in: `time_travel.rs`
+- **`GroupScheduleMerge`** - Found in: `timer_task.rs`
+- **`GroupScheduleSplit`** - Found in: `timer_task.rs`
+- **`GroupSchedulingMerge`** - Found in: `timer_task.rs`
+- **`GroupSchedulingSplit`** - Found in: `timer_task.rs`
+- **`GroupState`** - Found in: `mod.rs`
+- **`GroupStateValidator`** - Found in: `mod.rs`, `versioning.rs`
+- **`gc_history_low_watermark`** - Found in: `gc.rs`
+- **`gc_history_retention_time_sec`** - Found in: `context.rs`, `gc.rs`
+- **`gc_manager`** - Found in: `checkpoint.rs`, `mod.rs`, `time_travel.rs`, `gc.rs`
+- **`gen_key_from_str`** - Found in: `tests.rs`
+- **`gen_local_sstable_info`** - Found in: `tests.rs`
+- **`gen_sstable_info`** - Found in: `tests.rs`
+- **`gen_sstable_info_impl`** - Found in: `tests.rs`
+- **`generate_test_sstables_with_table_id`** - Found in: `tests.rs`
+- **`generate_test_tables`** - Found in: `tests.rs`
+- **`get`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs` (and 6 more)
+- **`get_checkpoint_version`** - Found in: `checkpoint.rs`
+- **`get_combined_levels`** - Found in: `versioning.rs`
+- **`get_compact_task`** - Found in: `tests.rs`
+- **`get_compaction_group_id_by_table_id`** - Found in: `tests.rs`
+- **`get_compaction_group_ids`** - Found in: `timer_task.rs`, `versioning.rs`
+- **`get_compaction_group_levels`** - Found in: `timer_task.rs`, `tests.rs`
+- **`get_compaction_group_map`** - Found in: `timer_task.rs`
+- **`get_compaction_group_object_ids`** - Found in: `tests.rs`
+- **`get_compaction_group_ssts`** - Found in: `tests.rs`
+- **`get_created_table_ids`** - Found in: `timer_task.rs`
+- **`get_current_version`** - Found in: `versioning.rs`, `tests.rs`
+- **`get_heartbeat_expired_tasks`** - Found in: `timer_task.rs`
+- **`get_inner`** - Found in: `tests.rs`
+- **`get_job_id_to_internal_table_ids_mapping`** - Found in: `timer_task.rs`
+- **`get_manual_compact_task`** - Found in: `tests.rs`
+- **`get_min_pinned_version_id`** - Found in: `tests.rs`, `context.rs`
+- **`get_min_uncommitted_object_id`** - Found in: `gc.rs`
+- **`get_mut`** - Found in: `versioning.rs`
+- **`get_new_object_ids`** - Found in: `utils.rs`
+- **`get_object_data_path`** - Found in: `gc.rs`
+- **`get_object_id_from_path`** - Found in: `gc.rs`
+- **`get_object_ids`** - Found in: `checkpoint.rs`, `versioning.rs`, `time_travel.rs`
+- **`get_object_prefix`** - Found in: `gc.rs`
+- **`get_or_create_local_table_stat`** - Found in: `commit_epoch.rs`
+- **`get_or_insert_with`** - Found in: `transaction.rs`
+- **`get_sorted_committed_object_ids`** - Found in: `tests.rs`
+- **`get_sorted_object_ids`** - Found in: `tests.rs`
+- **`get_sst_ids`** - Found in: `tests.rs`, `time_travel.rs`
+- **`get_sst_ids_by_group_id`** - Found in: `tests.rs`
+- **`get_sst_infos`** - Found in: `time_travel.rs`
+- **`get_stale_object_ids`** - Found in: `checkpoint.rs`, `versioning.rs`
+- **`get_state`** - Found in: `utils.rs`
+- **`get_table_compaction_group_id_mapping`** - Found in: `versioning.rs`
+- **`get_table_throughput`** - Found in: `table_write_throughput_statistic.rs`
+- **`get_table_throughput_descending`** - Found in: `table_write_throughput_statistic.rs`
+- **`get_tracked_object_ids`** - Found in: `versioning.rs`, `gc.rs`
+- **`get_version_id`** - Found in: `versioning.rs`
+- **`get_version_stats`** - Found in: `versioning.rs`, `tests.rs`
+- **`get_worker_by_id`** - Found in: `versioning.rs`, `tests.rs`, `context.rs`
+- **`global_sst_id`** - Found in: `tests.rs`
+- **`group_config`** - Found in: `transaction.rs`
+- **`group_count`** - Found in: `timer_task.rs`
+- **`group_deltas`** - Found in: `mod.rs`, `transaction.rs`, `time_travel.rs`
+- **`group_id`** - Found in: `timer_task.rs`, `transaction.rs`, `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`group_id_to_config`** - Found in: `commit_epoch.rs`
+- **`group_id_to_sub_levels`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`group_info`** - Found in: `timer_task.rs`
+- **`group_infos`** - Found in: `timer_task.rs`
+- **`group_levels`** - Found in: `timer_task.rs`
+- **`group_scheduling_merge_trigger`** - Found in: `timer_task.rs`
+- **`group_scheduling_split_trigger`** - Found in: `timer_task.rs`
+- **`group_size`** - Found in: `timer_task.rs`
+- **`group_split`** - Found in: `commit_epoch.rs`
+- **`group_state`** - Found in: `versioning.rs`
+- **`group_table_ids`** - Found in: `commit_epoch.rs`
+- **`guard`** - Found in: `gc.rs`
+
+### H
+
+- **`HashMap`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs` (and 6 more)
+- **`HashSet`** - Found in: `timer_task.rs`, `versioning.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 2 more)
+- **`HeartbeatCanceled`** - Found in: `timer_task.rs`
+- **`HostAddress`** - Found in: `tests.rs`
+- **`HummockCompactionTaskId`** - Found in: `mod.rs`
+- **`HummockContextId`** - Found in: `mod.rs`, `versioning.rs`, `tests.rs`, `context.rs`, `commit_epoch.rs`
+- **`HummockEpoch`** - Found in: `tests.rs`, `time_travel.rs`
+- **`HummockManager`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `versioning.rs`, `tests.rs` (and 6 more)
+- **`HummockManagerEvent`** - Found in: `context.rs`, `worker.rs`
+- **`HummockManagerEventReceiver`** - Found in: `worker.rs`
+- **`HummockManagerEventSender`** - Found in: `mod.rs`, `context.rs`, `worker.rs`
+- **`HummockManagerRef`** - Found in: `mod.rs`, `tests.rs`, `worker.rs`
+- **`HummockMetaClient`** - Found in: `tests.rs`, `gc.rs`
+- **`HummockObjectId`** - Found in: `checkpoint.rs`, `versioning.rs`, `tests.rs`, `time_travel.rs`, `gc.rs`
+- **`HummockPinnedVersion`** - Found in: `versioning.rs`, `tests.rs`, `context.rs`
+- **`HummockRawObjectId`** - Found in: `sequence.rs`, `gc.rs`
+- **`HummockSequence`** - Found in: `sequence.rs`
+- **`HummockSstableId`** - Found in: `sequence.rs`, `versioning.rs`, `time_travel.rs`
+- **`HummockSstableObjectId`** - Found in: `sequence.rs`, `versioning.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`HummockStats`** - Found in: `transaction.rs`
+- **`HummockTimerEvent`** - Found in: `timer_task.rs`
+- **`HummockVersion`** - Found in: `checkpoint.rs`, `mod.rs`, `transaction.rs`, `versioning.rs`, `tests.rs` (and 2 more)
+- **`HummockVersionCheckpoint`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`
+- **`HummockVersionDelta`** - Found in: `mod.rs`, `transaction.rs`, `versioning.rs`, `time_travel.rs`
+- **`HummockVersionDeltas`** - Found in: `transaction.rs`
+- **`HummockVersionId`** - Found in: `checkpoint.rs`, `mod.rs`, `transaction.rs`, `versioning.rs`, `tests.rs` (and 3 more)
+- **`HummockVersionSafePoint`** - Found in: `mod.rs`, `context.rs`
+- **`HummockVersionStateTableInfo`** - Found in: `commit_epoch.rs`
+- **`HummockVersionStats`** - Found in: `mod.rs`, `transaction.rs`, `versioning.rs`
+- **`HummockVersionStatsTransaction`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`HummockVersionTransaction`** - Found in: `transaction.rs`, `versioning.rs`, `commit_epoch.rs`
+- **`HummockWriteLimits`** - Found in: `versioning.rs`
+- **`handle_hummock_manager_event`** - Found in: `worker.rs`
+- **`handle_local_notification`** - Found in: `worker.rs`
+- **`has_new_value`** - Found in: `transaction.rs`
+- **`hummock_epoch_to_version`** - Found in: `time_travel.rs`
+- **`hummock_gc_history`** - Found in: `context.rs`, `gc.rs`
+- **`hummock_gc_history_insert_batch_size`** - Found in: `gc.rs`
+- **`hummock_manager`** - Found in: `mod.rs`, `timer_task.rs`, `tests.rs`, `worker.rs`, `gc.rs`
+- **`hummock_manager_event`** - Found in: `worker.rs`
+- **`hummock_manager_lock_time`** - Found in: `mod.rs`
+- **`hummock_manager_real_process_time`** - Found in: `mod.rs`
+- **`hummock_manager_ref`** - Found in: `tests.rs`
+- **`hummock_meta_client`** - Found in: `tests.rs`, `gc.rs`
+- **`hummock_mgr`** - Found in: `mod.rs`
+- **`hummock_pinned_version`** - Found in: `mod.rs`, `tests.rs`
+- **`hummock_seq`** - Found in: `sequence.rs`
+- **`hummock_sequence`** - Found in: `sequence.rs`, `gc.rs`
+- **`hummock_sstable_info`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_delta`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_epoch_version_insert_batch_size`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_filter_out_objects_batch_size`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_filter_out_objects_list_delta_batch_size`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_filter_out_objects_list_version_batch_size`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_snapshot_interval`** - Found in: `commit_epoch.rs`
+- **`hummock_time_travel_sst_info_fetch_batch_size`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_sst_info_insert_batch_size`** - Found in: `time_travel.rs`
+- **`hummock_time_travel_version`** - Found in: `time_travel.rs`
+- **`hummock_timer_task`** - Found in: `timer_task.rs`, `tests.rs`
+- **`hummock_version_checkpoint`** - Found in: `checkpoint.rs`
+- **`hummock_version_delta`** - Found in: `mod.rs`, `gc.rs`
+- **`hummock_version_deltas`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`, `commit_epoch.rs`, `gc.rs` (and 1 more)
+- **`hummock_version_deltas_copy`** - Found in: `utils.rs`
+- **`hummock_version_ext`** - Found in: `checkpoint.rs`, `timer_task.rs`, `versioning.rs`, `tests.rs`
+- **`hummock_version_id`** - Found in: `mod.rs`, `versioning.rs`
+- **`hummock_version_stats`** - Found in: `mod.rs`
+
+### I
+
+- **`IcebergCompactorManager`** - Found in: `mod.rs`
+- **`InHummockVersion`** - Found in: `time_travel.rs`
+- **`InHummockVersionDelta`** - Found in: `time_travel.rs`
+- **`InMemValTransaction`** - Found in: `transaction.rs`, `utils.rs`
+- **`Included`** - Found in: `checkpoint.rs`, `versioning.rs`
+- **`IncompleteHummockVersion`** - Found in: `time_travel.rs`
+- **`IncompleteHummockVersionDelta`** - Found in: `time_travel.rs`
+- **`Internal`** - Found in: `context.rs`, `commit_epoch.rs`, `gc.rs`
+- **`IntervalStream`** - Found in: `timer_task.rs`
+- **`IntoIterator`** - Found in: `context.rs`, `commit_epoch.rs`
+- **`InvalidContext`** - Found in: `tests.rs`, `context.rs`
+- **`InvalidSst`** - Found in: `context.rs`
+- **`iceberg_compactor_manager`** - Found in: `mod.rs`
+- **`id_to_config`** - Found in: `timer_task.rs`
+- **`inc`** - Found in: `gc.rs`
+- **`inc_epoch`** - Found in: `tests.rs`
+- **`inc_write_throughput`** - Found in: `commit_epoch.rs`
+- **`inflight_time_travel_query`** - Found in: `mod.rs`, `time_travel.rs`
+- **`info`** - Found in: `transaction.rs`, `tests.rs`, `context.rs`, `commit_epoch.rs`
+- **`init_metadata_for_version_replay`** - Found in: `mod.rs`
+- **`init_stats`** - Found in: `tests.rs`
+- **`init_time_travel_state`** - Found in: `mod.rs`, `time_travel.rs`
+- **`init_version_id`** - Found in: `tests.rs`
+- **`initial_compaction_group_config_after_load`** - Found in: `mod.rs`
+- **`inner`** - Found in: `checkpoint.rs`, `mod.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`input_ssts`** - Found in: `tests.rs`
+- **`insert`** - Found in: `checkpoint.rs`, `timer_task.rs`, `sequence.rs`, `transaction.rs`, `versioning.rs` (and 3 more)
+- **`insert_local_sender`** - Found in: `worker.rs`
+- **`insert_many`** - Found in: `time_travel.rs`, `gc.rs`
+- **`inserted_table_infos`** - Found in: `commit_epoch.rs`
+- **`inspect_err`** - Found in: `timer_task.rs`
+- **`internal`** - Found in: `mod.rs`
+- **`interval`** - Found in: `timer_task.rs`
+- **`into`** - Found in: `checkpoint.rs`, `mod.rs`, `sequence.rs`, `versioning.rs`, `tests.rs` (and 4 more)
+- **`into_iter`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `versioning.rs` (and 5 more)
+- **`into_tuple`** - Found in: `time_travel.rs`
+- **`invalid_context_id`** - Found in: `tests.rs`
+- **`invalid_context_ids`** - Found in: `context.rs`
+- **`is_bucket_expiration_configured`** - Found in: `mod.rs`
+- **`is_dropped`** - Found in: `mod.rs`
+- **`is_empty`** - Found in: `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `tests.rs`, `context.rs` (and 3 more)
+- **`is_err`** - Found in: `tests.rs`, `context.rs`
+- **`is_expired`** - Found in: `table_write_throughput_statistic.rs`
+- **`is_finished`** - Found in: `time_travel.rs`, `gc.rs`
+- **`is_in`** - Found in: `time_travel.rs`
+- **`is_none`** - Found in: `table_write_throughput_statistic.rs`, `transaction.rs`, `tests.rs`, `context.rs`, `commit_epoch.rs` (and 1 more)
+- **`is_object_not_found_error`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`is_ok`** - Found in: `mod.rs`, `tests.rs`, `gc.rs`
+- **`is_ordered_subset`** - Found in: `commit_epoch.rs`
+- **`is_serving`** - Found in: `tests.rs`
+- **`is_some`** - Found in: `context.rs`
+- **`is_started`** - Found in: `gc.rs`
+- **`is_streaming`** - Found in: `tests.rs`
+- **`is_unschedulable`** - Found in: `tests.rs`
+- **`is_version_checkpoint_paused`** - Found in: `checkpoint.rs`
+- **`is_write_stop`** - Found in: `versioning.rs`
+- **`iter`** - Found in: `checkpoint.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs`, `tests.rs` (and 4 more)
+- **`iterator_test_key_of_epoch`** - Found in: `tests.rs`
+
+### J
+
+- **`JoinHandle`** - Found in: `timer_task.rs`, `worker.rs`
+- **`join_handle`** - Found in: `timer_task.rs`, `tests.rs`
+
+### K
+
+- **`KeyRange`** - Found in: `versioning.rs`, `tests.rs`
+- **`key_range`** - Found in: `versioning.rs`, `tests.rs`
+- **`keys`** - Found in: `mod.rs`, `timer_task.rs`, `tests.rs`, `context.rs`, `commit_epoch.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `sequence.rs`
+- **`Left`** - Found in: `timer_task.rs`
+- **`LocalNotification`** - Found in: `worker.rs`
+- **`LocalSstableInfo`** - Found in: `tests.rs`, `context.rs`, `commit_epoch.rs`
+- **`LocalTableMetrics`** - Found in: `versioning.rs`
+- **`last`** - Found in: `tests.rs`
+- **`last_level`** - Found in: `versioning.rs`
+- **`last_modified`** - Found in: `gc.rs`
+- **`last_mut`** - Found in: `versioning.rs`
+- **`last_pin`** - Found in: `tests.rs`
+- **`last_time_travel_snapshot_sst_ids`** - Found in: `versioning.rs`, `time_travel.rs`, `commit_epoch.rs`
+- **`last_version`** - Found in: `time_travel.rs`
+- **`latest_valid_version`** - Found in: `time_travel.rs`
+- **`latest_valid_version_id`** - Found in: `time_travel.rs`
+- **`latest_valid_version_object_ids`** - Found in: `time_travel.rs`
+- **`latest_valid_version_sst_ids`** - Found in: `time_travel.rs`
+- **`latest_version`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`least_count`** - Found in: `gc.rs`
+- **`left_compaction_group_id`** - Found in: `tests.rs`
+- **`len`** - Found in: `mod.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs`, `tests.rs` (and 3 more)
+- **`let`** - Found in: `mod.rs`, `timer_task.rs`, `transaction.rs`, `tests.rs`, `context.rs` (and 4 more)
+- **`level0_max_compact_file_number`** - Found in: `tests.rs`
+- **`level0_overlapping_sub_level_compact_level_count`** - Found in: `tests.rs`
+- **`level0_stop_write_threshold_max_size`** - Found in: `versioning.rs`
+- **`level0_stop_write_threshold_max_sst_count`** - Found in: `versioning.rs`
+- **`level0_stop_write_threshold_sub_level_number`** - Found in: `versioning.rs`
+- **`level0_sub_level_compact_level_count`** - Found in: `tests.rs`
+- **`level0_tier_compact_file_number`** - Found in: `tests.rs`
+- **`level_handler`** - Found in: `timer_task.rs`
+- **`level_handlers`** - Found in: `timer_task.rs`
+- **`level_id`** - Found in: `timer_task.rs`
+- **`level_idx`** - Found in: `tests.rs`
+- **`limit`** - Found in: `time_travel.rs`
+- **`list`** - Found in: `gc.rs`
+- **`list_active_streaming_compute_nodes`** - Found in: `gc.rs`
+- **`list_branched_objects`** - Found in: `versioning.rs`
+- **`list_object_metadata_from_object_store`** - Found in: `gc.rs`
+- **`list_objects`** - Found in: `gc.rs`
+- **`list_path`** - Found in: `gc.rs`
+- **`list_pinned_object_ids`** - Found in: `gc.rs`
+- **`list_pinned_version`** - Found in: `versioning.rs`
+- **`list_pinned_version_from_meta_store`** - Found in: `tests.rs`
+- **`list_time_travel_table_ids`** - Found in: `commit_epoch.rs`
+- **`list_version_deltas`** - Found in: `versioning.rs`
+- **`list_workers`** - Found in: `versioning.rs`
+- **`load`** - Found in: `checkpoint.rs`
+- **`load_meta_store_state`** - Found in: `mod.rs`
+- **`load_meta_store_state_impl`** - Found in: `mod.rs`, `utils.rs`
+- **`load_now`** - Found in: `mod.rs`, `gc.rs`
+- **`loaded_state`** - Found in: `utils.rs`
+- **`local_metrics`** - Found in: `versioning.rs`, `commit_epoch.rs`
+- **`local_notification_rx`** - Found in: `worker.rs`
+- **`local_notification_tx`** - Found in: `worker.rs`
+- **`lock`** - Found in: `mod.rs`, `sequence.rs`, `transaction.rs`, `gc.rs`
+- **`lock_api`** - Found in: `mod.rs`
+- **`lte`** - Found in: `time_travel.rs`, `gc.rs`
+
+### M
+
+- **`ManualCanceled`** - Found in: `tests.rs`
+- **`ManualCompactionOption`** - Found in: `tests.rs`
+- **`MarkDeleteAt`** - Found in: `gc.rs`
+- **`MaterializedView`** - Found in: `tests.rs`
+- **`MetaMetrics`** - Found in: `mod.rs`, `transaction.rs`, `tests.rs`, `context.rs`
+- **`MetaResult`** - Found in: `mod.rs`, `versioning.rs`, `gc.rs`
+- **`MetaSrvEnv`** - Found in: `mod.rs`, `sequence.rs`, `tests.rs`
+- **`MetaStore`** - Found in: `context.rs`, `gc.rs`
+- **`MetadataManager`** - Found in: `mod.rs`, `context.rs`, `gc.rs`
+- **`MetadataModelError`** - Found in: `mod.rs`, `utils.rs`
+- **`MetadataModelResult`** - Found in: `transaction.rs`
+- **`MissedTickBehavior`** - Found in: `timer_task.rs`
+- **`MockHummockMetaClient`** - Found in: `tests.rs`, `gc.rs`
+- **`MonitoredRwLock`** - Found in: `mod.rs`
+- **`macro_rules`** - Found in: `mod.rs`, `utils.rs`
+- **`manual_compcation_option`** - Found in: `tests.rs`
+- **`manual_get_compact_task`** - Found in: `tests.rs`
+- **`map`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs`, `transaction.rs` (and 6 more)
+- **`map_err`** - Found in: `checkpoint.rs`, `mod.rs`, `context.rs`, `time_travel.rs`, `commit_epoch.rs` (and 2 more)
+- **`mark_delete_at`** - Found in: `gc.rs`
+- **`mark_next_time_travel_version_snapshot`** - Found in: `versioning.rs`, `time_travel.rs`, `commit_epoch.rs`
+- **`match_ids`** - Found in: `commit_epoch.rs`
+- **`max`** - Found in: `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `tests.rs`, `commit_epoch.rs` (and 1 more)
+- **`max_by_key`** - Found in: `tests.rs`
+- **`max_bytes_for_level_base`** - Found in: `timer_task.rs`
+- **`max_committed_epoch`** - Found in: `mod.rs`
+- **`max_committed_object_id`** - Found in: `tests.rs`, `gc.rs`
+- **`max_epoch`** - Found in: `tests.rs`
+- **`max_group_size`** - Found in: `timer_task.rs`
+- **`max_inflight_time_travel_query`** - Found in: `mod.rs`, `time_travel.rs`
+- **`max_overlapping_level_size`** - Found in: `commit_epoch.rs`
+- **`max_size_threshold`** - Found in: `versioning.rs`
+- **`max_sst_count_threshold`** - Found in: `versioning.rs`
+- **`max_statistic_expired_secs`** - Found in: `table_write_throughput_statistic.rs`
+- **`max_statistic_expired_time`** - Found in: `timer_task.rs`
+- **`max_table_statistic_expired_time`** - Found in: `mod.rs`
+- **`may_delete_object`** - Found in: `checkpoint.rs`
+- **`may_delete_object_ids`** - Found in: `gc.rs`
+- **`may_fill_backward_compatible_state_table_info_delta`** - Found in: `versioning.rs`
+- **`may_fill_backward_state_table_info`** - Found in: `versioning.rs`
+- **`media_type`** - Found in: `mod.rs`
+- **`mem_state`** - Found in: `utils.rs`
+- **`merge_compaction_group_for_test`** - Found in: `tests.rs`
+- **`meta_metrics`** - Found in: `transaction.rs`
+- **`meta_store`** - Found in: `mod.rs`, `context.rs`, `utils.rs`
+- **`meta_store_ref`** - Found in: `mod.rs`, `versioning.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 2 more)
+- **`metadata_iter`** - Found in: `gc.rs`
+- **`metadata_manager`** - Found in: `mod.rs`, `timer_task.rs`, `versioning.rs`, `context.rs`, `commit_epoch.rs` (and 1 more)
+- **`metadata_manager_ref`** - Found in: `mod.rs`
+- **`metrics_utils`** - Found in: `checkpoint.rs`, `timer_task.rs`, `versioning.rs`, `context.rs`, `commit_epoch.rs`
+- **`min`** - Found in: `versioning.rs`, `context.rs`, `time_travel.rs`, `gc.rs`
+- **`min_delta_log_num`** - Found in: `checkpoint.rs`
+- **`min_epoch`** - Found in: `tests.rs`
+- **`min_object_id`** - Found in: `gc.rs`
+- **`min_pinned_id`** - Found in: `versioning.rs`, `context.rs`
+- **`min_pinned_version_id`** - Found in: `checkpoint.rs`, `versioning.rs`, `context.rs`, `time_travel.rs`, `gc.rs`
+- **`min_safepoint_version_id`** - Found in: `context.rs`
+- **`min_space_reclaim_trigger_interval`** - Found in: `timer_task.rs`
+- **`min_sst_id`** - Found in: `gc.rs`
+- **`min_sst_retention_time_sec`** - Found in: `timer_task.rs`, `context.rs`, `gc.rs`
+- **`min_trigger_interval`** - Found in: `timer_task.rs`
+- **`min_ttl_reclaim_trigger_interval`** - Found in: `timer_task.rs`
+- **`min_uncommitted_object_id`** - Found in: `gc.rs`
+- **`min_watermark`** - Found in: `gc.rs`
+- **`modified_compaction_groups`** - Found in: `commit_epoch.rs`
+- **`modified_sst_info`** - Found in: `commit_epoch.rs`
+- **`move_state_tables_to_dedicated_compaction_group`** - Found in: `tests.rs`
+- **`mv_id_to_all_table_ids`** - Found in: `timer_task.rs`
+
+### N
+
+- **`NewCompactionGroup`** - Found in: `transaction.rs`
+- **`NewL0SubLevel`** - Found in: `transaction.rs`, `time_travel.rs`
+- **`NewTableFragmentInfo`** - Found in: `mod.rs`, `commit_epoch.rs`
+- **`NotificationManager`** - Found in: `transaction.rs`
+- **`naive_utc`** - Found in: `gc.rs`
+- **`need_fill_backward_compatible_state_table_info_delta`** - Found in: `versioning.rs`
+- **`new`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs` (and 8 more)
+- **`new_checkpoint`** - Found in: `checkpoint.rs`
+- **`new_checkpoint_id`** - Found in: `checkpoint.rs`
+- **`new_compaction_group`** - Found in: `commit_epoch.rs`
+- **`new_compaction_group_config`** - Found in: `commit_epoch.rs`
+- **`new_compaction_group_id`** - Found in: `tests.rs`, `commit_epoch.rs`
+- **`new_compaction_groups`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`new_delta`** - Found in: `transaction.rs`, `versioning.rs`
+- **`new_entry_txn_or_default`** - Found in: `context.rs`
+- **`new_epoch`** - Found in: `tests.rs`
+- **`new_impl`** - Found in: `mod.rs`
+- **`new_now`** - Found in: `gc.rs`
+- **`new_object_ids`** - Found in: `time_travel.rs`
+- **`new_sst_id`** - Found in: `commit_epoch.rs`
+- **`new_sst_id_number`** - Found in: `commit_epoch.rs`
+- **`new_sst_ids`** - Found in: `time_travel.rs`
+- **`new_sst_size`** - Found in: `commit_epoch.rs`
+- **`new_sst_start_id`** - Found in: `transaction.rs`
+- **`new_stats`** - Found in: `versioning.rs`
+- **`new_table_fragment_info`** - Found in: `commit_epoch.rs`
+- **`new_table_fragment_infos`** - Found in: `commit_epoch.rs`
+- **`new_table_id_to_table_option`** - Found in: `mod.rs`
+- **`new_table_ids`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`new_table_watermarks`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`new_version_delta`** - Found in: `transaction.rs`, `versioning.rs`
+- **`new_with_config`** - Found in: `mod.rs`
+- **`new_write_limits`** - Found in: `versioning.rs`
+- **`newly_added_object_ids`** - Found in: `versioning.rs`, `time_travel.rs`
+- **`newly_added_sst_ids`** - Found in: `time_travel.rs`
+- **`newly_added_sst_infos`** - Found in: `checkpoint.rs`, `time_travel.rs`
+- **`next`** - Found in: `timer_task.rs`, `tests.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+- **`next_compaction_group_id`** - Found in: `sequence.rs`, `commit_epoch.rs`
+- **`next_compaction_task_id`** - Found in: `sequence.rs`
+- **`next_compactor`** - Found in: `context.rs`
+- **`next_epoch`** - Found in: `tests.rs`
+- **`next_group`** - Found in: `timer_task.rs`
+- **`next_interval`** - Found in: `sequence.rs`
+- **`next_meta_backup_id`** - Found in: `sequence.rs`
+- **`next_prev_version_id`** - Found in: `time_travel.rs`
+- **`next_raw_object_id`** - Found in: `sequence.rs`, `utils.rs`
+- **`next_sstable_id`** - Found in: `sequence.rs`, `commit_epoch.rs`
+- **`next_sstable_object_id`** - Found in: `sequence.rs`, `commit_epoch.rs`
+- **`next_start_after`** - Found in: `gc.rs`
+- **`next_unique_id`** - Found in: `sequence.rs`
+- **`next_version_id`** - Found in: `mod.rs`
+- **`next_version_sst_ids`** - Found in: `time_travel.rs`
+- **`not`** - Found in: `sequence.rs`
+- **`notification_manager`** - Found in: `transaction.rs`, `versioning.rs`, `commit_epoch.rs`, `worker.rs`
+- **`notify_deltas`** - Found in: `mod.rs`, `transaction.rs`
+- **`notify_frontend_without_version`** - Found in: `transaction.rs`
+- **`notify_hummock_without_version`** - Found in: `transaction.rs`, `versioning.rs`
+- **`now`** - Found in: `table_write_throughput_statistic.rs`, `context.rs`, `commit_epoch.rs`, `gc.rs`
+- **`num_limit`** - Found in: `versioning.rs`
+- **`num_ssts_sealed`** - Found in: `tests.rs`
+- **`num_ssts_uploaded`** - Found in: `tests.rs`
+
+### O
+
+- **`ObjectError`** - Found in: `mod.rs`
+- **`ObjectId`** - Found in: `time_travel.rs`
+- **`ObjectIdRange`** - Found in: `utils.rs`
+- **`ObjectMetadataIter`** - Found in: `gc.rs`
+- **`ObjectStore`** - Found in: `gc.rs`
+- **`ObjectStoreImpl`** - Found in: `mod.rs`
+- **`ObjectStoreRef`** - Found in: `mod.rs`, `gc.rs`
+- **`OnConflict`** - Found in: `gc.rs`
+- **`obj_prefix`** - Found in: `gc.rs`
+- **`object_id`** - Found in: `checkpoint.rs`, `tests.rs`, `context.rs`, `time_travel.rs`, `commit_epoch.rs` (and 1 more)
+- **`object_id_list`** - Found in: `gc.rs`
+- **`object_ids`** - Found in: `checkpoint.rs`, `context.rs`, `commit_epoch.rs`, `gc.rs`
+- **`object_ids_to_delete`** - Found in: `time_travel.rs`
+- **`object_retention_time`** - Found in: `gc.rs`
+- **`object_retention_watermark`** - Found in: `gc.rs`
+- **`object_size_map`** - Found in: `checkpoint.rs`
+- **`object_sizes`** - Found in: `checkpoint.rs`
+- **`object_store`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`object_store_config`** - Found in: `mod.rs`
+- **`object_store_media_type`** - Found in: `mod.rs`
+- **`object_store_metric`** - Found in: `mod.rs`
+- **`object_timestamps`** - Found in: `context.rs`
+- **`objects_to_delete`** - Found in: `gc.rs`
+- **`observe`** - Found in: `gc.rs`
+- **`observe_duration`** - Found in: `checkpoint.rs`, `time_travel.rs`
+- **`ok_or_else`** - Found in: `time_travel.rs`
+- **`old_checkpoint`** - Found in: `checkpoint.rs`
+- **`old_checkpoint_id`** - Found in: `checkpoint.rs`
+- **`old_compaction_group_id`** - Found in: `tests.rs`
+- **`old_sst_size`** - Found in: `commit_epoch.rs`
+- **`old_version_object_count`** - Found in: `tests.rs`
+- **`old_version_object_size`** - Found in: `tests.rs`
+- **`on_conflict`** - Found in: `gc.rs`
+- **`on_conflict_do_nothing`** - Found in: `time_travel.rs`, `gc.rs`
+- **`on_current_version`** - Found in: `versioning.rs`, `tests.rs`
+- **`on_handle_add_new_table`** - Found in: `commit_epoch.rs`
+- **`on_handle_schedule_group_merge`** - Found in: `timer_task.rs`
+- **`on_handle_schedule_group_split`** - Found in: `timer_task.rs`
+- **`on_handle_trigger_multi_group`** - Found in: `timer_task.rs`
+- **`one`** - Found in: `mod.rs`, `sequence.rs`, `context.rs`, `time_travel.rs`, `gc.rs`
+- **`or_default`** - Found in: `table_write_throughput_statistic.rs`, `mod.rs`, `transaction.rs`, `versioning.rs`, `commit_epoch.rs`
+- **`order_by_asc`** - Found in: `time_travel.rs`
+- **`order_by_desc`** - Found in: `time_travel.rs`
+- **`orig_deltas`** - Found in: `transaction.rs`
+- **`orig_version`** - Found in: `transaction.rs`
+- **`origin_snapshot`** - Found in: `versioning.rs`
+- **`origin_sst_size`** - Found in: `commit_epoch.rs`
+- **`original_groups`** - Found in: `tests.rs`
+- **`original_tables`** - Found in: `tests.rs`
+- **`orphan_sst_num`** - Found in: `tests.rs`
+- **`overflow`** - Found in: `table_write_throughput_statistic.rs`
+- **`overlapping_sstables`** - Found in: `commit_epoch.rs`
+
+### P
+
+- **`PaginatorTrait`** - Found in: `time_travel.rs`
+- **`PartialEq`** - Found in: `commit_epoch.rs`
+- **`PbCompactTaskAssignment`** - Found in: `mod.rs`
+- **`PbCompactionGroupInfo`** - Found in: `mod.rs`
+- **`PbHummockVersion`** - Found in: `checkpoint.rs`, `time_travel.rs`
+- **`PbHummockVersionArchive`** - Found in: `checkpoint.rs`
+- **`PbHummockVersionCheckpoint`** - Found in: `checkpoint.rs`
+- **`PbHummockVersionDelta`** - Found in: `time_travel.rs`
+- **`PbStaleObjects`** - Found in: `checkpoint.rs`
+- **`PbTableStatsMap`** - Found in: `commit_epoch.rs`
+- **`parent_group_id`** - Found in: `transaction.rs`
+- **`parking_lot`** - Found in: `mod.rs`, `transaction.rs`, `gc.rs`
+- **`partition_vnode_count`** - Found in: `tests.rs`
+- **`path_prefix`** - Found in: `gc.rs`
+- **`pause_version_checkpoint`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`pb_deltas`** - Found in: `transaction.rs`
+- **`peek`** - Found in: `table_write_throughput_statistic.rs`, `context.rs`, `commit_epoch.rs`
+- **`peekable`** - Found in: `table_write_throughput_statistic.rs`, `context.rs`, `commit_epoch.rs`
+- **`pending_tasks`** - Found in: `timer_task.rs`
+- **`periodic_compaction_interval_sec`** - Found in: `timer_task.rs`
+- **`periodic_scheduling_compaction_group_merge_interval_sec`** - Found in: `timer_task.rs`
+- **`periodic_scheduling_compaction_group_split_interval_sec`** - Found in: `timer_task.rs`
+- **`periodic_space_reclaim_compaction_interval_sec`** - Found in: `timer_task.rs`
+- **`periodic_tombstone_reclaim_compaction_interval_sec`** - Found in: `timer_task.rs`
+- **`periodic_ttl_reclaim_compaction_interval_sec`** - Found in: `timer_task.rs`
+- **`physical_time`** - Found in: `gc.rs`
+- **`pin`** - Found in: `timer_task.rs`, `gc.rs`
+- **`pin_mut`** - Found in: `timer_task.rs`
+- **`pin_version`** - Found in: `tests.rs`, `context.rs`
+- **`pin_versions`** - Found in: `tests.rs`
+- **`pin_versions_sum`** - Found in: `tests.rs`
+- **`pinned_by_metadata_backup`** - Found in: `gc.rs`
+- **`pinned_version`** - Found in: `tests.rs`
+- **`pinned_versions`** - Found in: `mod.rs`, `versioning.rs`, `tests.rs`, `context.rs`, `utils.rs`
+- **`pinned_versions_copy`** - Found in: `utils.rs`
+- **`pop_front`** - Found in: `table_write_throughput_statistic.rs`
+- **`position`** - Found in: `context.rs`
+- **`pre_applied_version`** - Found in: `transaction.rs`
+- **`pre_apply`** - Found in: `transaction.rs`, `versioning.rs`
+- **`pre_commit_epoch`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`prev_epoch`** - Found in: `tests.rs`
+- **`prev_id`** - Found in: `mod.rs`, `time_travel.rs`
+- **`prev_version`** - Found in: `time_travel.rs`
+- **`prev_version_id`** - Found in: `time_travel.rs`
+- **`progress`** - Found in: `timer_task.rs`
+- **`pub`** - Found in: `checkpoint.rs`, `mod.rs`, `transaction.rs`, `versioning.rs`, `context.rs` (and 3 more)
+- **`purge_prost_table_stats`** - Found in: `commit_epoch.rs`
+- **`push`** - Found in: `mod.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs`, `context.rs` (and 3 more)
+- **`push_back`** - Found in: `table_write_throughput_statistic.rs`
+
+### Q
+
+- **`QueryFilter`** - Found in: `time_travel.rs`, `gc.rs`
+- **`QueryOrder`** - Found in: `time_travel.rs`
+- **`QuerySelect`** - Found in: `time_travel.rs`
+- **`query_epoch`** - Found in: `time_travel.rs`
+- **`query_tz`** - Found in: `time_travel.rs`
+
+### R
+
+- **`ResponseEvent`** - Found in: `context.rs`
+- **`Right`** - Found in: `timer_task.rs`
+- **`RisingWave`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs` (and 9 more)
+- **`RunningCompactTask`** - Found in: `timer_task.rs`
+- **`RwLock`** - Found in: `mod.rs`
+- **`range`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`
+- **`raw_iter`** - Found in: `gc.rs`
+- **`read`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `versioning.rs`, `context.rs` (and 3 more)
+- **`ready`** - Found in: `gc.rs`
+- **`reason`** - Found in: `versioning.rs`
+- **`rebuild_table_stats`** - Found in: `versioning.rs`
+- **`recv`** - Found in: `worker.rs`
+- **`redo_state`** - Found in: `mod.rs`
+- **`refill_version`** - Found in: `time_travel.rs`
+- **`register_log_count`** - Found in: `tests.rs`
+- **`register_safe_point`** - Found in: `context.rs`
+- **`register_sstable_infos_to_compaction_group`** - Found in: `tests.rs`
+- **`register_table_ids_for_test`** - Found in: `tests.rs`
+- **`register_table_ids_to_compaction_group`** - Found in: `tests.rs`
+- **`reject_object_ids`** - Found in: `time_travel.rs`
+- **`release_context`** - Found in: `context.rs`
+- **`release_contexts`** - Found in: `tests.rs`, `context.rs`, `worker.rs`
+- **`release_contexts_internal_err`** - Found in: `context.rs`
+- **`release_contexts_metastore_err`** - Found in: `context.rs`
+- **`release_invalid_contexts`** - Found in: `mod.rs`, `context.rs`
+- **`release_meta_context`** - Found in: `mod.rs`, `context.rs`
+- **`remain_sst`** - Found in: `time_travel.rs`
+- **`remove`** - Found in: `table_write_throughput_statistic.rs`, `versioning.rs`, `context.rs`, `time_travel.rs`
+- **`remove_compactor`** - Found in: `tests.rs`
+- **`remove_table`** - Found in: `table_write_throughput_statistic.rs`
+- **`removed_object_ids`** - Found in: `checkpoint.rs`
+- **`removed_table_ids`** - Found in: `mod.rs`
+- **`replay_archive`** - Found in: `time_travel.rs`
+- **`replay_version`** - Found in: `time_travel.rs`
+- **`replay_version_delta`** - Found in: `mod.rs`
+- **`report_compact_task`** - Found in: `tests.rs`
+- **`report_compaction_sanity_check`** - Found in: `context.rs`
+- **`report_compat_task`** - Found in: `gc.rs`
+- **`report_sst_id`** - Found in: `tests.rs`
+- **`require_sql_meta_store_err`** - Found in: `time_travel.rs`
+- **`reset`** - Found in: `timer_task.rs`, `commit_epoch.rs`
+- **`resume_version_checkpoint`** - Found in: `checkpoint.rs`
+- **`retain`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`, `gc.rs`
+- **`retention_sec`** - Found in: `timer_task.rs`, `context.rs`, `gc.rs`
+- **`rev`** - Found in: `table_write_throughput_statistic.rs`
+- **`reverse`** - Found in: `timer_task.rs`, `commit_epoch.rs`
+- **`rewrite_commit_sstables_to_sub_level`** - Found in: `commit_epoch.rs`
+- **`right_compaction_group_id`** - Found in: `tests.rs`
+- **`right_exclusive`** - Found in: `tests.rs`
+- **`risingwave_common`** - Found in: `mod.rs`, `transaction.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 2 more)
+- **`risingwave_hummock_sdk`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs`, `transaction.rs` (and 8 more)
+- **`risingwave_meta_model`** - Found in: `mod.rs`, `sequence.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`risingwave_meta_model_migration`** - Found in: `gc.rs`
+- **`risingwave_object_store`** - Found in: `mod.rs`, `gc.rs`
+- **`risingwave_pb`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs` (and 5 more)
+- **`risingwave_rpc_client`** - Found in: `tests.rs`, `gc.rs`
+- **`rows_affected`** - Found in: `time_travel.rs`, `gc.rs`
+- **`rw_futures_util`** - Found in: `timer_task.rs`
+
+### S
+
+- **`SeqCst`** - Found in: `gc.rs`
+- **`SequenceGenerator`** - Found in: `sequence.rs`
+- **`Set`** - Found in: `time_travel.rs`, `gc.rs`
+- **`SingleDeltaTransaction`** - Found in: `transaction.rs`
+- **`Some`** - Found in: `checkpoint.rs`, `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs` (and 8 more)
+- **`SpaceReclaim`** - Found in: `timer_task.rs`
+- **`SpaceReclaimCompactionTrigger`** - Found in: `timer_task.rs`
+- **`SqlMetaStore`** - Found in: `mod.rs`, `sequence.rs`, `context.rs`
+- **`SstId`** - Found in: `time_travel.rs`
+- **`Sstable`** - Found in: `checkpoint.rs`, `tests.rs`, `time_travel.rs`, `gc.rs`
+- **`SstableInfo`** - Found in: `transaction.rs`, `versioning.rs`, `tests.rs`, `time_travel.rs`, `commit_epoch.rs`
+- **`SstableInfoInner`** - Found in: `versioning.rs`, `tests.rs`
+- **`SstableInfos`** - Found in: `time_travel.rs`
+- **`StaleObjects`** - Found in: `checkpoint.rs`
+- **`StateDefault`** - Found in: `tests.rs`, `gc.rs`
+- **`StateTableId`** - Found in: `versioning.rs`, `time_travel.rs`
+- **`StateTableInfoDelta`** - Found in: `transaction.rs`
+- **`StaticCompactionGroupId`** - Found in: `sequence.rs`, `transaction.rs`, `tests.rs`, `gc.rs`
+- **`StreamClientPool`** - Found in: `gc.rs`
+- **`StreamExt`** - Found in: `timer_task.rs`, `context.rs`, `gc.rs`
+- **`SubscribeCompactionEventRequest`** - Found in: `mod.rs`
+- **`SyncResult`** - Found in: `tests.rs`
+- **`SystemParamsRead`** - Found in: `mod.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+- **`SystemTime`** - Found in: `gc.rs`
+- **`safe_point`** - Found in: `context.rs`
+- **`saturating_add`** - Found in: `commit_epoch.rs`
+- **`saturating_sub`** - Found in: `context.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+- **`scheduling_compaction_group_merge_trigger_interval`** - Found in: `timer_task.rs`
+- **`scheduling_compaction_group_trigger_interval`** - Found in: `timer_task.rs`
+- **`sea_orm`** - Found in: `mod.rs`, `sequence.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 3 more)
+- **`seconds`** - Found in: `tests.rs`
+- **`select`** - Found in: `timer_task.rs`
+- **`select_all`** - Found in: `timer_task.rs`
+- **`select_only`** - Found in: `time_travel.rs`
+- **`send`** - Found in: `mod.rs`, `tests.rs`, `context.rs`
+- **`send_event`** - Found in: `context.rs`
+- **`set`** - Found in: `checkpoint.rs`, `timer_task.rs`, `sequence.rs`, `transaction.rs`, `context.rs` (and 1 more)
+- **`set_atomic_write_dir`** - Found in: `mod.rs`
+- **`set_level_0_max_size_threshold_for_group_1`** - Found in: `versioning.rs`
+- **`set_level_0_max_sst_count_threshold_for_group_1`** - Found in: `versioning.rs`
+- **`set_missed_tick_behavior`** - Found in: `timer_task.rs`
+- **`set_sub_level_number_threshold_for_group_1`** - Found in: `versioning.rs`
+- **`setup_compute_env`** - Found in: `tests.rs`, `gc.rs`
+- **`setup_compute_env_with_metric`** - Found in: `tests.rs`
+- **`shared`** - Found in: `timer_task.rs`
+- **`should_mark_next_time_travel_version_snapshot`** - Found in: `time_travel.rs`, `commit_epoch.rs`
+- **`shutdown_rx`** - Found in: `timer_task.rs`
+- **`shutdown_rx_shared`** - Found in: `timer_task.rs`
+- **`shutdown_tx`** - Found in: `timer_task.rs`, `tests.rs`
+- **`signature`** - Found in: `commit_epoch.rs`
+- **`skip`** - Found in: `time_travel.rs`
+- **`skip_sst_ids`** - Found in: `time_travel.rs`
+- **`sleep`** - Found in: `tests.rs`, `gc.rs`
+- **`slowdown_groups`** - Found in: `timer_task.rs`
+- **`sort_by_key`** - Found in: `timer_task.rs`
+- **`sorted`** - Found in: `tests.rs`, `gc.rs`
+- **`space_reclaim_trigger`** - Found in: `timer_task.rs`
+- **`spawn`** - Found in: `timer_task.rs`, `worker.rs`
+- **`split_group_size_ratio`** - Found in: `timer_task.rs`
+- **`split_key`** - Found in: `transaction.rs`
+- **`split_sst`** - Found in: `commit_epoch.rs`
+- **`split_sst_with_table_ids`** - Found in: `commit_epoch.rs`
+- **`sql_store`** - Found in: `time_travel.rs`
+- **`sst_count`** - Found in: `time_travel.rs`
+- **`sst_id`** - Found in: `checkpoint.rs`, `versioning.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`sst_id_to_info`** - Found in: `time_travel.rs`
+- **`sst_id_to_worker_id`** - Found in: `context.rs`
+- **`sst_ids`** - Found in: `tests.rs`, `time_travel.rs`
+- **`sst_ids_to_delete`** - Found in: `time_travel.rs`
+- **`sst_info`** - Found in: `tests.rs`, `context.rs`, `time_travel.rs`, `commit_epoch.rs`
+- **`sst_info_fetch_batch_size`** - Found in: `time_travel.rs`
+- **`sst_infos`** - Found in: `tests.rs`, `context.rs`, `time_travel.rs`, `gc.rs`
+- **`sst_num`** - Found in: `tests.rs`
+- **`sst_retention_watermark`** - Found in: `context.rs`
+- **`sst_size`** - Found in: `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`sst_to_cg_vec`** - Found in: `commit_epoch.rs`
+- **`sst_to_context`** - Found in: `context.rs`, `commit_epoch.rs`
+- **`sstable_info`** - Found in: `transaction.rs`, `versioning.rs`, `tests.rs`, `time_travel.rs`, `commit_epoch.rs`
+- **`ssts_below_watermerk`** - Found in: `tests.rs`
+- **`ssts_with_table_ids`** - Found in: `tests.rs`
+- **`stale_object_count`** - Found in: `tests.rs`
+- **`stale_object_size`** - Found in: `tests.rs`
+- **`stale_objects`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`
+- **`start_after`** - Found in: `gc.rs`
+- **`start_full_gc`** - Found in: `timer_task.rs`, `gc.rs`
+- **`start_id`** - Found in: `versioning.rs`, `utils.rs`
+- **`start_idx`** - Found in: `time_travel.rs`
+- **`start_measure_real_process_timer`** - Found in: `mod.rs`, `context.rs`, `commit_epoch.rs`
+- **`start_owned_compaction_groups_txn`** - Found in: `commit_epoch.rs`
+- **`start_seq`** - Found in: `sequence.rs`
+- **`start_timer`** - Found in: `checkpoint.rs`, `mod.rs`, `time_travel.rs`
+- **`start_worker`** - Found in: `mod.rs`, `worker.rs`
+- **`stat_report_interval`** - Found in: `timer_task.rs`
+- **`stat_report_trigger`** - Found in: `timer_task.rs`
+- **`state_store`** - Found in: `mod.rs`
+- **`state_store_dir`** - Found in: `mod.rs`
+- **`state_store_url`** - Found in: `mod.rs`
+- **`state_table_info`** - Found in: `transaction.rs`, `versioning.rs`, `tests.rs`, `context.rs`, `commit_epoch.rs`
+- **`state_table_info_delta`** - Found in: `mod.rs`, `transaction.rs`
+- **`statistic_iter`** - Found in: `table_write_throughput_statistic.rs`
+- **`stats_after_commit`** - Found in: `tests.rs`
+- **`stats_after_compact`** - Found in: `tests.rs`
+- **`stats_value`** - Found in: `commit_epoch.rs`
+- **`stop`** - Found in: `gc.rs`
+- **`store`** - Found in: `checkpoint.rs`, `gc.rs`
+- **`stored_cluster_id`** - Found in: `mod.rs`
+- **`stream`** - Found in: `time_travel.rs`
+- **`stream_client_pool`** - Found in: `gc.rs`
+- **`stream_service`** - Found in: `gc.rs`
+- **`strip_prefix`** - Found in: `mod.rs`
+- **`sub_level`** - Found in: `transaction.rs`, `tests.rs`
+- **`sub_level_max_compaction_bytes`** - Found in: `tests.rs`
+- **`sub_level_number_threshold`** - Found in: `versioning.rs`
+- **`sub_level_size_limit`** - Found in: `commit_epoch.rs`
+- **`sub_levels`** - Found in: `timer_task.rs`, `transaction.rs`, `versioning.rs`, `tests.rs`
+- **`subscribe_compaction_event_response`** - Found in: `context.rs`
+- **`subscribe_response`** - Found in: `transaction.rs`, `versioning.rs`
+- **`subscribe_table_committed_epoch`** - Found in: `mod.rs`
+- **`sum`** - Found in: `commit_epoch.rs`
+- **`sync_point`** - Found in: `worker.rs`
+- **`sys_params`** - Found in: `mod.rs`
+- **`system_param`** - Found in: `mod.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+- **`system_params_reader`** - Found in: `mod.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+
+### T
+
+- **`TableCommittedEpochNotifiers`** - Found in: `mod.rs`, `transaction.rs`
+- **`TableId`** - Found in: `mod.rs`, `transaction.rs`, `tests.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`TableOption`** - Found in: `mod.rs`
+- **`TableStats`** - Found in: `versioning.rs`, `tests.rs`
+- **`TableStatsMap`** - Found in: `tests.rs`
+- **`TableWatermarks`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`TableWriteThroughputStatistic`** - Found in: `table_write_throughput_statistic.rs`
+- **`TableWriteThroughputStatisticManager`** - Found in: `table_write_throughput_statistic.rs`, `mod.rs`
+- **`Target`** - Found in: `transaction.rs`
+- **`TaskStatus`** - Found in: `timer_task.rs`, `tests.rs`
+- **`TaskType`** - Found in: `timer_task.rs`, `commit_epoch.rs`
+- **`TimeTravel`** - Found in: `time_travel.rs`
+- **`TombstoneCompactionTrigger`** - Found in: `timer_task.rs`
+- **`TransactionTrait`** - Found in: `sequence.rs`, `time_travel.rs`, `commit_epoch.rs`, `utils.rs`
+- **`TryInto`** - Found in: `sequence.rs`
+- **`TryStreamExt`** - Found in: `time_travel.rs`, `gc.rs`
+- **`TtlCompactionTrigger`** - Found in: `timer_task.rs`
+- **`TypedPrimitive`** - Found in: `sequence.rs`
+- **`table_committed_epoch`** - Found in: `mod.rs`
+- **`table_committed_epoch_notifiers`** - Found in: `mod.rs`, `transaction.rs`, `commit_epoch.rs`
+- **`table_compaction_group_mapping`** - Found in: `commit_epoch.rs`
+- **`table_id`** - Found in: `table_write_throughput_statistic.rs`, `mod.rs`, `timer_task.rs`, `transaction.rs`, `versioning.rs` (and 4 more)
+- **`table_id_to_table_option`** - Found in: `mod.rs`
+- **`table_ids`** - Found in: `timer_task.rs`, `transaction.rs`, `versioning.rs`, `tests.rs`, `time_travel.rs` (and 1 more)
+- **`table_infos`** - Found in: `versioning.rs`, `tests.rs`
+- **`table_key_l`** - Found in: `tests.rs`
+- **`table_key_r`** - Found in: `tests.rs`
+- **`table_metrics`** - Found in: `commit_epoch.rs`
+- **`table_stat_throuput_window_seconds_for_merge`** - Found in: `mod.rs`, `timer_task.rs`
+- **`table_stat_throuput_window_seconds_for_split`** - Found in: `mod.rs`, `timer_task.rs`
+- **`table_statistic`** - Found in: `timer_task.rs`
+- **`table_stats`** - Found in: `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`table_stats_change`** - Found in: `tests.rs`, `commit_epoch.rs`
+- **`table_throughput`** - Found in: `table_write_throughput_statistic.rs`
+- **`table_throughput_statistic_manager`** - Found in: `commit_epoch.rs`
+- **`table_watermark`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`table_write_throughput`** - Found in: `timer_task.rs`
+- **`table_write_throughput_statistic`** - Found in: `mod.rs`
+- **`table_write_throughput_statistic_manager`** - Found in: `mod.rs`, `timer_task.rs`, `commit_epoch.rs`
+- **`tables_to_commit`** - Found in: `transaction.rs`, `context.rs`, `time_travel.rs`, `commit_epoch.rs`
+- **`take`** - Found in: `transaction.rs`, `versioning.rs`, `time_travel.rs`, `gc.rs`
+- **`take_while`** - Found in: `table_write_throughput_statistic.rs`
+- **`target_group_configs`** - Found in: `versioning.rs`
+- **`target_group_ids`** - Found in: `versioning.rs`
+- **`target_groups`** - Found in: `versioning.rs`
+- **`task_id`** - Found in: `timer_task.rs`, `tests.rs`
+- **`task_ids`** - Found in: `timer_task.rs`
+- **`task_infos`** - Found in: `timer_task.rs`
+- **`task_status`** - Found in: `tests.rs`
+- **`task_type`** - Found in: `timer_task.rs`
+- **`test_calc_new_write_limits`** - Found in: `versioning.rs`
+- **`test_compaction_task_expiration_due_to_split_group`** - Found in: `tests.rs`
+- **`test_context_id_validation`** - Found in: `tests.rs`
+- **`test_epoch`** - Found in: `tests.rs`
+- **`test_estimate_table_stats`** - Found in: `versioning.rs`
+- **`test_estimate_table_stats_large_key_range`** - Found in: `versioning.rs`
+- **`test_extend_objects_to_delete`** - Found in: `tests.rs`
+- **`test_full_gc`** - Found in: `gc.rs`
+- **`test_gc_stats`** - Found in: `tests.rs`
+- **`test_hummock_compaction_task`** - Found in: `tests.rs`
+- **`test_hummock_compaction_task_heartbeat`** - Found in: `tests.rs`
+- **`test_hummock_compaction_task_heartbeat_removal_on_node_removal`** - Found in: `tests.rs`
+- **`test_hummock_manager_basic`** - Found in: `tests.rs`
+- **`test_hummock_table`** - Found in: `tests.rs`
+- **`test_hummock_transaction`** - Found in: `tests.rs`
+- **`test_invalid_sst_id`** - Found in: `tests.rs`
+- **`test_merge_compaction_group_task_expired`** - Found in: `tests.rs`
+- **`test_min_pinned_version_id`** - Found in: `versioning.rs`
+- **`test_move_state_tables_to_dedicated_compaction_group_on_commit`** - Found in: `tests.rs`
+- **`test_move_state_tables_to_dedicated_compaction_group_on_demand_basic`** - Found in: `tests.rs`
+- **`test_move_state_tables_to_dedicated_compaction_group_on_demand_bottom_levels`** - Found in: `tests.rs`
+- **`test_move_state_tables_to_dedicated_compaction_group_on_demand_non_trivial`** - Found in: `tests.rs`
+- **`test_move_state_tables_to_dedicated_compaction_group_trivial_expired`** - Found in: `tests.rs`
+- **`test_move_tables_between_compaction_group`** - Found in: `tests.rs`
+- **`test_partition_level`** - Found in: `tests.rs`
+- **`test_pin_snapshot_response_lost`** - Found in: `tests.rs`
+- **`test_print_compact_task`** - Found in: `tests.rs`
+- **`test_release_context_resource`** - Found in: `tests.rs`
+- **`test_seq_gen`** - Found in: `sequence.rs`
+- **`test_tables`** - Found in: `tests.rs`
+- **`test_trigger_manual_compaction`** - Found in: `tests.rs`
+- **`test_unregister_moved_table`** - Found in: `tests.rs`
+- **`test_utils`** - Found in: `tests.rs`, `gc.rs`
+- **`test_vacuum`** - Found in: `tests.rs`
+- **`test_version_stats`** - Found in: `tests.rs`
+- **`thiserror_ext`** - Found in: `checkpoint.rs`, `timer_task.rs`, `tests.rs`, `worker.rs`, `gc.rs`
+- **`time_travel`** - Found in: `mod.rs`, `time_travel.rs`, `commit_epoch.rs`
+- **`time_travel_delta`** - Found in: `transaction.rs`, `commit_epoch.rs`
+- **`time_travel_object_count`** - Found in: `gc.rs`
+- **`time_travel_pinned_object_count`** - Found in: `time_travel.rs`, `gc.rs`
+- **`time_travel_retention_ms`** - Found in: `time_travel.rs`, `gc.rs`
+- **`time_travel_snapshot_interval_counter`** - Found in: `versioning.rs`, `commit_epoch.rs`
+- **`time_travel_table_ids`** - Found in: `time_travel.rs`, `commit_epoch.rs`
+- **`time_travel_tables_to_commit`** - Found in: `commit_epoch.rs`
+- **`time_travel_version`** - Found in: `commit_epoch.rs`
+- **`time_travel_version_replay_latency`** - Found in: `time_travel.rs`
+- **`timer_task`** - Found in: `mod.rs`
+- **`timestamp`** - Found in: `table_write_throughput_statistic.rs`, `commit_epoch.rs`
+- **`timestamp_secs`** - Found in: `table_write_throughput_statistic.rs`
+- **`to_delete`** - Found in: `gc.rs`
+- **`to_local_sstable_info`** - Found in: `tests.rs`
+- **`to_owned`** - Found in: `sequence.rs`, `versioning.rs`, `tests.rs`, `gc.rs`
+- **`to_prost_table_stats_map`** - Found in: `tests.rs`, `commit_epoch.rs`
+- **`to_protobuf`** - Found in: `checkpoint.rs`, `transaction.rs`, `time_travel.rs`
+- **`to_string`** - Found in: `timer_task.rs`, `tests.rs`
+- **`to_u64`** - Found in: `checkpoint.rs`, `transaction.rs`, `versioning.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`to_vec`** - Found in: `mod.rs`, `timer_task.rs`
+- **`tokio_stream`** - Found in: `timer_task.rs`
+- **`tombstone_reclaim_trigger`** - Found in: `timer_task.rs`
+- **`tombstone_reclaim_trigger_interval`** - Found in: `timer_task.rs`
+- **`total_compressed_size`** - Found in: `tests.rs`, `commit_epoch.rs`
+- **`total_count`** - Found in: `table_write_throughput_statistic.rs`
+- **`total_delta`** - Found in: `mod.rs`
+- **`total_file_size`** - Found in: `checkpoint.rs`, `timer_task.rs`, `versioning.rs`, `tests.rs`
+- **`total_key_count`** - Found in: `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`total_key_size`** - Found in: `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`total_number`** - Found in: `transaction.rs`
+- **`total_object_count`** - Found in: `gc.rs`
+- **`total_object_size`** - Found in: `gc.rs`
+- **`total_size`** - Found in: `gc.rs`
+- **`total_throughput`** - Found in: `table_write_throughput_statistic.rs`
+- **`total_to_apply`** - Found in: `mod.rs`
+- **`total_value_size`** - Found in: `versioning.rs`, `tests.rs`, `commit_epoch.rs`
+- **`tracked_object_ids`** - Found in: `versioning.rs`, `gc.rs`
+- **`trigger_delta_log_stats`** - Found in: `transaction.rs`
+- **`trigger_epoch_stat`** - Found in: `commit_epoch.rs`
+- **`trigger_gc_stat`** - Found in: `checkpoint.rs`
+- **`trigger_local_table_stat`** - Found in: `commit_epoch.rs`
+- **`trigger_lsm_stat`** - Found in: `timer_task.rs`
+- **`trigger_manual_compaction`** - Found in: `tests.rs`
+- **`trigger_mv_stat`** - Found in: `timer_task.rs`
+- **`trigger_pin_unpin_version_state`** - Found in: `context.rs`
+- **`trigger_safepoint_stat`** - Found in: `context.rs`
+- **`trigger_split_stat`** - Found in: `checkpoint.rs`
+- **`trigger_sst_stat`** - Found in: `commit_epoch.rs`
+- **`trigger_version_stat`** - Found in: `transaction.rs`
+- **`trigger_write_stop_stats`** - Found in: `versioning.rs`
+- **`truncate_time_travel_metadata`** - Found in: `time_travel.rs`, `gc.rs`
+- **`try_acquire`** - Found in: `time_travel.rs`
+- **`try_collect`** - Found in: `gc.rs`
+- **`try_from`** - Found in: `time_travel.rs`
+- **`try_get_compaction_group_config`** - Found in: `versioning.rs`, `commit_epoch.rs`
+- **`try_into`** - Found in: `sequence.rs`, `context.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+- **`try_join_all`** - Found in: `gc.rs`
+- **`try_merge_compaction_group`** - Found in: `timer_task.rs`
+- **`try_next`** - Found in: `time_travel.rs`
+- **`try_read_checkpoint`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`try_sched_compaction`** - Found in: `timer_task.rs`
+- **`try_send_compaction_request`** - Found in: `commit_epoch.rs`
+- **`try_split_compaction_group`** - Found in: `timer_task.rs`
+- **`try_start`** - Found in: `gc.rs`
+- **`try_start_minor_gc`** - Found in: `gc.rs`
+- **`try_take_may_delete_object_ids`** - Found in: `time_travel.rs`, `gc.rs`
+- **`try_update_write_limits`** - Found in: `versioning.rs`, `commit_epoch.rs`
+- **`ttl_reclaim_trigger`** - Found in: `timer_task.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `mod.rs`, `worker.rs`
+- **`UnboundedSender`** - Found in: `mod.rs`, `worker.rs`
+- **`unbounded_channel`** - Found in: `mod.rs`, `worker.rs`
+- **`uncommitted_ssts`** - Found in: `tests.rs`
+- **`uncompressed_file_size`** - Found in: `versioning.rs`, `tests.rs`
+- **`unpin_before`** - Found in: `context.rs`
+- **`unpin_version_before`** - Found in: `tests.rs`, `context.rs`
+- **`unregister_safe_point`** - Found in: `context.rs`, `worker.rs`
+- **`unregister_table_ids`** - Found in: `tests.rs`
+- **`unwrap`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `sequence.rs`, `transaction.rs` (and 6 more)
+- **`unwrap_err`** - Found in: `tests.rs`
+- **`unwrap_or`** - Found in: `mod.rs`, `commit_epoch.rs`, `gc.rs`
+- **`unwrap_or_default`** - Found in: `gc.rs`
+- **`unwrap_or_else`** - Found in: `checkpoint.rs`, `mod.rs`, `sequence.rs`, `transaction.rs`, `commit_epoch.rs` (and 1 more)
+- **`update`** - Found in: `sequence.rs`
+- **`update_column`** - Found in: `gc.rs`
+- **`update_table_id_to_table_option`** - Found in: `mod.rs`
+- **`update_task_heartbeats`** - Found in: `tests.rs`
+- **`upload`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`upsert_in_transaction`** - Found in: `transaction.rs`
+- **`use_new_object_prefix_strategy`** - Found in: `mod.rs`, `gc.rs`
+
+### V
+
+- **`ValTransaction`** - Found in: `mod.rs`, `transaction.rs`, `utils.rs`
+- **`ValidationTask`** - Found in: `context.rs`
+- **`VarTransaction`** - Found in: `transaction.rs`, `versioning.rs`
+- **`VecDeque`** - Found in: `table_write_throughput_statistic.rs`, `time_travel.rs`
+- **`VersionId`** - Found in: `time_travel.rs`
+- **`Versioning`** - Found in: `versioning.rs`
+- **`VirtualNode`** - Found in: `tests.rs`
+- **`VnodeWatermark`** - Found in: `timer_task.rs`
+- **`vacuum_spin_interval_ms`** - Found in: `gc.rs`
+- **`val_txn`** - Found in: `utils.rs`
+- **`valid_suffixes`** - Found in: `gc.rs`
+- **`values`** - Found in: `versioning.rs`, `tests.rs`, `context.rs`, `commit_epoch.rs`
+- **`version_archive_dir`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`version_checkpoint_latency`** - Found in: `checkpoint.rs`
+- **`version_checkpoint_path`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`version_delta`** - Found in: `checkpoint.rs`, `mod.rs`, `time_travel.rs`
+- **`version_delta_after`** - Found in: `transaction.rs`
+- **`version_deltas`** - Found in: `checkpoint.rs`, `transaction.rs`, `versioning.rs`
+- **`version_id`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`, `context.rs`, `time_travel.rs` (and 1 more)
+- **`version_ids_to_delete`** - Found in: `time_travel.rs`
+- **`version_max_committed_epoch`** - Found in: `tests.rs`
+- **`version_new`** - Found in: `mod.rs`
+- **`version_pinned`** - Found in: `gc.rs`
+- **`version_safe_points`** - Found in: `versioning.rs`, `context.rs`, `gc.rs`
+- **`version_size`** - Found in: `transaction.rs`
+- **`version_snapshot_sst_ids`** - Found in: `commit_epoch.rs`
+- **`version_sst_ids`** - Found in: `time_travel.rs`
+- **`version_stats`** - Found in: `mod.rs`, `timer_task.rs`, `versioning.rs`, `commit_epoch.rs`, `utils.rs`
+- **`version_stats_copy`** - Found in: `utils.rs`
+- **`version_stream`** - Found in: `time_travel.rs`
+- **`version_txn`** - Found in: `transaction.rs`
+- **`version_watermark`** - Found in: `time_travel.rs`
+- **`versioning_deref`** - Found in: `timer_task.rs`
+- **`versioning_guard`** - Found in: `checkpoint.rs`, `mod.rs`, `timer_task.rs`, `commit_epoch.rs`, `gc.rs` (and 1 more)
+- **`versions_object_ids`** - Found in: `checkpoint.rs`
+- **`vnode_partition_count`** - Found in: `tests.rs`
+
+### W
+
+- **`WorkerNode`** - Found in: `versioning.rs`
+- **`WorkerNodeDeleted`** - Found in: `worker.rs`
+- **`WorkerType`** - Found in: `tests.rs`
+- **`WriteLimit`** - Found in: `versioning.rs`
+- **`WriteLimits`** - Found in: `versioning.rs`
+- **`WriteStop`** - Found in: `versioning.rs`
+- **`watermark_version_id`** - Found in: `time_travel.rs`
+- **`weighted_value`** - Found in: `versioning.rs`
+- **`window_secs`** - Found in: `table_write_throughput_statistic.rs`
+- **`with_capacity`** - Found in: `transaction.rs`, `time_travel.rs`, `commit_epoch.rs`, `gc.rs`
+- **`with_config`** - Found in: `mod.rs`
+- **`with_label_values`** - Found in: `mod.rs`, `timer_task.rs`
+- **`with_latest_version`** - Found in: `transaction.rs`, `versioning.rs`
+- **`worker_id`** - Found in: `tests.rs`, `context.rs`, `gc.rs`
+- **`worker_node`** - Found in: `versioning.rs`, `tests.rs`, `worker.rs`, `gc.rs`
+- **`write`** - Found in: `checkpoint.rs`, `mod.rs`, `versioning.rs`, `context.rs`, `time_travel.rs` (and 3 more)
+- **`write_checkpoint`** - Found in: `checkpoint.rs`, `mod.rs`
+- **`write_exclusive_cluster_id`** - Found in: `mod.rs`
+- **`write_gc_history`** - Found in: `gc.rs`
+- **`write_limit`** - Found in: `versioning.rs`
+- **`write_limits`** - Found in: `versioning.rs`
+- **`write_sstable_infos`** - Found in: `time_travel.rs`
+- **`write_time_travel_metadata`** - Found in: `time_travel.rs`, `commit_epoch.rs`
+- **`write_version_archive`** - Found in: `checkpoint.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

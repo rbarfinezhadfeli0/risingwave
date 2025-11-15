@@ -1,0 +1,976 @@
+# Keyword Index: ast
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 890
+
+## Keywords (A-Z)
+
+### A
+
+- **`ALL`** - Found in: `mod.rs`
+- **`ANALYZE`** - Found in: `mod.rs`
+- **`ARRAY`** - Found in: `mod.rs`
+- **`AccessMode`** - Found in: `mod.rs`
+- **`Action`** - Found in: `mod.rs`
+- **`Actions`** - Found in: `mod.rs`
+- **`AddColumn`** - Found in: `ddl.rs`
+- **`AddConstraint`** - Found in: `ddl.rs`
+- **`AddDropSync`** - Found in: `mod.rs`
+- **`All`** - Found in: `mod.rs`
+- **`AllConnectionsInSchema`** - Found in: `mod.rs`
+- **`AllFunctionsInSchema`** - Found in: `mod.rs`
+- **`AllMviewsInSchema`** - Found in: `mod.rs`
+- **`AllOp`** - Found in: `mod.rs`
+- **`AllSecretsInSchema`** - Found in: `mod.rs`
+- **`AllSequencesInSchema`** - Found in: `mod.rs`
+- **`AllSinksInSchema`** - Found in: `mod.rs`
+- **`AllSourcesInSchema`** - Found in: `mod.rs`
+- **`AllSubscriptionsInSchema`** - Found in: `mod.rs`
+- **`AllTablesInSchema`** - Found in: `mod.rs`
+- **`AllViewsInSchema`** - Found in: `mod.rs`
+- **`AlterBackfillRateLimit`** - Found in: `ddl.rs`
+- **`AlterColumn`** - Found in: `ddl.rs`
+- **`AlterColumnOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterConnection`** - Found in: `mod.rs`
+- **`AlterConnectionOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterDatabase`** - Found in: `mod.rs`
+- **`AlterDatabaseOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterFragment`** - Found in: `mod.rs`
+- **`AlterFragmentOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterFunction`** - Found in: `mod.rs`
+- **`AlterFunctionOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterIndex`** - Found in: `mod.rs`
+- **`AlterIndexOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterSchema`** - Found in: `mod.rs`
+- **`AlterSchemaOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterSecret`** - Found in: `mod.rs`
+- **`AlterSecretOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterSink`** - Found in: `mod.rs`
+- **`AlterSinkOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterSource`** - Found in: `mod.rs`
+- **`AlterSourceOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterSubscription`** - Found in: `mod.rs`
+- **`AlterSubscriptionOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterSystem`** - Found in: `mod.rs`
+- **`AlterTable`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterTableOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`AlterUser`** - Found in: `mod.rs`
+- **`AlterUserMode`** - Found in: `statement.rs`
+- **`AlterUserStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`AlterView`** - Found in: `mod.rs`
+- **`AlterViewOperation`** - Found in: `ddl.rs`, `mod.rs`
+- **`Analyze`** - Found in: `mod.rs`
+- **`AnalyzeTarget`** - Found in: `analyze.rs`, `mod.rs`
+- **`ArgMode`** - Found in: `mod.rs`
+- **`Array`** - Found in: `mod.rs`, `data_type.rs`
+- **`ArrayRangeIndex`** - Found in: `mod.rs`
+- **`ArraySubquery`** - Found in: `mod.rs`
+- **`AsOf`** - Found in: `query.rs`, `mod.rs`
+- **`AsOfInner`** - Found in: `query.rs`
+- **`AsOfLeft`** - Found in: `query.rs`
+- **`AsQuery`** - Found in: `statement.rs`
+- **`Assignment`** - Found in: `mod.rs`
+- **`AssignmentValue`** - Found in: `mod.rs`
+- **`AstOption`** - Found in: `statement.rs`
+- **`AstString`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`AtTimeZone`** - Found in: `mod.rs`
+- **`Avro`** - Found in: `legacy_source.rs`
+- **`AvroSchema`** - Found in: `legacy_source.rs`
+- **`access_mode`** - Found in: `mod.rs`
+- **`add_option`** - Found in: `statement.rs`
+- **`all_str`** - Found in: `query.rs`
+- **`allow`** - Found in: `query.rs`, `mod.rs`
+- **`always_retry_on_network_error`** - Found in: `mod.rs`
+- **`and`** - Found in: `mod.rs`
+- **`any`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`append_only`** - Found in: `mod.rs`
+- **`arg_list`** - Found in: `mod.rs`
+- **`args_only`** - Found in: `mod.rs`
+- **`arguments`** - Found in: `mod.rs`
+- **`array_agg`** - Found in: `mod.rs`
+- **`array_index`** - Found in: `mod.rs`
+- **`as_deref`** - Found in: `query.rs`
+- **`as_of`** - Found in: `query.rs`
+- **`as_ref`** - Found in: `statement.rs`
+- **`as_simple_values`** - Found in: `query.rs`
+- **`as_slice`** - Found in: `query.rs`, `mod.rs`, `statement.rs`
+- **`as_str`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`assert_eq`** - Found in: `mod.rs`
+- **`avro_schema`** - Found in: `legacy_source.rs`
+
+### B
+
+- **`BEGIN`** - Found in: `statement.rs`
+- **`BIGINT`** - Found in: `data_type.rs`
+- **`BackfillOrder`** - Found in: `mod.rs`
+- **`BackfillOrderStrategy`** - Found in: `mod.rs`
+- **`Base64`** - Found in: `mod.rs`
+- **`BigInt`** - Found in: `data_type.rs`
+- **`BinaryExpr`** - Found in: `mod.rs`
+- **`BinaryOp`** - Found in: `mod.rs`
+- **`BinaryOperator`** - Found in: `mod.rs`, `operator.rs`
+- **`BitwiseAnd`** - Found in: `operator.rs`
+- **`BitwiseOr`** - Found in: `operator.rs`
+- **`BitwiseXor`** - Found in: `operator.rs`
+- **`Boolean`** - Found in: `value.rs`, `mod.rs`
+- **`base_name`** - Found in: `mod.rs`
+- **`binary_op`** - Found in: `mod.rs`
+- **`build`** - Found in: `statement.rs`
+
+### C
+
+- **`CAST`** - Found in: `mod.rs`
+- **`CHAR`** - Found in: `data_type.rs`
+- **`CHECK`** - Found in: `ddl.rs`
+- **`COLUMN`** - Found in: `mod.rs`
+- **`CTE`** - Found in: `query.rs`
+- **`CUBE`** - Found in: `mod.rs`
+- **`CanalJson`** - Found in: `legacy_source.rs`
+- **`CancelJobs`** - Found in: `mod.rs`
+- **`CdcTableInfo`** - Found in: `mod.rs`
+- **`ChangeColumn`** - Found in: `ddl.rs`
+- **`ChangeCredential`** - Found in: `ddl.rs`
+- **`ChangeLog`** - Found in: `query.rs`
+- **`ChangeOwner`** - Found in: `ddl.rs`
+- **`Char`** - Found in: `data_type.rs`
+- **`Check`** - Found in: `ddl.rs`
+- **`CloseCursor`** - Found in: `mod.rs`
+- **`CloseCursorStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`ColumnDef`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`ColumnOption`** - Found in: `ddl.rs`, `mod.rs`
+- **`ColumnOptionDef`** - Found in: `ddl.rs`, `mod.rs`
+- **`CommentObject`** - Found in: `mod.rs`
+- **`CompatibleFormatEncode`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`CompoundIdentifier`** - Found in: `mod.rs`
+- **`ConnectionRef`** - Found in: `mod.rs`
+- **`ConnectionRefValue`** - Found in: `value.rs`, `mod.rs`
+- **`Connections`** - Found in: `mod.rs`
+- **`ConstraintName`** - Found in: `ddl.rs`
+- **`Converts`** - Found in: `mod.rs`
+- **`Corresponding`** - Found in: `query.rs`
+- **`CreateAggregate`** - Found in: `mod.rs`
+- **`CreateConnection`** - Found in: `mod.rs`
+- **`CreateConnectionStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateDatabase`** - Found in: `mod.rs`
+- **`CreateFunction`** - Found in: `mod.rs`
+- **`CreateFunctionBody`** - Found in: `mod.rs`
+- **`CreateFunctionReturns`** - Found in: `mod.rs`
+- **`CreateFunctionUsing`** - Found in: `mod.rs`
+- **`CreateFunctionWithOptions`** - Found in: `mod.rs`
+- **`CreateIndex`** - Found in: `mod.rs`
+- **`CreateSchema`** - Found in: `mod.rs`
+- **`CreateSecret`** - Found in: `mod.rs`
+- **`CreateSecretStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateSink`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateSinkStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateSource`** - Found in: `mod.rs`
+- **`CreateSourceStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateSubscription`** - Found in: `mod.rs`
+- **`CreateSubscriptionStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateTable`** - Found in: `mod.rs`
+- **`CreateUser`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateUserStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`CreateView`** - Found in: `mod.rs`
+- **`CrossJoin`** - Found in: `query.rs`
+- **`CstyleEscapedString`** - Found in: `value.rs`, `mod.rs`
+- **`Csv`** - Found in: `legacy_source.rs`
+- **`CsvInfo`** - Found in: `legacy_source.rs`
+- **`Cte`** - Found in: `query.rs`
+- **`CteInner`** - Found in: `query.rs`, `mod.rs`
+- **`Cube`** - Found in: `mod.rs`
+- **`CurrentRow`** - Found in: `mod.rs`
+- **`Custom`** - Found in: `data_type.rs`
+- **`call`** - Found in: `mod.rs`
+- **`calls`** - Found in: `mod.rs`
+- **`cdc_source`** - Found in: `mod.rs`
+- **`cdc_source_job`** - Found in: `statement.rs`
+- **`cdc_table_info`** - Found in: `mod.rs`
+- **`cfg`** - Found in: `query.rs`, `analyze.rs`, `value.rs`, `ddl.rs`, `mod.rs` (and 4 more)
+- **`cfg_attr`** - Found in: `query.rs`, `analyze.rs`, `value.rs`, `ddl.rs`, `mod.rs` (and 4 more)
+- **`changed_props`** - Found in: `ddl.rs`
+- **`chars`** - Found in: `value.rs`, `mod.rs`
+- **`class_name`** - Found in: `mod.rs`
+- **`clone`** - Found in: `mod.rs`
+- **`cognitive_complexity`** - Found in: `mod.rs`
+- **`column_alias`** - Found in: `mod.rs`
+- **`column_def`** - Found in: `ddl.rs`
+- **`column_list`** - Found in: `query.rs`
+- **`column_name`** - Found in: `ddl.rs`, `mod.rs`
+- **`column_type`** - Found in: `mod.rs`
+- **`columns_l`** - Found in: `statement.rs`
+- **`columns_r`** - Found in: `statement.rs`
+- **`configuration_parameter`** - Found in: `mod.rs`
+- **`connection_name`** - Found in: `value.rs`, `statement.rs`
+- **`connection_ref`** - Found in: `mod.rs`
+- **`constraint`** - Found in: `ddl.rs`
+- **`constraints`** - Found in: `ddl.rs`
+- **`contains`** - Found in: `mod.rs`, `statement.rs`
+- **`count`** - Found in: `mod.rs`
+- **`count_expr`** - Found in: `mod.rs`
+- **`create_db`** - Found in: `statement.rs`
+- **`create_function`** - Found in: `mod.rs`
+- **`create_type`** - Found in: `mod.rs`
+- **`create_user`** - Found in: `statement.rs`
+- **`csv_info`** - Found in: `legacy_source.rs`
+- **`cte_inner`** - Found in: `query.rs`
+- **`cte_tables`** - Found in: `query.rs`
+- **`cursor_for_name`** - Found in: `statement.rs`
+- **`cursor_name`** - Found in: `statement.rs`
+
+### D
+
+- **`DECIMAL`** - Found in: `data_type.rs`
+- **`DataType`** - Found in: `ddl.rs`, `mod.rs`, `data_type.rs`
+- **`Databases`** - Found in: `mod.rs`
+- **`DateTimeField`** - Found in: `value.rs`, `mod.rs`
+- **`DebeziumAvro`** - Found in: `legacy_source.rs`
+- **`DebeziumAvroSchema`** - Found in: `legacy_source.rs`
+- **`DebeziumJson`** - Found in: `legacy_source.rs`
+- **`DebeziumMongo`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`DebeziumMongoJson`** - Found in: `legacy_source.rs`
+- **`Decimal`** - Found in: `data_type.rs`
+- **`DeclareCursor`** - Found in: `mod.rs`, `statement.rs`
+- **`DeclareCursorStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`DefaultColumnDesc`** - Found in: `ddl.rs`
+- **`DefaultValue`** - Found in: `ddl.rs`
+- **`DefaultValueInternal`** - Found in: `ddl.rs`
+- **`DescribeFragment`** - Found in: `mod.rs`
+- **`DescribeKind`** - Found in: `mod.rs`
+- **`DialectSpecific`** - Found in: `ddl.rs`
+- **`Discard`** - Found in: `mod.rs`
+- **`DiscardType`** - Found in: `mod.rs`
+- **`DisplaySeparated`** - Found in: `mod.rs`
+- **`DistSql`** - Found in: `mod.rs`
+- **`Distinct`** - Found in: `query.rs`
+- **`DistinctOn`** - Found in: `query.rs`
+- **`DollarQuotedString`** - Found in: `value.rs`, `mod.rs`
+- **`DoubleDollarDef`** - Found in: `mod.rs`
+- **`DoubleQuotedString`** - Found in: `value.rs`, `mod.rs`
+- **`Drop`** - Found in: `mod.rs`
+- **`DropAggregate`** - Found in: `mod.rs`
+- **`DropColumn`** - Found in: `ddl.rs`
+- **`DropConnector`** - Found in: `ddl.rs`
+- **`DropConstraint`** - Found in: `ddl.rs`
+- **`DropDefault`** - Found in: `ddl.rs`
+- **`DropFunction`** - Found in: `mod.rs`
+- **`DropFunctionOption`** - Found in: `mod.rs`
+- **`DropMode`** - Found in: `statement.rs`
+- **`DropNotNull`** - Found in: `ddl.rs`
+- **`DropStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`DuplicateKeyUpdate`** - Found in: `mod.rs`
+- **`data_type`** - Found in: `ddl.rs`, `mod.rs`, `data_type.rs`
+- **`data_types`** - Found in: `mod.rs`
+- **`database_name`** - Found in: `ddl.rs`, `mod.rs`
+- **`db_name`** - Found in: `mod.rs`
+- **`debezium_json`** - Found in: `statement.rs`
+- **`debezium_mongo_json`** - Found in: `statement.rs`
+- **`declare_cursor`** - Found in: `statement.rs`
+- **`default`** - Found in: `mod.rs`, `statement.rs`
+- **`default_create_table`** - Found in: `mod.rs`
+- **`default_expr`** - Found in: `mod.rs`
+- **`definition`** - Found in: `mod.rs`
+- **`derive`** - Found in: `query.rs`, `analyze.rs`, `value.rs`, `ddl.rs`, `mod.rs` (and 4 more)
+- **`disallowed_methods`** - Found in: `mod.rs`
+- **`display_comma_separated`** - Found in: `query.rs`, `ddl.rs`, `mod.rs`, `data_type.rs`, `statement.rs`
+- **`display_constraint_name`** - Found in: `ddl.rs`
+- **`display_separated`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`distributed_by`** - Found in: `mod.rs`
+- **`drop_mode`** - Found in: `statement.rs`
+- **`duration_secs`** - Found in: `mod.rs`
+
+### E
+
+- **`EXCEPT`** - Found in: `query.rs`, `mod.rs`
+- **`EXISTS`** - Found in: `mod.rs`
+- **`EXTRACT`** - Found in: `mod.rs`
+- **`EmitMode`** - Found in: `mod.rs`, `statement.rs`
+- **`Encode`** - Found in: `statement.rs`
+- **`EncryptedPassword`** - Found in: `statement.rs`
+- **`Engine`** - Found in: `mod.rs`
+- **`Err`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`Error`** - Found in: `mod.rs`
+- **`EscapeChar`** - Found in: `mod.rs`
+- **`EscapeSingleQuoteString`** - Found in: `value.rs`
+- **`Exists`** - Found in: `mod.rs`
+- **`ExistsAll`** - Found in: `operator.rs`
+- **`ExistsAny`** - Found in: `operator.rs`
+- **`ExplainAnalyzeStreamJob`** - Found in: `mod.rs`
+- **`ExplainFormat`** - Found in: `mod.rs`
+- **`ExplainOptions`** - Found in: `mod.rs`
+- **`ExplainType`** - Found in: `mod.rs`
+- **`Expr`** - Found in: `mod.rs`
+- **`ExprQualifiedWildcard`** - Found in: `query.rs`, `mod.rs`
+- **`ExprWithAlias`** - Found in: `query.rs`
+- **`else_result`** - Found in: `mod.rs`
+- **`emit_mode`** - Found in: `mod.rs`, `statement.rs`
+- **`empty`** - Found in: `mod.rs`
+- **`end_bound`** - Found in: `mod.rs`
+- **`end_str`** - Found in: `mod.rs`
+- **`ensure_parse_value`** - Found in: `statement.rs`
+- **`enum_variant_names`** - Found in: `query.rs`
+- **`eq_ignore_ascii_case`** - Found in: `statement.rs`
+- **`esc_text`** - Found in: `mod.rs`
+- **`escape`** - Found in: `mod.rs`
+- **`escape_char`** - Found in: `mod.rs`
+- **`escape_single_quote_string`** - Found in: `value.rs`, `mod.rs`
+- **`except`** - Found in: `query.rs`, `mod.rs`
+- **`expect`** - Found in: `query.rs`, `mod.rs`
+- **`expect_keyword`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`expect_keywords`** - Found in: `statement.rs`
+- **`expected`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`expected_at`** - Found in: `statement.rs`
+- **`expected_type`** - Found in: `mod.rs`
+- **`explain_format`** - Found in: `mod.rs`
+- **`explain_type`** - Found in: `mod.rs`
+- **`expression`** - Found in: `query.rs`, `operator.rs`
+- **`external_table_name`** - Found in: `mod.rs`
+
+### F
+
+- **`FILTER`** - Found in: `mod.rs`
+- **`FIXME`** - Found in: `mod.rs`
+- **`FLOAT`** - Found in: `data_type.rs`
+- **`Fetch`** - Found in: `query.rs`
+- **`FetchCursor`** - Found in: `mod.rs`
+- **`FetchCursorStatement`** - Found in: `mod.rs`, `statement.rs`
+- **`FieldIdentifier`** - Found in: `mod.rs`
+- **`Fixed`** - Found in: `mod.rs`
+- **`Float`** - Found in: `data_type.rs`
+- **`Following`** - Found in: `mod.rs`
+- **`ForeignKey`** - Found in: `ddl.rs`
+- **`Format`** - Found in: `statement.rs`
+- **`FormatEncode`** - Found in: `ddl.rs`
+- **`FormatEncodeOptions`** - Found in: `ddl.rs`, `statement.rs`, `legacy_source.rs`
+- **`From`** - Found in: `statement.rs`
+- **`FullOuter`** - Found in: `query.rs`
+- **`Function`** - Found in: `mod.rs`
+- **`FunctionArg`** - Found in: `query.rs`, `mod.rs`
+- **`FunctionArgExpr`** - Found in: `mod.rs`
+- **`FunctionArgList`** - Found in: `mod.rs`
+- **`FunctionBehavior`** - Found in: `mod.rs`
+- **`FunctionDefinition`** - Found in: `mod.rs`
+- **`FunctionDesc`** - Found in: `mod.rs`
+- **`Functions`** - Found in: `mod.rs`
+- **`field_type`** - Found in: `statement.rs`
+- **`first_value`** - Found in: `mod.rs`
+- **`fmt`** - Found in: `query.rs`, `analyze.rs`, `value.rs`, `ddl.rs`, `mod.rs` (and 4 more)
+- **`fmt_create_items`** - Found in: `mod.rs`, `statement.rs`
+- **`fmt_schema`** - Found in: `mod.rs`
+- **`fmt_unchecked`** - Found in: `mod.rs`
+- **`foo`** - Found in: `mod.rs`
+- **`for`** - Found in: `mod.rs`
+- **`for_agg`** - Found in: `mod.rs`
+- **`foreign_table`** - Found in: `ddl.rs`
+- **`form`** - Found in: `mod.rs`
+- **`format`** - Found in: `mod.rs`
+- **`format_args`** - Found in: `query.rs`, `mod.rs`
+- **`format_encode`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`format_type_with_optional_length`** - Found in: `data_type.rs`
+- **`format_with`** - Found in: `query.rs`, `mod.rs`
+- **`fractional_seconds_precision`** - Found in: `value.rs`
+- **`fragment_id`** - Found in: `mod.rs`
+- **`from`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`from_keyword`** - Found in: `statement.rs`
+- **`from_name`** - Found in: `statement.rs`
+- **`from_part`** - Found in: `mod.rs`
+- **`from_real_value`** - Found in: `mod.rs`
+- **`from_test_str`** - Found in: `mod.rs`
+- **`from_utf8_lossy`** - Found in: `legacy_source.rs`
+- **`func_desc`** - Found in: `mod.rs`
+- **`func_descs`** - Found in: `mod.rs`
+- **`functions`** - Found in: `mod.rs`
+
+### G
+
+- **`GROUP`** - Found in: `mod.rs`
+- **`Gap`** - Found in: `mod.rs`
+- **`GeneratedColumns`** - Found in: `ddl.rs`
+- **`GrantObjects`** - Found in: `mod.rs`
+- **`GroupingSets`** - Found in: `mod.rs`
+- **`GtEq`** - Found in: `operator.rs`
+- **`generation_expr`** - Found in: `ddl.rs`
+- **`get_delimiter`** - Found in: `mod.rs`, `legacy_source.rs`
+- **`get_expr`** - Found in: `mod.rs`
+- **`granted_by`** - Found in: `mod.rs`
+- **`group_by`** - Found in: `query.rs`
+- **`grouping_sets`** - Found in: `mod.rs`
+
+### H
+
+- **`HAVING`** - Found in: `query.rs`
+- **`HashArrow`** - Found in: `operator.rs`
+- **`HashLongArrow`** - Found in: `operator.rs`
+- **`HashMinus`** - Found in: `operator.rs`
+- **`HashSet`** - Found in: `mod.rs`
+- **`HexStringLiteral`** - Found in: `value.rs`
+- **`has_header`** - Found in: `legacy_source.rs`
+- **`has_items`** - Found in: `statement.rs`
+- **`header_inner_expect_type`** - Found in: `mod.rs`
+
+### I
+
+- **`ILIKE`** - Found in: `mod.rs`
+- **`ILike`** - Found in: `mod.rs`
+- **`INCLUDE`** - Found in: `mod.rs`
+- **`INTEGER`** - Found in: `data_type.rs`
+- **`Ident`** - Found in: `mod.rs`
+- **`Identifier`** - Found in: `mod.rs`
+- **`InList`** - Found in: `mod.rs`
+- **`InOut`** - Found in: `mod.rs`
+- **`InSubquery`** - Found in: `mod.rs`
+- **`IncludeOption`** - Found in: `mod.rs`, `statement.rs`
+- **`IncludeOptionItem`** - Found in: `mod.rs`
+- **`Index`** - Found in: `analyze.rs`
+- **`Inner`** - Found in: `query.rs`
+- **`InternalTable`** - Found in: `mod.rs`
+- **`IsDistinctFrom`** - Found in: `mod.rs`
+- **`IsFalse`** - Found in: `mod.rs`
+- **`IsJson`** - Found in: `mod.rs`
+- **`IsNotDistinctFrom`** - Found in: `mod.rs`
+- **`IsNotFalse`** - Found in: `mod.rs`
+- **`IsNotNull`** - Found in: `mod.rs`
+- **`IsNotTrue`** - Found in: `mod.rs`
+- **`IsNotUnknown`** - Found in: `mod.rs`
+- **`IsNull`** - Found in: `mod.rs`
+- **`IsOptional`** - Found in: `statement.rs`
+- **`IsTrue`** - Found in: `mod.rs`
+- **`IsUnknown`** - Found in: `mod.rs`
+- **`IsolationLevel`** - Found in: `mod.rs`
+- **`if_exists`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`if_not_exists`** - Found in: `mod.rs`, `statement.rs`
+- **`ignore_nulls`** - Found in: `mod.rs`
+- **`impl_fmt_display`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`impl_parse_to`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`include_column_options`** - Found in: `mod.rs`, `statement.rs`
+- **`index_name`** - Found in: `ddl.rs`
+- **`inner_field`** - Found in: `mod.rs`
+- **`into`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`into_format_encode_v2`** - Found in: `legacy_source.rs`
+- **`into_string`** - Found in: `mod.rs`
+- **`into_table`** - Found in: `statement.rs`
+- **`into_table_name`** - Found in: `statement.rs`
+- **`into_v2`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`is_all`** - Found in: `query.rs`
+- **`is_args_only`** - Found in: `mod.rs`
+- **`is_cdc_source`** - Found in: `statement.rs`
+- **`is_corresponding`** - Found in: `query.rs`
+- **`is_create`** - Found in: `mod.rs`
+- **`is_distinct`** - Found in: `query.rs`
+- **`is_empty`** - Found in: `query.rs`, `ddl.rs`, `mod.rs`, `statement.rs`
+- **`is_generated`** - Found in: `ddl.rs`
+- **`is_none`** - Found in: `value.rs`, `mod.rs`, `statement.rs`
+- **`is_primary`** - Found in: `ddl.rs`
+- **`is_some`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`iso_level`** - Found in: `mod.rs`
+- **`item_mut_ref`** - Found in: `statement.rs`
+- **`item_type`** - Found in: `mod.rs`
+- **`iter`** - Found in: `query.rs`, `ddl.rs`, `mod.rs`, `statement.rs`, `legacy_source.rs`
+
+### J
+
+- **`JobIdents`** - Found in: `mod.rs`
+- **`Join`** - Found in: `query.rs`
+- **`JoinConstraint`** - Found in: `query.rs`, `mod.rs`
+- **`JoinOperator`** - Found in: `query.rs`, `mod.rs`
+- **`JsonPredicateType`** - Found in: `value.rs`, `mod.rs`
+- **`join`** - Found in: `query.rs`, `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`join_operator`** - Found in: `query.rs`
+
+### K
+
+- **`KEY`** - Found in: `ddl.rs`
+- **`Kill`** - Found in: `mod.rs`
+- **`key_encode`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`key_type`** - Found in: `data_type.rs`
+
+### L
+
+- **`LEFT`** - Found in: `mod.rs`
+- **`LambdaFunction`** - Found in: `mod.rs`
+- **`LateralView`** - Found in: `query.rs`, `mod.rs`
+- **`LeftOuter`** - Found in: `query.rs`
+- **`LegacyRowFormat`** - Found in: `legacy_source.rs`
+- **`Like`** - Found in: `mod.rs`
+- **`Link`** - Found in: `mod.rs`
+- **`List`** - Found in: `mod.rs`
+- **`Literal`** - Found in: `mod.rs`
+- **`LongArrow`** - Found in: `operator.rs`
+- **`LtEq`** - Found in: `operator.rs`
+- **`lang_name`** - Found in: `mod.rs`
+- **`large_enum_variant`** - Found in: `query.rs`, `mod.rs`
+- **`last`** - Found in: `mod.rs`
+- **`last_field`** - Found in: `value.rs`
+- **`lateral_col_alias`** - Found in: `query.rs`
+- **`lateral_view`** - Found in: `query.rs`
+- **`lateral_view_name`** - Found in: `query.rs`
+- **`lateral_views`** - Found in: `query.rs`
+- **`leading_field`** - Found in: `value.rs`, `mod.rs`
+- **`leading_items`** - Found in: `statement.rs`
+- **`leading_precision`** - Found in: `value.rs`
+- **`legacy_source`** - Found in: `mod.rs`, `statement.rs`
+- **`len`** - Found in: `mod.rs`
+- **`let`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`literal_u32`** - Found in: `statement.rs`
+- **`literals`** - Found in: `mod.rs`
+
+### M
+
+- **`MAP`** - Found in: `data_type.rs`
+- **`MINUTE`** - Found in: `value.rs`
+- **`Map`** - Found in: `data_type.rs`
+- **`MaterializedView`** - Found in: `analyze.rs`, `mod.rs`
+- **`ModalResult`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`Mviews`** - Found in: `mod.rs`
+- **`macro_export`** - Found in: `statement.rs`
+- **`macro_rules`** - Found in: `statement.rs`
+- **`map`** - Found in: `query.rs`, `mod.rs`
+- **`map_err`** - Found in: `mod.rs`
+- **`materialized_view`** - Found in: `statement.rs`
+- **`message_name`** - Found in: `legacy_source.rs`
+- **`mode`** - Found in: `mod.rs`
+
+### N
+
+- **`NOW`** - Found in: `mod.rs`
+- **`NUMERIC`** - Found in: `data_type.rs`
+- **`NationalStringLiteral`** - Found in: `value.rs`
+- **`Nested`** - Found in: `mod.rs`
+- **`NestedJoin`** - Found in: `query.rs`
+- **`NoAction`** - Found in: `ddl.rs`
+- **`NoCreateUser`** - Found in: `statement.rs`
+- **`NoLogin`** - Found in: `statement.rs`
+- **`NoOthers`** - Found in: `mod.rs`
+- **`NoSuperUser`** - Found in: `statement.rs`
+- **`NotEq`** - Found in: `operator.rs`
+- **`NotNull`** - Found in: `ddl.rs`
+- **`Number`** - Found in: `value.rs`, `mod.rs`
+- **`native`** - Found in: `statement.rs`
+- **`needs_quotes`** - Found in: `mod.rs`
+- **`new`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`new_column_name`** - Found in: `ddl.rs`
+- **`new_constraint_name`** - Found in: `ddl.rs`
+- **`new_credential`** - Found in: `ddl.rs`
+- **`new_name`** - Found in: `ddl.rs`, `statement.rs`
+- **`new_owner_name`** - Found in: `ddl.rs`
+- **`new_schema_name`** - Found in: `ddl.rs`
+- **`new_substring`** - Found in: `mod.rs`
+- **`new_unchecked`** - Found in: `mod.rs`
+- **`next_token`** - Found in: `statement.rs`
+- **`no_arg`** - Found in: `mod.rs`
+- **`non_exhaustive`** - Found in: `mod.rs`
+- **`none`** - Found in: `query.rs`, `statement.rs`
+- **`not`** - Found in: `query.rs`, `value.rs`, `ddl.rs`, `mod.rs`, `data_type.rs`
+- **`nulls_first`** - Found in: `query.rs`
+
+### O
+
+- **`OAuth`** - Found in: `statement.rs`
+- **`OPERATOR`** - Found in: `operator.rs`
+- **`OVER`** - Found in: `mod.rs`
+- **`OVERLAY`** - Found in: `mod.rs`
+- **`ObjectName`** - Found in: `query.rs`, `analyze.rs`, `value.rs`, `ddl.rs`, `mod.rs` (and 3 more)
+- **`ObjectType`** - Found in: `mod.rs`, `statement.rs`
+- **`OnConflict`** - Found in: `mod.rs`
+- **`OnInsert`** - Found in: `mod.rs`
+- **`OnWindowClose`** - Found in: `mod.rs`
+- **`OperateFunctionArg`** - Found in: `mod.rs`
+- **`Options`** - Found in: `statement.rs`
+- **`OrderByExpr`** - Found in: `query.rs`, `mod.rs`
+- **`obj_name`** - Found in: `query.rs`
+- **`object`** - Found in: `mod.rs`
+- **`object_name`** - Found in: `mod.rs`, `statement.rs`
+- **`object_type`** - Found in: `mod.rs`, `statement.rs`
+- **`old_column_name`** - Found in: `ddl.rs`
+- **`old_constraint_name`** - Found in: `ddl.rs`
+- **`old_name`** - Found in: `ddl.rs`
+- **`old_value`** - Found in: `statement.rs`
+- **`on_conflict`** - Found in: `mod.rs`
+- **`on_conflict_behavior`** - Found in: `mod.rs`
+- **`on_delete`** - Found in: `ddl.rs`
+- **`on_update`** - Found in: `ddl.rs`
+- **`operation`** - Found in: `statement.rs`
+- **`option_strs`** - Found in: `mod.rs`
+- **`options`** - Found in: `ddl.rs`
+- **`or_replace`** - Found in: `mod.rs`
+- **`order_by`** - Found in: `query.rs`, `mod.rs`
+- **`owner_name`** - Found in: `ddl.rs`
+
+### P
+
+- **`PGQualified`** - Found in: `operator.rs`
+- **`POSITION`** - Found in: `mod.rs`
+- **`PROCTIME`** - Found in: `mod.rs`, `statement.rs`
+- **`ParseTo`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`Parser`** - Found in: `mod.rs`
+- **`ParserError`** - Found in: `mod.rs`
+- **`PartialEq`** - Found in: `query.rs`, `analyze.rs`, `value.rs`, `ddl.rs`, `mod.rs` (and 4 more)
+- **`PartialOrd`** - Found in: `value.rs`, `mod.rs`
+- **`Password`** - Found in: `statement.rs`
+- **`PathExists`** - Found in: `operator.rs`
+- **`PathMatch`** - Found in: `operator.rs`
+- **`Preceding`** - Found in: `mod.rs`
+- **`Privileges`** - Found in: `mod.rs`
+- **`ProcessList`** - Found in: `mod.rs`
+- **`ProcessTime`** - Found in: `mod.rs`, `statement.rs`
+- **`ProcessTimeWithInterval`** - Found in: `mod.rs`
+- **`Protobuf`** - Found in: `legacy_source.rs`
+- **`ProtobufSchema`** - Found in: `legacy_source.rs`
+- **`parse_emit_mode`** - Found in: `statement.rs`
+- **`parse_format_encode`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`parse_format_encode_with_connector`** - Found in: `statement.rs`
+- **`parse_identifier`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`parse_identifier_non_reserved`** - Found in: `statement.rs`
+- **`parse_keyword`** - Found in: `mod.rs`, `statement.rs`
+- **`parse_keywords`** - Found in: `mod.rs`, `statement.rs`
+- **`parse_literal_string`** - Found in: `statement.rs`
+- **`parse_object_name`** - Found in: `mod.rs`, `statement.rs`
+- **`parse_options`** - Found in: `statement.rs`
+- **`parse_options_with_preceding_keyword`** - Found in: `statement.rs`
+- **`parse_parenthesized_column_list`** - Found in: `statement.rs`
+- **`parse_query`** - Found in: `statement.rs`
+- **`parse_schema`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`parse_since`** - Found in: `statement.rs`
+- **`parse_sql`** - Found in: `mod.rs`
+- **`parse_sql_option`** - Found in: `mod.rs`
+- **`parse_to`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`parser_err`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`partition_by`** - Found in: `mod.rs`
+- **`pattern`** - Found in: `operator.rs`
+- **`peek_format_encode_format`** - Found in: `statement.rs`
+- **`peek_nth_any_of_keywords`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`peek_token`** - Found in: `statement.rs`
+- **`pg_catalog`** - Found in: `operator.rs`
+- **`plain_json`** - Found in: `statement.rs`
+- **`prefix`** - Found in: `query.rs`
+- **`privileges`** - Found in: `mod.rs`
+- **`process_id`** - Found in: `mod.rs`
+- **`protobuf_schema`** - Found in: `legacy_source.rs`
+- **`pub`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`push`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+
+### Q
+
+- **`QualifiedOperator`** - Found in: `mod.rs`, `operator.rs`
+- **`QualifiedWildcard`** - Found in: `query.rs`, `mod.rs`
+- **`Query`** - Found in: `query.rs`, `mod.rs`, `statement.rs`
+- **`quote_ident`** - Found in: `mod.rs`
+- **`quote_style`** - Found in: `mod.rs`, `legacy_source.rs`
+
+### R
+
+- **`RETURNING`** - Found in: `mod.rs`
+- **`ROLLUP`** - Found in: `mod.rs`
+- **`ROW`** - Found in: `mod.rs`
+- **`ReadCommitted`** - Found in: `mod.rs`
+- **`ReadOnly`** - Found in: `mod.rs`
+- **`ReadUncommitted`** - Found in: `mod.rs`
+- **`ReadWrite`** - Found in: `mod.rs`
+- **`RedactSqlOptionKeywordsRef`** - Found in: `mod.rs`
+- **`ReferentialAction`** - Found in: `ddl.rs`, `mod.rs`
+- **`RefreshSchema`** - Found in: `ddl.rs`
+- **`Regproc`** - Found in: `data_type.rs`
+- **`Rename`** - Found in: `statement.rs`
+- **`RenameColumn`** - Found in: `ddl.rs`
+- **`RenameConstraint`** - Found in: `ddl.rs`
+- **`RenameDatabase`** - Found in: `ddl.rs`
+- **`RenameIndex`** - Found in: `ddl.rs`
+- **`RenameSchema`** - Found in: `ddl.rs`
+- **`RenameSink`** - Found in: `ddl.rs`
+- **`RenameSource`** - Found in: `ddl.rs`
+- **`RenameSubscription`** - Found in: `ddl.rs`
+- **`RenameTable`** - Found in: `ddl.rs`
+- **`RenameView`** - Found in: `ddl.rs`
+- **`RepeatableRead`** - Found in: `mod.rs`
+- **`RightOuter`** - Found in: `query.rs`
+- **`RisingWave`** - Found in: `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`Rollup`** - Found in: `mod.rs`
+- **`Row`** - Found in: `mod.rs`
+- **`RowFormat`** - Found in: `legacy_source.rs`
+- **`RowSchemaLocation`** - Found in: `statement.rs`
+- **`rate_limit`** - Found in: `ddl.rs`
+- **`real_value`** - Found in: `mod.rs`, `statement.rs`
+- **`ref_as`** - Found in: `value.rs`
+- **`referential_action`** - Found in: `ddl.rs`
+- **`referred_columns`** - Found in: `ddl.rs`
+- **`replace`** - Found in: `mod.rs`, `statement.rs`
+- **`resource_group`** - Found in: `ddl.rs`, `mod.rs`
+- **`return_type`** - Found in: `mod.rs`
+- **`revoke_grant_option`** - Found in: `mod.rs`
+- **`row_encode`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`row_options`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`row_schema_location`** - Found in: `legacy_source.rs`
+- **`runtime_name`** - Found in: `mod.rs`
+- **`rw_timestamp`** - Found in: `statement.rs`
+
+### S
+
+- **`SECOND`** - Found in: `value.rs`
+- **`SELECT`** - Found in: `mod.rs`
+- **`SETS`** - Found in: `mod.rs`
+- **`SMALLINT`** - Found in: `data_type.rs`
+- **`SOME`** - Found in: `mod.rs`
+- **`SQL`** - Found in: `mod.rs`
+- **`SUBSTRING`** - Found in: `mod.rs`
+- **`Schemas`** - Found in: `mod.rs`
+- **`SecretRef`** - Found in: `mod.rs`
+- **`SecretRefAsType`** - Found in: `value.rs`, `mod.rs`
+- **`SecretRefValue`** - Found in: `value.rs`, `ddl.rs`, `mod.rs`
+- **`Secrets`** - Found in: `mod.rs`
+- **`Select`** - Found in: `query.rs`
+- **`SelectItem`** - Found in: `query.rs`, `mod.rs`
+- **`Self`** - Found in: `mod.rs`, `statement.rs`
+- **`SemiColon`** - Found in: `statement.rs`
+- **`Sequences`** - Found in: `mod.rs`
+- **`SetBackfillRateLimit`** - Found in: `ddl.rs`
+- **`SetDataType`** - Found in: `ddl.rs`
+- **`SetDefault`** - Found in: `ddl.rs`
+- **`SetDmlRateLimit`** - Found in: `ddl.rs`
+- **`SetExpr`** - Found in: `query.rs`, `mod.rs`
+- **`SetNotNull`** - Found in: `ddl.rs`
+- **`SetNull`** - Found in: `ddl.rs`
+- **`SetOperation`** - Found in: `query.rs`
+- **`SetOperator`** - Found in: `query.rs`, `mod.rs`
+- **`SetParallelism`** - Found in: `ddl.rs`
+- **`SetResourceGroup`** - Found in: `ddl.rs`
+- **`SetSchema`** - Found in: `ddl.rs`
+- **`SetSinkProps`** - Found in: `ddl.rs`
+- **`SetSinkRateLimit`** - Found in: `ddl.rs`
+- **`SetSourceRateLimit`** - Found in: `ddl.rs`
+- **`SetTimeZone`** - Found in: `mod.rs`
+- **`SetTimeZoneValue`** - Found in: `mod.rs`
+- **`SetTransaction`** - Found in: `mod.rs`
+- **`SetVariable`** - Found in: `mod.rs`
+- **`SetVariableValue`** - Found in: `ddl.rs`, `mod.rs`
+- **`SetVariableValueSingle`** - Found in: `mod.rs`
+- **`ShowCreateObject`** - Found in: `mod.rs`
+- **`ShowCreateType`** - Found in: `mod.rs`
+- **`ShowObject`** - Found in: `mod.rs`
+- **`ShowObjects`** - Found in: `mod.rs`
+- **`ShowStatementFilter`** - Found in: `mod.rs`
+- **`ShowTransactionIsolationLevel`** - Found in: `mod.rs`
+- **`ShowVariable`** - Found in: `mod.rs`
+- **`SimilarTo`** - Found in: `mod.rs`
+- **`Since`** - Found in: `statement.rs`
+- **`Single`** - Found in: `mod.rs`
+- **`SingleQuotedDef`** - Found in: `mod.rs`
+- **`SingleQuotedString`** - Found in: `value.rs`, `mod.rs`, `legacy_source.rs`
+- **`Sink`** - Found in: `analyze.rs`
+- **`Sinks`** - Found in: `mod.rs`
+- **`SmallInt`** - Found in: `data_type.rs`
+- **`Some`** - Found in: `query.rs`, `value.rs`, `ddl.rs`, `mod.rs`, `operator.rs` (and 3 more)
+- **`SomeOp`** - Found in: `mod.rs`
+- **`SourceSchema`** - Found in: `statement.rs`
+- **`SourceWatermark`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`Sources`** - Found in: `mod.rs`
+- **`SqlOption`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`SqlOptionValue`** - Found in: `mod.rs`
+- **`StartTransaction`** - Found in: `mod.rs`
+- **`Statement`** - Found in: `mod.rs`
+- **`StrError`** - Found in: `mod.rs`, `legacy_source.rs`
+- **`Struct`** - Found in: `data_type.rs`
+- **`StructField`** - Found in: `mod.rs`, `data_type.rs`
+- **`Subquery`** - Found in: `mod.rs`
+- **`Subscription`** - Found in: `statement.rs`
+- **`SubscriptionCursor`** - Found in: `mod.rs`
+- **`Subscriptions`** - Found in: `mod.rs`
+- **`Suffix`** - Found in: `query.rs`
+- **`SuperUser`** - Found in: `statement.rs`
+- **`SwapRenameSchema`** - Found in: `ddl.rs`
+- **`SwapRenameSink`** - Found in: `ddl.rs`
+- **`SwapRenameSource`** - Found in: `ddl.rs`
+- **`SwapRenameSubscription`** - Found in: `ddl.rs`
+- **`SwapRenameTable`** - Found in: `ddl.rs`
+- **`SwapRenameView`** - Found in: `ddl.rs`
+- **`scalar_as_agg`** - Found in: `mod.rs`
+- **`schema_name`** - Found in: `ddl.rs`, `mod.rs`
+- **`secret_name`** - Found in: `value.rs`, `mod.rs`, `statement.rs`
+- **`secret_ref`** - Found in: `ddl.rs`, `mod.rs`
+- **`secure_compare`** - Found in: `mod.rs`
+- **`secure_secret_name`** - Found in: `mod.rs`
+- **`select_statement`** - Found in: `mod.rs`
+- **`should`** - Found in: `mod.rs`
+- **`should_redact`** - Found in: `mod.rs`
+- **`show_object`** - Found in: `mod.rs`
+- **`show_type`** - Found in: `mod.rs`
+- **`signature_expr`** - Found in: `ddl.rs`, `mod.rs`
+- **`sink_from`** - Found in: `statement.rs`
+- **`sink_name`** - Found in: `ddl.rs`, `statement.rs`
+- **`sink_schema`** - Found in: `statement.rs`
+- **`snapshot_id`** - Found in: `mod.rs`
+- **`source_name`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`source_watermarks`** - Found in: `mod.rs`, `statement.rs`
+- **`specification`** - Found in: `mod.rs`
+- **`split_at`** - Found in: `statement.rs`
+- **`sql_grammar`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`sql_option_name`** - Found in: `mod.rs`
+- **`sql_type`** - Found in: `data_type.rs`
+- **`start_bound`** - Found in: `mod.rs`
+- **`start_str`** - Found in: `mod.rs`
+- **`statement`** - Found in: `mod.rs`
+- **`subscription_from`** - Found in: `statement.rs`
+- **`subscription_name`** - Found in: `ddl.rs`, `statement.rs`
+- **`substring_for`** - Found in: `mod.rs`
+- **`substring_from`** - Found in: `mod.rs`
+- **`such`** - Found in: `data_type.rs`
+- **`suffix`** - Found in: `query.rs`
+- **`super_user`** - Found in: `statement.rs`
+- **`sync_scope`** - Found in: `mod.rs`
+
+### T
+
+- **`TABLE`** - Found in: `mod.rs`
+- **`TODO`** - Found in: `mod.rs`
+- **`TOP`** - Found in: `query.rs`
+- **`TRIM`** - Found in: `mod.rs`
+- **`TRY_CAST`** - Found in: `mod.rs`
+- **`Table`** - Found in: `analyze.rs`, `mod.rs`
+- **`TableAlias`** - Found in: `query.rs`, `mod.rs`
+- **`TableColumnDef`** - Found in: `mod.rs`
+- **`TableConstraint`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`TableFactor`** - Found in: `query.rs`, `mod.rs`
+- **`TableFunction`** - Found in: `query.rs`
+- **`TableWithJoins`** - Found in: `query.rs`, `mod.rs`
+- **`Tables`** - Found in: `mod.rs`
+- **`Time`** - Found in: `mod.rs`, `data_type.rs`
+- **`Timestamp`** - Found in: `data_type.rs`
+- **`TimestampMsNum`** - Found in: `statement.rs`
+- **`TimestampNum`** - Found in: `mod.rs`
+- **`TimestampString`** - Found in: `mod.rs`
+- **`ToString`** - Found in: `ddl.rs`, `mod.rs`
+- **`Top`** - Found in: `query.rs`
+- **`TransactionAccessMode`** - Found in: `mod.rs`
+- **`TransactionIsolationLevel`** - Found in: `mod.rs`
+- **`TransactionMode`** - Found in: `mod.rs`
+- **`Tree`** - Found in: `mod.rs`
+- **`TrimWhereField`** - Found in: `value.rs`, `mod.rs`
+- **`Truncate`** - Found in: `mod.rs`
+- **`TryCast`** - Found in: `mod.rs`
+- **`TryFrom`** - Found in: `mod.rs`
+- **`TypedString`** - Found in: `mod.rs`
+- **`table_alias`** - Found in: `mod.rs`
+- **`table_constraint`** - Found in: `ddl.rs`
+- **`table_name`** - Found in: `ddl.rs`, `mod.rs`
+- **`table_reference`** - Found in: `query.rs`
+- **`tag_name`** - Found in: `value.rs`
+- **`target_schema`** - Found in: `ddl.rs`
+- **`target_sink`** - Found in: `ddl.rs`
+- **`target_source`** - Found in: `ddl.rs`
+- **`target_spec_columns`** - Found in: `statement.rs`
+- **`target_subscription`** - Found in: `ddl.rs`
+- **`target_table`** - Found in: `ddl.rs`
+- **`target_view`** - Found in: `ddl.rs`
+- **`task_local`** - Found in: `mod.rs`
+- **`test_array_index_display`** - Found in: `mod.rs`
+- **`test_create_function_display`** - Found in: `mod.rs`
+- **`test_cube_display`** - Found in: `mod.rs`
+- **`test_grouping_sets_display`** - Found in: `mod.rs`
+- **`test_nested_op_display`** - Found in: `mod.rs`
+- **`test_rollup_display`** - Found in: `mod.rs`
+- **`then`** - Found in: `statement.rs`
+- **`time_zone`** - Found in: `mod.rs`
+- **`to_ascii_uppercase`** - Found in: `statement.rs`, `legacy_source.rs`
+- **`to_lowercase`** - Found in: `mod.rs`
+- **`to_owned`** - Found in: `ddl.rs`, `mod.rs`, `statement.rs`
+- **`to_redacted_string`** - Found in: `mod.rs`
+- **`to_string`** - Found in: `query.rs`, `ddl.rs`, `mod.rs`, `statement.rs`, `legacy_source.rs`
+- **`to_string_unchecked`** - Found in: `mod.rs`
+- **`to_string_unquoted`** - Found in: `mod.rs`
+- **`tokenize_with_location`** - Found in: `mod.rs`
+- **`trim_char`** - Found in: `mod.rs`
+- **`trim_what`** - Found in: `mod.rs`
+- **`trim_where`** - Found in: `mod.rs`
+- **`try_from`** - Found in: `mod.rs`
+- **`try_to_string`** - Found in: `mod.rs`
+- **`try_with`** - Found in: `mod.rs`
+- **`type`** - Found in: `statement.rs`
+- **`types`** - Found in: `mod.rs`
+
+### U
+
+- **`UPDATE`** - Found in: `mod.rs`
+- **`USING`** - Found in: `query.rs`
+- **`UnaryOp`** - Found in: `mod.rs`
+- **`UnaryOperator`** - Found in: `mod.rs`, `operator.rs`
+- **`Unnamed`** - Found in: `mod.rs`
+- **`UnnamedExpr`** - Found in: `query.rs`
+- **`UpdateFull`** - Found in: `mod.rs`
+- **`UpdateIfNotNull`** - Found in: `mod.rs`
+- **`UpsertAvro`** - Found in: `legacy_source.rs`
+- **`UpsertJson`** - Found in: `legacy_source.rs`
+- **`UserOption`** - Found in: `statement.rs`
+- **`UserOptions`** - Found in: `statement.rs`
+- **`UserOptionsBuilder`** - Found in: `statement.rs`
+- **`Using`** - Found in: `query.rs`
+- **`Uuid`** - Found in: `data_type.rs`
+- **`unary_op`** - Found in: `mod.rs`
+- **`unique_keys`** - Found in: `mod.rs`
+- **`unnamed`** - Found in: `mod.rs`
+- **`unnamed_arg`** - Found in: `mod.rs`
+- **`unwrap`** - Found in: `mod.rs`, `data_type.rs`
+- **`unwrap_or`** - Found in: `mod.rs`
+- **`use_schema_registry`** - Found in: `legacy_source.rs`
+- **`user_name`** - Found in: `statement.rs`
+- **`user_option`** - Found in: `statement.rs`
+
+### V
+
+- **`Value`** - Found in: `value.rs`, `mod.rs`
+- **`Values`** - Found in: `query.rs`
+- **`Varchar`** - Found in: `data_type.rs`
+- **`VersionNum`** - Found in: `mod.rs`
+- **`VersionString`** - Found in: `mod.rs`
+- **`Views`** - Found in: `mod.rs`
+- **`value_str`** - Found in: `mod.rs`
+- **`value_type`** - Found in: `data_type.rs`
+- **`version_column`** - Found in: `mod.rs`
+- **`view_name`** - Found in: `ddl.rs`
+
+### W
+
+- **`WHERE`** - Found in: `mod.rs`
+- **`WITH`** - Found in: `query.rs`, `ddl.rs`, `mod.rs`, `statement.rs`
+- **`WebhookSourceInfo`** - Found in: `ddl.rs`, `mod.rs`
+- **`Where`** - Found in: `mod.rs`
+- **`Wildcard`** - Found in: `query.rs`, `mod.rs`
+- **`WindowFrame`** - Found in: `mod.rs`
+- **`WindowFrameBound`** - Found in: `mod.rs`
+- **`WindowFrameBounds`** - Found in: `mod.rs`
+- **`WindowFrameExclusion`** - Found in: `mod.rs`
+- **`WindowFrameUnits`** - Found in: `mod.rs`
+- **`WindowSpec`** - Found in: `mod.rs`
+- **`With`** - Found in: `query.rs`
+- **`WithProperties`** - Found in: `statement.rs`
+- **`Word`** - Found in: `statement.rs`
+- **`wait_for_persistence`** - Found in: `ddl.rs`
+- **`webhook_info`** - Found in: `mod.rs`
+- **`wildcard_idx`** - Found in: `mod.rs`, `statement.rs`
+- **`will`** - Found in: `mod.rs`
+- **`window`** - Found in: `mod.rs`
+- **`window_frame`** - Found in: `mod.rs`
+- **`with`** - Found in: `data_type.rs`
+- **`with_column_list`** - Found in: `query.rs`
+- **`with_grant_option`** - Found in: `mod.rs`
+- **`with_name`** - Found in: `mod.rs`
+- **`with_options`** - Found in: `mod.rs`, `statement.rs`
+- **`with_ordinality`** - Found in: `query.rs`
+- **`with_privileges_keyword`** - Found in: `mod.rs`
+- **`with_properties`** - Found in: `statement.rs`
+- **`with_quote_check`** - Found in: `mod.rs`
+- **`with_quote_unchecked`** - Found in: `mod.rs`
+- **`with_ties`** - Found in: `query.rs`
+- **`with_version_column`** - Found in: `mod.rs`
+- **`within_group`** - Found in: `mod.rs`
+- **`without_header`** - Found in: `legacy_source.rs`
+- **`write_str`** - Found in: `query.rs`, `value.rs`, `ddl.rs`, `mod.rs`, `operator.rs` (and 1 more)
+
+### Z
+
+- **`zip_eq`** - Found in: `mod.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

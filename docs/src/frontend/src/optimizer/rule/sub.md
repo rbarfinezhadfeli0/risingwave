@@ -1,0 +1,1306 @@
+# Keyword Index: rule
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1223
+
+## Keywords (A-Z)
+
+### A
+
+- **`AND`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`AddLogstoreRule`** - Found in: `add_logstore_rule.rs`, `mod.rs`
+- **`AggCall`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`AggCallMergeRule`** - Found in: `agg_call_merge_rule.rs`, `mod.rs`
+- **`AggGroupBySimplifyRule`** - Found in: `mod.rs`, `agg_group_by_simplify_rule.rs`
+- **`AggProjectMergeRule`** - Found in: `mod.rs`, `agg_project_merge_rule.rs`
+- **`AggType`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `min_max_on_index_rule.rs`
+- **`Aggregate`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`AlwaysFalseFilterRule`** - Found in: `mod.rs`, `always_false_filter_rule.rs`
+- **`Apply`** - Found in: `apply_join_transpose_rule.rs`
+- **`ApplyAggTransposeRule`** - Found in: `apply_agg_transpose_rule.rs`, `mod.rs`
+- **`ApplyCorrelatedIndicesConverter`** - Found in: `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`
+- **`ApplyDedupTransposeRule`** - Found in: `mod.rs`, `apply_dedup_transpose_rule.rs`
+- **`ApplyEliminateRule`** - Found in: `apply_eliminate_rule.rs`, `apply_join_transpose_rule.rs`, `mod.rs`
+- **`ApplyExpandTransposeRule`** - Found in: `mod.rs`, `apply_expand_transpose_rule.rs`
+- **`ApplyFilterTransposeRule`** - Found in: `mod.rs`, `apply_filter_transpose_rule.rs`
+- **`ApplyHopWindowTransposeRule`** - Found in: `apply_hop_window_transpose_rule.rs`, `mod.rs`
+- **`ApplyJoinTransposeRule`** - Found in: `apply_join_transpose_rule.rs`, `mod.rs`
+- **`ApplyLimitTransposeRule`** - Found in: `mod.rs`, `apply_limit_transpose_rule.rs`
+- **`ApplyOffsetRewriter`** - Found in: `apply_agg_transpose_rule.rs`, `apply_offset_rewriter.rs`, `mod.rs`, `apply_project_transpose_rule.rs`, `apply_project_set_transpose_rule.rs` (and 1 more)
+- **`ApplyOnCondRewriterForProjectSet`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`ApplyOnConditionRewriter`** - Found in: `apply_project_transpose_rule.rs`
+- **`ApplyOverWindowTransposeRule`** - Found in: `mod.rs`, `apply_over_window_transpose_rule.rs`
+- **`ApplyProjectSetTransposeRule`** - Found in: `mod.rs`, `apply_project_set_transpose_rule.rs`
+- **`ApplyProjectTransposeRule`** - Found in: `mod.rs`, `apply_project_transpose_rule.rs`
+- **`ApplyResult`** - Found in: `source_to_iceberg_scan_rule.rs`, `mod.rs`
+- **`ApplyShareEliminateRule`** - Found in: `apply_share_eliminate_rule.rs`, `mod.rs`
+- **`ApplyToJoinRule`** - Found in: `apply_to_join_rule.rs`, `mod.rs`
+- **`ApplyTopNTransposeRule`** - Found in: `apply_topn_transpose_rule.rs`
+- **`ApplyUnionTransposeRule`** - Found in: `mod.rs`, `apply_union_transpose_rule.rs`
+- **`ApproxCountDistinct`** - Found in: `apply_agg_transpose_rule.rs`
+- **`ApproxPercentile`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`
+- **`ArrayAgg`** - Found in: `apply_agg_transpose_rule.rs`
+- **`AsOf`** - Found in: `index_selection_rule.rs`
+- **`AsReport`** - Found in: `mod.rs`
+- **`AsofInner`** - Found in: `translate_apply_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`
+- **`AsofLeftOuter`** - Found in: `translate_apply_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`
+- **`account_key`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`account_name`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`add`** - Found in: `index_selection_rule.rs`
+- **`add_logstore_rule`** - Found in: `mod.rs`
+- **`agg`** - Found in: `apply_agg_transpose_rule.rs`
+- **`agg_call`** - Found in: `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`agg_call_merge_rule`** - Found in: `mod.rs`
+- **`agg_call_required_cols`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`agg_calls`** - Found in: `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs` (and 4 more)
+- **`agg_group_by_simplify_rule`** - Found in: `mod.rs`
+- **`agg_group_key`** - Found in: `apply_agg_transpose_rule.rs`
+- **`agg_group_keys`** - Found in: `distinct_agg_rule.rs`
+- **`agg_input`** - Found in: `apply_agg_transpose_rule.rs`, `agg_group_by_simplify_rule.rs`
+- **`agg_null_bitset`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`agg_project_merge_rule`** - Found in: `mod.rs`
+- **`agg_type`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `agg_group_by_simplify_rule.rs` (and 1 more)
+- **`agg_type_ok`** - Found in: `distinct_agg_rule.rs`
+- **`agg_types`** - Found in: `distinct_agg_rule.rs`
+- **`align_types`** - Found in: `push_calculation_of_join_rule.rs`
+- **`alignment`** - Found in: `table_function_to_project_set_rule.rs`, `apply_expand_transpose_rule.rs`
+- **`all`** - Found in: `union_merge_rule.rs`, `distinct_agg_rule.rs`, `union_input_values_merge_rule.rs`, `common_sub_expr_extract_rule.rs`, `pull_up_hop_rule.rs` (and 7 more)
+- **`always_false`** - Found in: `always_false_filter_rule.rs`
+- **`always_false_filter_rule`** - Found in: `mod.rs`
+- **`always_true`** - Found in: `distinct_agg_rule.rs`, `cross_join_eliminate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `min_max_on_index_rule.rs`
+- **`and`** - Found in: `pull_up_correlated_predicate_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `logical_filter_expression_simplify_rule.rs`, `intersect_to_semi_join_rule.rs` (and 1 more)
+- **`any`** - Found in: `over_window_to_agg_and_join_rule.rs`, `project_join_merge_rule.rs`, `rewrite_like_expr_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `always_false_filter_rule.rs`
+- **`appended_exprs`** - Found in: `push_calculation_of_join_rule.rs`
+- **`apply`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 63 more)
+- **`apply_agg_transpose_rule`** - Found in: `mod.rs`
+- **`apply_dedup_transpose_rule`** - Found in: `mod.rs`
+- **`apply_eliminate_rule`** - Found in: `mod.rs`
+- **`apply_expand_transpose_rule`** - Found in: `mod.rs`
+- **`apply_filter_transpose_rule`** - Found in: `mod.rs`
+- **`apply_hop_window_transpose_rule`** - Found in: `mod.rs`
+- **`apply_join_transpose_rule`** - Found in: `mod.rs`
+- **`apply_join_type`** - Found in: `apply_join_transpose_rule.rs`
+- **`apply_left`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_join_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`apply_left_len`** - Found in: `apply_eliminate_rule.rs`, `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs`, `apply_agg_transpose_rule.rs`, `apply_join_transpose_rule.rs` (and 5 more)
+- **`apply_left_schema`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`, `apply_over_window_transpose_rule.rs`
+- **`apply_len`** - Found in: `apply_join_transpose_rule.rs`
+- **`apply_limit_transpose_rule`** - Found in: `mod.rs`
+- **`apply_offset_rewriter`** - Found in: `apply_join_transpose_rule.rs`, `mod.rs`
+- **`apply_on`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_join_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`apply_over_window_transpose_rule`** - Found in: `mod.rs`
+- **`apply_project_set_transpose_rule`** - Found in: `mod.rs`
+- **`apply_project_transpose_rule`** - Found in: `mod.rs`
+- **`apply_right`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_join_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`apply_share_eliminate_rule`** - Found in: `mod.rs`
+- **`apply_to_join_rule`** - Found in: `mod.rs`
+- **`apply_topn_transpose_rule`** - Found in: `mod.rs`
+- **`apply_union_transpose_rule`** - Found in: `mod.rs`
+- **`as_bytes`** - Found in: `rewrite_like_expr_rule.rs`
+- **`as_comparison_const`** - Found in: `over_window_to_topn_rule.rs`, `index_selection_rule.rs`
+- **`as_eq_const`** - Found in: `over_window_to_topn_rule.rs`, `index_selection_rule.rs`
+- **`as_eq_correlated_input_ref`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`as_in_const_list`** - Found in: `index_selection_rule.rs`
+- **`as_input_ref`** - Found in: `join_project_transpose_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`as_int64`** - Found in: `over_window_to_topn_rule.rs`
+- **`as_logical_agg`** - Found in: `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs` (and 4 more)
+- **`as_logical_apply`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_share_eliminate_rule.rs`, `translate_apply_rule.rs` (and 14 more)
+- **`as_logical_dedup`** - Found in: `apply_dedup_transpose_rule.rs`
+- **`as_logical_except`** - Found in: `except_to_anti_join_rule.rs`, `except_merge_rule.rs`
+- **`as_logical_expand`** - Found in: `expand_to_project_rule.rs`, `apply_expand_transpose_rule.rs`
+- **`as_logical_filter`** - Found in: `over_window_to_topn_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `translate_apply_rule.rs`, `rewrite_like_expr_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs` (and 3 more)
+- **`as_logical_hop_window`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`
+- **`as_logical_intersect`** - Found in: `intersect_merge_rule.rs`, `intersect_to_semi_join_rule.rs`
+- **`as_logical_join`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `cross_join_eliminate_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs` (and 5 more)
+- **`as_logical_limit`** - Found in: `limit_push_down_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`as_logical_multi_join`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`as_logical_over_window`** - Found in: `over_window_to_topn_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `over_window_split_rule.rs`, `apply_over_window_transpose_rule.rs`, `over_window_merge_rule.rs`
+- **`as_logical_project`** - Found in: `over_window_to_topn_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `common_sub_expr_extract_rule.rs`, `join_project_transpose_rule.rs`, `project_join_merge_rule.rs` (and 7 more)
+- **`as_logical_project_set`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`as_logical_scan`** - Found in: `translate_apply_rule.rs`, `index_selection_rule.rs`, `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`as_logical_share`** - Found in: `dag_to_tree_rule.rs`, `apply_share_eliminate_rule.rs`
+- **`as_logical_source`** - Found in: `source_to_iceberg_scan_rule.rs`, `source_to_kafka_scan_rule.rs`
+- **`as_logical_table_function`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`as_logical_top_n`** - Found in: `top_n_on_index_rule.rs`, `apply_topn_transpose_rule.rs`
+- **`as_logical_union`** - Found in: `union_merge_rule.rs`, `union_input_values_merge_rule.rs`, `union_to_distinct_rule.rs`, `index_selection_rule.rs`, `apply_union_transpose_rule.rs`
+- **`as_logical_values`** - Found in: `union_input_values_merge_rule.rs`, `cross_join_eliminate_rule.rs`, `values_extract_project_rule.rs`
+- **`as_of`** - Found in: `source_to_iceberg_scan_rule.rs`, `index_selection_rule.rs`
+- **`as_ref`** - Found in: `source_to_iceberg_scan_rule.rs`, `index_selection_rule.rs`, `top_n_on_index_rule.rs`
+- **`as_reordered_left_deep_join`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`as_report`** - Found in: `mod.rs`
+- **`as_str`** - Found in: `index_delta_join_rule.rs`
+- **`as_stream_exchange`** - Found in: `index_delta_join_rule.rs`
+- **`as_stream_hash_join`** - Found in: `add_logstore_rule.rs`, `index_delta_join_rule.rs`
+- **`as_stream_table_scan`** - Found in: `index_delta_join_rule.rs`
+- **`ascending`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`assert_eq`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs` (and 17 more)
+- **`assert_ne`** - Found in: `distinct_agg_rule.rs`
+
+### B
+
+- **`BatchIcebergCountStar`** - Found in: `mod.rs`
+- **`BatchIcebergPredicatePushDownRule`** - Found in: `mod.rs`
+- **`BatchProjectMergeRule`** - Found in: `mod.rs`
+- **`BatchPushLimitToScanRule`** - Found in: `mod.rs`
+- **`BindError`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`BitAnd`** - Found in: `apply_agg_transpose_rule.rs`
+- **`BitOr`** - Found in: `apply_agg_transpose_rule.rs`
+- **`BitXor`** - Found in: `apply_agg_transpose_rule.rs`
+- **`Bool`** - Found in: `logical_filter_expression_simplify_rule.rs`, `always_false_filter_rule.rs`
+- **`BoolAnd`** - Found in: `apply_agg_transpose_rule.rs`
+- **`BoolOr`** - Found in: `apply_agg_transpose_rule.rs`
+- **`BoxedRule`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 63 more)
+- **`Builtin`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `min_max_on_index_rule.rs`
+- **`BushyTreeJoinOrderingRule`** - Found in: `mod.rs`
+- **`batch_iceberg_count_star`** - Found in: `mod.rs`
+- **`batch_iceberg_predicate_pushdown`** - Found in: `mod.rs`
+- **`batch_plan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`batch_project_merge_rule`** - Found in: `mod.rs`
+- **`batch_push_limit_to_scan_rule`** - Found in: `mod.rs`
+- **`because`** - Found in: `table_function_to_project_set_rule.rs`
+- **`block_in_place`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`block_on`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`bottom_except`** - Found in: `except_merge_rule.rs`
+- **`bottom_filter`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`bottom_intersect`** - Found in: `intersect_merge_rule.rs`
+- **`bottom_proj_exprs`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`bottom_project`** - Found in: `common_sub_expr_extract_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`bottom_project_exprs`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`bottom_project_input`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`bottom_union`** - Found in: `union_merge_rule.rs`
+- **`build`** - Found in: `merge_multijoin_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`build_equality_delete_hashjoin_scan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`build_expand`** - Found in: `distinct_agg_rule.rs`
+- **`build_final_agg`** - Found in: `distinct_agg_rule.rs`
+- **`build_index_access`** - Found in: `index_selection_rule.rs`
+- **`build_inputs`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`build_middle_agg`** - Found in: `distinct_agg_rule.rs`
+- **`build_position_delete_hashjoin_scan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`build_project`** - Found in: `distinct_agg_rule.rs`
+- **`bushy_tree_join_ordering_rule`** - Found in: `mod.rs`
+
+### C
+
+- **`ColIndexMapping`** - Found in: `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `apply_offset_rewriter.rs` (and 5 more)
+- **`CollectInputRef`** - Found in: `distinct_agg_rule.rs`
+- **`ColumnOrder`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`ColumnPruningContext`** - Found in: `index_selection_rule.rs`
+- **`CommonSubExprExtractRule`** - Found in: `common_sub_expr_extract_rule.rs`, `mod.rs`, `project_merge_rule.rs`
+- **`ConditionRewriter`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`ConnectorProperties`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`Copyright`** - Found in: `top_n_on_index_rule.rs`, `limit_push_down_rule.rs`, `min_max_on_index_rule.rs`
+- **`CorrelatedId`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`
+- **`CorrelatedInputRef`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_project_set_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`
+- **`CrossJoinEliminateRule`** - Found in: `cross_join_eliminate_rule.rs`, `mod.rs`
+- **`CseExprCounter`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`CseRewriter`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`cal_index_and_unescape`** - Found in: `rewrite_like_expr_rule.rs`
+- **`calls`** - Found in: `over_window_to_topn_rule.rs`, `agg_call_merge_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`can_apply`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`case_expr`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`case_inputs`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`cast_implicit`** - Found in: `over_window_to_topn_rule.rs`
+- **`cfg`** - Found in: `source_to_iceberg_scan_rule.rs`, `merge_multijoin_rule.rs`, `rewrite_like_expr_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`chain`** - Found in: `source_to_iceberg_scan_rule.rs`, `apply_join_transpose_rule.rs`, `index_selection_rule.rs`, `apply_over_window_transpose_rule.rs`, `push_calculation_of_join_rule.rs` (and 5 more)
+- **`char_wildcard_idx`** - Found in: `rewrite_like_expr_rule.rs`
+- **`check`** - Found in: `apply_eliminate_rule.rs`
+- **`check_count`** - Found in: `distinct_agg_rule.rs`
+- **`check_optimizable_pattern`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`check_special_pattern`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`check_special_pattern_inner`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`checked_add`** - Found in: `index_selection_rule.rs`
+- **`checked_mul`** - Found in: `index_selection_rule.rs`
+- **`choose_min_cost_path`** - Found in: `index_selection_rule.rs`
+- **`chunk_by`** - Found in: `apply_join_transpose_rule.rs`
+- **`clause`** - Found in: `index_selection_rule.rs`
+- **`clear`** - Found in: `index_selection_rule.rs`
+- **`clone`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs` (and 51 more)
+- **`clone_with_column_catalog`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`clone_with_input`** - Found in: `over_window_to_topn_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `top_n_on_index_rule.rs`, `limit_push_down_rule.rs`
+- **`clone_with_input_and_prefix`** - Found in: `top_n_on_index_rule.rs`
+- **`clone_with_inputs`** - Found in: `union_merge_rule.rs`, `dag_to_tree_rule.rs`, `intersect_merge_rule.rs`, `apply_join_transpose_rule.rs`, `apply_union_transpose_rule.rs` (and 1 more)
+- **`clone_with_left_right`** - Found in: `translate_apply_rule.rs`, `apply_union_transpose_rule.rs`, `index_delta_join_rule.rs`
+- **`clone_with_offset`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`clone_with_output_indices`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `apply_join_transpose_rule.rs`, `project_join_merge_rule.rs`
+- **`cloned`** - Found in: `source_to_iceberg_scan_rule.rs`, `table_function_to_file_scan_rule.rs`, `push_calculation_of_join_rule.rs`, `top_n_on_index_rule.rs`, `grouping_sets_to_expand_rule.rs` (and 4 more)
+- **`clustering_disjunction`** - Found in: `index_selection_rule.rs`
+- **`cmp`** - Found in: `common_sub_expr_extract_rule.rs`, `index_selection_rule.rs`
+- **`col_idx`** - Found in: `index_selection_rule.rs`
+- **`col_index`** - Found in: `apply_eliminate_rule.rs`
+- **`col_index_mapping`** - Found in: `push_calculation_of_join_rule.rs`
+- **`col_mapping`** - Found in: `apply_offset_rewriter.rs`
+- **`collect`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `source_to_iceberg_scan_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `translate_apply_rule.rs` (and 20 more)
+- **`collect_bit_set`** - Found in: `apply_join_transpose_rule.rs`
+- **`collect_input_refs`** - Found in: `over_window_to_topn_rule.rs`, `apply_join_transpose_rule.rs`, `push_calculation_of_join_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`collect_vec`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `distinct_agg_rule.rs`, `table_function_to_mysql_query_rule.rs`, `over_window_to_agg_and_join_rule.rs` (and 18 more)
+- **`column`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`column_catalog`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`column_catalog_map`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`column_desc`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`column_idx`** - Found in: `index_selection_rule.rs`
+- **`column_index`** - Found in: `index_selection_rule.rs`, `apply_over_window_transpose_rule.rs`, `top_n_on_index_rule.rs`, `grouping_sets_to_expand_rule.rs`, `apply_topn_transpose_rule.rs` (and 2 more)
+- **`column_index_mapping`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`column_mapping`** - Found in: `apply_eliminate_rule.rs`
+- **`column_orders`** - Found in: `over_window_to_topn_rule.rs`, `top_n_on_index_rule.rs`, `apply_topn_transpose_rule.rs`, `min_max_on_index_rule.rs`
+- **`column_subset`** - Found in: `grouping_sets_to_expand_rule.rs`, `expand_to_project_rule.rs`
+- **`column_subsets`** - Found in: `distinct_agg_rule.rs`, `expand_to_project_rule.rs`, `apply_expand_transpose_rule.rs`
+- **`columns`** - Found in: `index_selection_rule.rs`
+- **`combinations`** - Found in: `index_selection_rule.rs`
+- **`common_input`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`common_sub_expr_extract_rule`** - Found in: `mod.rs`
+- **`composite`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`condition_rewriter`** - Found in: `join_commute_rule.rs`
+- **`contains`** - Found in: `over_window_to_topn_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_join_transpose_rule.rs`, `merge_multijoin_rule.rs` (and 6 more)
+- **`contains_key`** - Found in: `index_selection_rule.rs`
+- **`convert_to_index_mapping`** - Found in: `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`
+- **`copied`** - Found in: `apply_offset_rewriter.rs`
+- **`cor_eq_exprs`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`cor_eq_exprs_len`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`cor_expr`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`cor_exprs`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `apply_filter_transpose_rule.rs`
+- **`cor_input_ref`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`core`** - Found in: `agg_call_merge_rule.rs`, `agg_project_merge_rule.rs`, `index_delta_join_rule.rs`
+- **`correlated_id`** - Found in: `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_share_eliminate_rule.rs`, `apply_hop_window_transpose_rule.rs`, `apply_agg_transpose_rule.rs` (and 12 more)
+- **`correlated_index`** - Found in: `translate_apply_rule.rs`
+- **`correlated_indices`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `apply_share_eliminate_rule.rs`, `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs` (and 12 more)
+- **`correlated_input_ref`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`, `apply_project_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs` (and 1 more)
+- **`cost`** - Found in: `index_selection_rule.rs`
+- **`count`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`
+- **`count_nows`** - Found in: `push_calculation_of_join_rule.rs`
+- **`count_star`** - Found in: `distinct_agg_rule.rs`
+- **`count_star_with_filter`** - Found in: `distinct_agg_rule.rs`
+- **`covered_by_index`** - Found in: `index_selection_rule.rs`
+- **`create`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 62 more)
+- **`create_null_safe_equal_expr`** - Found in: `apply_join_transpose_rule.rs`, `index_selection_rule.rs`
+- **`create_with_expr`** - Found in: `min_max_on_index_rule.rs`
+- **`cross_join_eliminate_rule`** - Found in: `mod.rs`
+- **`cse_mapping`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`cse_rewriter`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`ctx`** - Found in: `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `table_function_to_mysql_query_rule.rs` (and 7 more)
+- **`curr_input`** - Found in: `over_window_merge_rule.rs`
+
+### D
+
+- **`DagToTreeRule`** - Found in: `dag_to_tree_rule.rs`, `mod.rs`
+- **`DataScan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`DataType`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs` (and 16 more)
+- **`DenseRank`** - Found in: `over_window_to_topn_rule.rs`
+- **`Description`** - Found in: `mod.rs`
+- **`DistinctAggRule`** - Found in: `distinct_agg_rule.rs`, `mod.rs`
+- **`DynamicFilter`** - Found in: `push_calculation_of_join_rule.rs`
+- **`dag_to_tree_rule`** - Found in: `mod.rs`
+- **`data_column`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`data_columns_len`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`data_iceberg_scan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`data_type`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 19 more)
+- **`data_types`** - Found in: `apply_eliminate_rule.rs`, `translate_apply_rule.rs`, `apply_agg_transpose_rule.rs`, `join_project_transpose_rule.rs`, `apply_project_transpose_rule.rs` (and 2 more)
+- **`debug_assert`** - Found in: `max_one_row_eliminate_rule.rs`
+- **`decompose`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_share_eliminate_rule.rs` (and 25 more)
+- **`decompose_as_binary`** - Found in: `rewrite_like_expr_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`dedup_cols`** - Found in: `apply_dedup_transpose_rule.rs`
+- **`dedup_input`** - Found in: `apply_dedup_transpose_rule.rs`
+- **`default`** - Found in: `pull_up_correlated_predicate_rule.rs`, `common_sub_expr_extract_rule.rs`, `apply_join_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `index_selection_rule.rs` (and 2 more)
+- **`delete_column_index_map`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`delete_column_inputs`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`delete_column_names`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`dense_rank`** - Found in: `over_window_to_topn_rule.rs`
+- **`derive`** - Found in: `index_selection_rule.rs`
+- **`descending`** - Found in: `min_max_on_index_rule.rs`
+- **`description`** - Found in: `mod.rs`
+- **`direct_args`** - Found in: `agg_group_by_simplify_rule.rs`, `min_max_on_index_rule.rs`
+- **`distinct_agg_rule`** - Found in: `mod.rs`
+- **`distinct_aggs`** - Found in: `distinct_agg_rule.rs`
+- **`distribution_key`** - Found in: `index_delta_join_rule.rs`
+- **`drain`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_over_window_transpose_rule.rs`, `apply_expand_transpose_rule.rs`
+- **`dummy`** - Found in: `source_to_iceberg_scan_rule.rs`
+
+### E
+
+- **`EmptyAggRemoveRule`** - Found in: `mod.rs`, `empty_agg_remove_rule.rs`
+- **`EqualityDeleteScan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`Err`** - Found in: `source_to_iceberg_scan_rule.rs`, `mod.rs`
+- **`ErrorCode`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`ExceptMergeRule`** - Found in: `mod.rs`, `except_merge_rule.rs`
+- **`ExceptToAntiJoinRule`** - Found in: `except_to_anti_join_rule.rs`, `mod.rs`
+- **`ExpandToProjectRule`** - Found in: `mod.rs`, `expand_to_project_rule.rs`
+- **`ExprCorrelatedIdFinder`** - Found in: `apply_join_transpose_rule.rs`, `values_extract_project_rule.rs`
+- **`ExprImpl`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 22 more)
+- **`ExprRewritable`** - Found in: `rewrite_like_expr_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`ExprRewriter`** - Found in: `pull_up_correlated_predicate_rule.rs`, `common_sub_expr_extract_rule.rs`, `apply_offset_rewriter.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs` (and 10 more)
+- **`ExprType`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs` (and 10 more)
+- **`ExprVisitor`** - Found in: `common_sub_expr_extract_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`, `values_extract_project_rule.rs`, `project_merge_rule.rs`
+- **`ExpressionSimplifyRewriter`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`empty`** - Found in: `distinct_agg_rule.rs`, `pull_up_hop_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs`, `min_max_on_index_rule.rs`
+- **`empty_agg_remove_rule`** - Found in: `mod.rs`
+- **`enable_share_plan`** - Found in: `translate_apply_rule.rs`
+- **`enable_two_phase`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`end_is_unbounded`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`entry`** - Found in: `index_selection_rule.rs`
+- **`enumerate`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs` (and 15 more)
+- **`eq_ignore_ascii_case`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`eq_join_expr`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`eq_join_predicate`** - Found in: `index_delta_join_rule.rs`
+- **`eq_predicates`** - Found in: `translate_apply_rule.rs`, `apply_agg_transpose_rule.rs`
+- **`equality_delete_iceberg_scan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`equality_delete_source`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`estimate`** - Found in: `index_selection_rule.rs`
+- **`estimate_conjunctions`** - Found in: `index_selection_rule.rs`
+- **`estimate_data_type_size`** - Found in: `index_selection_rule.rs`
+- **`estimate_full_table_scan_cost`** - Found in: `index_selection_rule.rs`
+- **`estimate_row_size`** - Found in: `index_selection_rule.rs`
+- **`estimate_table_scan_cost`** - Found in: `index_selection_rule.rs`
+- **`eval_args`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`exactly_one`** - Found in: `min_max_on_index_rule.rs`
+- **`except_merge_rule`** - Found in: `mod.rs`
+- **`except_to_anti_join_rule`** - Found in: `mod.rs`
+- **`expand_input`** - Found in: `apply_expand_transpose_rule.rs`
+- **`expand_schema_len`** - Found in: `distinct_agg_rule.rs`
+- **`expand_to_project_rule`** - Found in: `mod.rs`
+- **`expect`** - Found in: `distinct_agg_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`
+- **`expr_correlated_id_finder`** - Found in: `values_extract_project_rule.rs`
+- **`expr_counter`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`expr_node`** - Found in: `over_window_to_agg_and_join_rule.rs`, `merge_multijoin_rule.rs`, `push_calculation_of_join_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`expr_rewriter`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`exprs`** - Found in: `over_window_to_topn_rule.rs`, `table_function_to_project_set_rule.rs`, `common_sub_expr_extract_rule.rs`, `join_project_transpose_rule.rs`, `trivial_project_to_values_rule.rs` (and 1 more)
+- **`extend`** - Found in: `apply_eliminate_rule.rs`, `union_merge_rule.rs`, `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 15 more)
+- **`extend_from_slice`** - Found in: `union_input_values_merge_rule.rs`
+- **`extract`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`extract_bucket_and_file_name`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`extract_column`** - Found in: `logical_filter_expression_simplify_rule.rs`
+
+### F
+
+- **`FallibleRule`** - Found in: `source_to_iceberg_scan_rule.rs`, `mod.rs`
+- **`FileScan`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`FileScanBackend`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`FilterWithNowToJoinRule`** - Found in: `mod.rs`
+- **`FirstValue`** - Found in: `apply_agg_transpose_rule.rs`
+- **`FixedBitSet`** - Found in: `over_window_to_topn_rule.rs`, `distinct_agg_rule.rs`, `apply_join_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `push_calculation_of_join_rule.rs` (and 3 more)
+- **`FromResidual`** - Found in: `mod.rs`
+- **`FullOuter`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs`
+- **`FunctionCall`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs` (and 15 more)
+- **`false_cond`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`field_access`** - Found in: `table_function_to_project_set_rule.rs`
+- **`fields`** - Found in: `source_to_iceberg_scan_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `translate_apply_rule.rs`, `intersect_to_semi_join_rule.rs`
+- **`file_location`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`filter`** - Found in: `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`filter_expr`** - Found in: `distinct_agg_rule.rs`
+- **`filter_exprs`** - Found in: `apply_eliminate_rule.rs`
+- **`filter_map`** - Found in: `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `always_false_filter_rule.rs`
+- **`filter_on_join`** - Found in: `merge_multijoin_rule.rs`
+- **`filter_with_now_to_join_rule`** - Found in: `mod.rs`
+- **`final_agg_group_keys`** - Found in: `distinct_agg_rule.rs`
+- **`final_plan`** - Found in: `index_selection_rule.rs`
+- **`find_comparison_exprs`** - Found in: `push_calculation_of_join_rule.rs`
+- **`find_correlated_id`** - Found in: `apply_eliminate_rule.rs`, `apply_join_transpose_rule.rs`
+- **`first`** - Found in: `expand_to_project_rule.rs`, `min_max_on_index_rule.rs`
+- **`first_call`** - Found in: `min_max_on_index_rule.rs`
+- **`first_value`** - Found in: `agg_group_by_simplify_rule.rs`
+- **`fixed_bit_set`** - Found in: `apply_expand_transpose_rule.rs`
+- **`flag_col_idx`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`flag_value`** - Found in: `distinct_agg_rule.rs`
+- **`flag_values`** - Found in: `distinct_agg_rule.rs`
+- **`flat_map`** - Found in: `index_selection_rule.rs`
+- **`flatten`** - Found in: `always_false_filter_rule.rs`
+- **`fold`** - Found in: `over_window_to_agg_and_join_rule.rs`, `except_to_anti_join_rule.rs`, `intersect_to_semi_join_rule.rs`
+- **`fold_const`** - Found in: `over_window_to_topn_rule.rs`
+- **`for`** - Found in: `distinct_agg_rule.rs`, `common_sub_expr_extract_rule.rs`, `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`, `merge_multijoin_rule.rs` (and 8 more)
+- **`for_all_rules`** - Found in: `mod.rs`
+- **`for_each`** - Found in: `apply_eliminate_rule.rs`, `distinct_agg_rule.rs`, `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `apply_agg_transpose_rule.rs` (and 7 more)
+- **`for_stream`** - Found in: `distinct_agg_rule.rs`
+- **`formatting_agg`** - Found in: `min_max_on_index_rule.rs`
+- **`from`** - Found in: `distinct_agg_rule.rs`, `agg_group_by_simplify_rule.rs`
+- **`from_iter`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`, `push_calculation_of_join_rule.rs`, `agg_project_merge_rule.rs`
+- **`from_residual`** - Found in: `mod.rs`
+- **`from_utf8`** - Found in: `rewrite_like_expr_rule.rs`
+- **`full_covering`** - Found in: `index_delta_join_rule.rs`
+- **`full_output_len`** - Found in: `join_project_transpose_rule.rs`
+- **`full_proj_exprs`** - Found in: `join_project_transpose_rule.rs`
+- **`func_call`** - Found in: `apply_eliminate_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`func_seq`** - Found in: `over_window_split_rule.rs`
+- **`func_type`** - Found in: `apply_eliminate_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`function_call`** - Found in: `index_selection_rule.rs`
+- **`function_mapping`** - Found in: `index_selection_rule.rs`, `index_delta_join_rule.rs`
+- **`function_type`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`functional_dependency`** - Found in: `agg_group_by_simplify_rule.rs`
+
+### G
+
+- **`GPLv2`** - Found in: `top_n_on_index_rule.rs`, `limit_push_down_rule.rs`, `min_max_on_index_rule.rs`
+- **`GenerateSeriesWithNowRule`** - Found in: `mod.rs`
+- **`GenericPlanNode`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`GenericPlanRef`** - Found in: `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 21 more)
+- **`GreaterThan`** - Found in: `over_window_to_topn_rule.rs`, `distinct_agg_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`GreaterThanOrEqual`** - Found in: `over_window_to_topn_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`GroupBy`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`GroupKey`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`GroupingSetsToExpandRule`** - Found in: `mod.rs`, `grouping_sets_to_expand_rule.rs`
+- **`gen_index_lookup`** - Found in: `index_selection_rule.rs`
+- **`gen_index_path`** - Found in: `index_selection_rule.rs`
+- **`gen_null_safe_equal`** - Found in: `except_to_anti_join_rule.rs`, `intersect_to_semi_join_rule.rs`
+- **`gen_paths`** - Found in: `index_selection_rule.rs`
+- **`generate_series_with_now_rule`** - Found in: `mod.rs`
+- **`get`** - Found in: `apply_eliminate_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `index_selection_rule.rs`, `top_n_on_index_rule.rs` (and 2 more)
+- **`get_data`** - Found in: `rewrite_like_expr_rule.rs`
+- **`get_delete_parameters`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`get_eq_const_input_refs`** - Found in: `top_n_on_index_rule.rs`
+- **`get_or_insert`** - Found in: `rewrite_like_expr_rule.rs`
+- **`get_session_timezone`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`group_agg`** - Found in: `apply_agg_transpose_rule.rs`
+- **`group_exprs`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`group_key`** - Found in: `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `agg_project_merge_rule.rs` (and 4 more)
+- **`group_key_required_cols`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`group_keys`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`
+- **`grouping_sets`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `agg_project_merge_rule.rs` (and 1 more)
+- **`grouping_sets_to_expand_rule`** - Found in: `mod.rs`
+- **`grouping_value`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`grouping_values`** - Found in: `grouping_sets_to_expand_rule.rs`
+
+### H
+
+- **`HasSimpleLikeExprVisitor`** - Found in: `rewrite_like_expr_rule.rs`
+- **`Hash`** - Found in: `index_delta_join_rule.rs`
+- **`HashJoin`** - Found in: `push_calculation_of_join_rule.rs`
+- **`HashMap`** - Found in: `apply_eliminate_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `translate_apply_rule.rs`, `over_window_split_rule.rs` (and 1 more)
+- **`HashSet`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`handle_rank_preds`** - Found in: `over_window_to_topn_rule.rs`
+- **`has_correlated_input_ref`** - Found in: `apply_offset_rewriter.rs`, `values_extract_project_rule.rs`, `apply_filter_transpose_rule.rs`
+- **`has_correlated_input_ref_by_correlated_id`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`has_expand`** - Found in: `distinct_agg_rule.rs`
+- **`has_like`** - Found in: `rewrite_like_expr_rule.rs`
+- **`has_merge`** - Found in: `union_merge_rule.rs`, `intersect_merge_rule.rs`
+- **`has_new_left`** - Found in: `join_project_transpose_rule.rs`
+- **`has_new_right`** - Found in: `join_project_transpose_rule.rs`
+- **`has_non_eq`** - Found in: `index_delta_join_rule.rs`
+- **`has_repeated_element`** - Found in: `project_join_merge_rule.rs`
+- **`has_share`** - Found in: `dag_to_tree_rule.rs`
+- **`hash_map`** - Found in: `distinct_agg_rule.rs`, `index_selection_rule.rs`
+- **`have_position_delete`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`here`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`heuristic_ordering`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`hop_window`** - Found in: `apply_hop_window_transpose_rule.rs`
+- **`hop_window_input`** - Found in: `apply_hop_window_transpose_rule.rs`
+
+### I
+
+- **`Iceberg`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`IcebergScanType`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`IcebergSplitEnumerator`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`IndexCatalog`** - Found in: `index_selection_rule.rs`
+- **`IndexCost`** - Found in: `index_selection_rule.rs`
+- **`IndexDeltaJoinRule`** - Found in: `mod.rs`, `index_delta_join_rule.rs`
+- **`IndexPredicateRewriter`** - Found in: `index_selection_rule.rs`
+- **`IndexRewriter`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`IndexSelectionRule`** - Found in: `mod.rs`, `index_selection_rule.rs`
+- **`IndexSet`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `agg_project_merge_rule.rs`, `agg_group_by_simplify_rule.rs` (and 1 more)
+- **`InfallibleRule`** - Found in: `mod.rs`
+- **`InputRef`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 24 more)
+- **`InputRefCounter`** - Found in: `project_merge_rule.rs`
+- **`InternalLastSeenValue`** - Found in: `apply_agg_transpose_rule.rs`, `agg_group_by_simplify_rule.rs`
+- **`IntersectMergeRule`** - Found in: `intersect_merge_rule.rs`, `mod.rs`, `except_merge_rule.rs`
+- **`IntersectToSemiJoinRule`** - Found in: `except_to_anti_join_rule.rs`, `mod.rs`, `intersect_to_semi_join_rule.rs`
+- **`IsFalse`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`IsNotDistinctFrom`** - Found in: `translate_apply_rule.rs`, `apply_agg_transpose_rule.rs`, `apply_join_transpose_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs` (and 1 more)
+- **`IsNotFalse`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`IsNotNull`** - Found in: `apply_eliminate_rule.rs`, `apply_agg_transpose_rule.rs`, `logical_filter_expression_simplify_rule.rs`, `min_max_on_index_rule.rs`
+- **`IsNotTrue`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`IsNull`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`IsTrue`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`i2l_col_mapping_ignore_join_type`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`i2r_col_mapping_ignore_join_type`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`iceberg_scan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`iceberg_scan_node`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`identity`** - Found in: `pull_up_correlated_predicate_rule.rs`, `join_project_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`impl_description`** - Found in: `mod.rs`
+- **`in_const_list`** - Found in: `index_selection_rule.rs`
+- **`in_escape`** - Found in: `rewrite_like_expr_rule.rs`
+- **`index`** - Found in: `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_offset_rewriter.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs` (and 7 more)
+- **`index_access`** - Found in: `index_selection_rule.rs`
+- **`index_access_cost`** - Found in: `index_selection_rule.rs`
+- **`index_access_len`** - Found in: `index_selection_rule.rs`
+- **`index_cost`** - Found in: `index_selection_rule.rs`
+- **`index_delta_join_rule`** - Found in: `mod.rs`
+- **`index_item`** - Found in: `index_selection_rule.rs`
+- **`index_lookup`** - Found in: `index_selection_rule.rs`
+- **`index_mapping`** - Found in: `translate_apply_rule.rs`, `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`
+- **`index_merge_selection`** - Found in: `index_selection_rule.rs`
+- **`index_of_func_call`** - Found in: `push_calculation_of_join_rule.rs`
+- **`index_of_middle_agg`** - Found in: `distinct_agg_rule.rs`
+- **`index_order_key_prefix`** - Found in: `index_delta_join_rule.rs`
+- **`index_paths`** - Found in: `index_selection_rule.rs`
+- **`index_scan`** - Found in: `index_selection_rule.rs`, `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`index_scan_with_predicate`** - Found in: `index_selection_rule.rs`
+- **`index_selection_rule`** - Found in: `mod.rs`
+- **`index_table`** - Found in: `index_selection_rule.rs`, `index_delta_join_rule.rs`
+- **`index_to_be_merged`** - Found in: `index_selection_rule.rs`
+- **`index_writer`** - Found in: `join_project_transpose_rule.rs`
+- **`indexes`** - Found in: `index_selection_rule.rs`
+- **`indexes_satisfy_order`** - Found in: `min_max_on_index_rule.rs`
+- **`indexes_satisfy_order_with_prefix`** - Found in: `top_n_on_index_rule.rs`
+- **`indices`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `grouping_sets_to_expand_rule.rs`, `agg_project_merge_rule.rs`
+- **`indices_and_ty_of_func_calls`** - Found in: `push_calculation_of_join_rule.rs`
+- **`inner_output_indices`** - Found in: `project_join_merge_rule.rs`
+- **`inner_project`** - Found in: `project_merge_rule.rs`
+- **`input`** - Found in: `over_window_to_topn_rule.rs`, `table_function_to_project_set_rule.rs`, `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 21 more)
+- **`input_cnt`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`input_col_change`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`input_idx_on_condition`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`input_indices`** - Found in: `distinct_agg_rule.rs`
+- **`input_left`** - Found in: `index_delta_join_rule.rs`
+- **`input_left_dyn`** - Found in: `index_delta_join_rule.rs`
+- **`input_len`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`input_over_window`** - Found in: `over_window_merge_rule.rs`
+- **`input_ref`** - Found in: `over_window_to_topn_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_agg_transpose_rule.rs`, `apply_offset_rewriter.rs` (and 10 more)
+- **`input_ref_counter`** - Found in: `project_merge_rule.rs`
+- **`input_refs`** - Found in: `pull_up_correlated_predicate_rule.rs`, `push_calculation_of_join_rule.rs`, `top_n_on_index_rule.rs`
+- **`input_required_cols`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`input_right`** - Found in: `index_delta_join_rule.rs`
+- **`input_right_dyn`** - Found in: `index_delta_join_rule.rs`
+- **`input_schema_len`** - Found in: `distinct_agg_rule.rs`, `common_sub_expr_extract_rule.rs`
+- **`inputs`** - Found in: `apply_eliminate_rule.rs`, `union_merge_rule.rs`, `dag_to_tree_rule.rs`, `union_input_values_merge_rule.rs`, `union_to_distinct_rule.rs` (and 11 more)
+- **`insert`** - Found in: `apply_eliminate_rule.rs`, `distinct_agg_rule.rs`, `translate_apply_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `index_selection_rule.rs` (and 1 more)
+- **`intersect_merge_rule`** - Found in: `mod.rs`
+- **`intersect_to_semi_join_rule`** - Found in: `mod.rs`
+- **`into`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs` (and 51 more)
+- **`into_delta_join`** - Found in: `index_delta_join_rule.rs`
+- **`into_group_map`** - Found in: `over_window_split_rule.rs`
+- **`into_iter`** - Found in: `apply_eliminate_rule.rs`, `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `over_window_to_agg_and_join_rule.rs` (and 24 more)
+- **`into_parts`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`
+- **`into_values`** - Found in: `over_window_split_rule.rs`
+- **`inverse_join_type`** - Found in: `join_commute_rule.rs`
+- **`is_all_inputref`** - Found in: `agg_project_merge_rule.rs`
+- **`is_comparison_type`** - Found in: `push_calculation_of_join_rule.rs`
+- **`is_const`** - Found in: `logical_filter_expression_simplify_rule.rs`, `trivial_project_to_values_rule.rs`
+- **`is_empty`** - Found in: `apply_to_join_rule.rs`, `over_window_to_topn_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs` (and 14 more)
+- **`is_iceberg_connector`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`is_identity`** - Found in: `project_eliminate_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`is_kafka_connector`** - Found in: `source_to_kafka_scan_rule.rs`
+- **`is_key`** - Found in: `agg_group_by_simplify_rule.rs`
+- **`is_literal`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`is_none`** - Found in: `push_calculation_of_join_rule.rs`
+- **`is_not_null`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`is_null`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`is_numbering`** - Found in: `over_window_to_topn_rule.rs`, `over_window_split_rule.rs`
+- **`is_right`** - Found in: `translate_apply_rule.rs`
+- **`is_scalar_agg`** - Found in: `apply_agg_transpose_rule.rs`
+- **`is_some`** - Found in: `join_project_transpose_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`, `index_delta_join_rule.rs`
+- **`is_subset`** - Found in: `apply_join_transpose_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`iter`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `source_to_iceberg_scan_rule.rs`, `agg_call_merge_rule.rs` (and 28 more)
+- **`iter_mut`** - Found in: `distinct_agg_rule.rs`, `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `apply_agg_transpose_rule.rs`, `apply_over_window_transpose_rule.rs` (and 4 more)
+- **`iter_util`** - Found in: `source_to_iceberg_scan_rule.rs`, `merge_multijoin_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`, `intersect_to_semi_join_rule.rs` (and 1 more)
+
+### J
+
+- **`JoinCommuteRule`** - Found in: `join_commute_rule.rs`, `mod.rs`
+- **`JoinProjectTransposeRule`** - Found in: `join_project_transpose_rule.rs`, `mod.rs`
+- **`JoinType`** - Found in: `apply_eliminate_rule.rs`, `source_to_iceberg_scan_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs` (and 20 more)
+- **`JsonbAgg`** - Found in: `apply_agg_transpose_rule.rs`
+- **`JsonbObjectAgg`** - Found in: `apply_agg_transpose_rule.rs`
+- **`join`** - Found in: `join_project_transpose_rule.rs`
+- **`join_commute_rule`** - Found in: `mod.rs`
+- **`join_cond_has_correlated_id`** - Found in: `apply_join_transpose_rule.rs`
+- **`join_indices`** - Found in: `index_delta_join_rule.rs`
+- **`join_indices_ref_to_index_table`** - Found in: `index_delta_join_rule.rs`
+- **`join_left_delete_column_inputs`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`join_left_has_correlated_id`** - Found in: `apply_join_transpose_rule.rs`
+- **`join_left_len`** - Found in: `join_commute_rule.rs`, `apply_join_transpose_rule.rs`
+- **`join_left_offset`** - Found in: `join_commute_rule.rs`, `apply_join_transpose_rule.rs`
+- **`join_left_seq_num_input`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`join_ordering`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`join_project_transpose_rule`** - Found in: `mod.rs`
+- **`join_ref`** - Found in: `index_selection_rule.rs`
+- **`join_right_delete_column_inputs`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`join_right_has_correlated_id`** - Found in: `apply_join_transpose_rule.rs`
+- **`join_right_len`** - Found in: `apply_join_transpose_rule.rs`
+- **`join_right_offset`** - Found in: `join_commute_rule.rs`, `apply_join_transpose_rule.rs`
+- **`join_right_seq_num_input`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`join_type`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_share_eliminate_rule.rs`, `translate_apply_rule.rs` (and 22 more)
+- **`join_with_predicate_push_down`** - Found in: `index_selection_rule.rs`
+
+### K
+
+- **`key`** - Found in: `index_selection_rule.rs`
+
+### L
+
+- **`LastValue`** - Found in: `apply_agg_transpose_rule.rs`
+- **`Left`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `apply_filter_transpose_rule.rs`
+- **`LeftAnti`** - Found in: `source_to_iceberg_scan_rule.rs`, `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `join_commute_rule.rs`, `except_to_anti_join_rule.rs` (and 2 more)
+- **`LeftDeepTreeJoinOrderingRule`** - Found in: `mod.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`LeftOuter`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `apply_agg_transpose_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs` (and 1 more)
+- **`LeftSemi`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs` (and 1 more)
+- **`LessThan`** - Found in: `over_window_to_topn_rule.rs`, `source_to_iceberg_scan_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`LessThanOrEqual`** - Found in: `over_window_to_topn_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`LikeExprRewriter`** - Found in: `rewrite_like_expr_rule.rs`
+- **`LimitPushDownRule`** - Found in: `mod.rs`, `limit_push_down_rule.rs`
+- **`Literal`** - Found in: `rewrite_like_expr_rule.rs`
+- **`LogicalAgg`** - Found in: `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs` (and 5 more)
+- **`LogicalApply`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_share_eliminate_rule.rs`, `translate_apply_rule.rs` (and 14 more)
+- **`LogicalCardinalityExt`** - Found in: `max_one_row_eliminate_rule.rs`, `trivial_project_to_values_rule.rs`
+- **`LogicalDedup`** - Found in: `apply_dedup_transpose_rule.rs`
+- **`LogicalExcept`** - Found in: `except_to_anti_join_rule.rs`, `except_merge_rule.rs`
+- **`LogicalExpand`** - Found in: `distinct_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `expand_to_project_rule.rs`, `apply_expand_transpose_rule.rs`
+- **`LogicalFileScan`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`LogicalFilter`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs` (and 14 more)
+- **`LogicalFilterExpressionSimplifyRule`** - Found in: `mod.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`LogicalHopWindow`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`
+- **`LogicalIcebergScan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`LogicalIntersect`** - Found in: `intersect_merge_rule.rs`, `intersect_to_semi_join_rule.rs`
+- **`LogicalJoin`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `source_to_iceberg_scan_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `over_window_to_agg_and_join_rule.rs` (and 14 more)
+- **`LogicalKafkaScan`** - Found in: `source_to_kafka_scan_rule.rs`
+- **`LogicalLimit`** - Found in: `limit_push_down_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`LogicalMaxOneRow`** - Found in: `max_one_row_eliminate_rule.rs`
+- **`LogicalMultiJoin`** - Found in: `merge_multijoin_rule.rs`
+- **`LogicalMultiJoinBuilder`** - Found in: `merge_multijoin_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`LogicalMySqlQuery`** - Found in: `table_function_to_mysql_query_rule.rs`
+- **`LogicalOverWindow`** - Found in: `apply_over_window_transpose_rule.rs`, `over_window_merge_rule.rs`
+- **`LogicalPostgresQuery`** - Found in: `table_function_to_postgres_query_rule.rs`
+- **`LogicalProject`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_project_set_rule.rs`, `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 19 more)
+- **`LogicalProjectSet`** - Found in: `table_function_to_project_set_rule.rs`, `apply_project_set_transpose_rule.rs`
+- **`LogicalScan`** - Found in: `translate_apply_rule.rs`, `index_selection_rule.rs`, `top_n_on_index_rule.rs`, `logical_filter_expression_simplify_rule.rs`, `min_max_on_index_rule.rs`
+- **`LogicalShare`** - Found in: `dag_to_tree_rule.rs`, `apply_share_eliminate_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `translate_apply_rule.rs`
+- **`LogicalSource`** - Found in: `source_to_iceberg_scan_rule.rs`, `source_to_kafka_scan_rule.rs`
+- **`LogicalTableFunction`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`LogicalUnion`** - Found in: `union_merge_rule.rs`, `union_to_distinct_rule.rs`, `index_selection_rule.rs`, `apply_union_transpose_rule.rs`
+- **`LogicalValues`** - Found in: `table_function_to_project_set_rule.rs`, `union_input_values_merge_rule.rs`, `cross_join_eliminate_rule.rs`, `merge_multijoin_rule.rs`, `trivial_project_to_values_rule.rs` (and 4 more)
+- **`left`** - Found in: `translate_apply_rule.rs`, `apply_join_transpose_rule.rs`, `index_selection_rule.rs`, `apply_union_transpose_rule.rs`
+- **`left_apply_condition`** - Found in: `apply_join_transpose_rule.rs`
+- **`left_bit_map`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_col_num`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_data_type`** - Found in: `apply_join_transpose_rule.rs`, `index_selection_rule.rs`
+- **`left_deep_join`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`left_deep_tree_join_ordering_rule`** - Found in: `mod.rs`
+- **`left_eq_indexes`** - Found in: `index_delta_join_rule.rs`
+- **`left_expr`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_exprs`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_exprs_non_input_ref`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_field`** - Found in: `intersect_to_semi_join_rule.rs`
+- **`left_hop`** - Found in: `pull_up_hop_rule.rs`
+- **`left_idxs`** - Found in: `translate_apply_rule.rs`
+- **`left_index`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_indices`** - Found in: `index_delta_join_rule.rs`
+- **`left_input`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_input_bits`** - Found in: `push_calculation_of_join_rule.rs`
+- **`left_input_index_on_condition`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`left_input_len`** - Found in: `apply_project_transpose_rule.rs`, `apply_project_set_transpose_rule.rs`
+- **`left_iter`** - Found in: `apply_join_transpose_rule.rs`
+- **`left_len`** - Found in: `translate_apply_rule.rs`, `apply_agg_transpose_rule.rs`, `join_commute_rule.rs`
+- **`left_most_input`** - Found in: `except_merge_rule.rs`
+- **`left_other_column`** - Found in: `pull_up_hop_rule.rs`
+- **`left_output_len`** - Found in: `join_project_transpose_rule.rs`
+- **`left_output_pos`** - Found in: `pull_up_hop_rule.rs`
+- **`left_schema_len`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`left_side_bound`** - Found in: `index_selection_rule.rs`
+- **`left_time_col`** - Found in: `pull_up_hop_rule.rs`
+- **`left_type`** - Found in: `apply_eliminate_rule.rs`
+- **`left_window_offset`** - Found in: `pull_up_hop_rule.rs`
+- **`left_window_size`** - Found in: `pull_up_hop_rule.rs`
+- **`left_window_slide`** - Found in: `pull_up_hop_rule.rs`
+- **`left_window_start`** - Found in: `pull_up_hop_rule.rs`
+- **`len`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `source_to_iceberg_scan_rule.rs`, `agg_call_merge_rule.rs` (and 40 more)
+- **`let`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs` (and 32 more)
+- **`letf_window_end`** - Found in: `pull_up_hop_rule.rs`
+- **`limit`** - Found in: `apply_limit_transpose_rule.rs`
+- **`limit_input`** - Found in: `apply_limit_transpose_rule.rs`
+- **`limit_push_down_rule`** - Found in: `mod.rs`
+- **`literal_bigint`** - Found in: `table_function_to_project_set_rule.rs`, `grouping_sets_to_expand_rule.rs`, `expand_to_project_rule.rs`, `values_extract_project_rule.rs`
+- **`literal_bool`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`literal_int`** - Found in: `table_function_to_project_set_rule.rs`, `apply_agg_transpose_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`literal_null`** - Found in: `expand_to_project_rule.rs`
+- **`literal_varchar`** - Found in: `rewrite_like_expr_rule.rs`
+- **`log_store_plan`** - Found in: `add_logstore_rule.rs`
+- **`logical_agg`** - Found in: `min_max_on_index_rule.rs`
+- **`logical_except`** - Found in: `except_to_anti_join_rule.rs`
+- **`logical_expand`** - Found in: `apply_expand_transpose_rule.rs`
+- **`logical_filter_expression_simplify_rule`** - Found in: `mod.rs`
+- **`logical_intersect`** - Found in: `intersect_to_semi_join_rule.rs`
+- **`logical_join`** - Found in: `index_selection_rule.rs`
+- **`logical_limit`** - Found in: `limit_push_down_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`logical_project`** - Found in: `table_function_to_project_set_rule.rs`
+- **`logical_project_set`** - Found in: `table_function_to_project_set_rule.rs`
+- **`logical_scan`** - Found in: `index_selection_rule.rs`, `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`logical_share`** - Found in: `dag_to_tree_rule.rs`, `translate_apply_rule.rs`
+- **`logical_table_function`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`logical_top_n`** - Found in: `top_n_on_index_rule.rs`
+- **`logical_values`** - Found in: `table_function_to_project_set_rule.rs`
+- **`longest_prefix`** - Found in: `top_n_on_index_rule.rs`
+- **`lookup_cost`** - Found in: `index_selection_rule.rs`
+- **`lookup_join`** - Found in: `index_selection_rule.rs`
+
+### M
+
+- **`Map`** - Found in: `index_selection_rule.rs`
+- **`MatchItem`** - Found in: `index_selection_rule.rs`
+- **`MaxOneRow`** - Found in: `max_one_row_eliminate_rule.rs`
+- **`MaxOneRowEliminateRule`** - Found in: `mod.rs`, `max_one_row_eliminate_rule.rs`
+- **`MergeMultiJoinRule`** - Found in: `merge_multijoin_rule.rs`, `mod.rs`
+- **`MinMaxOnIndexRule`** - Found in: `mod.rs`, `min_max_on_index_rule.rs`
+- **`MysqlQuery`** - Found in: `table_function_to_mysql_query_rule.rs`
+- **`macro_export`** - Found in: `mod.rs`
+- **`macro_rules`** - Found in: `mod.rs`
+- **`map`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs` (and 34 more)
+- **`map_or`** - Found in: `over_window_to_topn_rule.rs`, `top_n_on_index_rule.rs`
+- **`mapping_pairs`** - Found in: `apply_offset_rewriter.rs`
+- **`match`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `translate_apply_rule.rs`, `rewrite_like_expr_rule.rs`
+- **`match_index_column`** - Found in: `index_selection_rule.rs`
+- **`match_indexes`** - Found in: `index_delta_join_rule.rs`
+- **`match_item`** - Found in: `index_selection_rule.rs`
+- **`match_item_vec`** - Found in: `index_selection_rule.rs`
+- **`match_through_exchange`** - Found in: `index_delta_join_rule.rs`
+- **`max`** - Found in: `over_window_to_topn_rule.rs`
+- **`max_by_key`** - Found in: `apply_offset_rewriter.rs`
+- **`max_one_row`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_share_eliminate_rule.rs`, `apply_hop_window_transpose_rule.rs` (and 13 more)
+- **`max_one_row_eliminate_rule`** - Found in: `mod.rs`
+- **`maximum`** - Found in: `index_selection_rule.rs`
+- **`merge`** - Found in: `index_selection_rule.rs`
+- **`merge_index`** - Found in: `index_selection_rule.rs`
+- **`merge_index_cost`** - Found in: `index_selection_rule.rs`
+- **`merge_multijoin_rule`** - Found in: `mod.rs`
+- **`mid_agg`** - Found in: `distinct_agg_rule.rs`
+- **`min`** - Found in: `over_window_to_topn_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`
+- **`min_by`** - Found in: `index_selection_rule.rs`
+- **`min_cost`** - Found in: `index_selection_rule.rs`
+- **`min_max_on_index_rule`** - Found in: `mod.rs`
+- **`minimize_key`** - Found in: `agg_group_by_simplify_rule.rs`
+- **`minimized_group_key`** - Found in: `agg_group_by_simplify_rule.rs`
+- **`mock`** - Found in: `merge_multijoin_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`mul`** - Found in: `index_selection_rule.rs`
+- **`multi_join`** - Found in: `merge_multijoin_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`multijoin_builder`** - Found in: `merge_multijoin_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+
+### N
+
+- **`NOT`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`Not`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`NotApplicable`** - Found in: `source_to_iceberg_scan_rule.rs`, `mod.rs`
+- **`n_different_distinct`** - Found in: `distinct_agg_rule.rs`
+- **`natural_conjunctions`** - Found in: `apply_join_transpose_rule.rs`
+- **`new`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 63 more)
+- **`new_agg`** - Found in: `agg_call_merge_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `agg_group_by_simplify_rule.rs`
+- **`new_agg_call`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`new_agg_calls`** - Found in: `grouping_sets_to_expand_rule.rs`, `agg_group_by_simplify_rule.rs`
+- **`new_agg_group_keys`** - Found in: `agg_project_merge_rule.rs`
+- **`new_agg_group_keys_cardinality`** - Found in: `agg_project_merge_rule.rs`
+- **`new_agg_group_keys_in_vec`** - Found in: `agg_project_merge_rule.rs`
+- **`new_apply`** - Found in: `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs`, `apply_dedup_transpose_rule.rs`, `apply_project_transpose_rule.rs`, `apply_over_window_transpose_rule.rs` (and 5 more)
+- **`new_apply_right`** - Found in: `apply_join_transpose_rule.rs`
+- **`new_apply_schema_len`** - Found in: `apply_expand_transpose_rule.rs`
+- **`new_azblob_logical_file_scan`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`new_bottom_proj`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`new_calls`** - Found in: `agg_call_merge_rule.rs`
+- **`new_cond`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`new_conjunctions`** - Found in: `index_selection_rule.rs`
+- **`new_dedup`** - Found in: `apply_dedup_transpose_rule.rs`
+- **`new_dedup_cols`** - Found in: `apply_dedup_transpose_rule.rs`
+- **`new_expand`** - Found in: `apply_expand_transpose_rule.rs`
+- **`new_filter`** - Found in: `apply_filter_transpose_rule.rs`
+- **`new_gcs_logical_file_scan`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`new_group_key`** - Found in: `apply_topn_transpose_rule.rs`, `agg_group_by_simplify_rule.rs`
+- **`new_group_key_len`** - Found in: `agg_group_by_simplify_rule.rs`
+- **`new_group_keys`** - Found in: `distinct_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`new_hop`** - Found in: `pull_up_hop_rule.rs`
+- **`new_hop_window`** - Found in: `apply_hop_window_transpose_rule.rs`
+- **`new_i`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`new_inner`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`new_input`** - Found in: `push_calculation_of_join_rule.rs`
+- **`new_inputs`** - Found in: `union_merge_rule.rs`, `intersect_merge_rule.rs`, `apply_union_transpose_rule.rs`, `except_merge_rule.rs`
+- **`new_internal_col_num`** - Found in: `push_calculation_of_join_rule.rs`
+- **`new_join`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs` (and 2 more)
+- **`new_join_condition`** - Found in: `apply_join_transpose_rule.rs`
+- **`new_join_left`** - Found in: `apply_join_transpose_rule.rs`, `index_selection_rule.rs`
+- **`new_join_right`** - Found in: `apply_join_transpose_rule.rs`
+- **`new_left`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`new_left_len`** - Found in: `pull_up_hop_rule.rs`
+- **`new_left_output_len`** - Found in: `pull_up_hop_rule.rs`
+- **`new_node`** - Found in: `translate_apply_rule.rs`
+- **`new_on`** - Found in: `join_commute_rule.rs`, `apply_project_transpose_rule.rs`, `apply_project_set_transpose_rule.rs`, `apply_filter_transpose_rule.rs`
+- **`new_output_index`** - Found in: `pull_up_hop_rule.rs`
+- **`new_output_indices`** - Found in: `join_commute_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`new_over_window`** - Found in: `apply_over_window_transpose_rule.rs`
+- **`new_paths`** - Found in: `index_selection_rule.rs`
+- **`new_predicate`** - Found in: `index_selection_rule.rs`
+- **`new_proj_exprs`** - Found in: `join_project_transpose_rule.rs`, `apply_project_transpose_rule.rs`, `apply_project_set_transpose_rule.rs`
+- **`new_project`** - Found in: `join_project_transpose_rule.rs`, `apply_project_transpose_rule.rs`
+- **`new_project_set`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`new_right`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`new_right_output_len`** - Found in: `pull_up_hop_rule.rs`
+- **`new_s3_logical_file_scan`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`new_top_proj`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`new_topn`** - Found in: `apply_topn_transpose_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`new_unchecked`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_project_set_rule.rs`, `translate_apply_rule.rs`, `apply_agg_transpose_rule.rs`, `apply_join_transpose_rule.rs` (and 6 more)
+- **`new_values`** - Found in: `values_extract_project_rule.rs`
+- **`new_with_stream_scan_type`** - Found in: `index_delta_join_rule.rs`
+- **`next`** - Found in: `distinct_agg_rule.rs`
+- **`node`** - Found in: `index_delta_join_rule.rs`
+- **`non_distinct_aggs`** - Found in: `distinct_agg_rule.rs`
+- **`non_null_filter`** - Found in: `min_max_on_index_rule.rs`
+- **`not`** - Found in: `source_to_iceberg_scan_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`not_flag`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`not_set`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`now`** - Found in: `push_calculation_of_join_rule.rs`
+- **`null_agg_pos`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+
+### O
+
+- **`OVER`** - Found in: `over_window_to_topn_rule.rs`
+- **`Occupied`** - Found in: `index_selection_rule.rs`
+- **`OptimizerContext`** - Found in: `merge_multijoin_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`OptimizerContextRef`** - Found in: `index_selection_rule.rs`
+- **`OrderBy`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`OrderType`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`OverWindow`** - Found in: `over_window_to_topn_rule.rs`, `over_window_merge_rule.rs`
+- **`OverWindowMergeRule`** - Found in: `mod.rs`, `over_window_merge_rule.rs`
+- **`OverWindowSplitByWindowRule`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`OverWindowSplitRule`** - Found in: `over_window_split_rule.rs`, `mod.rs`, `over_window_merge_rule.rs`
+- **`OverWindowToAggAndJoinRule`** - Found in: `over_window_to_agg_and_join_rule.rs`, `mod.rs`
+- **`OverWindowToTopNRule`** - Found in: `over_window_to_topn_rule.rs`
+- **`o2i_col_mapping`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`, `agg_project_merge_rule.rs`
+- **`offset`** - Found in: `apply_limit_transpose_rule.rs`
+- **`old_agg_calls`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`old_group_keys`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`old_input`** - Found in: `agg_project_merge_rule.rs`
+- **`old_input_schema_len`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`old_values`** - Found in: `values_extract_project_rule.rs`
+- **`on_clause`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`once`** - Found in: `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`ones`** - Found in: `distinct_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`optimizable_flag`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`optimizer_context`** - Found in: `merge_multijoin_rule.rs`, `index_selection_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`or_expr`** - Found in: `index_selection_rule.rs`
+- **`order_by`** - Found in: `over_window_to_topn_rule.rs`, `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `apply_agg_transpose_rule.rs`, `over_window_split_rule.rs` (and 4 more)
+- **`order_column_indices`** - Found in: `index_selection_rule.rs`
+- **`order_key`** - Found in: `over_window_merge_rule.rs`
+- **`order_ok`** - Found in: `distinct_agg_rule.rs`
+- **`order_satisfied_index`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`order_type`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`other_condition`** - Found in: `apply_join_transpose_rule.rs`
+- **`other_pred`** - Found in: `over_window_to_topn_rule.rs`
+- **`out_col_idx`** - Found in: `agg_project_merge_rule.rs`
+- **`out_col_idxs`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`out_fields`** - Found in: `agg_call_merge_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `agg_group_by_simplify_rule.rs`
+- **`outer_output_indices`** - Found in: `project_join_merge_rule.rs`
+- **`outer_project`** - Found in: `project_merge_rule.rs`
+- **`output2internal_col_mapping`** - Found in: `pull_up_hop_rule.rs`
+- **`output_col_change`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`output_col_idx`** - Found in: `index_selection_rule.rs`, `top_n_on_index_rule.rs`, `index_delta_join_rule.rs`, `min_max_on_index_rule.rs`
+- **`output_col_map`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`output_index`** - Found in: `pull_up_hop_rule.rs`
+- **`output_indices`** - Found in: `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs`, `project_join_merge_rule.rs`, `push_calculation_of_join_rule.rs` (and 1 more)
+- **`output_indices_are_trivial`** - Found in: `apply_hop_window_transpose_rule.rs`, `cross_join_eliminate_rule.rs`, `apply_join_transpose_rule.rs`, `project_join_separate_rule.rs`
+- **`output_indices_mapping`** - Found in: `apply_join_transpose_rule.rs`
+- **`output_len`** - Found in: `over_window_to_topn_rule.rs`
+- **`output_pos`** - Found in: `pull_up_hop_rule.rs`
+- **`output_window_end_col_idx`** - Found in: `pull_up_hop_rule.rs`
+- **`output_window_start_col_idx`** - Found in: `pull_up_hop_rule.rs`
+- **`over_window`** - Found in: `over_window_to_topn_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `over_window_split_rule.rs`, `apply_over_window_transpose_rule.rs`, `over_window_merge_rule.rs`
+- **`over_window_merge_rule`** - Found in: `mod.rs`
+- **`over_window_split_rule`** - Found in: `mod.rs`
+- **`over_window_to_agg_and_join_rule`** - Found in: `mod.rs`
+- **`over_window_to_topn_rule`** - Found in: `mod.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `index_selection_rule.rs`
+- **`PartialOrd`** - Found in: `index_selection_rule.rs`
+- **`PbAggKind`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`, `agg_group_by_simplify_rule.rs` (and 1 more)
+- **`PercentileCont`** - Found in: `apply_agg_transpose_rule.rs`
+- **`PercentileDisc`** - Found in: `apply_agg_transpose_rule.rs`
+- **`PlanAggCall`** - Found in: `distinct_agg_rule.rs`, `agg_group_by_simplify_rule.rs`, `min_max_on_index_rule.rs`
+- **`PlanCorrelatedIdFinder`** - Found in: `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_join_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`PlanNode`** - Found in: `mod.rs`
+- **`PlanRef`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 63 more)
+- **`PlanTreeNode`** - Found in: `union_merge_rule.rs`, `union_input_values_merge_rule.rs`, `union_to_distinct_rule.rs`, `intersect_merge_rule.rs`, `except_to_anti_join_rule.rs` (and 5 more)
+- **`PlanTreeNodeBinary`** - Found in: `translate_apply_rule.rs`, `apply_join_transpose_rule.rs`, `index_selection_rule.rs`, `apply_union_transpose_rule.rs`
+- **`PlanTreeNodeUnary`** - Found in: `over_window_to_topn_rule.rs`, `table_function_to_project_set_rule.rs`, `agg_call_merge_rule.rs`, `dag_to_tree_rule.rs`, `apply_share_eliminate_rule.rs` (and 11 more)
+- **`PlanVisitor`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `trivial_project_to_values_rule.rs`
+- **`PositionDeleteScan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`PostgresQuery`** - Found in: `table_function_to_postgres_query_rule.rs`
+- **`PredicatePushdown`** - Found in: `index_selection_rule.rs`
+- **`PredicatePushdownContext`** - Found in: `index_selection_rule.rs`
+- **`ProjectEliminateRule`** - Found in: `mod.rs`, `project_eliminate_rule.rs`
+- **`ProjectJoinMergeRule`** - Found in: `project_join_merge_rule.rs`, `mod.rs`
+- **`ProjectJoinSeparateRule`** - Found in: `apply_join_transpose_rule.rs`, `mod.rs`, `project_join_separate_rule.rs`
+- **`ProjectMergeRule`** - Found in: `mod.rs`, `project_merge_rule.rs`
+- **`ProjectSet`** - Found in: `table_function_to_project_set_rule.rs`
+- **`PullUpCorrelatedPredicateAggRule`** - Found in: `mod.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`PullUpCorrelatedPredicateRule`** - Found in: `pull_up_correlated_predicate_rule.rs`, `mod.rs`
+- **`PullUpHopRule`** - Found in: `pull_up_hop_rule.rs`, `mod.rs`
+- **`PushCalculationOfJoinRule`** - Found in: `mod.rs`, `push_calculation_of_join_rule.rs`
+- **`partial_to_total`** - Found in: `distinct_agg_rule.rs`
+- **`partition`** - Found in: `distinct_agg_rule.rs`, `translate_apply_rule.rs`, `apply_join_transpose_rule.rs`
+- **`partition_by`** - Found in: `over_window_to_topn_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `over_window_split_rule.rs`, `apply_over_window_transpose_rule.rs`
+- **`partition_key`** - Found in: `over_window_merge_rule.rs`
+- **`partition_key_indices`** - Found in: `over_window_merge_rule.rs`
+- **`partition_map`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `apply_filter_transpose_rule.rs`
+- **`path`** - Found in: `index_selection_rule.rs`
+- **`plan_common`** - Found in: `apply_eliminate_rule.rs`, `source_to_iceberg_scan_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs` (and 20 more)
+- **`plan_correlated_id_finder`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`plan_expr_rewriter`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`plan_expr_visitor`** - Found in: `common_sub_expr_extract_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `logical_filter_expression_simplify_rule.rs`, `project_merge_rule.rs`
+- **`plan_node`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 62 more)
+- **`plan_visitor`** - Found in: `apply_eliminate_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `apply_join_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `max_one_row_eliminate_rule.rs` (and 2 more)
+- **`pos_of_constant_column`** - Found in: `apply_agg_transpose_rule.rs`
+- **`pos_of_flag`** - Found in: `distinct_agg_rule.rs`
+- **`position`** - Found in: `source_to_iceberg_scan_rule.rs`, `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `agg_project_merge_rule.rs`
+- **`position_delete_iceberg_scan`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`position_delete_source`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`positions`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`predicate`** - Found in: `over_window_to_topn_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `rewrite_like_expr_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `index_selection_rule.rs` (and 5 more)
+- **`predicate_pushdown`** - Found in: `index_selection_rule.rs`
+- **`predicate_pushdown_inner`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`primary_access`** - Found in: `index_selection_rule.rs`
+- **`primary_cost`** - Found in: `index_selection_rule.rs`
+- **`primary_key`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`primary_key_order`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`primary_lookup`** - Found in: `index_selection_rule.rs`
+- **`primary_table`** - Found in: `index_selection_rule.rs`, `index_delta_join_rule.rs`
+- **`primary_table_desc`** - Found in: `index_selection_rule.rs`
+- **`primary_table_distribution_key`** - Found in: `index_delta_join_rule.rs`
+- **`primary_table_order_key_prefix`** - Found in: `index_delta_join_rule.rs`
+- **`primary_table_pk_ref_to_index_table`** - Found in: `index_selection_rule.rs`
+- **`primary_table_row_size`** - Found in: `index_selection_rule.rs`
+- **`primary_table_scan`** - Found in: `index_selection_rule.rs`
+- **`primary_to_secondary_mapping`** - Found in: `index_selection_rule.rs`, `index_delta_join_rule.rs`
+- **`proj_exprs`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_project_transpose_rule.rs`, `apply_project_set_transpose_rule.rs`
+- **`proj_input`** - Found in: `apply_project_transpose_rule.rs`, `apply_project_set_transpose_rule.rs`
+- **`project_a`** - Found in: `join_project_transpose_rule.rs`
+- **`project_agg_call_exprs`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`project_b`** - Found in: `join_project_transpose_rule.rs`
+- **`project_eliminate_rule`** - Found in: `mod.rs`
+- **`project_exprs`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`project_join_merge_rule`** - Found in: `mod.rs`
+- **`project_join_separate_rule`** - Found in: `mod.rs`
+- **`project_merge_rule`** - Found in: `mod.rs`
+- **`project_set`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`projected_row_id`** - Found in: `table_function_to_project_set_rule.rs`, `apply_project_set_transpose_rule.rs`
+- **`prune_col`** - Found in: `index_selection_rule.rs`
+- **`prune_column_for_agg`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`pub`** - Found in: `mod.rs`, `intersect_to_semi_join_rule.rs`
+- **`pull_up_correlated_predicate_agg_rule`** - Found in: `mod.rs`
+- **`pull_up_correlated_predicate_rule`** - Found in: `mod.rs`
+- **`pull_up_hop_rule`** - Found in: `mod.rs`
+- **`pull_up_left`** - Found in: `pull_up_hop_rule.rs`
+- **`pull_up_right`** - Found in: `pull_up_hop_rule.rs`
+- **`push`** - Found in: `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `agg_call_merge_rule.rs` (and 18 more)
+- **`push_apply_both_side`** - Found in: `apply_join_transpose_rule.rs`
+- **`push_apply_left_side`** - Found in: `apply_join_transpose_rule.rs`
+- **`push_apply_right_side`** - Found in: `apply_join_transpose_rule.rs`
+- **`push_calculation_of_join_rule`** - Found in: `mod.rs`
+- **`push_left`** - Found in: `apply_join_transpose_rule.rs`
+- **`push_right`** - Found in: `apply_join_transpose_rule.rs`
+- **`put`** - Found in: `translate_apply_rule.rs`
+
+### R
+
+- **`ROW_NUMBER`** - Found in: `over_window_to_topn_rule.rs`
+- **`Range`** - Found in: `index_selection_rule.rs`
+- **`RangeOneSideBound`** - Found in: `index_selection_rule.rs`
+- **`RangeTwoSideBound`** - Found in: `index_selection_rule.rs`
+- **`RewriteLikeExprRule`** - Found in: `rewrite_like_expr_rule.rs`, `mod.rs`
+- **`Rewriter`** - Found in: `pull_up_correlated_predicate_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`
+- **`Right`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `apply_filter_transpose_rule.rs`
+- **`RightAnti`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs`
+- **`RightOuter`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs`
+- **`RightSemi`** - Found in: `translate_apply_rule.rs`, `pull_up_hop_rule.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `join_project_transpose_rule.rs`
+- **`RisingWave`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 64 more)
+- **`RowNumber`** - Found in: `over_window_to_topn_rule.rs`
+- **`RwError`** - Found in: `mod.rs`
+- **`rank_col`** - Found in: `over_window_to_topn_rule.rs`
+- **`rank_func_seq`** - Found in: `over_window_split_rule.rs`
+- **`rank_pred`** - Found in: `over_window_to_topn_rule.rs`
+- **`rank_preds`** - Found in: `over_window_to_topn_rule.rs`
+- **`reduce`** - Found in: `index_selection_rule.rs`
+- **`redundant_clone`** - Found in: `index_selection_rule.rs`
+- **`refer_table_function`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`referred_cols`** - Found in: `over_window_to_topn_rule.rs`
+- **`relation_a`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`relation_b`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`relation_c`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`remain_vec`** - Found in: `except_merge_rule.rs`
+- **`remained_group_key_offset`** - Found in: `agg_group_by_simplify_rule.rs`
+- **`remap_exprs_and_output_indices`** - Found in: `push_calculation_of_join_rule.rs`
+- **`remove`** - Found in: `index_selection_rule.rs`
+- **`removed_group_key_offset`** - Found in: `agg_group_by_simplify_rule.rs`
+- **`reorder_project`** - Found in: `apply_project_set_transpose_rule.rs`
+- **`replace`** - Found in: `distinct_agg_rule.rs`
+- **`required_col_idx`** - Found in: `translate_apply_rule.rs`
+- **`required_order`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`reset_state`** - Found in: `apply_offset_rewriter.rs`, `apply_filter_transpose_rule.rs`
+- **`result_unaffected_by_order_by`** - Found in: `distinct_agg_rule.rs`
+- **`return`** - Found in: `distinct_agg_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`return_type`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 13 more)
+- **`returning`** - Found in: `mod.rs`
+- **`returns`** - Found in: `table_function_to_project_set_rule.rs`
+- **`rev`** - Found in: `over_window_merge_rule.rs`
+- **`reverse_comparison`** - Found in: `push_calculation_of_join_rule.rs`
+- **`rewrite`** - Found in: `translate_apply_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`rewrite_apply`** - Found in: `translate_apply_rule.rs`
+- **`rewrite_cond`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`rewrite_correlated_input_ref`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`
+- **`rewrite_expr`** - Found in: `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `common_sub_expr_extract_rule.rs`, `pull_up_hop_rule.rs`, `apply_agg_transpose_rule.rs` (and 13 more)
+- **`rewrite_exprs`** - Found in: `rewrite_like_expr_rule.rs`, `logical_filter_expression_simplify_rule.rs`
+- **`rewrite_function_call`** - Found in: `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`
+- **`rewrite_input_index`** - Found in: `agg_project_merge_rule.rs`
+- **`rewrite_input_ref`** - Found in: `pull_up_correlated_predicate_rule.rs`, `apply_offset_rewriter.rs`, `join_commute_rule.rs`, `apply_join_transpose_rule.rs`, `apply_project_transpose_rule.rs` (and 3 more)
+- **`rewrite_join`** - Found in: `translate_apply_rule.rs`
+- **`rewrite_like_expr_rule`** - Found in: `mod.rs`
+- **`rewrite_scan`** - Found in: `translate_apply_rule.rs`
+- **`rewrite_with_input_agg`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`rewritten_left`** - Found in: `translate_apply_rule.rs`
+- **`right`** - Found in: `translate_apply_rule.rs`, `apply_join_transpose_rule.rs`, `apply_union_transpose_rule.rs`
+- **`right_apply_condition`** - Found in: `apply_join_transpose_rule.rs`
+- **`right_apply_condition_rewriter`** - Found in: `apply_join_transpose_rule.rs`
+- **`right_bit_map`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_col_num`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_column`** - Found in: `pull_up_hop_rule.rs`
+- **`right_data_type`** - Found in: `apply_join_transpose_rule.rs`, `index_selection_rule.rs`
+- **`right_eq_indexes`** - Found in: `index_delta_join_rule.rs`
+- **`right_expr`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_exprs`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_exprs_mapping`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_exprs_non_input_ref`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_field`** - Found in: `intersect_to_semi_join_rule.rs`
+- **`right_idxs`** - Found in: `translate_apply_rule.rs`
+- **`right_index`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_indices`** - Found in: `index_delta_join_rule.rs`
+- **`right_input`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_input_bits`** - Found in: `push_calculation_of_join_rule.rs`
+- **`right_input_index_on_condition`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`right_iter`** - Found in: `apply_join_transpose_rule.rs`
+- **`right_len`** - Found in: `join_commute_rule.rs`
+- **`right_other_column`** - Found in: `pull_up_hop_rule.rs`
+- **`right_output_len`** - Found in: `join_project_transpose_rule.rs`
+- **`right_output_pos`** - Found in: `pull_up_hop_rule.rs`
+- **`right_side_bound`** - Found in: `index_selection_rule.rs`
+- **`right_time_col`** - Found in: `pull_up_hop_rule.rs`
+- **`right_type`** - Found in: `apply_eliminate_rule.rs`
+- **`right_window_end`** - Found in: `pull_up_hop_rule.rs`
+- **`right_window_offset`** - Found in: `pull_up_hop_rule.rs`
+- **`right_window_size`** - Found in: `pull_up_hop_rule.rs`
+- **`right_window_slide`** - Found in: `pull_up_hop_rule.rs`
+- **`right_window_start`** - Found in: `pull_up_hop_rule.rs`
+- **`right_window_tart`** - Found in: `pull_up_hop_rule.rs`
+- **`risingwave_common`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs` (and 23 more)
+- **`risingwave_connector`** - Found in: `source_to_iceberg_scan_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`risingwave_expr`** - Found in: `over_window_to_topn_rule.rs`, `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `apply_agg_transpose_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs` (and 3 more)
+- **`risingwave_pb`** - Found in: `apply_eliminate_rule.rs`, `source_to_iceberg_scan_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs` (and 21 more)
+- **`risingwave_sqlparser`** - Found in: `index_selection_rule.rs`
+- **`row_count`** - Found in: `trivial_project_to_values_rule.rs`
+- **`row_meta_field_estimate_size`** - Found in: `index_selection_rule.rs`
+- **`row_size`** - Found in: `index_selection_rule.rs`
+- **`rows`** - Found in: `union_input_values_merge_rule.rs`, `cross_join_eliminate_rule.rs`, `values_extract_project_rule.rs`
+
+### S
+
+- **`ScalarImpl`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`, `rewrite_like_expr_rule.rs`, `logical_filter_expression_simplify_rule.rs` (and 1 more)
+- **`ShiftInputRefRewriter`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`, `index_selection_rule.rs`
+- **`SideEffectVisitor`** - Found in: `trivial_project_to_values_rule.rs`
+- **`Some`** - Found in: `apply_to_join_rule.rs`, `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `table_function_to_postgres_query_rule.rs`, `union_merge_rule.rs` (and 64 more)
+- **`SourceEnumeratorContext`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`SourceToIcebergScanRule`** - Found in: `source_to_iceberg_scan_rule.rs`, `mod.rs`
+- **`SourceToKafkaScanRule`** - Found in: `mod.rs`, `source_to_kafka_scan_rule.rs`
+- **`SplitNowAndRule`** - Found in: `mod.rs`
+- **`SplitNowOrRule`** - Found in: `mod.rs`
+- **`StddevPop`** - Found in: `apply_agg_transpose_rule.rs`
+- **`StddevSamp`** - Found in: `apply_agg_transpose_rule.rs`
+- **`StreamProjectMergeRule`** - Found in: `mod.rs`
+- **`StreamScanType`** - Found in: `index_delta_join_rule.rs`
+- **`StreamSyncLogStore`** - Found in: `add_logstore_rule.rs`
+- **`StreamTableScan`** - Found in: `index_delta_join_rule.rs`
+- **`StringAgg`** - Found in: `apply_agg_transpose_rule.rs`
+- **`Struct`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`satisfies`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`scan_output_col_idx`** - Found in: `index_selection_rule.rs`
+- **`scan_predicates`** - Found in: `top_n_on_index_rule.rs`
+- **`schema`** - Found in: `apply_eliminate_rule.rs`, `over_window_to_topn_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs` (and 33 more)
+- **`select_exprs`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`selected_index`** - Found in: `top_n_on_index_rule.rs`
+- **`seq_num_inputs`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`set`** - Found in: `over_window_to_topn_rule.rs`
+- **`set_range`** - Found in: `apply_join_transpose_rule.rs`
+- **`shift_input_ref_rewriter`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`, `index_selection_rule.rs`
+- **`shift_with_offset`** - Found in: `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `apply_over_window_transpose_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`shifted_index`** - Found in: `translate_apply_rule.rs`
+- **`should`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`should_break`** - Found in: `index_selection_rule.rs`
+- **`simply_cannot_two_phase`** - Found in: `distinct_agg_rule.rs`
+- **`size`** - Found in: `index_selection_rule.rs`
+- **`size_of`** - Found in: `index_selection_rule.rs`
+- **`sort_util`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`, `apply_limit_transpose_rule.rs`
+- **`sorted`** - Found in: `over_window_split_rule.rs`
+- **`sorted_by`** - Found in: `common_sub_expr_extract_rule.rs`, `index_selection_rule.rs`
+- **`source_size`** - Found in: `apply_offset_rewriter.rs`
+- **`source_to_iceberg_scan_rule`** - Found in: `mod.rs`
+- **`source_to_kafka_scan_rule`** - Found in: `mod.rs`
+- **`split_at`** - Found in: `except_merge_rule.rs`
+- **`split_disjoint`** - Found in: `over_window_to_topn_rule.rs`
+- **`split_now_and_rule`** - Found in: `mod.rs`
+- **`split_now_or_rule`** - Found in: `mod.rs`
+- **`split_with_rule`** - Found in: `over_window_split_rule.rs`
+- **`start_is_unbounded`** - Found in: `over_window_to_agg_and_join_rule.rs`
+- **`starts_with`** - Found in: `table_function_to_file_scan_rule.rs`
+- **`str_wildcard_idx`** - Found in: `rewrite_like_expr_rule.rs`
+- **`stream_plan`** - Found in: `index_delta_join_rule.rs`
+- **`stream_project_merge_rule`** - Found in: `mod.rs`
+- **`stream_scan_type`** - Found in: `index_delta_join_rule.rs`
+- **`sub_expr`** - Found in: `logical_filter_expression_simplify_rule.rs`
+
+### T
+
+- **`TableFunction`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`, `apply_project_set_transpose_rule.rs`
+- **`TableFunctionToFileScanRule`** - Found in: `table_function_to_file_scan_rule.rs`, `mod.rs`
+- **`TableFunctionToMySqlQueryRule`** - Found in: `table_function_to_mysql_query_rule.rs`, `mod.rs`
+- **`TableFunctionToPostgresQueryRule`** - Found in: `table_function_to_postgres_query_rule.rs`, `mod.rs`
+- **`TableFunctionToProjectSetRule`** - Found in: `table_function_to_project_set_rule.rs`, `mod.rs`
+- **`TableFunctionType`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`TableScan`** - Found in: `index_selection_rule.rs`
+- **`TableScanIoEstimator`** - Found in: `index_selection_rule.rs`
+- **`TopNOnIndexRule`** - Found in: `top_n_on_index_rule.rs`
+- **`TranslateApplyRule`** - Found in: `translate_apply_rule.rs`, `mod.rs`
+- **`TrivialProjectToValuesRule`** - Found in: `mod.rs`, `trivial_project_to_values_rule.rs`
+- **`table_cardinality`** - Found in: `index_selection_rule.rs`
+- **`table_catalog`** - Found in: `index_selection_rule.rs`
+- **`table_desc`** - Found in: `index_selection_rule.rs`, `index_delta_join_rule.rs`
+- **`table_function`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`table_function_col_idx`** - Found in: `table_function_to_project_set_rule.rs`
+- **`table_function_return_type`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`table_function_to_file_scan_rule`** - Found in: `mod.rs`
+- **`table_function_to_mysql_query_rule`** - Found in: `mod.rs`
+- **`table_function_to_postgres_query_rule`** - Found in: `mod.rs`
+- **`table_function_to_project_set_rule`** - Found in: `mod.rs`
+- **`table_id`** - Found in: `index_selection_rule.rs`
+- **`table_name`** - Found in: `index_selection_rule.rs`
+- **`table_scan`** - Found in: `index_selection_rule.rs`, `index_delta_join_rule.rs`
+- **`table_scan_io_estimator`** - Found in: `index_selection_rule.rs`
+- **`take`** - Found in: `index_selection_rule.rs`, `index_delta_join_rule.rs`
+- **`target_max`** - Found in: `apply_offset_rewriter.rs`
+- **`target_size`** - Found in: `apply_offset_rewriter.rs`, `apply_join_transpose_rule.rs`
+- **`test_cal_index_and_unescape`** - Found in: `rewrite_like_expr_rule.rs`
+- **`test_heuristic_join_ordering_from_multijoin`** - Found in: `left_deep_tree_join_ordering_rule.rs`
+- **`test_merge_multijoin_join`** - Found in: `merge_multijoin_rule.rs`
+- **`test_name`** - Found in: `rewrite_like_expr_rule.rs`
+- **`thiserror_ext`** - Found in: `mod.rs`
+- **`time_col`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`
+- **`time_travel_info`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`to_bitset`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`to_conjunctions`** - Found in: `index_selection_rule.rs`
+- **`to_disjunctions`** - Found in: `index_selection_rule.rs`
+- **`to_iceberg_time_travel_as_of`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`to_index_scan`** - Found in: `index_delta_join_rule.rs`
+- **`to_index_scan_if_index_covered`** - Found in: `index_selection_rule.rs`, `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`to_owned`** - Found in: `table_function_to_postgres_query_rule.rs`, `source_to_iceberg_scan_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`, `rewrite_like_expr_rule.rs` (and 4 more)
+- **`to_string`** - Found in: `table_function_to_postgres_query_rule.rs`, `source_to_iceberg_scan_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`to_vec`** - Found in: `over_window_to_topn_rule.rs`, `distinct_agg_rule.rs`, `merge_multijoin_rule.rs`, `index_selection_rule.rs`, `agg_project_merge_rule.rs` (and 2 more)
+- **`toggle_range`** - Found in: `apply_expand_transpose_rule.rs`
+- **`top_all`** - Found in: `union_merge_rule.rs`, `intersect_merge_rule.rs`, `except_merge_rule.rs`
+- **`top_except`** - Found in: `except_merge_rule.rs`
+- **`top_except_inputs`** - Found in: `except_merge_rule.rs`
+- **`top_filter`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`top_filter_any_null`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`top_filter_input`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`top_intersect`** - Found in: `intersect_merge_rule.rs`
+- **`top_n_on_index_rule`** - Found in: `mod.rs`
+- **`top_proj_all_null`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`top_proj_exprs`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`top_proj_null_bitset`** - Found in: `pull_up_correlated_predicate_agg_rule.rs`
+- **`top_project`** - Found in: `common_sub_expr_extract_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`top_project_exprs`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`top_union`** - Found in: `union_merge_rule.rs`
+- **`topn_input`** - Found in: `apply_topn_transpose_rule.rs`
+- **`topn_order`** - Found in: `top_n_on_index_rule.rs`
+- **`translate_apply`** - Found in: `translate_apply_rule.rs`, `apply_agg_transpose_rule.rs`
+- **`translate_apply_rule`** - Found in: `translate_apply_rule.rs`, `mod.rs`
+- **`translated`** - Found in: `translate_apply_rule.rs`
+- **`transpose`** - Found in: `always_false_filter_rule.rs`
+- **`trivial_project_to_values_rule`** - Found in: `mod.rs`
+- **`true_cond`** - Found in: `distinct_agg_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `translate_apply_rule.rs`, `apply_hop_window_transpose_rule.rs`, `apply_agg_transpose_rule.rs` (and 10 more)
+- **`try_as_projection`** - Found in: `project_join_merge_rule.rs`
+- **`try_fold_const`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`, `logical_filter_expression_simplify_rule.rs`, `always_false_filter_rule.rs`
+- **`try_on_index`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`try_on_pk`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`try_wrap_inner_expression`** - Found in: `logical_filter_expression_simplify_rule.rs`
+- **`two_phase_agg_enabled`** - Found in: `agg_call_merge_rule.rs`
+- **`type`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`type_complexity`** - Found in: `rewrite_like_expr_rule.rs`
+- **`types`** - Found in: `table_function_to_project_set_rule.rs`
+
+### U
+
+- **`UnionInputValuesMergeRule`** - Found in: `union_input_values_merge_rule.rs`, `mod.rs`
+- **`UnionMergeRule`** - Found in: `union_merge_rule.rs`, `mod.rs`, `except_merge_rule.rs`
+- **`UnionToDistinctRule`** - Found in: `union_input_values_merge_rule.rs`, `union_to_distinct_rule.rs`, `mod.rs`
+- **`UpstreamOnly`** - Found in: `index_delta_join_rule.rs`
+- **`UserDefined`** - Found in: `apply_agg_transpose_rule.rs`
+- **`Utf8`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`, `rewrite_like_expr_rule.rs`
+- **`uncor_exprs`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `apply_filter_transpose_rule.rs`
+- **`unescaped_bytes`** - Found in: `rewrite_like_expr_rule.rs`
+- **`unescaped_y`** - Found in: `rewrite_like_expr_rule.rs`
+- **`union`** - Found in: `pull_up_hop_rule.rs`, `join_project_transpose_rule.rs`
+- **`union_all`** - Found in: `union_to_distinct_rule.rs`
+- **`union_input_values_merge_rule`** - Found in: `mod.rs`
+- **`union_merge_rule`** - Found in: `mod.rs`
+- **`union_to_distinct_rule`** - Found in: `mod.rs`
+- **`union_with`** - Found in: `grouping_sets_to_expand_rule.rs`
+- **`unique_by`** - Found in: `distinct_agg_rule.rs`
+- **`unmatched_idx`** - Found in: `top_n_on_index_rule.rs`, `min_max_on_index_rule.rs`
+- **`unwrap`** - Found in: `apply_eliminate_rule.rs`, `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `source_to_iceberg_scan_rule.rs`, `distinct_agg_rule.rs` (and 18 more)
+- **`unwrap_or`** - Found in: `over_window_to_topn_rule.rs`, `top_n_on_index_rule.rs`, `always_false_filter_rule.rs`, `min_max_on_index_rule.rs`
+- **`unwrap_or_default`** - Found in: `index_selection_rule.rs`
+- **`unwrap_or_else`** - Found in: `agg_call_merge_rule.rs`, `index_selection_rule.rs`
+- **`useless`** - Found in: `project_eliminate_rule.rs`
+
+### V
+
+- **`Vacant`** - Found in: `index_selection_rule.rs`
+- **`Value`** - Found in: `cross_join_eliminate_rule.rs`
+- **`ValuesExtractProjectRule`** - Found in: `mod.rs`, `values_extract_project_rule.rs`
+- **`VarPop`** - Found in: `apply_agg_transpose_rule.rs`
+- **`VarSamp`** - Found in: `apply_agg_transpose_rule.rs`
+- **`values`** - Found in: `common_sub_expr_extract_rule.rs`
+- **`values_extract_project_rule`** - Found in: `mod.rs`
+- **`visit`** - Found in: `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `trivial_project_to_values_rule.rs`
+- **`visit_expr`** - Found in: `distinct_agg_rule.rs`, `common_sub_expr_extract_rule.rs`, `apply_join_transpose_rule.rs`, `rewrite_like_expr_rule.rs`, `index_selection_rule.rs` (and 2 more)
+- **`visit_function_call`** - Found in: `rewrite_like_expr_rule.rs`, `index_selection_rule.rs`
+
+### W
+
+- **`WindowFuncKind`** - Found in: `over_window_to_topn_rule.rs`, `over_window_to_agg_and_join_rule.rs`
+- **`WrapScalar`** - Found in: `apply_agg_transpose_rule.rs`
+- **`warn_to_user`** - Found in: `over_window_to_topn_rule.rs`
+- **`window_func`** - Found in: `over_window_to_topn_rule.rs`
+- **`window_func_pos`** - Found in: `over_window_to_topn_rule.rs`
+- **`window_function`** - Found in: `over_window_to_topn_rule.rs`, `over_window_to_agg_and_join_rule.rs`
+- **`window_functions`** - Found in: `over_window_to_topn_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `over_window_split_rule.rs`, `apply_over_window_transpose_rule.rs`, `over_window_merge_rule.rs`
+- **`window_functions_rev`** - Found in: `over_window_merge_rule.rs`
+- **`window_input`** - Found in: `apply_over_window_transpose_rule.rs`
+- **`window_offset`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`
+- **`window_size`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`
+- **`window_slide`** - Found in: `apply_hop_window_transpose_rule.rs`, `pull_up_hop_rule.rs`
+- **`with_capacity`** - Found in: `over_window_to_topn_rule.rs`, `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `common_sub_expr_extract_rule.rs`, `apply_join_transpose_rule.rs` (and 6 more)
+- **`with_condition`** - Found in: `distinct_agg_rule.rs`
+- **`with_enable_two_phase`** - Found in: `agg_call_merge_rule.rs`, `distinct_agg_rule.rs`, `apply_agg_transpose_rule.rs`, `union_to_distinct_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`with_expr`** - Found in: `over_window_to_agg_and_join_rule.rs`, `merge_multijoin_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`with_mapping`** - Found in: `distinct_agg_rule.rs`, `pull_up_correlated_predicate_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`
+- **`with_name`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`, `merge_multijoin_rule.rs`, `values_extract_project_rule.rs` (and 1 more)
+- **`with_ordinality`** - Found in: `table_function_to_postgres_query_rule.rs`, `table_function_to_project_set_rule.rs`, `table_function_to_mysql_query_rule.rs`, `table_function_to_file_scan_rule.rs`
+- **`with_out_col_idx`** - Found in: `table_function_to_project_set_rule.rs`, `agg_call_merge_rule.rs`, `over_window_to_agg_and_join_rule.rs`, `grouping_sets_to_expand_rule.rs`, `agg_project_merge_rule.rs` (and 3 more)
+- **`with_out_fields`** - Found in: `apply_expand_transpose_rule.rs`
+- **`with_output_indices`** - Found in: `pull_up_correlated_predicate_rule.rs`, `join_commute_rule.rs`, `pull_up_correlated_predicate_agg_rule.rs`, `push_calculation_of_join_rule.rs`
+- **`with_properties`** - Found in: `source_to_iceberg_scan_rule.rs`
+- **`with_remaining_columns`** - Found in: `distinct_agg_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`with_shift_offset`** - Found in: `distinct_agg_rule.rs`, `push_calculation_of_join_rule.rs`, `grouping_sets_to_expand_rule.rs`
+- **`with_ties`** - Found in: `over_window_to_topn_rule.rs`, `apply_topn_transpose_rule.rs`
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `intersect_to_semi_join_rule.rs`
+- **`ZipEqFast`** - Found in: `source_to_iceberg_scan_rule.rs`, `merge_multijoin_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+- **`zip_eq_debug`** - Found in: `intersect_to_semi_join_rule.rs`
+- **`zip_eq_fast`** - Found in: `source_to_iceberg_scan_rule.rs`, `merge_multijoin_rule.rs`, `index_selection_rule.rs`, `push_calculation_of_join_rule.rs`, `left_deep_tree_join_ordering_rule.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

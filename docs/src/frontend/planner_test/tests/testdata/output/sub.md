@@ -1,0 +1,1212 @@
+# Keyword Index: output
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1126
+
+## Keywords (A-Z)
+
+### A
+
+- **`ALL`** - Found in: `expr.yaml`
+- **`AND`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `basic_query.yaml`, `logical_scan_predicate_eliminate.yaml`, `subquery_expr_correlated.yaml` (and 28 more)
+- **`ANY`** - Found in: `expr.yaml`
+- **`ARRAY`** - Found in: `subquery_expr_correlated.yaml`
+- **`AVG`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`Abs`** - Found in: `with_ordinality.yaml`, `over_window_function.yaml`
+- **`AddWithTimeZone`** - Found in: `predicate_pushdown.yaml`, `distinct_on.yaml`, `nexmark.yaml`, `temporal_filter.yaml`, `watermark.yaml`
+- **`All`** - Found in: `cse_expr.yaml`, `expr.yaml`
+- **`AppendOnlyDedup`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`ApplyLimitTransposeRule`** - Found in: `subquery_expr_correlated.yaml`
+- **`ArrangementBackfill`** - Found in: `watermark_group.yaml`, `project_set.yaml`, `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml` (and 44 more)
+- **`Array`** - Found in: `subquery_expr_correlated.yaml`, `array_access.yaml`, `array.yaml`, `lateral_subquery.yaml`, `agg.yaml` (and 2 more)
+- **`ArrayAccess`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `array_access.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 2 more)
+- **`ArrayAppend`** - Found in: `array.yaml`, `lateral_subquery.yaml`
+- **`ArrayCat`** - Found in: `array.yaml`, `expr.yaml`
+- **`ArrayPrepend`** - Found in: `array.yaml`
+- **`AsOf`** - Found in: `asof_join.yaml`
+- **`Ascii`** - Found in: `ch_benchmark.yaml`
+- **`AsofInner`** - Found in: `asof_join.yaml`
+- **`AsofLeftOuter`** - Found in: `asof_join.yaml`
+- **`AtTimeZone`** - Found in: `generated_columns.yaml`, `share.yaml`, `lateral_subquery.yaml`, `index_selection.yaml`
+- **`AuctionBids`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 1 more)
+- **`a_expanded`** - Found in: `agg.yaml`
+- **`a_id`** - Found in: `share.yaml`
+- **`a_ts`** - Found in: `share.yaml`
+- **`a_v`** - Found in: `distribution_derive.yaml`
+- **`abs`** - Found in: `agg.yaml`, `with_ordinality.yaml`, `over_window_function.yaml`, `expr.yaml`
+- **`add`** - Found in: `struct_query.yaml`
+- **`additional_time_to_live`** - Found in: `temporal_filter.yaml`
+- **`agg`** - Found in: `agg.yaml`
+- **`agg_lineitem`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`agg_on_single`** - Found in: `batch_dist_agg.yaml`
+- **`agg_partkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`agg_quantity`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`agg_suppkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`aggs`** - Found in: `agg.yaml`
+- **`all`** - Found in: `cse_expr.yaml`
+- **`all_nations`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`all_sales`** - Found in: `lateral_subquery.yaml`
+- **`alltypes2`** - Found in: `time_window.yaml`
+- **`and`** - Found in: `nexmark_source_kafka.yaml`, `logical_scan_predicate_eliminate.yaml`, `subquery_expr.yaml`, `index_selection.yaml`, `nexmark.yaml` (and 7 more)
+- **`anon_1`** - Found in: `subquery.yaml`
+- **`ao_k`** - Found in: `stream_dist_agg.yaml`
+- **`ao_o`** - Found in: `stream_dist_agg.yaml`
+- **`ao_s`** - Found in: `stream_dist_agg.yaml`
+- **`ao_v`** - Found in: `stream_dist_agg.yaml`
+- **`append_only`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `share.yaml` (and 13 more)
+- **`approx_percentile`** - Found in: `explain_yaml_format.yaml`, `explain_dot_format.yaml`, `agg.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml`
+- **`arguments`** - Found in: `expr.yaml`, `format.yaml`
+- **`arr`** - Found in: `lateral_subquery.yaml`
+- **`arr_unnested`** - Found in: `predicate_pushdown.yaml`, `column_pruning.yaml`
+- **`array`** - Found in: `subquery_expr_correlated.yaml`, `subquery.yaml`
+- **`array_agg`** - Found in: `subquery_expr_correlated.yaml`, `lateral_subquery.yaml`, `subquery.yaml`
+- **`array_append`** - Found in: `array.yaml`
+- **`array_cat`** - Found in: `array.yaml`
+- **`array_contains`** - Found in: `array.yaml`
+- **`array_lower`** - Found in: `expr.yaml`
+- **`array_prepend`** - Found in: `array.yaml`
+- **`array_remove`** - Found in: `subquery.yaml`
+- **`array_types`** - Found in: `subquery_expr_correlated.yaml`
+- **`array_upper`** - Found in: `expr.yaml`
+- **`ascii`** - Found in: `ch_benchmark.yaml`
+- **`auction`** - Found in: `nexmark_source_kafka.yaml`, `share.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `subquery.yaml` (and 1 more)
+- **`auction_category`** - Found in: `nexmark.yaml`
+- **`auction_date_time`** - Found in: `nexmark.yaml`
+- **`auction_description`** - Found in: `nexmark.yaml`
+- **`auction_expanded`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`
+- **`auction_expires`** - Found in: `nexmark.yaml`
+- **`auction_id`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`auction_initial_bid`** - Found in: `nexmark.yaml`
+- **`auction_item_name`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`auction_reserve`** - Found in: `nexmark.yaml`
+- **`auction_seller`** - Found in: `nexmark.yaml`
+- **`avg`** - Found in: `nexmark_source_kafka.yaml`, `subquery_expr_correlated.yaml`, `agg.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 7 more)
+- **`avg_amount`** - Found in: `ch_benchmark.yaml`
+- **`avg_disc`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`avg_price`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`, `tpch.yaml` (and 1 more)
+- **`avg_qty`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`avg_yearly`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+
+### B
+
+- **`BatchDelete`** - Found in: `basic_query.yaml`, `index_selection.yaml`, `delete.yaml`, `update.yaml`
+- **`BatchExchange`** - Found in: `nexmark_source_kafka.yaml`, `project_set.yaml`, `generated_columns.yaml`, `stream_dist_agg.yaml`, `intersect.yaml` (and 62 more)
+- **`BatchExpand`** - Found in: `nexmark_source_kafka.yaml`, `grouping_sets.yaml`, `agg.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 2 more)
+- **`BatchFilter`** - Found in: `nexmark_source_kafka.yaml`, `project_set.yaml`, `basic_query.yaml`, `logical_scan_predicate_eliminate.yaml`, `subquery_expr_correlated.yaml` (and 24 more)
+- **`BatchHashAgg`** - Found in: `nexmark_source_kafka.yaml`, `project_set.yaml`, `stream_dist_agg.yaml`, `intersect.yaml`, `order_by.yaml` (and 26 more)
+- **`BatchHashJoin`** - Found in: `nexmark_source_kafka.yaml`, `project_set.yaml`, `intersect.yaml`, `basic_query.yaml`, `subquery_expr_correlated.yaml` (and 27 more)
+- **`BatchHopWindow`** - Found in: `nexmark_source_kafka.yaml`, `share.yaml`, `agg.yaml`, `distribution_derive.yaml`, `nexmark.yaml` (and 5 more)
+- **`BatchInsert`** - Found in: `batch_source.yaml`, `insert.yaml`
+- **`BatchKafkaScan`** - Found in: `nexmark_source_kafka.yaml`, `batch_source.yaml`, `shared_source.yml`
+- **`BatchLimit`** - Found in: `intersect.yaml`, `basic_query.yaml`, `order_by.yaml`, `limit.yaml`, `topn.yaml` (and 4 more)
+- **`BatchLookupJoin`** - Found in: `intersect.yaml`, `subquery_expr_correlated.yaml`, `rw_timestamp.yaml`, `distribution_derive.yaml`, `index_selection.yaml` (and 10 more)
+- **`BatchMaxOneRow`** - Found in: `subquery_expr.yaml`, `update.yaml`
+- **`BatchNestedLoopJoin`** - Found in: `nexmark_source_kafka.yaml`, `subquery_expr_correlated.yaml`, `subquery_expr.yaml`, `batch_seq_scan.yaml`, `nexmark.yaml` (and 11 more)
+- **`BatchOverWindow`** - Found in: `nexmark_source_kafka.yaml`, `agg.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `subquery.yaml` (and 2 more)
+- **`BatchPlanNode`** - Found in: `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml`, `share.yaml`, `explain_dot_format.yaml` (and 11 more)
+- **`BatchProject`** - Found in: `nexmark_source_kafka.yaml`, `project_set.yaml`, `generated_columns.yaml`, `stream_dist_agg.yaml`, `intersect.yaml` (and 48 more)
+- **`BatchProjectSet`** - Found in: `project_set.yaml`, `basic_query.yaml`, `lateral_subquery.yaml`, `subquery.yaml`, `with_ordinality.yaml` (and 2 more)
+- **`BatchScan`** - Found in: `project_set.yaml`, `stream_dist_agg.yaml`, `intersect.yaml`, `basic_query.yaml`, `logical_scan_predicate_eliminate.yaml` (and 55 more)
+- **`BatchSeqScan`** - Found in: `batch_seq_scan.yaml`
+- **`BatchSimpleAgg`** - Found in: `nexmark_source_kafka.yaml`, `stream_dist_agg.yaml`, `explain_yaml_format.yaml`, `share.yaml`, `array_access.yaml` (and 24 more)
+- **`BatchSort`** - Found in: `nexmark_source_kafka.yaml`, `order_by.yaml`, `subquery_expr_correlated.yaml`, `agg.yaml`, `index_selection.yaml` (and 10 more)
+- **`BatchSortAgg`** - Found in: `stream_dist_agg.yaml`, `agg.yaml`, `distribution_derive.yaml`, `batch_dist_agg.yaml`, `tpch.yaml`
+- **`BatchSource`** - Found in: `generated_columns.yaml`, `share.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`, `tpch_variant.yaml`
+- **`BatchUnion`** - Found in: `index_selection.yaml`, `union.yaml`
+- **`BatchUpdate`** - Found in: `index_selection.yaml`, `update.yaml`
+- **`BatchValues`** - Found in: `project_set.yaml`, `intersect.yaml`, `basic_query.yaml`, `explain.yaml`, `logical_scan_predicate_eliminate.yaml` (and 28 more)
+- **`b_expanded`** - Found in: `agg.yaml`
+- **`b_id`** - Found in: `share.yaml`
+- **`b_ts`** - Found in: `share.yaml`
+- **`backfill_finished`** - Found in: `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml`, `share.yaml`, `explain_dot_format.yaml` (and 11 more)
+- **`backfill_order`** - Found in: `backfill.yaml`
+- **`backfill_order_plan`** - Found in: `backfill.yaml`
+- **`backfill_progress`** - Found in: `nexmark_source_kafka.yaml`
+- **`basic_optimizable_pattern`** - Found in: `logical_scan_predicate_eliminate.yaml`
+- **`basic_optimization_pattern`** - Found in: `case_when_optimization.yaml`
+- **`batch_distributed_plan`** - Found in: `delete.yaml`, `insert.yaml`, `update.yaml`
+- **`batch_enable_distributed_dml`** - Found in: `delete.yaml`, `insert.yaml`, `update.yaml`
+- **`batch_error`** - Found in: `temporal_join.yaml`, `nested_loop_temporal_join.yaml`, `over_window_function.yaml`, `expr.yaml`, `range_scan.yaml` (and 2 more)
+- **`batch_local_plan`** - Found in: `batch_seq_scan.yaml`, `agg.yaml`, `index_selection.yaml`, `singleton.yaml`, `batch_dist_agg.yaml` (and 1 more)
+- **`batch_parallelism`** - Found in: `explain.yaml`
+- **`batch_plan`** - Found in: `nexmark_source_kafka.yaml`, `project_set.yaml`, `generated_columns.yaml`, `stream_dist_agg.yaml`, `intersect.yaml` (and 62 more)
+- **`batch_seq_scan_local`** - Found in: `batch_seq_scan.yaml`
+- **`baz`** - Found in: `case_when_optimization.yaml`
+- **`before`** - Found in: `range_scan.yaml`
+- **`bid`** - Found in: `nexmark_source_kafka.yaml`, `share.yaml`, `agg.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 1 more)
+- **`bid_auction`** - Found in: `nexmark.yaml`
+- **`bid_auction_expanded`** - Found in: `nexmark.yaml`
+- **`bid_bidder`** - Found in: `nexmark.yaml`
+- **`bid_bidder_expanded`** - Found in: `nexmark.yaml`
+- **`bid_channel`** - Found in: `nexmark.yaml`
+- **`bid_channel_expanded`** - Found in: `nexmark.yaml`
+- **`bid_count`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`bid_date_time`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`bid_extra`** - Found in: `nexmark.yaml`
+- **`bid_p_time`** - Found in: `nexmark.yaml`
+- **`bid_price`** - Found in: `nexmark.yaml`
+- **`bid_url`** - Found in: `nexmark.yaml`
+- **`bidder_expanded`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`
+- **`bigint`** - Found in: `struct_query.yaml`
+- **`binder_error`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml`, `intersect.yaml` (and 34 more)
+- **`boolean`** - Found in: `cast.yaml`
+- **`bound`** - Found in: `agg.yaml`
+- **`brand_expanded`** - Found in: `grouping_sets.yaml`
+- **`bucket_id`** - Found in: `explain_dot_format.yaml`
+- **`buffer_size`** - Found in: `sink_into_table.yaml`, `delta_join.yaml`, `join.yaml`
+
+### C
+
+- **`CAST`** - Found in: `types.yaml`, `array.yaml`, `agg.yaml`, `index_selection.yaml`, `cast.yaml` (and 4 more)
+- **`COALESCE`** - Found in: `explain_yaml_format.yaml`, `subquery_expr_correlated.yaml`, `explain_dot_format.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml` (and 1 more)
+- **`COUNT`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `subquery_expr_correlated.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 3 more)
+- **`CSV`** - Found in: `create_source.yaml`
+- **`CUBE`** - Found in: `grouping_sets.yaml`
+- **`Case`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `subquery_expr_correlated.yaml`, `lateral_subquery.yaml`, `grouping_sets.yaml` (and 16 more)
+- **`CastRegclass`** - Found in: `pg_catalog.yaml`
+- **`Coalesce`** - Found in: `explain_yaml_format.yaml`, `subquery_expr_correlated.yaml`, `explain_dot_format.yaml`, `subquery.yaml`, `time_window.yaml` (and 5 more)
+- **`ConcatOp`** - Found in: `array.yaml`, `subquery_expr.yaml`, `pg_catalog.yaml`, `asof_join.yaml`, `dbeaver.yaml`
+- **`ConcatWs`** - Found in: `expr.yaml`
+- **`ConcatWsVariadic`** - Found in: `expr.yaml`
+- **`ConstantLookup`** - Found in: `case_when_optimization.yaml`
+- **`CorrelatedInputRef`** - Found in: `basic_query.yaml`, `subquery_expr_correlated.yaml`, `subquery_expr.yaml`, `subquery.yaml`, `struct_field_access.yaml` (and 5 more)
+- **`Cotd`** - Found in: `cse_expr.yaml`
+- **`CountBids`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `agg.yaml`, `nexmark.yaml` (and 2 more)
+- **`c_acctbal`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_address`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_balance`** - Found in: `ch_benchmark.yaml`
+- **`c_city`** - Found in: `ch_benchmark.yaml`
+- **`c_comment`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_count`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`c_counts`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`c_credit`** - Found in: `ch_benchmark.yaml`
+- **`c_credit_lim`** - Found in: `ch_benchmark.yaml`
+- **`c_custkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_d_id`** - Found in: `ch_benchmark.yaml`
+- **`c_data`** - Found in: `ch_benchmark.yaml`
+- **`c_delivery_cnt`** - Found in: `ch_benchmark.yaml`
+- **`c_discount`** - Found in: `ch_benchmark.yaml`
+- **`c_expanded`** - Found in: `agg.yaml`
+- **`c_first`** - Found in: `ch_benchmark.yaml`
+- **`c_id`** - Found in: `ch_benchmark.yaml`
+- **`c_last`** - Found in: `ch_benchmark.yaml`
+- **`c_middle`** - Found in: `ch_benchmark.yaml`
+- **`c_mktsegment`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_name`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_nationkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_orders`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`c_payment_cnt`** - Found in: `ch_benchmark.yaml`
+- **`c_phone`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`c_since`** - Found in: `ch_benchmark.yaml`
+- **`c_state`** - Found in: `ch_benchmark.yaml`
+- **`c_w_id`** - Found in: `ch_benchmark.yaml`
+- **`c_ytd_payment`** - Found in: `ch_benchmark.yaml`
+- **`c_zip`** - Found in: `ch_benchmark.yaml`
+- **`call`** - Found in: `agg.yaml`, `over_window_function.yaml`
+- **`calls`** - Found in: `over_window_function.yaml`
+- **`can_login`** - Found in: `subquery_expr_correlated.yaml`
+- **`case_when_optimizable_pattern_basic`** - Found in: `case_when_optimization.yaml`
+- **`cast`** - Found in: `cast.yaml`, `expr.yaml`
+- **`channel_expanded`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`
+- **`channel_id`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`character`** - Found in: `array.yaml`
+- **`child_edges`** - Found in: `explain.yaml`
+- **`cleaned_by_watermark`** - Found in: `nexmark_temporal_filter.yaml`, `share.yaml`, `predicate_pushdown.yaml`, `temporal_filter.yaml`, `expr.yaml`
+- **`cnt_agb`** - Found in: `agg.yaml`
+- **`cnt_on_single`** - Found in: `stream_dist_agg.yaml`
+- **`coalesce`** - Found in: `project_set.yaml`, `subquery_expr_correlated.yaml`, `time_window.yaml`, `expr.yaml`
+- **`col1`** - Found in: `agg.yaml`
+- **`column`** - Found in: `struct_query.yaml`
+- **`column_subsets`** - Found in: `nexmark_source_kafka.yaml`, `grouping_sets.yaml`, `agg.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 2 more)
+- **`concat`** - Found in: `expr.yaml`
+- **`concat_ws`** - Found in: `expr.yaml`
+- **`conditions_to_clean_left_state_table`** - Found in: `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `watermark.yaml`
+- **`conditions_to_clean_right_state_table`** - Found in: `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `watermark.yaml`
+- **`const_case_when_basic`** - Found in: `case_when_optimization.yaml`
+- **`const_case_when_fallback_case`** - Found in: `case_when_optimization.yaml`
+- **`const_case_when_with_functions`** - Found in: `case_when_optimization.yaml`
+- **`const_case_when_with_table`** - Found in: `case_when_optimization.yaml`
+- **`const_eval`** - Found in: `expr.yaml`
+- **`contains`** - Found in: `array.yaml`
+- **`context`** - Found in: `insert.yaml`
+- **`corner_case`** - Found in: `logical_scan_predicate_eliminate.yaml`
+- **`correlated_col`** - Found in: `subquery.yaml`
+- **`correlated_col_expanded`** - Found in: `subquery.yaml`
+- **`correlated_id`** - Found in: `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `subquery_expr.yaml`, `common_table_expressions.yaml`, `subquery.yaml` (and 7 more)
+- **`correlated_input_ref`** - Found in: `basic_query.yaml`
+- **`cotd`** - Found in: `cse_expr.yaml`
+- **`cotd_exact`** - Found in: `cse_expr.yaml`
+- **`count`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `stream_dist_agg.yaml` (and 37 more)
+- **`count_char`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`count_order`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`covered_index`** - Found in: `index_selection.yaml`
+- **`create_appendonly_jdbc_sink`** - Found in: `sink.yaml`
+- **`create_bid`** - Found in: `over_window_function.yaml`
+- **`create_db`** - Found in: `subquery_expr_correlated.yaml`
+- **`create_emit_on_close_sink`** - Found in: `sink.yaml`
+- **`create_mock_iceberg_sink_append_only_with_range_partition`** - Found in: `sink.yaml`
+- **`create_mock_iceberg_sink_append_only_with_sparse_partition`** - Found in: `sink.yaml`
+- **`create_mock_iceberg_sink_upsert_with_range_partition`** - Found in: `sink.yaml`
+- **`create_mock_iceberg_sink_upsert_with_sparse_partition`** - Found in: `sink.yaml`
+- **`create_singleton_mv`** - Found in: `singleton.yaml`
+- **`create_small`** - Found in: `range_scan.yaml`
+- **`create_source`** - Found in: `batch_source.yaml`, `time_window.yaml`, `struct_query.yaml`, `shared_source.yml`
+- **`create_source_without_connector`** - Found in: `create_source.yaml`
+- **`create_source_without_schema_in_json`** - Found in: `create_source.yaml`
+- **`create_source_without_with_clause`** - Found in: `create_source.yaml`
+- **`create_sources`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`create_table`** - Found in: `logical_scan_predicate_eliminate.yaml`, `case_when_optimization.yaml`, `short_circuit.yaml`
+- **`create_table_and_mv`** - Found in: `range_scan.yaml`
+- **`create_table_and_mv_ordered`** - Found in: `range_scan.yaml`
+- **`create_table_with_connector`** - Found in: `batch_source.yaml`, `struct_query.yaml`
+- **`create_tables`** - Found in: `stream_dist_agg.yaml`, `bushy_join.yaml`, `distribution_derive.yaml`, `mv_on_mv.yaml`, `nexmark.yaml` (and 6 more)
+- **`create_user`** - Found in: `subquery_expr_correlated.yaml`
+- **`created_at`** - Found in: `distribution_derive.yaml`, `time_window.yaml`, `column_pruning.yaml`
+- **`credit_card`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`csv_delimiter_comma`** - Found in: `create_source.yaml`
+- **`csv_delimiter_semicolon`** - Found in: `create_source.yaml`
+- **`csv_delimiter_tab`** - Found in: `create_source.yaml`
+- **`cte`** - Found in: `common_table_expressions.yaml`
+- **`current_highest_bid`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`current_schema`** - Found in: `sysinfo_funcs.yaml`
+- **`current_schemas`** - Found in: `sysinfo_funcs.yaml`, `cast.yaml`
+- **`current_setting`** - Found in: `expr.yaml`
+- **`current_timestamp`** - Found in: `sysinfo_funcs.yaml`
+- **`cust_nation`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`customer`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`customer_c_acctbal`** - Found in: `tpch.yaml`
+- **`customer_c_address`** - Found in: `tpch.yaml`
+- **`customer_c_city`** - Found in: `ch_benchmark.yaml`
+- **`customer_c_comment`** - Found in: `tpch.yaml`
+- **`customer_c_custkey`** - Found in: `tpch.yaml`
+- **`customer_c_d_id`** - Found in: `ch_benchmark.yaml`
+- **`customer_c_id`** - Found in: `ch_benchmark.yaml`
+- **`customer_c_last`** - Found in: `ch_benchmark.yaml`
+- **`customer_c_name`** - Found in: `tpch.yaml`
+- **`customer_c_nationkey`** - Found in: `tpch.yaml`
+- **`customer_c_phone`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`customer_c_state`** - Found in: `ch_benchmark.yaml`
+- **`customer_c_w_id`** - Found in: `ch_benchmark.yaml`
+- **`customer_name`** - Found in: `lateral_subquery.yaml`
+
+### D
+
+- **`DateTrunc`** - Found in: `temporal_filter.yaml`
+- **`Decimal`** - Found in: `index_selection.yaml`, `union.yaml`
+- **`Deduplication`** - Found in: `over_window_function.yaml`
+- **`DynamicFilterLeft`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 3 more)
+- **`DynamicFilterRight`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 3 more)
+- **`d_city`** - Found in: `ch_benchmark.yaml`
+- **`d_id`** - Found in: `ch_benchmark.yaml`
+- **`d_name`** - Found in: `ch_benchmark.yaml`
+- **`d_next_o_id`** - Found in: `ch_benchmark.yaml`
+- **`d_state`** - Found in: `ch_benchmark.yaml`
+- **`d_tax`** - Found in: `ch_benchmark.yaml`
+- **`d_w_id`** - Found in: `ch_benchmark.yaml`
+- **`d_ytd`** - Found in: `ch_benchmark.yaml`
+- **`d_zip`** - Found in: `ch_benchmark.yaml`
+- **`date_time`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `agg.yaml`, `nexmark.yaml` (and 4 more)
+- **`date_timea`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`date_timeb`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`date_trunc`** - Found in: `temporal_filter.yaml`
+- **`dedup_cols`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `subquery_expr_correlated.yaml`, `distinct_on.yaml`, `nexmark_source.yaml` (and 3 more)
+- **`demo_db`** - Found in: `sink.yaml`
+- **`dense_rank`** - Found in: `over_window_function.yaml`
+- **`dev_id`** - Found in: `lateral_subquery.yaml`
+- **`dict`** - Found in: `common_table_expressions.yaml`
+- **`dim1`** - Found in: `backfill.yaml`
+- **`dim2`** - Found in: `backfill.yaml`
+- **`dim3`** - Found in: `backfill.yaml`
+- **`dim4`** - Found in: `backfill.yaml`
+- **`disallowed`** - Found in: `project_set.yaml`
+- **`distinct`** - Found in: `ch_benchmark.yaml`
+- **`distinct_b_num`** - Found in: `agg.yaml`
+- **`distinct_c_sum`** - Found in: `agg.yaml`
+- **`district`** - Found in: `ch_benchmark.yaml`
+- **`downstream_pk`** - Found in: `sink.yaml`, `sink_into_table.yaml`
+- **`downstream_pk_same_with_upstream`** - Found in: `sink.yaml`
+
+### E
+
+- **`ELSE`** - Found in: `nexmark_watermark.yaml`
+- **`EXCEPT`** - Found in: `nexmark.yaml`
+- **`EXISTS`** - Found in: `basic_query.yaml`, `subquery_expr.yaml`, `agg.yaml`, `common_table_expressions.yaml`, `subquery.yaml`
+- **`EowcOverWindow`** - Found in: `emit_on_window_close.yaml`
+- **`Extract`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `generate_series_with_now.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 5 more)
+- **`e_ts`** - Found in: `lateral_subquery.yaml`
+- **`email_address`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`enable_join_ordering`** - Found in: `join_ordering.yaml`
+- **`enable_share_plan`** - Found in: `share.yaml`
+- **`eowc_stream_dist_plan`** - Found in: `emit_on_window_close.yaml`
+- **`eowc_stream_error`** - Found in: `nexmark_watermark.yaml`, `emit_on_window_close.yaml`
+- **`eowc_stream_plan`** - Found in: `watermark_group.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `over_window_function.yaml`
+- **`equal`** - Found in: `expr.yaml`
+- **`errors`** - Found in: `subquery_expr.yaml`, `agg.yaml`, `cast.yaml`, `subquery.yaml`, `struct_field_access.yaml` (and 4 more)
+- **`ev_class`** - Found in: `dbeaver.yaml`
+- **`event_time`** - Found in: `watermark_group.yaml`
+- **`event_type`** - Found in: `nexmark_temporal_filter.yaml`, `nexmark_watermark.yaml`
+- **`except`** - Found in: `mv_column_name.yaml`, `select_except.yaml`, `except.yaml`
+- **`exchange_info`** - Found in: `explain.yaml`
+- **`exists`** - Found in: `basic_query.yaml`, `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `subquery_expr.yaml`, `agg.yaml` (and 9 more)
+- **`explain`** - Found in: `sink.yaml`, `explain.yaml`, `explain_yaml_format.yaml`, `backfill.yaml`, `explain_dot_format.yaml` (and 4 more)
+- **`explain_output`** - Found in: `generated_columns.yaml`, `sink.yaml`, `explain.yaml`, `explain_yaml_format.yaml`, `backfill.yaml` (and 11 more)
+- **`expr1`** - Found in: `nexmark_source_kafka.yaml`, `order_by.yaml`, `agg.yaml`, `temporal_join.yaml`, `nexmark.yaml` (and 4 more)
+- **`expr10`** - Found in: `nexmark_temporal_filter.yaml`
+- **`expr10018`** - Found in: `nexmark.yaml`
+- **`expr2`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 3 more)
+- **`expr3`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`expr4`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`expr5`** - Found in: `nexmark_temporal_filter.yaml`, `nexmark_watermark.yaml`
+- **`expr6`** - Found in: `nexmark_temporal_filter.yaml`, `nexmark_watermark.yaml`
+- **`expr7`** - Found in: `nexmark_temporal_filter.yaml`, `nexmark_watermark.yaml`
+- **`expr8`** - Found in: `nexmark_temporal_filter.yaml`, `nexmark_watermark.yaml`
+- **`expr9`** - Found in: `nexmark_temporal_filter.yaml`
+- **`expr_a`** - Found in: `predicate_pushdown.yaml`
+- **`expr_b`** - Found in: `predicate_pushdown.yaml`
+- **`expression`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark_source.yaml`, `mv_column_name.yaml`, `nexmark_watermark.yaml`
+- **`extract`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `generate_series_with_now.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 7 more)
+- **`extreme_on_single`** - Found in: `stream_dist_agg.yaml`
+
+### F
+
+- **`FILTER`** - Found in: `project_set.yaml`, `subquery_expr_correlated.yaml`, `agg.yaml`, `cast.yaml`, `over_window_function.yaml` (and 1 more)
+- **`FROM`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `jsonb_in_stream_key.yaml`, `lateral_subquery.yaml` (and 9 more)
+- **`Field`** - Found in: `nexmark_temporal_filter.yaml`, `subquery_expr_correlated.yaml`, `struct_field_access.yaml`, `nexmark_watermark.yaml`, `struct_query.yaml` (and 2 more)
+- **`Format`** - Found in: `format.yaml`
+- **`Foundation`** - Found in: `over_window_function.yaml`
+- **`FullOuter`** - Found in: `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `join.yaml`
+- **`fact1`** - Found in: `backfill.yaml`
+- **`fact2`** - Found in: `backfill.yaml`
+- **`fact3`** - Found in: `backfill.yaml`
+- **`fact4`** - Found in: `backfill.yaml`
+- **`feature_request`** - Found in: `project_set.yaml`, `intersect.yaml`, `types.yaml`, `basic_query.yaml`, `limit.yaml` (and 5 more)
+- **`field`** - Found in: `cast.yaml`
+- **`field_five`** - Found in: `distinct_on.yaml`
+- **`field_four`** - Found in: `distinct_on.yaml`
+- **`field_one`** - Found in: `distinct_on.yaml`
+- **`field_three`** - Found in: `distinct_on.yaml`
+- **`field_two`** - Found in: `distinct_on.yaml`
+- **`filter`** - Found in: `nexmark_source_kafka.yaml`, `project_set.yaml`, `subquery_expr_correlated.yaml`, `lateral_subquery.yaml`, `agg.yaml` (and 7 more)
+- **`first_name`** - Found in: `index_selection.yaml`
+- **`first_value`** - Found in: `agg.yaml`, `emit_on_window_close.yaml`, `over_window_function.yaml`
+- **`flag`** - Found in: `grouping_sets.yaml`
+- **`float`** - Found in: `types.yaml`
+- **`foo`** - Found in: `with_ordinality.yaml`
+- **`for`** - Found in: `temporal_join.yaml`, `nested_loop_temporal_join.yaml`
+- **`force_append_only`** - Found in: `sink.yaml`
+- **`force_share_source_for_self_join`** - Found in: `share.yaml`
+- **`format`** - Found in: `explain_yaml_format.yaml`, `explain_dot_format.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml`, `format.yaml`
+- **`from`** - Found in: `watermark_group.yaml`, `project_set.yaml`, `intersect.yaml`, `subquery_expr_correlated.yaml`, `backfill.yaml` (and 15 more)
+- **`full_connected_join`** - Found in: `bushy_join.yaml`
+
+### G
+
+- **`GROUP`** - Found in: `explain_yaml_format.yaml`, `explain_dot_format.yaml`, `agg.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml`
+- **`GenerateSeries`** - Found in: `project_set.yaml`, `basic_query.yaml`, `agg.yaml`, `generate_series_with_now.yaml`, `subquery.yaml` (and 2 more)
+- **`GlobalApproxPercentileBucketState`** - Found in: `explain_dot_format.yaml`
+- **`GlobalApproxPercentileCountState`** - Found in: `explain_dot_format.yaml`
+- **`Greatest`** - Found in: `agg.yaml`, `cse_expr.yaml`, `over_window_function.yaml`
+- **`GroupBy`** - Found in: `expr.yaml`
+- **`general_add`** - Found in: `range_scan.yaml`
+- **`general_div`** - Found in: `expr.yaml`, `range_scan.yaml`
+- **`generate_series`** - Found in: `project_set.yaml`, `basic_query.yaml`, `agg.yaml`, `generate_series_with_now.yaml`, `subquery.yaml` (and 2 more)
+- **`group`** - Found in: `agg.yaml`
+- **`group_key`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `stream_dist_agg.yaml` (and 46 more)
+- **`grouping`** - Found in: `grouping_sets.yaml`
+- **`grp_col`** - Found in: `agg.yaml`
+
+### H
+
+- **`HOP`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `agg.yaml`, `nexmark.yaml` (and 2 more)
+- **`Hash`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml` (and 14 more)
+- **`HashAggState`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `intersect.yaml`, `share.yaml` (and 10 more)
+- **`HashJoinDegreeLeft`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `intersect.yaml`, `share.yaml`, `distribution_derive.yaml` (and 9 more)
+- **`HashJoinDegreeRight`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `intersect.yaml`, `share.yaml`, `distribution_derive.yaml` (and 9 more)
+- **`HashJoinLeft`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `intersect.yaml`, `share.yaml`, `distribution_derive.yaml` (and 9 more)
+- **`HashJoinRight`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `intersect.yaml`, `share.yaml`, `distribution_derive.yaml` (and 9 more)
+- **`HashShard`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 66 more)
+- **`h_amount`** - Found in: `ch_benchmark.yaml`
+- **`h_c_d_id`** - Found in: `ch_benchmark.yaml`
+- **`h_c_id`** - Found in: `ch_benchmark.yaml`
+- **`h_c_w_id`** - Found in: `ch_benchmark.yaml`
+- **`h_d_id`** - Found in: `ch_benchmark.yaml`
+- **`h_data`** - Found in: `ch_benchmark.yaml`
+- **`h_date`** - Found in: `ch_benchmark.yaml`
+- **`h_w_id`** - Found in: `ch_benchmark.yaml`
+- **`has`** - Found in: `subquery.yaml`
+- **`hash_agg`** - Found in: `agg.yaml`
+- **`having`** - Found in: `over_window_function.yaml`
+- **`high_line_count`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`history`** - Found in: `ch_benchmark.yaml`
+- **`hop`** - Found in: `watermark_group.yaml`, `predicate_pushdown.yaml`, `distribution_derive.yaml`, `subquery.yaml`, `time_window.yaml` (and 2 more)
+
+### I
+
+- **`IcebergTransform`** - Found in: `sink.yaml`
+- **`IgnoreConflict`** - Found in: `explain.yaml`
+- **`InputRef`** - Found in: `range_scan.yaml`
+- **`Int16`** - Found in: `range_scan.yaml`
+- **`Int32`** - Found in: `basic_query.yaml`, `order_by.yaml`, `rw_timestamp.yaml`, `row_filter.yaml`, `agg.yaml` (and 5 more)
+- **`Int64`** - Found in: `grouping_sets.yaml`, `index_selection.yaml`, `union.yaml`, `subquery.yaml`, `range_scan.yaml`
+- **`IntegerRange`** - Found in: `subquery.yaml`
+- **`IsDistinctFrom`** - Found in: `subquery_expr_correlated.yaml`, `expr.yaml`
+- **`IsNotDistinctFrom`** - Found in: `intersect.yaml`, `subquery_expr_correlated.yaml`, `subquery.yaml`, `except.yaml`, `expr.yaml`
+- **`IsNotNull`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `basic_query.yaml`, `subquery_expr_correlated.yaml` (and 22 more)
+- **`IsNotTrue`** - Found in: `basic_query.yaml`
+- **`IsNull`** - Found in: `predicate_pushdown.yaml`, `mv_column_name.yaml`, `temporal_filter.yaml`
+- **`IsTrue`** - Found in: `mv_column_name.yaml`
+- **`i_data`** - Found in: `ch_benchmark.yaml`
+- **`i_id`** - Found in: `ch_benchmark.yaml`
+- **`i_im_id`** - Found in: `ch_benchmark.yaml`
+- **`i_name`** - Found in: `ch_benchmark.yaml`
+- **`i_price`** - Found in: `ch_benchmark.yaml`
+- **`id2`** - Found in: `temporal_join.yaml`
+- **`id3`** - Found in: `temporal_join.yaml`
+- **`idx_asc`** - Found in: `agg.yaml`
+- **`idx_desc`** - Found in: `agg.yaml`
+- **`include`** - Found in: `stream_dist_agg.yaml`, `distribution_derive.yaml`, `index_selection.yaml`, `batch_dist_agg.yaml`, `time_window.yaml` (and 2 more)
+- **`index`** - Found in: `temporal_join.yaml`
+- **`information_schema`** - Found in: `subquery.yaml`
+- **`initial_bid`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 2 more)
+- **`input_expr`** - Found in: `temporal_filter.yaml`, `expr.yaml`
+- **`inside`** - Found in: `project_set.yaml`, `agg.yaml`
+- **`integer`** - Found in: `array.yaml`
+- **`integers`** - Found in: `agg.yaml`, `subquery.yaml`
+- **`internal_last_seen_value`** - Found in: `intersect.yaml`, `subquery_expr_correlated.yaml`, `agg.yaml`, `topn.yaml`, `nexmark.yaml` (and 3 more)
+- **`intersect`** - Found in: `intersect.yaml`
+- **`is_hidden`** - Found in: `dbeaver.yaml`
+- **`is_null`** - Found in: `mv_column_name.yaml`
+- **`is_super`** - Found in: `subquery_expr_correlated.yaml`
+- **`is_true`** - Found in: `mv_column_name.yaml`
+- **`item`** - Found in: `ch_benchmark.yaml`
+- **`item_i_data`** - Found in: `ch_benchmark.yaml`
+- **`item_i_id`** - Found in: `ch_benchmark.yaml`
+- **`item_i_name`** - Found in: `ch_benchmark.yaml`
+- **`item_i_price`** - Found in: `ch_benchmark.yaml`
+- **`item_name`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 2 more)
+- **`items_sold`** - Found in: `grouping_sets.yaml`
+
+### J
+
+- **`JOIN`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `share.yaml`, `nexmark.yaml` (and 4 more)
+- **`JsonbAccess`** - Found in: `subquery_expr_correlated.yaml`, `cse_expr.yaml`
+- **`JsonbAccessStr`** - Found in: `index_selection.yaml`
+- **`JsonbArrayElements`** - Found in: `subquery_expr_correlated.yaml`
+- **`JsonbEach`** - Found in: `subquery_expr_correlated.yaml`
+- **`JsonbExists`** - Found in: `subquery_expr_correlated.yaml`
+- **`JsonbPopulateRecord`** - Found in: `expr.yaml`
+- **`JsonbTypeof`** - Found in: `subquery_expr_correlated.yaml`
+- **`join`** - Found in: `watermark_group.yaml`, `basic_query.yaml`, `batch_seq_scan.yaml`, `temporal_join.yaml`, `join_ordering.yaml` (and 2 more)
+- **`jsonb_array_elements`** - Found in: `subquery_expr_correlated.yaml`
+- **`jsonb_each`** - Found in: `subquery_expr_correlated.yaml`
+- **`jsonb_populate_record`** - Found in: `expr.yaml`
+- **`jsonb_typeof`** - Found in: `subquery_expr_correlated.yaml`
+
+### K
+
+- **`KEY`** - Found in: `agg.yaml`, `nexmark.yaml`, `time_window.yaml`, `tpch.yaml`, `ch_benchmark.yaml`
+- **`k_expanded`** - Found in: `subquery.yaml`
+- **`key`** - Found in: `sink.yaml`, `intersect.yaml`, `row_filter.yaml`, `agg.yaml`, `temporal_join.yaml` (and 9 more)
+- **`kv_log_store_epoch`** - Found in: `sink.yaml`
+- **`kv_log_store_row_op`** - Found in: `sink.yaml`
+- **`kv_log_store_seq_id`** - Found in: `sink.yaml`
+- **`kv_log_store_vnode`** - Found in: `sink.yaml`
+
+### L
+
+- **`LATERAL`** - Found in: `lateral_subquery.yaml`
+- **`LHS`** - Found in: `temporal_filter.yaml`
+- **`LeftAnti`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `subquery_expr.yaml` (and 9 more)
+- **`LeftOuter`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `explain_yaml_format.yaml`, `subquery_expr_correlated.yaml`, `backfill.yaml` (and 22 more)
+- **`LeftSemi`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `intersect.yaml`, `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml` (and 14 more)
+- **`Length`** - Found in: `agg.yaml`
+- **`Like`** - Found in: `index_selection.yaml`, `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`List`** - Found in: `project_set.yaml`, `basic_query.yaml`, `subquery_expr_correlated.yaml`, `concat_op_dispatch.yaml`, `array.yaml` (and 7 more)
+- **`LogicalAgg`** - Found in: `nexmark_source_kafka.yaml`, `intersect.yaml`, `explain_yaml_format.yaml`, `subquery_expr_correlated.yaml`, `share.yaml` (and 25 more)
+- **`LogicalApply`** - Found in: `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `subquery_expr.yaml`, `common_table_expressions.yaml`, `subquery.yaml` (and 7 more)
+- **`LogicalCteRef`** - Found in: `recursive_cte.yaml`
+- **`LogicalDedup`** - Found in: `subquery_expr_correlated.yaml`
+- **`LogicalDelete`** - Found in: `delete.yaml`, `update.yaml`
+- **`LogicalExpand`** - Found in: `agg.yaml`
+- **`LogicalFilter`** - Found in: `nexmark_source_kafka.yaml`, `basic_query.yaml`, `logical_scan_predicate_eliminate.yaml`, `subquery_expr_correlated.yaml`, `share.yaml` (and 25 more)
+- **`LogicalHopWindow`** - Found in: `nexmark_source_kafka.yaml`, `share.yaml`, `predicate_pushdown.yaml`, `distribution_derive.yaml`, `nexmark.yaml` (and 5 more)
+- **`LogicalInsert`** - Found in: `array.yaml`, `batch_source.yaml`, `struct_query.yaml`, `insert.yaml`
+- **`LogicalJoin`** - Found in: `nexmark_source_kafka.yaml`, `intersect.yaml`, `explain.yaml`, `subquery_expr_correlated.yaml`, `share.yaml` (and 21 more)
+- **`LogicalKafkaScan`** - Found in: `nexmark_source_kafka.yaml`
+- **`LogicalLimit`** - Found in: `intersect.yaml`, `predicate_pushdown.yaml`, `subquery_expr.yaml`, `limit.yaml`, `union.yaml` (and 1 more)
+- **`LogicalMaxOneRow`** - Found in: `subquery_expr.yaml`, `subquery.yaml`
+- **`LogicalNow`** - Found in: `generate_series_with_now.yaml`
+- **`LogicalOverWindow`** - Found in: `nexmark_source_kafka.yaml`, `topn.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 2 more)
+- **`LogicalProject`** - Found in: `nexmark_source_kafka.yaml`, `intersect.yaml`, `types.yaml`, `basic_query.yaml`, `explain.yaml` (and 49 more)
+- **`LogicalProjectSet`** - Found in: `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `agg.yaml`, `subquery.yaml`, `column_pruning.yaml`
+- **`LogicalRecursiveUnion`** - Found in: `recursive_cte.yaml`
+- **`LogicalScan`** - Found in: `intersect.yaml`, `basic_query.yaml`, `explain.yaml`, `logical_scan_predicate_eliminate.yaml`, `explain_yaml_format.yaml` (and 38 more)
+- **`LogicalShare`** - Found in: `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `agg.yaml`, `distribution_derive.yaml`, `topn.yaml` (and 10 more)
+- **`LogicalSource`** - Found in: `nexmark_source_kafka.yaml`, `explain.yaml`, `share.yaml`, `batch_source.yaml`, `nexmark_source.yaml` (and 4 more)
+- **`LogicalSysScan`** - Found in: `pg_catalog.yaml`, `subquery.yaml`
+- **`LogicalTableFunction`** - Found in: `agg.yaml`, `generate_series_with_now.yaml`
+- **`LogicalUnion`** - Found in: `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `union.yaml`
+- **`LogicalUpdate`** - Found in: `update.yaml`
+- **`LogicalValues`** - Found in: `intersect.yaml`, `types.yaml`, `explain.yaml`, `subquery_expr_correlated.yaml`, `array_access.yaml` (and 19 more)
+- **`Lower`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`l_comment`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_commitdate`** - Found in: `agg.yaml`, `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_discount`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_extendedprice`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_linenumber`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_linestatus`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_orderkey`** - Found in: `agg.yaml`, `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_partkey`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_quantity`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_receiptdate`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_returnflag`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_shipdate`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_shipinstruct`** - Found in: `agg.yaml`, `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_shipmode`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_suppkey`** - Found in: `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_tax`** - Found in: `agg.yaml`, `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`l_year`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`lag`** - Found in: `emit_on_window_close.yaml`, `over_window_function.yaml`, `join.yaml`
+- **`last_name`** - Found in: `index_selection.yaml`
+- **`last_value`** - Found in: `agg.yaml`, `over_window_function.yaml`
+- **`lateral`** - Found in: `lateral_subquery.yaml`, `subquery.yaml`, `join.yaml`
+- **`lead`** - Found in: `over_window_function.yaml`, `join.yaml`
+- **`length`** - Found in: `agg.yaml`, `expr.yaml`
+- **`less_than`** - Found in: `expr.yaml`
+- **`lgroup_key`** - Found in: `explain_dot_format.yaml`
+- **`like`** - Found in: `expr.yaml`
+- **`lineitem`** - Found in: `agg.yaml`, `index_selection.yaml`, `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`lineitem_l_discount`** - Found in: `tpch.yaml`
+- **`lineitem_l_extendedprice`** - Found in: `tpch.yaml`
+- **`lineitem_l_linenumber`** - Found in: `tpch.yaml`
+- **`lineitem_l_linestatus`** - Found in: `tpch.yaml`
+- **`lineitem_l_orderkey`** - Found in: `tpch.yaml`
+- **`lineitem_l_partkey`** - Found in: `tpch.yaml`
+- **`lineitem_l_quantity`** - Found in: `tpch.yaml`
+- **`lineitem_l_returnflag`** - Found in: `tpch.yaml`
+- **`lineitem_l_shipdate`** - Found in: `tpch.yaml`
+- **`lineitem_l_shipmode`** - Found in: `tpch.yaml`
+- **`lineitem_l_suppkey`** - Found in: `tpch.yaml`
+- **`logical_agg`** - Found in: `agg.yaml`
+- **`logical_plan`** - Found in: `nexmark_source_kafka.yaml`, `types.yaml`, `basic_query.yaml`, `logical_scan_predicate_eliminate.yaml`, `subquery_expr_correlated.yaml` (and 39 more)
+- **`low_line_count`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`lower`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`lpercentile_col`** - Found in: `explain_dot_format.yaml`
+- **`lpk_columns`** - Found in: `explain_dot_format.yaml`
+- **`lpk_conflict`** - Found in: `explain_dot_format.yaml`
+- **`lrelative_error`** - Found in: `explain_dot_format.yaml`
+- **`lstream_key`** - Found in: `explain_dot_format.yaml`
+
+### M
+
+- **`MAP`** - Found in: `cast.yaml`
+- **`MAX`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `lateral_subquery.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 1 more)
+- **`MIN`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`MaxBids`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 1 more)
+- **`m_i_id`** - Found in: `ch_benchmark.yaml`
+- **`m_s_quantity`** - Found in: `ch_benchmark.yaml`
+- **`map`** - Found in: `cast.yaml`
+- **`max`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `subquery_expr_correlated.yaml`, `share.yaml` (and 19 more)
+- **`max_num`** - Found in: `distribution_derive.yaml`
+- **`max_one_row`** - Found in: `subquery_expr_correlated.yaml`, `subquery_expr.yaml`, `subquery.yaml`, `tpch.yaml`, `expr.yaml` (and 2 more)
+- **`max_price`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`max_sale`** - Found in: `lateral_subquery.yaml`
+- **`max_sale_customer`** - Found in: `lateral_subquery.yaml`
+- **`max_time`** - Found in: `expr.yaml`
+- **`max_v`** - Found in: `distribution_derive.yaml`, `pk_derive.yaml`
+- **`md5`** - Found in: `expr.yaml`
+- **`message`** - Found in: `cast.yaml`
+- **`message_queue`** - Found in: `create_source.yaml`
+- **`min`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `subquery_expr_correlated.yaml`, `array_access.yaml`, `predicate_pushdown.yaml` (and 14 more)
+- **`min_final`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`min_price`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`min_v`** - Found in: `pk_derive.yaml`
+- **`mkt_share`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`mod`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 1 more)
+- **`mode`** - Found in: `agg.yaml`
+- **`must`** - Found in: `lateral_subquery.yaml`
+- **`must_be_unimplemented_func`** - Found in: `expr.yaml`
+- **`must_output_per_barrier`** - Found in: `agg.yaml`
+- **`mv_idx`** - Found in: `functional_dependency.yaml`
+- **`mv_on_mv_join`** - Found in: `mv_on_mv.yaml`
+
+### N
+
+- **`NOT`** - Found in: `basic_query.yaml`
+- **`NOW`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `generated_columns.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 2 more)
+- **`NUMERIC`** - Found in: `types.yaml`
+- **`Neg`** - Found in: `project_set.yaml`, `time_window.yaml`
+- **`NoCheck`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 60 more)
+- **`NoShuffle`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `distribution_derive.yaml`, `nexmark.yaml` (and 5 more)
+- **`Normalized`** - Found in: `index_selection.yaml`
+- **`Not`** - Found in: `logical_scan_predicate_eliminate.yaml`, `subquery_expr_correlated.yaml`, `subquery.yaml`, `temporal_filter.yaml`, `tpch.yaml` (and 2 more)
+- **`Now`** - Found in: `basic_query.yaml`
+- **`n_comment`** - Found in: `time_window.yaml`, `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`n_name`** - Found in: `time_window.yaml`, `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`n_nationkey`** - Found in: `time_window.yaml`, `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`n_regionkey`** - Found in: `time_window.yaml`, `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`nation`** - Found in: `time_window.yaml`, `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`nation_n_name`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`nation_n_nationkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`nation_n_regionkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`nc_w_id`** - Found in: `ch_benchmark.yaml`
+- **`nested_loop`** - Found in: `temporal_join.yaml`, `nexmark.yaml`, `nested_loop_temporal_join.yaml`, `temporal_filter.yaml`
+- **`new_order`** - Found in: `ch_benchmark.yaml`
+- **`new_order_no_d_id`** - Found in: `ch_benchmark.yaml`
+- **`new_order_no_o_id`** - Found in: `ch_benchmark.yaml`
+- **`new_order_no_w_id`** - Found in: `ch_benchmark.yaml`
+- **`nexmark`** - Found in: `nexmark_temporal_filter.yaml`, `nexmark_watermark.yaml`
+- **`no_d_id`** - Found in: `ch_benchmark.yaml`
+- **`no_o_id`** - Found in: `ch_benchmark.yaml`
+- **`no_shuffle`** - Found in: `generated_columns.yaml`, `explain.yaml`, `temporal_join.yaml`, `nexmark.yaml`, `create_source.yaml` (and 4 more)
+- **`no_w_id`** - Found in: `ch_benchmark.yaml`
+- **`nol_delivery_d`** - Found in: `ch_benchmark.yaml`
+- **`nol_i_id`** - Found in: `ch_benchmark.yaml`
+- **`non_covered_index`** - Found in: `index_selection.yaml`
+- **`non_trivial_optimizable_case`** - Found in: `logical_scan_predicate_eliminate.yaml`
+- **`noop_update_hint`** - Found in: `project_set.yaml`, `intersect.yaml`, `subquery_expr_correlated.yaml`, `share.yaml`, `lateral_subquery.yaml` (and 8 more)
+- **`not`** - Found in: `logical_scan_predicate_eliminate.yaml`
+- **`now`** - Found in: `nexmark_temporal_filter.yaml`, `share.yaml`, `predicate_pushdown.yaml`, `sysinfo_funcs.yaml`, `index_selection.yaml` (and 5 more)
+- **`now_expr`** - Found in: `temporal_filter.yaml`, `expr.yaml`
+- **`null`** - Found in: `insert.yaml`
+- **`nullif`** - Found in: `subquery.yaml`, `expr.yaml`
+- **`numeric`** - Found in: `types.yaml`
+
+### O
+
+- **`OVER`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `jsonb_in_stream_key.yaml`, `limit.yaml`, `agg.yaml` (and 8 more)
+- **`OneSideBound`** - Found in: `index_selection.yaml`
+- **`OverWindow`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`o_all_local`** - Found in: `ch_benchmark.yaml`
+- **`o_c_id`** - Found in: `ch_benchmark.yaml`
+- **`o_carrier_id`** - Found in: `ch_benchmark.yaml`
+- **`o_clerk`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_comment`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_custkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_d_id`** - Found in: `ch_benchmark.yaml`
+- **`o_entry_d`** - Found in: `ch_benchmark.yaml`
+- **`o_id`** - Found in: `ch_benchmark.yaml`
+- **`o_ol_cnt`** - Found in: `ch_benchmark.yaml`
+- **`o_orderdate`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_orderkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_orderpriority`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_orderstatus`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_shippriority`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_totalprice`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`o_w_id`** - Found in: `ch_benchmark.yaml`
+- **`o_year`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`offset_info`** - Found in: `nexmark_temporal_filter.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `watermark.yaml` (and 1 more)
+- **`ol_amount`** - Found in: `ch_benchmark.yaml`
+- **`ol_d_id`** - Found in: `ch_benchmark.yaml`
+- **`ol_delivery_d`** - Found in: `ch_benchmark.yaml`
+- **`ol_dist_info`** - Found in: `ch_benchmark.yaml`
+- **`ol_i_id`** - Found in: `ch_benchmark.yaml`
+- **`ol_number`** - Found in: `ch_benchmark.yaml`
+- **`ol_o_id`** - Found in: `ch_benchmark.yaml`
+- **`ol_quantity`** - Found in: `ch_benchmark.yaml`
+- **`ol_supply_w_id`** - Found in: `ch_benchmark.yaml`
+- **`ol_w_id`** - Found in: `ch_benchmark.yaml`
+- **`optimized_logical_plan_for_batch`** - Found in: `nexmark_source_kafka.yaml`, `intersect.yaml`, `order_by.yaml`, `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml` (and 19 more)
+- **`optimized_logical_plan_for_stream`** - Found in: `subquery_expr_correlated.yaml`, `agg.yaml`, `generate_series_with_now.yaml`, `dynamic_filter.yaml`, `subquery.yaml` (and 1 more)
+- **`optimizer_error`** - Found in: `subquery_expr_correlated.yaml`, `subquery.yaml`
+- **`order_by`** - Found in: `stream_dist_agg.yaml`, `subquery_expr_correlated.yaml`, `lateral_subquery.yaml`, `agg.yaml`, `batch_dist_agg.yaml`
+- **`order_count`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`order_id`** - Found in: `range_scan.yaml`
+- **`order_line`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_amount`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_d_id`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_delivery_d`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_i_id`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_number`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_o_id`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_quantity`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_supply_w_id`** - Found in: `ch_benchmark.yaml`
+- **`order_line_ol_w_id`** - Found in: `ch_benchmark.yaml`
+- **`orders`** - Found in: `tpch.yaml`, `range_scan.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`orders_count`** - Found in: `range_scan.yaml`
+- **`orders_count_by_user`** - Found in: `range_scan.yaml`
+- **`orders_count_by_user_desc`** - Found in: `range_scan.yaml`
+- **`orders_count_by_user_ordered`** - Found in: `range_scan.yaml`
+- **`orders_o_c_id`** - Found in: `ch_benchmark.yaml`
+- **`orders_o_carrier_id`** - Found in: `ch_benchmark.yaml`
+- **`orders_o_custkey`** - Found in: `tpch.yaml`
+- **`orders_o_d_id`** - Found in: `ch_benchmark.yaml`
+- **`orders_o_entry_d`** - Found in: `ch_benchmark.yaml`
+- **`orders_o_id`** - Found in: `ch_benchmark.yaml`
+- **`orders_o_ol_cnt`** - Found in: `ch_benchmark.yaml`
+- **`orders_o_orderdate`** - Found in: `tpch.yaml`
+- **`orders_o_orderkey`** - Found in: `tpch.yaml`
+- **`orders_o_orderpriority`** - Found in: `tpch.yaml`
+- **`orders_o_shippriority`** - Found in: `tpch.yaml`
+- **`orders_o_totalprice`** - Found in: `tpch.yaml`
+- **`orders_o_w_id`** - Found in: `ch_benchmark.yaml`
+- **`output_columns`** - Found in: `subquery_expr_correlated.yaml`, `pk_derive.yaml`, `subquery.yaml`, `column_pruning.yaml`, `tpch.yaml` (and 1 more)
+- **`output_watermarks`** - Found in: `watermark_group.yaml`, `nexmark_temporal_filter.yaml`, `generated_columns.yaml`, `share.yaml`, `predicate_pushdown.yaml` (and 9 more)
+- **`over`** - Found in: `topn.yaml`, `emit_on_window_close.yaml`, `over_window_function.yaml`, `join.yaml`
+- **`own`** - Found in: `insert.yaml`
+
+### P
+
+- **`PROCTIME`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `generated_columns.yaml`, `temporal_join.yaml`, `nexmark.yaml` (and 4 more)
+- **`PgGetUserbyid`** - Found in: `pg_catalog.yaml`, `subquery.yaml`
+- **`PgSleep`** - Found in: `cse_expr.yaml`
+- **`PgTableIsVisible`** - Found in: `subquery.yaml`
+- **`ProjectEliminateRule`** - Found in: `explain.yaml`
+- **`ProjectSet`** - Found in: `subquery.yaml`
+- **`PullUpCorrelatedPredicateAggRule`** - Found in: `subquery_expr_correlated.yaml`
+- **`PushCalculationOfJoinRule`** - Found in: `explain.yaml`
+- **`p_brand`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_comment`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_container`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_mfgr`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_name`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_partkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_retailprice`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_size`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`p_time`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`p_type`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`parent_edges`** - Found in: `explain.yaml`
+- **`part`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`part_p_brand`** - Found in: `tpch.yaml`
+- **`part_p_container`** - Found in: `tpch.yaml`
+- **`part_p_mfgr`** - Found in: `tpch.yaml`
+- **`part_p_partkey`** - Found in: `tpch.yaml`
+- **`part_p_size`** - Found in: `tpch.yaml`
+- **`part_p_type`** - Found in: `tpch.yaml`
+- **`partition_id`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml` (and 2 more)
+- **`partsupp`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`partsupp_ps_availqty`** - Found in: `tpch.yaml`
+- **`partsupp_ps_partkey`** - Found in: `tpch.yaml`
+- **`partsupp_ps_suppkey`** - Found in: `tpch.yaml`
+- **`partsupp_ps_supplycost`** - Found in: `tpch.yaml`
+- **`path_cols`** - Found in: `lateral_subquery.yaml`
+- **`path_idx`** - Found in: `lateral_subquery.yaml`
+- **`path_val`** - Found in: `lateral_subquery.yaml`
+- **`pause_duration_ms`** - Found in: `sink_into_table.yaml`, `delta_join.yaml`, `join.yaml`
+- **`people`** - Found in: `index_selection.yaml`
+- **`people_names`** - Found in: `index_selection.yaml`
+- **`percentile_col`** - Found in: `explain_yaml_format.yaml`, `explain_dot_format.yaml`, `agg.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml`
+- **`percentile_cont`** - Found in: `agg.yaml`
+- **`percentile_disc`** - Found in: `agg.yaml`
+- **`person`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`
+- **`person_city`** - Found in: `nexmark.yaml`
+- **`person_id`** - Found in: `nexmark.yaml`
+- **`person_name`** - Found in: `nexmark.yaml`
+- **`person_state`** - Found in: `nexmark.yaml`
+- **`pg_attrdef`** - Found in: `dbeaver.yaml`
+- **`pg_attribute`** - Found in: `dbeaver.yaml`
+- **`pg_auth_members`** - Found in: `subquery_expr_correlated.yaml`
+- **`pg_cast`** - Found in: `pg_catalog.yaml`
+- **`pg_catalog`** - Found in: `subquery_expr_correlated.yaml`, `sysinfo_funcs.yaml`, `pg_catalog.yaml`, `cast.yaml`, `atlasgo.yaml` (and 1 more)
+- **`pg_class`** - Found in: `subquery.yaml`, `dbeaver.yaml`
+- **`pg_constraint`** - Found in: `dbeaver.yaml`
+- **`pg_depend`** - Found in: `dbeaver.yaml`
+- **`pg_get_expr`** - Found in: `dbeaver.yaml`
+- **`pg_get_userbyid`** - Found in: `pg_catalog.yaml`, `subquery.yaml`
+- **`pg_language`** - Found in: `dbeaver.yaml`
+- **`pg_namespace`** - Found in: `pg_catalog.yaml`, `subquery.yaml`, `dbeaver.yaml`
+- **`pg_proc`** - Found in: `dbeaver.yaml`
+- **`pg_rewrite`** - Found in: `dbeaver.yaml`
+- **`pg_roles`** - Found in: `subquery_expr_correlated.yaml`
+- **`pg_sleep`** - Found in: `cse_expr.yaml`
+- **`pg_table_is_visible`** - Found in: `subquery.yaml`
+- **`pg_teminate_backend`** - Found in: `expr.yaml`
+- **`pg_terminate_backend`** - Found in: `expr.yaml`
+- **`pg_toast`** - Found in: `subquery.yaml`
+- **`pg_trigger`** - Found in: `dbeaver.yaml`
+- **`pg_type`** - Found in: `pg_catalog.yaml`, `atlasgo.yaml`, `dbeaver.yaml`
+- **`pg_typeof`** - Found in: `expr.yaml`
+- **`pk_columns`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 61 more)
+- **`pk_conflict`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 61 more)
+- **`plan_node_id`** - Found in: `explain.yaml`
+- **`plan_node_type`** - Found in: `explain.yaml`
+- **`planner_error`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `order_by.yaml`, `subquery_expr_correlated.yaml` (and 9 more)
+- **`planner_test`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 94 more)
+- **`position`** - Found in: `expr.yaml`
+- **`predicate`** - Found in: `predicate_pushdown.yaml`, `temporal_filter.yaml`
+- **`prev_rule`** - Found in: `over_window_function.yaml`
+- **`primary_key`** - Found in: `sink.yaml`
+- **`proc_time`** - Found in: `watermark_group.yaml`, `generated_columns.yaml`
+- **`proctime`** - Found in: `watermark_group.yaml`, `nexmark_temporal_filter.yaml`, `generated_columns.yaml`, `nexmark.yaml`
+- **`projected_row_id`** - Found in: `project_set.yaml`, `lateral_subquery.yaml`, `subquery.yaml`, `with_ordinality.yaml`, `watermark.yaml` (and 1 more)
+- **`promo_revenue`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`pruning`** - Found in: `functional_dependency.yaml`
+- **`ps_availqty`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`ps_comment`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`ps_partkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`ps_suppkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`ps_supplycost`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+
+### R
+
+- **`RANK`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `limit.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 2 more)
+- **`REGEXP_MATCH`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`ROLLUP`** - Found in: `grouping_sets.yaml`
+- **`ROW`** - Found in: `struct_query.yaml`
+- **`ROW_NUMBER`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 1 more)
+- **`Range`** - Found in: `expr.yaml`
+- **`RegexpCount`** - Found in: `case_when_optimization.yaml`
+- **`RegexpEq`** - Found in: `subquery_expr_correlated.yaml`, `subquery.yaml`
+- **`RegexpMatch`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`RegexpMatches`** - Found in: `subquery.yaml`
+- **`RegexpReplace`** - Found in: `case_when_optimization.yaml`
+- **`Repeat`** - Found in: `subquery_expr.yaml`
+- **`RightOuter`** - Found in: `predicate_pushdown.yaml`, `join.yaml`
+- **`RoundDigit`** - Found in: `tpch_variant.yaml`
+- **`Row`** - Found in: `sink.yaml`, `row_filter.yaml`, `struct_query.yaml`
+- **`r_comment`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`r_name`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`r_regionkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`range`** - Found in: `expr.yaml`
+- **`range_table`** - Found in: `sink.yaml`
+- **`rank`** - Found in: `nexmark_source_kafka.yaml`, `jsonb_in_stream_key.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml` (and 1 more)
+- **`rank_number`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`regexp_count`** - Found in: `case_when_optimization.yaml`
+- **`regexp_matches`** - Found in: `subquery.yaml`
+- **`regexp_replace`** - Found in: `case_when_optimization.yaml`
+- **`region`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`region_r_regionkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`regression`** - Found in: `expr.yaml`
+- **`relation_id`** - Found in: `dbeaver.yaml`
+- **`relative_error`** - Found in: `explain_yaml_format.yaml`, `explain_dot_format.yaml`, `agg.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml`
+- **`repeat`** - Found in: `subquery_expr.yaml`
+- **`replace`** - Found in: `expr.yaml`
+- **`required_columns`** - Found in: `subquery_expr_correlated.yaml`, `pk_derive.yaml`, `subquery.yaml`, `column_pruning.yaml`, `tpch.yaml` (and 1 more)
+- **`result`** - Found in: `join.yaml`
+- **`revenue0`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`revenue1`** - Found in: `ch_benchmark.yaml`
+- **`root_stage_id`** - Found in: `explain.yaml`
+- **`round`** - Found in: `expr.yaml`, `tpch_variant.yaml`
+- **`row`** - Found in: `expr.yaml`
+- **`row_count`** - Found in: `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml`, `share.yaml`, `explain_dot_format.yaml` (and 11 more)
+- **`row_id`** - Found in: `distribution_derive.yaml`, `union.yaml`, `batch_dist_agg.yaml`
+- **`row_id_index`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `generated_columns.yaml`, `explain.yaml`, `share.yaml` (and 9 more)
+- **`row_number`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `agg.yaml`, `topn.yaml`, `nexmark.yaml` (and 5 more)
+- **`rows`** - Found in: `subquery.yaml`
+- **`rw_catalog`** - Found in: `sysinfo_funcs.yaml`, `cast.yaml`
+- **`rw_columns`** - Found in: `dbeaver.yaml`
+- **`rw_schemas`** - Found in: `pg_catalog.yaml`, `subquery.yaml`, `dbeaver.yaml`
+- **`rw_streaming_allow_jsonb_in_stream_key`** - Found in: `jsonb_in_stream_key.yaml`
+- **`rw_streaming_enable_bushy_join`** - Found in: `join_ordering.yaml`
+- **`rw_streaming_enable_delta_join`** - Found in: `distribution_derive.yaml`, `delta_join.yaml`
+- **`rw_users`** - Found in: `subquery_expr_correlated.yaml`
+
+### S
+
+- **`SELECT`** - Found in: `subquery_expr_correlated.yaml`, `atlasgo.yaml`, `subquery.yaml`, `time_window.yaml`
+- **`SESSION`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`SESSION_END`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`SESSION_START`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`SETS`** - Found in: `grouping_sets.yaml`, `subquery.yaml`
+- **`SOME`** - Found in: `expr.yaml`
+- **`SPLIT_PART`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`STRING_AGG`** - Found in: `subquery_expr_correlated.yaml`
+- **`SUM`** - Found in: `order_by.yaml`, `topn.yaml`, `subquery.yaml`, `over_window_function.yaml`
+- **`Serial`** - Found in: `union.yaml`
+- **`SimpleAgg`** - Found in: `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`
+- **`SimpleAggState`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `share.yaml`, `agg.yaml` (and 5 more)
+- **`Some`** - Found in: `cse_expr.yaml`, `expr.yaml`
+- **`SomeShard`** - Found in: `project_set.yaml`, `generated_columns.yaml`, `stream_dist_agg.yaml`, `intersect.yaml`, `basic_query.yaml` (and 51 more)
+- **`SourceBackfill`** - Found in: `nexmark_source_kafka.yaml`
+- **`SplitPart`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`Sqrt`** - Found in: `agg.yaml`, `cse_expr.yaml`, `over_window_function.yaml`
+- **`StreamAppendOnlyDedup`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `distinct_on.yaml`, `nexmark_source.yaml`, `subquery.yaml` (and 2 more)
+- **`StreamAsOfJoin`** - Found in: `asof_join.yaml`
+- **`StreamDeltaJoin`** - Found in: `distribution_derive.yaml`, `delta_join.yaml`
+- **`StreamDml`** - Found in: `generated_columns.yaml`, `explain.yaml`, `create_source.yaml`, `shared_source.yml`, `watermark.yaml`
+- **`StreamDynamicFilter`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `predicate_pushdown.yaml`, `nexmark.yaml` (and 8 more)
+- **`StreamEowcOverWindow`** - Found in: `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `over_window_function.yaml`
+- **`StreamEowcSort`** - Found in: `watermark_group.yaml`, `sink.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `over_window_function.yaml` (and 1 more)
+- **`StreamExchange`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 59 more)
+- **`StreamExpand`** - Found in: `nexmark_source_kafka.yaml`, `grouping_sets.yaml`, `nexmark.yaml`, `nexmark_source.yaml`
+- **`StreamFilter`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `basic_query.yaml` (and 26 more)
+- **`StreamGlobalApproxPercentile`** - Found in: `explain_yaml_format.yaml`, `explain_dot_format.yaml`, `agg.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml`
+- **`StreamHashAgg`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `stream_dist_agg.yaml` (and 32 more)
+- **`StreamHashJoin`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `intersect.yaml` (and 36 more)
+- **`StreamHopWindow`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `agg.yaml` (and 8 more)
+- **`StreamLocalApproxPercentile`** - Found in: `explain_yaml_format.yaml`, `explain_dot_format.yaml`, `agg.yaml`, `explain_xml_format.yaml`, `explain_json_format.yaml`
+- **`StreamMaterialize`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 61 more)
+- **`StreamNoOp`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 3 more)
+- **`StreamNow`** - Found in: `nexmark_temporal_filter.yaml`, `share.yaml`, `predicate_pushdown.yaml`, `generate_series_with_now.yaml`, `temporal_filter.yaml` (and 1 more)
+- **`StreamOverWindow`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `agg.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 4 more)
+- **`StreamProject`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 52 more)
+- **`StreamProjectSet`** - Found in: `project_set.yaml`, `lateral_subquery.yaml`, `subquery.yaml`, `with_ordinality.yaml`, `watermark.yaml` (and 1 more)
+- **`StreamRowIdGen`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `generated_columns.yaml`, `explain.yaml`, `share.yaml` (and 9 more)
+- **`StreamRowMerge`** - Found in: `agg.yaml`
+- **`StreamScan`** - Found in: `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml`, `share.yaml`, `explain_dot_format.yaml` (and 11 more)
+- **`StreamShare`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `backfill.yaml` (and 15 more)
+- **`StreamSimpleAgg`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `share.yaml`, `bushy_join.yaml` (and 15 more)
+- **`StreamSink`** - Found in: `sink.yaml`, `sink_into_table.yaml`, `nexmark.yaml`, `emit_on_window_close.yaml`
+- **`StreamSource`** - Found in: `nexmark_temporal_filter.yaml`, `generated_columns.yaml`, `explain.yaml`, `share.yaml`, `window_join.yaml` (and 7 more)
+- **`StreamSourceScan`** - Found in: `nexmark_source_kafka.yaml`, `shared_source.yml`, `tpch_kafka.yaml`
+- **`StreamStatelessSimpleAgg`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `share.yaml`, `bushy_join.yaml` (and 12 more)
+- **`StreamSyncLogStore`** - Found in: `sink_into_table.yaml`, `delta_join.yaml`, `join.yaml`
+- **`StreamTableScan`** - Found in: `watermark_group.yaml`, `project_set.yaml`, `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml` (and 50 more)
+- **`StreamTemporalJoin`** - Found in: `temporal_join.yaml`, `nexmark.yaml`, `nested_loop_temporal_join.yaml`, `temporal_filter.yaml`
+- **`StreamUnion`** - Found in: `generated_columns.yaml`, `explain.yaml`, `backfill.yaml`, `share.yaml`, `create_source.yaml` (and 4 more)
+- **`StreamValues`** - Found in: `project_set.yaml`, `basic_query.yaml`, `array.yaml`, `limit.yaml`, `agg.yaml` (and 5 more)
+- **`StreamWatermarkFilter`** - Found in: `generated_columns.yaml`, `window_join.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `watermark.yaml`
+- **`StringToArray`** - Found in: `lateral_subquery.yaml`
+- **`Struct`** - Found in: `array.yaml`, `row_filter.yaml`, `agg.yaml`, `struct_query.yaml`, `expr.yaml` (and 1 more)
+- **`StructType`** - Found in: `array.yaml`, `row_filter.yaml`, `agg.yaml`, `struct_query.yaml`, `expr.yaml` (and 1 more)
+- **`Substr`** - Found in: `predicate_pushdown.yaml`, `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`SubtractWithTimeZone`** - Found in: `nexmark_temporal_filter.yaml`, `share.yaml`, `temporal_filter.yaml`, `watermark.yaml`, `expr.yaml`
+- **`s_acctbal`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`s_address`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`s_comment`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`s_data`** - Found in: `ch_benchmark.yaml`
+- **`s_i_id`** - Found in: `ch_benchmark.yaml`
+- **`s_k`** - Found in: `stream_dist_agg.yaml`
+- **`s_name`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`s_nationkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`s_o`** - Found in: `stream_dist_agg.yaml`
+- **`s_order_cnt`** - Found in: `ch_benchmark.yaml`
+- **`s_phone`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`s_quantity`** - Found in: `ch_benchmark.yaml`
+- **`s_remote_cnt`** - Found in: `ch_benchmark.yaml`
+- **`s_s`** - Found in: `stream_dist_agg.yaml`
+- **`s_suppkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`s_v`** - Found in: `stream_dist_agg.yaml`
+- **`s_w_id`** - Found in: `ch_benchmark.yaml`
+- **`s_ytd`** - Found in: `ch_benchmark.yaml`
+- **`salesperson`** - Found in: `lateral_subquery.yaml`
+- **`salesperson_id`** - Found in: `lateral_subquery.yaml`
+- **`sbtest1`** - Found in: `range_scan.yaml`
+- **`scan_range`** - Found in: `range_scan.yaml`
+- **`scan_ranges`** - Found in: `order_by.yaml`, `rw_timestamp.yaml`, `row_filter.yaml`, `agg.yaml`, `index_selection.yaml` (and 3 more)
+- **`search_path`** - Found in: `expr.yaml`
+- **`secret_one`** - Found in: `distinct_on.yaml`
+- **`select`** - Found in: `nexmark_temporal_filter.yaml`, `subquery_expr_correlated.yaml`, `array_access.yaml`, `array.yaml`, `subquery_expr.yaml` (and 4 more)
+- **`select_from_singleton_mv`** - Found in: `singleton.yaml`
+- **`select_from_singleton_mv_join`** - Found in: `singleton.yaml`
+- **`select_from_singleton_mv_join_top_n`** - Found in: `singleton.yaml`
+- **`select_list`** - Found in: `project_set.yaml`, `basic_query.yaml`, `subquery_expr_correlated.yaml`, `predicate_pushdown.yaml`, `lateral_subquery.yaml` (and 7 more)
+- **`self_join`** - Found in: `share.yaml`
+- **`self_join_multiple_edges`** - Found in: `share.yaml`
+- **`self_join_with_temporal_filter_one_side`** - Found in: `share.yaml`
+- **`seller`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`
+- **`session_start`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`session_user`** - Found in: `sysinfo_funcs.yaml`
+- **`set`** - Found in: `update.yaml`
+- **`share_id`** - Found in: `recursive_cte.yaml`
+- **`short_circuit_and_pattern`** - Found in: `short_circuit.yaml`
+- **`short_circuit_and_pattern_with_table`** - Found in: `short_circuit.yaml`
+- **`short_circuit_optimize_time`** - Found in: `short_circuit.yaml`
+- **`short_circuit_or_pattern`** - Found in: `short_circuit.yaml`
+- **`short_circuit_or_pattern_with_table`** - Found in: `short_circuit.yaml`
+- **`should`** - Found in: `time_window.yaml`
+- **`side_input`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`sign`** - Found in: `subquery.yaml`
+- **`sink_decouple`** - Found in: `sink_into_table.yaml`
+- **`sink_plan`** - Found in: `nexmark.yaml`
+- **`size_expanded`** - Found in: `grouping_sets.yaml`
+- **`some`** - Found in: `cse_expr.yaml`
+- **`sort_column`** - Found in: `watermark_group.yaml`, `sink.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `over_window_function.yaml` (and 1 more)
+- **`source_stage_id`** - Found in: `explain.yaml`
+- **`sparse_table`** - Found in: `sink.yaml`
+- **`specifier`** - Found in: `format.yaml`
+- **`sql`** - Found in: `array.yaml`, `lateral_subquery.yaml`, `agg.yaml`, `cse_expr.yaml`, `subquery.yaml`
+- **`src`** - Found in: `backfill.yaml`, `share.yaml`, `union.yaml`, `temporal_filter.yaml`, `join.yaml` (and 1 more)
+- **`src_col`** - Found in: `union.yaml`
+- **`src_id`** - Found in: `lateral_subquery.yaml`
+- **`starttime_c`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `agg.yaml`, `nexmark.yaml` (and 2 more)
+- **`stddev_pop`** - Found in: `agg.yaml`, `cse_expr.yaml`, `over_window_function.yaml`
+- **`stddev_samp`** - Found in: `agg.yaml`, `cse_expr.yaml`, `over_window_function.yaml`
+- **`stock`** - Found in: `ch_benchmark.yaml`
+- **`stock_s_i_id`** - Found in: `ch_benchmark.yaml`
+- **`stock_s_order_cnt`** - Found in: `ch_benchmark.yaml`
+- **`stock_s_quantity`** - Found in: `ch_benchmark.yaml`
+- **`stock_s_w_id`** - Found in: `ch_benchmark.yaml`
+- **`str_parse`** - Found in: `range_scan.yaml`
+- **`stream`** - Found in: `temporal_join.yaml`, `nested_loop_temporal_join.yaml`, `temporal_filter.yaml`
+- **`stream_dist_plan`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `intersect.yaml`, `share.yaml` (and 14 more)
+- **`stream_error`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `rw_timestamp.yaml`, `jsonb_in_stream_key.yaml`, `predicate_pushdown.yaml` (and 15 more)
+- **`stream_key`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `generated_columns.yaml` (and 62 more)
+- **`stream_plan`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `stream_dist_agg.yaml` (and 54 more)
+- **`stream_scan_type`** - Found in: `watermark_group.yaml`, `project_set.yaml`, `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml` (and 45 more)
+- **`streaming_enable_unaligned_join`** - Found in: `delta_join.yaml`, `join.yaml`
+- **`streaming_force_filter_inside_join`** - Found in: `join.yaml`
+- **`streaming_use_shared_source`** - Found in: `shared_source.yml`
+- **`string_agg`** - Found in: `stream_dist_agg.yaml`, `subquery_expr_correlated.yaml`, `subquery_expr.yaml`, `agg.yaml`, `batch_dist_agg.yaml`
+- **`string_agg_on_single`** - Found in: `stream_dist_agg.yaml`
+- **`string_to_array`** - Found in: `lateral_subquery.yaml`, `expr.yaml`
+- **`strings`** - Found in: `subquery_expr_correlated.yaml`
+- **`sub`** - Found in: `agg.yaml`
+- **`subquery`** - Found in: `subquery_expr_correlated.yaml`
+- **`substr`** - Found in: `predicate_pushdown.yaml`, `expr.yaml`, `ch_benchmark.yaml`
+- **`substring`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`sum`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `order_by.yaml`, `subquery_expr_correlated.yaml` (and 23 more)
+- **`sum0`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `stream_dist_agg.yaml`, `share.yaml`, `bushy_join.yaml` (and 17 more)
+- **`sum_amount`** - Found in: `ch_benchmark.yaml`
+- **`sum_base_price`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`sum_c`** - Found in: `agg.yaml`
+- **`sum_charge`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`sum_disc_price`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`sum_on_single`** - Found in: `stream_dist_agg.yaml`
+- **`sum_price`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`sum_profit`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`sum_qty`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`sum_v`** - Found in: `distribution_derive.yaml`
+- **`sum_x`** - Found in: `subquery.yaml`
+- **`supp_nation`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`supplier`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`, `tpch_variant.yaml`
+- **`supplier_cnt`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`supplier_id`** - Found in: `over_window_function.yaml`
+- **`supplier_no`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`supplier_s_acctbal`** - Found in: `tpch.yaml`
+- **`supplier_s_address`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`supplier_s_comment`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`supplier_s_name`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`supplier_s_nationkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`supplier_s_phone`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+- **`supplier_s_suppkey`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`
+
+### T
+
+- **`THEN`** - Found in: `time_window.yaml`, `nexmark_watermark.yaml`
+- **`TO_CHAR`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`TUMBLE`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `distinct_on.yaml`, `nexmark.yaml`, `nexmark_source.yaml` (and 2 more)
+- **`TUMBLE_END`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`TUMBLE_START`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`Tand`** - Found in: `cse_expr.yaml`
+- **`TemporalFilter`** - Found in: `generate_series_with_now.yaml`
+- **`TestRecord`** - Found in: `batch_source.yaml`, `time_window.yaml`, `struct_query.yaml`
+- **`Timestamptz`** - Found in: `index_selection.yaml`
+- **`ToChar`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`Trim`** - Found in: `lateral_subquery.yaml`
+- **`TrivialProjectToValuesRule`** - Found in: `explain.yaml`
+- **`TumbleStart`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `index_selection.yaml`, `distinct_on.yaml` (and 7 more)
+- **`TwoSideBound`** - Found in: `index_selection.yaml`
+- **`t_a`** - Found in: `share.yaml`
+- **`t_b`** - Found in: `emit_on_window_close.yaml`
+- **`t_dst`** - Found in: `join.yaml`
+- **`t_hop`** - Found in: `time_window.yaml`
+- **`t_inner`** - Found in: `subquery.yaml`
+- **`t_k`** - Found in: `stream_dist_agg.yaml`
+- **`t_o`** - Found in: `stream_dist_agg.yaml`
+- **`t_s`** - Found in: `stream_dist_agg.yaml`
+- **`t_src`** - Found in: `join.yaml`
+- **`t_v`** - Found in: `stream_dist_agg.yaml`
+- **`t_x`** - Found in: `agg.yaml`, `over_window_function.yaml`
+- **`t_y`** - Found in: `agg.yaml`, `over_window_function.yaml`
+- **`t_z`** - Found in: `over_window_function.yaml`
+- **`table_for_fixed_now_timestamp`** - Found in: `share.yaml`
+- **`table_function`** - Found in: `agg.yaml`, `generate_series_with_now.yaml`
+- **`tagg_partkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`tand`** - Found in: `cse_expr.yaml`
+- **`tand_exact`** - Found in: `cse_expr.yaml`
+- **`test`** - Found in: `order_by.yaml`, `temporal_join.yaml`, `nested_loop_temporal_join.yaml`, `join.yaml`
+- **`test2`** - Found in: `join.yaml`
+- **`test_table`** - Found in: `index_selection.yaml`
+- **`test_tablf`** - Found in: `index_selection.yaml`
+- **`than`** - Found in: `range_scan.yaml`
+- **`then`** - Found in: `lateral_subquery.yaml`
+- **`then_arm_could_be_expression_pattern`** - Found in: `case_when_optimization.yaml`
+- **`time`** - Found in: `explain.yaml`
+- **`time_col`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `predicate_pushdown.yaml` (and 9 more)
+- **`time_range`** - Found in: `nexmark_source_kafka.yaml`
+- **`time_to_live`** - Found in: `temporal_filter.yaml`
+- **`timestamp`** - Found in: `time_window.yaml`
+- **`tk_k`** - Found in: `stream_dist_agg.yaml`
+- **`tk_o`** - Found in: `stream_dist_agg.yaml`
+- **`tk_s`** - Found in: `stream_dist_agg.yaml`
+- **`tk_v`** - Found in: `stream_dist_agg.yaml`
+- **`tl_partkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`tl_shipdate`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`tl_suppkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`tmod`** - Found in: `ch_benchmark.yaml`
+- **`to_c_id`** - Found in: `ch_benchmark.yaml`
+- **`to_char`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`to_ol_cnt`** - Found in: `ch_benchmark.yaml`
+- **`tol_i_id`** - Found in: `ch_benchmark.yaml`
+- **`torder_line`** - Found in: `ch_benchmark.yaml`
+- **`total_auctions`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`total_bidders`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`total_bids`** - Found in: `nexmark_source_kafka.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `nexmark_watermark.yaml`
+- **`total_count`** - Found in: `explain_dot_format.yaml`
+- **`total_revenue`** - Found in: `tpch.yaml`, `ch_benchmark.yaml`, `tpch_kafka.yaml`
+- **`tp_name`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`tp_partkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`tps_suppkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`trim`** - Found in: `lateral_subquery.yaml`, `expr.yaml`
+- **`ts_address`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`ts_name`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`ts_suppkey`** - Found in: `tpch.yaml`, `tpch_kafka.yaml`
+- **`tsum`** - Found in: `ch_benchmark.yaml`
+- **`tumble`** - Found in: `watermark_group.yaml`, `index_selection.yaml`, `time_window.yaml`, `emit_on_window_close.yaml`, `watermark.yaml`
+- **`type`** - Found in: `struct_query.yaml`
+
+### U
+
+- **`Unnest`** - Found in: `project_set.yaml`, `basic_query.yaml`, `predicate_pushdown.yaml`, `lateral_subquery.yaml`, `agg.yaml` (and 4 more)
+- **`UpstreamHash`** - Found in: `batch_dist_agg.yaml`
+- **`UpstreamHashShard`** - Found in: `watermark_group.yaml`, `project_set.yaml`, `stream_dist_agg.yaml`, `sink.yaml`, `intersect.yaml` (and 54 more)
+- **`UpstreamOnly`** - Found in: `distribution_derive.yaml`, `temporal_join.yaml`, `nexmark.yaml`, `nested_loop_temporal_join.yaml`, `delta_join.yaml` (and 1 more)
+- **`Utf8`** - Found in: `index_selection.yaml`, `table_primary_key.yaml`
+- **`union`** - Found in: `union.yaml`
+- **`unknown`** - Found in: `concat_op_dispatch.yaml`
+- **`unnest`** - Found in: `project_set.yaml`, `basic_query.yaml`, `predicate_pushdown.yaml`, `lateral_subquery.yaml`, `agg.yaml` (and 5 more)
+- **`unnest_2`** - Found in: `with_ordinality.yaml`
+- **`unsupported`** - Found in: `project_set.yaml`
+- **`use_with_built_in_functions_pattern`** - Found in: `case_when_optimization.yaml`
+- **`user_id`** - Found in: `range_scan.yaml`
+- **`using`** - Found in: `distribution_derive.yaml`, `join.yaml`
+
+### V
+
+- **`VALUES`** - Found in: `basic_query.yaml`, `recursive_cte.yaml`, `topn.yaml`, `cse_expr.yaml`, `struct_query.yaml`
+- **`Vnode`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `project_set.yaml`, `stream_dist_agg.yaml`, `order_by.yaml` (and 13 more)
+- **`v_expanded`** - Found in: `subquery.yaml`
+- **`values`** - Found in: `project_set.yaml`, `types.yaml`, `basic_query.yaml`, `array.yaml`, `subquery_expr.yaml` (and 7 more)
+- **`var_pop`** - Found in: `cse_expr.yaml`
+- **`var_samp`** - Found in: `cse_expr.yaml`
+- **`version`** - Found in: `temporal_join.yaml`, `nested_loop_temporal_join.yaml`, `temporal_filter.yaml`
+- **`version1`** - Found in: `temporal_join.yaml`, `nested_loop_temporal_join.yaml`
+- **`version2`** - Found in: `temporal_join.yaml`, `nested_loop_temporal_join.yaml`
+- **`version3`** - Found in: `temporal_join.yaml`
+
+### W
+
+- **`WHEN`** - Found in: `subquery.yaml`, `time_window.yaml`
+- **`WHERE`** - Found in: `lateral_subquery.yaml`, `agg.yaml`, `time_window.yaml`, `range_scan.yaml`
+- **`WITH`** - Found in: `nexmark_temporal_filter.yaml`, `sink.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `shared_source.yml` (and 2 more)
+- **`WatermarkFilter`** - Found in: `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `watermark.yaml`
+- **`w_city`** - Found in: `ch_benchmark.yaml`
+- **`w_id`** - Found in: `ch_benchmark.yaml`
+- **`w_name`** - Found in: `ch_benchmark.yaml`
+- **`w_state`** - Found in: `ch_benchmark.yaml`
+- **`w_tax`** - Found in: `ch_benchmark.yaml`
+- **`w_ytd`** - Found in: `ch_benchmark.yaml`
+- **`w_zip`** - Found in: `ch_benchmark.yaml`
+- **`warehouse`** - Found in: `ch_benchmark.yaml`
+- **`watermark_columns`** - Found in: `watermark_group.yaml`, `generated_columns.yaml`, `predicate_pushdown.yaml`, `window_join.yaml`, `generate_series_with_now.yaml` (and 6 more)
+- **`watermark_descs`** - Found in: `generated_columns.yaml`, `window_join.yaml`, `nexmark_watermark.yaml`, `emit_on_window_close.yaml`, `watermark.yaml`
+- **`where`** - Found in: `basic_query.yaml`, `logical_scan_predicate_eliminate.yaml`, `subquery_expr.yaml`, `row_filter.yaml`, `agg.yaml` (and 7 more)
+- **`window_end`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `predicate_pushdown.yaml`, `distribution_derive.yaml` (and 8 more)
+- **`window_functions`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `agg.yaml`, `topn.yaml`, `nexmark.yaml` (and 6 more)
+- **`window_size`** - Found in: `time_window.yaml`
+- **`window_slide`** - Found in: `time_window.yaml`
+- **`window_start`** - Found in: `watermark_group.yaml`, `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `share.yaml`, `predicate_pushdown.yaml` (and 11 more)
+- **`with`** - Found in: `nexmark_source_kafka.yaml`, `generated_columns.yaml`, `sink.yaml`, `explain.yaml`, `backfill.yaml` (and 10 more)
+- **`with_config_map`** - Found in: `nexmark_source_kafka.yaml`, `agg.yaml`, `nexmark.yaml`, `nexmark_source.yaml`, `shared_source.yml` (and 1 more)
+- **`with_prev`** - Found in: `over_window_function.yaml`
+- **`with_ties`** - Found in: `nexmark_source_kafka.yaml`, `nexmark_temporal_filter.yaml`, `subquery_expr.yaml`, `limit.yaml`, `nexmark.yaml` (and 3 more)
+- **`without`** - Found in: `over_window_function.yaml`
+- **`without_header`** - Found in: `create_source.yaml`
+
+### X
+
+- **`XmlNode`** - Found in: `explain_xml_format.yaml`
+- **`x_expanded`** - Found in: `agg.yaml`
+
+### Y
+
+- **`y_expanded`** - Found in: `agg.yaml`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

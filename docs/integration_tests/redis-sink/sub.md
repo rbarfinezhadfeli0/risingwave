@@ -1,0 +1,142 @@
+# Keyword Index: redis-sink
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 74
+
+## Keywords (A-Z)
+
+### A
+
+- **`append`** - Found in: `sink_check.py`
+
+### B
+
+- **`behavior_type`** - Found in: `create_source.sql`
+- **`bhv_mv`** - Found in: `create_sink.sql`, `create_mv.sql`
+
+### C
+
+- **`c_bigint`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_bigint_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_boolean`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_boolean_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_bytea`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_bytea_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_date`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_date_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_decimal`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_decimal_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_double_precision`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_double_precision_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_integer`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_integer_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_interval`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_interval_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_jsonb`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_jsonb_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_real`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_real_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_smallint`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_smallint_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_struct`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_time`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_time_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_timestamp`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_timestamp_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_timestamptz`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_timestamptz_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_varchar`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`c_varchar_array`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`check_output`** - Found in: `sink_check.py`
+- **`close`** - Found in: `sink_check.py`
+- **`create_mv`** - Found in: `README.md`
+- **`create_sink`** - Found in: `README.md`
+- **`create_source`** - Found in: `README.md`
+
+### D
+
+- **`decode`** - Found in: `sink_check.py`
+
+### E
+
+- **`EventTimestamp`** - Found in: `create_sink.sql`
+- **`event_timestamp`** - Found in: `create_source.sql`, `create_sink.sql`, `create_mv.sql`
+- **`exit`** - Found in: `sink_check.py`
+
+### F
+
+- **`failed_cases`** - Found in: `sink_check.py`
+- **`force_append_only`** - Found in: `create_sink.sql`
+
+### I
+
+- **`int`** - Found in: `sink_check.py`
+
+### J
+
+- **`JSON`** - Found in: `create_sink.sql`
+
+### K
+
+- **`KEY`** - Found in: `create_source.sql`
+- **`key_format`** - Found in: `create_sink.sql`
+
+### L
+
+- **`len`** - Found in: `sink_check.py`
+
+### M
+
+- **`message_queue`** - Found in: `docker-compose.yml`
+
+### P
+
+- **`Popen`** - Found in: `sink_check.py`
+- **`parent_target_id`** - Found in: `create_source.sql`
+- **`parent_target_type`** - Found in: `create_source.sql`
+- **`primary_key`** - Found in: `create_sink.sql`
+- **`print`** - Found in: `sink_check.py`
+
+### R
+
+- **`ROW`** - Found in: `create_source.sql`
+- **`RisingWave`** - Found in: `README.md`
+- **`redis_types`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`redis_types_json_sink`** - Found in: `create_sink.sql`
+- **`redis_types_template_sink`** - Found in: `create_sink.sql`
+
+### S
+
+- **`s_int`** - Found in: `create_source.sql`
+- **`sink_decouple`** - Found in: `create_sink.sql`
+- **`strip`** - Found in: `sink_check.py`
+
+### T
+
+- **`TEMPLATE`** - Found in: `create_sink.sql`
+- **`target_id`** - Found in: `create_source.sql`, `create_sink.sql`, `create_mv.sql`
+- **`target_type`** - Found in: `create_source.sql`
+- **`types_id`** - Found in: `create_source.sql`, `sink_check.py`, `create_sink.sql`
+
+### U
+
+- **`user_behaviors`** - Found in: `create_source.sql`, `create_mv.sql`
+- **`user_id`** - Found in: `create_source.sql`, `sink_check.py`, `create_sink.sql`, `create_mv.sql`
+
+### V
+
+- **`VALUES`** - Found in: `create_source.sql`
+- **`value_format`** - Found in: `create_sink.sql`
+
+### W
+
+- **`WITH`** - Found in: `create_source.sql`, `create_sink.sql`
+- **`wait`** - Found in: `sink_check.py`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

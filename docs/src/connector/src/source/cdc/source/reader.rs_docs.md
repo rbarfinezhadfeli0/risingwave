@@ -1,0 +1,362 @@
+# Documentation: reader.rs
+
+## File Metadata
+- **Path:** `src/connector/src/source/cdc/source/reader.rs`
+- **Type:** .rs
+- **Size:** 9277 characters, 243 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::str::FromStr;
+
+use anyhow::{Context, anyhow};
+use async_trait::async_trait;
+use futures_async_stream::try_stream;
+use itertools::Itertools;
+use prost::Message;
+use risingwave_common::bail;
+use risingwave_common::metrics::GLOBAL_ERROR_METRICS;
+use risingwave_common::util::addr::HostAddr;
+use risingwave_jni_core::jvm_runtime::{JVM, execute_with_jni_env};
+use risingwave_jni_core::{JniReceiverType, OwnedPointer, call_static_method};
+use risingwave_pb::connector_service::{GetEventStreamRequest, GetEventStreamResponse};
+use thiserror_ext::AsReport;
+use tokio::sync::mpsc;
+
+use crate::error::{ConnectorError, ConnectorResult};
+use crate::parser::ParserConfig;
+use crate::source::base::SourceMessage;
+use crate::source::cdc::{CdcProperties, CdcSourceType, CdcSourceTypeTrait, DebeziumCdcSplit};
+use crate::source::{
+    BoxSourceChunkStream, Column, SourceContextRef, SplitId, SplitMetaData, SplitReader,
+    into_chunk_stream,
+};
+
+pub struct CdcSplitReader<T: CdcSourceTypeTrait> {
+    source_id: u64,
+    #[expect(dead_code)]
+    start_offset: Option<String>,
+    // host address of worker node for a Citus cluster
+    #[expect(dead_code)]
+    server_addr: Option<String>,
+    #[expect(dead_code)]
+    conn_props: CdcProperties<T>,
+    #[expect(dead_code)]
+    split_id: SplitId,
+    // whether the full snapshot phase is done
+    #[expect(dead_code)]
+    snapshot_done: bool,
+    parser_config: ParserConfig,
+    source_ctx: SourceContextRef,
+    rx: JniReceiverType<anyhow::Result<GetEventStreamResponse>>,
+}
+
+const DEFAULT_CHANNEL_SIZE: usize = 16;
+
+#[async_trait]
+impl<T: CdcSourceTypeTrait> SplitReader for CdcSplitReader<T> {
+    type Properties = CdcProperties<T>;
+    type Split = DebeziumCdcSplit<T>;
+
+    #[allow(clippy::unused_async)]
+    async fn new(
+        conn_props: CdcProperties<T>,
+        splits: Vec<DebeziumCdcSplit<T>>,
+        parser_config: ParserConfig,
+        source_ctx: SourceContextRef,
+        _columns: Option<Vec<Column>>,
+    ) -> ConnectorResult<Self> {
+        assert_eq!(splits.len(), 1);
+        let split = splits.into_iter().next().unwrap();
+        let split_id = split.id();
+
+        let mut properties = conn_props.properties.clone();
+
+        let mut citus_server_addr = None;
+        // For citus, we need to rewrite the `table.name` to capture sharding tables
+        if matches!(T::source_type(), CdcSourceType::Citus)
+            && let Some(ref citus_split) = split.citus_split
+            && let Some(ref server_addr) = citus_split.server_addr
+        {
+            citus_server_addr = Some(server_addr.clone());
+            let host_addr =
+                HostAddr::from_str(server_addr).context("invalid server address for cdc split")?;
+            properties.insert("hostname".to_owned(), host_addr.host);
+            properties.insert("port".to_owned(), host_addr.port.to_string());
+            // rewrite table name with suffix to capture all shards in the split
+            let mut table_name = properties
+                .remove("table.name")
+                .ok_or_else(|| anyhow!("missing field 'table.name'"))?;
+            table_name.push_str("_[0-9]+");
+            properties.insert("table.name".into(), table_name);
+        }
+
+        let source_id = split.split_id() as u64;
+        let source_type = conn_props.get_source_type_pb();
+        let (tx, mut rx) = mpsc::channel(DEFAULT_CHANNEL_SIZE);
+
+        let jvm = JVM.get_or_init()?;
+        let get_event_stream_request = GetEventStreamRequest {
+            source_id,
+            source_type: source_type as _,
+            start_offset: split.start_offset().clone().unwrap_or_default(),
+            properties,
+            snapshot_done: split.snapshot_done(),
+            is_source_job: conn_props.is_cdc_source_job,
+        };
+
+        std::thread::spawn(move || {
+            execute_with_jni_env(jvm, |env| {
+                let result: anyhow::Result<_> = try {
+                    let get_event_stream_request_bytes = env.byte_array_from_slice(
+                        &Message::encode_to_vec(&get_event_stream_request),
+                    )?;
+                    (env, get_event_stream_request_bytes)
+                };
+
+                let (env, get_event_stream_request_bytes) = match result {
+                    Ok(inner) => inner,
+                    Err(e) => {
+                        let _ = tx.blocking_send(Err(
+                            e.context("err before calling runJniDbzSourceThread")
+                        ));
+                        return Ok(());
+                    }
+                };
+
+                // `runJniDbzSourceThread` will take ownership of `tx`, and release it later in
+                // `Java_com_risingwave_java_binding_Binding_cdcSourceSenderClose` via ref cleaner.
+                let tx: OwnedPointer<_> = tx.into();
+
+                let result = call_static_method!(
+                    env,
+                    {com.risingwave.connector.source.core.JniDbzSourceHandler},
+                    {void runJniDbzSourceThread(byte[] getEventStreamRequestBytes, long channelPtr)},
+                    &get_event_stream_request_bytes,
+                    tx.into_pointer()
+                );
+
+                match result {
+                    Ok(_) => {
+                        tracing::info!(?source_id, "end of jni call runJniDbzSourceThread");
+                    }
+                    Err(e) => {
+                        tracing::error!(?source_id, error = %e.as_report(), "jni call error");
+                    }
+                }
+
+                Ok(())
+            })
+        });
+
+        // wait for the handshake message
+        if let Some(res) = rx.recv().await {
+            let resp: GetEventStreamResponse = res?;
+            let inited = match resp.control {
+                Some(info) => info.handshake_ok,
+                None => {
+                    tracing::error!(?source_id, "handshake message not received. {:?}", resp);
+                    false
+                }
+            };
+            if !inited {
+                bail!(
+                    "failed to start cdc connector.\nHINT: increase `cdc_source_wait_streaming_start_timeout` session variable to a large value and retry."
+                );
+            }
+        }
+        tracing::info!(?source_id, "cdc connector started");
+
+        let instance = match T::source_type() {
+            CdcSourceType::Mysql
+            | CdcSourceType::Postgres
+            | CdcSourceType::Mongodb
+            | CdcSourceType::SqlServer => Self {
+                source_id: split.split_id() as u64,
+                start_offset: split.start_offset().clone(),
+                server_addr: None,
+                conn_props,
+                split_id,
+                snapshot_done: split.snapshot_done(),
+                parser_config,
+                source_ctx,
+                rx,
+            },
+            CdcSourceType::Citus => Self {
+                source_id: split.split_id() as u64,
+                start_offset: split.start_offset().clone(),
+                server_addr: citus_server_addr,
+                conn_props,
+                split_id,
+                snapshot_done: split.snapshot_done(),
+                parser_config,
+                source_ctx,
+                rx,
+            },
+            CdcSourceType::Unspecified => {
+                unreachable!();
+            }
+        };
+        Ok(instance)
+    }
+
+    fn into_stream(self) -> BoxSourceChunkStream {
+        let parser_config = self.parser_config.clone();
+        let source_context = self.source_ctx.clone();
+        into_chunk_stream(self.into_data_stream(), parser_config, source_context)
+    }
+}
+
+impl<T: CdcSourceTypeTrait> CdcSplitReader<T> {
+    #[try_stream(ok = Vec<SourceMessage>, error = ConnectorError)]
+    async fn into_data_stream(self) {
+        let mut rx = self.rx;
+        let source_id = self.source_id.to_string();
+
+        while let Some(result) = rx.recv().await {
+            match result {
+                Ok(GetEventStreamResponse { events, .. }) => {
+                    tracing::trace!("receive {} cdc events ", events.len());
+                    let msgs = events.into_iter().map(SourceMessage::from).collect_vec();
+                    yield msgs;
+                }
+                Err(e) => {
+                    GLOBAL_ERROR_METRICS.user_source_error.report([
+                        "cdc_source".to_owned(),
+                        source_id.clone(),
+                        self.source_ctx.source_name.clone(),
+                        self.source_ctx.fragment_id.to_string(),
+                    ]);
+                    Err(e)?;
+                }
+            }
+        }
+
+        bail!("all senders are dropped");
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`reader.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 243
+- Total characters: 9277
+- Identifiers found: 102
+
+### Extracted Identifiers
+
+The following 102 identifiers were extracted from this file:
+
+- `AsReport`
+- `BoxSourceChunkStream`
+- `CdcProperties`
+- `CdcSourceType`
+- `CdcSourceTypeTrait`
+- `CdcSplitReader`
+- `ConnectorError`
+- `ConnectorResult`
+- `DebeziumCdcSplit`
+- `Err`
+- `FromStr`
+- `GetEventStreamRequest`
+- `GetEventStreamResponse`
+- `HostAddr`
+- `JniDbzSourceHandler`
+- `JniReceiverType`
+- `OwnedPointer`
+- `ParserConfig`
+- `Properties`
+- `RisingWave`
+- `Some`
+- `SourceContextRef`
+- `SourceMessage`
+- `Split`
+- `SplitId`
+- `SplitMetaData`
+- `SplitReader`
+- `SqlServer`
+- `allow`
+- `as_report`
+- `assert_eq`
+- `async_trait`
+- `blocking_send`
+- `byte_array_from_slice`
+- `call_static_method`
+- `cdc_source`
+- `cdc_source_wait_streaming_start_timeout`
+- `channel`
+- `citus_server_addr`
+- `citus_split`
+- `clone`
+- `collect_vec`
+- `conn_props`
+- `connector_service`
+- `context`
+- `dead_code`
+- `encode_to_vec`
+- `execute_with_jni_env`
+- `expect`
+- `fragment_id`
+
+_(... and 52 more)_
+
+## Code Structure
+
+### Functions/Methods (3 found)
+
+- `new()`
+- `into_stream()`
+- `into_data_stream()`
+
+### Types/Classes (1 found)
+
+- `CdcSplitReader`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

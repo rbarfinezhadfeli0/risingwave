@@ -1,0 +1,183 @@
+# Keyword Index: serving
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 103
+
+## Keywords (A-Z)
+
+### A
+
+- **`all`** - Found in: `mod.rs`
+- **`as_ref`** - Found in: `mod.rs`
+
+### B
+
+- **`BatchParallelismChange`** - Found in: `mod.rs`
+- **`batch_parallelism`** - Found in: `mod.rs`
+
+### C
+
+- **`ComputeNode`** - Found in: `mod.rs`
+- **`catalog_controller`** - Found in: `mod.rs`
+- **`channel`** - Found in: `mod.rs`
+- **`clone`** - Found in: `mod.rs`
+- **`cluster_controller`** - Found in: `mod.rs`
+- **`collect`** - Found in: `mod.rs`
+
+### D
+
+- **`default`** - Found in: `mod.rs`
+- **`derive`** - Found in: `mod.rs`
+- **`distribution_type`** - Found in: `mod.rs`
+
+### E
+
+- **`expect`** - Found in: `mod.rs`
+
+### F
+
+- **`FragmentDistributionType`** - Found in: `mod.rs`
+- **`FragmentId`** - Found in: `mod.rs`
+- **`FragmentMappingsDelete`** - Found in: `mod.rs`
+- **`FragmentMappingsUpsert`** - Found in: `mod.rs`
+- **`FragmentParallelismInfo`** - Found in: `mod.rs`
+- **`FragmentWorkerSlotMapping`** - Found in: `mod.rs`
+- **`FragmentWorkerSlotMappings`** - Found in: `mod.rs`
+- **`fetch_serving_infos`** - Found in: `mod.rs`
+- **`filter_map`** - Found in: `mod.rs`
+- **`filtered_streaming_parallelisms`** - Found in: `mod.rs`
+- **`for`** - Found in: `mod.rs`
+- **`frag_id`** - Found in: `mod.rs`
+- **`fragment_id`** - Found in: `mod.rs`
+- **`fragment_ids`** - Found in: `mod.rs`
+
+### G
+
+- **`get`** - Found in: `mod.rs`
+- **`get_params`** - Found in: `mod.rs`
+
+### H
+
+- **`HashMap`** - Found in: `mod.rs`
+
+### I
+
+- **`insert`** - Found in: `mod.rs`
+- **`insert_local_sender`** - Found in: `mod.rs`
+- **`into_iter`** - Found in: `mod.rs`
+- **`is_empty`** - Found in: `mod.rs`
+- **`is_serving`** - Found in: `mod.rs`
+- **`is_some_and`** - Found in: `mod.rs`
+- **`iter`** - Found in: `mod.rs`
+
+### J
+
+- **`JoinHandle`** - Found in: `mod.rs`
+- **`join_handle`** - Found in: `mod.rs`
+
+### K
+
+- **`keys`** - Found in: `mod.rs`
+
+### L
+
+- **`LocalNotification`** - Found in: `mod.rs`
+- **`let`** - Found in: `mod.rs`
+- **`list_active_serving_workers`** - Found in: `mod.rs`
+- **`local_notification_rx`** - Found in: `mod.rs`
+- **`local_notification_tx`** - Found in: `mod.rs`
+
+### M
+
+- **`MetadataManager`** - Found in: `mod.rs`
+- **`map`** - Found in: `mod.rs`
+- **`max_parallelism`** - Found in: `mod.rs`
+- **`max_serving_parallelism`** - Found in: `mod.rs`
+- **`metadata_manager`** - Found in: `mod.rs`
+
+### N
+
+- **`NotificationManagerRef`** - Found in: `mod.rs`
+- **`new_mapping`** - Found in: `mod.rs`
+- **`notification_manager`** - Found in: `mod.rs`
+- **`notify_frontend_without_version`** - Found in: `mod.rs`
+
+### O
+
+- **`old_mapping`** - Found in: `mod.rs`
+- **`on_meta_start`** - Found in: `mod.rs`
+- **`or_else`** - Found in: `mod.rs`
+
+### P
+
+- **`parking_lot`** - Found in: `mod.rs`
+- **`place_vnode`** - Found in: `mod.rs`
+- **`pub`** - Found in: `mod.rs`
+- **`push`** - Found in: `mod.rs`
+
+### R
+
+- **`Returns`** - Found in: `mod.rs`
+- **`RisingWave`** - Found in: `mod.rs`
+- **`RwLock`** - Found in: `mod.rs`
+- **`read`** - Found in: `mod.rs`
+- **`recv`** - Found in: `mod.rs`
+- **`remove`** - Found in: `mod.rs`
+- **`reset`** - Found in: `mod.rs`
+- **`risingwave_common`** - Found in: `mod.rs`
+- **`risingwave_pb`** - Found in: `mod.rs`
+- **`running_fragment_parallelisms`** - Found in: `mod.rs`
+
+### S
+
+- **`ServingVnodeMapping`** - Found in: `mod.rs`
+- **`ServingVnodeMappingRef`** - Found in: `mod.rs`
+- **`ServingWorkerSlotMappings`** - Found in: `mod.rs`
+- **`SessionParamsControllerRef`** - Found in: `mod.rs`
+- **`Some`** - Found in: `mod.rs`
+- **`serving_compute_nodes`** - Found in: `mod.rs`
+- **`serving_vnode_mapping`** - Found in: `mod.rs`
+- **`serving_vnode_mappings`** - Found in: `mod.rs`
+- **`session_params`** - Found in: `mod.rs`
+- **`shutdown_rx`** - Found in: `mod.rs`
+- **`shutdown_tx`** - Found in: `mod.rs`
+- **`spawn`** - Found in: `mod.rs`
+- **`start_serving_vnode_mapping_worker`** - Found in: `mod.rs`
+- **`streaming_parallelisms`** - Found in: `mod.rs`
+- **`subscribe_response`** - Found in: `mod.rs`
+
+### T
+
+- **`table_fragments`** - Found in: `mod.rs`
+- **`to_deleted_fragment_worker_slot_mapping`** - Found in: `mod.rs`
+- **`to_fragment_worker_slot_mapping`** - Found in: `mod.rs`
+- **`to_protobuf`** - Found in: `mod.rs`
+- **`type`** - Found in: `mod.rs`
+
+### U
+
+- **`unbounded_channel`** - Found in: `mod.rs`
+- **`upsert`** - Found in: `mod.rs`
+
+### V
+
+- **`vnode_count`** - Found in: `mod.rs`
+- **`vnode_mapping`** - Found in: `mod.rs`
+- **`vnode_placement`** - Found in: `mod.rs`
+
+### W
+
+- **`WorkerNode`** - Found in: `mod.rs`
+- **`WorkerNodeActivated`** - Found in: `mod.rs`
+- **`WorkerNodeDeleted`** - Found in: `mod.rs`
+- **`WorkerSlotMapping`** - Found in: `mod.rs`
+- **`WorkerType`** - Found in: `mod.rs`
+- **`write`** - Found in: `mod.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

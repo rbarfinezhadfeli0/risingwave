@@ -1,0 +1,143 @@
+# Keywords: convert.rs
+
+## File
+- **Path:** `src/frontend/src/optimizer/plan_node/convert.rs`
+
+## Extracted Keywords
+
+This file contains 84 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`add_rewrite_result`** - Identifier found in this file
+- **`add_to_stream_result`** - Identifier found in this file
+- **`any`** - Identifier found in this file
+#### B
+
+- **`ban_to_batch`** - Identifier found in this file
+- **`ban_to_distributed`** - Identifier found in this file
+- **`ban_to_local`** - Identifier found in this file
+- **`ban_to_stream`** - Identifier found in this file
+#### C
+
+- **`ColIndexMapping`** - Identifier found in this file
+- **`col_change`** - Identifier found in this file
+- **`col_mapping`** - Identifier found in this file
+#### D
+
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`ErrorCode`** - Identifier found in this file
+- **`emit_on_window_close`** - Identifier found in this file
+- **`enforce_if_not_satisfies`** - Identifier found in this file
+#### F
+
+- **`FieldDisplay`** - Identifier found in this file
+- **`first_watermark_group`** - Identifier found in this file
+- **`for_batch_plan_nodes`** - Identifier found in this file
+- **`for_logical_plan_nodes`** - Identifier found in this file
+- **`for_stream_plan_nodes`** - Identifier found in this file
+#### G
+
+- **`get`** - Identifier found in this file
+- **`get_rewrite_result`** - Identifier found in this file
+- **`get_to_stream_result`** - Identifier found in this file
+- **`grouped`** - Identifier found in this file
+#### H
+
+- **`HashMap`** - Identifier found in this file
+#### I
+
+- **`indices`** - Identifier found in this file
+- **`insert`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`is_none`** - Identifier found in this file
+#### K
+
+- **`key`** - Identifier found in this file
+#### L
+
+- **`LogicalProject`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`logical_rewrite_for_stream`** - Identifier found in this file
+#### M
+
+- **`macro_rules`** - Identifier found in this file
+#### N
+
+- **`NotSupported`** - Identifier found in this file
+- **`n_watermark_groups`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_plan_node`** - Identifier found in this file
+- **`new_with_stream_scan_type`** - Identifier found in this file
+- **`next`** - Identifier found in this file
+#### O
+
+- **`OptimizerContextRef`** - Identifier found in this file
+#### P
+
+- **`PlanNodeId`** - Identifier found in this file
+- **`PlanRef`** - Identifier found in this file
+- **`plan_node_id`** - Identifier found in this file
+- **`plan_ref`** - Identifier found in this file
+#### R
+
+- **`RequiredDist`** - Identifier found in this file
+- **`RewriteStreamContext`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`required_dist`** - Identifier found in this file
+- **`required_order`** - Identifier found in this file
+- **`return`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`row_count`** - Identifier found in this file
+#### S
+
+- **`StreamEowcSort`** - Identifier found in this file
+- **`StreamScanType`** - Identifier found in this file
+- **`schema`** - Identifier found in this file
+- **`share_rewrite_map`** - Identifier found in this file
+- **`share_to_stream_map`** - Identifier found in this file
+- **`stream_enforce_eowc_requirement`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+- **`stream_scan_type`** - Identifier found in this file
+#### T
+
+- **`ToBatch`** - Identifier found in this file
+- **`ToDistributedBatch`** - Identifier found in this file
+- **`ToLocalBatch`** - Identifier found in this file
+- **`ToStream`** - Identifier found in this file
+- **`ToStreamContext`** - Identifier found in this file
+- **`to_batch`** - Identifier found in this file
+- **`to_batch_with_order_required`** - Identifier found in this file
+- **`to_distributed`** - Identifier found in this file
+- **`to_distributed_with_required`** - Identifier found in this file
+- **`to_local`** - Identifier found in this file
+- **`to_local_with_order_required`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_stream`** - Identifier found in this file
+- **`to_stream_with_dist_required`** - Identifier found in this file
+- **`try_insert`** - Identifier found in this file
+#### U
+
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`values`** - Identifier found in this file
+#### W
+
+- **`warn_to_user`** - Identifier found in this file
+- **`watermark_col_idx`** - Identifier found in this file
+- **`watermark_columns`** - Identifier found in this file
+- **`watermark_groups`** - Identifier found in this file
+#### Y
+
+- **`you`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,209 @@
+# Documentation: mod.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/planner/mod.rs`
+- **Type:** .rs
+- **Size:** 3012 characters, 109 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::collections::HashMap;
+
+use crate::binder::{BoundStatement, ShareId};
+use crate::error::Result;
+use crate::optimizer::{OptimizerContextRef, PlanRoot};
+
+mod changelog;
+mod delete;
+mod insert;
+mod query;
+mod recursive_union;
+mod relation;
+mod select;
+mod set_expr;
+mod set_operation;
+mod statement;
+mod update;
+mod values;
+pub use query::LIMIT_ALL_COUNT;
+
+use crate::PlanRef;
+
+/// `Planner` converts a bound statement to a [`crate::optimizer::plan_node::PlanNode`] tree
+pub struct Planner {
+    ctx: OptimizerContextRef,
+    /// Mapping of `ShareId` to its share plan.
+    /// The share plan can be a CTE, a source, a view and so on.
+    share_cache: HashMap<ShareId, PlanRef>,
+    /// Plan for stream or batch.
+    plan_for: PlanFor,
+}
+
+#[derive(Debug, Copy, Clone)]
+pub enum PlanFor {
+    Stream,
+    /// Is the `Sink` in iceberg table engine.
+    /// It connects to the table node directly, while external stream jobs may connect to an iceberg source.
+    StreamIcebergEngineInternal,
+    /// Other batch queries, e.g., DML.
+    Batch,
+    /// Batch `SELECT` queries.
+    ///
+    /// ## Special handling
+    ///
+    /// Iceberg engine table will be converted to iceberg source based on this mode.
+    BatchDql,
+}
+
+impl Planner {
+    pub fn new_for_batch_dql(ctx: OptimizerContextRef) -> Planner {
+        Planner {
+            ctx,
+            share_cache: Default::default(),
+            plan_for: PlanFor::BatchDql,
+        }
+    }
+
+    pub fn new_for_batch(ctx: OptimizerContextRef) -> Planner {
+        Planner {
+            ctx,
+            share_cache: Default::default(),
+            plan_for: PlanFor::Batch,
+        }
+    }
+
+    pub fn new_for_stream(ctx: OptimizerContextRef) -> Planner {
+        Planner {
+            ctx,
+            share_cache: Default::default(),
+            plan_for: PlanFor::Stream,
+        }
+    }
+
+    pub fn new_for_iceberg_table_engine_sink(ctx: OptimizerContextRef) -> Planner {
+        Planner {
+            ctx,
+            share_cache: Default::default(),
+            plan_for: PlanFor::StreamIcebergEngineInternal,
+        }
+    }
+
+    /// Plan a [`BoundStatement`]. Need to bind a statement before plan.
+    pub fn plan(&mut self, stmt: BoundStatement) -> Result<PlanRoot> {
+        self.plan_statement(stmt)
+    }
+
+    pub fn ctx(&self) -> OptimizerContextRef {
+        self.ctx.clone()
+    }
+
+    pub fn plan_for(&self) -> PlanFor {
+        self.plan_for
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`mod.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 109
+- Total characters: 3012
+- Identifiers found: 28
+
+### Extracted Identifiers
+
+The following 28 identifiers were extracted from this file:
+
+- `BatchDql`
+- `BoundStatement`
+- `HashMap`
+- `OptimizerContextRef`
+- `PlanFor`
+- `PlanNode`
+- `PlanRef`
+- `PlanRoot`
+- `Planner`
+- `RisingWave`
+- `ShareId`
+- `StreamIcebergEngineInternal`
+- `clone`
+- `ctx`
+- `default`
+- `derive`
+- `new_for_batch`
+- `new_for_batch_dql`
+- `new_for_iceberg_table_engine_sink`
+- `new_for_stream`
+- `plan`
+- `plan_for`
+- `plan_node`
+- `plan_statement`
+- `recursive_union`
+- `set_expr`
+- `set_operation`
+- `share_cache`
+
+## Code Structure
+
+### Functions/Methods (7 found)
+
+- `new_for_batch_dql()`
+- `new_for_batch()`
+- `new_for_stream()`
+- `new_for_iceberg_table_engine_sink()`
+- `plan()`
+- `ctx()`
+- `plan_for()`
+
+### Types/Classes (2 found)
+
+- `Planner`
+- `PlanFor`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

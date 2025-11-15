@@ -1,0 +1,158 @@
+# Documentation: slt-coverage-check.yml
+
+## File Metadata
+- **Path:** `.github/workflows/slt-coverage-check.yml`
+- **Type:** .yml
+- **Size:** 3477 characters, 88 lines
+- **Language:** YML
+
+## Original Source
+
+```yml
+name: SLT Coverage Check
+
+on:
+  pull_request:
+    paths:
+      - "e2e_test/**/*.slt"
+      - "e2e_test/**/*.slt.part"
+      - "ci/scripts/**/*.sh"
+      - "e2e_test/check_slt_coverage.py"
+      - ".github/workflows/slt-coverage-check.yml"
+      - "e2e_test/.coverageignore"
+
+jobs:
+  check-slt-coverage:
+    name: Check SLT Coverage Regression
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout PR branch
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      - name: Get base branch information
+        id: base-branch
+        run: echo "base_ref=${GITHUB_BASE_REF}" >> $GITHUB_OUTPUT
+
+      - name: Make a copy of the coverage script
+        run: |
+          cp e2e_test/check_slt_coverage.py /tmp/check_slt_coverage.py
+
+      - name: Check out PR base commit for comparison
+        run: |
+          git fetch origin ${{ github.event.pull_request.base.sha }}
+          git checkout FETCH_HEAD
+
+      - name: Run SLT coverage check on base branch
+        id: base-coverage
+        run: |
+          python /tmp/check_slt_coverage.py -d --output base_coverage.json
+          echo "Base branch uncovered files: $(jq '.uncovered_files_count' base_coverage.json)"
+
+      - name: Check out PR branch
+        run: git checkout ${{ github.event.pull_request.head.sha }}
+
+      - name: Run SLT coverage check on PR branch
+        id: pr-coverage
+        run: |
+          python /tmp/check_slt_coverage.py -d --output pr_coverage.json
+          echo "PR branch uncovered files: $(jq '.uncovered_files_count' pr_coverage.json)"
+
+      - name: Check for newly uncovered files
+        id: check-new-uncovered
+        run: |
+          # Get list of uncovered files from both branches
+          jq -r '.uncovered_files[]' pr_coverage.json > pr_uncovered.txt
+          jq -r '.uncovered_files[]' base_coverage.json > base_uncovered.txt
+
+          # Find newly uncovered files (in PR but not in base)
+          echo "Checking for newly uncovered files..."
+          grep -Fxv -f base_uncovered.txt pr_uncovered.txt > newly_uncovered.txt || true
+
+          # Count how many new uncovered files
+          NEW_UNCOVERED_COUNT=$(wc -l < newly_uncovered.txt | tr -d ' ')
+
+          if [[ $NEW_UNCOVERED_COUNT -gt 0 ]]; then
+            echo "::error::SLT Coverage regression detected! PR added $NEW_UNCOVERED_COUNT new uncovered test file(s)."
+            echo 'Please either add lines to execute these files in a script located under `ci/scripts`, or include them in other SLT files if they are partial files (ending with `.slt.part`).'
+            echo 'If you believe this is a false positive, you can add lines to `e2e_test/.coverageignore` to ignore these files. See `e2e_test/README.md` for more information.'
+            echo ""
+            echo "Newly uncovered SLT files:"
+            cat newly_uncovered.txt
+            exit 1
+          else
+            echo "::notice::No new uncovered SLT files detected. Good job!"
+
+            # Just for informational purposes, calculate overall difference
+            BASE_UNCOVERED=$(jq '.uncovered_files_count' base_coverage.json)
+            PR_UNCOVERED=$(jq '.uncovered_files_count' pr_coverage.json)
+            DIFF=$((PR_UNCOVERED - BASE_UNCOVERED))
+
+            if [[ $DIFF -lt 0 ]]; then
+              echo "::notice::Overall coverage improved by $((-DIFF)) files."
+            elif [[ $DIFF -eq 0 ]]; then
+              echo "::notice::Total uncovered file count unchanged."
+            fi
+          fi
+
+```
+
+## High-Level Overview
+
+This file (`slt-coverage-check.yml`) is part of the RisingWave repository.
+
+### YAML Configuration
+
+This is a YAML configuration file. YAML is a human-friendly data serialization standard.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 88
+- Total characters: 3477
+- Identifiers found: 12
+
+### Extracted Identifiers
+
+The following 12 identifiers were extracted from this file:
+
+- `base_coverage`
+- `base_ref`
+- `base_uncovered`
+- `check_slt_coverage`
+- `file`
+- `files`
+- `newly_uncovered`
+- `pr_coverage`
+- `pr_uncovered`
+- `pull_request`
+- `uncovered_files`
+- `uncovered_files_count`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

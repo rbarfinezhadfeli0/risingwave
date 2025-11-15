@@ -1,0 +1,288 @@
+# Documentation: dml_on_target.slt
+
+## File Metadata
+- **Path:** `e2e_test/sink/sink_into_table/dml_on_target.slt`
+- **Type:** .slt
+- **Size:** 3610 characters, 225 lines
+- **Language:** SLT
+
+## Original Source
+
+```slt
+statement ok
+SET RW_IMPLICIT_FLUSH TO true;
+
+# "nao" means non append only
+# "npk" means no primary key
+
+statement ok
+create table t_nao_npk (k int, v1 int, v2 int);
+
+statement ok
+create table t_ao_npk (k int, v1 int, v2 int) APPEND ONLY;
+
+statement ok
+create table t_nao_pk (k int, v1 int, v2 int, primary key(k));
+
+statement ok
+create table t_ao_source (k int, v1 int, v2 int) APPEND ONLY;
+
+statement ok
+create table t_nao_source (k int, v1 int, v2 int);
+
+# sinks to t_nao_npk
+statement ok
+create sink s1_to_t_nao_npk into t_nao_npk
+as select k, v1, v2
+from t_ao_source
+with (
+    type = 'append-only',
+);
+
+statement error Only append-only sinks can sink to a table without primary keys.
+create sink s2_to_t_nao_npk into t_nao_npk
+as select k, v1, v2
+from t_nao_source;
+
+statement ok
+create sink s2_to_t_nao_npk into t_nao_npk
+as select k, v1, v2
+from t_nao_source
+with (
+    type = 'append-only',
+    force_append_only='true'
+);
+
+# sinks to t_ao_npk
+statement ok
+create sink s1_to_t_ao_npk into t_ao_npk
+as select k, v1, v2
+from t_ao_source
+with (
+    type = 'append-only',
+);
+
+statement error Only append-only sinks can sink to a table without primary keys.
+create sink s2_to_t_ao_npk into t_ao_npk
+as select k, v1, v2
+from t_nao_source;
+
+statement ok
+create sink s2_to_t_ao_npk into t_ao_npk
+as select k, v1, v2
+from t_nao_source
+with (
+    type = 'append-only',
+    force_append_only='true'
+);
+
+# sinks to t_nao_pk
+statement ok
+create sink s1_to_t_nao_pk into t_nao_pk
+as select k, v1, v2
+from t_ao_source
+with (
+    type = 'append-only',
+);
+
+statement ok
+create sink s2_to_t_nao_pk into t_nao_pk
+as select k*10 as k, v1, v2
+from t_nao_source;
+
+statement ok
+create sink s3_to_t_nao_pk into t_nao_pk
+as select k*100 as k, v1, v2
+from t_nao_source
+with (
+    type = 'append-only',
+    force_append_only='true'
+);
+
+statement ok
+insert into t_ao_source values (1, 10, 100);
+
+statement ok
+insert into t_nao_source values (2, 20, 200);
+
+# test on t_ao_npk
+query III rowsort
+SELECT * FROM t_ao_npk;
+----
+1	10	100
+2	20	200
+
+statement ok
+Insert INTO t_ao_npk values (4, 123, 123);
+
+query III rowsort
+SELECT * FROM t_ao_npk;
+----
+1	10	100
+2	20	200
+4	123	123
+
+# test on t_nao_npk
+query III rowsort
+SELECT * FROM t_nao_npk;
+----
+1	10	100
+2	20	200
+
+statement ok
+Insert INTO t_nao_npk values (4, 123, 123);
+
+query III rowsort
+SELECT * FROM t_nao_npk;
+----
+1	10	100
+2	20	200
+4	123	123
+
+statement ok
+update t_nao_npk set v2 = 1000 where v1 = 20;
+
+query III rowsort
+SELECT * FROM t_nao_npk;
+----
+1	10	100
+2	20	1000
+4	123	123
+
+statement ok
+delete from t_nao_npk where k = 2;
+
+query III rowsort
+SELECT * FROM t_nao_npk;
+----
+1	10	100
+4	123	123
+
+# test on t_nao_pk
+query III rowsort
+SELECT * FROM t_nao_pk;
+----
+1	10	100
+20	20	200
+200	20	200
+
+statement ok
+Insert INTO t_nao_pk values (4, 123, 123);
+
+query III rowsort
+SELECT * FROM t_nao_pk;
+----
+1	10	100
+20	20	200
+200	20	200
+4	123	123
+
+statement ok
+update t_nao_pk set v2 = 1000 where v1 = 20;
+
+query III rowsort
+SELECT * FROM t_nao_pk;
+----
+1	10	100
+20	20	1000
+200	20	1000
+4	123	123
+
+statement ok
+delete from t_nao_pk where k = 20;
+
+query III rowsort
+SELECT * FROM t_nao_pk;
+----
+1	10	100
+200	20	1000
+4	123	123
+
+statement ok
+drop sink s3_to_t_nao_pk;
+
+statement ok
+drop sink s2_to_t_nao_pk;
+
+statement ok
+drop sink s1_to_t_nao_pk;
+
+statement ok
+drop sink s2_to_t_ao_npk;
+
+statement ok
+drop sink s1_to_t_ao_npk;
+
+statement ok
+drop sink s2_to_t_nao_npk;
+
+statement ok
+drop sink s1_to_t_nao_npk;
+
+statement ok
+drop table t_ao_source
+
+statement ok
+drop table t_nao_npk
+
+statement ok
+drop table t_ao_npk
+
+statement ok
+drop table t_nao_source
+
+statement ok
+drop table t_nao_pk
+
+```
+
+## High-Level Overview
+
+This file (`dml_on_target.slt`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 225
+- Total characters: 3610
+- Identifiers found: 9
+
+### Extracted Identifiers
+
+The following 9 identifiers were extracted from this file:
+
+- `force_append_only`
+- `key`
+- `t_ao_npk`
+- `t_ao_source`
+- `t_nao_npk`
+- `t_nao_pk`
+- `t_nao_source`
+- `values`
+- `with`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

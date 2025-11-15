@@ -1,0 +1,2731 @@
+# Keyword Index: plan_node
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 2639
+
+## Keywords (A-Z)
+
+### A
+
+- **`AND`** - Found in: `logical_join.rs`
+- **`ActorBuilder`** - Found in: `stream_table_scan.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`Agg`** - Found in: `logical_agg.rs`
+- **`AggCall`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`AggInfo`** - Found in: `logical_agg.rs`
+- **`AggNodeVersion`** - Found in: `stream_stateless_simple_agg.rs`
+- **`AggType`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`Aggregate`** - Found in: `logical_over_window.rs`
+- **`AliasedExpr`** - Found in: `stream_materialized_exprs.rs`
+- **`AlwaysTrue`** - Found in: `batch_iceberg_scan.rs`
+- **`Ambiguous`** - Found in: `utils.rs`
+- **`AnyPlanNodeMeta`** - Found in: `mod.rs`
+- **`AnyShard`** - Found in: `batch_simple_agg.rs`, `stream_stateless_simple_agg.rs`, `stream_exchange.rs`, `logical_agg.rs`, `logical_project.rs`
+- **`AppendOnly`** - Found in: `stream_sink.rs`
+- **`AppendOnlyDedup`** - Found in: `stream_dedup.rs`
+- **`AppendOnlyGroupTopN`** - Found in: `stream_group_topn.rs`
+- **`AppendOnlyTopN`** - Found in: `stream_topn.rs`
+- **`ApplyResult`** - Found in: `logical_scan.rs`
+- **`ApproxCountDistinct`** - Found in: `logical_agg.rs`
+- **`ApproxPercentile`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`
+- **`ArrangementBackfill`** - Found in: `stream_table_scan.rs`, `utils.rs`
+- **`ArrangementInfo`** - Found in: `stream_delta_join.rs`
+- **`Array`** - Found in: `logical_cdc_scan.rs`, `batch_sys_seq_scan.rs`, `stream_watermark_filter.rs`, `logical_sys_scan.rs`, `stream_row_merge.rs` (and 11 more)
+- **`AsOf`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `batch_iceberg_scan.rs`, `stream_asof_join.rs` (and 6 more)
+- **`AsOfInequalityTypeGe`** - Found in: `logical_join.rs`
+- **`AsOfInequalityTypeGt`** - Found in: `logical_join.rs`
+- **`AsOfInequalityTypeLe`** - Found in: `logical_join.rs`
+- **`AsOfInequalityTypeLt`** - Found in: `logical_join.rs`
+- **`AsOfJoin`** - Found in: `mod.rs`, `stream_asof_join.rs`
+- **`AsOfJoinDesc`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_asof_join.rs`, `batch_hash_join.rs`
+- **`AsOfJoinNode`** - Found in: `stream_asof_join.rs`
+- **`AsOfJoinType`** - Found in: `stream_asof_join.rs`
+- **`AsOfType`** - Found in: `utils.rs`
+- **`AsofInner`** - Found in: `logical_join.rs`, `stream_asof_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`AsofLeftOuter`** - Found in: `logical_join.rs`, `stream_asof_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`AzblobFileScan`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`AzblobFileScanNode`** - Found in: `batch_file_scan.rs`
+- **`abs_offset`** - Found in: `logical_over_window.rs`
+- **`account_key`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`account_name`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`actual_expr`** - Found in: `stream_sink.rs`
+- **`add_column`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_now.rs`, `stream_watermark_filter.rs`, `stream_table_scan.rs` (and 10 more)
+- **`add_constant_columns`** - Found in: `logical_multi_join.rs`
+- **`add_edge`** - Found in: `logical_multi_join.rs`
+- **`add_expr`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`add_functional_dependency`** - Found in: `logical_multi_join.rs`
+- **`add_functional_dependency_by_column_indices`** - Found in: `logical_join.rs`, `logical_expand.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_multi_join.rs` (and 2 more)
+- **`add_order_column`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_watermark_filter.rs`, `stream_table_scan.rs`, `stream_sort.rs` (and 8 more)
+- **`add_predicate`** - Found in: `mod.rs`, `predicate_pushdown.rs`
+- **`add_predicate_above`** - Found in: `logical_multi_join.rs`
+- **`add_required_cols`** - Found in: `col_pruning.rs`, `mod.rs`
+- **`add_rewrite_result`** - Found in: `convert.rs`, `logical_share.rs`
+- **`add_row_merge_if_needed`** - Found in: `logical_agg.rs`
+- **`add_share_cache`** - Found in: `col_pruning.rs`, `mod.rs`
+- **`add_share_stream_node`** - Found in: `stream_share.rs`
+- **`add_to_stream_result`** - Found in: `convert.rs`, `logical_share.rs`
+- **`add_which_join_key_to_pk`** - Found in: `logical_join.rs`
+- **`adhoc_to_stream_prost`** - Found in: `stream_table_scan.rs`, `mod.rs`, `stream_share.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`adj_node`** - Found in: `logical_multi_join.rs`
+- **`adj_node_id`** - Found in: `logical_multi_join.rs`
+- **`agg_builder`** - Found in: `logical_agg.rs`
+- **`agg_call`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`, `batch_hash_agg.rs`, `logical_over_window.rs`
+- **`agg_call_columns`** - Found in: `logical_agg.rs`
+- **`agg_call_new`** - Found in: `logical_agg.rs`
+- **`agg_call_pred`** - Found in: `logical_agg.rs`
+- **`agg_call_required_cols`** - Found in: `logical_agg.rs`
+- **`agg_call_states`** - Found in: `stream_hash_agg.rs`, `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`
+- **`agg_calls`** - Found in: `stream_hash_agg.rs`, `batch_simple_agg.rs`, `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`, `logical_agg.rs` (and 2 more)
+- **`agg_input`** - Found in: `logical_union.rs`
+- **`agg_new`** - Found in: `logical_agg.rs`
+- **`agg_plan`** - Found in: `logical_agg.rs`
+- **`agg_states`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`
+- **`agg_type`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`, `logical_over_window.rs`, `utils.rs`
+- **`agg_types`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`all`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `logical_except.rs`, `batch_simple_agg.rs`, `logical_sys_scan.rs` (and 8 more)
+- **`all_cond`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`all_fields`** - Found in: `stream_materialized_exprs.rs`
+- **`all_local_aggs_are_stateless`** - Found in: `logical_agg.rs`
+- **`all_out_cols`** - Found in: `logical_over_window.rs`
+- **`all_output_from_left`** - Found in: `logical_join.rs`
+- **`all_type_eq`** - Found in: `logical_except.rs`, `logical_union.rs`, `logical_intersect.rs`
+- **`all_unique`** - Found in: `logical_over_window.rs`
+- **`allow`** - Found in: `stream_dynamic_filter.rs`, `stream_sink.rs`, `mod.rs`, `logical_multi_join.rs`, `plan_base.rs` (and 2 more)
+- **`always_false`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`always_true`** - Found in: `logical_sys_scan.rs`, `logical_filter.rs`, `logical_scan.rs`, `eq_join_predicate.rs`
+- **`analyze_monotonicity`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`and`** - Found in: `logical_join.rs`, `stream_filter.rs`, `logical_sys_scan.rs`, `logical_filter.rs`, `mod.rs` (and 4 more)
+- **`and_modify`** - Found in: `col_pruning.rs`, `merge_eq_nodes.rs`, `predicate_pushdown.rs`, `logical_union.rs`
+- **`any`** - Found in: `logical_topn.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs` (and 37 more)
+- **`any_order`** - Found in: `batch_limit.rs`
+- **`append`** - Found in: `logical_join.rs`, `logical_multi_join.rs`
+- **`append_only`** - Found in: `logical_topn.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs` (and 39 more)
+- **`apply`** - Found in: `merge_eq_nodes.rs`, `logical_scan.rs`
+- **`apply_left`** - Found in: `logical_apply.rs`
+- **`apply_left_len`** - Found in: `logical_apply.rs`
+- **`apply_right`** - Found in: `logical_apply.rs`
+- **`apply_type`** - Found in: `logical_apply.rs`
+- **`approx_percentile`** - Found in: `stream_simple_agg.rs`, `logical_agg.rs`, `stream_global_approx_percentile.rs`
+- **`approx_percentile_agg_call`** - Found in: `stream_local_approx_percentile.rs`, `logical_agg.rs`, `stream_global_approx_percentile.rs`
+- **`approx_percentile_agg_calls`** - Found in: `logical_agg.rs`
+- **`approx_percentile_col_mapping`** - Found in: `logical_agg.rs`
+- **`approx_percentile_plans`** - Found in: `logical_agg.rs`
+- **`are`** - Found in: `mod.rs`
+- **`args`** - Found in: `logical_agg.rs`
+- **`arrange_key_orders`** - Found in: `stream_delta_join.rs`
+- **`arrange_key_orders_protobuf`** - Found in: `stream_delta_join.rs`
+- **`arrangement_table`** - Found in: `stream_table_scan.rs`
+- **`as_batch_hash_agg`** - Found in: `logical_union.rs`
+- **`as_batch_hash_join`** - Found in: `logical_join.rs`
+- **`as_batch_union`** - Found in: `logical_union.rs`
+- **`as_bushy_tree_join`** - Found in: `logical_multi_join.rs`
+- **`as_comparison_cond`** - Found in: `logical_join.rs`
+- **`as_dependencies`** - Found in: `logical_join.rs`, `logical_expand.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_multi_join.rs` (and 1 more)
+- **`as_deref`** - Found in: `plan_base.rs`
+- **`as_dyn_eq`** - Found in: `mod.rs`
+- **`as_eq_cond`** - Found in: `logical_multi_join.rs`
+- **`as_eq_const`** - Found in: `logical_share.rs`, `logical_multi_join.rs`
+- **`as_expr`** - Found in: `logical_join.rs`
+- **`as_expr_unless_true`** - Found in: `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_dynamic_filter.rs`, `stream_delta_join.rs`, `stream_hash_join.rs` (and 1 more)
+- **`as_float64`** - Found in: `stream_local_approx_percentile.rs`, `logical_agg.rs`, `stream_global_approx_percentile.rs`
+- **`as_function_call`** - Found in: `logical_join.rs`, `logical_filter.rs`, `stream_sink.rs`, `logical_project.rs`
+- **`as_input_ref`** - Found in: `logical_join.rs`, `logical_agg.rs`
+- **`as_int64`** - Found in: `logical_over_window.rs`
+- **`as_logical`** - Found in: `stream_project.rs`, `batch_project.rs`
+- **`as_logical_agg`** - Found in: `logical_agg.rs`
+- **`as_logical_filter`** - Found in: `logical_share.rs`, `logical_filter.rs`, `logical_multi_join.rs`
+- **`as_logical_hop_window`** - Found in: `logical_hop_window.rs`
+- **`as_logical_join`** - Found in: `logical_join.rs`, `logical_share.rs`, `logical_multi_join.rs`, `logical_scan.rs`
+- **`as_logical_project`** - Found in: `logical_filter.rs`, `logical_multi_join.rs`, `logical_agg.rs`, `logical_project.rs`
+- **`as_logical_scan`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `merge_eq_nodes.rs`, `logical_scan.rs`
+- **`as_logical_share`** - Found in: `merge_eq_nodes.rs`, `logical_share.rs`, `mod.rs`
+- **`as_logical_table_function`** - Found in: `batch_table_function.rs`
+- **`as_logical_top_n`** - Found in: `logical_topn.rs`
+- **`as_logical_union`** - Found in: `logical_union.rs`
+- **`as_logical_values`** - Found in: `logical_join.rs`, `stream_values.rs`, `logical_filter.rs`, `logical_values.rs`, `logical_hop_window.rs` (and 3 more)
+- **`as_of`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `batch_iceberg_scan.rs`, `logical_scan.rs` (and 4 more)
+- **`as_of_type`** - Found in: `utils.rs`
+- **`as_or_disjunctions`** - Found in: `logical_share.rs`
+- **`as_plan`** - Found in: `logical_join.rs`
+- **`as_ref`** - Found in: `logical_cdc_scan.rs`, `stream_local_approx_percentile.rs`, `logical_sys_scan.rs`, `stream_table_scan.rs`, `stream_sink.rs` (and 12 more)
+- **`as_reordered_left_deep_join`** - Found in: `logical_multi_join.rs`
+- **`as_slice`** - Found in: `stream_sink.rs`
+- **`as_str`** - Found in: `stream_sink.rs`, `stream_dml.rs`, `stream_cdc_table_scan.rs`
+- **`as_str_name`** - Found in: `logical_join.rs`
+- **`as_stream_cdc_table_scan`** - Found in: `mod.rs`
+- **`as_stream_delta_join`** - Found in: `stream_materialize.rs`
+- **`as_stream_exchange`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`
+- **`as_stream_global_approx_percentile`** - Found in: `logical_agg.rs`
+- **`as_stream_hash_agg`** - Found in: `logical_agg.rs`
+- **`as_stream_hash_join`** - Found in: `logical_join.rs`, `stream_materialize.rs`
+- **`as_stream_now`** - Found in: `utils.rs`
+- **`as_stream_row_merge`** - Found in: `logical_agg.rs`
+- **`as_stream_share`** - Found in: `mod.rs`
+- **`as_stream_simple_agg`** - Found in: `logical_agg.rs`
+- **`as_stream_source`** - Found in: `utils.rs`
+- **`as_stream_source_scan`** - Found in: `mod.rs`, `utils.rs`
+- **`as_stream_table_scan`** - Found in: `stream_temporal_join.rs`, `mod.rs`, `stream_delta_join.rs`, `utils.rs`
+- **`as_stream_temporal_join`** - Found in: `stream_materialize.rs`
+- **`ascending`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `derive.rs`, `stream_watermark_filter.rs`, `stream_table_scan.rs` (and 11 more)
+- **`asof_desc`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_asof_join.rs`, `batch_hash_join.rs`
+- **`asof_join_type`** - Found in: `stream_asof_join.rs`
+- **`assert_eq`** - Found in: `logical_topn.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `derive.rs`, `stream_hash_agg.rs` (and 23 more)
+- **`assert_eq_input_ref`** - Found in: `logical_join.rs`, `logical_filter.rs`, `logical_agg.rs`, `logical_project.rs`
+- **`assert_input_ref`** - Found in: `logical_filter.rs`
+- **`assert_matches`** - Found in: `stream_sink.rs`, `stream_materialize.rs`
+- **`assertions`** - Found in: `stream_sink.rs`
+- **`associated_source_id`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`auto_impl`** - Found in: `stream.rs`, `batch.rs`
+- **`avg_return_type`** - Found in: `logical_agg.rs`
+- **`avoid_duplicate_col_name`** - Found in: `utils.rs`
+- **`azblob_file_scan`** - Found in: `batch_file_scan.rs`
+
+### B
+
+- **`Batch`** - Found in: `mod.rs`, `plan_base.rs`
+- **`BatchDelete`** - Found in: `mod.rs`, `batch_delete.rs`, `logical_delete.rs`
+- **`BatchExchange`** - Found in: `batch_simple_agg.rs`, `batch_limit.rs`, `mod.rs`, `batch_exchange.rs`
+- **`BatchExpand`** - Found in: `logical_expand.rs`, `batch_expand.rs`, `mod.rs`
+- **`BatchExtra`** - Found in: `mod.rs`, `plan_base.rs`
+- **`BatchFileScan`** - Found in: `batch_file_scan.rs`, `mod.rs`, `logical_file_scan.rs`
+- **`BatchFilter`** - Found in: `logical_sys_scan.rs`, `logical_filter.rs`, `mod.rs`, `logical_scan.rs`, `batch_filter.rs`
+- **`BatchGroupTopN`** - Found in: `batch_group_topn.rs`
+- **`BatchHashAgg`** - Found in: `mod.rs`, `logical_agg.rs`, `logical_union.rs`, `batch_hash_agg.rs`
+- **`BatchHashJoin`** - Found in: `logical_join.rs`, `mod.rs`, `batch_hash_join.rs`
+- **`BatchHopWindow`** - Found in: `mod.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`BatchIcebergScan`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`, `mod.rs`
+- **`BatchInsert`** - Found in: `logical_insert.rs`, `batch_insert.rs`, `mod.rs`
+- **`BatchKafkaScan`** - Found in: `mod.rs`, `batch_kafka_scan.rs`, `logical_kafka_scan.rs`
+- **`BatchLimit`** - Found in: `batch_limit.rs`, `batch_topn.rs`, `mod.rs`, `logical_limit.rs`
+- **`BatchLogSeqScan`** - Found in: `mod.rs`, `batch_log_seq_scan.rs`
+- **`BatchLookupJoin`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `mod.rs`
+- **`BatchMaxOneRow`** - Found in: `batch_max_one_row.rs`, `mod.rs`, `logical_max_one_row.rs`
+- **`BatchMySqlQuery`** - Found in: `logical_mysql_query.rs`, `mod.rs`, `batch_mysql_query.rs`
+- **`BatchNestedLoopJoin`** - Found in: `logical_join.rs`, `mod.rs`, `batch_nested_loop_join.rs`
+- **`BatchOverWindow`** - Found in: `batch_over_window.rs`, `mod.rs`, `logical_over_window.rs`
+- **`BatchPlan`** - Found in: `stream_table_scan.rs`
+- **`BatchPlanNode`** - Found in: `stream_table_scan.rs`
+- **`BatchPlanRef`** - Found in: `mod.rs`, `plan_base.rs`, `batch.rs`
+- **`BatchPostgresQuery`** - Found in: `mod.rs`, `logical_postgres_query.rs`, `batch_postgres_query.rs`
+- **`BatchProject`** - Found in: `batch_project_set.rs`, `logical_sys_scan.rs`, `mod.rs`, `logical_scan.rs`, `batch_project.rs` (and 2 more)
+- **`BatchProjectSet`** - Found in: `batch_project_set.rs`, `mod.rs`, `logical_project_set.rs`
+- **`BatchQueryCommittedEpoch`** - Found in: `batch_log_seq_scan.rs`
+- **`BatchQueryEpoch`** - Found in: `batch_log_seq_scan.rs`
+- **`BatchScan`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`
+- **`BatchSeqScan`** - Found in: `batch_simple_agg.rs`, `stream_table_scan.rs`, `mod.rs`, `logical_scan.rs`, `batch_seq_scan.rs`
+- **`BatchSimpleAgg`** - Found in: `batch_simple_agg.rs`, `mod.rs`, `logical_agg.rs`, `utils.rs`
+- **`BatchSort`** - Found in: `mod.rs`, `batch_sort.rs`
+- **`BatchSortAgg`** - Found in: `mod.rs`, `logical_agg.rs`, `batch_sort_agg.rs`
+- **`BatchSource`** - Found in: `mod.rs`, `batch_source.rs`, `logical_source.rs`
+- **`BatchSysSeqScan`** - Found in: `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `mod.rs`
+- **`BatchTableFunction`** - Found in: `batch_table_function.rs`, `mod.rs`
+- **`BatchTopN`** - Found in: `batch_topn.rs`
+- **`BatchUnion`** - Found in: `mod.rs`, `batch_union.rs`, `logical_union.rs`
+- **`BatchUpdate`** - Found in: `mod.rs`, `logical_update.rs`, `batch_update.rs`
+- **`BatchValues`** - Found in: `mod.rs`, `logical_values.rs`, `batch_values.rs`
+- **`BindError`** - Found in: `stream_sink.rs`, `logical_changelog.rs`
+- **`BitAnd`** - Found in: `stream_union.rs`
+- **`Bool`** - Found in: `stream_cdc_table_scan.rs`
+- **`Both`** - Found in: `logical_join.rs`
+- **`Bucket`** - Found in: `stream_sink.rs`
+- **`BuildFragmentGraphState`** - Found in: `stream_eowc_over_window.rs`, `stream_values.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs` (and 37 more)
+- **`Builtin`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`backfill_finished`** - Found in: `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`backfill_progress`** - Found in: `stream_source_scan.rs`
+- **`backfill_rate_limit`** - Found in: `stream_table_scan.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`background_ddl`** - Found in: `stream_sink.rs`, `stream_materialize.rs`
+- **`backup_elem_ids`** - Found in: `mod.rs`
+- **`bail_not_implemented`** - Found in: `logical_topn.rs`, `logical_cte_ref.rs`, `logical_share.rs`, `logical_sys_scan.rs`, `logical_agg.rs` (and 2 more)
+- **`ban_predicate_pushdown`** - Found in: `predicate_pushdown.rs`
+- **`ban_to_batch`** - Found in: `convert.rs`
+- **`ban_to_batch_prost`** - Found in: `to_prost.rs`
+- **`ban_to_distributed`** - Found in: `convert.rs`
+- **`ban_to_local`** - Found in: `convert.rs`
+- **`ban_to_stream`** - Found in: `convert.rs`
+- **`ban_to_stream_prost`** - Found in: `to_prost.rs`
+- **`base_idx`** - Found in: `utils.rs`
+- **`base_plan`** - Found in: `logical_cte_ref.rs`, `logical_multi_join.rs`, `logical_recursive_union.rs`
+- **`batch_agg`** - Found in: `utils.rs`
+- **`batch_delete`** - Found in: `mod.rs`
+- **`batch_enable_lookup_join`** - Found in: `logical_join.rs`
+- **`batch_enable_sort_agg`** - Found in: `logical_agg.rs`
+- **`batch_exchange`** - Found in: `mod.rs`
+- **`batch_expand`** - Found in: `mod.rs`
+- **`batch_file_scan`** - Found in: `mod.rs`
+- **`batch_filter`** - Found in: `mod.rs`
+- **`batch_global_limit`** - Found in: `batch_limit.rs`
+- **`batch_global_topn`** - Found in: `batch_topn.rs`
+- **`batch_group_topn`** - Found in: `mod.rs`
+- **`batch_hash_agg`** - Found in: `mod.rs`
+- **`batch_hash_join`** - Found in: `mod.rs`
+- **`batch_hop_window`** - Found in: `mod.rs`
+- **`batch_iceberg_scan`** - Found in: `batch_iceberg_scan.rs`, `mod.rs`
+- **`batch_insert`** - Found in: `mod.rs`
+- **`batch_join`** - Found in: `logical_join.rs`
+- **`batch_kafka_scan`** - Found in: `mod.rs`
+- **`batch_limit`** - Found in: `batch_topn.rs`, `mod.rs`
+- **`batch_log_seq_scan`** - Found in: `mod.rs`
+- **`batch_lookup_join`** - Found in: `batch_lookup_join.rs`, `mod.rs`
+- **`batch_max_one_row`** - Found in: `mod.rs`
+- **`batch_mysql_query`** - Found in: `mod.rs`
+- **`batch_nested_loop_join`** - Found in: `mod.rs`
+- **`batch_over_window`** - Found in: `mod.rs`
+- **`batch_partial_limit`** - Found in: `batch_limit.rs`, `batch_topn.rs`
+- **`batch_partial_topn`** - Found in: `batch_topn.rs`
+- **`batch_plan`** - Found in: `batch_over_window.rs`, `logical_iceberg_scan.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs` (and 31 more)
+- **`batch_plan_id`** - Found in: `stream_table_scan.rs`
+- **`batch_plan_node`** - Found in: `stream_table_scan.rs`
+- **`batch_postgres_query`** - Found in: `mod.rs`
+- **`batch_project`** - Found in: `mod.rs`, `logical_project.rs`
+- **`batch_project_set`** - Found in: `mod.rs`
+- **`batch_query_epoch`** - Found in: `batch_log_seq_scan.rs`
+- **`batch_seq_scan`** - Found in: `mod.rs`
+- **`batch_simple_agg`** - Found in: `mod.rs`
+- **`batch_sort`** - Found in: `mod.rs`
+- **`batch_sort_agg`** - Found in: `mod.rs`
+- **`batch_source`** - Found in: `mod.rs`
+- **`batch_sys_seq_scan`** - Found in: `mod.rs`
+- **`batch_table_function`** - Found in: `mod.rs`
+- **`batch_topn`** - Found in: `mod.rs`
+- **`batch_union`** - Found in: `mod.rs`, `logical_union.rs`
+- **`batch_update`** - Found in: `mod.rs`
+- **`batch_values`** - Found in: `mod.rs`
+- **`binary_node_type`** - Found in: `plan_tree_node.rs`
+- **`bind_agg`** - Found in: `logical_agg.rs`
+- **`bind_date_time_field`** - Found in: `utils.rs`
+- **`bitand`** - Found in: `stream_union.rs`
+- **`borrow`** - Found in: `logical_share.rs`, `stream_share.rs`
+- **`borrow_mut`** - Found in: `logical_share.rs`
+- **`both_upstream_has_watermark`** - Found in: `stream_hash_join.rs`
+- **`bound_range_str`** - Found in: `utils.rs`
+- **`bounds`** - Found in: `plan_base.rs`
+- **`bucket_id`** - Found in: `stream_local_approx_percentile.rs`, `stream_global_approx_percentile.rs`
+- **`bucket_state_table`** - Found in: `stream_global_approx_percentile.rs`
+- **`bucket_table_builder`** - Found in: `stream_global_approx_percentile.rs`
+- **`buffer_size`** - Found in: `stream_sync_log_store.rs`
+- **`build`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_now.rs`, `stream_watermark_filter.rs`, `stream_table_scan.rs` (and 13 more)
+- **`build_approx_percentile_agg`** - Found in: `logical_agg.rs`
+- **`build_approx_percentile_aggs`** - Found in: `logical_agg.rs`
+- **`build_backfill_state_catalog`** - Found in: `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`build_cdc_filter_expr`** - Found in: `stream_cdc_table_scan.rs`
+- **`build_graph_from_pretty`** - Found in: `mod.rs`
+- **`build_input_proj`** - Found in: `logical_over_window.rs`
+- **`build_input_proj_visitor`** - Found in: `logical_over_window.rs`
+- **`build_state_table`** - Found in: `stream_materialized_exprs.rs`
+- **`builder`** - Found in: `utils.rs`
+
+### C
+
+- **`CdcFilter`** - Found in: `stream_cdc_table_scan.rs`
+- **`CdcFilterNode`** - Found in: `stream_cdc_table_scan.rs`
+- **`CdcScan`** - Found in: `logical_cdc_scan.rs`, `mod.rs`, `stream_cdc_table_scan.rs`
+- **`CdcScanOptions`** - Found in: `logical_cdc_scan.rs`
+- **`CdcTableDesc`** - Found in: `logical_cdc_scan.rs`
+- **`CdcTableScan`** - Found in: `mod.rs`
+- **`ChangeLog`** - Found in: `mod.rs`, `logical_changelog.rs`, `stream_changelog.rs`
+- **`ChangeLogNode`** - Found in: `stream_changelog.rs`
+- **`Changelog`** - Found in: `stream_changelog.rs`
+- **`ChunkBuilder`** - Found in: `logical_join.rs`
+- **`ColIndexMapping`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs` (and 39 more)
+- **`ColIndexMappingRewriteExt`** - Found in: `logical_topn.rs`, `logical_join.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs` (and 15 more)
+- **`ColPrunable`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs` (and 34 more)
+- **`CollectInputRef`** - Found in: `logical_join.rs`
+- **`ColumnCatalog`** - Found in: `derive.rs`, `batch_iceberg_scan.rs`, `stream_sink.rs`, `stream_materialize.rs`, `stream_cdc_table_scan.rs` (and 2 more)
+- **`ColumnDesc`** - Found in: `logical_cdc_scan.rs`, `derive.rs`, `batch_iceberg_scan.rs`, `logical_sys_scan.rs`, `stream_sink.rs` (and 4 more)
+- **`ColumnId`** - Found in: `logical_cdc_scan.rs`, `batch_lookup_join.rs`, `batch_iceberg_scan.rs`, `stream_table_scan.rs`, `stream_sink.rs` (and 5 more)
+- **`ColumnOrder`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `derive.rs`, `logical_agg.rs`, `logical_scan.rs` (and 5 more)
+- **`ColumnPruningContext`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs` (and 33 more)
+- **`Committed`** - Found in: `batch_log_seq_scan.rs`
+- **`ConditionDisplay`** - Found in: `logical_join.rs`, `logical_sys_scan.rs`, `logical_multi_join.rs`, `logical_scan.rs`, `eq_join_predicate.rs` (and 2 more)
+- **`Config`** - Found in: `stream_sink.rs`
+- **`ConflictBehavior`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`ConnectedComponentLabeller`** - Found in: `logical_multi_join.rs`
+- **`Convention`** - Found in: `mod.rs`
+- **`ConventionMarker`** - Found in: `mod.rs`, `plan_base.rs`
+- **`CorrelatedId`** - Found in: `logical_apply.rs`
+- **`CorrelatedInputRef`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`, `logical_apply.rs`
+- **`CountStar`** - Found in: `batch_iceberg_scan.rs`
+- **`Counter`** - Found in: `merge_eq_nodes.rs`
+- **`CreateSharedSource`** - Found in: `logical_source.rs`
+- **`CreateTable`** - Found in: `logical_source.rs`
+- **`CreateType`** - Found in: `stream_sink.rs`, `stream_materialize.rs`, `utils.rs`
+- **`CrossDbSnapshotBackfill`** - Found in: `stream_table_scan.rs`, `logical_scan.rs`, `utils.rs`
+- **`CteRef`** - Found in: `logical_cte_ref.rs`, `mod.rs`
+- **`Cube`** - Found in: `logical_agg.rs`
+- **`CurrentRow`** - Found in: `logical_over_window.rs`
+- **`cache_policy`** - Found in: `stream_over_window.rs`
+- **`cached`** - Found in: `merge_eq_nodes.rs`, `mod.rs`
+- **`calls`** - Found in: `logical_project_set.rs`, `logical_over_window.rs`
+- **`can`** - Found in: `plan_tree_node.rs`
+- **`can_two_phase_agg`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`
+- **`case_cond`** - Found in: `logical_agg.rs`
+- **`cast`** - Found in: `logical_agg.rs`
+- **`cast_assign`** - Found in: `logical_source.rs`
+- **`cast_explicit`** - Found in: `logical_agg.rs`
+- **`cast_implicit`** - Found in: `logical_over_window.rs`
+- **`casted_expr`** - Found in: `logical_source.rs`
+- **`catalog_builder`** - Found in: `stream_table_scan.rs`, `stream_materialized_exprs.rs`, `stream_cdc_table_scan.rs`
+- **`cdc_offset`** - Found in: `stream_cdc_table_scan.rs`
+- **`cdc_source_schema`** - Found in: `stream_cdc_table_scan.rs`
+- **`cdc_table_desc`** - Found in: `logical_cdc_scan.rs`, `stream_cdc_table_scan.rs`
+- **`cdc_table_id`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`cdc_table_name`** - Found in: `stream_cdc_table_scan.rs`
+- **`cfg`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_share.rs`, `logical_filter.rs` (and 11 more)
+- **`chain`** - Found in: `batch_over_window.rs`, `logical_join.rs`, `stream_temporal_join.rs`, `logical_project_set.rs`, `logical_project.rs`
+- **`check_available`** - Found in: `utils.rs`
+- **`check_equivalent_plan`** - Found in: `mod.rs`
+- **`check_temporal_rhs`** - Found in: `logical_join.rs`
+- **`checked_sub`** - Found in: `utils.rs`
+- **`child_exprs`** - Found in: `stream_sink.rs`
+- **`childless_record`** - Found in: `logical_cdc_scan.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `stream_values.rs` (and 62 more)
+- **`chunk_by`** - Found in: `logical_join.rs`
+- **`clean_left_state_conjunction_idx`** - Found in: `stream_hash_join.rs`
+- **`clean_right_state_conjunction_idx`** - Found in: `stream_hash_join.rs`
+- **`clean_state`** - Found in: `stream_hash_join.rs`
+- **`clean_watermark_index_in_pk`** - Found in: `stream_materialize.rs`, `stream_materialized_exprs.rs`, `utils.rs`
+- **`clean_wtmk_in_pk`** - Found in: `stream_materialized_exprs.rs`
+- **`cleaned_by_watermark`** - Found in: `stream_dynamic_filter.rs`, `stream_materialize.rs`, `stream_materialized_exprs.rs`, `utils.rs`
+- **`clone`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs` (and 113 more)
+- **`clone_whole_plan`** - Found in: `mod.rs`
+- **`clone_with_column_catalog`** - Found in: `logical_source.rs`
+- **`clone_with_cond`** - Found in: `logical_join.rs`, `logical_multi_join.rs`
+- **`clone_with_dist`** - Found in: `batch_iceberg_scan.rs`, `batch_sys_seq_scan.rs`, `stream_table_scan.rs`, `batch_file_scan.rs`, `batch_kafka_scan.rs` (and 5 more)
+- **`clone_with_distributed_lookup`** - Found in: `batch_lookup_join.rs`
+- **`clone_with_input`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs` (and 59 more)
+- **`clone_with_input_and_prefix`** - Found in: `logical_topn.rs`
+- **`clone_with_inputs`** - Found in: `logical_except.rs`, `mod.rs`, `logical_multi_join.rs`, `batch_union.rs`, `logical_union.rs` (and 4 more)
+- **`clone_with_kafka_timestamp_range`** - Found in: `logical_kafka_scan.rs`
+- **`clone_with_left_right`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_dynamic_filter.rs`, `stream_row_merge.rs`, `stream_delta_join.rs` (and 6 more)
+- **`clone_with_new_distribution`** - Found in: `batch_iceberg_scan.rs`, `batch_file_scan.rs`, `plan_base.rs`, `batch_kafka_scan.rs`, `batch_mysql_query.rs` (and 2 more)
+- **`clone_with_new_plan_id`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `logical_sys_scan.rs`, `logical_filter.rs` (and 9 more)
+- **`clone_with_output_indices`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `logical_sys_scan.rs`, `logical_hop_window.rs`, `logical_scan.rs`
+- **`clone_with_predicate`** - Found in: `batch_iceberg_scan.rs`, `logical_sys_scan.rs`, `logical_scan.rs`, `batch_filter.rs`
+- **`clone_with_required_cols`** - Found in: `logical_iceberg_scan.rs`
+- **`cloned`** - Found in: `col_pruning.rs`, `batch_over_window.rs`, `logical_join.rs`, `merge_eq_nodes.rs`, `logical_mysql_query.rs` (and 17 more)
+- **`cmp`** - Found in: `logical_multi_join.rs`
+- **`col_change`** - Found in: `convert.rs`, `logical_share.rs`
+- **`col_id`** - Found in: `stream_sink.rs`
+- **`col_ids`** - Found in: `logical_scan.rs`
+- **`col_idx`** - Found in: `logical_sys_scan.rs`, `logical_multi_join.rs`, `logical_scan.rs`
+- **`col_index_mapping`** - Found in: `logical_values.rs`, `logical_union.rs`
+- **`col_mapping`** - Found in: `convert.rs`, `logical_agg.rs`, `logical_source.rs`
+- **`col_name`** - Found in: `logical_cdc_scan.rs`, `logical_sys_scan.rs`, `stream_sink.rs`, `logical_scan.rs`
+- **`col_names`** - Found in: `derive.rs`
+- **`col_need_to_add`** - Found in: `logical_project_set.rs`, `logical_scan.rs`, `logical_project.rs`
+- **`col_num`** - Found in: `logical_join.rs`, `utils.rs`
+- **`col_order`** - Found in: `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`col_pruning`** - Found in: `mod.rs`
+- **`collect`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 69 more)
+- **`collect_input_refs`** - Found in: `logical_join.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_agg.rs`, `stream_materialized_exprs.rs` (and 1 more)
+- **`collect_vec`** - Found in: `logical_topn.rs`, `logical_join.rs`, `batch_project_set.rs`, `logical_except.rs`, `stream_temporal_join.rs` (and 34 more)
+- **`column`** - Found in: `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`
+- **`column_catalog`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`, `batch_kafka_scan.rs`, `stream_source_scan.rs`, `stream_source.rs` (and 3 more)
+- **`column_catalogs`** - Found in: `logical_source.rs`
+- **`column_cnt`** - Found in: `logical_multi_join.rs`
+- **`column_desc`** - Found in: `derive.rs`, `stream_sink.rs`, `stream_dml.rs`, `stream_cdc_table_scan.rs`, `logical_source.rs` (and 1 more)
+- **`column_descs`** - Found in: `logical_cdc_scan.rs`, `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `stream_dml.rs`, `stream_delta_join.rs` (and 1 more)
+- **`column_id`** - Found in: `batch_lookup_join.rs`, `derive.rs`, `stream_table_scan.rs`, `logical_scan.rs`, `utils.rs`
+- **`column_ids`** - Found in: `stream_table_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`
+- **`column_idx`** - Found in: `utils.rs`
+- **`column_index`** - Found in: `logical_topn.rs`, `stream_eowc_over_window.rs`, `derive.rs`, `stream_table_scan.rs`, `stream_sink.rs` (and 8 more)
+- **`column_index_mapping`** - Found in: `logical_cte_ref.rs`, `stream_row_merge.rs`, `logical_dedup.rs`, `logical_recursive_union.rs`
+- **`column_indices`** - Found in: `batch_expand.rs`, `logical_insert.rs`, `batch_insert.rs`, `stream_expand.rs`
+- **`column_name`** - Found in: `utils.rs`
+- **`column_names`** - Found in: `batch_iceberg_scan.rs`, `batch_file_scan.rs`, `stream_sink.rs`, `stream_dml.rs`, `batch_kafka_scan.rs` (and 5 more)
+- **`column_names_pretty`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`, `logical_mysql_query.rs`, `stream_now.rs`, `stream_dynamic_filter.rs` (and 12 more)
+- **`column_orders`** - Found in: `logical_topn.rs`, `derive.rs`, `batch_group_topn.rs`, `batch_topn.rs`, `batch_sort.rs` (and 4 more)
+- **`column_schema`** - Found in: `stream_table_scan.rs`
+- **`column_subsets`** - Found in: `logical_expand.rs`, `batch_expand.rs`, `stream_expand.rs`
+- **`columns`** - Found in: `logical_expand.rs`, `stream_table_scan.rs`, `batch_file_scan.rs`, `batch_mysql_query.rs`, `logical_scan.rs` (and 3 more)
+- **`columns_monotonicity`** - Found in: `stream_temporal_join.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs`, `stream_now.rs`, `stream_watermark_filter.rs` (and 16 more)
+- **`columns_pretty`** - Found in: `logical_cdc_scan.rs`, `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `stream_table_scan.rs`, `logical_scan.rs` (and 3 more)
+- **`columns_to_be_kept`** - Found in: `logical_hop_window.rs`
+- **`common_subplan_sharing`** - Found in: `merge_eq_nodes.rs`
+- **`comparator`** - Found in: `stream_dynamic_filter.rs`
+- **`comparison`** - Found in: `logical_join.rs`
+- **`composite`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `logical_multi_join.rs`, `stream_join_common.rs` (and 1 more)
+- **`concat`** - Found in: `logical_topn.rs`
+- **`concat_schema`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs` (and 4 more)
+- **`condition_always_relax`** - Found in: `stream_dynamic_filter.rs`
+- **`condition_cross_inputs`** - Found in: `logical_join.rs`
+- **`conditions_to_clean_left_state_table`** - Found in: `stream_hash_join.rs`
+- **`conditions_to_clean_right_state_table`** - Found in: `stream_hash_join.rs`
+- **`config`** - Found in: `logical_join.rs`, `batch_simple_agg.rs`, `logical_sys_scan.rs`, `stream_sink.rs`, `logical_agg.rs` (and 5 more)
+- **`conflict_behavior`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`conjunction_idx`** - Found in: `stream_hash_join.rs`
+- **`connector_type`** - Found in: `stream_sink.rs`
+- **`const_offset`** - Found in: `logical_over_window.rs`
+- **`contains`** - Found in: `logical_cdc_scan.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `derive.rs`, `logical_sys_scan.rs` (and 12 more)
+- **`contains_key`** - Found in: `stream_sink.rs`, `logical_scan.rs`, `utils.rs`
+- **`convention`** - Found in: `mod.rs`, `plan_base.rs`
+- **`convert_to_expression`** - Found in: `stream_sink.rs`
+- **`convert_window_function`** - Found in: `logical_over_window.rs`
+- **`copied`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_cte_ref.rs`, `derive.rs`, `logical_insert.rs` (and 9 more)
+- **`core`** - Found in: `stream_temporal_join.rs`, `batch_sys_seq_scan.rs`, `stream_table_scan.rs`, `stream_delta_join.rs`, `logical_agg.rs` (and 3 more)
+- **`correlated_id`** - Found in: `logical_apply.rs`
+- **`correlated_indices`** - Found in: `logical_apply.rs`
+- **`correlated_indices_len`** - Found in: `logical_apply.rs`
+- **`correlated_input_ref`** - Found in: `logical_apply.rs`
+- **`count`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`, `logical_agg.rs`
+- **`count_nows`** - Found in: `logical_join.rs`, `logical_sys_scan.rs`, `mod.rs`, `logical_scan.rs`
+- **`count_star`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`, `logical_agg.rs`
+- **`count_state_table`** - Found in: `stream_global_approx_percentile.rs`
+- **`count_table_builder`** - Found in: `stream_global_approx_percentile.rs`
+- **`create`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 32 more)
+- **`create_column_catalog`** - Found in: `stream_sink.rs`
+- **`create_for_table`** - Found in: `stream_materialize.rs`
+- **`create_list_plan`** - Found in: `logical_source.rs`
+- **`create_logical_join`** - Found in: `logical_multi_join.rs`
+- **`create_non_shared_source_plan`** - Found in: `logical_source.rs`
+- **`create_type`** - Found in: `stream_sink.rs`, `stream_materialize.rs`, `utils.rs`
+- **`create_with_expr`** - Found in: `logical_share.rs`, `logical_filter.rs`, `logical_hop_window.rs`
+- **`created_at_cluster_version`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`created_at_epoch`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`ctx`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `stream_values.rs`, `stream_temporal_join.rs` (and 54 more)
+- **`cur_input`** - Found in: `logical_over_window.rs`
+- **`cur_node`** - Found in: `logical_over_window.rs`
+- **`cur_win_func_pos`** - Found in: `logical_over_window.rs`
+- **`current_size`** - Found in: `logical_agg.rs`
+
+### D
+
+- **`DataType`** - Found in: `logical_topn.rs`, `logical_join.rs`, `batch_iceberg_scan.rs`, `stream_local_approx_percentile.rs`, `logical_expand.rs` (and 21 more)
+- **`DatabaseId`** - Found in: `stream_materialize.rs`
+- **`DateTime`** - Found in: `utils.rs`
+- **`DatumToProtoExt`** - Found in: `stream_now.rs`
+- **`DedupNode`** - Found in: `stream_dedup.rs`
+- **`DefaultColumns`** - Found in: `batch_insert.rs`
+- **`Delete`** - Found in: `batch_delete.rs`
+- **`DeleteNode`** - Found in: `batch_delete.rs`
+- **`DeltaExpression`** - Found in: `stream_hash_join.rs`
+- **`DeltaIndexJoin`** - Found in: `stream_delta_join.rs`
+- **`DeltaIndexJoinNode`** - Found in: `stream_delta_join.rs`
+- **`DeltaJoin`** - Found in: `mod.rs`
+- **`DenseRank`** - Found in: `logical_over_window.rs`
+- **`DispatchStrategy`** - Found in: `stream_exchange.rs`, `stream_cdc_table_scan.rs`
+- **`DispatcherType`** - Found in: `stream_exchange.rs`, `stream_cdc_table_scan.rs`
+- **`Distill`** - Found in: `utils.rs`
+- **`DistillUnit`** - Found in: `batch_max_one_row.rs`, `stream_group_topn.rs`, `stream_topn.rs`, `logical_max_one_row.rs`, `utils.rs`
+- **`DistributedDmlVisitor`** - Found in: `batch_insert.rs`, `batch_delete.rs`, `batch_update.rs`
+- **`DistributedLookupJoin`** - Found in: `batch_lookup_join.rs`
+- **`DistributedLookupJoinNode`** - Found in: `batch_lookup_join.rs`
+- **`DistributionDisplay`** - Found in: `batch_sys_seq_scan.rs`, `stream_table_scan.rs`, `stream_exchange.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs` (and 2 more)
+- **`Dml`** - Found in: `stream_dml.rs`
+- **`DmlNode`** - Found in: `stream_dml.rs`
+- **`DynClone`** - Found in: `mod.rs`
+- **`DynEq`** - Found in: `mod.rs`
+- **`DynHash`** - Found in: `mod.rs`
+- **`DynamicFilter`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`, `mod.rs`
+- **`DynamicFilterExecutor`** - Found in: `logical_join.rs`
+- **`DynamicFilterNode`** - Found in: `stream_dynamic_filter.rs`
+- **`dag_apply`** - Found in: `merge_eq_nodes.rs`, `mod.rs`
+- **`dag_visit`** - Found in: `merge_eq_nodes.rs`, `mod.rs`
+- **`data_collections`** - Found in: `stream_cdc_table_scan.rs`
+- **`data_type`** - Found in: `logical_join.rs`, `derive.rs`, `stream_watermark_filter.rs`, `stream_filter.rs`, `logical_sys_scan.rs` (and 19 more)
+- **`data_types`** - Found in: `derive.rs`, `logical_project_set.rs`, `logical_apply.rs`
+- **`database_id`** - Found in: `logical_scan.rs`, `stream_materialize.rs`, `utils.rs`
+- **`date_time`** - Found in: `utils.rs`
+- **`db_name`** - Found in: `stream_sink.rs`
+- **`debezium_cdc_source_cols`** - Found in: `stream_cdc_table_scan.rs`
+- **`debug`** - Found in: `logical_iceberg_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `batch_iceberg_scan.rs` (and 21 more)
+- **`debug_assert`** - Found in: `stream_stateless_simple_agg.rs`, `logical_agg.rs`, `batch_hash_agg.rs`
+- **`debug_assertions`** - Found in: `mod.rs`
+- **`debug_struct`** - Found in: `utils.rs`
+- **`debug_to_string`** - Found in: `stream_materialize.rs`
+- **`decompose`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_project_set.rs`, `logical_agg.rs` (and 3 more)
+- **`dedup`** - Found in: `mod.rs`
+- **`dedup_cols`** - Found in: `logical_dedup.rs`, `stream_dedup.rs`, `logical_source.rs`
+- **`dedup_column_indices`** - Found in: `stream_dedup.rs`
+- **`dedup_required_bitset`** - Found in: `logical_dedup.rs`
+- **`deduped_input_pk_indices`** - Found in: `stream_asof_join.rs`
+- **`default`** - Found in: `col_pruning.rs`, `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_temporal_join.rs` (and 22 more)
+- **`default_columns`** - Found in: `logical_insert.rs`, `batch_insert.rs`
+- **`default_indices`** - Found in: `logical_join.rs`
+- **`delta_expression`** - Found in: `stream_hash_join.rs`
+- **`delta_type`** - Found in: `stream_hash_join.rs`
+- **`dependent_relations`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`depth_reaches`** - Found in: `mod.rs`
+- **`deref`** - Found in: `expr_visitable.rs`, `mod.rs`, `expr_rewritable.rs`
+- **`derive`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs` (and 112 more)
+- **`derive_columns`** - Found in: `derive.rs`, `stream_sink.rs`, `stream_materialize.rs`
+- **`derive_dist`** - Found in: `batch_lookup_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs` (and 1 more)
+- **`derive_dist_key_in_join_key`** - Found in: `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`derive_iceberg_sink_distribution`** - Found in: `stream_sink.rs`
+- **`derive_output_exprs_from_generated_columns`** - Found in: `logical_source.rs`
+- **`derive_pk`** - Found in: `derive.rs`, `stream_sink.rs`, `stream_materialize.rs`
+- **`derive_predicate_from_eq_condition`** - Found in: `logical_join.rs`
+- **`derive_schema`** - Found in: `stream_materialized_exprs.rs`
+- **`derive_sink_type`** - Found in: `stream_sink.rs`
+- **`derive_stream_key`** - Found in: `logical_multi_join.rs`
+- **`derive_table_catalog`** - Found in: `stream_materialize.rs`
+- **`derive_watermark_columns`** - Found in: `stream_dynamic_filter.rs`
+- **`derive_window_start_and_end_exprs`** - Found in: `logical_hop_window.rs`
+- **`derived_dist_key`** - Found in: `utils.rs`
+- **`derived_hash_with_manual_eq`** - Found in: `mod.rs`
+- **`descending`** - Found in: `logical_agg.rs`
+- **`descent`** - Found in: `mod.rs`
+- **`difference`** - Found in: `logical_over_window.rs`
+- **`direct_args`** - Found in: `stream_local_approx_percentile.rs`, `logical_agg.rs`, `stream_global_approx_percentile.rs`, `utils.rs`
+- **`directly`** - Found in: `plan_tree_node.rs`
+- **`disable_backfill`** - Found in: `stream_cdc_table_scan.rs`
+- **`disallowed_methods`** - Found in: `utils.rs`
+- **`dispatch_plan_base`** - Found in: `plan_base.rs`
+- **`display`** - Found in: `batch_lookup_join.rs`, `batch_sys_seq_scan.rs`, `stream_local_approx_percentile.rs`, `stream_watermark_filter.rs`, `logical_sys_scan.rs` (and 14 more)
+- **`display_output_watermark_groups`** - Found in: `stream_watermark_filter.rs`
+- **`display_output_watermarks`** - Found in: `stream_project.rs`, `stream_materialized_exprs.rs`
+- **`display_watermark_descs`** - Found in: `stream_watermark_filter.rs`
+- **`dist_col_id`** - Found in: `batch_lookup_join.rs`
+- **`dist_col_index`** - Found in: `batch_lookup_join.rs`
+- **`dist_column_indices`** - Found in: `stream_eowc_over_window.rs`, `derive.rs`, `stream_now.rs`, `stream_sink.rs`, `stream_stateless_simple_agg.rs` (and 9 more)
+- **`dist_in_eq_indexes`** - Found in: `batch_lookup_join.rs`
+- **`dist_input`** - Found in: `batch_simple_agg.rs`, `batch_hash_agg.rs`
+- **`dist_key`** - Found in: `logical_topn.rs`, `logical_join.rs`, `stream_sort.rs`, `logical_agg.rs`, `batch_seq_scan.rs` (and 1 more)
+- **`dist_key_in_order_key_pos`** - Found in: `logical_join.rs`
+- **`dist_key_in_pk`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`dist_key_indices`** - Found in: `stream_exchange.rs`, `stream_cdc_table_scan.rs`
+- **`dist_key_len`** - Found in: `stream_temporal_join.rs`
+- **`dist_keys`** - Found in: `stream_now.rs`, `stream_materialized_exprs.rs`
+- **`distill`** - Found in: `logical_cdc_scan.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs` (and 68 more)
+- **`distill_to_string`** - Found in: `stream_table_scan.rs`, `mod.rs`, `stream_share.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs` (and 1 more)
+- **`distill_with_name`** - Found in: `batch_max_one_row.rs`, `stream_group_topn.rs`, `stream_topn.rs`, `logical_max_one_row.rs`, `utils.rs`
+- **`distinct_dedup_tables`** - Found in: `stream_hash_agg.rs`, `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`
+- **`distributed_lookup`** - Found in: `batch_lookup_join.rs`
+- **`distribution`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `batch_project_set.rs` (and 62 more)
+- **`distribution_display`** - Found in: `stream_exchange.rs`
+- **`distribution_key`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_table_scan.rs`, `stream_sink.rs` (and 7 more)
+- **`dk_idx_in_jk`** - Found in: `stream_join_common.rs`
+- **`dk_indices_in_jk`** - Found in: `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`
+- **`dml_fragment_id`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`dml_rate_limit`** - Found in: `stream_dml.rs`
+- **`dml_should_run_in_distributed`** - Found in: `batch_insert.rs`, `batch_delete.rs`, `batch_update.rs`
+- **`do_state_clean`** - Found in: `stream_hash_join.rs`
+- **`do_state_cleaning`** - Found in: `stream_hash_join.rs`
+- **`doc_overindented_list_items`** - Found in: `logical_multi_join.rs`
+- **`doesn`** - Found in: `logical_project_set.rs`
+- **`downcast_ref`** - Found in: `mod.rs`
+- **`downcast_rs`** - Found in: `mod.rs`
+- **`downstream_pk`** - Found in: `stream_sink.rs`
+- **`downstream_pk_indices`** - Found in: `stream_sink.rs`
+- **`downstream_pk_str`** - Found in: `stream_sink.rs`
+- **`duplicates`** - Found in: `derive.rs`
+- **`dyn_clone`** - Found in: `mod.rs`
+- **`dyn_eq`** - Found in: `mod.rs`
+- **`dyn_hash`** - Found in: `mod.rs`
+- **`dyn_t`** - Found in: `mod.rs`
+- **`dynamic_filter`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`
+
+### E
+
+- **`EdgeNoLabel`** - Found in: `mod.rs`
+- **`EitherOrBoth`** - Found in: `logical_join.rs`
+- **`EndoPlan`** - Found in: `merge_eq_nodes.rs`, `mod.rs`
+- **`EnumAsInner`** - Found in: `plan_base.rs`
+- **`EowcOverWindow`** - Found in: `stream_eowc_over_window.rs`, `mod.rs`
+- **`EowcOverWindowExecutor`** - Found in: `stream_eowc_over_window.rs`
+- **`EowcOverWindowNode`** - Found in: `stream_eowc_over_window.rs`
+- **`EowcSort`** - Found in: `mod.rs`
+- **`EqJoinPredicate`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs` (and 4 more)
+- **`EqJoinPredicateDisplay`** - Found in: `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs` (and 2 more)
+- **`Err`** - Found in: `logical_topn.rs`, `logical_join.rs`, `derive.rs`, `convert.rs`, `stream_sink.rs` (and 8 more)
+- **`ErrorCode`** - Found in: `logical_topn.rs`, `logical_join.rs`, `derive.rs`, `convert.rs`, `stream_sink.rs` (and 8 more)
+- **`ErrorKind`** - Found in: `stream_sink.rs`
+- **`Exchange`** - Found in: `stream_exchange.rs`, `batch_exchange.rs`, `stream_cdc_table_scan.rs`
+- **`ExchangeNode`** - Found in: `stream_share.rs`, `stream_exchange.rs`, `batch_exchange.rs`, `stream_cdc_table_scan.rs`
+- **`Excluded`** - Found in: `batch_kafka_scan.rs`, `logical_kafka_scan.rs`, `utils.rs`
+- **`Expand`** - Found in: `batch_expand.rs`, `stream_expand.rs`
+- **`ExpandNode`** - Found in: `batch_expand.rs`, `stream_expand.rs`
+- **`ExplImpl`** - Found in: `stream_watermark_filter.rs`
+- **`Explain`** - Found in: `mod.rs`
+- **`ExprCorrelatedIdFinder`** - Found in: `mod.rs`
+- **`ExprDisplay`** - Found in: `stream_watermark_filter.rs`, `stream_hash_join.rs`, `stream_materialized_exprs.rs`
+- **`ExprImpl`** - Found in: `logical_join.rs`, `stream_values.rs`, `stream_project.rs`, `stream_watermark_filter.rs`, `stream_filter.rs` (and 28 more)
+- **`ExprNode`** - Found in: `batch_project.rs`, `batch_sort_agg.rs`
+- **`ExprRewritable`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 106 more)
+- **`ExprRewriter`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_values.rs` (and 47 more)
+- **`ExprTuple`** - Found in: `stream_values.rs`, `batch_values.rs`
+- **`ExprType`** - Found in: `logical_join.rs`, `stream_filter.rs`, `stream_dynamic_filter.rs`, `logical_filter.rs`, `logical_multi_join.rs` (and 6 more)
+- **`ExprVisitable`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 106 more)
+- **`ExprVisitor`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_values.rs` (and 47 more)
+- **`ExpressionSimplifyRewriter`** - Found in: `mod.rs`
+- **`Extra`** - Found in: `mod.rs`
+- **`edge_sets`** - Found in: `logical_multi_join.rs`
+- **`educe`** - Found in: `plan_base.rs`
+- **`either_or_both`** - Found in: `logical_join.rs`
+- **`eliminate_adjacent_noop_update`** - Found in: `stream_project.rs`
+- **`emit_on_window_close`** - Found in: `stream_eowc_over_window.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs`, `stream_filter.rs` (and 21 more)
+- **`empty`** - Found in: `logical_now.rs`, `logical_agg.rs`, `logical_over_window.rs`, `utils.rs`
+- **`empty_partition_by_not_implemented`** - Found in: `logical_over_window.rs`
+- **`enable_materialized_exprs`** - Found in: `logical_project.rs`
+- **`enable_two_phase`** - Found in: `logical_agg.rs`
+- **`enable_two_phase_agg`** - Found in: `batch_simple_agg.rs`
+- **`enforce`** - Found in: `logical_join.rs`, `stream_materialize.rs`
+- **`enforce_if_not_satisfies`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs` (and 23 more)
+- **`ensure_single_dist`** - Found in: `batch_limit.rs`, `batch_topn.rs`
+- **`entry`** - Found in: `col_pruning.rs`, `merge_eq_nodes.rs`, `logical_multi_join.rs`, `predicate_pushdown.rs`, `logical_union.rs`
+- **`enum_as_inner`** - Found in: `plan_base.rs`
+- **`enumerate`** - Found in: `logical_join.rs`, `derive.rs`, `stream_project.rs`, `batch_simple_agg.rs`, `logical_sys_scan.rs` (and 19 more)
+- **`eowc_window_column`** - Found in: `stream_hash_agg.rs`
+- **`epoch_in_micros`** - Found in: `utils.rs`
+- **`epoch_range`** - Found in: `batch_log_seq_scan.rs`
+- **`eq_cond`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`eq_cond_edges`** - Found in: `logical_multi_join.rs`
+- **`eq_condition`** - Found in: `logical_join.rs`
+- **`eq_condition_derivation`** - Found in: `logical_multi_join.rs`
+- **`eq_conds`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `utils.rs`
+- **`eq_idx`** - Found in: `logical_join.rs`
+- **`eq_ignore_ascii_case`** - Found in: `logical_file_scan.rs`
+- **`eq_indexes`** - Found in: `logical_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `eq_join_predicate.rs`
+- **`eq_indexes_typed`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`eq_indices`** - Found in: `logical_join.rs`
+- **`eq_join_conditions`** - Found in: `logical_multi_join.rs`
+- **`eq_join_predicate`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `mod.rs`, `stream_delta_join.rs` (and 5 more)
+- **`eq_keys`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`eq_keys_are_type_aligned`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `eq_join_predicate.rs`
+- **`eq_predicate`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`eq_predicates`** - Found in: `logical_apply.rs`
+- **`equal_condition_clean_state`** - Found in: `stream_hash_join.rs`
+- **`estimated_len`** - Found in: `logical_agg.rs`
+- **`eval_row`** - Found in: `stream_cdc_table_scan.rs`
+- **`event_count`** - Found in: `stream_cdc_table_scan.rs`
+- **`exactly_one`** - Found in: `logical_join.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`exchange`** - Found in: `stream_cdc_table_scan.rs`
+- **`exchange_dist_keys`** - Found in: `batch_lookup_join.rs`
+- **`exchange_input`** - Found in: `stream_temporal_join.rs`
+- **`exchange_operator_id`** - Found in: `stream_cdc_table_scan.rs`
+- **`exchange_stream_node`** - Found in: `stream_cdc_table_scan.rs`
+- **`exclude_generated_columns`** - Found in: `logical_source.rs`
+- **`exist_dangling_temporal_scan`** - Found in: `logical_multi_join.rs`
+- **`expand_node`** - Found in: `batch_expand.rs`, `stream_expand.rs`
+- **`expect`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `merge_eq_nodes.rs`, `stream_hash_agg.rs`, `stream_table_scan.rs` (and 9 more)
+- **`expect_stream_key`** - Found in: `stream_eowc_over_window.rs`, `logical_join.rs`, `derive.rs`, `stream_sink.rs`, `mod.rs` (and 10 more)
+- **`expect_type`** - Found in: `stream_sink.rs`
+- **`expected_fd_set`** - Found in: `logical_join.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_multi_join.rs`, `logical_hop_window.rs`
+- **`expected_input_order`** - Found in: `batch_over_window.rs`
+- **`expected_res`** - Found in: `logical_join.rs`
+- **`explain`** - Found in: `mod.rs`
+- **`explain_ir`** - Found in: `mod.rs`
+- **`explain_max_range`** - Found in: `utils.rs`
+- **`explain_myself_to_string`** - Found in: `mod.rs`
+- **`explain_to_dot`** - Found in: `mod.rs`
+- **`explain_to_json`** - Found in: `mod.rs`
+- **`explain_to_string`** - Found in: `mod.rs`, `stream_share.rs`, `logical_hop_window.rs`, `stream_source_scan.rs`, `logical_union.rs` (and 1 more)
+- **`explain_to_xml`** - Found in: `mod.rs`
+- **`explain_to_yaml`** - Found in: `mod.rs`
+- **`explain_with_id`** - Found in: `mod.rs`
+- **`expr_context`** - Found in: `utils.rs`
+- **`expr_idx`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`expr_index`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`expr_is_left`** - Found in: `logical_join.rs`
+- **`expr_node`** - Found in: `logical_join.rs`, `logical_share.rs`, `stream_dynamic_filter.rs`, `logical_filter.rs`, `stream_sink.rs` (and 2 more)
+- **`expr_rewritable`** - Found in: `mod.rs`
+- **`expr_rewriter`** - Found in: `mod.rs`
+- **`expr_to_kafka_timestamp_range`** - Found in: `logical_kafka_scan.rs`
+- **`expr_type`** - Found in: `logical_join.rs`
+- **`expr_type_to_comparison_type`** - Found in: `logical_join.rs`
+- **`expr_visitable`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 105 more)
+- **`exprs`** - Found in: `stream_project.rs`, `logical_filter.rs`, `logical_agg.rs`, `batch_project.rs`, `logical_project.rs`
+- **`exprs_for_display`** - Found in: `stream_materialized_exprs.rs`
+- **`exprs_len`** - Found in: `logical_over_window.rs`
+- **`extend`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `logical_project_set.rs`, `logical_multi_join.rs`, `logical_hop_window.rs` (and 8 more)
+- **`extend_columns`** - Found in: `utils.rs`
+- **`external_table_name`** - Found in: `stream_cdc_table_scan.rs`
+- **`extra_partition_col_idx`** - Found in: `stream_sink.rs`
+- **`extract_if`** - Found in: `logical_sys_scan.rs`, `mod.rs`, `logical_scan.rs`, `logical_over_window.rs`
+- **`extract_inequality_keys`** - Found in: `eq_join_predicate.rs`
+- **`extract_timestampz_literal`** - Found in: `logical_kafka_scan.rs`
+
+### F
+
+- **`FIXME`** - Found in: `stream_table_scan.rs`, `stream_group_topn.rs`, `logical_scan.rs`, `logical_over_window.rs`, `stream_project_set.rs`
+- **`FieldDisplay`** - Found in: `stream_watermark_filter.rs`, `convert.rs`, `stream_sort.rs`, `utils.rs`
+- **`FileFormat`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`FileScan`** - Found in: `batch_file_scan.rs`, `mod.rs`, `logical_file_scan.rs`
+- **`FileScanBackend`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`FileScanNode`** - Found in: `batch_file_scan.rs`
+- **`Filter`** - Found in: `logical_join.rs`, `stream_filter.rs`, `logical_filter.rs`, `batch_filter.rs`
+- **`FilterJoinRule`** - Found in: `logical_multi_join.rs`
+- **`FilterNode`** - Found in: `stream_filter.rs`, `batch_filter.rs`
+- **`FirstValue`** - Found in: `logical_over_window.rs`
+- **`FixedBitSet`** - Found in: `logical_topn.rs`, `logical_join.rs`, `derive.rs`, `logical_filter.rs`, `stream_sink.rs` (and 9 more)
+- **`Float64`** - Found in: `logical_agg.rs`
+- **`FnMut`** - Found in: `merge_eq_nodes.rs`, `mod.rs`, `logical_agg.rs`
+- **`Following`** - Found in: `logical_over_window.rs`
+- **`FollowingInput`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`ForceAppendOnly`** - Found in: `stream_sink.rs`
+- **`FrameBound`** - Found in: `logical_over_window.rs`
+- **`FromStr`** - Found in: `stream_cdc_table_scan.rs`
+- **`FsFetch`** - Found in: `mod.rs`
+- **`FsSink`** - Found in: `stream_sink.rs`
+- **`FullOuter`** - Found in: `logical_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`FunctionCall`** - Found in: `logical_join.rs`, `stream_filter.rs`, `logical_share.rs`, `stream_table_scan.rs`, `logical_filter.rs` (and 10 more)
+- **`FunctionalDependency`** - Found in: `logical_join.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_multi_join.rs`, `logical_hop_window.rs`
+- **`FunctionalDependencySet`** - Found in: `stream_local_approx_percentile.rs`, `stream_row_merge.rs`, `mod.rs`, `logical_multi_join.rs`, `logical_values.rs` (and 4 more)
+- **`fd_derivation_expand`** - Found in: `logical_expand.rs`
+- **`fd_derivation_filter`** - Found in: `logical_filter.rs`
+- **`fd_derivation_hop_window`** - Found in: `logical_hop_window.rs`
+- **`fd_derivation_inner_outer_join`** - Found in: `logical_join.rs`
+- **`fd_derivation_multi_join`** - Found in: `logical_multi_join.rs`
+- **`fd_derivation_project_set`** - Found in: `logical_project_set.rs`
+- **`fd_set`** - Found in: `logical_join.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_multi_join.rs`, `logical_hop_window.rs` (and 2 more)
+- **`field_name`** - Found in: `stream_sink.rs`, `stream_materialized_exprs.rs`
+- **`field_names`** - Found in: `stream_materialized_exprs.rs`, `logical_project.rs`
+- **`fields`** - Found in: `stream_eowc_over_window.rs`, `logical_join.rs`, `stream_values.rs`, `stream_temporal_join.rs`, `derive.rs` (and 20 more)
+- **`fields_pretty`** - Found in: `stream_hash_agg.rs`, `stream_project.rs`, `logical_insert.rs`, `batch_insert.rs`, `stream_hop_window.rs` (and 4 more)
+- **`fields_pretty_schema`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`file_format`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`file_list_node`** - Found in: `logical_source.rs`
+- **`file_location`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`file_scan`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`file_scan_node`** - Found in: `batch_file_scan.rs`
+- **`file_sink`** - Found in: `stream_sink.rs`
+- **`filter`** - Found in: `logical_join.rs`, `merge_eq_nodes.rs`, `logical_project_set.rs`, `logical_hop_window.rs`, `logical_agg.rs` (and 3 more)
+- **`filter_expr`** - Found in: `stream_cdc_table_scan.rs`
+- **`filter_map`** - Found in: `logical_join.rs`, `logical_expand.rs`, `logical_hop_window.rs`, `logical_changelog.rs`, `logical_scan.rs` (and 1 more)
+- **`filter_operator_id`** - Found in: `stream_cdc_table_scan.rs`
+- **`filter_out_all_null_keys`** - Found in: `logical_join.rs`, `logical_filter.rs`
+- **`filter_out_any_null_rows`** - Found in: `stream_filter.rs`
+- **`filter_predicate`** - Found in: `predicate_pushdown.rs`
+- **`filter_stream_node`** - Found in: `stream_cdc_table_scan.rs`
+- **`final_agg`** - Found in: `logical_agg.rs`
+- **`final_exprs`** - Found in: `logical_project.rs`
+- **`find`** - Found in: `stream_table_scan.rs`
+- **`find_column_idx_by_name`** - Found in: `stream_sink.rs`
+- **`find_or_append_row_count`** - Found in: `logical_agg.rs`
+- **`find_position`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`first`** - Found in: `logical_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`first_user_column`** - Found in: `batch_iceberg_scan.rs`
+- **`first_value`** - Found in: `logical_over_window.rs`
+- **`first_watermark_group`** - Found in: `convert.rs`
+- **`fixed_prefix`** - Found in: `logical_scan.rs`
+- **`flat_map`** - Found in: `mod.rs`, `logical_multi_join.rs`, `logical_agg.rs`
+- **`flatten`** - Found in: `logical_join.rs`, `stream_values.rs`, `logical_expand.rs`, `logical_values.rs`, `logical_agg.rs` (and 3 more)
+- **`fly`** - Found in: `mod.rs`
+- **`fmt`** - Found in: `eq_join_predicate.rs`
+- **`fold`** - Found in: `logical_multi_join.rs`, `logical_agg.rs`, `stream_union.rs`
+- **`for`** - Found in: `col_pruning.rs`, `logical_join.rs`, `stream_project.rs`, `logical_sys_scan.rs`, `stream_sink.rs` (and 22 more)
+- **`for_all_plan_nodes`** - Found in: `mod.rs`, `to_prost.rs`
+- **`for_batch_plan_nodes`** - Found in: `col_pruning.rs`, `convert.rs`, `mod.rs`, `predicate_pushdown.rs`, `to_prost.rs`
+- **`for_each`** - Found in: `logical_topn.rs`, `logical_join.rs`, `stream_values.rs`, `stream_temporal_join.rs`, `batch_sys_seq_scan.rs` (and 22 more)
+- **`for_logical_plan_nodes`** - Found in: `convert.rs`, `mod.rs`, `to_prost.rs`
+- **`for_stream_plan_nodes`** - Found in: `col_pruning.rs`, `convert.rs`, `mod.rs`, `predicate_pushdown.rs`, `to_prost.rs`
+- **`force_append_only`** - Found in: `stream_sink.rs`
+- **`force_filter_inside_join`** - Found in: `logical_join.rs`
+- **`format_desc`** - Found in: `stream_sink.rs`
+- **`fragment_id`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`from`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `batch_iceberg_scan.rs` (and 33 more)
+- **`from_expr_proto`** - Found in: `stream_watermark_filter.rs`, `logical_source.rs`
+- **`from_field_with_column_id`** - Found in: `derive.rs`, `utils.rs`
+- **`from_iter`** - Found in: `logical_topn.rs`, `logical_filter.rs`, `logical_dedup.rs`, `logical_project_set.rs`, `logical_agg.rs` (and 1 more)
+- **`from_join`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs` (and 4 more)
+- **`from_left`** - Found in: `stream_delta_join.rs`
+- **`from_month_day_usec`** - Found in: `logical_hop_window.rs`
+- **`from_properties`** - Found in: `stream_sink.rs`
+- **`from_right`** - Found in: `stream_delta_join.rs`
+- **`from_str`** - Found in: `stream_cdc_table_scan.rs`
+- **`from_vec`** - Found in: `batch_union.rs`, `stream_union.rs`
+- **`frontend_derived_append_only`** - Found in: `stream_sink.rs`
+- **`func_call`** - Found in: `logical_project_set.rs`, `logical_agg.rs`
+- **`func_dep`** - Found in: `derive.rs`
+- **`func_indices`** - Found in: `logical_over_window.rs`
+- **`func_type`** - Found in: `logical_join.rs`, `stream_sink.rs`, `logical_project_set.rs`, `logical_agg.rs`, `logical_kafka_scan.rs`
+- **`funcs_have_same_partition_and_order`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`function_call`** - Found in: `logical_kafka_scan.rs`
+- **`function_mapping`** - Found in: `stream_table_scan.rs`, `logical_scan.rs`
+- **`function_type`** - Found in: `logical_project_set.rs`
+- **`functional_dependency`** - Found in: `logical_join.rs`, `stream_values.rs`, `derive.rs`, `stream_local_approx_percentile.rs`, `logical_expand.rs` (and 21 more)
+- **`functional_dependency_mut`** - Found in: `logical_join.rs`, `logical_expand.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_multi_join.rs` (and 2 more)
+
+### G
+
+- **`GcsFileScan`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`GcsFileScanNode`** - Found in: `batch_file_scan.rs`
+- **`General`** - Found in: `logical_over_window.rs`
+- **`GenerateSeries`** - Found in: `stream_now.rs`, `logical_project_set.rs`, `logical_now.rs`
+- **`GeneratedColumn`** - Found in: `logical_source.rs`
+- **`GeneratedColumnDesc`** - Found in: `logical_source.rs`
+- **`GeneratedOrDefaultColumn`** - Found in: `logical_source.rs`
+- **`GenericPlanNode`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_project.rs`, `stream_now.rs`, `logical_sys_scan.rs` (and 13 more)
+- **`GenericPlanRef`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 34 more)
+- **`GetPhysicalCommon`** - Found in: `plan_base.rs`
+- **`GlobalApproxPercentile`** - Found in: `stream_local_approx_percentile.rs`, `mod.rs`, `stream_global_approx_percentile.rs`
+- **`GlobalApproxPercentileNode`** - Found in: `stream_global_approx_percentile.rs`
+- **`GraphNode`** - Found in: `logical_multi_join.rs`
+- **`GreaterThan`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`, `logical_kafka_scan.rs`
+- **`GreaterThanOrEqual`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`, `logical_kafka_scan.rs`
+- **`GroupBy`** - Found in: `logical_agg.rs`
+- **`GroupKey`** - Found in: `logical_agg.rs`
+- **`GroupTopN`** - Found in: `batch_group_topn.rs`, `stream_group_topn.rs`
+- **`GroupingSets`** - Found in: `logical_agg.rs`
+- **`g_k`** - Found in: `batch_sort_agg.rs`
+- **`gcs_file_scan`** - Found in: `batch_file_scan.rs`
+- **`gen_dist_stream_agg_plan`** - Found in: `logical_agg.rs`
+- **`gen_dist_stream_top_n_plan`** - Found in: `logical_topn.rs`
+- **`gen_filter_and_pushdown`** - Found in: `logical_topn.rs`, `logical_expand.rs`, `logical_insert.rs`, `logical_dedup.rs`, `logical_project_set.rs` (and 10 more)
+- **`gen_group_key_and_grouping_sets`** - Found in: `logical_agg.rs`
+- **`gen_internal_value`** - Found in: `logical_agg.rs`
+- **`gen_null_in_left`** - Found in: `logical_join.rs`
+- **`gen_null_in_right`** - Found in: `logical_join.rs`
+- **`gen_optimized_logical_plan_for_stream`** - Found in: `logical_max_one_row.rs`
+- **`gen_shuffle_plan`** - Found in: `logical_agg.rs`
+- **`gen_single_plan`** - Found in: `logical_agg.rs`
+- **`gen_single_stream_top_n_plan`** - Found in: `logical_topn.rs`
+- **`gen_stateless_two_phase_streaming_agg_plan`** - Found in: `logical_agg.rs`
+- **`gen_table_id_wrapped`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_now.rs`, `stream_watermark_filter.rs` (and 18 more)
+- **`gen_table_plan`** - Found in: `logical_source.rs`
+- **`gen_vnode_two_phase_stream_top_n_plan`** - Found in: `logical_topn.rs`
+- **`gen_vnode_two_phase_streaming_agg_plan`** - Found in: `logical_agg.rs`
+- **`general_rewrite_agg_call`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`generate_agg_call`** - Found in: `logical_agg.rs`
+- **`generate_series`** - Found in: `logical_project_set.rs`
+- **`generated_column`** - Found in: `logical_source.rs`
+- **`generated_or_default_column`** - Found in: `logical_source.rs`
+- **`get`** - Found in: `col_pruning.rs`, `merge_eq_nodes.rs`, `convert.rs`, `stream_sink.rs`, `logical_multi_join.rs` (and 6 more)
+- **`get_columns`** - Found in: `stream_source_scan.rs`, `stream_fs_fetch.rs`
+- **`get_cond`** - Found in: `stream_hash_join.rs`
+- **`get_current_pk_len`** - Found in: `stream_eowc_over_window.rs`, `stream_dedup.rs`, `stream_over_window.rs`, `utils.rs`
+- **`get_data`** - Found in: `stream_local_approx_percentile.rs`, `logical_agg.rs`, `stream_global_approx_percentile.rs`
+- **`get_dist_key_in_join_key`** - Found in: `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`
+- **`get_expr`** - Found in: `stream_watermark_filter.rs`
+- **`get_group`** - Found in: `stream_hash_agg.rs`, `stream_project.rs`, `stream_stateless_simple_agg.rs`, `stream_hop_window.rs`, `stream_delta_join.rs` (and 3 more)
+- **`get_id`** - Found in: `batch_lookup_join.rs`, `stream_table_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `stream_cdc_table_scan.rs`
+- **`get_inequality_desc_from_predicate`** - Found in: `logical_join.rs`, `stream_asof_join.rs`, `batch_hash_join.rs`
+- **`get_join_graph`** - Found in: `logical_multi_join.rs`
+- **`get_mut`** - Found in: `logical_multi_join.rs`, `utils.rs`
+- **`get_out_column_index_order`** - Found in: `batch_project_set.rs`, `batch_sys_seq_scan.rs`, `logical_scan.rs`, `batch_hop_window.rs`, `batch_seq_scan.rs` (and 1 more)
+- **`get_parent_num`** - Found in: `col_pruning.rs`, `mod.rs`, `predicate_pushdown.rs`
+- **`get_rewrite_result`** - Found in: `convert.rs`, `logical_share.rs`
+- **`get_share_cache`** - Found in: `col_pruning.rs`, `mod.rs`
+- **`get_share_stream_node`** - Found in: `stream_share.rs`
+- **`get_stream_input_for_hash_join`** - Found in: `logical_join.rs`
+- **`get_table_columns`** - Found in: `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`get_to_stream_result`** - Found in: `convert.rs`, `logical_share.rs`
+- **`get_upstream_state_table`** - Found in: `stream_table_scan.rs`
+- **`get_watermark_idx`** - Found in: `stream_watermark_filter.rs`
+- **`global_agg`** - Found in: `logical_agg.rs`
+- **`global_approx_percentile`** - Found in: `logical_agg.rs`
+- **`global_group_key`** - Found in: `logical_agg.rs`
+- **`global_top_n`** - Found in: `logical_topn.rs`
+- **`group_by`** - Found in: `logical_agg.rs`
+- **`group_exprs`** - Found in: `logical_agg.rs`
+- **`group_key`** - Found in: `logical_topn.rs`, `stream_hash_agg.rs`, `batch_simple_agg.rs`, `batch_group_topn.rs`, `batch_topn.rs` (and 6 more)
+- **`group_key_cardinality`** - Found in: `logical_agg.rs`
+- **`group_key_in_vec`** - Found in: `logical_agg.rs`
+- **`group_key_required_cols`** - Found in: `logical_agg.rs`
+- **`group_required_cols`** - Found in: `logical_topn.rs`
+- **`group_topn_node`** - Found in: `stream_group_topn.rs`
+- **`grouped`** - Found in: `convert.rs`, `utils.rs`
+- **`grouping_sets`** - Found in: `logical_agg.rs`
+- **`grow`** - Found in: `logical_project_set.rs`, `logical_over_window.rs`
+
+### H
+
+- **`HasCorrelated`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`Hash`** - Found in: `plan_base.rs`
+- **`HashAgg`** - Found in: `stream_hash_agg.rs`, `mod.rs`, `logical_agg.rs`, `batch_hash_agg.rs`
+- **`HashAggNode`** - Found in: `stream_hash_agg.rs`, `batch_hash_agg.rs`
+- **`HashJoin`** - Found in: `logical_join.rs`, `mod.rs`, `stream_hash_join.rs`, `batch_hash_join.rs`
+- **`HashJoinExecutor`** - Found in: `stream_hash_join.rs`
+- **`HashJoinNode`** - Found in: `stream_hash_join.rs`, `batch_hash_join.rs`
+- **`HashMap`** - Found in: `col_pruning.rs`, `logical_join.rs`, `merge_eq_nodes.rs`, `convert.rs`, `stream_table_scan.rs` (and 3 more)
+- **`HashSet`** - Found in: `col_pruning.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `derive.rs`, `logical_filter.rs` (and 7 more)
+- **`HashShard`** - Found in: `logical_topn.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_expand.rs`, `batch_insert.rs` (and 12 more)
+- **`HeuristicOptimizer`** - Found in: `mod.rs`
+- **`HopWindow`** - Found in: `mod.rs`, `stream_hop_window.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`HopWindowNode`** - Found in: `stream_hop_window.rs`, `batch_hop_window.rs`
+- **`has_correlated_input_ref`** - Found in: `mod.rs`
+- **`has_default_columns`** - Found in: `batch_insert.rs`
+- **`has_eq`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `eq_join_predicate.rs`
+- **`has_logical_scan`** - Found in: `merge_eq_nodes.rs`
+- **`has_logical_source`** - Found in: `merge_eq_nodes.rs`
+- **`has_non_eq`** - Found in: `logical_join.rs`, `stream_delta_join.rs`, `eq_join_predicate.rs`
+- **`has_now`** - Found in: `logical_filter.rs`, `logical_project_set.rs`
+- **`has_returning`** - Found in: `logical_insert.rs`, `logical_delete.rs`
+- **`has_rewritable_expr`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_values.rs` (and 43 more)
+- **`has_row_id`** - Found in: `logical_iceberg_scan.rs`
+- **`has_table_function`** - Found in: `logical_project_set.rs`
+- **`has_user_defined_function`** - Found in: `logical_project.rs`
+- **`hash`** - Found in: `batch_iceberg_scan.rs`, `mod.rs`, `batch_seq_scan.rs`
+- **`hash_agg_dist_satisfied_by_input_dist`** - Found in: `logical_agg.rs`, `batch_hash_agg.rs`
+- **`hash_join`** - Found in: `logical_join.rs`
+- **`hash_shard`** - Found in: `logical_topn.rs`, `logical_join.rs`, `batch_group_topn.rs`, `stream_sink.rs`, `logical_dedup.rs` (and 2 more)
+- **`heuristic_optimizer`** - Found in: `mod.rs`
+- **`heuristic_ordering`** - Found in: `logical_multi_join.rs`
+- **`hop_window`** - Found in: `logical_hop_window.rs`
+- **`hummock_version_id`** - Found in: `batch_log_seq_scan.rs`
+
+### I
+
+- **`Iceberg`** - Found in: `stream_sink.rs`
+- **`IcebergPartitionInfo`** - Found in: `stream_sink.rs`, `mod.rs`
+- **`IcebergPredicate`** - Found in: `batch_iceberg_scan.rs`
+- **`IcebergScan`** - Found in: `batch_iceberg_scan.rs`, `mod.rs`
+- **`IcebergScanNode`** - Found in: `batch_iceberg_scan.rs`
+- **`IcebergScanType`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`
+- **`IcebergTimeTravelInfo`** - Found in: `utils.rs`
+- **`IcebergTransform`** - Found in: `stream_sink.rs`
+- **`InMemoryLogStore`** - Found in: `stream_sink.rs`
+- **`IncInputRef`** - Found in: `logical_project_set.rs`
+- **`Included`** - Found in: `batch_kafka_scan.rs`, `logical_kafka_scan.rs`, `utils.rs`
+- **`IndexAndExpr`** - Found in: `batch_insert.rs`
+- **`IndexCatalog`** - Found in: `logical_scan.rs`
+- **`IndexRewriter`** - Found in: `logical_source.rs`
+- **`IndexSelectionRule`** - Found in: `logical_scan.rs`
+- **`IndexSet`** - Found in: `stream_hash_agg.rs`, `logical_agg.rs`, `batch_sort_agg.rs`, `batch_hash_agg.rs`, `logical_over_window.rs` (and 1 more)
+- **`IndexType`** - Found in: `logical_hop_window.rs`
+- **`IndicesDisplay`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_table_scan.rs`, `stream_sink.rs` (and 7 more)
+- **`InequalityInputPair`** - Found in: `stream_hash_join.rs`, `eq_join_predicate.rs`
+- **`Inherent`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`Input`** - Found in: `logical_hop_window.rs`
+- **`InputRef`** - Found in: `col_pruning.rs`, `logical_join.rs`, `stream_local_approx_percentile.rs`, `stream_filter.rs`, `logical_share.rs` (and 20 more)
+- **`InputRefDisplay`** - Found in: `stream_local_approx_percentile.rs`, `eq_join_predicate.rs`
+- **`InputRefsRewriter`** - Found in: `logical_join.rs`
+- **`Insert`** - Found in: `batch_insert.rs`
+- **`InsertNode`** - Found in: `batch_insert.rs`
+- **`Int32`** - Found in: `logical_filter.rs`
+- **`Int64`** - Found in: `stream_table_scan.rs`, `logical_values.rs`
+- **`InternalError`** - Found in: `logical_join.rs`, `logical_multi_join.rs`, `logical_apply.rs`
+- **`InvalidInput`** - Found in: `stream_sink.rs`
+- **`InvalidInputSyntax`** - Found in: `logical_topn.rs`, `logical_join.rs`, `derive.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`IsNotDistinctFrom`** - Found in: `eq_join_predicate.rs`
+- **`IsNotNull`** - Found in: `stream_filter.rs`, `logical_filter.rs`, `logical_hop_window.rs`
+- **`i2l_col_mapping`** - Found in: `logical_join.rs`
+- **`i2l_col_mapping_ignore_join_type`** - Found in: `logical_join.rs`
+- **`i2o_col_mapping`** - Found in: `logical_join.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs` (and 15 more)
+- **`i2r_col_mapping`** - Found in: `logical_join.rs`
+- **`i2r_col_mapping_ignore_join_type`** - Found in: `logical_join.rs`
+- **`iceberg_scan_node`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`
+- **`iceberg_scan_type`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`
+- **`id_mapping`** - Found in: `logical_multi_join.rs`
+- **`identity`** - Found in: `logical_cdc_scan.rs`, `logical_project_set.rs`, `logical_multi_join.rs`, `logical_scan.rs`, `logical_project.rs` (and 1 more)
+- **`identity_or_none`** - Found in: `logical_values.rs`, `logical_agg.rs`, `logical_scan.rs`, `stream_materialized_exprs.rs`, `logical_union.rs`
+- **`idx_item`** - Found in: `logical_scan.rs`
+- **`ignore_nulls`** - Found in: `logical_over_window.rs`
+- **`impl_distill_by_unit`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `batch_project_set.rs`, `logical_except.rs` (and 34 more)
+- **`impl_down_cast_fn`** - Found in: `mod.rs`
+- **`impl_downcast`** - Found in: `mod.rs`
+- **`impl_plan_node`** - Found in: `mod.rs`
+- **`impl_plan_node_meta`** - Found in: `mod.rs`
+- **`impl_plan_tree_node_for_binary`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_dynamic_filter.rs`, `stream_row_merge.rs`, `stream_delta_join.rs` (and 6 more)
+- **`impl_plan_tree_node_for_leaf`** - Found in: `logical_cdc_scan.rs`, `logical_iceberg_scan.rs`, `stream_values.rs`, `logical_cte_ref.rs`, `batch_iceberg_scan.rs` (and 26 more)
+- **`impl_plan_tree_node_for_unary`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs` (and 58 more)
+- **`impl_prune_col`** - Found in: `col_pruning.rs`
+- **`impl_to_prost`** - Found in: `to_prost.rs`
+- **`implementation`** - Found in: `mod.rs`
+- **`impure_mask`** - Found in: `logical_project.rs`
+- **`in_dist_key`** - Found in: `stream_eowc_over_window.rs`, `stream_over_window.rs`
+- **`in_fields`** - Found in: `stream_eowc_over_window.rs`, `stream_sort.rs`
+- **`in_idx`** - Found in: `logical_multi_join.rs`
+- **`in_input`** - Found in: `logical_over_window.rs`
+- **`in_monotonicity`** - Found in: `stream_project.rs`
+- **`in_order`** - Found in: `derive.rs`
+- **`in_win_funcs`** - Found in: `logical_over_window.rs`
+- **`incoming_sinks`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`index`** - Found in: `stream_eowc_over_window.rs`, `logical_join.rs`, `stream_local_approx_percentile.rs`, `logical_share.rs`, `stream_hop_window.rs` (and 7 more)
+- **`index_catalog_and_orders`** - Found in: `logical_scan.rs`
+- **`index_col_order`** - Found in: `logical_scan.rs`
+- **`index_group`** - Found in: `logical_join.rs`
+- **`index_lookup_join_to_batch_lookup_join`** - Found in: `logical_join.rs`, `logical_scan.rs`
+- **`index_name`** - Found in: `stream_table_scan.rs`
+- **`index_orders`** - Found in: `logical_scan.rs`
+- **`index_orders_iter`** - Found in: `logical_scan.rs`
+- **`index_scan`** - Found in: `logical_join.rs`, `logical_scan.rs`
+- **`index_selection_rule`** - Found in: `logical_scan.rs`
+- **`index_set`** - Found in: `stream_union.rs`
+- **`index_table`** - Found in: `logical_scan.rs`
+- **`index_table_catalog`** - Found in: `stream_table_scan.rs`
+- **`indexes`** - Found in: `logical_join.rs`, `logical_scan.rs`
+- **`indexes_satisfy_order`** - Found in: `logical_scan.rs`
+- **`indexes_satisfy_order_with_prefix`** - Found in: `logical_scan.rs`
+- **`indices`** - Found in: `stream_hash_agg.rs`, `convert.rs`, `stream_stateless_simple_agg.rs`, `logical_agg.rs`, `stream_materialize.rs` (and 4 more)
+- **`inequality_desc`** - Found in: `logical_join.rs`, `stream_asof_join.rs`
+- **`inequality_key`** - Found in: `stream_asof_join.rs`
+- **`inequality_key_idx`** - Found in: `stream_asof_join.rs`
+- **`inequality_pairs`** - Found in: `logical_join.rs`, `stream_hash_join.rs`, `eq_join_predicate.rs`
+- **`inequality_type`** - Found in: `logical_join.rs`
+- **`infer_internal_and_degree_table_catalog`** - Found in: `stream_hash_join.rs`
+- **`infer_internal_table_catalog`** - Found in: `stream_watermark_filter.rs`, `stream_group_topn.rs`, `stream_source_scan.rs`, `stream_asof_join.rs`, `stream_topn.rs` (and 3 more)
+- **`infer_kv_log_store_table_catalog`** - Found in: `stream_sink.rs`
+- **`infer_kv_log_store_table_catalog_inner`** - Found in: `stream_sink.rs`, `utils.rs`
+- **`infer_left_internal_table_catalog`** - Found in: `stream_dynamic_filter.rs`
+- **`infer_memo_table_catalog`** - Found in: `stream_temporal_join.rs`
+- **`infer_return_type`** - Found in: `logical_over_window.rs`
+- **`infer_right_internal_table_catalog`** - Found in: `stream_dynamic_filter.rs`
+- **`infer_state_table`** - Found in: `stream_eowc_over_window.rs`, `stream_sort.rs`, `stream_over_window.rs`
+- **`infer_synced_kv_log_store_table_catalog_inner`** - Found in: `stream_sync_log_store.rs`, `utils.rs`
+- **`infer_tables`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`
+- **`initialized_at_cluster_version`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`initialized_at_epoch`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`inner`** - Found in: `stream_hash_join.rs`, `batch_hash_join.rs`
+- **`inner_select_list`** - Found in: `logical_project_set.rs`
+- **`inner_side_column_ids`** - Found in: `batch_lookup_join.rs`
+- **`inner_side_key`** - Found in: `batch_lookup_join.rs`
+- **`inner_side_table_desc`** - Found in: `batch_lookup_join.rs`
+- **`inner_side_vnode_mapping`** - Found in: `batch_lookup_join.rs`
+- **`input`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs` (and 64 more)
+- **`input2internal_col_mapping`** - Found in: `stream_hop_window.rs`
+- **`input_append_only`** - Found in: `stream_sink.rs`
+- **`input_change`** - Found in: `logical_hop_window.rs`
+- **`input_cnt`** - Found in: `logical_agg.rs`
+- **`input_col_change`** - Found in: `logical_topn.rs`, `logical_expand.rs`, `logical_share.rs`, `logical_filter.rs`, `logical_dedup.rs` (and 8 more)
+- **`input_col_idx`** - Found in: `logical_multi_join.rs`
+- **`input_col_num`** - Found in: `logical_filter.rs`, `logical_project_set.rs`, `logical_agg.rs`, `logical_project.rs`
+- **`input_col_nums`** - Found in: `logical_multi_join.rs`
+- **`input_cols_required_by_this`** - Found in: `logical_over_window.rs`
+- **`input_column_idx`** - Found in: `stream_project_set.rs`
+- **`input_column_index`** - Found in: `stream_project.rs`
+- **`input_dist`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_hash_agg.rs`, `batch_simple_agg.rs`, `stream_stateless_simple_agg.rs` (and 4 more)
+- **`input_expr`** - Found in: `logical_filter.rs`, `logical_over_window.rs`
+- **`input_fields`** - Found in: `stream_sink.rs`, `logical_project.rs`
+- **`input_idx`** - Found in: `stream_project.rs`, `stream_stateless_simple_agg.rs`, `logical_multi_join.rs`, `stream_project_set.rs`
+- **`input_idx_on_condition`** - Found in: `logical_join.rs`
+- **`input_index`** - Found in: `logical_agg.rs`
+- **`input_indices`** - Found in: `stream_materialized_exprs.rs`
+- **`input_len`** - Found in: `stream_expand.rs`, `stream_materialized_exprs.rs`, `logical_project.rs`, `logical_over_window.rs`
+- **`input_order`** - Found in: `batch_sort_agg.rs`, `logical_project.rs`
+- **`input_pk`** - Found in: `logical_project_set.rs`, `stream_asof_join.rs`, `logical_project.rs`
+- **`input_pk_idx`** - Found in: `logical_multi_join.rs`, `stream_asof_join.rs`
+- **`input_proj_builder`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`input_provides_order_on_group_keys`** - Found in: `logical_agg.rs`, `batch_sort_agg.rs`
+- **`input_ref`** - Found in: `logical_join.rs`, `stream_local_approx_percentile.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_agg.rs` (and 6 more)
+- **`input_ref_map`** - Found in: `logical_multi_join.rs`
+- **`input_ref_to_column_indices`** - Found in: `logical_agg.rs`
+- **`input_refs`** - Found in: `logical_join.rs`, `stream_materialized_exprs.rs`
+- **`input_required`** - Found in: `batch_hop_window.rs`, `logical_project.rs`
+- **`input_required_bitset`** - Found in: `logical_topn.rs`, `logical_dedup.rs`
+- **`input_required_cols`** - Found in: `logical_topn.rs`, `logical_expand.rs`, `logical_filter.rs`, `logical_dedup.rs`, `logical_project_set.rs` (and 4 more)
+- **`input_schema`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `derive.rs`, `batch_sys_seq_scan.rs` (and 23 more)
+- **`input_schema_len`** - Found in: `logical_project_set.rs`, `logical_agg.rs`, `stream_materialized_exprs.rs`
+- **`input_schemas`** - Found in: `logical_multi_join.rs`
+- **`input_stream_key`** - Found in: `logical_multi_join.rs`
+- **`input_stream_key_nulls`** - Found in: `logical_union.rs`
+- **`input_stream_keys`** - Found in: `logical_union.rs`
+- **`input_watermark_cols`** - Found in: `stream_eowc_over_window.rs`, `stream_materialized_exprs.rs`
+- **`inputs`** - Found in: `logical_join.rs`, `logical_except.rs`, `logical_filter.rs`, `stream_sink.rs`, `mod.rs` (and 12 more)
+- **`insert`** - Found in: `col_pruning.rs`, `logical_topn.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `derive.rs` (and 24 more)
+- **`insert_range`** - Found in: `logical_agg.rs`
+- **`insert_rcte_cache_plan`** - Found in: `logical_recursive_union.rs`
+- **`inspect`** - Found in: `logical_over_window.rs`
+- **`intermediate_state_table`** - Found in: `stream_hash_agg.rs`, `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`
+- **`internal2output_col_mapping`** - Found in: `stream_hop_window.rs`
+- **`internal_column_num`** - Found in: `logical_join.rs`, `logical_hop_window.rs`, `utils.rs`
+- **`internal_columns_fields`** - Found in: `stream_asof_join.rs`
+- **`internal_table_catalog_builder`** - Found in: `stream_temporal_join.rs`, `stream_now.rs`, `stream_asof_join.rs`
+- **`internal_table_dist_keys`** - Found in: `stream_temporal_join.rs`, `stream_asof_join.rs`
+- **`internal_watermark_columns`** - Found in: `stream_hop_window.rs`
+- **`internal_window_end_col_idx`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`
+- **`internal_window_start_col_idx`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`
+- **`interval_sec`** - Found in: `utils.rs`
+- **`into`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `logical_join.rs` (and 94 more)
+- **`into_delta_join`** - Found in: `stream_hash_join.rs`
+- **`into_dependencies`** - Found in: `logical_multi_join.rs`
+- **`into_edge_sets`** - Found in: `logical_multi_join.rs`
+- **`into_function_call`** - Found in: `logical_agg.rs`
+- **`into_inner`** - Found in: `stream_local_approx_percentile.rs`, `logical_agg.rs`, `stream_global_approx_percentile.rs`
+- **`into_iter`** - Found in: `batch_over_window.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `logical_except.rs`, `stream_temporal_join.rs` (and 31 more)
+- **`into_parts`** - Found in: `logical_join.rs`, `batch_iceberg_scan.rs`, `stream_sink.rs`, `logical_project_set.rs`, `logical_multi_join.rs` (and 9 more)
+- **`into_prost`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`
+- **`into_stream`** - Found in: `stream_sink.rs`
+- **`into_timestamptz`** - Found in: `logical_kafka_scan.rs`
+- **`into_values`** - Found in: `logical_multi_join.rs`
+- **`inverse`** - Found in: `stream_row_merge.rs`
+- **`inverse_map`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`inverse_mapping`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`is_all_inputref`** - Found in: `logical_project.rs`
+- **`is_any`** - Found in: `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `batch_exchange.rs`
+- **`is_append_only`** - Found in: `stream_hash_agg.rs`, `stream_sink.rs`, `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`, `stream_asof_join.rs` (and 1 more)
+- **`is_asof_join`** - Found in: `logical_join.rs`
+- **`is_constant`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`is_correlated`** - Found in: `logical_agg.rs`
+- **`is_empty`** - Found in: `col_pruning.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs` (and 27 more)
+- **`is_epoch_finished`** - Found in: `stream_table_scan.rs`
+- **`is_exactly_once`** - Found in: `stream_sink.rs`
+- **`is_explain_verbose`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_project.rs` (and 19 more)
+- **`is_file_sink`** - Found in: `stream_sink.rs`
+- **`is_finished`** - Found in: `stream_table_scan.rs`
+- **`is_full_out`** - Found in: `logical_join.rs`
+- **`is_full_range`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `utils.rs`
+- **`is_full_table_scan`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`
+- **`is_generate_series`** - Found in: `stream_now.rs`
+- **`is_generated`** - Found in: `logical_source.rs`
+- **`is_hidden`** - Found in: `derive.rs`, `stream_sink.rs`, `utils.rs`
+- **`is_iceberg_connector`** - Found in: `logical_iceberg_scan.rs`, `stream_source.rs`, `logical_source.rs`
+- **`is_identity`** - Found in: `logical_agg.rs`, `logical_project.rs`
+- **`is_impure`** - Found in: `logical_join.rs`, `logical_project_set.rs`, `logical_project.rs`
+- **`is_in_filter_clause`** - Found in: `logical_agg.rs`
+- **`is_input_ref`** - Found in: `stream_sink.rs`
+- **`is_int`** - Found in: `logical_over_window.rs`
+- **`is_kafka_connector`** - Found in: `logical_kafka_scan.rs`, `logical_source.rs`
+- **`is_left_join`** - Found in: `logical_join.rs`
+- **`is_literal`** - Found in: `stream_sink.rs`
+- **`is_nested_loop`** - Found in: `stream_temporal_join.rs`
+- **`is_new_fs_connector`** - Found in: `logical_source.rs`
+- **`is_non_decreasing`** - Found in: `stream_project.rs`, `stream_dynamic_filter.rs`, `stream_project_set.rs`
+- **`is_none`** - Found in: `logical_iceberg_scan.rs`, `logical_join.rs`, `convert.rs`, `stream_sink.rs`, `logical_project_set.rs` (and 9 more)
+- **`is_none_or`** - Found in: `merge_eq_nodes.rs`, `stream_source_scan.rs`, `stream_source.rs`, `stream_fs_fetch.rs`
+- **`is_numbering`** - Found in: `logical_over_window.rs`
+- **`is_pure`** - Found in: `mod.rs`
+- **`is_right_join`** - Found in: `logical_join.rs`
+- **`is_row_id_column`** - Found in: `logical_source.rs`
+- **`is_session`** - Found in: `logical_over_window.rs`
+- **`is_shared`** - Found in: `logical_source.rs`
+- **`is_sink_decouple`** - Found in: `stream_sink.rs`
+- **`is_some`** - Found in: `logical_join.rs`, `merge_eq_nodes.rs`, `stream_sink.rs`, `logical_agg.rs`, `stream_hash_join.rs` (and 3 more)
+- **`is_some_and`** - Found in: `stream_sink.rs`, `logical_source.rs`
+- **`is_stream_join`** - Found in: `stream_materialize.rs`
+- **`is_upsert`** - Found in: `stream_sink.rs`
+- **`is_user_force_append_only`** - Found in: `stream_sink.rs`
+- **`is_valuable_inequality`** - Found in: `stream_hash_join.rs`
+- **`iter`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 87 more)
+- **`iter_mut`** - Found in: `logical_join.rs`, `logical_agg.rs`, `logical_source.rs`, `logical_over_window.rs`
+- **`iter_util`** - Found in: `stream_sink.rs`, `stream_materialize.rs`, `stream_join_common.rs`, `stream_materialized_exprs.rs`, `utils.rs`
+
+### J
+
+- **`Join`** - Found in: `logical_join.rs`
+- **`JoinPredicate`** - Found in: `eq_join_predicate.rs`
+- **`JoinTreeNode`** - Found in: `logical_multi_join.rs`
+- **`JoinType`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `logical_share.rs`, `logical_multi_join.rs`, `stream_delta_join.rs` (and 5 more)
+- **`JsonbVal`** - Found in: `stream_cdc_table_scan.rs`
+- **`job_id`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`join`** - Found in: `logical_join.rs`, `utils.rs`
+- **`join_chain`** - Found in: `logical_multi_join.rs`
+- **`join_cond`** - Found in: `batch_nested_loop_join.rs`
+- **`join_core`** - Found in: `logical_apply.rs`
+- **`join_key`** - Found in: `stream_temporal_join.rs`, `stream_asof_join.rs`
+- **`join_key_indices`** - Found in: `stream_asof_join.rs`
+- **`join_key_len`** - Found in: `stream_asof_join.rs`
+- **`join_ordering`** - Found in: `logical_multi_join.rs`
+- **`join_predicate_rewriter`** - Found in: `logical_join.rs`
+- **`join_tree`** - Found in: `logical_multi_join.rs`
+- **`join_type`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `logical_multi_join.rs`, `stream_delta_join.rs` (and 6 more)
+- **`join_with_pk`** - Found in: `logical_join.rs`
+
+### K
+
+- **`KafkaScan`** - Found in: `mod.rs`
+- **`KvLogStore`** - Found in: `stream_sink.rs`
+- **`kafka_scan`** - Found in: `logical_kafka_scan.rs`
+- **`kafka_timestamp_range`** - Found in: `batch_kafka_scan.rs`, `logical_kafka_scan.rs`
+- **`kafka_timestamp_range_value`** - Found in: `batch_kafka_scan.rs`
+- **`key`** - Found in: `convert.rs`
+- **`key_idx`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`
+- **`key_is_columns`** - Found in: `logical_cdc_scan.rs`, `logical_sys_scan.rs`, `logical_scan.rs`
+- **`key_required_larger`** - Found in: `stream_hash_join.rs`
+- **`key_required_smaller`** - Found in: `stream_hash_join.rs`
+- **`keys`** - Found in: `logical_multi_join.rs`
+
+### L
+
+- **`Left`** - Found in: `logical_join.rs`
+- **`LeftAnti`** - Found in: `logical_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`LeftOuter`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`LeftSemi`** - Found in: `logical_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`, `logical_apply.rs`
+- **`LessThan`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`, `logical_filter.rs`, `logical_project.rs`, `logical_kafka_scan.rs`
+- **`LessThanOrEqual`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`, `logical_agg.rs`, `logical_kafka_scan.rs`
+- **`Limit`** - Found in: `batch_limit.rs`
+- **`LimitNode`** - Found in: `batch_limit.rs`
+- **`Literal`** - Found in: `logical_join.rs`, `logical_share.rs`, `logical_filter.rs`, `mod.rs`, `logical_union.rs` (and 1 more)
+- **`LocalApproxPercentile`** - Found in: `stream_local_approx_percentile.rs`, `mod.rs`
+- **`LocalApproxPercentileNode`** - Found in: `stream_local_approx_percentile.rs`
+- **`LocalLookupJoin`** - Found in: `batch_lookup_join.rs`
+- **`LocalLookupJoinNode`** - Found in: `batch_lookup_join.rs`
+- **`LogRowSeqScan`** - Found in: `batch_log_seq_scan.rs`
+- **`LogRowSeqScanNode`** - Found in: `batch_log_seq_scan.rs`
+- **`LogScan`** - Found in: `batch_log_seq_scan.rs`
+- **`LogSeqScan`** - Found in: `mod.rs`
+- **`Logical`** - Found in: `mod.rs`, `plan_base.rs`
+- **`LogicalAgg`** - Found in: `mod.rs`, `logical_agg.rs`
+- **`LogicalAggBuilder`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`LogicalApply`** - Found in: `mod.rs`, `logical_apply.rs`
+- **`LogicalCardinalityExt`** - Found in: `logical_join.rs`
+- **`LogicalCdcScan`** - Found in: `logical_cdc_scan.rs`, `mod.rs`
+- **`LogicalChangeLog`** - Found in: `mod.rs`, `logical_changelog.rs`
+- **`LogicalCteRef`** - Found in: `logical_cte_ref.rs`, `mod.rs`
+- **`LogicalDedup`** - Found in: `logical_dedup.rs`, `mod.rs`, `logical_agg.rs`
+- **`LogicalDelete`** - Found in: `mod.rs`, `batch_delete.rs`, `logical_delete.rs`
+- **`LogicalExcept`** - Found in: `logical_except.rs`, `mod.rs`
+- **`LogicalExpand`** - Found in: `logical_expand.rs`, `mod.rs`
+- **`LogicalFileScan`** - Found in: `mod.rs`, `logical_file_scan.rs`
+- **`LogicalFilter`** - Found in: `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_mysql_query.rs`, `stream_filter.rs`, `logical_share.rs` (and 17 more)
+- **`LogicalHopWindow`** - Found in: `mod.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`LogicalIcebergScan`** - Found in: `logical_iceberg_scan.rs`, `mod.rs`, `logical_source.rs`
+- **`LogicalInsert`** - Found in: `logical_insert.rs`, `batch_insert.rs`, `mod.rs`
+- **`LogicalIntersect`** - Found in: `mod.rs`, `logical_intersect.rs`
+- **`LogicalJoin`** - Found in: `logical_join.rs`, `logical_share.rs`, `mod.rs`, `logical_multi_join.rs`, `stream_delta_join.rs` (and 6 more)
+- **`LogicalKafkaScan`** - Found in: `mod.rs`, `logical_kafka_scan.rs`, `logical_source.rs`
+- **`LogicalLimit`** - Found in: `batch_limit.rs`, `mod.rs`, `logical_limit.rs`
+- **`LogicalMaxOneRow`** - Found in: `mod.rs`, `logical_max_one_row.rs`
+- **`LogicalMultiInnerJoin`** - Found in: `logical_multi_join.rs`
+- **`LogicalMultiJoin`** - Found in: `mod.rs`, `logical_multi_join.rs`
+- **`LogicalMultiJoinBuilder`** - Found in: `mod.rs`, `logical_multi_join.rs`
+- **`LogicalMySqlQuery`** - Found in: `logical_mysql_query.rs`, `mod.rs`
+- **`LogicalNow`** - Found in: `mod.rs`, `logical_now.rs`
+- **`LogicalOptimizer`** - Found in: `logical_max_one_row.rs`
+- **`LogicalOverWindow`** - Found in: `mod.rs`, `logical_over_window.rs`
+- **`LogicalOverWindowBuilder`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`LogicalPostgresQuery`** - Found in: `mod.rs`, `logical_postgres_query.rs`
+- **`LogicalProject`** - Found in: `col_pruning.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_cte_ref.rs`, `stream_project.rs` (and 24 more)
+- **`LogicalProjectSet`** - Found in: `mod.rs`, `logical_project_set.rs`
+- **`LogicalRecursiveUnion`** - Found in: `mod.rs`, `logical_recursive_union.rs`
+- **`LogicalScan`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `mod.rs`, `logical_scan.rs`, `batch_seq_scan.rs`
+- **`LogicalShare`** - Found in: `col_pruning.rs`, `merge_eq_nodes.rs`, `logical_share.rs`, `mod.rs`, `stream_share.rs` (and 1 more)
+- **`LogicalSource`** - Found in: `logical_iceberg_scan.rs`, `logical_share.rs`, `mod.rs`, `logical_kafka_scan.rs`, `logical_source.rs`
+- **`LogicalSysScan`** - Found in: `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `mod.rs`
+- **`LogicalTableFunction`** - Found in: `batch_table_function.rs`, `mod.rs`, `logical_table_function.rs`
+- **`LogicalTopN`** - Found in: `logical_topn.rs`
+- **`LogicalUnion`** - Found in: `mod.rs`, `batch_union.rs`, `logical_union.rs`, `stream_union.rs`
+- **`LogicalUpdate`** - Found in: `mod.rs`, `logical_update.rs`, `batch_update.rs`
+- **`LogicalValues`** - Found in: `logical_topn.rs`, `logical_join.rs`, `stream_values.rs`, `logical_expand.rs`, `logical_share.rs` (and 14 more)
+- **`LookupJoin`** - Found in: `mod.rs`
+- **`LookupJoinNode`** - Found in: `batch_lookup_join.rs`
+- **`LookupJoinPredicateRewriter`** - Found in: `logical_join.rs`
+- **`LookupJoinScanPredicateRewriter`** - Found in: `logical_join.rs`
+- **`l2i_col_mapping`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_hash_join.rs` (and 2 more)
+- **`l2r_eq_columns_mapping`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`, `batch_hash_join.rs`
+- **`l_dk_idx`** - Found in: `stream_join_common.rs`
+- **`l_tree`** - Found in: `logical_multi_join.rs`
+- **`l_wtmk_group`** - Found in: `stream_delta_join.rs`, `stream_hash_join.rs`
+- **`lag`** - Found in: `logical_over_window.rs`
+- **`last_snapshot`** - Found in: `stream_source.rs`
+- **`lb_to_string`** - Found in: `utils.rs`
+- **`lead`** - Found in: `logical_over_window.rs`
+- **`leading_field`** - Found in: `utils.rs`
+- **`leaf_node_type`** - Found in: `plan_tree_node.rs`
+- **`left`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `logical_share.rs`, `stream_dynamic_filter.rs`, `stream_row_merge.rs` (and 8 more)
+- **`left_col_change`** - Found in: `logical_join.rs`
+- **`left_col_index`** - Found in: `eq_join_predicate.rs`
+- **`left_col_num`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`left_cols_num`** - Found in: `stream_hash_join.rs`, `eq_join_predicate.rs`
+- **`left_colsnum`** - Found in: `eq_join_predicate.rs`
+- **`left_deduped_input_pk_indices`** - Found in: `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`left_degree_table`** - Found in: `stream_hash_join.rs`
+- **`left_dist`** - Found in: `logical_join.rs`, `batch_hash_join.rs`
+- **`left_dist_key`** - Found in: `logical_join.rs`
+- **`left_dk_indices`** - Found in: `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`
+- **`left_eq_indexes`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs` (and 4 more)
+- **`left_filter`** - Found in: `logical_share.rs`
+- **`left_filter_input`** - Found in: `logical_share.rs`
+- **`left_from_filter`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`left_from_on`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`left_from_right`** - Found in: `logical_join.rs`
+- **`left_idx`** - Found in: `logical_join.rs`, `stream_asof_join.rs`
+- **`left_index`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`
+- **`left_info`** - Found in: `stream_delta_join.rs`
+- **`left_input_len`** - Found in: `logical_join.rs`
+- **`left_input_ref`** - Found in: `logical_join.rs`
+- **`left_jk_indices`** - Found in: `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`
+- **`left_jk_indices_prost`** - Found in: `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`left_key`** - Found in: `stream_temporal_join.rs`, `stream_dynamic_filter.rs`, `stream_delta_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs` (and 1 more)
+- **`left_len`** - Found in: `logical_join.rs`
+- **`left_pk`** - Found in: `stream_temporal_join.rs`
+- **`left_predicate`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`left_ref`** - Found in: `logical_join.rs`
+- **`left_required_cols`** - Found in: `logical_join.rs`
+- **`left_right_required_cols`** - Found in: `logical_join.rs`
+- **`left_right_stream_keys`** - Found in: `logical_join.rs`
+- **`left_schema_len`** - Found in: `logical_join.rs`
+- **`left_table`** - Found in: `stream_dynamic_filter.rs`, `stream_delta_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`left_table_desc`** - Found in: `stream_delta_join.rs`
+- **`left_table_id`** - Found in: `stream_delta_join.rs`
+- **`left_to_add`** - Found in: `logical_join.rs`
+- **`len`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs` (and 52 more)
+- **`let`** - Found in: `logical_topn.rs`, `logical_join.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `batch_iceberg_scan.rs` (and 31 more)
+- **`let_and_return`** - Found in: `mod.rs`
+- **`lhs_idx`** - Found in: `stream_row_merge.rs`
+- **`lhs_input`** - Found in: `stream_row_merge.rs`
+- **`lhs_mapping`** - Found in: `stream_row_merge.rs`
+- **`likely_produces_noop_updates`** - Found in: `stream_project.rs`
+- **`limit`** - Found in: `logical_topn.rs`, `batch_limit.rs`, `batch_group_topn.rs`, `batch_topn.rs`, `stream_group_topn.rs` (and 3 more)
+- **`limit_attr`** - Found in: `logical_topn.rs`, `batch_group_topn.rs`, `batch_topn.rs`, `stream_group_topn.rs`, `stream_topn.rs`
+- **`list_plan`** - Found in: `logical_source.rs`
+- **`literal`** - Found in: `logical_values.rs`
+- **`literal_int`** - Found in: `logical_join.rs`, `logical_multi_join.rs`, `logical_agg.rs`
+- **`literal_null`** - Found in: `stream_sink.rs`
+- **`literal_varchar`** - Found in: `stream_sink.rs`, `stream_cdc_table_scan.rs`
+- **`local_agg`** - Found in: `logical_agg.rs`
+- **`local_agg_group_key_cardinality`** - Found in: `logical_agg.rs`
+- **`local_approx_percentile`** - Found in: `logical_agg.rs`
+- **`local_group_key`** - Found in: `logical_agg.rs`
+- **`local_group_key_without_vnode`** - Found in: `logical_agg.rs`
+- **`local_top_n`** - Found in: `logical_topn.rs`
+- **`log_store`** - Found in: `utils.rs`
+- **`log_store_table`** - Found in: `stream_sync_log_store.rs`
+- **`log_store_type`** - Found in: `stream_sink.rs`
+- **`logical`** - Found in: `stream_values.rs`, `batch_table_function.rs`, `batch_values.rs`
+- **`logical_agg`** - Found in: `mod.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`logical_apply`** - Found in: `mod.rs`
+- **`logical_cdc_scan`** - Found in: `mod.rs`
+- **`logical_changelog`** - Found in: `mod.rs`
+- **`logical_cte_ref`** - Found in: `mod.rs`
+- **`logical_dedup`** - Found in: `logical_dedup.rs`, `mod.rs`, `logical_agg.rs`
+- **`logical_delete`** - Found in: `mod.rs`
+- **`logical_except`** - Found in: `mod.rs`
+- **`logical_expand`** - Found in: `mod.rs`
+- **`logical_file_scan`** - Found in: `mod.rs`
+- **`logical_filter`** - Found in: `logical_join.rs`, `stream_filter.rs`, `mod.rs`
+- **`logical_hop_window`** - Found in: `mod.rs`
+- **`logical_iceberg_scan`** - Found in: `mod.rs`
+- **`logical_index_scan`** - Found in: `stream_table_scan.rs`
+- **`logical_insert`** - Found in: `mod.rs`
+- **`logical_intersect`** - Found in: `mod.rs`
+- **`logical_join`** - Found in: `logical_join.rs`, `logical_share.rs`, `mod.rs`
+- **`logical_kafka_scan`** - Found in: `mod.rs`
+- **`logical_limit`** - Found in: `batch_topn.rs`, `mod.rs`
+- **`logical_max_one_row`** - Found in: `mod.rs`
+- **`logical_multi_join`** - Found in: `mod.rs`
+- **`logical_mysql_query`** - Found in: `mod.rs`
+- **`logical_now`** - Found in: `mod.rs`
+- **`logical_over_window`** - Found in: `mod.rs`
+- **`logical_partial_limit`** - Found in: `batch_limit.rs`, `batch_topn.rs`
+- **`logical_partial_topn`** - Found in: `batch_topn.rs`
+- **`logical_postgres_query`** - Found in: `mod.rs`
+- **`logical_project`** - Found in: `logical_join.rs`, `mod.rs`, `logical_agg.rs`, `logical_source.rs`
+- **`logical_project_set`** - Found in: `mod.rs`
+- **`logical_recursive_union`** - Found in: `mod.rs`
+- **`logical_rewrite_for_stream`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 34 more)
+- **`logical_scan`** - Found in: `logical_join.rs`, `logical_sys_scan.rs`, `mod.rs`
+- **`logical_share`** - Found in: `logical_share.rs`, `mod.rs`
+- **`logical_source`** - Found in: `logical_iceberg_scan.rs`, `mod.rs`, `logical_kafka_scan.rs`, `logical_source.rs`
+- **`logical_sys_scan`** - Found in: `mod.rs`
+- **`logical_table_function`** - Found in: `batch_table_function.rs`, `mod.rs`
+- **`logical_top_n`** - Found in: `logical_dedup.rs`
+- **`logical_topn`** - Found in: `mod.rs`
+- **`logical_union`** - Found in: `mod.rs`
+- **`logical_update`** - Found in: `mod.rs`
+- **`logical_values`** - Found in: `mod.rs`, `logical_values.rs`
+- **`lookup_join`** - Found in: `logical_join.rs`
+- **`lookup_prefix_len`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`
+- **`lookup_time_zone`** - Found in: `utils.rs`
+- **`lower_bound`** - Found in: `batch_kafka_scan.rs`
+
+### M
+
+- **`MappedLocalTime`** - Found in: `utils.rs`
+- **`Materialize`** - Found in: `stream_materialize.rs`
+- **`MaterializeNode`** - Found in: `stream_materialize.rs`
+- **`MaterializedExprs`** - Found in: `mod.rs`, `stream_materialized_exprs.rs`, `logical_project.rs`
+- **`MaterializedExprsNode`** - Found in: `stream_materialized_exprs.rs`
+- **`MaterializedView`** - Found in: `stream_materialize.rs`
+- **`MaxOneRow`** - Found in: `batch_max_one_row.rs`, `mod.rs`, `logical_max_one_row.rs`
+- **`MaxOneRowNode`** - Found in: `batch_max_one_row.rs`
+- **`Merge`** - Found in: `stream_table_scan.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`MergeProject`** - Found in: `logical_agg.rs`
+- **`MergeSortExchange`** - Found in: `batch_exchange.rs`
+- **`MergeSortExchangeNode`** - Found in: `batch_exchange.rs`
+- **`Merger`** - Found in: `merge_eq_nodes.rs`
+- **`MonotonicityMap`** - Found in: `stream_eowc_over_window.rs`, `stream_values.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_now.rs` (and 25 more)
+- **`MultiJoin`** - Found in: `mod.rs`
+- **`MySqlQuery`** - Found in: `logical_mysql_query.rs`, `mod.rs`, `batch_mysql_query.rs`
+- **`MySqlQueryNode`** - Found in: `batch_mysql_query.rs`
+- **`MysqlQuery`** - Found in: `batch_mysql_query.rs`
+- **`macro_export`** - Found in: `mod.rs`
+- **`macro_rules`** - Found in: `col_pruning.rs`, `convert.rs`, `mod.rs`, `plan_base.rs`, `predicate_pushdown.rs` (and 4 more)
+- **`macro_use`** - Found in: `mod.rs`
+- **`map`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 83 more)
+- **`map_clone`** - Found in: `stream_temporal_join.rs`, `stream_hop_window.rs`, `stream_delta_join.rs`, `stream_hash_join.rs`
+- **`map_err`** - Found in: `logical_agg.rs`, `logical_over_window.rs`, `utils.rs`
+- **`map_or`** - Found in: `logical_join.rs`, `merge_eq_nodes.rs`
+- **`map_or_else`** - Found in: `utils.rs`
+- **`mapping_pairs`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`mat_exprs_plan`** - Found in: `logical_project.rs`
+- **`match`** - Found in: `logical_join.rs`, `logical_multi_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`, `batch_nested_loop_join.rs` (and 2 more)
+- **`match_sink_name_str`** - Found in: `stream_sink.rs`
+- **`max`** - Found in: `logical_join.rs`, `logical_multi_join.rs`, `logical_agg.rs`, `logical_union.rs`, `logical_kafka_scan.rs`
+- **`max_one_row`** - Found in: `logical_join.rs`, `logical_now.rs`, `logical_apply.rs`
+- **`max_split_range_gap`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`max_types_counter`** - Found in: `logical_union.rs`
+- **`memo_table`** - Found in: `stream_temporal_join.rs`
+- **`merge_eq_nodes`** - Found in: `mod.rs`
+- **`merge_lower_bound`** - Found in: `logical_kafka_scan.rs`
+- **`merge_node`** - Found in: `logical_multi_join.rs`
+- **`merge_node_id`** - Found in: `logical_multi_join.rs`
+- **`merge_predicate`** - Found in: `mod.rs`
+- **`merge_require_cols`** - Found in: `mod.rs`
+- **`merge_required_cols`** - Found in: `mod.rs`
+- **`merge_upper_bound`** - Found in: `logical_kafka_scan.rs`
+- **`merged_required_columns`** - Found in: `col_pruning.rs`
+- **`merged_stream_key`** - Found in: `logical_union.rs`
+- **`merged_stream_key_types`** - Found in: `logical_union.rs`
+- **`method`** - Found in: `plan_base.rs`
+- **`min`** - Found in: `logical_agg.rs`, `logical_kafka_scan.rs`
+- **`min_by`** - Found in: `logical_multi_join.rs`
+- **`min_height`** - Found in: `logical_multi_join.rs`
+- **`minimize_order_key`** - Found in: `derive.rs`
+- **`mock`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_share.rs`, `logical_filter.rs` (and 7 more)
+- **`monotonicity_variants`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`multi_join`** - Found in: `logical_multi_join.rs`
+- **`must_have_order_by`** - Found in: `logical_agg.rs`
+- **`must_output_per_barrier`** - Found in: `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`, `logical_agg.rs`
+- **`must_try_two_phase_agg`** - Found in: `logical_agg.rs`, `batch_hash_agg.rs`
+- **`must_use`** - Found in: `batch_sys_seq_scan.rs`, `logical_insert.rs`, `stream_sink.rs`, `batch_table_function.rs`, `logical_agg.rs` (and 7 more)
+- **`mut`** - Found in: `eq_join_predicate.rs`, `logical_kafka_scan.rs`
+- **`mysql_query`** - Found in: `logical_mysql_query.rs`
+
+### N
+
+- **`NOTE`** - Found in: `logical_join.rs`, `mod.rs`, `logical_multi_join.rs`, `batch_seq_scan.rs`, `utils.rs`
+- **`NestedLoopJoin`** - Found in: `mod.rs`, `batch_nested_loop_join.rs`
+- **`NestedLoopJoinNode`** - Found in: `batch_nested_loop_join.rs`
+- **`NoCheck`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`NoExtra`** - Found in: `mod.rs`, `plan_base.rs`
+- **`NoShuffle`** - Found in: `stream_exchange.rs`
+- **`NodeBody`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `stream_values.rs` (and 40 more)
+- **`NonDecreasing`** - Found in: `stream_now.rs`, `stream_sort.rs`
+- **`NotEqual`** - Found in: `logical_join.rs`
+- **`NotSupported`** - Found in: `logical_join.rs`, `convert.rs`, `logical_project_set.rs`, `logical_agg.rs`, `utils.rs`
+- **`Note`** - Found in: `derive.rs`
+- **`Now`** - Found in: `stream_now.rs`
+- **`n_final_agg_calls`** - Found in: `logical_agg.rs`
+- **`n_id`** - Found in: `logical_multi_join.rs`
+- **`n_indices`** - Found in: `stream_materialize.rs`
+- **`n_local_group_key`** - Found in: `logical_agg.rs`
+- **`n_watermark_groups`** - Found in: `convert.rs`
+- **`name`** - Found in: `derive.rs`, `stream_source_scan.rs`, `logical_table_function.rs`, `stream_materialize.rs`, `stream_fs_fetch.rs` (and 1 more)
+- **`name_with_hidden`** - Found in: `stream_sink.rs`, `stream_materialize.rs`
+- **`named`** - Found in: `batch_iceberg_scan.rs`, `stream_sink.rs`
+- **`names_str`** - Found in: `batch_iceberg_scan.rs`, `batch_file_scan.rs`, `batch_kafka_scan.rs`, `batch_mysql_query.rs`, `batch_postgres_query.rs` (and 1 more)
+- **`need_boundaries`** - Found in: `mod.rs`
+- **`need_changelog_row_id`** - Found in: `logical_changelog.rs`
+- **`need_op`** - Found in: `logical_changelog.rs`, `stream_changelog.rs`
+- **`need_row_merge`** - Found in: `logical_agg.rs`
+- **`need_second_round`** - Found in: `col_pruning.rs`
+- **`needs_row_merge`** - Found in: `logical_agg.rs`
+- **`nested_loop`** - Found in: `stream_temporal_join.rs`
+- **`new`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs` (and 113 more)
+- **`new_agg`** - Found in: `logical_agg.rs`
+- **`new_agg_call`** - Found in: `logical_agg.rs`
+- **`new_agg_calls`** - Found in: `logical_agg.rs`
+- **`new_apply`** - Found in: `logical_apply.rs`
+- **`new_azblob_logical_file_scan`** - Found in: `logical_file_scan.rs`
+- **`new_batch`** - Found in: `batch_table_function.rs`, `batch_sort.rs`, `plan_base.rs`, `batch_values.rs`, `batch_log_seq_scan.rs` (and 2 more)
+- **`new_batch_with_core`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs` (and 23 more)
+- **`new_col`** - Found in: `utils.rs`
+- **`new_conj`** - Found in: `logical_multi_join.rs`
+- **`new_conjunctions`** - Found in: `logical_kafka_scan.rs`
+- **`new_count_star_with_batch_iceberg_scan`** - Found in: `batch_iceberg_scan.rs`
+- **`new_dedup_cols`** - Found in: `logical_dedup.rs`
+- **`new_delete`** - Found in: `batch_delete.rs`
+- **`new_direct_args`** - Found in: `logical_agg.rs`
+- **`new_epoch`** - Found in: `batch_log_seq_scan.rs`
+- **`new_eq_cond`** - Found in: `logical_join.rs`
+- **`new_eq_keys`** - Found in: `eq_join_predicate.rs`
+- **`new_expr`** - Found in: `logical_over_window.rs`
+- **`new_exprs`** - Found in: `stream_materialized_exprs.rs`, `batch_update.rs`
+- **`new_from_input`** - Found in: `stream_share.rs`, `logical_agg.rs`
+- **`new_gcs_logical_file_scan`** - Found in: `logical_file_scan.rs`
+- **`new_group_key`** - Found in: `logical_topn.rs`
+- **`new_height`** - Found in: `logical_multi_join.rs`
+- **`new_hop`** - Found in: `logical_hop_window.rs`
+- **`new_idx`** - Found in: `logical_hop_window.rs`
+- **`new_in_len`** - Found in: `logical_expand.rs`
+- **`new_inner`** - Found in: `stream_project.rs`, `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `logical_scan.rs`, `batch_seq_scan.rs` (and 2 more)
+- **`new_input`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `batch_project_set.rs`, `batch_max_one_row.rs`, `batch_simple_agg.rs` (and 29 more)
+- **`new_input_len`** - Found in: `logical_over_window.rs`
+- **`new_inputs`** - Found in: `logical_except.rs`, `batch_union.rs`, `logical_union.rs`, `logical_recursive_union.rs`, `logical_intersect.rs`
+- **`new_insert`** - Found in: `batch_insert.rs`
+- **`new_join`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`new_join_on`** - Found in: `logical_join.rs`
+- **`new_join_output_indices`** - Found in: `logical_join.rs`
+- **`new_left`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`new_len`** - Found in: `logical_scan.rs`
+- **`new_limit`** - Found in: `batch_limit.rs`, `batch_topn.rs`
+- **`new_logical`** - Found in: `logical_topn.rs`, `logical_expand.rs`, `logical_share.rs`, `logical_filter.rs`, `logical_project_set.rs` (and 15 more)
+- **`new_logical_join`** - Found in: `logical_join.rs`
+- **`new_logical_share`** - Found in: `mod.rs`
+- **`new_logical_with_core`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 27 more)
+- **`new_no_shuffle`** - Found in: `stream_share.rs`, `stream_exchange.rs`
+- **`new_node`** - Found in: `logical_project_set.rs`, `predicate_pushdown.rs`
+- **`new_offset`** - Found in: `batch_limit.rs`, `batch_topn.rs`
+- **`new_on`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`new_order`** - Found in: `logical_topn.rs`
+- **`new_other_cond`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`new_other_conjunctions`** - Found in: `eq_join_predicate.rs`
+- **`new_output_cols`** - Found in: `logical_project_set.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`new_output_indices`** - Found in: `logical_join.rs`, `logical_hop_window.rs`
+- **`new_output_len`** - Found in: `logical_over_window.rs`
+- **`new_pairs`** - Found in: `logical_multi_join.rs`
+- **`new_percentile`** - Found in: `logical_agg.rs`
+- **`new_plan`** - Found in: `logical_recursive_union.rs`
+- **`new_plan_node`** - Found in: `convert.rs`
+- **`new_predicate`** - Found in: `logical_join.rs`, `mod.rs`
+- **`new_required_cols`** - Found in: `mod.rs`, `logical_changelog.rs`
+- **`new_right`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`new_s3_logical_file_scan`** - Found in: `logical_file_scan.rs`
+- **`new_scan`** - Found in: `logical_join.rs`
+- **`new_scan_output_column_ids`** - Found in: `logical_join.rs`
+- **`new_self`** - Found in: `logical_over_window.rs`
+- **`new_share`** - Found in: `col_pruning.rs`, `logical_share.rs`, `mod.rs`
+- **`new_share_input`** - Found in: `mod.rs`
+- **`new_size`** - Found in: `logical_agg.rs`
+- **`new_source`** - Found in: `logical_kafka_scan.rs`
+- **`new_stream`** - Found in: `stream_values.rs`, `stream_local_approx_percentile.rs`, `stream_watermark_filter.rs`, `stream_row_merge.rs`, `stream_group_topn.rs` (and 9 more)
+- **`new_stream_hash_agg`** - Found in: `logical_agg.rs`
+- **`new_stream_simple_agg`** - Found in: `logical_agg.rs`
+- **`new_stream_table_scan`** - Found in: `logical_join.rs`
+- **`new_stream_with_core`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_now.rs` (and 23 more)
+- **`new_unchecked`** - Found in: `stream_filter.rs`, `logical_filter.rs`, `stream_sink.rs`, `logical_project_set.rs`, `logical_agg.rs`
+- **`new_union`** - Found in: `logical_union.rs`
+- **`new_update`** - Found in: `batch_update.rs`
+- **`new_window_functions`** - Found in: `logical_over_window.rs`
+- **`new_with_dist`** - Found in: `stream_row_id_gen.rs`, `logical_changelog.rs`, `batch_seq_scan.rs`, `stream_union.rs`, `logical_source.rs`
+- **`new_with_eowc`** - Found in: `stream_hash_agg.rs`
+- **`new_with_pk`** - Found in: `logical_values.rs`
+- **`new_with_sequential`** - Found in: `batch_limit.rs`, `batch_exchange.rs`
+- **`new_with_source_col`** - Found in: `logical_union.rs`
+- **`new_with_stream_scan_type`** - Found in: `logical_join.rs`, `convert.rs`, `stream_table_scan.rs`, `logical_scan.rs`
+- **`next`** - Found in: `logical_join.rs`, `derive.rs`, `convert.rs`, `logical_multi_join.rs`, `logical_agg.rs` (and 4 more)
+- **`next_expr_display_id`** - Found in: `stream_materialized_exprs.rs`
+- **`next_plan_node_id`** - Found in: `stream_table_scan.rs`, `plan_base.rs`, `stream_cdc_table_scan.rs`
+- **`next_watermark_group_id`** - Found in: `stream_project.rs`, `stream_now.rs`, `stream_watermark_filter.rs`, `stream_dynamic_filter.rs`, `stream_delta_join.rs` (and 3 more)
+- **`no_shuffle`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_exchange.rs`
+- **`no_shuffle_backfill`** - Found in: `stream_table_scan.rs`
+- **`node`** - Found in: `stream_table_scan.rs`, `mod.rs`, `stream_source.rs`, `stream_cdc_table_scan.rs`
+- **`node_body`** - Found in: `stream_table_scan.rs`, `mod.rs`, `stream_share.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`node_id`** - Found in: `mod.rs`
+- **`node_inner`** - Found in: `stream_fs_fetch.rs`
+- **`node_type`** - Found in: `mod.rs`, `logical_multi_join.rs`, `batch_hash_agg.rs`
+- **`non_approx`** - Found in: `logical_agg.rs`
+- **`non_approx_percentile_agg_calls`** - Found in: `logical_agg.rs`
+- **`non_approx_percentile_col_mapping`** - Found in: `logical_agg.rs`
+- **`non_eq_cond`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`non_pushable_predicate`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`nondecreasing_exprs`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`noop_update_hint`** - Found in: `stream_project.rs`
+- **`not_implemented`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`not_null_idxs`** - Found in: `stream_filter.rs`
+- **`notice_to_user`** - Found in: `mod.rs`, `logical_agg.rs`
+- **`now`** - Found in: `logical_join.rs`, `logical_sys_scan.rs`, `logical_filter.rs`, `mod.rs`, `logical_project_set.rs` (and 2 more)
+- **`now_expr`** - Found in: `logical_filter.rs`
+- **`now_node`** - Found in: `stream_now.rs`
+- **`null_safe`** - Found in: `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `eq_join_predicate.rs` (and 1 more)
+- **`null_safe_prost`** - Found in: `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`null_safes`** - Found in: `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `eq_join_predicate.rs` (and 1 more)
+- **`num_agg_calls`** - Found in: `logical_agg.rs`
+- **`num_group_key`** - Found in: `logical_agg.rs`
+- **`num_of_columns`** - Found in: `stream_table_scan.rs`
+- **`numerator_type`** - Found in: `logical_agg.rs`
+
+### O
+
+- **`OptimizerContext`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_share.rs`, `logical_filter.rs` (and 7 more)
+- **`OptimizerContextRef`** - Found in: `logical_cdc_scan.rs`, `logical_mysql_query.rs`, `convert.rs`, `logical_sys_scan.rs`, `mod.rs` (and 7 more)
+- **`OrderBy`** - Found in: `logical_agg.rs`
+- **`OrderDisplay`** - Found in: `batch_sort.rs`, `batch_exchange.rs`
+- **`OrderType`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `derive.rs`, `stream_watermark_filter.rs` (and 14 more)
+- **`OverWindow`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `mod.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`OverWindowNode`** - Found in: `stream_over_window.rs`
+- **`OverWindowProjectBuilder`** - Found in: `logical_over_window.rs`
+- **`OverWindowSplitRule`** - Found in: `logical_over_window.rs`
+- **`OwnedRow`** - Found in: `stream_cdc_table_scan.rs`
+- **`o2i_col_mapping`** - Found in: `logical_join.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`, `logical_project.rs`
+- **`offset`** - Found in: `logical_topn.rs`, `batch_limit.rs`, `stream_group_topn.rs`, `stream_topn.rs`, `logical_limit.rs`
+- **`offset_expr`** - Found in: `logical_over_window.rs`
+- **`ok_or`** - Found in: `stream_sink.rs`
+- **`ok_or_else`** - Found in: `stream_row_merge.rs`, `stream_sink.rs`, `utils.rs`
+- **`old_epoch`** - Found in: `batch_log_seq_scan.rs`
+- **`old_exprs`** - Found in: `batch_update.rs`
+- **`old_identity`** - Found in: `utils.rs`
+- **`old_in_len`** - Found in: `logical_expand.rs`
+- **`old_out_len`** - Found in: `logical_expand.rs`
+- **`on_clause`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`on_cond`** - Found in: `logical_join.rs`
+- **`once`** - Found in: `stream_materialized_exprs.rs`
+- **`one_phase_topn`** - Found in: `batch_topn.rs`
+- **`ones`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_filter.rs`, `logical_dedup.rs` (and 6 more)
+- **`only_eq`** - Found in: `logical_multi_join.rs`
+- **`op_ref`** - Found in: `mod.rs`
+- **`operator_id`** - Found in: `stream_table_scan.rs`, `mod.rs`, `stream_share.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`optimized_bushy_tree`** - Found in: `logical_multi_join.rs`
+- **`optimizer_context`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_share.rs` (and 13 more)
+- **`or_default`** - Found in: `logical_multi_join.rs`
+- **`or_insert`** - Found in: `merge_eq_nodes.rs`, `logical_union.rs`
+- **`or_insert_with`** - Found in: `col_pruning.rs`, `predicate_pushdown.rs`
+- **`order`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs`, `batch_limit.rs` (and 11 more)
+- **`order_by`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_group_topn.rs`, `logical_agg.rs`, `stream_topn.rs` (and 3 more)
+- **`order_col_id`** - Found in: `logical_join.rs`
+- **`order_col_ids`** - Found in: `logical_join.rs`
+- **`order_cols`** - Found in: `stream_eowc_over_window.rs`, `stream_sort.rs`, `stream_over_window.rs`
+- **`order_column_ids`** - Found in: `logical_join.rs`
+- **`order_column_indices`** - Found in: `logical_join.rs`, `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`
+- **`order_key`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`order_key_idx`** - Found in: `stream_eowc_over_window.rs`
+- **`order_key_index`** - Found in: `stream_eowc_over_window.rs`, `logical_over_window.rs`
+- **`order_len`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`
+- **`order_names`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `utils.rs`
+- **`order_names_with_table_prefix`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`
+- **`order_required_cols`** - Found in: `logical_topn.rs`
+- **`order_satisfied_index`** - Found in: `logical_scan.rs`
+- **`order_type`** - Found in: `logical_topn.rs`, `stream_eowc_over_window.rs`, `logical_agg.rs`, `logical_scan.rs`, `stream_over_window.rs` (and 2 more)
+- **`ordered_col_idx`** - Found in: `stream_watermark_filter.rs`, `stream_source_scan.rs`
+- **`original_inequality_pairs`** - Found in: `stream_hash_join.rs`
+- **`original_logical`** - Found in: `logical_topn.rs`
+- **`original_out_fields`** - Found in: `logical_over_window.rs`
+- **`original_schema`** - Found in: `logical_changelog.rs`, `logical_union.rs`
+- **`original_schema_contain_all_input_stream_keys`** - Found in: `logical_union.rs`
+- **`original_schema_len`** - Found in: `logical_union.rs`
+- **`original_schema_new_pos`** - Found in: `logical_union.rs`
+- **`other_cond`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs` (and 3 more)
+- **`other_cond_mut`** - Found in: `eq_join_predicate.rs`
+- **`other_conds`** - Found in: `eq_join_predicate.rs`
+- **`other_eq_key`** - Found in: `eq_join_predicate.rs`
+- **`other_side_mapping`** - Found in: `logical_join.rs`
+- **`out_append_only`** - Found in: `stream_dynamic_filter.rs`
+- **`out_col_change`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_filter.rs`, `logical_dedup.rs` (and 8 more)
+- **`out_expr_idx`** - Found in: `stream_project_set.rs`
+- **`out_fields`** - Found in: `logical_project.rs`, `logical_over_window.rs`
+- **`out_idx`** - Found in: `logical_multi_join.rs`
+- **`out_monotonicity_map`** - Found in: `stream_project.rs`
+- **`out_name`** - Found in: `derive.rs`
+- **`out_name_iter`** - Found in: `derive.rs`
+- **`out_names`** - Found in: `derive.rs`, `stream_sink.rs`, `stream_materialize.rs`
+- **`out_schema`** - Found in: `stream_over_window.rs`
+- **`out_watermark_columns`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`outer`** - Found in: `stream_hash_join.rs`, `batch_hash_join.rs`
+- **`outer_side_key`** - Found in: `batch_lookup_join.rs`
+- **`output2internal_col_mapping`** - Found in: `logical_hop_window.rs`
+- **`output_and_pk_column_ids`** - Found in: `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`output_col_change`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`output_col_idx`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `stream_temporal_join.rs`, `logical_sys_scan.rs`, `logical_multi_join.rs` (and 2 more)
+- **`output_col_map`** - Found in: `logical_scan.rs`
+- **`output_col_num`** - Found in: `logical_expand.rs`
+- **`output_cols`** - Found in: `logical_hop_window.rs`
+- **`output_column_ids`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `stream_table_scan.rs`, `logical_scan.rs`, `batch_seq_scan.rs` (and 2 more)
+- **`output_column_index`** - Found in: `stream_project.rs`
+- **`output_columns`** - Found in: `logical_cdc_scan.rs`, `logical_sys_scan.rs`, `logical_scan.rs`
+- **`output_exprs`** - Found in: `logical_iceberg_scan.rs`, `logical_kafka_scan.rs`, `logical_source.rs`
+- **`output_idx`** - Found in: `stream_row_merge.rs`, `logical_agg.rs`, `stream_materialized_exprs.rs`, `logical_project.rs`
+- **`output_idx_to_input_ref`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`output_indices`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_table_scan.rs`, `stream_hop_window.rs` (and 11 more)
+- **`output_indices_are_trivial`** - Found in: `logical_join.rs`, `logical_hop_window.rs`
+- **`output_len`** - Found in: `stream_materialized_exprs.rs`, `logical_over_window.rs`
+- **`output_list`** - Found in: `logical_project_set.rs`
+- **`output_pos`** - Found in: `batch_lookup_join.rs`
+- **`output_required_cols`** - Found in: `logical_topn.rs`, `logical_filter.rs`, `logical_dedup.rs`, `logical_project_set.rs`, `logical_agg.rs` (and 1 more)
+- **`output_row_id_index`** - Found in: `logical_source.rs`
+- **`output_vec`** - Found in: `logical_changelog.rs`
+- **`output_watermarks`** - Found in: `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs`, `stream_watermark_filter.rs` (and 7 more)
+- **`output_window_end_col_idx`** - Found in: `logical_hop_window.rs`
+- **`output_window_start_col_idx`** - Found in: `logical_hop_window.rs`
+- **`over`** - Found in: `mod.rs`, `logical_over_window.rs`
+- **`over_window_builder`** - Found in: `logical_over_window.rs`
+- **`overwrite_options`** - Found in: `stream_table_scan.rs`, `stream_sink.rs`, `stream_dml.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+
+### P
+
+- **`PROCTIME`** - Found in: `logical_join.rs`
+- **`PartialEq`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 107 more)
+- **`PartialOrd`** - Found in: `mod.rs`
+- **`PartitionComputeInfo`** - Found in: `stream_sink.rs`, `mod.rs`
+- **`PbAggKind`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`, `logical_over_window.rs`, `utils.rs`
+- **`PbAggNodeVersion`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`
+- **`PbAsOf`** - Found in: `utils.rs`
+- **`PbAsOfJoinInequalityType`** - Found in: `logical_join.rs`
+- **`PbBatchPlan`** - Found in: `mod.rs`
+- **`PbColumnDesc`** - Found in: `batch_sys_seq_scan.rs`
+- **`PbInequalityPair`** - Found in: `stream_hash_join.rs`
+- **`PbMode`** - Found in: `stream_now.rs`
+- **`PbNodeBody`** - Found in: `stream_eowc_over_window.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs`, `stream_watermark_filter.rs` (and 25 more)
+- **`PbNowMode`** - Found in: `stream_now.rs`
+- **`PbNowModeGenerateSeries`** - Found in: `stream_now.rs`
+- **`PbNowModeUpdateCurrent`** - Found in: `stream_now.rs`
+- **`PbNowNode`** - Found in: `stream_now.rs`
+- **`PbStreamFsFetch`** - Found in: `stream_fs_fetch.rs`
+- **`PbStreamNode`** - Found in: `stream_table_scan.rs`, `stream_share.rs`, `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`PbStreamPlan`** - Found in: `mod.rs`
+- **`PbStreamSource`** - Found in: `stream_source.rs`
+- **`PbType`** - Found in: `logical_join.rs`
+- **`PbWebhookSourceInfo`** - Found in: `stream_materialize.rs`
+- **`PhysicalCommonExtra`** - Found in: `plan_base.rs`
+- **`PhysicalDist`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `batch_insert.rs`, `stream_materialize.rs`, `batch_hash_join.rs` (and 3 more)
+- **`PhysicalPlanRef`** - Found in: `derive.rs`, `stream_local_approx_percentile.rs`, `stream.rs`, `stream_row_merge.rs`, `mod.rs` (and 6 more)
+- **`PlanAggCall`** - Found in: `stream_hash_agg.rs`, `batch_simple_agg.rs`, `stream_local_approx_percentile.rs`, `stream_stateless_simple_agg.rs`, `mod.rs` (and 6 more)
+- **`PlanAggCallDisplay`** - Found in: `mod.rs`
+- **`PlanBase`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 108 more)
+- **`PlanBaseRef`** - Found in: `mod.rs`, `plan_base.rs`
+- **`PlanCloner`** - Found in: `mod.rs`
+- **`PlanNode`** - Found in: `mod.rs`, `plan_base.rs`, `predicate_pushdown.rs`, `logical_agg.rs`, `plan_tree_node.rs`
+- **`PlanNodeId`** - Found in: `col_pruning.rs`, `merge_eq_nodes.rs`, `convert.rs`, `stream_table_scan.rs`, `mod.rs` (and 2 more)
+- **`PlanNodeMeta`** - Found in: `mod.rs`, `stream_materialize.rs`
+- **`PlanNodeType`** - Found in: `mod.rs`, `logical_multi_join.rs`, `batch_hash_agg.rs`
+- **`PlanRef`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs` (and 113 more)
+- **`PlanTreeNode`** - Found in: `logical_except.rs`, `mod.rs`, `stream_share.rs`, `logical_multi_join.rs`, `batch_union.rs` (and 5 more)
+- **`PlanTreeNodeBinary`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `logical_share.rs`, `stream_dynamic_filter.rs`, `stream_row_merge.rs` (and 8 more)
+- **`PlanTreeNodeLeaf`** - Found in: `batch_table_function.rs`, `batch_values.rs`, `plan_tree_node.rs`
+- **`PlanTreeNodeUnary`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs` (and 63 more)
+- **`PlanVisitor`** - Found in: `col_pruning.rs`, `predicate_pushdown.rs`
+- **`PlanWindowFunction`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`PostgresQuery`** - Found in: `mod.rs`, `logical_postgres_query.rs`, `batch_postgres_query.rs`
+- **`PostgresQueryNode`** - Found in: `batch_postgres_query.rs`
+- **`Preceding`** - Found in: `logical_over_window.rs`
+- **`PredicatePushdown`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 33 more)
+- **`PredicatePushdownContext`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 33 more)
+- **`PrettyConfig`** - Found in: `mod.rs`
+- **`PrettySerde`** - Found in: `mod.rs`
+- **`ProcessTime`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `utils.rs`
+- **`ProcessTimeWithInterval`** - Found in: `utils.rs`
+- **`Project`** - Found in: `logical_join.rs`, `stream_project.rs`, `logical_filter.rs`, `logical_agg.rs`, `batch_project.rs` (and 1 more)
+- **`ProjectBuilder`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`ProjectNode`** - Found in: `stream_project.rs`, `mod.rs`, `batch_project.rs`
+- **`ProjectSet`** - Found in: `batch_project_set.rs`, `mod.rs`, `logical_project_set.rs`, `logical_table_function.rs`, `stream_project_set.rs`
+- **`ProjectSetNode`** - Found in: `batch_project_set.rs`, `stream_project_set.rs`
+- **`ProjectSetSelectItem`** - Found in: `logical_project_set.rs`
+- **`ProstStreamNode`** - Found in: `stream_values.rs`
+- **`Pruner`** - Found in: `merge_eq_nodes.rs`
+- **`parameters`** - Found in: `logical_hop_window.rs`
+- **`parent_has_pushed`** - Found in: `mod.rs`
+- **`parse_downstream_pk`** - Found in: `stream_sink.rs`
+- **`parse_str_rfc3339`** - Found in: `utils.rs`
+- **`parse_with_fields`** - Found in: `utils.rs`
+- **`partial_agg`** - Found in: `batch_simple_agg.rs`, `batch_hash_agg.rs`
+- **`partial_input`** - Found in: `batch_topn.rs`
+- **`partial_output_idx`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`, `batch_hash_agg.rs`
+- **`partial_to_total_agg_call`** - Found in: `batch_simple_agg.rs`, `logical_agg.rs`, `batch_hash_agg.rs`
+- **`partition_by`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `logical_agg.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`partition_col_idx`** - Found in: `stream_sink.rs`
+- **`partition_field_name`** - Found in: `stream_sink.rs`
+- **`partition_field_transform`** - Found in: `stream_sink.rs`
+- **`partition_fields`** - Found in: `stream_sink.rs`
+- **`partition_id`** - Found in: `stream_source_scan.rs`
+- **`partition_info`** - Found in: `stream_sink.rs`
+- **`partition_key_indices`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`partition_type`** - Found in: `stream_sink.rs`
+- **`pattern`** - Found in: `utils.rs`
+- **`pause_duration_ms`** - Found in: `stream_sync_log_store.rs`
+- **`payload_index`** - Found in: `utils.rs`
+- **`payload_indices`** - Found in: `utils.rs`
+- **`pb_batch_node`** - Found in: `to_prost.rs`
+- **`pb_stream_node`** - Found in: `to_prost.rs`
+- **`peek`** - Found in: `logical_scan.rs`
+- **`peekable`** - Found in: `mod.rs`, `logical_scan.rs`
+- **`percentile_col`** - Found in: `stream_local_approx_percentile.rs`
+- **`percentile_index`** - Found in: `stream_local_approx_percentile.rs`
+- **`physical`** - Found in: `plan_base.rs`
+- **`physical_common`** - Found in: `plan_base.rs`
+- **`physical_mut`** - Found in: `plan_base.rs`
+- **`pk_column_indices`** - Found in: `stream_materialize.rs`
+- **`pk_columns`** - Found in: `stream_materialize.rs`
+- **`pk_conflict`** - Found in: `stream_materialize.rs`
+- **`pk_conflict_behavior`** - Found in: `stream_materialize.rs`
+- **`pk_derive`** - Found in: `logical_multi_join.rs`
+- **`pk_index`** - Found in: `logical_values.rs`
+- **`pk_indices`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `mod.rs`, `logical_multi_join.rs`, `stream_asof_join.rs` (and 1 more)
+- **`placeholder`** - Found in: `stream_sink.rs`, `stream_materialize.rs`, `utils.rs`
+- **`plan_agg_call`** - Found in: `logical_agg.rs`
+- **`plan_base`** - Found in: `stream_dynamic_filter.rs`, `stream_sink.rs`, `mod.rs`, `plan_base.rs`, `stream_asof_join.rs` (and 2 more)
+- **`plan_base_ref`** - Found in: `mod.rs`
+- **`plan_can_use_background_ddl`** - Found in: `stream_sink.rs`, `stream_materialize.rs`, `utils.rs`
+- **`plan_common`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `batch_sys_seq_scan.rs`, `logical_share.rs` (and 10 more)
+- **`plan_fragmenter`** - Found in: `batch_source.rs`
+- **`plan_node`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs` (and 104 more)
+- **`plan_node_id`** - Found in: `col_pruning.rs`, `convert.rs`, `predicate_pushdown.rs`
+- **`plan_node_meta`** - Found in: `mod.rs`
+- **`plan_node_name`** - Found in: `stream_hash_agg.rs`, `stream_dynamic_filter.rs`, `stream_group_topn.rs`, `stream_simple_agg.rs`, `stream_asof_join.rs` (and 4 more)
+- **`plan_pk`** - Found in: `stream_sink.rs`
+- **`plan_ref`** - Found in: `convert.rs`, `mod.rs`, `logical_scan.rs`
+- **`plan_rewriter`** - Found in: `mod.rs`
+- **`plan_root`** - Found in: `logical_source.rs`
+- **`plan_tree_node`** - Found in: `stream_temporal_join.rs`, `mod.rs`
+- **`plan_visitor`** - Found in: `col_pruning.rs`, `logical_join.rs`, `merge_eq_nodes.rs`, `batch_insert.rs`, `mod.rs` (and 4 more)
+- **`plan_window_funcs`** - Found in: `logical_over_window.rs`
+- **`pop`** - Found in: `logical_multi_join.rs`
+- **`pop_front`** - Found in: `logical_multi_join.rs`
+- **`position`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_table_scan.rs`, `stream_sink.rs`, `mod.rs` (and 5 more)
+- **`positions`** - Found in: `stream_join_common.rs`
+- **`postgres_query`** - Found in: `logical_postgres_query.rs`
+- **`pow`** - Found in: `logical_agg.rs`
+- **`powerset`** - Found in: `logical_agg.rs`
+- **`pre`** - Found in: `merge_eq_nodes.rs`
+- **`predicate`** - Found in: `logical_join.rs`, `stream_filter.rs`, `logical_share.rs`, `logical_sys_scan.rs`, `stream_dynamic_filter.rs` (and 4 more)
+- **`predicate_clone`** - Found in: `mod.rs`
+- **`predicate_pull_up`** - Found in: `logical_join.rs`, `logical_sys_scan.rs`, `logical_scan.rs`
+- **`predicate_pushdown`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 33 more)
+- **`predicate_pushdown_inner`** - Found in: `mod.rs`
+- **`predicate_required_cols`** - Found in: `logical_filter.rs`
+- **`prefix`** - Found in: `stream_temporal_join.rs`
+- **`prefix_len`** - Found in: `eq_join_predicate.rs`
+- **`prepare_approx_percentile`** - Found in: `logical_agg.rs`
+- **`pretty_config`** - Found in: `mod.rs`, `utils.rs`
+- **`pretty_field`** - Found in: `stream_dynamic_filter.rs`
+- **`pretty_fields`** - Found in: `logical_share.rs`, `stream_share.rs`, `logical_recursive_union.rs`
+- **`pretty_groups`** - Found in: `utils.rs`
+- **`pretty_xmlish`** - Found in: `logical_cdc_scan.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs` (and 68 more)
+- **`prev_lookup_join`** - Found in: `logical_join.rs`
+- **`prev_percentile`** - Found in: `logical_agg.rs`
+- **`prev_temporal_join`** - Found in: `logical_join.rs`
+- **`primary_key`** - Found in: `logical_join.rs`, `stream_table_scan.rs`, `stream_sink.rs`, `logical_scan.rs`, `stream_cdc_table_scan.rs`
+- **`primary_to_secondary_mapping`** - Found in: `stream_table_scan.rs`, `logical_scan.rs`
+- **`proj_expr`** - Found in: `logical_source.rs`
+- **`proj_input`** - Found in: `logical_agg.rs`
+- **`project_expr`** - Found in: `logical_join.rs`, `logical_sys_scan.rs`, `logical_scan.rs`
+- **`project_set`** - Found in: `logical_project_set.rs`, `stream_project_set.rs`
+- **`projected_row_id`** - Found in: `logical_project_set.rs`, `logical_source.rs`
+- **`prune_col`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs` (and 34 more)
+- **`prune_col_inner`** - Found in: `mod.rs`
+- **`prune_share`** - Found in: `merge_eq_nodes.rs`
+- **`pruned_input`** - Found in: `logical_insert.rs`, `logical_update.rs`, `logical_delete.rs`
+- **`pruned_logical`** - Found in: `logical_topn.rs`
+- **`pruned_node`** - Found in: `logical_topn.rs`
+- **`pub`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `derive.rs`, `stream_hash_agg.rs`, `batch_simple_agg.rs` (and 18 more)
+- **`pull_filter`** - Found in: `logical_join.rs`
+- **`push`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs` (and 46 more)
+- **`push_agg_call`** - Found in: `logical_agg.rs`
+- **`push_back`** - Found in: `logical_multi_join.rs`
+- **`push_down_into_join`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`push_down_join_condition`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`push_down_temporal_predicate`** - Found in: `logical_join.rs`
+- **`push_window_func`** - Found in: `logical_over_window.rs`
+- **`pushed_cond`** - Found in: `logical_project_set.rs`, `logical_project.rs`
+- **`pushed_pred`** - Found in: `logical_over_window.rs`
+- **`pushed_predicate`** - Found in: `logical_hop_window.rs`, `predicate_pushdown.rs`, `logical_agg.rs`
+- **`put`** - Found in: `logical_hop_window.rs`, `logical_over_window.rs`
+
+### Q
+
+- **`QueryContext`** - Found in: `logical_join.rs`
+- **`quick_xml`** - Found in: `mod.rs`
+
+### R
+
+- **`Range`** - Found in: `logical_over_window.rs`
+- **`Record`** - Found in: `mod.rs`, `utils.rs`
+- **`RecursiveUnion`** - Found in: `mod.rs`, `logical_recursive_union.rs`
+- **`RefCell`** - Found in: `logical_join.rs`, `logical_share.rs`, `stream_share.rs`
+- **`RequiredDist`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs` (and 26 more)
+- **`Reverse`** - Found in: `logical_multi_join.rs`
+- **`RewriteExprsRecursive`** - Found in: `mod.rs`, `expr_rewritable.rs`
+- **`RewriteStreamContext`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 32 more)
+- **`Rewriter`** - Found in: `logical_project_set.rs`, `logical_apply.rs`
+- **`Right`** - Found in: `logical_join.rs`
+- **`RightAnti`** - Found in: `logical_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`RightOuter`** - Found in: `logical_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`RightSemi`** - Found in: `logical_join.rs`, `stream_join_common.rs`, `batch_hash_join.rs`
+- **`RisingWave`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs` (and 120 more)
+- **`Rollup`** - Found in: `logical_agg.rs`
+- **`RowIdGen`** - Found in: `mod.rs`, `stream_row_id_gen.rs`
+- **`RowIdGenNode`** - Found in: `stream_row_id_gen.rs`
+- **`RowMerge`** - Found in: `stream_row_merge.rs`, `mod.rs`, `stream_simple_agg.rs`, `logical_agg.rs`
+- **`RowMergeExec`** - Found in: `logical_agg.rs`
+- **`RowMergeNode`** - Found in: `stream_row_merge.rs`
+- **`RowNumber`** - Found in: `logical_over_window.rs`
+- **`RowSeqScan`** - Found in: `batch_seq_scan.rs`
+- **`RowSeqScanNode`** - Found in: `batch_seq_scan.rs`
+- **`RwError`** - Found in: `logical_topn.rs`, `logical_join.rs`, `stream_sink.rs`, `logical_multi_join.rs`, `logical_agg.rs` (and 2 more)
+- **`r2i_col_mapping`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs` (and 1 more)
+- **`r2l_eq_columns_mapping`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`, `batch_hash_join.rs`
+- **`r_conjunctions`** - Found in: `logical_multi_join.rs`
+- **`r_dk_idx`** - Found in: `stream_join_common.rs`
+- **`r_inputs`** - Found in: `logical_multi_join.rs`
+- **`r_output_indices`** - Found in: `logical_multi_join.rs`
+- **`r_tot_input_col_num`** - Found in: `logical_multi_join.rs`
+- **`r_tree`** - Found in: `logical_multi_join.rs`
+- **`r_wtmk_group`** - Found in: `stream_delta_join.rs`, `stream_hash_join.rs`
+- **`range_str`** - Found in: `utils.rs`
+- **`range_strs`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `utils.rs`
+- **`rate_limit`** - Found in: `stream_table_scan.rs`, `stream_sink.rs`, `stream_dml.rs`, `stream_source_scan.rs`, `stream_source.rs` (and 2 more)
+- **`raw_numerator`** - Found in: `logical_agg.rs`
+- **`read_prefix_len_hint`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_sort.rs`, `stream_materialize.rs`, `stream_materialized_exprs.rs` (and 3 more)
+- **`recurse`** - Found in: `mod.rs`
+- **`reduce`** - Found in: `mod.rs`
+- **`reduced_spaces`** - Found in: `mod.rs`
+- **`relation`** - Found in: `logical_table_function.rs`
+- **`relative_error`** - Found in: `stream_local_approx_percentile.rs`, `stream_global_approx_percentile.rs`
+- **`remain_cols`** - Found in: `logical_over_window.rs`
+- **`remain_mask`** - Found in: `logical_project_set.rs`
+- **`remain_pred`** - Found in: `logical_over_window.rs`
+- **`remained_cond`** - Found in: `logical_project_set.rs`, `logical_project.rs`
+- **`remaining_orders`** - Found in: `logical_scan.rs`
+- **`remove`** - Found in: `col_pruning.rs`, `stream_group_topn.rs`, `logical_multi_join.rs`, `predicate_pushdown.rs`, `logical_over_window.rs`
+- **`reorder`** - Found in: `logical_join.rs`, `stream_hash_join.rs`, `eq_join_predicate.rs`
+- **`reorder_idx`** - Found in: `logical_join.rs`, `stream_hash_join.rs`, `eq_join_predicate.rs`
+- **`reorder_mapping`** - Found in: `logical_multi_join.rs`
+- **`reorganize_elements_id`** - Found in: `mod.rs`, `stream_materialize.rs`
+- **`repeat_n`** - Found in: `logical_union.rs`
+- **`replace`** - Found in: `utils.rs`
+- **`replace_input`** - Found in: `logical_share.rs`, `mod.rs`, `stream_share.rs`
+- **`req_cols_input_part`** - Found in: `logical_over_window.rs`
+- **`req_cols_win_func_part`** - Found in: `logical_over_window.rs`
+- **`required_col_idx`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`required_cols`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs` (and 30 more)
+- **`required_cols_bitset`** - Found in: `logical_filter.rs`
+- **`required_cols_set`** - Found in: `logical_project_set.rs`
+- **`required_columns`** - Found in: `logical_cdc_scan.rs`, `logical_sys_scan.rs`, `logical_scan.rs`
+- **`required_dist`** - Found in: `logical_join.rs`, `convert.rs`, `stream_sink.rs`, `batch_hop_window.rs`, `stream_materialize.rs` (and 2 more)
+- **`required_inputs_in_output`** - Found in: `logical_join.rs`
+- **`required_order`** - Found in: `convert.rs`, `logical_sys_scan.rs`, `logical_agg.rs`, `logical_scan.rs`, `batch_hop_window.rs` (and 1 more)
+- **`reserve`** - Found in: `stream_materialized_exprs.rs`
+- **`reset_elem_ids`** - Found in: `mod.rs`
+- **`resized_required_cols`** - Found in: `logical_join.rs`
+- **`restore_elem_ids`** - Found in: `mod.rs`
+- **`result_plan`** - Found in: `logical_join.rs`
+- **`result_type`** - Found in: `stream_sink.rs`
+- **`result_unaffected_by_distinct`** - Found in: `logical_agg.rs`
+- **`result_unaffected_by_order_by`** - Found in: `logical_agg.rs`
+- **`ret_data_type`** - Found in: `logical_source.rs`
+- **`retain`** - Found in: `logical_multi_join.rs`
+- **`retain_clone`** - Found in: `stream_group_topn.rs`
+- **`retain_eq_key`** - Found in: `eq_join_predicate.rs`
+- **`retain_prefix_eq_key`** - Found in: `logical_join.rs`, `eq_join_predicate.rs`
+- **`retention_seconds`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`return`** - Found in: `convert.rs`, `logical_sys_scan.rs`, `logical_scan.rs`
+- **`return_type`** - Found in: `logical_join.rs`, `stream_watermark_filter.rs`, `stream_sink.rs`, `logical_project_set.rs`, `logical_values.rs` (and 8 more)
+- **`returns`** - Found in: `logical_table_function.rs`
+- **`reuqiured_cols`** - Found in: `logical_iceberg_scan.rs`
+- **`rewrite_agg_call`** - Found in: `logical_agg.rs`
+- **`rewrite_bitset`** - Found in: `logical_hop_window.rs`
+- **`rewrite_cond`** - Found in: `mod.rs`
+- **`rewrite_dist_key`** - Found in: `logical_agg.rs`
+- **`rewrite_expr`** - Found in: `logical_join.rs`, `logical_insert.rs`, `logical_sys_scan.rs`, `logical_filter.rs`, `logical_project_set.rs` (and 14 more)
+- **`rewrite_exprs`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_values.rs` (and 46 more)
+- **`rewrite_exprs_recursive`** - Found in: `mod.rs`, `expr_rewritable.rs`
+- **`rewrite_function_call`** - Found in: `logical_project_set.rs`, `logical_agg.rs`
+- **`rewrite_functional_dependency_set`** - Found in: `logical_multi_join.rs`, `stream_materialized_exprs.rs`
+- **`rewrite_input`** - Found in: `stream_materialize.rs`
+- **`rewrite_input_ref`** - Found in: `logical_join.rs`, `logical_project_set.rs`, `logical_agg.rs`, `logical_apply.rs`, `logical_over_window.rs`
+- **`rewrite_logical_for_stream`** - Found in: `logical_values.rs`
+- **`rewrite_monotonicity_map`** - Found in: `stream_temporal_join.rs`
+- **`rewrite_on`** - Found in: `logical_apply.rs`
+- **`rewrite_provided_distribution`** - Found in: `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs` (and 8 more)
+- **`rewrite_provided_order`** - Found in: `batch_project.rs`, `batch_sort_agg.rs`, `logical_project.rs`
+- **`rewrite_required_distribution`** - Found in: `logical_join.rs`, `batch_hop_window.rs`, `batch_hash_join.rs`, `logical_project.rs`
+- **`rewrite_required_order`** - Found in: `logical_topn.rs`
+- **`rewrite_selected_items`** - Found in: `logical_over_window.rs`
+- **`rewrite_subquery`** - Found in: `logical_agg.rs`
+- **`rewrite_table_function`** - Found in: `logical_project_set.rs`
+- **`rewrite_window_function`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`rewrite_with_error`** - Found in: `logical_agg.rs`
+- **`rewrite_with_input`** - Found in: `logical_topn.rs`, `logical_expand.rs`, `logical_share.rs`, `logical_filter.rs`, `logical_dedup.rs` (and 9 more)
+- **`rewrite_with_input_agg`** - Found in: `logical_agg.rs`
+- **`rewrite_with_input_and_window`** - Found in: `logical_over_window.rs`
+- **`rewrite_with_left_right`** - Found in: `logical_join.rs`, `plan_tree_node.rs`
+- **`rewritten_expr`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`rewritten_having`** - Found in: `logical_agg.rs`
+- **`rewritten_input`** - Found in: `stream_materialize.rs`
+- **`rewritten_items`** - Found in: `logical_over_window.rs`
+- **`rewritten_select_exprs`** - Found in: `logical_agg.rs`
+- **`rewritten_selected_items`** - Found in: `logical_over_window.rs`
+- **`rhs_idx`** - Found in: `stream_row_merge.rs`
+- **`rhs_input`** - Found in: `stream_row_merge.rs`
+- **`rhs_mapping`** - Found in: `stream_row_merge.rs`
+- **`rhs_watermark_columns`** - Found in: `stream_dynamic_filter.rs`
+- **`right`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_dynamic_filter.rs`, `stream_row_merge.rs`, `logical_multi_join.rs` (and 7 more)
+- **`right_col_change`** - Found in: `logical_join.rs`
+- **`right_col_index`** - Found in: `eq_join_predicate.rs`
+- **`right_col_num`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`right_cols_num`** - Found in: `eq_join_predicate.rs`
+- **`right_deduped_input_pk_indices`** - Found in: `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`right_degree_table`** - Found in: `stream_hash_join.rs`
+- **`right_dist`** - Found in: `logical_join.rs`, `batch_hash_join.rs`
+- **`right_dk_indices`** - Found in: `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`
+- **`right_eq_indexes`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs` (and 4 more)
+- **`right_from_filter`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`right_from_left`** - Found in: `logical_join.rs`
+- **`right_from_on`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`right_idx`** - Found in: `logical_join.rs`, `stream_asof_join.rs`
+- **`right_index`** - Found in: `logical_join.rs`
+- **`right_info`** - Found in: `stream_delta_join.rs`
+- **`right_input_ref`** - Found in: `logical_join.rs`
+- **`right_jk_indices`** - Found in: `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`
+- **`right_jk_indices_prost`** - Found in: `stream_temporal_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`right_key`** - Found in: `stream_temporal_join.rs`, `stream_delta_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `batch_hash_join.rs`
+- **`right_len`** - Found in: `logical_join.rs`
+- **`right_map`** - Found in: `logical_join.rs`
+- **`right_non_decreasing`** - Found in: `stream_dynamic_filter.rs`
+- **`right_output_column_ids`** - Found in: `batch_lookup_join.rs`
+- **`right_pk`** - Found in: `stream_temporal_join.rs`
+- **`right_predicate`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`right_ref`** - Found in: `logical_join.rs`
+- **`right_required_cols`** - Found in: `logical_join.rs`
+- **`right_scan`** - Found in: `stream_temporal_join.rs`
+- **`right_scan_schema`** - Found in: `stream_temporal_join.rs`
+- **`right_shift_clone`** - Found in: `stream_expand.rs`
+- **`right_table`** - Found in: `stream_dynamic_filter.rs`, `stream_delta_join.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`
+- **`right_table_desc`** - Found in: `batch_lookup_join.rs`, `stream_delta_join.rs`
+- **`right_table_id`** - Found in: `stream_delta_join.rs`
+- **`right_to_add`** - Found in: `logical_join.rs`
+- **`risingwave_common`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `logical_join.rs` (and 62 more)
+- **`risingwave_connector`** - Found in: `stream_sink.rs`, `utils.rs`
+- **`risingwave_expr`** - Found in: `logical_join.rs`, `batch_simple_agg.rs`, `logical_agg.rs`, `logical_over_window.rs`, `utils.rs`
+- **`risingwave_frontend`** - Found in: `mod.rs`
+- **`risingwave_pb`** - Found in: `batch_over_window.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `batch_project_set.rs` (and 83 more)
+- **`risingwave_sqlparser`** - Found in: `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs`, `batch_iceberg_scan.rs`, `logical_scan.rs` (and 4 more)
+- **`row`** - Found in: `stream_temporal_join.rs`, `batch_hash_join.rs`, `logical_over_window.rs`
+- **`row_count`** - Found in: `convert.rs`, `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`row_count_idx`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`, `logical_agg.rs`
+- **`row_count_index`** - Found in: `stream_hash_agg.rs`, `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`
+- **`row_id`** - Found in: `logical_source.rs`
+- **`row_id_index`** - Found in: `logical_iceberg_scan.rs`, `logical_insert.rs`, `batch_insert.rs`, `stream_sink.rs`, `logical_values.rs` (and 8 more)
+- **`row_merge`** - Found in: `logical_agg.rs`
+- **`row_to_protobuf`** - Found in: `stream_values.rs`, `batch_values.rs`
+- **`row_to_string`** - Found in: `utils.rs`
+- **`row_with_id`** - Found in: `logical_values.rs`
+- **`rows`** - Found in: `stream_values.rs`, `logical_values.rs`, `batch_values.rs`, `logical_over_window.rs`
+- **`rows_pretty`** - Found in: `stream_values.rs`, `logical_values.rs`, `batch_values.rs`
+- **`rule`** - Found in: `mod.rs`
+
+### S
+
+- **`SameOrElseExt`** - Found in: `stream_delta_join.rs`, `stream_hash_join.rs`
+- **`ScalarImpl`** - Found in: `logical_share.rs`, `logical_filter.rs`, `logical_values.rs`, `logical_agg.rs`, `stream_cdc_table_scan.rs` (and 1 more)
+- **`ScanRange`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `utils.rs`
+- **`SchedulerResult`** - Found in: `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_table_scan.rs`, `mod.rs`, `stream_share.rs` (and 6 more)
+- **`SchemaId`** - Found in: `stream_materialize.rs`
+- **`Semantics`** - Found in: `merge_eq_nodes.rs`
+- **`SeparatedAggInfo`** - Found in: `logical_agg.rs`
+- **`SeqScan`** - Found in: `mod.rs`
+- **`ShardByKey`** - Found in: `stream_materialize.rs`
+- **`ShareId`** - Found in: `logical_cte_ref.rs`, `logical_recursive_union.rs`
+- **`ShareParentCounter`** - Found in: `col_pruning.rs`, `predicate_pushdown.rs`
+- **`SimpleAgg`** - Found in: `mod.rs`, `stream_simple_agg.rs`, `logical_agg.rs`
+- **`SimpleAggNode`** - Found in: `stream_stateless_simple_agg.rs`, `stream_simple_agg.rs`
+- **`Single`** - Found in: `utils.rs`
+- **`Sink`** - Found in: `stream_sink.rs`
+- **`SinkDesc`** - Found in: `stream_sink.rs`
+- **`SinkError`** - Found in: `stream_sink.rs`
+- **`SinkFormat`** - Found in: `stream_sink.rs`
+- **`SinkFormatDesc`** - Found in: `stream_sink.rs`
+- **`SinkId`** - Found in: `stream_sink.rs`
+- **`SinkLogStoreType`** - Found in: `stream_sink.rs`
+- **`SinkNode`** - Found in: `stream_sink.rs`
+- **`SinkType`** - Found in: `stream_sink.rs`
+- **`SmallVec`** - Found in: `logical_except.rs`, `mod.rs`, `logical_multi_join.rs`, `batch_union.rs`, `logical_union.rs` (and 4 more)
+- **`SnapshotBackfill`** - Found in: `stream_table_scan.rs`, `utils.rs`
+- **`Some`** - Found in: `logical_topn.rs`, `logical_iceberg_scan.rs`, `stream_eowc_over_window.rs`, `logical_join.rs`, `batch_lookup_join.rs` (and 64 more)
+- **`SomeShard`** - Found in: `logical_topn.rs`, `batch_iceberg_scan.rs`, `batch_expand.rs`, `stream_table_scan.rs`, `batch_file_scan.rs` (and 15 more)
+- **`Sort`** - Found in: `batch_sort.rs`, `stream_sort.rs`
+- **`SortAgg`** - Found in: `batch_simple_agg.rs`, `mod.rs`, `batch_sort_agg.rs`
+- **`SortAggNode`** - Found in: `batch_simple_agg.rs`, `batch_sort_agg.rs`
+- **`SortNode`** - Found in: `batch_sort.rs`, `stream_sort.rs`
+- **`SortOverWindow`** - Found in: `batch_over_window.rs`
+- **`SortOverWindowNode`** - Found in: `batch_over_window.rs`
+- **`Source`** - Found in: `batch_kafka_scan.rs`, `stream_source.rs`, `batch_source.rs`
+- **`SourceBackfill`** - Found in: `stream_source_scan.rs`, `logical_source.rs`
+- **`SourceBackfillNode`** - Found in: `stream_source_scan.rs`
+- **`SourceCatalog`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`, `batch_kafka_scan.rs`, `stream_source_scan.rs`, `stream_source.rs` (and 4 more)
+- **`SourceNode`** - Found in: `batch_kafka_scan.rs`, `stream_source.rs`, `batch_source.rs`
+- **`SourceNodeKind`** - Found in: `logical_source.rs`
+- **`SourceScan`** - Found in: `mod.rs`
+- **`SourceScanInfo`** - Found in: `batch_source.rs`
+- **`StatelessSimpleAgg`** - Found in: `stream_stateless_simple_agg.rs`, `mod.rs`
+- **`StddevPop`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`StddevSamp`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`StorageType`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`StrAssocArr`** - Found in: `utils.rs`
+- **`Stream`** - Found in: `mod.rs`, `plan_base.rs`
+- **`StreamAppendOnlyDedup`** - Found in: `stream_dedup.rs`
+- **`StreamAsOfJoin`** - Found in: `logical_join.rs`, `mod.rs`, `stream_asof_join.rs`
+- **`StreamCdcFilter`** - Found in: `stream_cdc_table_scan.rs`
+- **`StreamCdcScan`** - Found in: `stream_cdc_table_scan.rs`
+- **`StreamCdcScanNode`** - Found in: `stream_cdc_table_scan.rs`
+- **`StreamCdcTableScan`** - Found in: `logical_cdc_scan.rs`, `mod.rs`, `stream_cdc_table_scan.rs`
+- **`StreamChangeLog`** - Found in: `mod.rs`, `logical_changelog.rs`, `stream_changelog.rs`
+- **`StreamChunk`** - Found in: `stream_project.rs`
+- **`StreamDedup`** - Found in: `logical_dedup.rs`, `mod.rs`, `stream_dedup.rs`, `logical_source.rs`
+- **`StreamDeltaJoin`** - Found in: `mod.rs`, `stream_delta_join.rs`, `stream_hash_join.rs`
+- **`StreamDml`** - Found in: `mod.rs`, `stream_dml.rs`
+- **`StreamDynamicFilter`** - Found in: `logical_join.rs`, `stream_dynamic_filter.rs`, `mod.rs`
+- **`StreamEowcOverWindow`** - Found in: `stream_eowc_over_window.rs`, `mod.rs`, `logical_over_window.rs`
+- **`StreamEowcSort`** - Found in: `convert.rs`, `mod.rs`, `stream_sort.rs`, `logical_over_window.rs`
+- **`StreamExchange`** - Found in: `stream_temporal_join.rs`, `mod.rs`, `stream_share.rs`, `stream_exchange.rs`
+- **`StreamExpand`** - Found in: `logical_expand.rs`, `mod.rs`, `stream_expand.rs`
+- **`StreamExtra`** - Found in: `mod.rs`, `plan_base.rs`
+- **`StreamFilter`** - Found in: `logical_join.rs`, `stream_filter.rs`, `logical_filter.rs`, `mod.rs`
+- **`StreamFsFetch`** - Found in: `mod.rs`, `stream_fs_fetch.rs`, `logical_source.rs`
+- **`StreamFsFetchNode`** - Found in: `stream_fs_fetch.rs`
+- **`StreamGlobalApproxPercentile`** - Found in: `mod.rs`, `logical_agg.rs`, `stream_global_approx_percentile.rs`
+- **`StreamGroupTopN`** - Found in: `stream_group_topn.rs`
+- **`StreamHashAgg`** - Found in: `stream_hash_agg.rs`, `mod.rs`, `logical_agg.rs`
+- **`StreamHashJoin`** - Found in: `logical_join.rs`, `mod.rs`, `stream_hash_join.rs`
+- **`StreamHopWindow`** - Found in: `mod.rs`, `stream_hop_window.rs`, `logical_hop_window.rs`
+- **`StreamJobStatus`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`StreamJoinCommon`** - Found in: `mod.rs`, `stream_asof_join.rs`, `stream_hash_join.rs`, `stream_join_common.rs`
+- **`StreamLocalApproxPercentile`** - Found in: `stream_local_approx_percentile.rs`, `mod.rs`, `logical_agg.rs`
+- **`StreamMaterialize`** - Found in: `mod.rs`, `stream_materialize.rs`
+- **`StreamMaterializedExprs`** - Found in: `mod.rs`, `stream_materialized_exprs.rs`, `logical_project.rs`
+- **`StreamNode`** - Found in: `stream_eowc_over_window.rs`, `stream_values.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs` (and 35 more)
+- **`StreamNow`** - Found in: `stream_now.rs`, `mod.rs`, `logical_now.rs`
+- **`StreamOverWindow`** - Found in: `mod.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`StreamPlanRef`** - Found in: `stream_local_approx_percentile.rs`, `stream.rs`, `stream_row_merge.rs`, `mod.rs`, `plan_base.rs` (and 5 more)
+- **`StreamProject`** - Found in: `logical_topn.rs`, `logical_join.rs`, `stream_project.rs`, `stream_sink.rs`, `mod.rs` (and 3 more)
+- **`StreamProjectSet`** - Found in: `mod.rs`, `logical_project_set.rs`, `stream_project_set.rs`
+- **`StreamRowIdGen`** - Found in: `mod.rs`, `stream_row_id_gen.rs`, `logical_changelog.rs`, `logical_source.rs`
+- **`StreamRowMerge`** - Found in: `stream_row_merge.rs`, `mod.rs`, `logical_agg.rs`
+- **`StreamScan`** - Found in: `stream_table_scan.rs`
+- **`StreamScanNode`** - Found in: `stream_table_scan.rs`
+- **`StreamScanType`** - Found in: `logical_join.rs`, `convert.rs`, `stream_table_scan.rs`, `logical_scan.rs`, `utils.rs`
+- **`StreamShare`** - Found in: `logical_share.rs`, `mod.rs`, `stream_share.rs`, `logical_agg.rs`
+- **`StreamSimpleAgg`** - Found in: `stream_stateless_simple_agg.rs`, `mod.rs`, `stream_simple_agg.rs`, `logical_agg.rs`
+- **`StreamSink`** - Found in: `stream_sink.rs`, `mod.rs`
+- **`StreamSort`** - Found in: `stream_sort.rs`
+- **`StreamSource`** - Found in: `mod.rs`, `stream_source_scan.rs`, `stream_source.rs`, `stream_fs_fetch.rs`, `logical_source.rs`
+- **`StreamSourceScan`** - Found in: `mod.rs`, `stream_source_scan.rs`, `logical_source.rs`
+- **`StreamStatelessSimpleAgg`** - Found in: `stream_stateless_simple_agg.rs`, `mod.rs`, `logical_agg.rs`
+- **`StreamSyncLogStore`** - Found in: `stream_sink.rs`, `mod.rs`, `stream_sync_log_store.rs`
+- **`StreamTableScan`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `stream_table_scan.rs`, `mod.rs`, `logical_scan.rs`
+- **`StreamTemporalJoin`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `mod.rs`
+- **`StreamTopN`** - Found in: `stream_topn.rs`
+- **`StreamUnion`** - Found in: `mod.rs`, `logical_union.rs`, `stream_union.rs`
+- **`StreamValues`** - Found in: `stream_values.rs`, `mod.rs`, `logical_values.rs`, `utils.rs`
+- **`StreamWatermarkFilter`** - Found in: `stream_watermark_filter.rs`, `mod.rs`, `logical_source.rs`
+- **`StreamXxxAgg`** - Found in: `logical_agg.rs`
+- **`Struct`** - Found in: `stream_sink.rs`, `logical_table_function.rs`
+- **`StructType`** - Found in: `stream_sink.rs`
+- **`Sub`** - Found in: `mod.rs`
+- **`SyncLogStore`** - Found in: `mod.rs`, `stream_sync_log_store.rs`
+- **`SyncLogStoreNode`** - Found in: `stream_sync_log_store.rs`
+- **`SysRowSeqScan`** - Found in: `batch_sys_seq_scan.rs`
+- **`SysRowSeqScanNode`** - Found in: `batch_sys_seq_scan.rs`
+- **`SysScan`** - Found in: `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `mod.rs`
+- **`SysSeqScan`** - Found in: `mod.rs`
+- **`safety`** - Found in: `mod.rs`
+- **`same_or_else`** - Found in: `stream_delta_join.rs`, `stream_hash_join.rs`
+- **`satisfies`** - Found in: `batch_simple_agg.rs`, `batch_limit.rs`, `batch_topn.rs`, `stream_stateless_simple_agg.rs`, `stream_exchange.rs` (and 3 more)
+- **`scan_pk_prefix_len`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`
+- **`scan_predicate`** - Found in: `logical_join.rs`
+- **`scan_predicate_rewriter`** - Found in: `logical_join.rs`
+- **`scan_range`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `utils.rs`
+- **`scan_ranges`** - Found in: `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `logical_scan.rs`, `batch_seq_scan.rs`, `utils.rs`
+- **`scan_ranges_as_strs`** - Found in: `batch_sys_seq_scan.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `utils.rs`
+- **`scan_without_predicate`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`schema`** - Found in: `col_pruning.rs`, `logical_cdc_scan.rs`, `logical_topn.rs`, `batch_over_window.rs`, `logical_iceberg_scan.rs` (and 85 more)
+- **`schema_agg_start_offset`** - Found in: `logical_agg.rs`
+- **`schema_fields`** - Found in: `stream_row_merge.rs`
+- **`schema_id`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`schema_over_window_start_offset`** - Found in: `logical_over_window.rs`
+- **`search_condition`** - Found in: `stream_filter.rs`, `batch_filter.rs`, `stream_cdc_table_scan.rs`
+- **`secondary_to_primary_mapping`** - Found in: `logical_scan.rs`
+- **`secret_refs`** - Found in: `batch_iceberg_scan.rs`, `stream_sink.rs`, `batch_kafka_scan.rs`, `stream_source_scan.rs`, `stream_source.rs` (and 2 more)
+- **`select_exprs`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`select_item`** - Found in: `batch_project_set.rs`, `stream_project_set.rs`
+- **`select_list`** - Found in: `batch_project_set.rs`, `stream_project.rs`, `logical_project_set.rs`, `batch_project.rs`, `stream_project_set.rs`
+- **`selected_items`** - Found in: `logical_over_window.rs`
+- **`semantics`** - Found in: `merge_eq_nodes.rs`
+- **`separate_normal_and_special_agg`** - Found in: `logical_agg.rs`
+- **`serde_json`** - Found in: `mod.rs`
+- **`serde_yaml`** - Found in: `mod.rs`
+- **`server_id`** - Found in: `stream_cdc_table_scan.rs`
+- **`session_ctx`** - Found in: `logical_join.rs`, `batch_simple_agg.rs`, `logical_sys_scan.rs`, `batch_insert.rs`, `stream_sink.rs` (and 8 more)
+- **`session_id`** - Found in: `batch_insert.rs`, `batch_delete.rs`, `batch_update.rs`
+- **`set`** - Found in: `logical_project_set.rs`, `logical_project.rs`
+- **`set_default_commit_checkpoint_interval`** - Found in: `stream_sink.rs`
+- **`set_dist_key_in_pk`** - Found in: `stream_table_scan.rs`, `stream_asof_join.rs`, `utils.rs`
+- **`set_time_zone`** - Found in: `utils.rs`
+- **`set_value_indices`** - Found in: `stream_watermark_filter.rs`, `stream_table_scan.rs`, `utils.rs`
+- **`set_vnode_col_idx`** - Found in: `stream_watermark_filter.rs`, `stream_table_scan.rs`, `utils.rs`
+- **`shard_by_key`** - Found in: `batch_over_window.rs`, `logical_join.rs`, `stream_sink.rs`, `logical_agg.rs`, `stream_materialize.rs` (and 5 more)
+- **`shard_num`** - Found in: `batch_seq_scan.rs`
+- **`share_cache`** - Found in: `col_pruning.rs`
+- **`share_id`** - Found in: `logical_cte_ref.rs`
+- **`share_input`** - Found in: `logical_share.rs`
+- **`share_input_filter`** - Found in: `logical_share.rs`
+- **`share_parent_counter`** - Found in: `col_pruning.rs`, `predicate_pushdown.rs`
+- **`share_predicate_map`** - Found in: `predicate_pushdown.rs`
+- **`share_required_cols_map`** - Found in: `col_pruning.rs`
+- **`share_rewrite_map`** - Found in: `convert.rs`
+- **`share_to_stream_map`** - Found in: `convert.rs`
+- **`share_visited`** - Found in: `col_pruning.rs`
+- **`shift_mapping`** - Found in: `logical_multi_join.rs`
+- **`shortest_prefix_len`** - Found in: `logical_join.rs`
+- **`should`** - Found in: `logical_over_window.rs`
+- **`should_be_temporal_join`** - Found in: `logical_join.rs`
+- **`simple_record`** - Found in: `utils.rs`
+- **`simplify_outer`** - Found in: `logical_join.rs`
+- **`single`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs` (and 17 more)
+- **`single_dist`** - Found in: `batch_limit.rs`, `batch_topn.rs`
+- **`sink`** - Found in: `stream_sink.rs`
+- **`sink_decouple`** - Found in: `stream_sink.rs`
+- **`sink_desc`** - Found in: `stream_sink.rs`
+- **`sink_from_name`** - Found in: `stream_sink.rs`
+- **`sink_from_table_name`** - Found in: `stream_sink.rs`
+- **`sink_is_append_only`** - Found in: `stream_sink.rs`
+- **`sink_pk`** - Found in: `stream_sink.rs`
+- **`sink_rate_limit`** - Found in: `stream_sink.rs`
+- **`sink_type`** - Found in: `stream_sink.rs`
+- **`sink_type_in_prop`** - Found in: `stream_sink.rs`
+- **`skip`** - Found in: `stream_materialized_exprs.rs`
+- **`snapshot_schema`** - Found in: `stream_table_scan.rs`
+- **`sort`** - Found in: `logical_multi_join.rs`
+- **`sort_by`** - Found in: `logical_multi_join.rs`
+- **`sort_by_key`** - Found in: `logical_multi_join.rs`
+- **`sort_column`** - Found in: `stream_sort.rs`
+- **`sort_column_index`** - Found in: `stream_sort.rs`
+- **`sort_exprs`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`sort_input`** - Found in: `logical_over_window.rs`
+- **`sort_util`** - Found in: `logical_topn.rs`, `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `derive.rs` (and 16 more)
+- **`sorted`** - Found in: `mod.rs`
+- **`sorted_by_key`** - Found in: `stream_hash_agg.rs`, `stream_simple_agg.rs`
+- **`source_catalog`** - Found in: `logical_iceberg_scan.rs`, `batch_iceberg_scan.rs`, `batch_kafka_scan.rs`, `stream_source_scan.rs`, `stream_source.rs` (and 4 more)
+- **`source_col`** - Found in: `batch_union.rs`, `logical_union.rs`
+- **`source_id`** - Found in: `batch_kafka_scan.rs`, `stream_source.rs`, `stream_cdc_table_scan.rs`, `batch_source.rs`, `stream_fs_fetch.rs`
+- **`source_inner`** - Found in: `stream_source.rs`, `stream_fs_fetch.rs`
+- **`source_name`** - Found in: `stream_source_scan.rs`, `stream_source.rs`, `stream_fs_fetch.rs`
+- **`source_size`** - Found in: `logical_sys_scan.rs`, `logical_multi_join.rs`, `logical_scan.rs`
+- **`split`** - Found in: `stream_sink.rs`
+- **`split_at`** - Found in: `eq_join_predicate.rs`
+- **`split_by_input_col_nums`** - Found in: `logical_multi_join.rs`
+- **`split_disjoint`** - Found in: `logical_project_set.rs`, `logical_hop_window.rs`, `logical_agg.rs`, `logical_project.rs`, `logical_over_window.rs`
+- **`split_eq_keys`** - Found in: `eq_join_predicate.rs`
+- **`split_id`** - Found in: `stream_cdc_table_scan.rs`
+- **`split_to_scan_ranges`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`split_with_rule`** - Found in: `logical_over_window.rs`
+- **`squared_arg`** - Found in: `logical_agg.rs`
+- **`squared_input_expr`** - Found in: `logical_over_window.rs`
+- **`squared_sum`** - Found in: `logical_agg.rs`
+- **`src_size`** - Found in: `logical_topn.rs`, `logical_filter.rs`, `logical_dedup.rs`, `logical_project_set.rs`, `logical_agg.rs` (and 1 more)
+- **`start_timestamp`** - Found in: `stream_now.rs`
+- **`state_clean_col_idx`** - Found in: `stream_materialized_exprs.rs`
+- **`state_table`** - Found in: `stream_eowc_over_window.rs`, `stream_now.rs`, `stream_table_scan.rs`, `stream_sort.rs`, `stream_source_scan.rs` (and 6 more)
+- **`storage_type`** - Found in: `batch_file_scan.rs`, `logical_file_scan.rs`
+- **`stream_asof_join`** - Found in: `logical_join.rs`, `mod.rs`
+- **`stream_cdc_table_scan`** - Found in: `mod.rs`
+- **`stream_changelog`** - Found in: `mod.rs`
+- **`stream_dedup`** - Found in: `mod.rs`
+- **`stream_delta_join`** - Found in: `mod.rs`
+- **`stream_dml`** - Found in: `mod.rs`
+- **`stream_dynamic_filter`** - Found in: `mod.rs`
+- **`stream_enforce_eowc_requirement`** - Found in: `convert.rs`
+- **`stream_eowc_over_window`** - Found in: `mod.rs`
+- **`stream_exchange`** - Found in: `mod.rs`
+- **`stream_expand`** - Found in: `mod.rs`
+- **`stream_filter`** - Found in: `mod.rs`
+- **`stream_fragmenter`** - Found in: `stream_eowc_over_window.rs`, `stream_values.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs` (and 36 more)
+- **`stream_fs_fetch`** - Found in: `mod.rs`, `logical_source.rs`
+- **`stream_global_approx_percentile`** - Found in: `mod.rs`, `logical_agg.rs`
+- **`stream_group_topn`** - Found in: `mod.rs`
+- **`stream_hash_agg`** - Found in: `mod.rs`
+- **`stream_hash_join`** - Found in: `logical_join.rs`, `mod.rs`
+- **`stream_hop_window`** - Found in: `mod.rs`
+- **`stream_input`** - Found in: `logical_topn.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`stream_job_status`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`stream_join_common`** - Found in: `mod.rs`, `stream_hash_join.rs`
+- **`stream_key`** - Found in: `stream_values.rs`, `stream_temporal_join.rs`, `derive.rs`, `stream_local_approx_percentile.rs`, `stream_watermark_filter.rs` (and 22 more)
+- **`stream_key_idx`** - Found in: `logical_union.rs`
+- **`stream_local_approx_percentile`** - Found in: `mod.rs`, `logical_agg.rs`
+- **`stream_materialize`** - Found in: `mod.rs`
+- **`stream_materialized_exprs`** - Found in: `mod.rs`
+- **`stream_node`** - Found in: `stream_eowc_over_window.rs`, `stream_values.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs` (and 36 more)
+- **`stream_now`** - Found in: `mod.rs`
+- **`stream_over_window`** - Found in: `mod.rs`
+- **`stream_plan`** - Found in: `stream_eowc_over_window.rs`, `logical_join.rs`, `stream_values.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs` (and 41 more)
+- **`stream_project`** - Found in: `mod.rs`
+- **`stream_project_set`** - Found in: `mod.rs`
+- **`stream_row_id_gen`** - Found in: `mod.rs`
+- **`stream_row_merge`** - Found in: `mod.rs`, `logical_agg.rs`
+- **`stream_scan`** - Found in: `stream_cdc_table_scan.rs`
+- **`stream_scan_body`** - Found in: `stream_cdc_table_scan.rs`
+- **`stream_scan_type`** - Found in: `convert.rs`, `stream_table_scan.rs`, `logical_scan.rs`, `utils.rs`
+- **`stream_share`** - Found in: `mod.rs`
+- **`stream_share_ref`** - Found in: `logical_share.rs`
+- **`stream_simple_agg`** - Found in: `mod.rs`
+- **`stream_sink`** - Found in: `mod.rs`
+- **`stream_sort`** - Found in: `mod.rs`
+- **`stream_source`** - Found in: `mod.rs`
+- **`stream_source_scan`** - Found in: `mod.rs`
+- **`stream_stateless_simple_agg`** - Found in: `mod.rs`
+- **`stream_sync_log_store`** - Found in: `mod.rs`
+- **`stream_table_scan`** - Found in: `mod.rs`, `stream_delta_join.rs`
+- **`stream_temporal_join`** - Found in: `mod.rs`
+- **`stream_topn`** - Found in: `mod.rs`
+- **`stream_union`** - Found in: `mod.rs`, `logical_union.rs`
+- **`stream_values`** - Found in: `mod.rs`
+- **`stream_watermark_filter`** - Found in: `mod.rs`, `logical_source.rs`
+- **`streaming_enable_materialized_expressions`** - Found in: `logical_project.rs`
+- **`streaming_force_filter_inside_join`** - Found in: `logical_join.rs`
+- **`streaming_over_window_cache_policy`** - Found in: `stream_over_window.rs`
+- **`streaming_sync_log_store_buffer_size`** - Found in: `stream_sync_log_store.rs`
+- **`streaming_sync_log_store_pause_duration_ms`** - Found in: `stream_sync_log_store.rs`
+- **`streaming_use_shared_source`** - Found in: `logical_source.rs`
+- **`struct_values`** - Found in: `utils.rs`
+- **`subset_to_protobuf`** - Found in: `batch_expand.rs`, `stream_expand.rs`
+- **`sum`** - Found in: `logical_agg.rs`
+- **`sum_affected_row`** - Found in: `batch_insert.rs`, `batch_delete.rs`, `batch_update.rs`, `utils.rs`
+- **`sum_agg`** - Found in: `utils.rs`
+- **`sum_of_sq`** - Found in: `logical_agg.rs`
+- **`support_time_travel`** - Found in: `logical_source.rs`
+- **`syntax_legacy`** - Found in: `stream_sink.rs`
+
+### T
+
+- **`TODO`** - Found in: `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs`, `logical_expand.rs` (and 15 more)
+- **`TableCatalog`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_watermark_filter.rs`, `stream_table_scan.rs`, `stream_sink.rs` (and 11 more)
+- **`TableCatalogBuilder`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_now.rs`, `stream_watermark_filter.rs`, `stream_table_scan.rs` (and 10 more)
+- **`TableDesc`** - Found in: `batch_lookup_join.rs`, `logical_sys_scan.rs`, `logical_scan.rs`
+- **`TableFunction`** - Found in: `batch_table_function.rs`, `mod.rs`, `logical_project_set.rs`, `logical_table_function.rs`
+- **`TableFunctionNode`** - Found in: `batch_table_function.rs`
+- **`TableFunctionType`** - Found in: `logical_project_set.rs`
+- **`TableId`** - Found in: `logical_join.rs`, `logical_insert.rs`, `stream_materialize.rs`, `logical_delete.rs`, `utils.rs`
+- **`TableScan`** - Found in: `logical_join.rs`, `stream_table_scan.rs`, `logical_filter.rs`, `mod.rs`, `logical_hop_window.rs` (and 4 more)
+- **`TableType`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`TableVersion`** - Found in: `stream_materialize.rs`
+- **`TableVersionId`** - Found in: `logical_insert.rs`, `logical_delete.rs`
+- **`Target`** - Found in: `mod.rs`
+- **`TemporalFilter`** - Found in: `logical_project_set.rs`
+- **`TemporalJoin`** - Found in: `stream_temporal_join.rs`, `mod.rs`
+- **`TemporalJoinNode`** - Found in: `stream_temporal_join.rs`
+- **`TemporalJoinValidator`** - Found in: `logical_multi_join.rs`
+- **`TimeTravel`** - Found in: `utils.rs`
+- **`TimeZone`** - Found in: `utils.rs`
+- **`Timestamp`** - Found in: `utils.rs`
+- **`TimestampMs`** - Found in: `utils.rs`
+- **`TimestampNum`** - Found in: `utils.rs`
+- **`TimestampString`** - Found in: `utils.rs`
+- **`ToBatch`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 33 more)
+- **`ToBatchPb`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs` (and 27 more)
+- **`ToDistributedBatch`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs` (and 30 more)
+- **`ToLocalBatch`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs` (and 30 more)
+- **`ToPb`** - Found in: `mod.rs`, `to_prost.rs`
+- **`ToStream`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 34 more)
+- **`ToStreamContext`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 32 more)
+- **`ToStreamPb`** - Found in: `to_prost.rs`
+- **`TopN`** - Found in: `batch_topn.rs`, `stream_topn.rs`
+- **`Truncate`** - Found in: `stream_sink.rs`
+- **`TryToBatchPb`** - Found in: `batch_lookup_join.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `to_prost.rs`
+- **`TryToStreamPb`** - Found in: `stream_temporal_join.rs`, `stream_delta_join.rs`, `to_prost.rs`
+- **`table`** - Found in: `stream_table_scan.rs`, `stream_materialize.rs`
+- **`table_cardinality`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`table_catalog`** - Found in: `stream_now.rs`, `stream_table_scan.rs`, `logical_scan.rs`, `stream_materialize.rs`, `stream_dedup.rs` (and 1 more)
+- **`table_catalog_builder`** - Found in: `utils.rs`
+- **`table_desc`** - Found in: `logical_join.rs`, `stream_temporal_join.rs`, `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `stream_table_scan.rs` (and 4 more)
+- **`table_func`** - Found in: `logical_project_set.rs`
+- **`table_function`** - Found in: `batch_table_function.rs`, `logical_table_function.rs`
+- **`table_id`** - Found in: `batch_lookup_join.rs`, `batch_sys_seq_scan.rs`, `logical_insert.rs`, `stream_table_scan.rs`, `batch_insert.rs` (and 9 more)
+- **`table_name`** - Found in: `logical_cdc_scan.rs`, `batch_lookup_join.rs`, `batch_sys_seq_scan.rs`, `logical_sys_scan.rs`, `stream_table_scan.rs` (and 4 more)
+- **`table_output_indices`** - Found in: `stream_temporal_join.rs`
+- **`table_pk`** - Found in: `stream_materialize.rs`
+- **`table_type`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`table_version_id`** - Found in: `logical_insert.rs`, `batch_insert.rs`, `stream_dml.rs`, `batch_delete.rs`, `batch_update.rs` (and 1 more)
+- **`take`** - Found in: `logical_multi_join.rs`, `logical_agg.rs`, `logical_over_window.rs`, `utils.rs`
+- **`take_predicate`** - Found in: `mod.rs`, `predicate_pushdown.rs`
+- **`take_required_cols`** - Found in: `col_pruning.rs`, `mod.rs`
+- **`target_shard`** - Found in: `batch_seq_scan.rs`
+- **`target_size`** - Found in: `logical_sys_scan.rs`, `stream_row_merge.rs`, `logical_scan.rs`
+- **`target_table`** - Found in: `stream_sink.rs`
+- **`target_table_mapping`** - Found in: `stream_sink.rs`
+- **`tbl_builder`** - Found in: `stream_eowc_over_window.rs`, `stream_sort.rs`, `stream_over_window.rs`
+- **`temporal_join`** - Found in: `logical_join.rs`
+- **`temporal_join_scan_predicate_pull_up`** - Found in: `logical_join.rs`
+- **`test_cdc_filter_expr`** - Found in: `stream_cdc_table_scan.rs`
+- **`test_create`** - Found in: `logical_agg.rs`
+- **`test_iceberg_convert_to_expression`** - Found in: `stream_sink.rs`
+- **`test_join_column_prune_with_order_required`** - Found in: `logical_join.rs`
+- **`test_join_to_batch`** - Found in: `logical_join.rs`
+- **`test_join_to_stream`** - Found in: `logical_join.rs`
+- **`test_prune_agg`** - Found in: `logical_agg.rs`
+- **`test_prune_all`** - Found in: `logical_agg.rs`
+- **`test_prune_all_with_order_required`** - Found in: `logical_agg.rs`
+- **`test_prune_col`** - Found in: `logical_topn.rs`
+- **`test_prune_filter`** - Found in: `logical_filter.rs`, `logical_values.rs`
+- **`test_prune_filter_no_project`** - Found in: `logical_filter.rs`
+- **`test_prune_filter_with_order_required`** - Found in: `logical_filter.rs`
+- **`test_prune_group_key`** - Found in: `logical_agg.rs`
+- **`test_prune_hop_window_with_order_required`** - Found in: `logical_hop_window.rs`
+- **`test_prune_join`** - Found in: `logical_join.rs`
+- **`test_prune_join_no_project`** - Found in: `logical_join.rs`
+- **`test_prune_project`** - Found in: `logical_project.rs`
+- **`test_prune_semi_join`** - Found in: `logical_join.rs`
+- **`test_prune_union`** - Found in: `logical_union.rs`
+- **`test_share_predicate_pushdown`** - Found in: `logical_share.rs`
+- **`test_union_to_batch`** - Found in: `logical_union.rs`
+- **`then`** - Found in: `logical_join.rs`
+- **`time_col`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`time_range`** - Found in: `logical_kafka_scan.rs`
+- **`time_window_pred`** - Found in: `logical_hop_window.rs`
+- **`timestamp`** - Found in: `utils.rs`
+- **`timestamp_millis`** - Found in: `logical_kafka_scan.rs`
+- **`timestamp_tz`** - Found in: `utils.rs`
+- **`timestampz_literal`** - Found in: `logical_kafka_scan.rs`
+- **`to_batch`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_except.rs` (and 32 more)
+- **`to_batch_hash_join`** - Found in: `logical_join.rs`
+- **`to_batch_inner_with_required`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`to_batch_lookup_join`** - Found in: `logical_join.rs`
+- **`to_batch_lookup_join_with_index_selection`** - Found in: `logical_join.rs`
+- **`to_batch_prost`** - Found in: `mod.rs`
+- **`to_batch_prost_body`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs`, `batch_simple_agg.rs` (and 26 more)
+- **`to_batch_prost_identity`** - Found in: `mod.rs`
+- **`to_batch_with_order_required`** - Found in: `logical_cdc_scan.rs`, `convert.rs`, `logical_sys_scan.rs`, `logical_agg.rs`, `logical_scan.rs` (and 1 more)
+- **`to_bitset`** - Found in: `logical_agg.rs`, `stream_union.rs`
+- **`to_distributed`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs` (and 29 more)
+- **`to_distributed_with_required`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_simple_agg.rs`, `convert.rs` (and 5 more)
+- **`to_eowc_version`** - Found in: `stream_hash_agg.rs`, `logical_agg.rs`
+- **`to_expr_proto`** - Found in: `batch_lookup_join.rs`, `stream_values.rs`, `stream_temporal_join.rs`, `stream_project.rs`, `stream_filter.rs` (and 15 more)
+- **`to_iceberg_time_travel_as_of`** - Found in: `utils.rs`
+- **`to_index_scan`** - Found in: `stream_table_scan.rs`, `logical_scan.rs`
+- **`to_index_scan_if_index_covered`** - Found in: `logical_join.rs`, `logical_scan.rs`
+- **`to_internal_table_prost`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_now.rs`, `stream_watermark_filter.rs` (and 19 more)
+- **`to_local`** - Found in: `batch_over_window.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs`, `batch_iceberg_scan.rs` (and 29 more)
+- **`to_local_with_order_required`** - Found in: `convert.rs`
+- **`to_lowercase`** - Found in: `stream_sink.rs`
+- **`to_owned`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_join.rs`, `stream_watermark_filter.rs`, `convert.rs` (and 15 more)
+- **`to_pb_time_travel_as_of`** - Found in: `batch_lookup_join.rs`, `batch_seq_scan.rs`, `utils.rs`
+- **`to_project_set_select_item_proto`** - Found in: `batch_project_set.rs`, `stream_project_set.rs`
+- **`to_prost`** - Found in: `stream_values.rs`, `stream_table_scan.rs`, `mod.rs`, `stream_share.rs`, `stream_source_scan.rs` (and 3 more)
+- **`to_proto`** - Found in: `stream_sink.rs`, `stream_cdc_table_scan.rs`
+- **`to_protobuf`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_hash_agg.rs`, `batch_iceberg_scan.rs`, `batch_simple_agg.rs` (and 27 more)
+- **`to_pruner`** - Found in: `merge_eq_nodes.rs`
+- **`to_scalar_value`** - Found in: `logical_union.rs`
+- **`to_shuffle_agg`** - Found in: `batch_hash_agg.rs`
+- **`to_stream`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `stream_values.rs` (and 33 more)
+- **`to_stream_asof_join`** - Found in: `logical_join.rs`
+- **`to_stream_dynamic_filter`** - Found in: `logical_join.rs`
+- **`to_stream_hash_join`** - Found in: `logical_join.rs`
+- **`to_stream_nested_loop_temporal_join`** - Found in: `logical_join.rs`
+- **`to_stream_prost`** - Found in: `mod.rs`, `stream_share.rs`
+- **`to_stream_prost_body`** - Found in: `stream_eowc_over_window.rs`, `stream_values.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs` (and 34 more)
+- **`to_stream_temporal_join`** - Found in: `logical_join.rs`
+- **`to_stream_temporal_join_with_index_selection`** - Found in: `logical_join.rs`
+- **`to_stream_with_dist_required`** - Found in: `logical_join.rs`, `convert.rs`, `logical_project_set.rs`, `logical_now.rs`, `logical_union.rs` (and 1 more)
+- **`to_string`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_iceberg_scan.rs`, `logical_sys_scan.rs`, `stream_sink.rs` (and 8 more)
+- **`to_string_pretty`** - Found in: `mod.rs`
+- **`to_two_phase_agg`** - Found in: `batch_hash_agg.rs`
+- **`to_vec`** - Found in: `stream_eowc_over_window.rs`, `logical_join.rs`, `stream_values.rs`, `logical_except.rs`, `stream_local_approx_percentile.rs` (and 29 more)
+- **`to_vec_as_u32`** - Found in: `stream_hash_agg.rs`, `batch_hash_agg.rs`
+- **`toggle_range`** - Found in: `stream_union.rs`
+- **`too_many_arguments`** - Found in: `stream_sink.rs`, `stream_materialize.rs`
+- **`top_n`** - Found in: `logical_topn.rs`
+- **`topn_node`** - Found in: `stream_topn.rs`
+- **`topn_order`** - Found in: `logical_topn.rs`, `stream_group_topn.rs`, `stream_topn.rs`
+- **`tot_col_num`** - Found in: `logical_multi_join.rs`
+- **`tot_input_col_num`** - Found in: `logical_multi_join.rs`
+- **`total_agg_calls`** - Found in: `logical_agg.rs`
+- **`total_agg_logical`** - Found in: `batch_simple_agg.rs`, `batch_hash_agg.rs`
+- **`total_agg_types`** - Found in: `batch_simple_agg.rs`, `batch_hash_agg.rs`
+- **`total_col_num`** - Found in: `logical_multi_join.rs`
+- **`total_count`** - Found in: `stream_global_approx_percentile.rs`
+- **`total_len`** - Found in: `logical_join.rs`
+- **`transform_to_expression`** - Found in: `stream_sink.rs`
+- **`translate_apply`** - Found in: `logical_apply.rs`
+- **`translate_apply_rule`** - Found in: `logical_apply.rs`
+- **`translated`** - Found in: `logical_apply.rs`
+- **`transpose`** - Found in: `logical_join.rs`, `logical_agg.rs`, `logical_kafka_scan.rs`
+- **`tree_apply`** - Found in: `merge_eq_nodes.rs`, `mod.rs`
+- **`tree_visit`** - Found in: `mod.rs`
+- **`trim`** - Found in: `stream_sink.rs`
+- **`trimmed_key`** - Found in: `stream_sink.rs`
+- **`true_cond`** - Found in: `logical_topn.rs`, `logical_join.rs`, `logical_expand.rs`, `logical_share.rs`, `logical_insert.rs` (and 15 more)
+- **`trx_json`** - Found in: `stream_cdc_table_scan.rs`
+- **`try_as_group_expr`** - Found in: `logical_agg.rs`
+- **`try_as_projection`** - Found in: `logical_multi_join.rs`, `logical_project.rs`
+- **`try_collect`** - Found in: `stream_sink.rs`, `mod.rs`, `stream_share.rs`, `logical_agg.rs`, `logical_union.rs` (and 1 more)
+- **`try_fold_const`** - Found in: `logical_kafka_scan.rs`, `logical_over_window.rs`
+- **`try_insert`** - Found in: `col_pruning.rs`, `convert.rs`
+- **`try_into`** - Found in: `stream_watermark_filter.rs`
+- **`try_map`** - Found in: `logical_join.rs`, `logical_expand.rs`, `stream_row_merge.rs`, `logical_project_set.rs`, `logical_multi_join.rs` (and 3 more)
+- **`try_rewrite_agg_call`** - Found in: `logical_agg.rs`
+- **`try_rewrite_window_function`** - Found in: `logical_over_window.rs`
+- **`try_to_batch_prost_body`** - Found in: `batch_lookup_join.rs`, `mod.rs`, `batch_seq_scan.rs`, `batch_log_seq_scan.rs`, `to_prost.rs`
+- **`try_to_protobuf`** - Found in: `batch_lookup_join.rs`, `stream_temporal_join.rs`, `stream_table_scan.rs`, `stream_delta_join.rs`, `batch_seq_scan.rs` (and 1 more)
+- **`try_to_stream_prost_body`** - Found in: `stream_temporal_join.rs`, `mod.rs`, `stream_delta_join.rs`, `to_prost.rs`
+- **`try_visit_window_function`** - Found in: `logical_over_window.rs`
+- **`try_with`** - Found in: `utils.rs`
+- **`ts_ms`** - Found in: `stream_cdc_table_scan.rs`
+- **`two_phase_agg_enabled`** - Found in: `batch_simple_agg.rs`
+- **`two_phase_limit`** - Found in: `batch_limit.rs`
+- **`two_phase_topn`** - Found in: `batch_topn.rs`
+- **`type`** - Found in: `mod.rs`
+- **`type_name`** - Found in: `to_prost.rs`
+- **`type_start_offset`** - Found in: `logical_union.rs`
+- **`types_counter`** - Found in: `logical_union.rs`
+- **`types_offset`** - Found in: `logical_union.rs`
+- **`tz_offset`** - Found in: `utils.rs`
+
+### U
+
+- **`UnboundedFollowing`** - Found in: `logical_over_window.rs`
+- **`UnboundedPreceding`** - Found in: `logical_over_window.rs`
+- **`Union`** - Found in: `batch_union.rs`, `stream_union.rs`
+- **`UnionNode`** - Found in: `batch_union.rs`, `stream_union.rs`
+- **`UnionToDistinctRule`** - Found in: `logical_union.rs`
+- **`Unnesting`** - Found in: `logical_apply.rs`
+- **`Update`** - Found in: `batch_update.rs`
+- **`UpdateCurrent`** - Found in: `stream_now.rs`, `logical_now.rs`
+- **`UpdateNode`** - Found in: `batch_update.rs`
+- **`UpstreamHashShard`** - Found in: `logical_topn.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_expand.rs`, `stream_table_scan.rs` (and 6 more)
+- **`UpstreamOnly`** - Found in: `logical_join.rs`, `stream_table_scan.rs`
+- **`ub_to_string`** - Found in: `utils.rs`
+- **`udf_expr_indices`** - Found in: `logical_project.rs`
+- **`udf_exprs`** - Found in: `logical_project.rs`
+- **`udf_field_names`** - Found in: `logical_project.rs`
+- **`udf_pos`** - Found in: `logical_project.rs`
+- **`unary_node_type`** - Found in: `plan_tree_node.rs`
+- **`unicode`** - Found in: `mod.rs`, `utils.rs`
+- **`unimplemented_in_stream`** - Found in: `logical_agg.rs`
+- **`union`** - Found in: `logical_join.rs`, `logical_agg.rs`, `logical_over_window.rs`
+- **`union_with`** - Found in: `logical_topn.rs`, `logical_filter.rs`, `logical_dedup.rs`, `logical_agg.rs`
+- **`unique`** - Found in: `logical_join.rs`, `derive.rs`, `logical_filter.rs`
+- **`unknown`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`, `stream_materialize.rs`, `utils.rs`
+- **`unmatched_idx`** - Found in: `logical_scan.rs`
+- **`unreachable_patterns`** - Found in: `plan_base.rs`
+- **`unsigned_abs`** - Found in: `logical_over_window.rs`
+- **`unsupported_sink`** - Found in: `stream_sink.rs`
+- **`unused_mut`** - Found in: `utils.rs`
+- **`unwrap`** - Found in: `col_pruning.rs`, `logical_topn.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `stream_values.rs` (and 37 more)
+- **`unwrap_or`** - Found in: `stream_temporal_join.rs`, `stream_table_scan.rs`, `logical_scan.rs`, `logical_over_window.rs`
+- **`unwrap_or_default`** - Found in: `stream_table_scan.rs`, `mod.rs`, `stream_cdc_table_scan.rs`, `utils.rs`
+- **`unwrap_or_else`** - Found in: `merge_eq_nodes.rs`, `mod.rs`, `stream_share.rs`, `logical_hop_window.rs`, `stream_source_scan.rs` (and 3 more)
+- **`unzip`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`upper_bound`** - Found in: `batch_kafka_scan.rs`
+- **`upstream_column_ids`** - Found in: `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`upstream_schema`** - Found in: `stream_table_scan.rs`, `stream_cdc_table_scan.rs`
+- **`upstream_source_id`** - Found in: `stream_source_scan.rs`, `stream_cdc_table_scan.rs`
+- **`upstream_table_catalog`** - Found in: `stream_table_scan.rs`
+- **`use_index_scan_if_order_is_satisfied`** - Found in: `logical_scan.rs`
+- **`use_plan`** - Found in: `mod.rs`
+- **`use_shared_source`** - Found in: `logical_source.rs`
+- **`used`** - Found in: `logical_table_function.rs`
+- **`user_cols`** - Found in: `derive.rs`, `stream_sink.rs`, `stream_materialize.rs`
+- **`user_defined`** - Found in: `logical_project_set.rs`
+- **`user_defined_primary_key_table`** - Found in: `stream_sink.rs`
+- **`user_defined_sink_type`** - Found in: `stream_sink.rs`
+- **`user_distributed_by`** - Found in: `stream_sink.rs`, `stream_materialize.rs`
+- **`user_force_append_only`** - Found in: `stream_sink.rs`
+- **`user_order_by`** - Found in: `derive.rs`, `stream_sink.rs`, `stream_materialize.rs`
+
+### V
+
+- **`Values`** - Found in: `stream_values.rs`, `logical_values.rs`, `batch_values.rs`
+- **`ValuesNode`** - Found in: `stream_values.rs`, `batch_values.rs`
+- **`VarPop`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`VarSamp`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`VecDeque`** - Found in: `logical_multi_join.rs`
+- **`Version`** - Found in: `utils.rs`
+- **`VersionNum`** - Found in: `utils.rs`
+- **`VersionString`** - Found in: `utils.rs`
+- **`VirtualNode`** - Found in: `stream_table_scan.rs`
+- **`VisitExprsRecursive`** - Found in: `expr_visitable.rs`, `mod.rs`
+- **`VisitPlan`** - Found in: `merge_eq_nodes.rs`, `mod.rs`
+- **`VnodeCount`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`value`** - Found in: `mod.rs`
+- **`value_encoding`** - Found in: `stream_now.rs`
+- **`value_eq_ignore_case`** - Found in: `stream_sink.rs`
+- **`value_indices`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`values`** - Found in: `convert.rs`, `logical_multi_join.rs`, `utils.rs`
+- **`values_node`** - Found in: `stream_values.rs`, `batch_values.rs`
+- **`var_pop`** - Found in: `logical_agg.rs`
+- **`var_samp`** - Found in: `logical_agg.rs`
+- **`version_column_index`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`version_id`** - Found in: `batch_log_seq_scan.rs`
+- **`visible`** - Found in: `batch_iceberg_scan.rs`
+- **`visit`** - Found in: `col_pruning.rs`, `merge_eq_nodes.rs`, `predicate_pushdown.rs`
+- **`visit_correlated_input_ref`** - Found in: `logical_sys_scan.rs`, `logical_scan.rs`
+- **`visit_expr`** - Found in: `logical_join.rs`, `stream_values.rs`, `logical_insert.rs`, `logical_sys_scan.rs`, `batch_table_function.rs` (and 12 more)
+- **`visit_exprs`** - Found in: `logical_cdc_scan.rs`, `logical_join.rs`, `batch_project_set.rs`, `batch_lookup_join.rs`, `stream_values.rs` (and 46 more)
+- **`visit_exprs_recursive`** - Found in: `expr_visitable.rs`, `mod.rs`
+- **`visit_share_at_second_round`** - Found in: `col_pruning.rs`, `mod.rs`
+- **`visit_window_function`** - Found in: `logical_over_window.rs`
+- **`visited`** - Found in: `merge_eq_nodes.rs`, `mod.rs`
+- **`vnode_bitmap`** - Found in: `batch_seq_scan.rs`, `batch_log_seq_scan.rs`
+- **`vnode_col_idx`** - Found in: `logical_topn.rs`, `stream_hash_agg.rs`, `stream_group_topn.rs`, `logical_agg.rs`, `utils.rs`
+- **`vnode_col_index`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`vnode_count`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`vnode_mapping`** - Found in: `batch_seq_scan.rs`
+- **`vnode_num`** - Found in: `batch_seq_scan.rs`
+
+### W
+
+- **`WatermarkColumns`** - Found in: `stream_eowc_over_window.rs`, `stream_values.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs` (and 24 more)
+- **`WatermarkDesc`** - Found in: `stream_watermark_filter.rs`
+- **`WatermarkFilter`** - Found in: `stream_watermark_filter.rs`, `mod.rs`
+- **`WatermarkFilterNode`** - Found in: `stream_watermark_filter.rs`
+- **`WindowEnd`** - Found in: `logical_hop_window.rs`
+- **`WindowFuncKind`** - Found in: `logical_over_window.rs`
+- **`WindowFunction`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`WindowStart`** - Found in: `logical_hop_window.rs`
+- **`WithOptionsSecResolved`** - Found in: `stream_sink.rs`
+- **`warn_to_user`** - Found in: `convert.rs`
+- **`watermark_col_idx`** - Found in: `convert.rs`
+- **`watermark_column_names`** - Found in: `stream_materialize.rs`
+- **`watermark_columns`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs` (and 36 more)
+- **`watermark_derivations`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`watermark_desc`** - Found in: `stream_watermark_filter.rs`
+- **`watermark_descs`** - Found in: `stream_watermark_filter.rs`, `logical_source.rs`
+- **`watermark_expr_indices`** - Found in: `stream_project_set.rs`
+- **`watermark_groups`** - Found in: `convert.rs`
+- **`watermark_idx`** - Found in: `stream_watermark_filter.rs`
+- **`watermark_indices`** - Found in: `stream_union.rs`
+- **`watermark_input_cols`** - Found in: `stream_project.rs`, `stream_project_set.rs`
+- **`watermark_output_cols`** - Found in: `stream_project.rs`
+- **`watermark_pretty`** - Found in: `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_project.rs`, `stream_local_approx_percentile.rs`, `stream_watermark_filter.rs` (and 8 more)
+- **`watermark_type`** - Found in: `stream_watermark_filter.rs`
+- **`webhook_info`** - Found in: `stream_materialize.rs`, `utils.rs`
+- **`will`** - Found in: `mod.rs`, `logical_hop_window.rs`, `logical_limit.rs`
+- **`win_func_idx`** - Found in: `logical_over_window.rs`
+- **`window_col`** - Found in: `stream_hash_agg.rs`
+- **`window_col_idx`** - Found in: `stream_hash_agg.rs`
+- **`window_columns`** - Found in: `logical_hop_window.rs`
+- **`window_end`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`
+- **`window_end_exprs`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`window_end_idx`** - Found in: `logical_hop_window.rs`
+- **`window_func`** - Found in: `logical_agg.rs`, `logical_over_window.rs`
+- **`window_function`** - Found in: `logical_over_window.rs`
+- **`window_functions`** - Found in: `batch_over_window.rs`, `stream_eowc_over_window.rs`, `stream_over_window.rs`, `logical_over_window.rs`
+- **`window_offset`** - Found in: `logical_hop_window.rs`
+- **`window_size`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`window_slide`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`window_start`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`
+- **`window_start_exprs`** - Found in: `stream_hop_window.rs`, `logical_hop_window.rs`, `batch_hop_window.rs`
+- **`window_start_idx`** - Found in: `logical_hop_window.rs`
+- **`windows_end`** - Found in: `logical_hop_window.rs`
+- **`windows_start`** - Found in: `logical_hop_window.rs`
+- **`wise`** - Found in: `logical_join.rs`
+- **`with`** - Found in: `stream_sink.rs`, `eq_join_predicate.rs`, `logical_over_window.rs`
+- **`with_base`** - Found in: `stream_watermark_filter.rs`
+- **`with_capacity`** - Found in: `logical_cdc_scan.rs`, `logical_topn.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `stream_temporal_join.rs` (and 31 more)
+- **`with_catalog`** - Found in: `logical_source.rs`
+- **`with_cleaned_by_watermark`** - Found in: `stream_dynamic_filter.rs`
+- **`with_config`** - Found in: `mod.rs`
+- **`with_core`** - Found in: `logical_join.rs`, `logical_changelog.rs`, `logical_agg.rs`, `logical_project.rs`, `logical_over_window.rs`
+- **`with_dist`** - Found in: `batch_table_function.rs`, `batch_values.rs`
+- **`with_enable_two_phase`** - Found in: `logical_agg.rs`, `logical_union.rs`
+- **`with_expr`** - Found in: `logical_join.rs`, `stream_filter.rs`, `logical_filter.rs`, `mod.rs`, `logical_multi_join.rs`
+- **`with_filter`** - Found in: `logical_multi_join.rs`
+- **`with_full_output`** - Found in: `logical_join.rs`, `logical_apply.rs`
+- **`with_group`** - Found in: `logical_topn.rs`, `logical_dedup.rs`
+- **`with_grouping_sets`** - Found in: `logical_agg.rs`
+- **`with_id`** - Found in: `stream_eowc_over_window.rs`, `stream_temporal_join.rs`, `stream_hash_agg.rs`, `stream_now.rs`, `stream_watermark_filter.rs` (and 18 more)
+- **`with_indices`** - Found in: `logical_join.rs`, `logical_filter.rs`, `logical_project_set.rs`, `logical_multi_join.rs`, `logical_hop_window.rs`
+- **`with_input`** - Found in: `logical_multi_join.rs`
+- **`with_join`** - Found in: `logical_multi_join.rs`
+- **`with_key`** - Found in: `stream_local_approx_percentile.rs`, `stream_row_merge.rs`, `stream_global_approx_percentile.rs`, `logical_apply.rs`
+- **`with_mapping`** - Found in: `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_filter.rs`, `logical_dedup.rs` (and 7 more)
+- **`with_name`** - Found in: `logical_topn.rs`, `logical_join.rs`, `stream_local_approx_percentile.rs`, `logical_expand.rs`, `logical_share.rs` (and 14 more)
+- **`with_noop_update_hint`** - Found in: `stream_project.rs`, `logical_agg.rs`
+- **`with_ordinality`** - Found in: `logical_table_function.rs`
+- **`with_out_col_idx`** - Found in: `logical_topn.rs`, `logical_cte_ref.rs`, `logical_mysql_query.rs`, `logical_expand.rs`, `logical_insert.rs` (and 10 more)
+- **`with_out_fields`** - Found in: `logical_project.rs`
+- **`with_output_indices`** - Found in: `logical_join.rs`
+- **`with_project`** - Found in: `logical_multi_join.rs`
+- **`with_properties`** - Found in: `batch_iceberg_scan.rs`, `batch_kafka_scan.rs`, `stream_source_scan.rs`, `stream_source.rs`, `batch_source.rs` (and 1 more)
+- **`with_remaining_columns`** - Found in: `logical_topn.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `logical_filter.rs`, `logical_dedup.rs` (and 9 more)
+- **`with_shift_offset`** - Found in: `logical_multi_join.rs`
+- **`with_ties`** - Found in: `logical_topn.rs`, `batch_group_topn.rs`, `batch_topn.rs`, `stream_group_topn.rs`, `stream_topn.rs`
+- **`with_vnode_col`** - Found in: `logical_topn.rs`, `logical_agg.rs`
+- **`with_ymd_and_hms`** - Found in: `utils.rs`
+- **`without`** - Found in: `logical_over_window.rs`
+- **`without_group`** - Found in: `logical_topn.rs`, `batch_topn.rs`
+- **`without_secrets`** - Found in: `stream_sink.rs`
+- **`worker_nodes`** - Found in: `batch_lookup_join.rs`
+- **`wrapper`** - Found in: `mod.rs`
+- **`wtmk_group`** - Found in: `stream_hash_agg.rs`, `stream_project.rs`, `stream_stateless_simple_agg.rs`, `stream_hop_window.rs`, `stream_project_set.rs`
+
+### X
+
+- **`XXX`** - Found in: `stream_union.rs`
+- **`XmlNode`** - Found in: `logical_cdc_scan.rs`, `logical_iceberg_scan.rs`, `logical_join.rs`, `batch_lookup_join.rs`, `batch_max_one_row.rs` (and 67 more)
+
+### Y
+
+- **`you`** - Found in: `convert.rs`
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `stream_sink.rs`
+- **`ZipEqFast`** - Found in: `stream_materialize.rs`, `stream_join_common.rs`, `stream_materialized_exprs.rs`, `utils.rs`
+- **`zip`** - Found in: `utils.rs`
+- **`zip_eq_debug`** - Found in: `stream_sink.rs`
+- **`zip_eq_fast`** - Found in: `stream_materialize.rs`, `stream_join_common.rs`, `stream_materialized_exprs.rs`, `utils.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

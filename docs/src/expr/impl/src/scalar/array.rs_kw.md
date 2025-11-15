@@ -1,0 +1,143 @@
+# Keywords: array.rs
+
+## File
+- **Path:** `src/expr/impl/src/scalar/array.rs`
+
+## Extracted Keywords
+
+This file contains 92 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`array`** - Identifier found in this file
+- **`array_position`** - Identifier found in this file
+- **`array_positions`** - Identifier found in this file
+- **`as_list_element_type`** - Identifier found in this file
+- **`as_map`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+#### B
+
+- **`build_from_pretty`** - Identifier found in this file
+#### C
+
+- **`cast`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`column_at`** - Identifier found in this file
+- **`concat`** - Identifier found in this file
+#### D
+
+- **`DataChunk`** - Identifier found in this file
+- **`DataChunkTestExt`** - Identifier found in this file
+- **`DataType`** - Identifier found in this file
+- **`DatumRef`** - Identifier found in this file
+- **`datum_at`** - Identifier found in this file
+- **`delete`** - Identifier found in this file
+#### E
+
+- **`ExprError`** - Identifier found in this file
+- **`errors`** - Identifier found in this file
+- **`eval`** - Identifier found in this file
+- **`eval_row`** - Identifier found in this file
+#### F
+
+- **`for`** - Identifier found in this file
+- **`from_datum_iter`** - Identifier found in this file
+- **`from_pretty`** - Identifier found in this file
+- **`function`** - Identifier found in this file
+#### G
+
+- **`get`** - Identifier found in this file
+#### I
+
+- **`insert`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_inner`** - Identifier found in this file
+- **`into_kv`** - Identifier found in this file
+- **`into_list`** - Identifier found in this file
+- **`into_scalar_impl`** - Identifier found in this file
+- **`is_some`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+- **`iter_util`** - Identifier found in this file
+#### K
+
+- **`key`** - Identifier found in this file
+#### L
+
+- **`List`** - Identifier found in this file
+- **`ListRef`** - Identifier found in this file
+- **`ListValue`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+#### M
+
+- **`MapRef`** - Identifier found in this file
+- **`MapType`** - Identifier found in this file
+- **`MapValue`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`map_access`** - Identifier found in this file
+- **`map_cat`** - Identifier found in this file
+- **`map_contains`** - Identifier found in this file
+- **`map_delete`** - Identifier found in this file
+- **`map_entries`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+- **`map_from_entries`** - Identifier found in this file
+- **`map_from_entries_type_infer`** - Identifier found in this file
+- **`map_from_key_values`** - Identifier found in this file
+- **`map_from_key_values_type_infer`** - Identifier found in this file
+- **`map_insert`** - Identifier found in this file
+- **`map_keys`** - Identifier found in this file
+- **`map_length`** - Identifier found in this file
+- **`map_values`** - Identifier found in this file
+- **`match`** - Identifier found in this file
+#### N
+
+- **`NumericOverflow`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`return_type`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_expr`** - Identifier found in this file
+- **`row`** - Identifier found in this file
+- **`row_`** - Identifier found in this file
+- **`rows`** - Identifier found in this file
+#### S
+
+- **`ScalarRef`** - Identifier found in this file
+- **`ScalarRefImpl`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`StructValue`** - Identifier found in this file
+- **`split_column_at`** - Identifier found in this file
+#### T
+
+- **`ToOwnedDatum`** - Identifier found in this file
+- **`TryFrom`** - Identifier found in this file
+- **`test_prelude`** - Identifier found in this file
+- **`test_row_expr`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_owned_datum`** - Identifier found in this file
+- **`to_owned_row`** - Identifier found in this file
+- **`to_owned_scalar`** - Identifier found in this file
+- **`try_from_entries`** - Identifier found in this file
+- **`try_from_kv`** - Identifier found in this file
+- **`try_into`** - Identifier found in this file
+- **`type_infer`** - Identifier found in this file
+#### U
+
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`value`** - Identifier found in this file
+#### Z
+
+- **`ZipEqDebug`** - Identifier found in this file
+- **`zip_eq_debug`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

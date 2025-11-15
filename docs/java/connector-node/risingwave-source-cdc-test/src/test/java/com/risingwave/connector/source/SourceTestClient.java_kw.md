@@ -1,0 +1,138 @@
+# Keywords: SourceTestClient.java
+
+## File
+- **Path:** `java/connector-node/risingwave-source-cdc-test/src/test/java/com/risingwave/connector/source/SourceTestClient.java`
+
+## Extracted Keywords
+
+This file contains 87 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`abs`** - Identifier found in this file
+#### B
+
+- **`BufferedReader`** - Identifier found in this file
+- **`build`** - Identifier found in this file
+#### C
+
+- **`ConnectorServiceBlockingStub`** - Identifier found in this file
+- **`ConnectorServiceGrpc`** - Identifier found in this file
+- **`ConnectorServiceProto`** - Identifier found in this file
+- **`catch`** - Identifier found in this file
+- **`connect`** - Identifier found in this file
+- **`create`** - Identifier found in this file
+- **`createStatement`** - Identifier found in this file
+#### D
+
+- **`DataSource`** - Identifier found in this file
+#### E
+
+- **`execute`** - Identifier found in this file
+#### F
+
+- **`FileReader`** - Identifier found in this file
+- **`fail`** - Identifier found in this file
+- **`for`** - Identifier found in this file
+- **`format`** - Identifier found in this file
+#### G
+
+- **`GetEventStreamRequest`** - Identifier found in this file
+- **`GetEventStreamResponse`** - Identifier found in this file
+- **`genOrdersTable`** - Identifier found in this file
+- **`getClass`** - Identifier found in this file
+- **`getClassLoader`** - Identifier found in this file
+- **`getCodeSource`** - Identifier found in this file
+- **`getConnection`** - Identifier found in this file
+- **`getDataSource`** - Identifier found in this file
+- **`getEventStream`** - Identifier found in this file
+- **`getEventStreamStart`** - Identifier found in this file
+- **`getFile`** - Identifier found in this file
+- **`getHost`** - Identifier found in this file
+- **`getJdbcUrl`** - Identifier found in this file
+- **`getLocation`** - Identifier found in this file
+- **`getLogger`** - Identifier found in this file
+- **`getMessage`** - Identifier found in this file
+- **`getName`** - Identifier found in this file
+- **`getPassword`** - Identifier found in this file
+- **`getPort`** - Identifier found in this file
+- **`getProtectionDomain`** - Identifier found in this file
+- **`getResourceAsStream`** - Identifier found in this file
+- **`getResultSet`** - Identifier found in this file
+- **`getStatus`** - Identifier found in this file
+- **`getUpdateCount`** - Identifier found in this file
+- **`getUsername`** - Identifier found in this file
+#### H
+
+- **`HikariConfig`** - Identifier found in this file
+- **`HikariDataSource`** - Identifier found in this file
+#### I
+
+- **`InputStream`** - Identifier found in this file
+- **`info`** - Identifier found in this file
+#### J
+
+- **`JdbcDatabaseContainer`** - Identifier found in this file
+#### L
+
+- **`LoggerFactory`** - Identifier found in this file
+- **`load`** - Identifier found in this file
+#### N
+
+- **`newBlockingStub`** - Identifier found in this file
+- **`newBuilder`** - Identifier found in this file
+- **`next`** - Identifier found in this file
+- **`nextInt`** - Identifier found in this file
+- **`nextLong`** - Identifier found in this file
+#### P
+
+- **`PrintWriter`** - Identifier found in this file
+- **`Properties`** - Identifier found in this file
+- **`path`** - Identifier found in this file
+- **`performQuery`** - Identifier found in this file
+- **`printf`** - Identifier found in this file
+- **`putAllProperties`** - Identifier found in this file
+- **`putProperties`** - Identifier found in this file
+#### R
+
+- **`Random`** - Identifier found in this file
+- **`ResultSet`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`randomUUID`** - Identifier found in this file
+- **`readLine`** - Identifier found in this file
+- **`rw_publication`** - Identifier found in this file
+#### S
+
+- **`SourceTestClient`** - Identifier found in this file
+- **`SourceType`** - Identifier found in this file
+- **`StatusRuntimeException`** - Identifier found in this file
+- **`setDriverClassName`** - Identifier found in this file
+- **`setJdbcUrl`** - Identifier found in this file
+- **`setPassword`** - Identifier found in this file
+- **`setSourceId`** - Identifier found in this file
+- **`setSourceType`** - Identifier found in this file
+- **`setStartOffset`** - Identifier found in this file
+- **`setTableSchema`** - Identifier found in this file
+- **`setUsername`** - Identifier found in this file
+- **`stored_queries`** - Identifier found in this file
+- **`substring`** - Identifier found in this file
+#### T
+
+- **`TableSchema`** - Identifier found in this file
+- **`try`** - Identifier found in this file
+#### V
+
+- **`ValidateSourceRequest`** - Identifier found in this file
+- **`ValidateSourceResponse`** - Identifier found in this file
+- **`validateSource`** - Identifier found in this file
+- **`valueOf`** - Identifier found in this file
+#### W
+
+- **`warn`** - Identifier found in this file
+- **`while`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

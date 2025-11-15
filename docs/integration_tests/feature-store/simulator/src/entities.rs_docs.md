@@ -1,0 +1,210 @@
+# Documentation: entities.rs
+
+## File Metadata
+- **Path:** `integration_tests/feature-store/simulator/src/entities.rs`
+- **Type:** .rs
+- **Size:** 2722 characters, 98 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+use std::error::Error;
+use std::fs::File;
+use std::io::BufReader;
+use std::path::{Path, PathBuf};
+
+use rand::Rng;
+use serde_derive::{Deserialize, Serialize};
+use tonic::transport::Channel;
+
+use crate::server_pb::server_client::ServerClient;
+use crate::server_pb::{GetFeatureRequest, ReportActionRequest};
+
+#[derive(Serialize, Deserialize)]
+pub struct User {
+    pub(crate) userid: String,
+    pub(crate) address_lat: f64,
+    pub(crate) address_long: f64,
+    pub(crate) activeness: f64,
+    pub(crate) age_approx: f64,
+    pub(crate) gender: f64,
+    pub(crate) occupation: f64,
+}
+
+#[derive(Serialize, Deserialize)]
+pub struct ActionHistory {
+    userid: String,
+    event_type: String,
+    changenum: i64,
+    timestamp: u64,
+}
+
+pub trait UpdatableContext {
+    fn update(&self, record: &ActionHistory);
+}
+
+impl User {
+    pub(crate) async fn mock_act<'a>(
+        &'a self,
+        client: &'a mut ServerClient<Channel>,
+    ) -> Result<ActionHistory, &str> {
+        let changenum: i64 = rand::thread_rng().gen_range(0..90);
+        let (changenum, event_type) = {
+            if changenum > 0 && changenum < 30 {
+                (changenum, "mfa+")
+            } else if changenum < 60 {
+                (changenum - 30, "mfa-")
+            } else {
+                (0, "other")
+            }
+        };
+        let response = client
+            .report_action(tonic::Request::new(ReportActionRequest {
+                userid: self.userid.clone(),
+                eventtype: event_type.to_string(),
+                changenum,
+            }))
+            .await
+            .unwrap();
+        let timestamp = response.into_inner().timestamp;
+
+        Ok(ActionHistory {
+            userid: self.userid.clone(),
+            changenum,
+            event_type: event_type.to_string(),
+            timestamp,
+        })
+    }
+
+    #[allow(dead_code)]
+    pub async fn mock_get_feature(&self, client: &mut ServerClient<Channel>) -> (u64, i64) {
+        let response = client
+            .get_feature(GetFeatureRequest {
+                userid: self.userid.clone(),
+            })
+            .await
+            .unwrap();
+
+        let inner = response.into_inner();
+        (inner.count, inner.sum)
+    }
+}
+
+#[allow(dead_code)]
+pub(crate) fn read_users_json(path: PathBuf) -> Result<Vec<User>, Box<dyn Error>> {
+    let file = File::open(path)?;
+    let reader = BufReader::new(file);
+    let users: Vec<User> = serde_json::from_reader(reader)?;
+    Ok(users)
+}
+
+pub fn parse_user_metadata() -> Result<Vec<User>, ()> {
+    let generator_path = std::env::var("GENERATOR_PATH").unwrap_or("../generator".to_string());
+
+    let users = read_users_json(Path::new(&*generator_path).join("users.json")).unwrap();
+
+    Ok(users)
+}
+
+```
+
+## High-Level Overview
+
+This file (`entities.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 98
+- Total characters: 2722
+- Identifiers found: 41
+
+### Extracted Identifiers
+
+The following 41 identifiers were extracted from this file:
+
+- `ActionHistory`
+- `BufReader`
+- `GetFeatureRequest`
+- `PathBuf`
+- `ReportActionRequest`
+- `ServerClient`
+- `UpdatableContext`
+- `User`
+- `address_lat`
+- `address_long`
+- `age_approx`
+- `allow`
+- `clone`
+- `dead_code`
+- `derive`
+- `event_type`
+- `from_reader`
+- `gen_range`
+- `generator_path`
+- `get_feature`
+- `into_inner`
+- `join`
+- `let`
+- `mock_act`
+- `mock_get_feature`
+- `new`
+- `open`
+- `parse_user_metadata`
+- `pub`
+- `read_users_json`
+- `report_action`
+- `serde_derive`
+- `serde_json`
+- `server_client`
+- `server_pb`
+- `thread_rng`
+- `to_string`
+- `unwrap`
+- `unwrap_or`
+- `update`
+- `var`
+
+## Code Structure
+
+### Functions/Methods (5 found)
+
+- `update()`
+- `mock_act()`
+- `mock_get_feature()`
+- `read_users_json()`
+- `parse_user_metadata()`
+
+### Types/Classes (3 found)
+
+- `User`
+- `ActionHistory`
+- `UpdatableContext`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

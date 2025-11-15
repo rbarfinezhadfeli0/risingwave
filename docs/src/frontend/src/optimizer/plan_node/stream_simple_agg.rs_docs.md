@@ -1,0 +1,299 @@
+# Documentation: stream_simple_agg.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/optimizer/plan_node/stream_simple_agg.rs`
+- **Type:** .rs
+- **Size:** 5766 characters, 174 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use itertools::Itertools;
+use pretty_xmlish::XmlNode;
+use risingwave_pb::stream_plan::stream_node::PbNodeBody;
+
+use super::generic::{self, PlanAggCall};
+use super::stream::prelude::*;
+use super::utils::{Distill, childless_record, plan_node_name};
+use super::{ExprRewritable, PlanBase, PlanRef, PlanTreeNodeUnary, StreamNode};
+use crate::expr::{ExprRewriter, ExprVisitor};
+use crate::optimizer::plan_node::expr_visitable::ExprVisitable;
+use crate::optimizer::property::{Distribution, MonotonicityMap, WatermarkColumns};
+use crate::stream_fragmenter::BuildFragmentGraphState;
+
+#[derive(Debug, Clone, PartialEq, Eq, Hash)]
+pub struct StreamSimpleAgg {
+    pub base: PlanBase<Stream>,
+    core: generic::Agg<PlanRef>,
+
+    /// The index of `count(*)` in `agg_calls`.
+    row_count_idx: usize,
+
+    // Required by the downstream `RowMerge`,
+    // currently only used by the `approx_percentile`'s two phase plan
+    must_output_per_barrier: bool,
+}
+
+impl StreamSimpleAgg {
+    pub fn new(
+        core: generic::Agg<PlanRef>,
+        row_count_idx: usize,
+        must_output_per_barrier: bool,
+    ) -> Self {
+        assert_eq!(core.agg_calls[row_count_idx], PlanAggCall::count_star());
+
+        let input = core.input.clone();
+        let input_dist = input.distribution();
+        let dist = match input_dist {
+            Distribution::Single => Distribution::Single,
+            _ => panic!(),
+        };
+
+        // Empty because watermark column(s) must be in group key and simple agg have no group key.
+        let watermark_columns = WatermarkColumns::new();
+
+        // Simple agg executor might change the append-only behavior of the stream.
+        let base = PlanBase::new_stream_with_core(
+            &core,
+            dist,
+            false,
+            false,
+            watermark_columns,
+            MonotonicityMap::new(),
+        );
+        StreamSimpleAgg {
+            base,
+            core,
+            row_count_idx,
+            must_output_per_barrier,
+        }
+    }
+
+    pub fn agg_calls(&self) -> &[PlanAggCall] {
+        &self.core.agg_calls
+    }
+}
+
+impl Distill for StreamSimpleAgg {
+    fn distill<'a>(&self) -> XmlNode<'a> {
+        let name = plan_node_name!("StreamSimpleAgg",
+            { "append_only", self.input().append_only() },
+        );
+        let mut vec = self.core.fields_pretty();
+        if self.must_output_per_barrier {
+            vec.push(("must_output_per_barrier", "true".into()));
+        }
+        childless_record(name, vec)
+    }
+}
+
+impl PlanTreeNodeUnary for StreamSimpleAgg {
+    fn input(&self) -> PlanRef {
+        self.core.input.clone()
+    }
+
+    fn clone_with_input(&self, input: PlanRef) -> Self {
+        let logical = generic::Agg {
+            input,
+            ..self.core.clone()
+        };
+        Self::new(logical, self.row_count_idx, self.must_output_per_barrier)
+    }
+}
+impl_plan_tree_node_for_unary! { StreamSimpleAgg }
+
+impl StreamNode for StreamSimpleAgg {
+    fn to_stream_prost_body(&self, state: &mut BuildFragmentGraphState) -> PbNodeBody {
+        use risingwave_pb::stream_plan::*;
+        let (intermediate_state_table, agg_states, distinct_dedup_tables) =
+            self.core.infer_tables(&self.base, None, None);
+
+        PbNodeBody::SimpleAgg(Box::new(SimpleAggNode {
+            agg_calls: self
+                .agg_calls()
+                .iter()
+                .map(PlanAggCall::to_protobuf)
+                .collect(),
+            distribution_key: self
+                .base
+                .distribution()
+                .dist_column_indices()
+                .iter()
+                .map(|idx| *idx as u32)
+                .collect(),
+            is_append_only: self.input().append_only(),
+            agg_call_states: agg_states
+                .into_iter()
+                .map(|s| s.into_prost(state))
+                .collect(),
+            intermediate_state_table: Some(
+                intermediate_state_table
+                    .with_id(state.gen_table_id_wrapped())
+                    .to_internal_table_prost(),
+            ),
+            distinct_dedup_tables: distinct_dedup_tables
+                .into_iter()
+                .sorted_by_key(|(i, _)| *i)
+                .map(|(key_idx, table)| {
+                    (
+                        key_idx as u32,
+                        table
+                            .with_id(state.gen_table_id_wrapped())
+                            .to_internal_table_prost(),
+                    )
+                })
+                .collect(),
+            row_count_index: self.row_count_idx as u32,
+            version: PbAggNodeVersion::LATEST as _,
+            must_output_per_barrier: self.must_output_per_barrier,
+        }))
+    }
+}
+
+impl ExprRewritable for StreamSimpleAgg {
+    fn has_rewritable_expr(&self) -> bool {
+        true
+    }
+
+    fn rewrite_exprs(&self, r: &mut dyn ExprRewriter) -> PlanRef {
+        let mut core = self.core.clone();
+        core.rewrite_exprs(r);
+        Self::new(core, self.row_count_idx, self.must_output_per_barrier).into()
+    }
+}
+
+impl ExprVisitable for StreamSimpleAgg {
+    fn visit_exprs(&self, v: &mut dyn ExprVisitor) {
+        self.core.visit_exprs(v);
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`stream_simple_agg.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 174
+- Total characters: 5766
+- Identifiers found: 79
+
+### Extracted Identifiers
+
+The following 79 identifiers were extracted from this file:
+
+- `BuildFragmentGraphState`
+- `ExprRewritable`
+- `ExprRewriter`
+- `ExprVisitable`
+- `ExprVisitor`
+- `MonotonicityMap`
+- `PartialEq`
+- `PbAggNodeVersion`
+- `PbNodeBody`
+- `PlanAggCall`
+- `PlanBase`
+- `PlanRef`
+- `PlanTreeNodeUnary`
+- `RisingWave`
+- `RowMerge`
+- `SimpleAgg`
+- `SimpleAggNode`
+- `Some`
+- `StreamNode`
+- `StreamSimpleAgg`
+- `WatermarkColumns`
+- `XmlNode`
+- `agg_call_states`
+- `agg_calls`
+- `agg_states`
+- `append_only`
+- `approx_percentile`
+- `assert_eq`
+- `childless_record`
+- `clone`
+- `clone_with_input`
+- `collect`
+- `column`
+- `count`
+- `count_star`
+- `derive`
+- `dist_column_indices`
+- `distill`
+- `distinct_dedup_tables`
+- `distribution`
+- `distribution_key`
+- `expr_visitable`
+- `fields_pretty`
+- `gen_table_id_wrapped`
+- `has_rewritable_expr`
+- `impl_plan_tree_node_for_unary`
+- `infer_tables`
+- `input`
+- `input_dist`
+- `intermediate_state_table`
+
+_(... and 29 more)_
+
+## Code Structure
+
+### Functions/Methods (9 found)
+
+- `new()`
+- `agg_calls()`
+- `distill()`
+- `input()`
+- `clone_with_input()`
+- `to_stream_prost_body()`
+- `has_rewritable_expr()`
+- `rewrite_exprs()`
+- `visit_exprs()`
+
+### Types/Classes (1 found)
+
+- `StreamSimpleAgg`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

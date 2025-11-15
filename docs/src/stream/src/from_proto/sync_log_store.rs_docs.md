@@ -1,0 +1,185 @@
+# Documentation: sync_log_store.rs
+
+## File Metadata
+- **Path:** `src/stream/src/from_proto/sync_log_store.rs`
+- **Type:** .rs
+- **Size:** 2751 characters, 80 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use risingwave_pb::stream_plan::SyncLogStoreNode;
+use risingwave_storage::StateStore;
+use tokio::time::Duration;
+
+use crate::common::log_store_impl::kv_log_store::KV_LOG_STORE_V2_INFO;
+use crate::common::log_store_impl::kv_log_store::serde::LogStoreRowSerde;
+use crate::error::StreamResult;
+use crate::executor::{Executor, SyncedKvLogStoreExecutor, SyncedKvLogStoreMetrics};
+use crate::from_proto::ExecutorBuilder;
+use crate::task::ExecutorParams;
+
+pub struct SyncLogStoreExecutorBuilder;
+
+impl ExecutorBuilder for SyncLogStoreExecutorBuilder {
+    type Node = SyncLogStoreNode;
+
+    async fn new_boxed_executor(
+        params: ExecutorParams,
+        node: &Self::Node,
+        store: impl StateStore,
+    ) -> StreamResult<Executor> {
+        let actor_context = params.actor_context.clone();
+        let table = node.log_store_table.as_ref().unwrap().clone();
+        let table_id = table.id;
+
+        let metrics = {
+            let streaming_metrics = actor_context.streaming_metrics.as_ref();
+            let actor_id = actor_context.id;
+            let join_fragment_id = 0;
+            let name = "sync_log_store";
+            let target = "unaligned_hash_join";
+            SyncedKvLogStoreMetrics::new(
+                streaming_metrics,
+                actor_id,
+                join_fragment_id,
+                name,
+                target,
+            )
+        };
+
+        let serde = LogStoreRowSerde::new(
+            &table,
+            params.vnode_bitmap.map(|b| b.into()),
+            &KV_LOG_STORE_V2_INFO,
+        );
+        let [upstream] = params.input.try_into().unwrap();
+
+        let pause_duration_ms = node.pause_duration_ms as _;
+        let buffer_max_size = node.buffer_size as usize;
+        let chunk_size = actor_context.streaming_config.developer.chunk_size as u32;
+
+        let executor = SyncedKvLogStoreExecutor::new(
+            actor_context,
+            table_id,
+            metrics,
+            serde,
+            store,
+            buffer_max_size,
+            chunk_size,
+            upstream,
+            Duration::from_millis(pause_duration_ms),
+        );
+        Ok((params.info, executor).into())
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`sync_log_store.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 80
+- Total characters: 2751
+- Identifiers found: 40
+
+### Extracted Identifiers
+
+The following 40 identifiers were extracted from this file:
+
+- `ExecutorBuilder`
+- `ExecutorParams`
+- `LogStoreRowSerde`
+- `Node`
+- `RisingWave`
+- `StateStore`
+- `StreamResult`
+- `SyncLogStoreExecutorBuilder`
+- `SyncLogStoreNode`
+- `SyncedKvLogStoreExecutor`
+- `SyncedKvLogStoreMetrics`
+- `actor_context`
+- `actor_id`
+- `as_ref`
+- `buffer_max_size`
+- `buffer_size`
+- `chunk_size`
+- `clone`
+- `from_millis`
+- `from_proto`
+- `into`
+- `join_fragment_id`
+- `kv_log_store`
+- `log_store_impl`
+- `log_store_table`
+- `map`
+- `new`
+- `new_boxed_executor`
+- `pause_duration_ms`
+- `risingwave_pb`
+- `risingwave_storage`
+- `stream_plan`
+- `streaming_config`
+- `streaming_metrics`
+- `sync_log_store`
+- `table_id`
+- `try_into`
+- `unaligned_hash_join`
+- `unwrap`
+- `vnode_bitmap`
+
+## Code Structure
+
+### Functions/Methods (1 found)
+
+- `new_boxed_executor()`
+
+### Types/Classes (1 found)
+
+- `SyncLogStoreExecutorBuilder`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

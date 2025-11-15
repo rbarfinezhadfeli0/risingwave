@@ -1,0 +1,177 @@
+# Documentation: JdbcUtils.java
+
+## File Metadata
+- **Path:** `java/connector-node/risingwave-sink-jdbc/src/main/java/com/risingwave/connector/JdbcUtils.java`
+- **Type:** .java
+- **Size:** 3043 characters, 74 lines
+- **Language:** JAVA
+
+## Original Source
+
+```java
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+package com.risingwave.connector;
+
+import com.risingwave.connector.jdbc.JdbcDialectFactory;
+import com.risingwave.connector.jdbc.MySqlDialectFactory;
+import com.risingwave.connector.jdbc.PostgresDialectFactory;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.util.Optional;
+import java.util.Properties;
+
+public abstract class JdbcUtils {
+
+    static final int CONNECTION_TIMEOUT = 30;
+    static final int SOCKET_TIMEOUT = 300;
+
+    public static Optional<JdbcDialectFactory> getDialectFactory(String jdbcUrl) {
+        if (jdbcUrl.startsWith("jdbc:mysql") || jdbcUrl.startsWith("jdbc:mariadb")) {
+            return Optional.of(new MySqlDialectFactory());
+        } else if (jdbcUrl.startsWith("jdbc:postgresql")) {
+            return Optional.of(new PostgresDialectFactory());
+        } else {
+            return Optional.empty();
+        }
+    }
+
+    /** The connection returned by this method is *not* autoCommit */
+    public static Connection getConnection(
+            String jdbcUrl, String user, String password, boolean autoCommit) throws SQLException {
+        var props = new Properties();
+        // enable TCP keep alive to avoid connection closed by server
+        // both MySQL and PG support this property
+        // https://jdbc.postgresql.org/documentation/use/
+        // https://dev.mysql.com/doc/connectors/en/connector-j-connp-props-networking.html#cj-conn-prop_tcpKeepAlive
+        props.setProperty("tcpKeepAlive", "true");
+
+        // default timeout in seconds
+        boolean isPg = jdbcUrl.startsWith("jdbc:postgresql");
+
+        // postgres use seconds and mysql use milliseconds
+        int connectTimeout = isPg ? CONNECTION_TIMEOUT : CONNECTION_TIMEOUT * 1000;
+        int socketTimeout = isPg ? SOCKET_TIMEOUT : SOCKET_TIMEOUT * 1000;
+        props.setProperty("connectTimeout", String.valueOf(connectTimeout));
+        props.setProperty("socketTimeout", String.valueOf(socketTimeout));
+        if (user != null) {
+            props.put("user", user);
+        }
+        if (password != null) {
+            props.put("password", password);
+        }
+
+        var conn = DriverManager.getConnection(jdbcUrl, props);
+        // disable auto commit can improve performance
+        conn.setAutoCommit(autoCommit);
+        // explicitly set isolation level to RC
+        conn.setTransactionIsolation(Connection.TRANSACTION_READ_COMMITTED);
+        return conn;
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`JdbcUtils.java`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 74
+- Total characters: 3043
+- Identifiers found: 16
+
+### Extracted Identifiers
+
+The following 16 identifiers were extracted from this file:
+
+- `DriverManager`
+- `JdbcDialectFactory`
+- `JdbcUtils`
+- `MySqlDialectFactory`
+- `PostgresDialectFactory`
+- `Properties`
+- `RisingWave`
+- `empty`
+- `getConnection`
+- `getDialectFactory`
+- `put`
+- `setAutoCommit`
+- `setProperty`
+- `setTransactionIsolation`
+- `startsWith`
+- `valueOf`
+
+## Code Structure
+
+### Functions/Methods (27 found)
+
+- `0()`
+- `getDialectFactory()`
+- `if()`
+- `startsWith()`
+- `startsWith()`
+- `of()`
+- `MySqlDialectFactory()`
+- `if()`
+- `startsWith()`
+- `of()`
+- `PostgresDialectFactory()`
+- `empty()`
+- `getConnection()`
+- `Properties()`
+- `setProperty()`
+- `startsWith()`
+- `setProperty()`
+- `valueOf()`
+- `setProperty()`
+- `valueOf()`
+- `if()`
+- `put()`
+- `if()`
+- `put()`
+- `getConnection()`
+- `setAutoCommit()`
+- `setTransactionIsolation()`
+
+### Types/Classes (1 found)
+
+- `JdbcUtils`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

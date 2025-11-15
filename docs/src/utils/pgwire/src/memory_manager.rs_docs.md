@@ -1,0 +1,180 @@
+# Documentation: memory_manager.rs
+
+## File Metadata
+- **Path:** `src/utils/pgwire/src/memory_manager.rs`
+- **Type:** .rs
+- **Size:** 3148 characters, 88 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::sync::Arc;
+use std::sync::atomic::{AtomicU64, Ordering};
+
+use crate::pg_message::ServerThrottleReason;
+
+/// `MessageMemoryManager` tracks memory usage of frontend messages and provides hint of whether this message would cause memory constraint violation.
+///
+/// For any message of size n,
+/// - If n <= `min_filter_bytes`, the message won't add to the memory constraint, because the message is too small that it can always be accepted.
+/// - If n > `max_filter_bytes`, the message won't add to the memory constraint, because the message is too large that it's better to be rejected immediately.
+/// - Otherwise, the message will add size n to the memory constraint. See `MessageMemoryManager::add`.
+pub struct MessageMemoryManager {
+    pub current_running_bytes: AtomicU64,
+    pub max_running_bytes: u64,
+    pub min_filter_bytes: u64,
+    pub max_filter_bytes: u64,
+}
+
+pub type MessageMemoryManagerRef = Arc<MessageMemoryManager>;
+
+impl MessageMemoryManager {
+    pub fn new(max_running_bytes: u64, min_bytes: u64, max_bytes: u64) -> Self {
+        Self {
+            current_running_bytes: AtomicU64::new(0),
+            max_running_bytes,
+            min_filter_bytes: min_bytes,
+            max_filter_bytes: max_bytes,
+        }
+    }
+
+    /// Returns a `ServerThrottleReason` indicating whether any memory constraint has been violated.
+    pub fn add(
+        self: &MessageMemoryManagerRef,
+        bytes: u64,
+    ) -> (Option<ServerThrottleReason>, Option<MessageMemoryGuard>) {
+        if bytes > self.max_filter_bytes {
+            return (Some(ServerThrottleReason::TooLargeMessage), None);
+        }
+        if bytes <= self.min_filter_bytes {
+            return (None, None);
+        }
+        let prev = self
+            .current_running_bytes
+            .fetch_add(bytes, Ordering::Relaxed);
+        let guard: MessageMemoryGuard = MessageMemoryGuard {
+            bytes,
+            manager: self.clone(),
+        };
+        // Always permit at least one entry, regardless of its size.
+        let reason = if prev != 0 && prev + bytes > self.max_running_bytes {
+            Some(ServerThrottleReason::TooManyMemoryUsage)
+        } else {
+            None
+        };
+        (reason, Some(guard))
+    }
+
+    fn sub(&self, bytes: u64) {
+        self.current_running_bytes
+            .fetch_sub(bytes, Ordering::Relaxed);
+    }
+}
+
+pub struct MessageMemoryGuard {
+    bytes: u64,
+    manager: MessageMemoryManagerRef,
+}
+
+impl Drop for MessageMemoryGuard {
+    fn drop(&mut self) {
+        self.manager.sub(self.bytes);
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`memory_manager.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 88
+- Total characters: 3148
+- Identifiers found: 23
+
+### Extracted Identifiers
+
+The following 23 identifiers were extracted from this file:
+
+- `MessageMemoryGuard`
+- `MessageMemoryManager`
+- `MessageMemoryManagerRef`
+- `RisingWave`
+- `ServerThrottleReason`
+- `Some`
+- `TooLargeMessage`
+- `TooManyMemoryUsage`
+- `add`
+- `clone`
+- `current_running_bytes`
+- `drop`
+- `fetch_add`
+- `fetch_sub`
+- `max_bytes`
+- `max_filter_bytes`
+- `max_running_bytes`
+- `min_bytes`
+- `min_filter_bytes`
+- `new`
+- `pg_message`
+- `return`
+- `sub`
+
+## Code Structure
+
+### Functions/Methods (4 found)
+
+- `new()`
+- `add()`
+- `sub()`
+- `drop()`
+
+### Types/Classes (2 found)
+
+- `MessageMemoryManager`
+- `MessageMemoryGuard`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

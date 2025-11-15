@@ -1,0 +1,201 @@
+# Documentation: fifo_channel.rs
+
+## File Metadata
+- **Path:** `src/batch/src/task/fifo_channel.rs`
+- **Type:** .rs
+- **Size:** 2858 characters, 87 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::fmt::{Debug, Formatter};
+use std::sync::Arc;
+
+use anyhow::anyhow;
+use risingwave_common::array::DataChunk;
+use tokio::sync::mpsc;
+
+use crate::error::BatchError::{Internal, SenderError};
+use crate::error::{BatchError, Result as BatchResult, SharedResult};
+use crate::task::channel::{ChanReceiver, ChanReceiverImpl, ChanSender, ChanSenderImpl};
+use crate::task::data_chunk_in_channel::DataChunkInChannel;
+#[derive(Clone)]
+pub struct FifoSender {
+    sender: mpsc::Sender<SharedResult<Option<DataChunkInChannel>>>,
+}
+
+impl Debug for FifoSender {
+    fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("FifoSender").finish()
+    }
+}
+
+pub struct FifoReceiver {
+    receiver: mpsc::Receiver<SharedResult<Option<DataChunkInChannel>>>,
+}
+
+impl ChanSender for FifoSender {
+    async fn send(&mut self, chunk: DataChunk) -> BatchResult<()> {
+        let data = DataChunkInChannel::new(chunk);
+        self.sender
+            .send(Ok(Some(data)))
+            .await
+            .map_err(|_| SenderError)
+    }
+
+    async fn close(self, error: Option<Arc<BatchError>>) -> BatchResult<()> {
+        let result = error.map(Err).unwrap_or(Ok(None));
+        self.sender.send(result).await.map_err(|_| SenderError)
+    }
+}
+
+impl ChanReceiver for FifoReceiver {
+    async fn recv(&mut self) -> SharedResult<Option<DataChunkInChannel>> {
+        match self.receiver.recv().await {
+            Some(data_chunk) => data_chunk,
+            // Early close should be treated as error.
+            None => Err(Arc::new(Internal(anyhow!("broken fifo_channel")))),
+        }
+    }
+}
+
+pub fn new_fifo_channel(output_channel_size: usize) -> (ChanSenderImpl, Vec<ChanReceiverImpl>) {
+    let (s, r) = mpsc::channel(output_channel_size);
+    (
+        ChanSenderImpl::Fifo(FifoSender { sender: s }),
+        vec![ChanReceiverImpl::Fifo(FifoReceiver { receiver: r })],
+    )
+}
+
+mod tests {
+    #[tokio::test]
+    async fn test_recv_not_fail_on_closed_channel() {
+        use crate::task::fifo_channel::new_fifo_channel;
+
+        let (sender, mut receivers) = new_fifo_channel(64);
+        assert_eq!(receivers.len(), 1);
+        drop(sender);
+
+        let receiver = receivers.get_mut(0).unwrap();
+        assert!(receiver.recv().await.is_err());
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`fifo_channel.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 87
+- Total characters: 2858
+- Identifiers found: 43
+
+### Extracted Identifiers
+
+The following 43 identifiers were extracted from this file:
+
+- `BatchError`
+- `BatchResult`
+- `ChanReceiver`
+- `ChanReceiverImpl`
+- `ChanSender`
+- `ChanSenderImpl`
+- `DataChunk`
+- `DataChunkInChannel`
+- `Err`
+- `Fifo`
+- `FifoReceiver`
+- `FifoSender`
+- `Internal`
+- `RisingWave`
+- `SenderError`
+- `SharedResult`
+- `Some`
+- `assert_eq`
+- `channel`
+- `close`
+- `data_chunk`
+- `data_chunk_in_channel`
+- `debug_struct`
+- `derive`
+- `drop`
+- `fifo_channel`
+- `finish`
+- `fmt`
+- `get_mut`
+- `is_err`
+- `len`
+- `let`
+- `map`
+- `map_err`
+- `new`
+- `new_fifo_channel`
+- `output_channel_size`
+- `recv`
+- `risingwave_common`
+- `send`
+- `test_recv_not_fail_on_closed_channel`
+- `unwrap`
+- `unwrap_or`
+
+## Code Structure
+
+### Functions/Methods (6 found)
+
+- `fmt()`
+- `send()`
+- `close()`
+- `recv()`
+- `new_fifo_channel()`
+- `test_recv_not_fail_on_closed_channel()`
+
+### Types/Classes (2 found)
+
+- `FifoSender`
+- `FifoReceiver`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,132 @@
+# Keywords: stream_service.proto
+
+## File
+- **Path:** `proto/stream_service.proto`
+
+## Extracted Keywords
+
+This file contains 79 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`ActorInfo`** - Identifier found in this file
+- **`actor_id`** - Identifier found in this file
+- **`actor_ids_to_collect`** - Identifier found in this file
+- **`actors_to_build`** - Identifier found in this file
+#### B
+
+- **`BarrierCompleteResponse`** - Identifier found in this file
+- **`BuildActorInfo`** - Identifier found in this file
+- **`backfill_actor_id`** - Identifier found in this file
+#### C
+
+- **`CreateMviewProgress`** - Identifier found in this file
+- **`CreatePartialGraphRequest`** - Identifier found in this file
+- **`compaction_group_id`** - Identifier found in this file
+- **`complete_barrier`** - Identifier found in this file
+- **`consumed_epoch`** - Identifier found in this file
+- **`consumed_rows`** - Identifier found in this file
+- **`create_mview_progress`** - Identifier found in this file
+- **`create_partial_graph`** - Identifier found in this file
+- **`created_at`** - Identifier found in this file
+#### D
+
+- **`DatabaseInitialPartialGraph`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+#### E
+
+- **`ExprContext`** - Identifier found in this file
+- **`epoch`** - Identifier found in this file
+- **`err_msg`** - Identifier found in this file
+- **`executor_id`** - Identifier found in this file
+- **`expr_context`** - Identifier found in this file
+#### F
+
+- **`FragmentBuildActorInfo`** - Identifier found in this file
+- **`fragment_id`** - Identifier found in this file
+- **`fragment_upstreams`** - Identifier found in this file
+#### G
+
+- **`GetMinUncommittedObjectId`** - Identifier found in this file
+- **`GetMinUncommittedObjectIdRequest`** - Identifier found in this file
+- **`GetMinUncommittedObjectIdResponse`** - Identifier found in this file
+#### I
+
+- **`InitRequest`** - Identifier found in this file
+- **`InitResponse`** - Identifier found in this file
+- **`InitialPartialGraph`** - Identifier found in this file
+- **`InjectBarrierRequest`** - Identifier found in this file
+- **`inject_barrier`** - Identifier found in this file
+#### J
+
+- **`java_package`** - Identifier found in this file
+#### L
+
+- **`LocalSstableInfo`** - Identifier found in this file
+#### M
+
+- **`min_uncommitted_object_id`** - Identifier found in this file
+- **`mview_definition`** - Identifier found in this file
+#### O
+
+- **`old_value_sstables`** - Identifier found in this file
+- **`optimize_for`** - Identifier found in this file
+#### P
+
+- **`partial_graph_id`** - Identifier found in this file
+- **`partial_graph_ids`** - Identifier found in this file
+- **`pending_epoch_lag`** - Identifier found in this file
+- **`plan_common`** - Identifier found in this file
+- **`prev_epoch`** - Identifier found in this file
+#### R
+
+- **`RemovePartialGraphRequest`** - Identifier found in this file
+- **`ReportDatabaseFailureResponse`** - Identifier found in this file
+- **`ResetDatabaseRequest`** - Identifier found in this file
+- **`ResetDatabaseResponse`** - Identifier found in this file
+- **`remove_partial_graph`** - Identifier found in this file
+- **`report_database_failure`** - Identifier found in this file
+- **`request_id`** - Identifier found in this file
+- **`reset_database`** - Identifier found in this file
+- **`reset_request_id`** - Identifier found in this file
+- **`returns`** - Identifier found in this file
+- **`root_err`** - Identifier found in this file
+#### S
+
+- **`ScoredError`** - Identifier found in this file
+- **`ShutdownResponse`** - Identifier found in this file
+- **`SstableInfo`** - Identifier found in this file
+- **`StreamNode`** - Identifier found in this file
+- **`StreamService`** - Identifier found in this file
+- **`StreamingControlStream`** - Identifier found in this file
+- **`StreamingControlStreamRequest`** - Identifier found in this file
+- **`StreamingControlStreamResponse`** - Identifier found in this file
+- **`SubscriptionUpstreamInfo`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+- **`stream_service`** - Identifier found in this file
+- **`subscriptions_to_add`** - Identifier found in this file
+- **`subscriptions_to_remove`** - Identifier found in this file
+- **`synced_sstables`** - Identifier found in this file
+#### T
+
+- **`TableStats`** - Identifier found in this file
+- **`TableWatermarks`** - Identifier found in this file
+- **`table_ids_to_sync`** - Identifier found in this file
+- **`table_stats_map`** - Identifier found in this file
+- **`table_watermarks`** - Identifier found in this file
+- **`term_id`** - Identifier found in this file
+#### U
+
+- **`UpstreamActors`** - Identifier found in this file
+#### V
+
+- **`vnode_bitmap`** - Identifier found in this file
+#### W
+
+- **`worker_id`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

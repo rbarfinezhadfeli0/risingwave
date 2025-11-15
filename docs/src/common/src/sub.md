@@ -1,0 +1,1134 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1048
+
+## Keywords (A-Z)
+
+### A
+
+- **`AddPermits`** - Found in: `config.rs`
+- **`AsyncStackTraceOption`** - Found in: `config.rs`
+- **`AtomicBool`** - Found in: `cache.rs`
+- **`AtomicSequence`** - Found in: `lru.rs`, `sequence.rs`
+- **`AtomicUsize`** - Found in: `log.rs`, `cache.rs`
+- **`acquire_timeout_sec`** - Found in: `config.rs`
+- **`actor_cnt_per_worker_parallelism_hard_limit`** - Found in: `config.rs`
+- **`actor_cnt_per_worker_parallelism_soft_limit`** - Found in: `config.rs`
+- **`actor_id`** - Found in: `operator.rs`
+- **`actor_runtime_worker_threads_num`** - Found in: `config.rs`
+- **`actual_bytes`** - Found in: `bitmap.rs`
+- **`add_multi_refs`** - Found in: `cache.rs`
+- **`add_ref`** - Found in: `cache.rs`
+- **`all`** - Found in: `bitmap.rs`
+- **`all_ones`** - Found in: `bitmap.rs`
+- **`alloc`** - Found in: `lru.rs`, `sequence.rs`
+- **`alloc_inner`** - Found in: `sequence.rs`
+- **`allocator_api`** - Found in: `lib.rs`
+- **`allow`** - Found in: `cache.rs`, `lib.rs`, `config.rs`, `bitmap.rs`
+- **`anonymous_lifetime_in_impl_trait`** - Found in: `lib.rs`
+- **`any`** - Found in: `bitmap.rs`
+- **`append`** - Found in: `bitmap.rs`
+- **`append_bitmap`** - Found in: `bitmap.rs`
+- **`append_n`** - Found in: `bitmap.rs`
+- **`array_chunks`** - Found in: `lib.rs`, `bitmap.rs`
+- **`as_mut`** - Found in: `cache.rs`, `lru.rs`
+- **`as_ptr`** - Found in: `lru.rs`, `bitmap.rs`
+- **`as_ref`** - Found in: `cache.rs`, `lru.rs`, `bitmap.rs`
+- **`as_secs_f64`** - Found in: `log.rs`
+- **`as_str`** - Found in: `config.rs`
+- **`ascending`** - Found in: `constants.rs`
+- **`ascending_nulls_last`** - Found in: `constants.rs`
+- **`assert_eq`** - Found in: `cache.rs`, `lru.rs`, `config.rs`, `bitmap.rs`
+- **`assert_matches`** - Found in: `lib.rs`
+- **`assert_ne`** - Found in: `bitmap.rs`
+- **`assert_valid`** - Found in: `bitmap.rs`
+- **`assume_init`** - Found in: `lru.rs`
+- **`assume_init_drop`** - Found in: `lru.rs`
+- **`assume_init_mut`** - Found in: `lru.rs`
+- **`assume_init_ref`** - Found in: `lru.rs`
+- **`async_stack_trace`** - Found in: `config.rs`
+- **`attach`** - Found in: `lru.rs`
+
+### B
+
+- **`BatchConfig`** - Found in: `config.rs`
+- **`BatchDeveloperConfig`** - Found in: `config.rs`
+- **`BitAnd`** - Found in: `bitmap.rs`
+- **`BitAndAssign`** - Found in: `bitmap.rs`
+- **`BitOr`** - Found in: `bitmap.rs`
+- **`BitOrAssign`** - Found in: `bitmap.rs`
+- **`BitXor`** - Found in: `bitmap.rs`
+- **`Bitmap`** - Found in: `bitmap.rs`
+- **`BitmapBuilder`** - Found in: `bitmap.rs`
+- **`BitmapIter`** - Found in: `bitmap.rs`
+- **`BitmapOnesIter`** - Found in: `bitmap.rs`
+- **`Block`** - Found in: `cache.rs`
+- **`BuildHasher`** - Found in: `lru.rs`
+- **`backend`** - Found in: `config.rs`
+- **`backup_storage_directory`** - Found in: `config.rs`
+- **`backup_storage_url`** - Found in: `config.rs`
+- **`bail_no_function`** - Found in: `lib.rs`
+- **`bail_not_implemented`** - Found in: `lib.rs`
+- **`batch_chunk_size`** - Found in: `config.rs`
+- **`batch_exchange_connection_pool_size`** - Found in: `config.rs`
+- **`batch_local_execute_buffer_size`** - Found in: `config.rs`
+- **`batch_output_channel_size`** - Found in: `config.rs`
+- **`batch_prefix`** - Found in: `config.rs`
+- **`batch_receiver_channel_size`** - Found in: `config.rs`
+- **`batch_root_stage_channel_size`** - Found in: `config.rs`
+- **`binary_heap_into_iter_sorted`** - Found in: `lib.rs`
+- **`bit_flag`** - Found in: `bitmap.rs`
+- **`bit_idx`** - Found in: `bitmap.rs`
+- **`bit_mask`** - Found in: `bitmap.rs`
+- **`bit_set`** - Found in: `bitmap.rs`
+- **`bitand`** - Found in: `bitmap.rs`
+- **`bitand_assign`** - Found in: `bitmap.rs`
+- **`bitmap_bytes`** - Found in: `bitmap.rs`
+- **`bitor`** - Found in: `bitmap.rs`
+- **`bitor_assign`** - Found in: `bitmap.rs`
+- **`bits`** - Found in: `constants.rs`
+- **`bitxor`** - Found in: `bitmap.rs`
+- **`block_cache_capacity_mb`** - Found in: `config.rs`
+- **`block_cache_eviction`** - Found in: `config.rs`
+- **`block_cache_eviction_config`** - Found in: `config.rs`
+- **`block_cache_shard_num`** - Found in: `config.rs`
+- **`block_file_cache_flush_buffer_threshold_mb`** - Found in: `config.rs`
+- **`block_offset`** - Found in: `cache.rs`
+- **`block_size`** - Found in: `config.rs`
+- **`body_len`** - Found in: `bitmap.rs`
+- **`borrow`** - Found in: `lru.rs`
+- **`borrow_mut`** - Found in: `lru.rs`
+- **`btree_cursors`** - Found in: `lib.rs`
+- **`builder`** - Found in: `log.rs`
+- **`by_ref`** - Found in: `bitmap.rs`
+
+### C
+
+- **`CacheConfig`** - Found in: `config.rs`
+- **`CacheEvictionConfig`** - Found in: `config.rs`
+- **`CachePriority`** - Found in: `cache.rs`
+- **`CacheRefillConfig`** - Found in: `config.rs`
+- **`CacheableEntry`** - Found in: `cache.rs`
+- **`Cached`** - Found in: `cache.rs`
+- **`CleanCacheGuard`** - Found in: `cache.rs`
+- **`ColumnDescTestExt`** - Found in: `lib.rs`
+- **`CompactionConfig`** - Found in: `config.rs`
+- **`CompactionFilterFlag`** - Found in: `config.rs`, `constants.rs`
+- **`CompactorMode`** - Found in: `config.rs`
+- **`CompressionType`** - Found in: `bitmap.rs`
+- **`ConfigDoc`** - Found in: `config.rs`
+- **`ConfigItemDoc`** - Found in: `config.rs`
+- **`ConnectorSource`** - Found in: `config.rs`
+- **`Copyright`** - Found in: `cache.rs`
+- **`cache_refill`** - Found in: `config.rs`
+- **`cached_traces_memory_limit_bytes`** - Found in: `config.rs`
+- **`cached_traces_num`** - Found in: `config.rs`
+- **`capacity`** - Found in: `cache.rs`, `bitmap.rs`
+- **`capacity_mb`** - Found in: `config.rs`
+- **`cfg`** - Found in: `log.rs`, `cache.rs`, `lru.rs`, `config.rs`, `jemalloc.rs` (and 1 more)
+- **`cfg_attr`** - Found in: `lib.rs`
+- **`chain`** - Found in: `bitmap.rs`
+- **`channel`** - Found in: `cache.rs`
+- **`check`** - Found in: `log.rs`
+- **`check_compaction_result`** - Found in: `config.rs`
+- **`chunk_size`** - Found in: `config.rs`
+- **`ckpt_sec`** - Found in: `config.rs`
+- **`clap`** - Found in: `config.rs`
+- **`clear`** - Found in: `cache.rs`, `lru.rs`
+- **`clear_handle`** - Found in: `cache.rs`
+- **`clear_pending_request`** - Found in: `cache.rs`
+- **`cli_override`** - Found in: `config.rs`
+- **`client_encoding`** - Found in: `lib.rs`
+- **`clone`** - Found in: `cache.rs`, `lru.rs`, `config.rs`, `bitmap.rs`
+- **`cloned`** - Found in: `bitmap.rs`
+- **`cmsketch_confidence`** - Found in: `config.rs`
+- **`cmsketch_eps`** - Found in: `config.rs`
+- **`collect`** - Found in: `config.rs`, `bitmap.rs`
+- **`compact_iter_recreate_timeout_ms`** - Found in: `config.rs`
+- **`compact_task_table_size_partition_threshold_high`** - Found in: `config.rs`
+- **`compact_task_table_size_partition_threshold_low`** - Found in: `config.rs`
+- **`compaction_config`** - Found in: `config.rs`
+- **`compaction_filter_mask`** - Found in: `config.rs`
+- **`compaction_group_config`** - Found in: `config.rs`
+- **`compaction_group_merge_dimension_threshold`** - Found in: `config.rs`
+- **`compaction_task_max_heartbeat_interval_secs`** - Found in: `config.rs`
+- **`compaction_task_max_progress_interval_secs`** - Found in: `config.rs`
+- **`compactor_concurrent_uploading_sst_count`** - Found in: `config.rs`
+- **`compactor_fast_max_compact_delete_ratio`** - Found in: `config.rs`
+- **`compactor_fast_max_compact_task_size`** - Found in: `config.rs`
+- **`compactor_iter_max_io_retry_times`** - Found in: `config.rs`
+- **`compactor_max_overlap_sst_count`** - Found in: `config.rs`
+- **`compactor_max_preload_meta_file_count`** - Found in: `config.rs`
+- **`compactor_max_sst_key_count`** - Found in: `config.rs`
+- **`compactor_max_sst_size`** - Found in: `config.rs`
+- **`compactor_max_task_multiplier`** - Found in: `config.rs`
+- **`compactor_memory_available_proportion`** - Found in: `config.rs`
+- **`compactor_memory_limit_mb`** - Found in: `config.rs`
+- **`compression`** - Found in: `config.rs`
+- **`compute_client_config`** - Found in: `config.rs`
+- **`concurrency`** - Found in: `config.rs`
+- **`config_doc`** - Found in: `config.rs`
+- **`config_docs`** - Found in: `config.rs`
+- **`config_rustdocs`** - Found in: `config.rs`
+- **`config_str`** - Found in: `config.rs`
+- **`connect_timeout_secs`** - Found in: `config.rs`
+- **`connection_pool_size`** - Found in: `config.rs`
+- **`connection_timeout_sec`** - Found in: `config.rs`
+- **`connector_message_buffer_size`** - Found in: `config.rs`
+- **`const_option_ext`** - Found in: `lib.rs`
+- **`contains`** - Found in: `cache.rs`, `lru.rs`
+- **`context`** - Found in: `config.rs`
+- **`copy_from_slice`** - Found in: `bitmap.rs`
+- **`corresponds`** - Found in: `config.rs`
+- **`count_ones`** - Found in: `bitmap.rs`
+- **`create_cache`** - Found in: `cache.rs`
+- **`cur_bits`** - Found in: `bitmap.rs`
+- **`cur_idx`** - Found in: `bitmap.rs`
+- **`current_cluster_version`** - Found in: `lib.rs`
+- **`current_usize`** - Found in: `bitmap.rs`
+- **`custom`** - Found in: `config.rs`
+- **`cut_table_size_limit`** - Found in: `config.rs`
+- **`cycle`** - Found in: `bitmap.rs`
+
+### D
+
+- **`DataChunkTestExt`** - Found in: `lib.rs`
+- **`DataType`** - Found in: `constants.rs`
+- **`Debug`** - Found in: `config.rs`
+- **`DedicatedIceberg`** - Found in: `config.rs`
+- **`Default`** - Found in: `config.rs`
+- **`DefaultFromSerde`** - Found in: `config.rs`
+- **`DefaultHasher`** - Found in: `cache.rs`
+- **`DefaultParallelism`** - Found in: `config.rs`
+- **`dangerous_max_idle_secs`** - Found in: `config.rs`
+- **`data_directory`** - Found in: `config.rs`
+- **`data_file_cache`** - Found in: `config.rs`
+- **`data_refill_levels`** - Found in: `config.rs`
+- **`dead_code`** - Found in: `cache.rs`
+- **`debug_assert`** - Found in: `cache.rs`, `lru.rs`, `bitmap.rs`
+- **`debug_assert_eq`** - Found in: `lru.rs`, `bitmap.rs`
+- **`debug_assertions`** - Found in: `cache.rs`, `lib.rs`, `config.rs`
+- **`dedicated_iceberg`** - Found in: `config.rs`
+- **`default`** - Found in: `log.rs`, `cache.rs`, `lru.rs`, `config.rs`, `bitmap.rs`
+- **`default_config_for_docs`** - Found in: `config.rs`
+- **`default_connection_pool_size`** - Found in: `config.rs`
+- **`default_parallelism`** - Found in: `config.rs`
+- **`define_system_config`** - Found in: `config.rs`
+- **`delete_attempt_timeout_ms`** - Found in: `config.rs`
+- **`delete_object`** - Found in: `config.rs`
+- **`delete_objects_attempt_timeout_ms`** - Found in: `config.rs`
+- **`delete_objects_retry_attempts`** - Found in: `config.rs`
+- **`delete_retry_attempts`** - Found in: `config.rs`
+- **`demo`** - Found in: `log.rs`
+- **`deref`** - Found in: `cache.rs`
+- **`derive`** - Found in: `log.rs`, `cache.rs`, `config.rs`, `bitmap.rs`, `constants.rs`
+- **`deserialize`** - Found in: `config.rs`
+- **`detach`** - Found in: `lru.rs`
+- **`dir`** - Found in: `config.rs`
+- **`direct`** - Found in: `log.rs`
+- **`disable_auto_group_scheduling`** - Found in: `config.rs`
+- **`disable_automatic_parallelism_control`** - Found in: `config.rs`
+- **`disable_recovery`** - Found in: `config.rs`
+- **`disable_remote_compactor`** - Found in: `config.rs`
+- **`disallowed_methods`** - Found in: `bitmap.rs`
+- **`distributed_query_limit`** - Found in: `config.rs`
+- **`div_ceil`** - Found in: `bitmap.rs`
+- **`dml_channel_initial_permits`** - Found in: `config.rs`
+- **`do_not_config_object_storage_lifecycle`** - Found in: `config.rs`
+- **`drain`** - Found in: `cache.rs`, `lru.rs`
+- **`drop`** - Found in: `cache.rs`, `lru.rs`
+- **`duration_since`** - Found in: `log.rs`
+
+### E
+
+- **`Err`** - Found in: `log.rs`, `cache.rs`, `config.rs`
+- **`EstimateSize`** - Found in: `bitmap.rs`
+- **`EvictionConfig`** - Found in: `config.rs`
+- **`ExactSizeIterator`** - Found in: `lib.rs`, `bitmap.rs`
+- **`Excluded`** - Found in: `range.rs`
+- **`educe`** - Found in: `config.rs`
+- **`emergency_level0_sst_file_count`** - Found in: `config.rs`
+- **`emergency_level0_sub_level_partition`** - Found in: `config.rs`
+- **`empty`** - Found in: `config.rs`
+- **`enable_actor_tokio_metrics`** - Found in: `config.rs`
+- **`enable_arrangement_backfill`** - Found in: `config.rs`
+- **`enable_auto`** - Found in: `config.rs`
+- **`enable_auto_schema_change`** - Found in: `config.rs`
+- **`enable_barrier_read`** - Found in: `config.rs`
+- **`enable_check_task_level_overlap`** - Found in: `config.rs`
+- **`enable_committed_sst_sanity_check`** - Found in: `config.rs`
+- **`enable_compaction_deterministic`** - Found in: `config.rs`
+- **`enable_dropped_column_reclaim`** - Found in: `config.rs`
+- **`enable_embedded_javascript_udf`** - Found in: `config.rs`
+- **`enable_embedded_python_udf`** - Found in: `config.rs`
+- **`enable_embedded_wasm_udf`** - Found in: `config.rs`
+- **`enable_emergency_picker`** - Found in: `config.rs`
+- **`enable_executor_row_count`** - Found in: `config.rs`
+- **`enable_explain_analyze_stats`** - Found in: `config.rs`
+- **`enable_fast_compaction`** - Found in: `config.rs`
+- **`enable_hummock_data_archive`** - Found in: `config.rs`
+- **`enable_jemalloc`** - Found in: `jemalloc.rs`
+- **`enable_optimize_l0_interval_selection`** - Found in: `config.rs`
+- **`enable_shared_source`** - Found in: `config.rs`
+- **`enable_spill`** - Found in: `config.rs`
+- **`enable_trivial_move`** - Found in: `config.rs`
+- **`end`** - Found in: `range.rs`
+- **`end_bound`** - Found in: `range.rs`
+- **`end_offset`** - Found in: `bitmap.rs`
+- **`entry`** - Found in: `lru.rs`
+- **`enumerate`** - Found in: `bitmap.rs`
+- **`eq_ignore_ascii_case`** - Found in: `config.rs`
+- **`erase`** - Found in: `cache.rs`
+- **`error_generic_member_access`** - Found in: `lib.rs`
+- **`estimated_heap_size`** - Found in: `bitmap.rs`
+- **`estimated_size`** - Found in: `bitmap.rs`
+- **`event_log_channel_max_size`** - Found in: `config.rs`
+- **`event_log_enabled`** - Found in: `config.rs`
+- **`evict_from_lru`** - Found in: `cache.rs`
+- **`exchange_batched_permits`** - Found in: `config.rs`
+- **`exchange_concurrent_barriers`** - Found in: `config.rs`
+- **`exchange_concurrent_dispatchers`** - Found in: `config.rs`
+- **`exchange_connection_pool_size`** - Found in: `config.rs`
+- **`exchange_initial_permits`** - Found in: `config.rs`
+- **`expect`** - Found in: `lib.rs`, `config.rs`
+- **`expect_file`** - Found in: `config.rs`
+- **`expect_test`** - Found in: `config.rs`
+- **`extend_from_slice`** - Found in: `bitmap.rs`
+- **`extract_storage_memory_config`** - Found in: `config.rs`
+
+### F
+
+- **`FileCacheConfig`** - Found in: `config.rs`
+- **`FilterByBitmap`** - Found in: `bitmap.rs`
+- **`FnMut`** - Found in: `cache.rs`
+- **`FnOnce`** - Found in: `cache.rs`
+- **`Foundation`** - Found in: `bitmap.rs`
+- **`FromIterator`** - Found in: `bitmap.rs`
+- **`FrontendConfig`** - Found in: `config.rs`
+- **`FutureExt`** - Found in: `cache.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`fetch_add`** - Found in: `log.rs`, `cache.rs`, `sequence.rs`
+- **`fetch_sub`** - Found in: `cache.rs`
+- **`fetch_value`** - Found in: `cache.rs`
+- **`field_generator`** - Found in: `lib.rs`
+- **`fifo_probation_ratio`** - Found in: `config.rs`
+- **`file_cache`** - Found in: `config.rs`
+- **`file_capacity_mb`** - Found in: `config.rs`
+- **`fill`** - Found in: `bitmap.rs`
+- **`filled`** - Found in: `bitmap.rs`
+- **`filter_by_bitmap`** - Found in: `bitmap.rs`
+- **`filter_map`** - Found in: `bitmap.rs`
+- **`find`** - Found in: `lru.rs`, `bitmap.rs`
+- **`find_mut`** - Found in: `lru.rs`
+- **`find_pointer`** - Found in: `cache.rs`
+- **`finish`** - Found in: `cache.rs`, `bitmap.rs`
+- **`first`** - Found in: `bitmap.rs`
+- **`flush_buffer_threshold_mb`** - Found in: `config.rs`
+- **`flushers`** - Found in: `config.rs`
+- **`fmt`** - Found in: `config.rs`, `bitmap.rs`
+- **`for`** - Found in: `cache.rs`, `opts.rs`, `config.rs`, `bitmap.rs`
+- **`for_all`** - Found in: `cache.rs`
+- **`for_all_num_type`** - Found in: `range.rs`
+- **`for_all_params`** - Found in: `config.rs`
+- **`for_each`** - Found in: `config.rs`, `bitmap.rs`
+- **`for_test`** - Found in: `config.rs`
+- **`fragment_id`** - Found in: `operator.rs`
+- **`free_list`** - Found in: `cache.rs`
+- **`from`** - Found in: `lru.rs`, `config.rs`, `bitmap.rs`, `constants.rs`
+- **`from_array`** - Found in: `bitmap.rs`
+- **`from_bool_slice`** - Found in: `bitmap.rs`
+- **`from_bytes`** - Found in: `bitmap.rs`
+- **`from_bytes_with_len`** - Found in: `bitmap.rs`
+- **`from_iter`** - Found in: `bitmap.rs`
+- **`from_millis`** - Found in: `log.rs`
+- **`from_range`** - Found in: `bitmap.rs`
+- **`from_raw`** - Found in: `cache.rs`
+- **`from_raw_in`** - Found in: `lru.rs`
+- **`from_raw_parts`** - Found in: `bitmap.rs`
+- **`from_raw_parts_mut`** - Found in: `bitmap.rs`
+- **`from_str`** - Found in: `config.rs`
+- **`from_vec_with_len`** - Found in: `bitmap.rs`
+- **`frontend_client_config`** - Found in: `config.rs`
+- **`frontend_compute_runtime_worker_threads`** - Found in: `config.rs`
+- **`full_gc_interval_sec`** - Found in: `config.rs`
+- **`full_gc_object_limit`** - Found in: `config.rs`
+
+### G
+
+- **`GPLv2`** - Found in: `cache.rs`
+- **`gc_history_retention_time_sec`** - Found in: `config.rs`
+- **`get`** - Found in: `log.rs`, `lru.rs`, `config.rs`
+- **`get_eviction_config`** - Found in: `config.rs`
+- **`get_key`** - Found in: `cache.rs`
+- **`get_lru_usage`** - Found in: `cache.rs`
+- **`get_memory_usage`** - Found in: `cache.rs`
+- **`get_mut`** - Found in: `cache.rs`, `lru.rs`, `config.rs`
+- **`get_unchecked`** - Found in: `bitmap.rs`
+- **`get_value`** - Found in: `cache.rs`
+- **`ghost_queue_capacity_ratio`** - Found in: `config.rs`
+- **`ghost_queue_capacity_ratio_in_percent`** - Found in: `config.rs`
+- **`git_sha`** - Found in: `lib.rs`
+- **`global`** - Found in: `sequence.rs`
+- **`global_allocator`** - Found in: `jemalloc.rs`
+- **`group_size`** - Found in: `config.rs`
+- **`grpc_max_reset_stream`** - Found in: `config.rs`
+- **`grpc_max_reset_stream_size`** - Found in: `config.rs`
+
+### H
+
+- **`HashAggExecutor`** - Found in: `config.rs`
+- **`HashMap`** - Found in: `cache.rs`
+- **`HashTable`** - Found in: `lru.rs`
+- **`HeapProfilingConfig`** - Found in: `config.rs`
+- **`has_refs`** - Found in: `cache.rs`
+- **`hash`** - Found in: `cache.rs`
+- **`hash_agg_max_dirty_groups_heap_size`** - Found in: `config.rs`
+- **`hash_builder`** - Found in: `lru.rs`
+- **`hash_join_entry_state_max_rows`** - Found in: `config.rs`
+- **`hash_map`** - Found in: `cache.rs`
+- **`hash_one`** - Found in: `lru.rs`
+- **`hash_table`** - Found in: `lru.rs`
+- **`heap_profiling`** - Found in: `config.rs`
+- **`heartbeat_interval_ms`** - Found in: `config.rs`
+- **`high_join_amplification_threshold`** - Found in: `config.rs`
+- **`high_priority`** - Found in: `cache.rs`
+- **`high_priority_pool_capacity`** - Found in: `cache.rs`
+- **`high_priority_pool_ratio`** - Found in: `config.rs`
+- **`high_priority_pool_usage`** - Found in: `cache.rs`
+- **`high_priority_ratio`** - Found in: `cache.rs`
+- **`high_priority_ratio_in_percent`** - Found in: `config.rs`
+- **`high_priority_ratio_percent`** - Found in: `cache.rs`
+- **`high_ranges`** - Found in: `bitmap.rs`
+- **`hummock_gc_history_insert_batch_size`** - Found in: `config.rs`
+- **`hummock_state_store`** - Found in: `config.rs`
+- **`hummock_time_travel_epoch_version_insert_batch_size`** - Found in: `config.rs`
+- **`hummock_time_travel_filter_out_objects_batch_size`** - Found in: `config.rs`
+- **`hummock_time_travel_filter_out_objects_list_delta_batch_size`** - Found in: `config.rs`
+- **`hummock_time_travel_filter_out_objects_list_version_batch_size`** - Found in: `config.rs`
+- **`hummock_time_travel_filter_out_objects_v1`** - Found in: `config.rs`
+- **`hummock_time_travel_snapshot_interval`** - Found in: `config.rs`
+- **`hummock_time_travel_sst_info_fetch_batch_size`** - Found in: `config.rs`
+- **`hummock_time_travel_sst_info_insert_batch_size`** - Found in: `config.rs`
+- **`hummock_version_checkpoint_interval_sec`** - Found in: `config.rs`
+- **`hybrid_partition_vnode_count`** - Found in: `config.rs`
+
+### I
+
+- **`IcebergFetchExecutor`** - Found in: `config.rs`
+- **`IcebergListExecutor`** - Found in: `config.rs`
+- **`IcebergSink`** - Found in: `config.rs`
+- **`Idx`** - Found in: `range.rs`
+- **`InMemoryState`** - Found in: `log.rs`
+- **`Included`** - Found in: `range.rs`
+- **`Int`** - Found in: `config.rs`
+- **`IntoIterator`** - Found in: `bitmap.rs`
+- **`IopsCounter`** - Found in: `config.rs`
+- **`Item`** - Found in: `bitmap.rs`
+- **`iceberg_fetch_batch_size`** - Found in: `config.rs`
+- **`iceberg_list_interval_sec`** - Found in: `config.rs`
+- **`iceberg_sink_positional_delete_cache_size`** - Found in: `config.rs`
+- **`identity_resolution_timeout_s`** - Found in: `config.rs`
+- **`idle`** - Found in: `config.rs`
+- **`idle_timeout_sec`** - Found in: `config.rs`
+- **`imm_merge_threshold`** - Found in: `config.rs`
+- **`impl_one`** - Found in: `range.rs`
+- **`impl_trait_in_assoc_type`** - Found in: `lib.rs`
+- **`in_cache`** - Found in: `cache.rs`
+- **`in_flight_barrier_nums`** - Found in: `config.rs`
+- **`in_high_pri_pool`** - Found in: `cache.rs`
+- **`in_lru`** - Found in: `cache.rs`
+- **`inc_reference`** - Found in: `cache.rs`
+- **`incomplete_features`** - Found in: `lib.rs`
+- **`indexer_shards`** - Found in: `config.rs`
+- **`init`** - Found in: `cache.rs`
+- **`init_global_sequencer_args`** - Found in: `lru.rs`
+- **`inline`** - Found in: `sequence.rs`
+- **`inline_const_pat`** - Found in: `lib.rs`
+- **`insert`** - Found in: `cache.rs`, `lru.rs`
+- **`insert_handle`** - Found in: `cache.rs`
+- **`insert_priority`** - Found in: `cache.rs`
+- **`insert_rate_limit_mb`** - Found in: `config.rs`
+- **`interval`** - Found in: `log.rs`
+- **`into`** - Found in: `cache.rs`, `config.rs`, `bitmap.rs`
+- **`into_init_system_params`** - Found in: `config.rs`
+- **`into_inner`** - Found in: `config.rs`
+- **`into_iter`** - Found in: `config.rs`, `bitmap.rs`
+- **`into_raw`** - Found in: `cache.rs`, `lru.rs`
+- **`into_vec`** - Found in: `bitmap.rs`
+- **`is_empty`** - Found in: `cache.rs`, `lru.rs`, `lib.rs`, `config.rs`, `bitmap.rs` (and 1 more)
+- **`is_full`** - Found in: `range.rs`
+- **`is_high_priority`** - Found in: `cache.rs`
+- **`is_in_cache`** - Found in: `cache.rs`
+- **`is_in_high_pri_pool`** - Found in: `cache.rs`
+- **`is_in_lru`** - Found in: `cache.rs`
+- **`is_mutable`** - Found in: `config.rs`
+- **`is_none`** - Found in: `cache.rs`, `lru.rs`, `config.rs`, `bitmap.rs`
+- **`is_null`** - Found in: `cache.rs`
+- **`is_power_of_two`** - Found in: `cache.rs`
+- **`is_same_key`** - Found in: `cache.rs`
+- **`is_set`** - Found in: `bitmap.rs`
+- **`is_set_unchecked`** - Found in: `bitmap.rs`
+- **`is_some`** - Found in: `cache.rs`, `lru.rs`
+- **`is_verbose`** - Found in: `config.rs`
+- **`item_doc`** - Found in: `config.rs`
+- **`iter`** - Found in: `cache.rs`, `lib.rs`, `bitmap.rs`
+- **`iter_mut`** - Found in: `bitmap.rs`
+- **`iter_ones`** - Found in: `bitmap.rs`
+- **`iter_order_by`** - Found in: `lib.rs`
+- **`iterator_try_collect`** - Found in: `lib.rs`
+
+### J
+
+- **`JoinHandle`** - Found in: `cache.rs`
+- **`join_handle`** - Found in: `cache.rs`
+- **`join_result`** - Found in: `cache.rs`
+
+### K
+
+- **`keepalive_ms`** - Found in: `config.rs`
+- **`key`** - Found in: `cache.rs`, `lru.rs`
+- **`keys`** - Found in: `config.rs`
+- **`kv_log_store_epoch`** - Found in: `constants.rs`
+- **`kv_log_store_row_op`** - Found in: `constants.rs`
+- **`kv_log_store_seq_id`** - Found in: `constants.rs`
+- **`kv_log_store_vnode`** - Found in: `constants.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `log.rs`, `constants.rs`
+- **`Lfu`** - Found in: `config.rs`
+- **`LfuConfig`** - Found in: `config.rs`
+- **`LicenseKey`** - Found in: `config.rs`
+- **`LogSuppressed`** - Found in: `log.rs`
+- **`LogSuppresser`** - Found in: `log.rs`
+- **`LookupResponse`** - Found in: `cache.rs`
+- **`LookupResult`** - Found in: `cache.rs`
+- **`Lru`** - Found in: `config.rs`
+- **`LruCache`** - Found in: `cache.rs`, `lru.rs`
+- **`LruCacheEventListener`** - Found in: `cache.rs`
+- **`LruCacheShard`** - Found in: `cache.rs`
+- **`LruConfig`** - Found in: `config.rs`
+- **`LruEntry`** - Found in: `lru.rs`
+- **`LruHandle`** - Found in: `cache.rs`
+- **`LruHandleTable`** - Found in: `cache.rs`
+- **`LruKey`** - Found in: `cache.rs`
+- **`LruValue`** - Found in: `cache.rs`
+- **`last_byte_num_bits`** - Found in: `bitmap.rs`
+- **`last_mut`** - Found in: `bitmap.rs`
+- **`last_reference`** - Found in: `cache.rs`
+- **`last_reference_list`** - Found in: `cache.rs`
+- **`len`** - Found in: `cache.rs`, `lru.rs`, `bitmap.rs`, `range.rs`
+- **`let`** - Found in: `cache.rs`, `lru.rs`, `bitmap.rs`
+- **`let_chains`** - Found in: `lib.rs`
+- **`level0_max_compact_file_number`** - Found in: `config.rs`
+- **`level0_overlapping_sub_level_compact_level_count`** - Found in: `config.rs`
+- **`level0_stop_write_threshold_max_size`** - Found in: `config.rs`
+- **`level0_stop_write_threshold_max_sst_count`** - Found in: `config.rs`
+- **`level0_stop_write_threshold_sub_level_number`** - Found in: `config.rs`
+- **`level0_sub_level_compact_level_count`** - Found in: `config.rs`
+- **`level0_tier_compact_file_number`** - Found in: `config.rs`
+- **`license_key`** - Found in: `config.rs`
+- **`list_attempt_timeout_ms`** - Found in: `config.rs`
+- **`list_retry_attempts`** - Found in: `config.rs`
+- **`load`** - Found in: `cache.rs`, `sequence.rs`
+- **`load_config`** - Found in: `config.rs`
+- **`local`** - Found in: `sequence.rs`
+- **`local_execute_buffer_size`** - Found in: `config.rs`
+- **`lock`** - Found in: `cache.rs`
+- **`log_store`** - Found in: `constants.rs`
+- **`lookup`** - Found in: `cache.rs`
+- **`lookup_for_request`** - Found in: `cache.rs`
+- **`lookup_with_request_dedup`** - Found in: `cache.rs`
+- **`low_bit`** - Found in: `bitmap.rs`
+- **`low_bit_idx`** - Found in: `bitmap.rs`
+- **`low_priority_head`** - Found in: `cache.rs`
+- **`lru_insert`** - Found in: `cache.rs`
+- **`lru_remove`** - Found in: `cache.rs`
+- **`lru_usage`** - Found in: `cache.rs`
+
+### M
+
+- **`MaybeUninit`** - Found in: `lru.rs`
+- **`MetaAddressStrategy`** - Found in: `opts.rs`
+- **`MetaBackend`** - Found in: `config.rs`
+- **`MetaConfig`** - Found in: `config.rs`
+- **`MetaDeveloperConfig`** - Found in: `config.rs`
+- **`MetaStoreConfig`** - Found in: `config.rs`
+- **`MetricLevel`** - Found in: `config.rs`
+- **`Miss`** - Found in: `cache.rs`
+- **`MonotonicClock`** - Found in: `log.rs`
+- **`macro_export`** - Found in: `lib.rs`, `jemalloc.rs`
+- **`macro_rules`** - Found in: `lib.rs`, `config.rs`, `jemalloc.rs`, `range.rs`
+- **`macro_use`** - Found in: `lib.rs`
+- **`maintain_pool_size`** - Found in: `cache.rs`
+- **`map`** - Found in: `log.rs`, `cache.rs`, `lru.rs`, `config.rs`, `bitmap.rs` (and 1 more)
+- **`map_err`** - Found in: `cache.rs`
+- **`map_try_insert`** - Found in: `lib.rs`
+- **`mark_success`** - Found in: `cache.rs`
+- **`mask_worker_temporary_secs`** - Found in: `config.rs`
+- **`match`** - Found in: `bitmap.rs`
+- **`max`** - Found in: `cache.rs`, `config.rs`
+- **`max_barrier_batch_size`** - Found in: `config.rs`
+- **`max_batch_queries_per_frontend_node`** - Found in: `config.rs`
+- **`max_bytes_for_level_base`** - Found in: `config.rs`
+- **`max_bytes_for_level_multiplier`** - Found in: `config.rs`
+- **`max_cached_recent_versions_number`** - Found in: `config.rs`
+- **`max_compaction_bytes`** - Found in: `config.rs`
+- **`max_concurrent_compaction_task_number`** - Found in: `config.rs`
+- **`max_connections`** - Found in: `config.rs`
+- **`max_estimated_group_size`** - Found in: `config.rs`
+- **`max_get_task_probe_times`** - Found in: `config.rs`
+- **`max_heartbeat_interval_sec`** - Found in: `config.rs`
+- **`max_heartbeat_interval_secs`** - Found in: `config.rs`
+- **`max_inflight_time_travel_query`** - Found in: `config.rs`
+- **`max_l0_compact_level_count`** - Found in: `config.rs`
+- **`max_level`** - Found in: `config.rs`
+- **`max_overlapping_level_size`** - Found in: `config.rs`
+- **`max_prefetch_block_number`** - Found in: `config.rs`
+- **`max_preload_io_retry_times`** - Found in: `config.rs`
+- **`max_preload_wait_time_mill`** - Found in: `config.rs`
+- **`max_pull_task_count`** - Found in: `config.rs`
+- **`max_single_query_size_bytes`** - Found in: `config.rs`
+- **`max_space_reclaim_bytes`** - Found in: `config.rs`
+- **`max_sub_compaction`** - Found in: `config.rs`
+- **`max_total_query_size_bytes`** - Found in: `config.rs`
+- **`max_trivial_move_task_count_per_loop`** - Found in: `config.rs`
+- **`max_version_pinning_duration_sec`** - Found in: `config.rs`
+- **`mem_table_spill_threshold`** - Found in: `config.rs`
+- **`memory_controller_eviction_factor_aggressive`** - Found in: `config.rs`
+- **`memory_controller_eviction_factor_graceful`** - Found in: `config.rs`
+- **`memory_controller_eviction_factor_stable`** - Found in: `config.rs`
+- **`memory_controller_sequence_tls_lag`** - Found in: `config.rs`
+- **`memory_controller_sequence_tls_step`** - Found in: `config.rs`
+- **`memory_controller_threshold_aggressive`** - Found in: `config.rs`
+- **`memory_controller_threshold_graceful`** - Found in: `config.rs`
+- **`memory_controller_threshold_stable`** - Found in: `config.rs`
+- **`memory_controller_update_interval_ms`** - Found in: `config.rs`
+- **`meta_addr`** - Found in: `opts.rs`
+- **`meta_cache_capacity_mb`** - Found in: `config.rs`
+- **`meta_cache_eviction`** - Found in: `config.rs`
+- **`meta_cache_eviction_config`** - Found in: `config.rs`
+- **`meta_cache_shard_num`** - Found in: `config.rs`
+- **`meta_cached_traces_memory_limit_bytes`** - Found in: `config.rs`
+- **`meta_cached_traces_num`** - Found in: `config.rs`
+- **`meta_file_cache`** - Found in: `config.rs`
+- **`meta_file_cache_flush_buffer_threshold_mb`** - Found in: `config.rs`
+- **`meta_leader_lease_secs`** - Found in: `config.rs`
+- **`meta_prefix`** - Found in: `config.rs`
+- **`meta_store_config`** - Found in: `config.rs`
+- **`metadata_attempt_timeout_ms`** - Found in: `config.rs`
+- **`metadata_retry_attempts`** - Found in: `config.rs`
+- **`metrics_level`** - Found in: `config.rs`
+- **`min_connections`** - Found in: `config.rs`
+- **`min_delta_log_num_for_hummock_version_checkpoint`** - Found in: `config.rs`
+- **`min_single_query_size_bytes`** - Found in: `config.rs`
+- **`min_sst_retention_time_sec`** - Found in: `config.rs`
+- **`min_sst_size_for_streaming_upload`** - Found in: `config.rs`
+- **`min_sstable_size_mb`** - Found in: `config.rs`
+- **`min_table_split_write_throughput`** - Found in: `config.rs`
+- **`move_table_size_limit`** - Found in: `config.rs`
+- **`must_match`** - Found in: `cache.rs`
+- **`mut`** - Found in: `cache.rs`
+
+### N
+
+- **`NOTE`** - Found in: `config.rs`
+- **`NoOverride`** - Found in: `config.rs`
+- **`NonNull`** - Found in: `lru.rs`
+- **`NonZeroUsize`** - Found in: `log.rs`, `config.rs`
+- **`NotKeyed`** - Found in: `log.rs`
+- **`name`** - Found in: `opts.rs`
+- **`native`** - Found in: `config.rs`
+- **`negative_impls`** - Found in: `lib.rs`
+- **`new`** - Found in: `log.rs`, `cache.rs`, `lru.rs`, `sequence.rs`, `config.rs` (and 1 more)
+- **`new_entry`** - Found in: `cache.rs`
+- **`new_entry_again`** - Found in: `cache.rs`
+- **`new_in`** - Found in: `lru.rs`
+- **`new_inner`** - Found in: `cache.rs`
+- **`new_list`** - Found in: `cache.rs`
+- **`new_unchecked`** - Found in: `lru.rs`
+- **`new_value`** - Found in: `cache.rs`
+- **`new_with_priority_pool`** - Found in: `cache.rs`
+- **`next`** - Found in: `bitmap.rs`
+- **`next_always_load_usize`** - Found in: `bitmap.rs`
+- **`next_capacity`** - Found in: `cache.rs`
+- **`next_hash`** - Found in: `cache.rs`
+- **`next_set_bit`** - Found in: `bitmap.rs`
+- **`next_u64`** - Found in: `cache.rs`
+- **`no_function`** - Found in: `lib.rs`
+- **`node_num_monitor_interval_sec`** - Found in: `config.rs`
+- **`nodelay`** - Found in: `config.rs`
+- **`non_reserved_memory_bytes`** - Found in: `config.rs`
+- **`not`** - Found in: `lib.rs`, `bitmap.rs`
+- **`not_implemented`** - Found in: `lib.rs`
+- **`now`** - Found in: `log.rs`
+- **`nth`** - Found in: `bitmap.rs`
+- **`null_mut`** - Found in: `cache.rs`
+- **`num_bits`** - Found in: `bitmap.rs`
+- **`num_shards`** - Found in: `cache.rs`
+
+### O
+
+- **`ObjectStoreConfig`** - Found in: `config.rs`
+- **`ObjectStoreRetryConfig`** - Found in: `config.rs`
+- **`Occupied`** - Found in: `lru.rs`
+- **`Opts`** - Found in: `opts.rs`
+- **`OrderType`** - Found in: `constants.rs`
+- **`Output`** - Found in: `cache.rs`, `bitmap.rs`
+- **`OverrideConfig`** - Found in: `config.rs`
+- **`object_pool`** - Found in: `cache.rs`
+- **`object_store`** - Found in: `config.rs`
+- **`object_store_config`** - Found in: `config.rs`
+- **`object_store_delete_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_delete_objects_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_delete_objects_retry_attempts`** - Found in: `config.rs`
+- **`object_store_delete_retry_attempts`** - Found in: `config.rs`
+- **`object_store_keepalive_ms`** - Found in: `config.rs`
+- **`object_store_list_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_list_retry_attempts`** - Found in: `config.rs`
+- **`object_store_metadata_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_metadata_retry_attempts`** - Found in: `config.rs`
+- **`object_store_nodelay`** - Found in: `config.rs`
+- **`object_store_read_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_read_retry_attempts`** - Found in: `config.rs`
+- **`object_store_recv_buffer_size`** - Found in: `config.rs`
+- **`object_store_req_backoff_factor`** - Found in: `config.rs`
+- **`object_store_req_backoff_interval_ms`** - Found in: `config.rs`
+- **`object_store_req_backoff_max_delay_ms`** - Found in: `config.rs`
+- **`object_store_retry_unknown_service_error`** - Found in: `config.rs`
+- **`object_store_retryable_service_error_codes`** - Found in: `config.rs`
+- **`object_store_send_buffer_size`** - Found in: `config.rs`
+- **`object_store_set_atomic_write_dir`** - Found in: `config.rs`
+- **`object_store_streaming_read_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_streaming_read_retry_attempts`** - Found in: `config.rs`
+- **`object_store_streaming_upload_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_streaming_upload_retry_attempts`** - Found in: `config.rs`
+- **`object_store_upload_attempt_timeout_ms`** - Found in: `config.rs`
+- **`object_store_upload_retry_attempts`** - Found in: `config.rs`
+- **`ok_or_else`** - Found in: `config.rs`
+- **`old_entry`** - Found in: `cache.rs`
+- **`old_ptr`** - Found in: `cache.rs`
+- **`old_value`** - Found in: `cache.rs`
+- **`on_release`** - Found in: `cache.rs`
+- **`once`** - Found in: `bitmap.rs`
+- **`one`** - Found in: `range.rs`
+- **`ones`** - Found in: `bitmap.rs`
+- **`opendal_upload_concurrency`** - Found in: `config.rs`
+- **`opendal_writer_abort_on_err`** - Found in: `config.rs`
+- **`operator_id`** - Found in: `operator.rs`
+- **`option_env`** - Found in: `lib.rs`
+- **`output_channel_size`** - Found in: `config.rs`
+- **`override`** - Found in: `config.rs`
+
+### P
+
+- **`Parallelism`** - Found in: `config.rs`
+- **`PartialEq`** - Found in: `cache.rs`, `bitmap.rs`
+- **`PartialOrd`** - Found in: `range.rs`
+- **`PbBuffer`** - Found in: `bitmap.rs`
+- **`PerIoSize`** - Found in: `config.rs`
+- **`PhantomData`** - Found in: `config.rs`
+- **`panic_if_debug`** - Found in: `lib.rs`
+- **`parallelism`** - Found in: `config.rs`
+- **`parallelism_control_batch_size`** - Found in: `config.rs`
+- **`parallelism_control_trigger_first_delay_sec`** - Found in: `config.rs`
+- **`parallelism_control_trigger_period_sec`** - Found in: `config.rs`
+- **`parking_lot`** - Found in: `cache.rs`
+- **`partition_vnode_count`** - Found in: `config.rs`
+- **`peek`** - Found in: `lru.rs`
+- **`peek_mut`** - Found in: `lru.rs`
+- **`pending_request`** - Found in: `cache.rs`
+- **`per_second`** - Found in: `log.rs`
+- **`per_shard`** - Found in: `cache.rs`
+- **`periodic_compaction_interval_sec`** - Found in: `config.rs`
+- **`periodic_scheduling_compaction_group_merge_interval_sec`** - Found in: `config.rs`
+- **`periodic_scheduling_compaction_group_split_interval_sec`** - Found in: `config.rs`
+- **`periodic_space_reclaim_compaction_interval_sec`** - Found in: `config.rs`
+- **`periodic_split_compact_group_interval_sec`** - Found in: `config.rs`
+- **`periodic_tombstone_reclaim_compaction_interval_sec`** - Found in: `config.rs`
+- **`periodic_ttl_reclaim_compaction_interval_sec`** - Found in: `config.rs`
+- **`pin`** - Found in: `cache.rs`
+- **`poll`** - Found in: `cache.rs`
+- **`poll_unpin`** - Found in: `cache.rs`
+- **`pop`** - Found in: `cache.rs`, `bitmap.rs`
+- **`pop_with_sequence`** - Found in: `lru.rs`
+- **`portable_simd`** - Found in: `lib.rs`
+- **`prefetch_buffer_capacity_mb`** - Found in: `config.rs`
+- **`proportion`** - Found in: `config.rs`
+- **`protected_capacity_ratio`** - Found in: `config.rs`
+- **`protected_capacity_ratio_in_percent`** - Found in: `config.rs`
+- **`push`** - Found in: `cache.rs`, `bitmap.rs`
+- **`push_str`** - Found in: `config.rs`
+- **`put`** - Found in: `lru.rs`
+
+### R
+
+- **`RandomState`** - Found in: `lru.rs`
+- **`RangeBounds`** - Found in: `range.rs`
+- **`RangeBoundsExt`** - Found in: `range.rs`
+- **`RangeInclusive`** - Found in: `bitmap.rs`
+- **`RateLimiter`** - Found in: `log.rs`
+- **`Ready`** - Found in: `cache.rs`
+- **`RecoverMode`** - Found in: `config.rs`
+- **`RecvError`** - Found in: `cache.rs`
+- **`RefCell`** - Found in: `lru.rs`
+- **`ReleaseVerbose`** - Found in: `config.rs`
+- **`RequestQueue`** - Found in: `cache.rs`
+- **`RisingWave`** - Found in: `log.rs`, `cache.rs`, `opts.rs`, `lru.rs`, `lib.rs` (and 8 more)
+- **`RngCore`** - Found in: `cache.rs`
+- **`RowSeqScanExecutor`** - Found in: `config.rs`
+- **`RpcClientConfig`** - Found in: `config.rs`
+- **`RuntimeOptions`** - Found in: `config.rs`
+- **`RwConfig`** - Found in: `config.rs`
+- **`rate_limiter`** - Found in: `log.rs`
+- **`read_attempt_timeout_ms`** - Found in: `config.rs`
+- **`read_retry_attempts`** - Found in: `config.rs`
+- **`read_to_string`** - Found in: `config.rs`
+- **`receiver_channel_size`** - Found in: `config.rs`
+- **`recent_filter_layers`** - Found in: `config.rs`
+- **`recent_filter_rotate_interval_ms`** - Found in: `config.rs`
+- **`reclaimers`** - Found in: `config.rs`
+- **`recover_concurrency`** - Found in: `config.rs`
+- **`recover_mode`** - Found in: `config.rs`
+- **`recv_buffer_size`** - Found in: `config.rs`
+- **`recv_err`** - Found in: `cache.rs`
+- **`redact_sql_option_keywords`** - Found in: `config.rs`
+- **`ref_count`** - Found in: `cache.rs`
+- **`refining_impl_trait`** - Found in: `lib.rs`
+- **`register_guarded_gauge_vec_with_registry`** - Found in: `lib.rs`
+- **`register_guarded_histogram_vec_with_registry`** - Found in: `lib.rs`
+- **`register_guarded_int_counter_vec_with_registry`** - Found in: `lib.rs`
+- **`register_guarded_int_gauge_vec_with_registry`** - Found in: `lib.rs`
+- **`register_guarded_uint_gauge_vec_with_registry`** - Found in: `lib.rs`
+- **`register_tool`** - Found in: `lib.rs`
+- **`release`** - Found in: `cache.rs`
+- **`remainder`** - Found in: `bitmap.rs`
+- **`remove`** - Found in: `cache.rs`, `lru.rs`
+- **`req_backoff_factor`** - Found in: `config.rs`
+- **`req_backoff_interval_ms`** - Found in: `config.rs`
+- **`req_backoff_max_delay_ms`** - Found in: `config.rs`
+- **`resize`** - Found in: `cache.rs`, `bitmap.rs`
+- **`retry_unknown_service_error`** - Found in: `config.rs`
+- **`retryable_service_error_codes`** - Found in: `config.rs`
+- **`risingwave_common`** - Found in: `lib.rs`, `bitmap.rs`
+- **`risingwave_common_estimate_size`** - Found in: `bitmap.rs`
+- **`risingwave_common_metrics`** - Found in: `lib.rs`, `config.rs`
+- **`risingwave_common_proc_macro`** - Found in: `config.rs`
+- **`risingwave_common_secret`** - Found in: `lib.rs`
+- **`risingwave_error`** - Found in: `lib.rs`, `error.rs`
+- **`risingwave_license`** - Found in: `lib.rs`, `config.rs`
+- **`risingwave_pb`** - Found in: `config.rs`, `bitmap.rs`
+- **`root_stage_channel_size`** - Found in: `config.rs`
+- **`row_op`** - Found in: `constants.rs`
+- **`rpc_client_connect_timeout_secs`** - Found in: `config.rs`
+- **`runtime_config`** - Found in: `config.rs`
+- **`rw_config_to_markdown`** - Found in: `config.rs`
+- **`rw_iter_util`** - Found in: `bitmap.rs`
+
+### S
+
+- **`S3Fifo`** - Found in: `config.rs`
+- **`S3ObjectStoreConfig`** - Found in: `config.rs`
+- **`S3ObjectStoreDeveloperConfig`** - Found in: `config.rs`
+- **`SeedableRng`** - Found in: `cache.rs`
+- **`Sequence`** - Found in: `sequence.rs`
+- **`Sequencer`** - Found in: `sequence.rs`
+- **`ServerConfig`** - Found in: `config.rs`
+- **`SessionConfig`** - Found in: `lib.rs`
+- **`SharedIceberg`** - Found in: `config.rs`
+- **`SlowDown`** - Found in: `config.rs`
+- **`SmallRng`** - Found in: `cache.rs`
+- **`Some`** - Found in: `log.rs`, `cache.rs`, `lru.rs`, `lib.rs`, `config.rs` (and 2 more)
+- **`SourceExecutor`** - Found in: `config.rs`
+- **`SstableInfo`** - Found in: `config.rs`
+- **`SstableMeta`** - Found in: `config.rs`
+- **`StorageConfig`** - Found in: `config.rs`
+- **`StorageMemoryConfig`** - Found in: `config.rs`
+- **`Str`** - Found in: `config.rs`
+- **`StreamChunkTestExt`** - Found in: `lib.rs`
+- **`StreamingConfig`** - Found in: `config.rs`
+- **`StreamingDeveloperConfig`** - Found in: `config.rs`
+- **`SubscriberInitExt`** - Found in: `log.rs`
+- **`SyncPointFuture`** - Found in: `cache.rs`
+- **`SystemConfig`** - Found in: `config.rs`
+- **`SystemParams`** - Found in: `config.rs`
+- **`section`** - Found in: `config.rs`
+- **`section_configs`** - Found in: `config.rs`
+- **`seed_from_u64`** - Found in: `cache.rs`
+- **`send`** - Found in: `cache.rs`
+- **`send_buffer_size`** - Found in: `config.rs`
+- **`seq_id`** - Found in: `constants.rs`
+- **`sequence`** - Found in: `sequence.rs`
+- **`serde`** - Found in: `config.rs`
+- **`serde_default`** - Found in: `config.rs`
+- **`serde_json`** - Found in: `config.rs`
+- **`serde_with`** - Found in: `config.rs`
+- **`serialize`** - Found in: `config.rs`
+- **`session_config`** - Found in: `lib.rs`
+- **`set`** - Found in: `bitmap.rs`
+- **`set_atomic_write_dir`** - Found in: `config.rs`
+- **`set_default`** - Found in: `log.rs`
+- **`set_default_values`** - Found in: `config.rs`
+- **`set_high_priority`** - Found in: `cache.rs`
+- **`set_in_cache`** - Found in: `cache.rs`
+- **`set_in_high_pri_pool`** - Found in: `cache.rs`
+- **`set_in_lru`** - Found in: `cache.rs`
+- **`set_len`** - Found in: `bitmap.rs`
+- **`shard`** - Found in: `cache.rs`
+- **`shard_bits`** - Found in: `config.rs`
+- **`shard_lru_usages`** - Found in: `cache.rs`
+- **`shard_usages`** - Found in: `cache.rs`
+- **`share_buffer_compaction_worker_threads_number`** - Found in: `config.rs`
+- **`share_buffer_upload_concurrency`** - Found in: `config.rs`
+- **`share_buffers_sync_parallelism`** - Found in: `config.rs`
+- **`shared_buffer_capacity_mb`** - Found in: `config.rs`
+- **`shared_buffer_flush_ratio`** - Found in: `config.rs`
+- **`shared_buffer_min_batch_flush_size_mb`** - Found in: `config.rs`
+- **`shared_iceberg`** - Found in: `config.rs`
+- **`size_hint`** - Found in: `bitmap.rs`
+- **`size_of_val`** - Found in: `bitmap.rs`
+- **`small_queue_capacity_ratio`** - Found in: `config.rs`
+- **`small_queue_capacity_ratio_in_percent`** - Found in: `config.rs`
+- **`small_to_main_freq_threshold`** - Found in: `config.rs`
+- **`sort_util`** - Found in: `constants.rs`
+- **`space_reclaim`** - Found in: `config.rs`
+- **`spawn`** - Found in: `cache.rs`
+- **`split_group_size_limit`** - Found in: `config.rs`
+- **`split_group_size_ratio`** - Found in: `config.rs`
+- **`sst_allowed_trivial_move_max_count`** - Found in: `config.rs`
+- **`sst_allowed_trivial_move_min_size`** - Found in: `config.rs`
+- **`sstable_id_remote_fetch_number`** - Found in: `config.rs`
+- **`start`** - Found in: `range.rs`
+- **`start_bound`** - Found in: `range.rs`
+- **`start_offset`** - Found in: `bitmap.rs`
+- **`state_store`** - Found in: `config.rs`
+- **`statement_timeout_in_sec`** - Found in: `config.rs`
+- **`store`** - Found in: `cache.rs`, `lru.rs`
+- **`stream_actor_in_record_cnt`** - Found in: `config.rs`
+- **`stream_actor_out_record_cnt`** - Found in: `config.rs`
+- **`stream_chunk_size`** - Found in: `config.rs`
+- **`stream_client_config`** - Found in: `config.rs`
+- **`stream_dml_channel_initial_permits`** - Found in: `config.rs`
+- **`stream_enable_arrangement_backfill`** - Found in: `config.rs`
+- **`stream_enable_auto_schema_change`** - Found in: `config.rs`
+- **`stream_enable_executor_row_count`** - Found in: `config.rs`
+- **`stream_exchange_batched_permits`** - Found in: `config.rs`
+- **`stream_exchange_concurrent_barriers`** - Found in: `config.rs`
+- **`stream_exchange_concurrent_dispatchers`** - Found in: `config.rs`
+- **`stream_exchange_connection_pool_size`** - Found in: `config.rs`
+- **`stream_exchange_initial_permits`** - Found in: `config.rs`
+- **`stream_hash_agg_max_dirty_groups_heap_size`** - Found in: `config.rs`
+- **`stream_high_join_amplification_threshold`** - Found in: `config.rs`
+- **`stream_max_barrier_batch_size`** - Found in: `config.rs`
+- **`streaming_exchange_connection_pool_size`** - Found in: `config.rs`
+- **`streaming_hash_join_entry_state_max_rows`** - Found in: `config.rs`
+- **`streaming_prefix`** - Found in: `config.rs`
+- **`streaming_read`** - Found in: `config.rs`
+- **`streaming_read_attempt_timeout_ms`** - Found in: `config.rs`
+- **`streaming_read_init`** - Found in: `config.rs`
+- **`streaming_read_retry_attempts`** - Found in: `config.rs`
+- **`streaming_upload`** - Found in: `config.rs`
+- **`streaming_upload_attempt_timeout_ms`** - Found in: `config.rs`
+- **`streaming_upload_init`** - Found in: `config.rs`
+- **`streaming_upload_retry_attempts`** - Found in: `config.rs`
+- **`streaming_use_arrangement_backfill`** - Found in: `config.rs`
+- **`streaming_use_shared_source`** - Found in: `config.rs`
+- **`strip_prefix`** - Found in: `config.rs`
+- **`sub_level_max_compaction_bytes`** - Found in: `config.rs`
+- **`sub_section`** - Found in: `config.rs`
+- **`sum`** - Found in: `cache.rs`
+- **`suppressed_count`** - Found in: `log.rs`
+- **`swap`** - Found in: `log.rs`, `lru.rs`
+- **`switch_jdbc_pg_to_native`** - Found in: `config.rs`
+- **`system_memory_available_bytes`** - Found in: `config.rs`
+- **`system_param`** - Found in: `lib.rs`, `config.rs`
+- **`system_params`** - Found in: `config.rs`
+
+### T
+
+- **`Table`** - Found in: `config.rs`
+- **`Target`** - Found in: `cache.rs`
+- **`TestLruCacheEventListener`** - Found in: `cache.rs`
+- **`TokioRuntimeOptions`** - Found in: `config.rs`
+- **`TooManyRequests`** - Found in: `config.rs`
+- **`TrustedLen`** - Found in: `bitmap.rs`
+- **`TryRecvError`** - Found in: `cache.rs`
+- **`table_high_write_throughput_threshold`** - Found in: `config.rs`
+- **`table_info_statistic_history_times`** - Found in: `config.rs`
+- **`table_low_write_throughput_threshold`** - Found in: `config.rs`
+- **`table_stat_high_write_throughput_ratio_for_split`** - Found in: `config.rs`
+- **`table_stat_low_write_throughput_ratio_for_merge`** - Found in: `config.rs`
+- **`table_stat_sample_size_for_merge`** - Found in: `config.rs`
+- **`table_stat_sample_size_for_split`** - Found in: `config.rs`
+- **`table_stat_throuput_window_seconds_for_merge`** - Found in: `config.rs`
+- **`table_stat_throuput_window_seconds_for_split`** - Found in: `config.rs`
+- **`table_write_throughput_threshold`** - Found in: `config.rs`
+- **`take`** - Found in: `cache.rs`, `bitmap.rs`
+- **`take_kv`** - Found in: `cache.rs`
+- **`target_file_size_base`** - Found in: `config.rs`
+- **`telemetry_enabled`** - Found in: `config.rs`
+- **`test`** - Found in: `bitmap.rs`
+- **`test_basic_lru`** - Found in: `cache.rs`
+- **`test_bitmap_all_high`** - Found in: `bitmap.rs`
+- **`test_bitmap_builder`** - Found in: `bitmap.rs`
+- **`test_bitmap_eq`** - Found in: `bitmap.rs`
+- **`test_bitmap_from_buffer`** - Found in: `bitmap.rs`
+- **`test_bitmap_from_protobuf`** - Found in: `bitmap.rs`
+- **`test_bitmap_get_size`** - Found in: `bitmap.rs`
+- **`test_bitmap_high_ranges_iter`** - Found in: `bitmap.rs`
+- **`test_bitmap_is_set`** - Found in: `bitmap.rs`
+- **`test_bitmap_iter`** - Found in: `bitmap.rs`
+- **`test_bitmap_iter_ones`** - Found in: `bitmap.rs`
+- **`test_bitmap_pop`** - Found in: `bitmap.rs`
+- **`test_bitmap_set`** - Found in: `bitmap.rs`
+- **`test_bitwise_and`** - Found in: `bitmap.rs`
+- **`test_bitwise_not`** - Found in: `bitmap.rs`
+- **`test_bitwise_or`** - Found in: `bitmap.rs`
+- **`test_builder_append_bitmap`** - Found in: `bitmap.rs`
+- **`test_cache_basic`** - Found in: `cache.rs`
+- **`test_cache_handle_basic`** - Found in: `cache.rs`
+- **`test_cache_shard`** - Found in: `cache.rs`
+- **`test_clear`** - Found in: `lru.rs`
+- **`test_contains`** - Found in: `lru.rs`
+- **`test_event_listener`** - Found in: `cache.rs`
+- **`test_example_up_to_date`** - Found in: `config.rs`
+- **`test_future_cancel`** - Found in: `cache.rs`
+- **`test_get`** - Found in: `lru.rs`
+- **`test_get_mut`** - Found in: `lru.rs`
+- **`test_len_and_is_empty`** - Found in: `lru.rs`
+- **`test_lru_behavior`** - Found in: `lru.rs`
+- **`test_meta_configs_backward_compatibility`** - Found in: `config.rs`
+- **`test_object_store_configs_backward_compatibility`** - Found in: `config.rs`
+- **`test_peek`** - Found in: `lru.rs`
+- **`test_peek_mut`** - Found in: `lru.rs`
+- **`test_prelude`** - Found in: `lib.rs`
+- **`test_put`** - Found in: `lru.rs`
+- **`test_reference_and_usage`** - Found in: `cache.rs`
+- **`test_release_stale_value`** - Found in: `cache.rs`
+- **`test_remove`** - Found in: `lru.rs`
+- **`test_unbounded`** - Found in: `lru.rs`
+- **`test_unbounded_with_hasher_in`** - Found in: `lru.rs`
+- **`test_update_referenced_key`** - Found in: `cache.rs`
+- **`test_utils`** - Found in: `lib.rs`
+- **`test_write_request_pending`** - Found in: `cache.rs`
+- **`then`** - Found in: `bitmap.rs`
+- **`then_some`** - Found in: `bitmap.rs`
+- **`thread_local`** - Found in: `lru.rs`
+- **`threshold`** - Found in: `config.rs`
+- **`threshold_auto`** - Found in: `config.rs`
+- **`throttle`** - Found in: `config.rs`
+- **`tick`** - Found in: `log.rs`
+- **`tikv_jemallocator`** - Found in: `jemalloc.rs`
+- **`time_travel_vacuum_interval_sec`** - Found in: `config.rs`
+- **`time_travel_version_cache_capacity`** - Found in: `config.rs`
+- **`timeout_ms`** - Found in: `config.rs`
+- **`to_bitmask`** - Found in: `bitmap.rs`
+- **`to_delete`** - Found in: `cache.rs`
+- **`to_owned`** - Found in: `cache.rs`, `config.rs`
+- **`to_protobuf`** - Found in: `bitmap.rs`
+- **`to_string`** - Found in: `config.rs`
+- **`tombstone_reclaim_ratio`** - Found in: `config.rs`
+- **`toml_doc`** - Found in: `config.rs`
+- **`tracing_subscriber`** - Found in: `log.rs`
+- **`trailing_zeros`** - Found in: `bitmap.rs`
+- **`trait_alias`** - Found in: `lib.rs`
+- **`trim`** - Found in: `config.rs`
+- **`truncate`** - Found in: `bitmap.rs`
+- **`trusted_len`** - Found in: `lib.rs`
+- **`try_alloc`** - Found in: `sequence.rs`
+- **`try_recv`** - Found in: `cache.rs`
+- **`try_recycle_handle_object`** - Found in: `cache.rs`
+- **`try_remove_cache_handle`** - Found in: `cache.rs`
+- **`ttl_reclaim`** - Found in: `config.rs`
+- **`type_alias_impl_trait`** - Found in: `lib.rs`
+- **`type_name`** - Found in: `config.rs`
+
+### U
+
+- **`UdfConfig`** - Found in: `config.rs`
+- **`Unified`** - Found in: `config.rs`
+- **`Unrecognized`** - Found in: `config.rs`
+- **`unbounded`** - Found in: `lru.rs`
+- **`unbounded_with_hasher_in`** - Found in: `lru.rs`
+- **`uninit`** - Found in: `lru.rs`
+- **`unique_executor_id`** - Found in: `operator.rs`
+- **`unique_executor_id_from_unique_operator_id`** - Found in: `operator.rs`
+- **`unique_operator_id`** - Found in: `operator.rs`
+- **`unique_user_stream_errors`** - Found in: `config.rs`
+- **`unit`** - Found in: `config.rs`
+- **`unref`** - Found in: `cache.rs`
+- **`unsafe_enable_strict_consistency`** - Found in: `config.rs`
+- **`unsafe_extreme_cache_size`** - Found in: `config.rs`
+- **`unsafe_stream_extreme_cache_size`** - Found in: `config.rs`
+- **`unused_extern_crates`** - Found in: `lib.rs`
+- **`unwrap`** - Found in: `log.rs`, `cache.rs`, `lru.rs`, `config.rs`, `bitmap.rs`
+- **`unwrap_or`** - Found in: `lib.rs`, `config.rs`, `bitmap.rs`
+- **`unwrap_or_default`** - Found in: `log.rs`
+- **`unwrap_or_else`** - Found in: `lib.rs`, `config.rs`
+- **`unwrap_unchecked`** - Found in: `cache.rs`, `lru.rs`
+- **`upload_attempt_timeout_ms`** - Found in: `config.rs`
+- **`upload_part`** - Found in: `config.rs`
+- **`upload_part_size`** - Found in: `config.rs`
+- **`upload_retry_attempts`** - Found in: `config.rs`
+- **`use_opendal`** - Found in: `config.rs`
+- **`usize_index`** - Found in: `bitmap.rs`
+- **`usize_offset`** - Found in: `bitmap.rs`
+
+### V
+
+- **`Vacant`** - Found in: `lru.rs`
+- **`ValueEnum`** - Found in: `config.rs`
+- **`vacuum_interval_sec`** - Found in: `config.rs`
+- **`vacuum_spin_interval_ms`** - Found in: `config.rs`
+- **`validate_lru_list`** - Found in: `cache.rs`
+- **`value`** - Found in: `lru.rs`, `config.rs`
+- **`value_mut`** - Found in: `lru.rs`
+- **`vec_len`** - Found in: `bitmap.rs`
+- **`vnode_count`** - Found in: `config.rs`
+- **`vnode_mapping`** - Found in: `lib.rs`
+
+### W
+
+- **`WaitPendingRequest`** - Found in: `cache.rs`
+- **`while`** - Found in: `config.rs`
+- **`window_capacity_ratio`** - Found in: `config.rs`
+- **`window_capacity_ratio_in_percent`** - Found in: `config.rs`
+- **`with`** - Found in: `lru.rs`
+- **`with_capacity`** - Found in: `cache.rs`, `bitmap.rs`
+- **`with_context`** - Found in: `config.rs`
+- **`with_event_listener`** - Found in: `cache.rs`
+- **`with_iops_counter`** - Found in: `config.rs`
+- **`with_max_level`** - Found in: `log.rs`
+- **`with_prefix`** - Found in: `config.rs`
+- **`with_read_iops`** - Found in: `config.rs`
+- **`with_read_throughput`** - Found in: `config.rs`
+- **`with_write_iops`** - Found in: `config.rs`
+- **`with_write_throughput`** - Found in: `config.rs`
+- **`worker_num`** - Found in: `config.rs`
+- **`worker_threads_num`** - Found in: `config.rs`
+- **`wrapping_neg`** - Found in: `bitmap.rs`
+- **`write_conflict_detection_enabled`** - Found in: `config.rs`
+- **`write_request`** - Found in: `cache.rs`
+
+### Y
+
+- **`yield_now`** - Found in: `cache.rs`
+
+### Z
+
+- **`ZeroOne`** - Found in: `range.rs`
+- **`ZipEqFast`** - Found in: `bitmap.rs`
+- **`zero`** - Found in: `range.rs`
+- **`zeroed`** - Found in: `bitmap.rs`
+- **`zeros`** - Found in: `bitmap.rs`
+- **`zip`** - Found in: `bitmap.rs`
+- **`zip_eq_fast`** - Found in: `bitmap.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

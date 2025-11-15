@@ -1,0 +1,1093 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1007
+
+## Keywords (A-Z)
+
+### A
+
+- **`AsHummock`** - Found in: `store_impl.rs`
+- **`AsMut`** - Found in: `store_impl.rs`
+- **`AsRef`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`AsReport`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`
+- **`acquire`** - Found in: `compaction_catalog_manager.rs`
+- **`add`** - Found in: `mem_table.rs`, `memory.rs`
+- **`add_val`** - Found in: `mem_table.rs`
+- **`all`** - Found in: `memory.rs`
+- **`all_sealed_epoch`** - Found in: `memory.rs`
+- **`all_table_ids`** - Found in: `compaction_catalog_manager.rs`
+- **`allocator_api`** - Found in: `lib.rs`
+- **`allow`** - Found in: `memory.rs`, `store_impl.rs`
+- **`and_then`** - Found in: `memory.rs`
+- **`any`** - Found in: `store_impl.rs`, `store.rs`
+- **`append_only`** - Found in: `compaction_catalog_manager.rs`
+- **`apply_batch`** - Found in: `memory.rs`
+- **`as_bytes`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`
+- **`as_hummock`** - Found in: `store_impl.rs`
+- **`as_mut`** - Found in: `memory.rs`, `store_impl.rs`
+- **`as_ref`** - Found in: `storage_value.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`as_report`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`
+- **`as_slice`** - Found in: `memory.rs`, `store.rs`
+- **`ascending`** - Found in: `compaction_catalog_manager.rs`
+- **`assert_eq`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`
+- **`assert_matches`** - Found in: `lib.rs`
+- **`assert_ne`** - Found in: `store.rs`
+- **`assert_result_eq`** - Found in: `store_impl.rs`
+- **`async_trait`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`await_tree`** - Found in: `store_impl.rs`
+- **`await_tree_config`** - Found in: `store_impl.rs`
+
+### B
+
+- **`BTreeMapRangeKv`** - Found in: `memory.rs`
+- **`Backup`** - Found in: `store.rs`
+- **`BatchQueryCommitted`** - Found in: `store.rs`
+- **`BitmapBuilder`** - Found in: `memory.rs`
+- **`BlockCacheEventListener`** - Found in: `store_impl.rs`
+- **`BloomFilter`** - Found in: `compaction_catalog_manager.rs`
+- **`BoxDynLocalStateStore`** - Found in: `store_impl.rs`
+- **`BoxDynStateStoreWriteVector`** - Found in: `store_impl.rs`
+- **`BoxFuture`** - Found in: `store_impl.rs`
+- **`BoxLocalStateStoreIterStream`** - Found in: `store_impl.rs`
+- **`BoxStateStoreIter`** - Found in: `store_impl.rs`
+- **`BoxStateStoreReadChangeLogIter`** - Found in: `store_impl.rs`
+- **`BoxStateStoreReadIter`** - Found in: `store_impl.rs`
+- **`BufMut`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`
+- **`BytesFullKey`** - Found in: `memory.rs`
+- **`BytesFullKeyRange`** - Found in: `memory.rs`
+- **`BytesMut`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`
+- **`back`** - Found in: `memory.rs`
+- **`backup_storage_directory`** - Found in: `opts.rs`
+- **`backup_storage_url`** - Found in: `opts.rs`
+- **`base_epoch`** - Found in: `store.rs`
+- **`batched_iter`** - Found in: `memory.rs`
+- **`block_cache`** - Found in: `store_impl.rs`
+- **`block_cache_capacity_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`block_cache_eviction_config`** - Found in: `opts.rs`, `store_impl.rs`
+- **`block_cache_shard_num`** - Found in: `opts.rs`, `store_impl.rs`
+- **`block_file_cache_flush_buffer_threshold_mb`** - Found in: `opts.rs`
+- **`block_size_kb`** - Found in: `opts.rs`
+- **`bloom_false_positive`** - Found in: `opts.rs`
+- **`bloom_filter`** - Found in: `store.rs`
+- **`bloom_filter_key_len`** - Found in: `compaction_catalog_manager.rs`
+- **`borrowed_box`** - Found in: `store_impl.rs`
+- **`bound_as_ref`** - Found in: `lib.rs`
+- **`boxed`** - Found in: `store_impl.rs`
+- **`btree_extract_if`** - Found in: `lib.rs`
+- **`btree_map`** - Found in: `mem_table.rs`
+- **`build`** - Found in: `store_impl.rs`
+- **`build_compaction_catalog_agent`** - Found in: `compaction_catalog_manager.rs`
+- **`build_remote_object_store`** - Found in: `store_impl.rs`
+- **`build_table_with_prefix_column_num`** - Found in: `compaction_catalog_manager.rs`
+- **`build_watermark_col_serde`** - Found in: `compaction_catalog_manager.rs`
+
+### C
+
+- **`CachePolicy`** - Found in: `store.rs`
+- **`ChangeLogIter`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`ChangeLogValue`** - Found in: `memory.rs`, `store.rs`
+- **`CheckOldValueEquality`** - Found in: `store.rs`
+- **`ColumnDesc`** - Found in: `compaction_catalog_manager.rs`
+- **`Committed`** - Found in: `store.rs`
+- **`CompactionCatalogAgent`** - Found in: `compaction_catalog_manager.rs`
+- **`CompactionCatalogAgentRef`** - Found in: `compaction_catalog_manager.rs`
+- **`CompactionCatalogManager`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`CompactionCatalogManagerRef`** - Found in: `compaction_catalog_manager.rs`
+- **`CompactorMetrics`** - Found in: `store_impl.rs`
+- **`ConsistentOldValue`** - Found in: `mem_table.rs`, `store.rs`
+- **`cache_policy`** - Found in: `store.rs`
+- **`cache_refill`** - Found in: `opts.rs`
+- **`cache_refill_concurrency`** - Found in: `opts.rs`
+- **`cache_refill_data_refill_levels`** - Found in: `opts.rs`
+- **`cache_refill_recent_filter_layers`** - Found in: `opts.rs`, `store_impl.rs`
+- **`cache_refill_recent_filter_rotate_interval_ms`** - Found in: `opts.rs`, `store_impl.rs`
+- **`cache_refill_threshold`** - Found in: `opts.rs`
+- **`cache_refill_timeout_ms`** - Found in: `opts.rs`
+- **`cache_refill_unit`** - Found in: `opts.rs`
+- **`capacity_mb`** - Found in: `opts.rs`
+- **`catalog_map`** - Found in: `compaction_catalog_manager.rs`
+- **`cdc_table_id`** - Found in: `compaction_catalog_manager.rs`
+- **`cfg`** - Found in: `lib.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`cfg_attr`** - Found in: `lib.rs`, `store_impl.rs`
+- **`change_log_value`** - Found in: `memory.rs`
+- **`change_value`** - Found in: `memory.rs`
+- **`check_available`** - Found in: `store_impl.rs`
+- **`check_compaction_result`** - Found in: `opts.rs`
+- **`check_data`** - Found in: `mem_table.rs`
+- **`check_old_value`** - Found in: `mem_table.rs`, `store.rs`
+- **`checked_add`** - Found in: `memory.rs`
+- **`clean_watermark_col_serde`** - Found in: `compaction_catalog_manager.rs`
+- **`clean_watermark_index_in_pk`** - Found in: `compaction_catalog_manager.rs`
+- **`cleaned_by_watermark`** - Found in: `compaction_catalog_manager.rs`
+- **`clear`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`clone`** - Found in: `opts.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`clone_from_ref`** - Found in: `store_impl.rs`
+- **`cloned`** - Found in: `compaction_catalog_manager.rs`
+- **`cmp`** - Found in: `memory.rs`
+- **`col_order`** - Found in: `compaction_catalog_manager.rs`
+- **`collect`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`collect_vec`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`
+- **`column`** - Found in: `compaction_catalog_manager.rs`
+- **`column_count`** - Found in: `compaction_catalog_manager.rs`
+- **`column_desc`** - Found in: `compaction_catalog_manager.rs`
+- **`column_idx`** - Found in: `compaction_catalog_manager.rs`
+- **`column_index`** - Found in: `compaction_catalog_manager.rs`
+- **`compact_iter_recreate_timeout_ms`** - Found in: `opts.rs`
+- **`compaction_catalog_manager`** - Found in: `lib.rs`, `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`compaction_catalog_manager_ref`** - Found in: `store_impl.rs`
+- **`compaction_group`** - Found in: `compaction_catalog_manager.rs`
+- **`compactor_concurrent_uploading_sst_count`** - Found in: `opts.rs`
+- **`compactor_fast_max_compact_delete_ratio`** - Found in: `opts.rs`
+- **`compactor_fast_max_compact_task_size`** - Found in: `opts.rs`
+- **`compactor_iter_max_io_retry_times`** - Found in: `opts.rs`
+- **`compactor_max_overlap_sst_count`** - Found in: `opts.rs`
+- **`compactor_max_preload_meta_file_count`** - Found in: `opts.rs`
+- **`compactor_max_sst_key_count`** - Found in: `opts.rs`
+- **`compactor_max_sst_size`** - Found in: `opts.rs`
+- **`compactor_max_task_multiplier`** - Found in: `opts.rs`
+- **`compactor_memory_limit_mb`** - Found in: `opts.rs`
+- **`compactor_metrics`** - Found in: `store_impl.rs`
+- **`concat`** - Found in: `compaction_catalog_manager.rs`
+- **`contains`** - Found in: `memory.rs`
+- **`copy_from_slice`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`copy_into`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`coverage_attribute`** - Found in: `lib.rs`
+- **`create_dir_all`** - Found in: `memory.rs`
+- **`create_type`** - Found in: `compaction_catalog_manager.rs`
+- **`created_at_cluster_version`** - Found in: `compaction_catalog_manager.rs`
+- **`created_at_epoch`** - Found in: `compaction_catalog_manager.rs`
+- **`curr_epoch`** - Found in: `memory.rs`
+- **`custom_test_frameworks`** - Found in: `lib.rs`
+
+### D
+
+- **`DataType`** - Found in: `compaction_catalog_manager.rs`
+- **`Delete`** - Found in: `mem_table.rs`, `memory.rs`, `store.rs`
+- **`DerefMut`** - Found in: `store_impl.rs`
+- **`DeserializeRow`** - Found in: `error.rs`
+- **`DirectFsDeviceOptions`** - Found in: `store_impl.rs`
+- **`Direction`** - Found in: `mem_table.rs`
+- **`DistanceMeasurement`** - Found in: `store.rs`
+- **`Dummy`** - Found in: `compaction_catalog_manager.rs`
+- **`DummyFilterKeyExtractor`** - Found in: `compaction_catalog_manager.rs`
+- **`DynLocalStateStore`** - Found in: `store_impl.rs`
+- **`DynStateStore`** - Found in: `store_impl.rs`
+- **`DynStateStoreExt`** - Found in: `store_impl.rs`
+- **`DynStateStoreGet`** - Found in: `store_impl.rs`
+- **`DynStateStoreIter`** - Found in: `store_impl.rs`
+- **`DynStateStoreRead`** - Found in: `store_impl.rs`
+- **`DynStateStoreReadLog`** - Found in: `store_impl.rs`
+- **`DynStateStoreReadSnapshot`** - Found in: `store_impl.rs`
+- **`DynStateStoreReadVector`** - Found in: `store_impl.rs`
+- **`DynStateStoreWriteEpochControl`** - Found in: `store_impl.rs`
+- **`DynStateStoreWriteVector`** - Found in: `store_impl.rs`
+- **`data_directory`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache`** - Found in: `opts.rs`
+- **`data_file_cache_capacity_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_compression`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_dir`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_fifo_probation_ratio`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_file_capacity_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_flush_buffer_threshold_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_flushers`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_indexer_shards`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_reclaimers`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_recover_concurrency`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_recover_mode`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_runtime_config`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_file_cache_throttle`** - Found in: `opts.rs`, `store_impl.rs`
+- **`data_refill_levels`** - Found in: `opts.rs`
+- **`data_type`** - Found in: `compaction_catalog_manager.rs`
+- **`data_types`** - Found in: `compaction_catalog_manager.rs`
+- **`database_id`** - Found in: `compaction_catalog_manager.rs`
+- **`dead_code`** - Found in: `store_impl.rs`
+- **`debug_assertions`** - Found in: `store_impl.rs`
+- **`debug_fmt`** - Found in: `mem_table.rs`
+- **`debug_struct`** - Found in: `store.rs`
+- **`decode`** - Found in: `memory.rs`, `store.rs`
+- **`decode_reverse_epoch`** - Found in: `memory.rs`
+- **`default`** - Found in: `opts.rs`, `compaction_catalog_manager.rs`, `memory.rs`, `store_impl.rs`
+- **`del_range`** - Found in: `memory.rs`
+- **`delete`** - Found in: `panic_store.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`delete_keys`** - Found in: `memory.rs`
+- **`delete_ranges`** - Found in: `memory.rs`
+- **`dependent_relations`** - Found in: `compaction_catalog_manager.rs`
+- **`deref`** - Found in: `store_impl.rs`
+- **`deref_mut`** - Found in: `store_impl.rs`
+- **`derive`** - Found in: `opts.rs`, `storage_value.rs`, `panic_store.rs`, `compaction_catalog_manager.rs`, `mem_table.rs` (and 4 more)
+- **`deserialize`** - Found in: `mem_table.rs`
+- **`deserialize_prefix_len`** - Found in: `compaction_catalog_manager.rs`
+- **`disable_remote_compactor`** - Found in: `opts.rs`
+- **`dispatch_measurement`** - Found in: `memory.rs`
+- **`dispatch_state_store`** - Found in: `store_impl.rs`
+- **`dist_key_in_pk`** - Found in: `compaction_catalog_manager.rs`
+- **`distribution_key`** - Found in: `compaction_catalog_manager.rs`
+- **`dml_fragment_id`** - Found in: `compaction_catalog_manager.rs`
+- **`do_delete_sanity_check`** - Found in: `memory.rs`
+- **`do_insert_sanity_check`** - Found in: `memory.rs`
+- **`do_update_sanity_check`** - Found in: `memory.rs`
+- **`drain`** - Found in: `mem_table.rs`, `memory.rs`
+- **`drop`** - Found in: `mem_table.rs`
+- **`dummy`** - Found in: `compaction_catalog_manager.rs`
+- **`dummy_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`dummy_vnode`** - Found in: `compaction_catalog_manager.rs`
+- **`dyn_state_store`** - Found in: `store_impl.rs`
+
+### E
+
+- **`ElasticDiskCache`** - Found in: `store_impl.rs`
+- **`EnumAsInner`** - Found in: `store_impl.rs`
+- **`Epoch`** - Found in: `store.rs`
+- **`EpochExt`** - Found in: `mem_table.rs`
+- **`EpochPair`** - Found in: `memory.rs`, `store.rs`
+- **`EpochWithGap`** - Found in: `mem_table.rs`, `memory.rs`
+- **`Err`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`ErrorKind`** - Found in: `error.rs`
+- **`EstimateSize`** - Found in: `mem_table.rs`
+- **`EvictionConfig`** - Found in: `opts.rs`
+- **`Excluded`** - Found in: `memory.rs`
+- **`early_epoch`** - Found in: `mem_table.rs`
+- **`enable_fast_compaction`** - Found in: `opts.rs`
+- **`encode`** - Found in: `memory.rs`
+- **`encode_reverse_epoch`** - Found in: `memory.rs`
+- **`encode_to_vec`** - Found in: `store.rs`
+- **`encoded_key`** - Found in: `memory.rs`
+- **`end_bound`** - Found in: `memory.rs`
+- **`end_position`** - Found in: `compaction_catalog_manager.rs`
+- **`entry`** - Found in: `mem_table.rs`, `memory.rs`
+- **`enum_as_inner`** - Found in: `store_impl.rs`
+- **`enum_variant_names`** - Found in: `store_impl.rs`
+- **`env_var`** - Found in: `store_impl.rs`
+- **`env_var_is_true`** - Found in: `store_impl.rs`
+- **`epoch`** - Found in: `memory.rs`
+- **`epoch_range`** - Found in: `store_impl.rs`, `store.rs`
+- **`epoch_with_gap`** - Found in: `mem_table.rs`, `memory.rs`, `store_impl.rs`
+- **`erased`** - Found in: `store_impl.rs`
+- **`error`** - Found in: `mem_table.rs`, `error.rs`
+- **`error_generic_member_access`** - Found in: `lib.rs`
+- **`estimate_size`** - Found in: `store_impl.rs`
+- **`exact_size_is_empty`** - Found in: `lib.rs`
+- **`excluded_short_full_key`** - Found in: `memory.rs`
+- **`excluded_short_table_key`** - Found in: `memory.rs`
+- **`expect`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`expected_key`** - Found in: `mem_table.rs`
+- **`expected_value`** - Found in: `mem_table.rs`
+- **`extend`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`extend_from_slice`** - Found in: `memory.rs`
+- **`extract`** - Found in: `compaction_catalog_manager.rs`
+- **`extract_storage_memory_config`** - Found in: `opts.rs`
+
+### F
+
+- **`FIXME`** - Found in: `store_impl.rs`
+- **`FakeRemoteTableAccessor`** - Found in: `compaction_catalog_manager.rs`
+- **`FastCompactorRunner`** - Found in: `opts.rs`
+- **`FifoPicker`** - Found in: `store_impl.rs`
+- **`FilterKeyExtractor`** - Found in: `compaction_catalog_manager.rs`
+- **`FilterKeyExtractorImpl`** - Found in: `compaction_catalog_manager.rs`
+- **`FixedLength`** - Found in: `compaction_catalog_manager.rs`
+- **`FixedLengthFilterKeyExtractor`** - Found in: `compaction_catalog_manager.rs`
+- **`FlushedSnapshotReader`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`FnOnce`** - Found in: `store.rs`
+- **`FromRustIterator`** - Found in: `mem_table.rs`
+- **`FromStreamStateStoreIter`** - Found in: `memory.rs`, `store.rs`
+- **`FullKey`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`FullKeyFilterKeyExtractor`** - Found in: `compaction_catalog_manager.rs`
+- **`FusedStateStoreIter`** - Found in: `store.rs`
+- **`FutureExt`** - Found in: `store_impl.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`field`** - Found in: `store.rs`
+- **`fifo_probation_ratio`** - Found in: `opts.rs`
+- **`file_capacity_mb`** - Found in: `opts.rs`
+- **`filter`** - Found in: `memory.rs`
+- **`filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`filter_key_extractor_manager`** - Found in: `compaction_catalog_manager.rs`
+- **`finish`** - Found in: `memory.rs`, `store.rs`
+- **`fixed_length`** - Found in: `compaction_catalog_manager.rs`
+- **`flat_map`** - Found in: `memory.rs`
+- **`flatten`** - Found in: `memory.rs`
+- **`flush`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`fmt`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`, `store.rs`
+- **`for`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`
+- **`for_all_filter_key_extractor_variants`** - Found in: `compaction_catalog_manager.rs`
+- **`for_large_query`** - Found in: `store.rs`
+- **`for_test`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`foyer_error`** - Found in: `store_impl.rs`
+- **`fragment_id`** - Found in: `compaction_catalog_manager.rs`
+- **`freeze`** - Found in: `mem_table.rs`
+- **`from`** - Found in: `opts.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store.rs`
+- **`from_be_bytes`** - Found in: `memory.rs`
+- **`from_bool_slice`** - Found in: `memory.rs`
+- **`from_coroutine`** - Found in: `store.rs`
+- **`from_index`** - Found in: `compaction_catalog_manager.rs`
+- **`from_millis`** - Found in: `store_impl.rs`
+- **`from_protobuf`** - Found in: `compaction_catalog_manager.rs`
+- **`from_table`** - Found in: `compaction_catalog_manager.rs`
+- **`from_utf8`** - Found in: `mem_table.rs`
+- **`front`** - Found in: `memory.rs`
+- **`full_key`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`full_key_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`full_key_range`** - Found in: `store.rs`
+- **`full_key_ref_bound`** - Found in: `memory.rs`
+- **`fused`** - Found in: `store.rs`
+- **`futures_async_stream`** - Found in: `store.rs`
+
+### G
+
+- **`gen_min_epoch`** - Found in: `store.rs`
+- **`get`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`
+- **`get_epoch`** - Found in: `memory.rs`
+- **`get_existing_table_ids`** - Found in: `compaction_catalog_manager.rs`
+- **`get_inner`** - Found in: `store_impl.rs`
+- **`get_key`** - Found in: `mem_table.rs`
+- **`get_keyed_row`** - Found in: `store_impl.rs`
+- **`get_keyed_row_impl`** - Found in: `memory.rs`
+- **`get_mut`** - Found in: `mem_table.rs`, `memory.rs`
+- **`get_mut_unchecked`** - Found in: `lib.rs`
+- **`get_order_type`** - Found in: `compaction_catalog_manager.rs`
+- **`get_pk`** - Found in: `compaction_catalog_manager.rs`
+- **`get_read_prefix_len_hint`** - Found in: `compaction_catalog_manager.rs`
+- **`get_table_id`** - Found in: `compaction_catalog_manager.rs`
+- **`get_table_watermark`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`get_tables`** - Found in: `compaction_catalog_manager.rs`
+- **`greater_table_id`** - Found in: `mem_table.rs`
+
+### H
+
+- **`HashMap`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`HashSet`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`Hummock`** - Found in: `error.rs`
+- **`HummockEpoch`** - Found in: `memory.rs`, `store_impl.rs`
+- **`HummockError`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`, `error.rs`, `store_impl.rs`
+- **`HummockIterator`** - Found in: `mem_table.rs`
+- **`HummockReadEpoch`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`HummockResult`** - Found in: `compaction_catalog_manager.rs`
+- **`HummockSstableObjectId`** - Found in: `store_impl.rs`
+- **`HummockStateStore`** - Found in: `store_impl.rs`
+- **`HummockStateStoreMetrics`** - Found in: `store_impl.rs`
+- **`HummockStateStoreType`** - Found in: `store_impl.rs`
+- **`HummockStorage`** - Found in: `store_impl.rs`
+- **`HummockStorageType`** - Found in: `store_impl.rs`
+- **`HummockValue`** - Found in: `mem_table.rs`
+- **`HybridCacheBuilder`** - Found in: `store_impl.rs`
+- **`handle_pk_conflict_behavior`** - Found in: `compaction_catalog_manager.rs`
+- **`hummock`** - Found in: `store_impl.rs`
+- **`hummock_meta_client`** - Found in: `store_impl.rs`
+
+### I
+
+- **`ImmId`** - Found in: `mem_table.rs`
+- **`ImmutableMemtable`** - Found in: `mem_table.rs`
+- **`InMemVectorStore`** - Found in: `memory.rs`
+- **`Included`** - Found in: `mem_table.rs`, `memory.rs`
+- **`InconsistentOperation`** - Found in: `mem_table.rs`
+- **`InitOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`Insert`** - Found in: `mem_table.rs`, `memory.rs`, `store.rs`
+- **`Int64`** - Found in: `compaction_catalog_manager.rs`
+- **`Internal`** - Found in: `compaction_catalog_manager.rs`
+- **`IntoIter`** - Found in: `memory.rs`
+- **`ItemRef`** - Found in: `panic_store.rs`, `store_impl.rs`, `store.rs`
+- **`ItemStream`** - Found in: `store.rs`
+- **`Iter`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`IterItem`** - Found in: `panic_store.rs`, `store_impl.rs`, `store.rs`
+- **`Iterable`** - Found in: `mem_table.rs`
+- **`id_to_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`impl_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`impl_trait_in_assoc_type`** - Found in: `lib.rs`
+- **`in_memory`** - Found in: `store_impl.rs`
+- **`included_long_full_key`** - Found in: `memory.rs`
+- **`included_long_table_key`** - Found in: `memory.rs`
+- **`incoming_sinks`** - Found in: `compaction_catalog_manager.rs`
+- **`index`** - Found in: `compaction_catalog_manager.rs`
+- **`indexer_shards`** - Found in: `opts.rs`
+- **`ingest_batch`** - Found in: `memory.rs`
+- **`ingest_vectors`** - Found in: `memory.rs`
+- **`init`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`init_epoch`** - Found in: `memory.rs`
+- **`initialized_at_cluster_version`** - Found in: `compaction_catalog_manager.rs`
+- **`initialized_at_epoch`** - Found in: `compaction_catalog_manager.rs`
+- **`inner`** - Found in: `store_impl.rs`
+- **`inner_range`** - Found in: `memory.rs`
+- **`insert`** - Found in: `panic_store.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`insert_rate_limit_mb`** - Found in: `opts.rs`
+- **`into`** - Found in: `opts.rs`, `storage_value.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs` (and 1 more)
+- **`into_bytes`** - Found in: `memory.rs`
+- **`into_iter`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`into_op_value_iter`** - Found in: `store.rs`
+- **`into_owned`** - Found in: `compaction_catalog_manager.rs`
+- **`into_parts`** - Found in: `mem_table.rs`, `memory.rs`
+- **`into_path`** - Found in: `memory.rs`
+- **`into_stream`** - Found in: `memory.rs`, `store.rs`
+- **`into_stream_inner`** - Found in: `store.rs`
+- **`into_traced_read_options`** - Found in: `store.rs`
+- **`is_ascending`** - Found in: `store.rs`
+- **`is_dirty`** - Found in: `mem_table.rs`, `memory.rs`
+- **`is_empty`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`
+- **`is_err`** - Found in: `compaction_catalog_manager.rs`
+- **`is_hidden`** - Found in: `compaction_catalog_manager.rs`
+- **`is_inclusive_epoch`** - Found in: `memory.rs`
+- **`is_log_store`** - Found in: `mem_table.rs`, `store.rs`
+- **`is_non_pk_prefix`** - Found in: `store.rs`
+- **`is_none`** - Found in: `opts.rs`, `storage_value.rs`, `memory.rs`
+- **`is_replicated`** - Found in: `memory.rs`, `store.rs`
+- **`is_set`** - Found in: `memory.rs`
+- **`is_some`** - Found in: `storage_value.rs`
+- **`is_valid`** - Found in: `mem_table.rs`
+- **`item_buffer`** - Found in: `memory.rs`, `store.rs`
+- **`iter`** - Found in: `panic_store.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`iter_from_coroutine`** - Found in: `lib.rs`
+- **`iter_impl`** - Found in: `memory.rs`
+- **`iter_key`** - Found in: `memory.rs`
+- **`iter_log`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`iter_ones`** - Found in: `memory.rs`
+- **`iter_value`** - Found in: `memory.rs`
+- **`iter_vnodes`** - Found in: `memory.rs`
+- **`iterator_test_table_key_of`** - Found in: `memory.rs`
+- **`iterator_test_value_of`** - Found in: `memory.rs`
+
+### J
+
+- **`job_id`** - Found in: `compaction_catalog_manager.rs`
+- **`join`** - Found in: `compaction_catalog_manager.rs`
+
+### K
+
+- **`KeyOp`** - Found in: `mem_table.rs`, `memory.rs`
+- **`KeyValueFn`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`KvSize`** - Found in: `mem_table.rs`
+- **`key`** - Found in: `mem_table.rs`
+- **`key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`key_idx`** - Found in: `memory.rs`
+- **`key_len`** - Found in: `mem_table.rs`
+- **`key_op`** - Found in: `mem_table.rs`, `memory.rs`
+- **`key_part`** - Found in: `mem_table.rs`
+- **`key_range`** - Found in: `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`keys`** - Found in: `compaction_catalog_manager.rs`
+- **`kv_pairs`** - Found in: `memory.rs`
+- **`kv_size`** - Found in: `mem_table.rs`
+
+### L
+
+- **`LargeEngineOptions`** - Found in: `store_impl.rs`
+- **`LazyLock`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`Local`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`LocalStateStore`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`last`** - Found in: `memory.rs`
+- **`last_key`** - Found in: `memory.rs`
+- **`last_user_key`** - Found in: `memory.rs`
+- **`later_epoch`** - Found in: `mem_table.rs`
+- **`latest_sealed_epoch`** - Found in: `memory.rs`
+- **`left_encoded`** - Found in: `memory.rs`
+- **`left_full_key`** - Found in: `memory.rs`
+- **`left_table_key`** - Found in: `memory.rs`
+- **`len`** - Found in: `storage_value.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`
+- **`let`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store.rs`
+- **`let_chains`** - Found in: `lib.rs`
+- **`list_tables`** - Found in: `compaction_catalog_manager.rs`
+- **`lock`** - Found in: `memory.rs`
+
+### M
+
+- **`MeasureDistanceBuilder`** - Found in: `memory.rs`
+- **`MeasurementType`** - Found in: `memory.rs`
+- **`MemTable`** - Found in: `mem_table.rs`, `memory.rs`, `error.rs`
+- **`MemTableError`** - Found in: `mem_table.rs`, `error.rs`
+- **`MemTableHummockIterator`** - Found in: `mem_table.rs`
+- **`MemTableHummockRevIterator`** - Found in: `mem_table.rs`
+- **`MemTableIteratorBuilder`** - Found in: `mem_table.rs`
+- **`MemTableRevIteratorBuilder`** - Found in: `mem_table.rs`
+- **`MemTableStore`** - Found in: `mem_table.rs`
+- **`MemoryStateStore`** - Found in: `memory.rs`, `store_impl.rs`
+- **`MemoryStateStoreType`** - Found in: `store_impl.rs`
+- **`MetaClient`** - Found in: `compaction_catalog_manager.rs`
+- **`Monitored`** - Found in: `store_impl.rs`
+- **`MonitoredHummockMetaClient`** - Found in: `store_impl.rs`
+- **`MonitoredStateStore`** - Found in: `store_impl.rs`, `store.rs`
+- **`MonitoredStorageMetrics`** - Found in: `store_impl.rs`, `store.rs`
+- **`MrCroxx`** - Found in: `store_impl.rs`
+- **`Multi`** - Found in: `compaction_catalog_manager.rs`
+- **`MultiFilterKeyExtractor`** - Found in: `compaction_catalog_manager.rs`
+- **`macro_export`** - Found in: `store_impl.rs`
+- **`macro_rules`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`macro_use`** - Found in: `lib.rs`
+- **`make_key`** - Found in: `memory.rs`
+- **`make_value`** - Found in: `memory.rs`
+- **`manual_async_fn`** - Found in: `store_impl.rs`
+- **`map`** - Found in: `storage_value.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`map_err`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`map_to_hummock_value`** - Found in: `mem_table.rs`
+- **`match`** - Found in: `memory.rs`, `store_impl.rs`
+- **`max_cached_recent_versions_number`** - Found in: `opts.rs`
+- **`max_concurrent_compaction_task_number`** - Found in: `opts.rs`
+- **`max_epoch`** - Found in: `memory.rs`
+- **`max_prefetch_block_number`** - Found in: `opts.rs`, `store_impl.rs`
+- **`max_preload_io_retry_times`** - Found in: `opts.rs`
+- **`max_preload_wait_time_mill`** - Found in: `opts.rs`
+- **`max_version_pinning_duration_sec`** - Found in: `opts.rs`
+- **`may_dynamic_dispatch`** - Found in: `store_impl.rs`
+- **`may_verify`** - Found in: `store_impl.rs`
+- **`maybe_uninit_array_assume_init`** - Found in: `lib.rs`
+- **`maybe_vnode_count`** - Found in: `compaction_catalog_manager.rs`
+- **`mem_table`** - Found in: `lib.rs`, `mem_table.rs`, `memory.rs`, `error.rs`
+- **`mem_table_spill_threshold`** - Found in: `opts.rs`
+- **`memory`** - Found in: `store_impl.rs`
+- **`merge_stream`** - Found in: `memory.rs`
+- **`meta_cache`** - Found in: `store_impl.rs`
+- **`meta_cache_capacity_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_cache_eviction_config`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_cache_shard_num`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_client`** - Found in: `compaction_catalog_manager.rs`
+- **`meta_file_cache`** - Found in: `opts.rs`
+- **`meta_file_cache_capacity_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_compression`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_dir`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_fifo_probation_ratio`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_file_capacity_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_flush_buffer_threshold_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_flushers`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_indexer_shards`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_reclaimers`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_recover_concurrency`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_recover_mode`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_runtime_config`** - Found in: `opts.rs`, `store_impl.rs`
+- **`meta_file_cache_throttle`** - Found in: `opts.rs`, `store_impl.rs`
+- **`min_epoch`** - Found in: `memory.rs`
+- **`min_sst_size_for_streaming_upload`** - Found in: `opts.rs`
+- **`min_sstable_size_mb`** - Found in: `opts.rs`
+- **`monitored`** - Found in: `store_impl.rs`, `store.rs`
+- **`multi_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`mutable_key_type`** - Found in: `memory.rs`
+
+### N
+
+- **`NearestBuilder`** - Found in: `memory.rs`
+- **`NewLocalOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`NewReadSnapshotOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`NewVectorWriterOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`NextEpochOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`NoWait`** - Found in: `store.rs`
+- **`NonPkPrefix`** - Found in: `store.rs`
+- **`named`** - Found in: `compaction_catalog_manager.rs`
+- **`nearest`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`nearest_impl`** - Found in: `memory.rs`
+- **`new`** - Found in: `storage_value.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`new_delete`** - Found in: `storage_value.rs`, `memory.rs`
+- **`new_epoch`** - Found in: `store.rs`
+- **`new_flushed_snapshot_reader`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`new_from_epoch`** - Found in: `mem_table.rs`, `memory.rs`
+- **`new_global`** - Found in: `store_impl.rs`
+- **`new_in`** - Found in: `memory.rs`
+- **`new_level`** - Found in: `store.rs`
+- **`new_local`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`new_op`** - Found in: `mem_table.rs`
+- **`new_put`** - Found in: `storage_value.rs`, `memory.rs`
+- **`new_read_snapshot`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`new_read_snapshot_impl`** - Found in: `memory.rs`
+- **`new_replicated`** - Found in: `store.rs`
+- **`new_temp`** - Found in: `memory.rs`, `store_impl.rs`
+- **`new_val`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`new_value`** - Found in: `mem_table.rs`, `memory.rs`, `store.rs`
+- **`new_value_iter`** - Found in: `memory.rs`
+- **`new_value_key`** - Found in: `memory.rs`
+- **`new_vector_writer`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`new_with_gap_epoch`** - Found in: `memory.rs`
+- **`newtype`** - Found in: `error.rs`
+- **`next`** - Found in: `mem_table.rs`, `memory.rs`
+- **`next_epoch`** - Found in: `panic_store.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`next_epochs`** - Found in: `memory.rs`
+- **`next_inner`** - Found in: `memory.rs`
+- **`next_table_id`** - Found in: `memory.rs`
+- **`not`** - Found in: `memory.rs`, `store_impl.rs`
+- **`notification_client`** - Found in: `store_impl.rs`
+- **`nulls_are`** - Found in: `compaction_catalog_manager.rs`
+- **`num_to_bytes`** - Found in: `memory.rs`
+- **`num_to_full_key`** - Found in: `memory.rs`
+
+### O
+
+- **`ObjectStoreConfig`** - Found in: `opts.rs`
+- **`ObjectStoreMetrics`** - Found in: `store_impl.rs`
+- **`Occupied`** - Found in: `mem_table.rs`
+- **`OnNearestItem`** - Found in: `store.rs`
+- **`OnNearestItemFn`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`OpConsistencyLevel`** - Found in: `mem_table.rs`, `memory.rs`, `store.rs`
+- **`OrderType`** - Found in: `compaction_catalog_manager.rs`
+- **`OrderedRowSerde`** - Found in: `compaction_catalog_manager.rs`
+- **`OwnedRow`** - Found in: `compaction_catalog_manager.rs`
+- **`object_store`** - Found in: `opts.rs`, `store_impl.rs`
+- **`object_store_config`** - Found in: `opts.rs`, `store_impl.rs`
+- **`object_store_metrics`** - Found in: `store_impl.rs`
+- **`old_op`** - Found in: `mem_table.rs`
+- **`old_op_new_value`** - Found in: `mem_table.rs`
+- **`old_op_old_value`** - Found in: `mem_table.rs`
+- **`old_val`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`old_value`** - Found in: `mem_table.rs`, `memory.rs`, `store.rs`
+- **`old_value_iter`** - Found in: `memory.rs`
+- **`old_value_key`** - Found in: `memory.rs`
+- **`on_key_value`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`on_key_value_fn`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`on_nearest_item_fn`** - Found in: `memory.rs`, `store_impl.rs`, `store.rs`
+- **`ones`** - Found in: `store.rs`
+- **`op_consistency_level`** - Found in: `mem_table.rs`, `memory.rs`, `store.rs`
+- **`opaque_type`** - Found in: `store_impl.rs`
+- **`open`** - Found in: `memory.rs`
+- **`optional_associated_source_id`** - Found in: `compaction_catalog_manager.rs`
+- **`or_default`** - Found in: `memory.rs`
+- **`or_insert_with`** - Found in: `memory.rs`
+- **`order_type`** - Found in: `compaction_catalog_manager.rs`
+- **`order_types`** - Found in: `compaction_catalog_manager.rs`
+- **`ordered_test_data`** - Found in: `mem_table.rs`
+- **`other`** - Found in: `compaction_catalog_manager.rs`
+- **`output_key`** - Found in: `compaction_catalog_manager.rs`
+
+### P
+
+- **`PanicStateStore`** - Found in: `panic_store.rs`
+- **`PanicStateStoreIter`** - Found in: `panic_store.rs`
+- **`PartialEq`** - Found in: `storage_value.rs`, `store_impl.rs`, `store.rs`
+- **`PbColumnCatalog`** - Found in: `compaction_catalog_manager.rs`
+- **`PbColumnOrder`** - Found in: `compaction_catalog_manager.rs`
+- **`PbCreateType`** - Found in: `compaction_catalog_manager.rs`
+- **`PbDirection`** - Found in: `compaction_catalog_manager.rs`
+- **`PbEngine`** - Found in: `compaction_catalog_manager.rs`
+- **`PbNullsAre`** - Found in: `compaction_catalog_manager.rs`
+- **`PbOrderType`** - Found in: `compaction_catalog_manager.rs`
+- **`PbStreamJobStatus`** - Found in: `compaction_catalog_manager.rs`
+- **`PbTable`** - Found in: `compaction_catalog_manager.rs`
+- **`PbVnodeWatermark`** - Found in: `store.rs`
+- **`PhantomData`** - Found in: `panic_store.rs`, `store_impl.rs`, `store.rs`
+- **`PkPrefix`** - Found in: `store.rs`
+- **`PrefetchOptions`** - Found in: `store.rs`
+- **`PrometheusMetricsRegistry`** - Found in: `store_impl.rs`
+- **`Put`** - Found in: `mem_table.rs`
+- **`panic_store`** - Found in: `lib.rs`
+- **`parallel_compact_size_mb`** - Found in: `opts.rs`
+- **`parking_lot`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`pb_watermark`** - Found in: `store.rs`
+- **`pin`** - Found in: `memory.rs`
+- **`pk_data_types`** - Found in: `compaction_catalog_manager.rs`
+- **`pk_indices`** - Found in: `compaction_catalog_manager.rs`
+- **`pk_order_types`** - Found in: `compaction_catalog_manager.rs`
+- **`pk_prefix_len`** - Found in: `compaction_catalog_manager.rs`
+- **`pk_prefix_serde`** - Found in: `compaction_catalog_manager.rs`
+- **`pk_prefix_watermark`** - Found in: `compaction_catalog_manager.rs`
+- **`pk_serde`** - Found in: `compaction_catalog_manager.rs`
+- **`plan_common`** - Found in: `compaction_catalog_manager.rs`
+- **`pop_back`** - Found in: `memory.rs`
+- **`pop_first`** - Found in: `memory.rs`
+- **`pop_front`** - Found in: `memory.rs`
+- **`prefetch_buffer_capacity`** - Found in: `store_impl.rs`
+- **`prefetch_buffer_capacity_mb`** - Found in: `opts.rs`, `store_impl.rs`
+- **`prefetch_for_large_range_scan`** - Found in: `store.rs`
+- **`prefetch_for_small_range_scan`** - Found in: `store.rs`
+- **`prefetch_options`** - Found in: `store.rs`
+- **`prefix_bloom_filter`** - Found in: `compaction_catalog_manager.rs`
+- **`prefix_cache`** - Found in: `compaction_catalog_manager.rs`
+- **`prefix_hint`** - Found in: `store.rs`
+- **`prefix_key`** - Found in: `compaction_catalog_manager.rs`
+- **`prefixed_range_with_vnode`** - Found in: `memory.rs`
+- **`prev_epoch`** - Found in: `mem_table.rs`, `memory.rs`
+- **`prev_latest_sealed_epoch`** - Found in: `memory.rs`
+- **`proc_macro_hygiene`** - Found in: `lib.rs`
+- **`prost_table`** - Found in: `compaction_catalog_manager.rs`
+- **`pub`** - Found in: `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`pure_epoch`** - Found in: `memory.rs`, `store_impl.rs`
+- **`push`** - Found in: `memory.rs`
+- **`push_front`** - Found in: `memory.rs`
+- **`put`** - Found in: `mem_table.rs`
+- **`put_u32`** - Found in: `compaction_catalog_manager.rs`
+
+### R
+
+- **`RangeBounds`** - Found in: `mem_table.rs`, `memory.rs`
+- **`RangeKv`** - Found in: `memory.rs`
+- **`RangeKvLocalStateStore`** - Found in: `memory.rs`
+- **`RangeKvStateStore`** - Found in: `memory.rs`
+- **`RangeKvStateStoreChangeLogIter`** - Found in: `memory.rs`
+- **`RangeKvStateStoreIter`** - Found in: `memory.rs`
+- **`RangeKvStateStoreReadSnapshot`** - Found in: `memory.rs`
+- **`RangeKvStateStoreRevIter`** - Found in: `memory.rs`
+- **`ReadLogOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`ReadOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`ReadSnapshot`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`ReadVersions`** - Found in: `store.rs`
+- **`RecentFilter`** - Found in: `store_impl.rs`
+- **`RecoverMode`** - Found in: `opts.rs`
+- **`RemoteTableAccessor`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`ReportDebug`** - Found in: `error.rs`
+- **`Result`** - Found in: `mem_table.rs`
+- **`RevIter`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`RewindIter`** - Found in: `mem_table.rs`
+- **`RisingWave`** - Found in: `opts.rs`, `storage_value.rs`, `lib.rs`, `panic_store.rs`, `compaction_catalog_manager.rs` (and 5 more)
+- **`RpcError`** - Found in: `compaction_catalog_manager.rs`
+- **`RpcNotificationClient`** - Found in: `store_impl.rs`
+- **`RpcResult`** - Found in: `compaction_catalog_manager.rs`
+- **`RuntimeOptions`** - Found in: `opts.rs`
+- **`RustIteratorBuilder`** - Found in: `mem_table.rs`
+- **`RwConfig`** - Found in: `opts.rs`
+- **`RwLock`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`rand_bound`** - Found in: `memory.rs`
+- **`random_range`** - Found in: `mem_table.rs`, `memory.rs`
+- **`range`** - Found in: `mem_table.rs`, `memory.rs`
+- **`range_bounds`** - Found in: `memory.rs`
+- **`raw`** - Found in: `store_impl.rs`
+- **`read`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`read_committed`** - Found in: `store.rs`
+- **`read_epoch`** - Found in: `store_impl.rs`
+- **`read_options`** - Found in: `store_impl.rs`, `store.rs`
+- **`read_pattern_prefix_column`** - Found in: `compaction_catalog_manager.rs`
+- **`read_prefix_len`** - Found in: `compaction_catalog_manager.rs`
+- **`read_prefix_len_hint`** - Found in: `compaction_catalog_manager.rs`
+- **`read_version_from_backup`** - Found in: `store.rs`
+- **`recent_filter`** - Found in: `store_impl.rs`
+- **`recent_filter_layers`** - Found in: `opts.rs`
+- **`recent_filter_rotate_interval_ms`** - Found in: `opts.rs`
+- **`recover_concurrency`** - Found in: `opts.rs`
+- **`recover_mode`** - Found in: `opts.rs`
+- **`recursion_limit`** - Found in: `lib.rs`
+- **`refill`** - Found in: `memory.rs`
+- **`register`** - Found in: `compaction_catalog_manager.rs`
+- **`remove`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`
+- **`replace`** - Found in: `mem_table.rs`, `memory.rs`
+- **`retain`** - Found in: `compaction_catalog_manager.rs`
+- **`retention_seconds`** - Found in: `compaction_catalog_manager.rs`, `store.rs`
+- **`rev`** - Found in: `mem_table.rs`, `memory.rs`
+- **`rev_iter`** - Found in: `panic_store.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`rev_iter_impl`** - Found in: `memory.rs`
+- **`rev_range`** - Found in: `memory.rs`
+- **`rev_seek_idx`** - Found in: `mem_table.rs`
+- **`reverse`** - Found in: `mem_table.rs`
+- **`rewind`** - Found in: `mem_table.rs`
+- **`right_encoded`** - Found in: `memory.rs`
+- **`right_full_key`** - Found in: `memory.rs`
+- **`right_table_key`** - Found in: `memory.rs`
+- **`risingwave_common`** - Found in: `opts.rs`, `panic_store.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs` (and 3 more)
+- **`risingwave_common_estimate_size`** - Found in: `mem_table.rs`
+- **`risingwave_common_service`** - Found in: `store_impl.rs`
+- **`risingwave_hummock_sdk`** - Found in: `panic_store.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`risingwave_hummock_trace`** - Found in: `store.rs`
+- **`risingwave_object_store`** - Found in: `store_impl.rs`
+- **`risingwave_pb`** - Found in: `compaction_catalog_manager.rs`, `store.rs`
+- **`risingwave_rpc_client`** - Found in: `compaction_catalog_manager.rs`
+- **`risingwave_test_runner`** - Found in: `lib.rs`
+- **`rng`** - Found in: `memory.rs`
+- **`row_bytes`** - Found in: `compaction_catalog_manager.rs`
+- **`row_deserializer`** - Found in: `mem_table.rs`
+- **`row_id_index`** - Found in: `compaction_catalog_manager.rs`
+- **`row_serde`** - Found in: `lib.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`
+- **`run_failpont_tests`** - Found in: `lib.rs`
+- **`runtime_config`** - Found in: `opts.rs`
+
+### S
+
+- **`ScalarImpl`** - Found in: `compaction_catalog_manager.rs`
+- **`Schema`** - Found in: `compaction_catalog_manager.rs`
+- **`SchemaFilterKeyExtractor`** - Found in: `compaction_catalog_manager.rs`
+- **`SealCurrentEpochOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`SeekIter`** - Found in: `mem_table.rs`
+- **`SerdeError`** - Found in: `error.rs`
+- **`SharedBufferBatch`** - Found in: `mem_table.rs`
+- **`SharedBufferBatchId`** - Found in: `mem_table.rs`
+- **`Sled`** - Found in: `error.rs`
+- **`SledRangeKv`** - Found in: `memory.rs`
+- **`SledStateStore`** - Found in: `memory.rs`, `store_impl.rs`
+- **`SledStateStoreType`** - Found in: `store_impl.rs`
+- **`SliceRandom`** - Found in: `mem_table.rs`
+- **`Some`** - Found in: `storage_value.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`SstableBlockIndex`** - Found in: `store_impl.rs`
+- **`SstableStore`** - Found in: `store_impl.rs`
+- **`SstableStoreConfig`** - Found in: `store_impl.rs`
+- **`StateStore`** - Found in: `lib.rs`, `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreDynRef`** - Found in: `store_impl.rs`
+- **`StateStoreGet`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreImpl`** - Found in: `lib.rs`, `store_impl.rs`
+- **`StateStoreIter`** - Found in: `lib.rs`, `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreIterExt`** - Found in: `store.rs`
+- **`StateStoreKeyedRow`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreKeyedRowRef`** - Found in: `memory.rs`, `store.rs`
+- **`StateStorePointer`** - Found in: `store_impl.rs`
+- **`StateStoreRead`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreReadChangeLogIter`** - Found in: `store_impl.rs`, `store.rs`
+- **`StateStoreReadDynRef`** - Found in: `store_impl.rs`
+- **`StateStoreReadIter`** - Found in: `lib.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreReadLog`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreReadLogItem`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreReadLogItemRef`** - Found in: `memory.rs`, `store.rs`
+- **`StateStoreReadSnapshotDynRef`** - Found in: `store_impl.rs`
+- **`StateStoreReadVector`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreWriteEpochControl`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateStoreWriteVector`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`StateTableAccessor`** - Found in: `compaction_catalog_manager.rs`
+- **`StateTableId`** - Found in: `compaction_catalog_manager.rs`
+- **`StaticSendSync`** - Found in: `store_impl.rs`, `store.rs`
+- **`StorageError`** - Found in: `error.rs`, `store.rs`
+- **`StorageFuture`** - Found in: `panic_store.rs`, `store_impl.rs`, `store.rs`
+- **`StorageMemoryConfig`** - Found in: `opts.rs`
+- **`StorageOpts`** - Found in: `opts.rs`, `store_impl.rs`
+- **`StorageResult`** - Found in: `panic_store.rs`, `memory.rs`, `error.rs`, `store_impl.rs`, `store.rs`
+- **`StorageValue`** - Found in: `storage_value.rs`, `memory.rs`
+- **`Stores`** - Found in: `memory.rs`
+- **`SyncResult`** - Found in: `store_impl.rs`
+- **`SystemParamsRead`** - Found in: `opts.rs`
+- **`SystemParamsReader`** - Found in: `opts.rs`
+- **`sanity_check_enabled`** - Found in: `mem_table.rs`, `memory.rs`
+- **`sanity_check_read_snapshot`** - Found in: `memory.rs`
+- **`scan`** - Found in: `memory.rs`
+- **`schema_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`schema_id`** - Found in: `compaction_catalog_manager.rs`
+- **`seal_current_epoch`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`sealing_epoch_vnodes`** - Found in: `memory.rs`
+- **`sealing_epochs`** - Found in: `memory.rs`
+- **`seek`** - Found in: `mem_table.rs`
+- **`seek_idx`** - Found in: `mem_table.rs`
+- **`seek_key`** - Found in: `mem_table.rs`
+- **`serialize`** - Found in: `compaction_catalog_manager.rs`
+- **`serialized_watermark`** - Found in: `store.rs`
+- **`set`** - Found in: `mem_table.rs`, `memory.rs`
+- **`share_buffer_compaction_worker_threads_number`** - Found in: `opts.rs`
+- **`share_buffer_upload_concurrency`** - Found in: `opts.rs`
+- **`share_buffers_sync_parallelism`** - Found in: `opts.rs`
+- **`shared`** - Found in: `memory.rs`, `store_impl.rs`
+- **`shared_buffer`** - Found in: `mem_table.rs`
+- **`shared_buffer_batch`** - Found in: `mem_table.rs`
+- **`shared_buffer_capacity_mb`** - Found in: `opts.rs`
+- **`shared_buffer_flush_ratio`** - Found in: `opts.rs`
+- **`shared_buffer_min_batch_flush_size_mb`** - Found in: `opts.rs`
+- **`shared_in_memory_store`** - Found in: `store_impl.rs`
+- **`shuffle`** - Found in: `mem_table.rs`
+- **`size`** - Found in: `storage_value.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`
+- **`size_of`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`
+- **`sled`** - Found in: `store_impl.rs`
+- **`sled_range_kv`** - Found in: `memory.rs`
+- **`smaller_table_id`** - Found in: `mem_table.rs`
+- **`sort_util`** - Found in: `compaction_catalog_manager.rs`
+- **`source_dyn_trait`** - Found in: `store_impl.rs`
+- **`split_at`** - Found in: `compaction_catalog_manager.rs`
+- **`sstable_id_remote_fetch_number`** - Found in: `opts.rs`
+- **`sstable_size_mb`** - Found in: `opts.rs`
+- **`sstable_store`** - Found in: `store_impl.rs`
+- **`start_bound`** - Found in: `memory.rs`
+- **`starts_with`** - Found in: `store_impl.rs`
+- **`state_store`** - Found in: `memory.rs`, `store_impl.rs`
+- **`state_store_metrics`** - Found in: `store_impl.rs`
+- **`state_store_pointer_dyn_as_mut`** - Found in: `store_impl.rs`
+- **`state_store_pointer_dyn_as_ref`** - Found in: `store_impl.rs`
+- **`state_tables`** - Found in: `compaction_catalog_manager.rs`
+- **`stmt_expr_attributes`** - Found in: `lib.rs`
+- **`storage`** - Found in: `store_impl.rs`
+- **`storage_failpoints`** - Found in: `lib.rs`
+- **`storage_metrics`** - Found in: `store_impl.rs`, `store.rs`
+- **`storage_value`** - Found in: `lib.rs`, `memory.rs`
+- **`store_impl`** - Found in: `lib.rs`, `store_impl.rs`
+- **`stream_job_status`** - Found in: `compaction_catalog_manager.rs`
+- **`stream_key`** - Found in: `compaction_catalog_manager.rs`
+- **`strip_prefix`** - Found in: `store_impl.rs`
+- **`sub_old_op_size`** - Found in: `mem_table.rs`
+- **`sub_size`** - Found in: `mem_table.rs`
+- **`sub_val`** - Found in: `mem_table.rs`
+- **`subtract_ms`** - Found in: `store.rs`
+- **`switch_op_consistency_level`** - Found in: `memory.rs`, `store.rs`
+- **`sync`** - Found in: `compaction_catalog_manager.rs`, `store_impl.rs`
+- **`sync_table_epochs`** - Found in: `store_impl.rs`
+- **`system_param`** - Found in: `opts.rs`
+- **`system_params_for_test`** - Found in: `opts.rs`
+
+### T
+
+- **`TableCatalog`** - Found in: `compaction_catalog_manager.rs`
+- **`TableId`** - Found in: `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`TableKey`** - Found in: `panic_store.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`TableKeyRange`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`TableOption`** - Found in: `memory.rs`, `store.rs`
+- **`TableState`** - Found in: `memory.rs`
+- **`TableType`** - Found in: `compaction_catalog_manager.rs`
+- **`Target`** - Found in: `store_impl.rs`
+- **`TempDir`** - Found in: `memory.rs`
+- **`TimeTravel`** - Found in: `store.rs`
+- **`TracedInitOptions`** - Found in: `store.rs`
+- **`TracedNewLocalOptions`** - Found in: `store.rs`
+- **`TracedOpConsistencyLevel`** - Found in: `store.rs`
+- **`TracedPrefetchOptions`** - Found in: `store.rs`
+- **`TracedReadOptions`** - Found in: `store.rs`
+- **`TracedSealCurrentEpochOptions`** - Found in: `store.rs`
+- **`TracedStateStore`** - Found in: `store_impl.rs`
+- **`TracedTryWaitEpochOptions`** - Found in: `store.rs`
+- **`TryStreamExt`** - Found in: `store.rs`
+- **`TryWaitEpochOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`table_accessor`** - Found in: `compaction_catalog_manager.rs`
+- **`table_catalog`** - Found in: `compaction_catalog_manager.rs`
+- **`table_catalogs`** - Found in: `compaction_catalog_manager.rs`
+- **`table_columns`** - Found in: `compaction_catalog_manager.rs`
+- **`table_id`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store.rs`
+- **`table_id_set`** - Found in: `compaction_catalog_manager.rs`
+- **`table_id_to_catalog`** - Found in: `compaction_catalog_manager.rs`
+- **`table_id_to_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`table_id_to_vnode`** - Found in: `compaction_catalog_manager.rs`
+- **`table_id_to_vnode_ref`** - Found in: `compaction_catalog_manager.rs`
+- **`table_id_to_watermark_serde`** - Found in: `compaction_catalog_manager.rs`
+- **`table_ids`** - Found in: `compaction_catalog_manager.rs`
+- **`table_key`** - Found in: `mem_table.rs`, `memory.rs`
+- **`table_key_range`** - Found in: `memory.rs`
+- **`table_option`** - Found in: `memory.rs`, `store.rs`
+- **`table_prefix`** - Found in: `compaction_catalog_manager.rs`
+- **`table_state`** - Found in: `memory.rs`
+- **`table_type`** - Found in: `compaction_catalog_manager.rs`
+- **`table_watermark`** - Found in: `memory.rs`, `store.rs`
+- **`table_watermarks`** - Found in: `memory.rs`, `store.rs`
+- **`take`** - Found in: `mem_table.rs`, `memory.rs`
+- **`target_dyn_trait`** - Found in: `store_impl.rs`
+- **`target_os`** - Found in: `store_impl.rs`
+- **`test_btreemap_iter_chaos`** - Found in: `memory.rs`
+- **`test_compaction_catalog_manager_exception`** - Found in: `compaction_catalog_manager.rs`
+- **`test_data`** - Found in: `mem_table.rs`
+- **`test_default_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`test_epoch`** - Found in: `mem_table.rs`, `memory.rs`
+- **`test_filter_variable_key_length_false_positive`** - Found in: `memory.rs`
+- **`test_iter_chaos_inner`** - Found in: `memory.rs`
+- **`test_iter_log_inner`** - Found in: `memory.rs`
+- **`test_iter_log_memory`** - Found in: `memory.rs`
+- **`test_iter_log_sled`** - Found in: `memory.rs`
+- **`test_mem_table_hummock_iterator`** - Found in: `mem_table.rs`
+- **`test_mem_table_memory_size`** - Found in: `mem_table.rs`
+- **`test_mem_table_memory_size_not_consistent_op`** - Found in: `mem_table.rs`
+- **`test_multi_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`test_runner`** - Found in: `lib.rs`
+- **`test_schema_filter_key_extractor`** - Found in: `compaction_catalog_manager.rs`
+- **`test_sled_iter_chaos`** - Found in: `memory.rs`
+- **`test_snapshot_isolation_inner`** - Found in: `memory.rs`
+- **`test_snapshot_isolation_memory`** - Found in: `memory.rs`
+- **`test_snapshot_isolation_sled`** - Found in: `memory.rs`
+- **`test_utils`** - Found in: `memory.rs`
+- **`thiserror_ext`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `error.rs`, `store_impl.rs`
+- **`thread_rng`** - Found in: `mem_table.rs`
+- **`time_travel_version_cache_capacity`** - Found in: `opts.rs`
+- **`timeout_ms`** - Found in: `opts.rs`
+- **`to_be_bytes`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`
+- **`to_full_key`** - Found in: `memory.rs`
+- **`to_full_key_range`** - Found in: `memory.rs`
+- **`to_owned`** - Found in: `opts.rs`, `compaction_catalog_manager.rs`
+- **`to_owned_item`** - Found in: `memory.rs`, `store.rs`
+- **`to_ref`** - Found in: `mem_table.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`to_string`** - Found in: `compaction_catalog_manager.rs`
+- **`to_vec`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`
+- **`too_many_arguments`** - Found in: `store_impl.rs`
+- **`top_n`** - Found in: `memory.rs`, `store.rs`
+- **`traced_store`** - Found in: `store_impl.rs`
+- **`trait_alias`** - Found in: `lib.rs`
+- **`transpose`** - Found in: `store_impl.rs`
+- **`try_flush`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`try_map`** - Found in: `store.rs`
+- **`try_next`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`try_stream`** - Found in: `store.rs`
+- **`try_wait_epoch`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`type_alias_impl_trait`** - Found in: `lib.rs`
+- **`type_changing_struct_update`** - Found in: `lib.rs`
+- **`type_complexity`** - Found in: `memory.rs`
+
+### U
+
+- **`Update`** - Found in: `mem_table.rs`, `memory.rs`
+- **`UpdateDelete`** - Found in: `store.rs`
+- **`UpdateInsert`** - Found in: `store.rs`
+- **`UserKey`** - Found in: `mem_table.rs`, `memory.rs`
+- **`Utf8`** - Found in: `compaction_catalog_manager.rs`
+- **`unused`** - Found in: `store_impl.rs`
+- **`unused_variables`** - Found in: `store_impl.rs`
+- **`unwrap`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs`
+- **`unwrap_or`** - Found in: `memory.rs`
+- **`unwrap_or_default`** - Found in: `storage_value.rs`, `memory.rs`
+- **`unwrap_or_else`** - Found in: `compaction_catalog_manager.rs`
+- **`update`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store.rs`
+- **`update_vnode_bitmap`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`use_new_object_prefix_strategy`** - Found in: `store_impl.rs`
+- **`user_key`** - Found in: `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`
+- **`user_value`** - Found in: `storage_value.rs`, `memory.rs`
+
+### V
+
+- **`Vacant`** - Found in: `mem_table.rs`
+- **`ValueEncodingError`** - Found in: `error.rs`
+- **`ValueRowSerde`** - Found in: `mem_table.rs`
+- **`VecDeque`** - Found in: `memory.rs`
+- **`VectorDistance`** - Found in: `store_impl.rs`
+- **`VectorNearestOptions`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`VectorWriter`** - Found in: `panic_store.rs`, `memory.rs`, `store_impl.rs`, `store.rs`
+- **`VerifyStateStore`** - Found in: `store_impl.rs`
+- **`VirtualNode`** - Found in: `panic_store.rs`, `compaction_catalog_manager.rs`, `mem_table.rs`, `memory.rs`, `store_impl.rs` (and 1 more)
+- **`VnodeBitmapExt`** - Found in: `memory.rs`
+- **`VnodeCountCompat`** - Found in: `compaction_catalog_manager.rs`
+- **`VnodeWatermark`** - Found in: `store.rs`
+- **`value`** - Found in: `opts.rs`, `mem_table.rs`
+- **`value_checker`** - Found in: `mem_table.rs`, `memory.rs`
+- **`value_encoding`** - Found in: `error.rs`
+- **`value_indices`** - Found in: `compaction_catalog_manager.rs`
+- **`value_serde`** - Found in: `mem_table.rs`
+- **`variant_name`** - Found in: `compaction_catalog_manager.rs`
+- **`vector_epoch`** - Found in: `memory.rs`
+- **`verify_iter`** - Found in: `store_impl.rs`
+- **`version_column_index`** - Found in: `compaction_catalog_manager.rs`
+- **`vnode_bitmap`** - Found in: `memory.rs`
+- **`vnode_col_index`** - Found in: `compaction_catalog_manager.rs`
+- **`vnode_count`** - Found in: `compaction_catalog_manager.rs`
+- **`vnode_prefix`** - Found in: `compaction_catalog_manager.rs`
+- **`vnode_watermark`** - Found in: `memory.rs`
+
+### W
+
+- **`WatermarkDirection`** - Found in: `memory.rs`, `store.rs`
+- **`WatermarkSerdeType`** - Found in: `store.rs`
+- **`wait_epoch`** - Found in: `memory.rs`
+- **`watermark`** - Found in: `memory.rs`
+- **`watermark_col_idx`** - Found in: `compaction_catalog_manager.rs`
+- **`watermark_col_serde`** - Found in: `compaction_catalog_manager.rs`
+- **`watermark_indices`** - Found in: `compaction_catalog_manager.rs`
+- **`watermark_serde`** - Found in: `compaction_catalog_manager.rs`
+- **`watermark_type`** - Found in: `store.rs`
+- **`webhook_info`** - Found in: `compaction_catalog_manager.rs`
+- **`when`** - Found in: `store_impl.rs`
+- **`will`** - Found in: `mem_table.rs`
+- **`with_blob_index_size`** - Found in: `store_impl.rs`
+- **`with_buffer_pool_size`** - Found in: `store_impl.rs`
+- **`with_capacity`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`, `store_impl.rs`
+- **`with_clean_region_threshold`** - Found in: `store_impl.rs`
+- **`with_compression`** - Found in: `store_impl.rs`
+- **`with_device_options`** - Found in: `store_impl.rs`
+- **`with_event_listener`** - Found in: `store_impl.rs`
+- **`with_eviction_config`** - Found in: `store_impl.rs`
+- **`with_eviction_pickers`** - Found in: `store_impl.rs`
+- **`with_file_size`** - Found in: `store_impl.rs`
+- **`with_flushers`** - Found in: `store_impl.rs`
+- **`with_indexer_shards`** - Found in: `store_impl.rs`
+- **`with_large_object_disk_cache_options`** - Found in: `store_impl.rs`
+- **`with_metrics_registry`** - Found in: `store_impl.rs`
+- **`with_name`** - Found in: `store_impl.rs`
+- **`with_reclaimers`** - Found in: `store_impl.rs`
+- **`with_recover_concurrency`** - Found in: `store_impl.rs`
+- **`with_recover_mode`** - Found in: `store_impl.rs`
+- **`with_runtime_options`** - Found in: `store_impl.rs`
+- **`with_shards`** - Found in: `store_impl.rs`
+- **`with_throttle`** - Found in: `store_impl.rs`
+- **`with_weighter`** - Found in: `store_impl.rs`
+- **`with_write_throughput`** - Found in: `opts.rs`
+- **`write`** - Found in: `compaction_catalog_manager.rs`, `memory.rs`
+- **`write_conflict_detection_enabled`** - Found in: `opts.rs`
+- **`write_str`** - Found in: `store.rs`
+- **`write_throughput`** - Found in: `opts.rs`
+
+### Y
+
+- **`yield`** - Found in: `store.rs`
+- **`yield_now`** - Found in: `memory.rs`
+
+### Z
+
+- **`zeroed`** - Found in: `memory.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

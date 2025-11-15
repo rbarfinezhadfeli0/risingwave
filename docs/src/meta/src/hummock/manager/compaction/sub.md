@@ -1,0 +1,893 @@
+# Keyword Index: compaction
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 813
+
+## Keywords (A-Z)
+
+### A
+
+- **`AsReport`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`AssignFailCanceled`** - Found in: `mod.rs`
+- **`accumulated_size`** - Found in: `compaction_group_schedule.rs`
+- **`add_compactor_stream`** - Found in: `mod.rs`
+- **`add_prost_table_stats_map`** - Found in: `mod.rs`
+- **`all`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`all_group_ids`** - Found in: `compaction_group_manager.rs`
+- **`all_table_ids`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`all_versioned_table_schemas`** - Found in: `mod.rs`
+- **`and_modify`** - Found in: `compaction_group_manager.rs`
+- **`any`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`apply_compact_task`** - Found in: `mod.rs`
+- **`as_millis`** - Found in: `compaction_event_loop.rs`
+- **`as_ref`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`as_report`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`as_str`** - Found in: `mod.rs`
+- **`as_str_name`** - Found in: `mod.rs`
+- **`assert_eq`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`assert_ne`** - Found in: `compaction_event_loop.rs`
+- **`assignment_ref`** - Found in: `mod.rs`
+- **`async_trait`** - Found in: `compaction_event_loop.rs`
+- **`auto_pick_compaction_group_and_type`** - Found in: `mod.rs`
+- **`auto_pick_compaction_groups_and_type`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`auto_pick_type`** - Found in: `mod.rs`
+
+### B
+
+- **`base_level`** - Found in: `mod.rs`
+- **`batch_get_compact_task`** - Found in: `mod.rs`
+- **`batch_report_task`** - Found in: `mod.rs`
+- **`batch_trivial_move`** - Found in: `mod.rs`
+- **`build`** - Found in: `compaction_group_manager.rs`
+- **`build_compact_task_level_type_metrics_label`** - Found in: `mod.rs`
+- **`build_split_full_key`** - Found in: `compaction_group_schedule.rs`
+
+### C
+
+- **`CancelTask`** - Found in: `compaction_event_loop.rs`
+- **`CompactStatus`** - Found in: `mod.rs`
+- **`CompactTask`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`CompactTaskAssignment`** - Found in: `mod.rs`
+- **`CompactTaskProgress`** - Found in: `compaction_event_loop.rs`
+- **`Compaction`** - Found in: `mod.rs`
+- **`CompactionConfig`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`CompactionConfigBuilder`** - Found in: `compaction_group_manager.rs`
+- **`CompactionDeveloperConfig`** - Found in: `mod.rs`
+- **`CompactionEventDispatcher`** - Found in: `compaction_event_loop.rs`
+- **`CompactionEventLoop`** - Found in: `compaction_event_loop.rs`
+- **`CompactionFilterMask`** - Found in: `compaction_group_manager.rs`
+- **`CompactionGroup`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`CompactionGroupConfig`** - Found in: `compaction_group_manager.rs`
+- **`CompactionGroupId`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`CompactionGroupInfo`** - Found in: `compaction_group_manager.rs`
+- **`CompactionGroupManager`** - Found in: `compaction_group_manager.rs`
+- **`CompactionGroupStatistic`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`CompactionGroupTransaction`** - Found in: `compaction_group_manager.rs`
+- **`CompactionRequestChannelItem`** - Found in: `mod.rs`
+- **`CompactionSelector`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`CompactionState`** - Found in: `mod.rs`
+- **`CompactorManagerRef`** - Found in: `mod.rs`
+- **`CompactorStreamEvent`** - Found in: `compaction_event_loop.rs`
+- **`CompatibilityVersion`** - Found in: `compaction_group_schedule.rs`
+- **`CompressionAlgorithm`** - Found in: `compaction_group_manager.rs`
+- **`calculate_compaction_group_statistic`** - Found in: `compaction_group_manager.rs`
+- **`calculate_vnode_partition`** - Found in: `mod.rs`
+- **`can_concat`** - Found in: `compaction_group_schedule.rs`
+- **`can_trivial_move`** - Found in: `mod.rs`
+- **`cancel_compact_task`** - Found in: `mod.rs`
+- **`cancel_compact_task_impl`** - Found in: `mod.rs`
+- **`cancel_compact_tasks`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`cancel_tasks`** - Found in: `compaction_event_loop.rs`
+- **`canceled_tasks`** - Found in: `compaction_group_schedule.rs`
+- **`catalog_controller`** - Found in: `mod.rs`
+- **`ceil`** - Found in: `mod.rs`
+- **`cfg`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`cg_id`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`cg_id_to_table_ids`** - Found in: `compaction_group_schedule.rs`
+- **`cg_ids`** - Found in: `compaction_group_manager.rs`
+- **`chain`** - Found in: `compaction_group_schedule.rs`
+- **`channel`** - Found in: `compaction_event_loop.rs`
+- **`check_is_creating_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`check_is_low_write_throughput_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`check_single_group_emergency`** - Found in: `mod.rs`
+- **`check_single_group_write_stop`** - Found in: `mod.rs`
+- **`check_state_consistency`** - Found in: `mod.rs`
+- **`check_table_ids_valid`** - Found in: `compaction_group_schedule.rs`
+- **`clear`** - Found in: `mod.rs`
+- **`clone`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`clone_from`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`cloned`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`cmp`** - Found in: `compaction_group_schedule.rs`
+- **`collect`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`collect_vec`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`column_ids`** - Found in: `mod.rs`
+- **`combined_member_table_ids`** - Found in: `compaction_group_schedule.rs`
+- **`commit_multi_var`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`committed_epoch`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compact_frequency`** - Found in: `mod.rs`
+- **`compact_ret`** - Found in: `compaction_event_loop.rs`
+- **`compact_status`** - Found in: `mod.rs`
+- **`compact_statuses`** - Found in: `mod.rs`
+- **`compact_table_size`** - Found in: `mod.rs`
+- **`compact_tack`** - Found in: `compaction_event_loop.rs`
+- **`compact_task`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`compact_task_assignment`** - Found in: `mod.rs`
+- **`compact_task_assignments`** - Found in: `compaction_group_schedule.rs`
+- **`compact_task_batch_count`** - Found in: `mod.rs`
+- **`compact_task_dedicated_event_handler`** - Found in: `compaction_event_loop.rs`
+- **`compact_task_file_count`** - Found in: `mod.rs`
+- **`compact_task_size`** - Found in: `mod.rs`
+- **`compact_task_statistics`** - Found in: `mod.rs`
+- **`compact_task_string`** - Found in: `mod.rs`
+- **`compact_task_table_size_partition_threshold_high`** - Found in: `mod.rs`
+- **`compact_task_table_size_partition_threshold_low`** - Found in: `mod.rs`
+- **`compact_task_to_string`** - Found in: `mod.rs`
+- **`compact_task_trivial_move_sst_count`** - Found in: `mod.rs`
+- **`compact_tasks`** - Found in: `compaction_event_loop.rs`
+- **`compaction_config`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compaction_deterministic_test`** - Found in: `mod.rs`
+- **`compaction_event_consumed_latency`** - Found in: `compaction_event_loop.rs`
+- **`compaction_event_handler`** - Found in: `compaction_event_loop.rs`
+- **`compaction_event_loop`** - Found in: `mod.rs`
+- **`compaction_event_loop_iteration_latency`** - Found in: `compaction_event_loop.rs`
+- **`compaction_filter_mask`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`compaction_group`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compaction_group_config`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compaction_group_id`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compaction_group_ids`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`compaction_group_manager`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compaction_group_member_table_ids`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compaction_group_member_tables`** - Found in: `compaction_group_manager.rs`
+- **`compaction_group_merge_dimension_threshold`** - Found in: `compaction_group_schedule.rs`
+- **`compaction_group_schedule`** - Found in: `mod.rs`
+- **`compaction_group_version_id`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`compaction_groups`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`compaction_groups_txn`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`compaction_guard`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`compaction_manager`** - Found in: `compaction_event_loop.rs`
+- **`compaction_selectors`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`compaction_state`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`compaction_statuses`** - Found in: `mod.rs`
+- **`compaction_task`** - Found in: `mod.rs`
+- **`compaction_task_from_assignment_for_test`** - Found in: `mod.rs`
+- **`compaction_task_type`** - Found in: `mod.rs`
+- **`compactor_alive`** - Found in: `compaction_event_loop.rs`
+- **`compactor_manager`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`compactor_manager_ref`** - Found in: `mod.rs`
+- **`compactor_request_streams`** - Found in: `compaction_event_loop.rs`
+- **`compactor_stream`** - Found in: `compaction_event_loop.rs`
+- **`compactor_stream_req`** - Found in: `compaction_event_loop.rs`
+- **`compactor_streams_change_rx`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`compactor_streams_change_tx`** - Found in: `mod.rs`
+- **`compression_algorithm`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`concat`** - Found in: `compaction_group_schedule.rs`
+- **`config_manager`** - Found in: `mod.rs`
+- **`config_to_update`** - Found in: `compaction_group_manager.rs`
+- **`consumed_latency_ms`** - Found in: `compaction_event_loop.rs`
+- **`contains`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`contains_creating_table`** - Found in: `compaction_group_schedule.rs`
+- **`contains_key`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`context`** - Found in: `mod.rs`
+- **`context_id`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`count`** - Found in: `compaction_group_manager.rs`
+- **`count_new_ssts_in_group_split`** - Found in: `compaction_group_schedule.rs`
+- **`create_at`** - Found in: `compaction_event_loop.rs`
+- **`create_compaction_groups`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`created_tables`** - Found in: `compaction_group_schedule.rs`
+- **`current_epoch_time`** - Found in: `mod.rs`
+- **`current_version`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+
+### D
+
+- **`DeltaType`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`DerefMut`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`DerefMutForward`** - Found in: `compaction_group_manager.rs`
+- **`DisableAutoGroupScheduling`** - Found in: `compaction_group_manager.rs`
+- **`DynamicLevelSelector`** - Found in: `mod.rs`
+- **`DynamicLevelSelectorCore`** - Found in: `mod.rs`
+- **`debug_assert`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`debug_assertions`** - Found in: `compaction_group_schedule.rs`
+- **`dedicated_event_loop`** - Found in: `mod.rs`
+- **`dedicated_event_loop_join_handle`** - Found in: `mod.rs`
+- **`default`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`default_compaction_config`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`default_config`** - Found in: `compaction_group_manager.rs`
+- **`default_partition_count`** - Found in: `mod.rs`
+- **`delete_count`** - Found in: `mod.rs`
+- **`deleted_table_keys`** - Found in: `mod.rs`
+- **`deref`** - Found in: `compaction_group_schedule.rs`
+- **`deref_mut`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`derive`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`deterministic_mode`** - Found in: `mod.rs`
+- **`developer_config`** - Found in: `mod.rs`
+- **`disable_apply_to_txn`** - Found in: `mod.rs`
+- **`disable_auto_group_scheduling`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`drop`** - Found in: `mod.rs`
+- **`duration_since`** - Found in: `compaction_event_loop.rs`
+- **`dynamic_level_core`** - Found in: `mod.rs`
+
+### E
+
+- **`Emergency`** - Found in: `mod.rs`
+- **`EmergencyLevel0SstFileCount`** - Found in: `compaction_group_manager.rs`
+- **`EmergencyLevel0SubLevelPartition`** - Found in: `compaction_group_manager.rs`
+- **`EnableEmergencyPicker`** - Found in: `compaction_group_manager.rs`
+- **`EnableOptimizeL0IntervalSelection`** - Found in: `compaction_group_manager.rs`
+- **`EntityTrait`** - Found in: `compaction_group_manager.rs`
+- **`Err`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`EventType`** - Found in: `compaction_event_loop.rs`
+- **`elapsed`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`emergency_l0_file_count`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`emergency_l0_partition_count`** - Found in: `mod.rs`
+- **`emergency_level0_sst_file_count`** - Found in: `mod.rs`
+- **`emergency_level0_sub_level_partition`** - Found in: `mod.rs`
+- **`enable_dropped_column_reclaim`** - Found in: `mod.rs`
+- **`enable_emergency_picker`** - Found in: `compaction_group_manager.rs`
+- **`encode`** - Found in: `compaction_group_schedule.rs`
+- **`entry`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`enumerate`** - Found in: `mod.rs`
+- **`event_loop`** - Found in: `mod.rs`
+- **`event_loop_iteration_now`** - Found in: `compaction_event_loop.rs`
+- **`event_loop_join_handle`** - Found in: `mod.rs`
+- **`event_loop_shutdown_tx`** - Found in: `mod.rs`
+- **`event_tx`** - Found in: `mod.rs`
+- **`existed_groups`** - Found in: `compaction_event_loop.rs`
+- **`existing_groups`** - Found in: `compaction_group_manager.rs`
+- **`existing_table_ids`** - Found in: `mod.rs`
+- **`expect`** - Found in: `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`extend`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`extract_if`** - Found in: `compaction_group_manager.rs`
+
+### F
+
+- **`FutureExt`** - Found in: `compaction_event_loop.rs`
+- **`FuturesUnordered`** - Found in: `compaction_event_loop.rs`
+- **`fail_point`** - Found in: `mod.rs`
+- **`failed_tasks`** - Found in: `compaction_event_loop.rs`
+- **`filter`** - Found in: `compaction_group_manager.rs`
+- **`filter_map`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`find`** - Found in: `compaction_group_manager.rs`
+- **`finish_move`** - Found in: `compaction_group_schedule.rs`
+- **`first`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`flat_map`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`for`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`for_each`** - Found in: `compaction_group_schedule.rs`
+- **`for_test`** - Found in: `compaction_group_manager.rs`
+- **`fp_cancel_compact_task`** - Found in: `mod.rs`
+- **`fp_get_compact_task`** - Found in: `mod.rs`
+- **`fragment_id`** - Found in: `compaction_group_manager.rs`
+- **`from`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`from_iter`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+
+### G
+
+- **`GroupConstruct`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`GroupDelta`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`GroupDeltas`** - Found in: `compaction_group_schedule.rs`
+- **`GroupDestroy`** - Found in: `compaction_group_manager.rs`
+- **`GroupMerge`** - Found in: `compaction_group_schedule.rs`
+- **`GroupMergeValidator`** - Found in: `compaction_group_schedule.rs`
+- **`GroupState`** - Found in: `mod.rs`
+- **`GroupStateValidator`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`gc_delete_keys`** - Found in: `mod.rs`
+- **`generated_task_count`** - Found in: `compaction_event_loop.rs`
+- **`get`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`get_all_table_options`** - Found in: `compaction_event_loop.rs`
+- **`get_assigned_compact_task_num`** - Found in: `mod.rs`
+- **`get_compact_task`** - Found in: `mod.rs`
+- **`get_compact_task_assignments_by_group_id`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`get_compact_tasks`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`get_compact_tasks_impl`** - Found in: `mod.rs`
+- **`get_compaction_group_ids`** - Found in: `compaction_group_manager.rs`
+- **`get_compaction_group_levels`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`get_compaction_group_map`** - Found in: `compaction_group_manager.rs`
+- **`get_compaction_scores`** - Found in: `mod.rs`
+- **`get_compactor`** - Found in: `compaction_event_loop.rs`
+- **`get_created_table_ids`** - Found in: `compaction_group_schedule.rs`
+- **`get_level`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`get_mut`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`get_or_insert_compaction_group_config`** - Found in: `compaction_group_manager.rs`
+- **`get_or_insert_compaction_group_configs`** - Found in: `compaction_group_manager.rs`
+- **`get_or_try_init`** - Found in: `compaction_group_manager.rs`
+- **`get_priority_levels`** - Found in: `mod.rs`
+- **`get_sst_ids_by_group_id`** - Found in: `compaction_group_schedule.rs`
+- **`get_table_throughput_descending`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`get_top_n_iceberg_commit_sink_ids`** - Found in: `compaction_event_loop.rs`
+- **`get_versioned_table_schemas`** - Found in: `mod.rs`
+- **`get_vnode_id`** - Found in: `compaction_group_schedule.rs`
+- **`group`** - Found in: `mod.rs`
+- **`group_config`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`group_delta`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`group_deltas`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`group_id`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`group_info`** - Found in: `compaction_group_manager.rs`
+- **`group_levels`** - Found in: `compaction_group_schedule.rs`
+- **`group_max_size`** - Found in: `compaction_group_schedule.rs`
+- **`group_number`** - Found in: `compaction_group_manager.rs`
+- **`group_size`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`group_split`** - Found in: `compaction_group_schedule.rs`
+- **`group_state`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`groups_to_remove`** - Found in: `compaction_group_manager.rs`
+
+### H
+
+- **`HashMap`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`HashSet`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`HeartBeat`** - Found in: `compaction_event_loop.rs`
+- **`HeartbeatCanceled`** - Found in: `mod.rs`
+- **`HeartbeatProgressCanceled`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`HummockCompactionEventDispatcher`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`HummockCompactionEventHandler`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`HummockCompactionEventLoop`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`HummockCompactionTaskId`** - Found in: `mod.rs`
+- **`HummockCompactorDedicatedEventLoop`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`HummockManager`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`HummockSstableId`** - Found in: `mod.rs`
+- **`HummockSstableObjectId`** - Found in: `mod.rs`
+- **`HummockVersion`** - Found in: `compaction_group_manager.rs`
+- **`HummockVersionId`** - Found in: `mod.rs`
+- **`HummockVersionStatsTransaction`** - Found in: `mod.rs`
+- **`HummockVersionTransaction`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`handle_heartbeat`** - Found in: `compaction_event_loop.rs`
+- **`handle_pull_task_event`** - Found in: `compaction_event_loop.rs`
+- **`handle_report_task_event`** - Found in: `compaction_event_loop.rs`
+- **`high_write_throughput_count`** - Found in: `compaction_group_schedule.rs`
+- **`high_write_throughput_ratio`** - Found in: `compaction_group_schedule.rs`
+- **`hummock_compaction_event_dispatcher`** - Found in: `mod.rs`
+- **`hummock_compaction_event_handler`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`hummock_compactor_dispatcher`** - Found in: `compaction_event_loop.rs`
+- **`hummock_manager`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`hummock_version_deltas`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`hummock_version_ext`** - Found in: `compaction_group_manager.rs`
+- **`hybrid_partition_node_count`** - Found in: `mod.rs`
+- **`hybrid_vnode_count`** - Found in: `mod.rs`
+
+### I
+
+- **`IcebergCompactionEventDispatcher`** - Found in: `compaction_event_loop.rs`
+- **`IcebergCompactionEventHandler`** - Found in: `compaction_event_loop.rs`
+- **`IcebergCompactionEventLoop`** - Found in: `compaction_event_loop.rs`
+- **`IcebergCompactionManagerRef`** - Found in: `compaction_event_loop.rs`
+- **`IcebergPullTask`** - Found in: `compaction_event_loop.rs`
+- **`IcebergPullTaskAck`** - Found in: `compaction_event_loop.rs`
+- **`IcebergRequestEvent`** - Found in: `compaction_event_loop.rs`
+- **`IcebergResponseEvent`** - Found in: `compaction_event_loop.rs`
+- **`InputOutdatedCanceled`** - Found in: `mod.rs`
+- **`Internal`** - Found in: `mod.rs`
+- **`IntoIterator`** - Found in: `compaction_group_manager.rs`
+- **`IntraLevel`** - Found in: `mod.rs`
+- **`IntraLevelDelta`** - Found in: `mod.rs`
+- **`InvalidGroupCanceled`** - Found in: `mod.rs`
+- **`iceberg_compaction`** - Found in: `compaction_event_loop.rs`
+- **`iceberg_compaction_handles`** - Found in: `compaction_event_loop.rs`
+- **`iceberg_compactor_manager`** - Found in: `compaction_event_loop.rs`
+- **`inc`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`inconsistencies`** - Found in: `compaction_group_manager.rs`
+- **`inf`** - Found in: `mod.rs`
+- **`info`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`init`** - Found in: `compaction_group_manager.rs`
+- **`init_selectors`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`initial_compaction_group_config_after_load`** - Found in: `compaction_group_manager.rs`
+- **`initiate_task_heartbeat`** - Found in: `mod.rs`
+- **`inner`** - Found in: `compaction_group_schedule.rs`
+- **`input_levels`** - Found in: `mod.rs`
+- **`input_ssts`** - Found in: `mod.rs`
+- **`insert`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`insert_compaction_group_configs`** - Found in: `compaction_group_manager.rs`
+- **`inspect`** - Found in: `compaction_group_manager.rs`
+- **`internal_table_ids`** - Found in: `compaction_group_manager.rs`
+- **`internal_tables`** - Found in: `compaction_group_manager.rs`
+- **`into`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`into_future`** - Found in: `compaction_event_loop.rs`
+- **`into_iter`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`is_compaction_task_expired`** - Found in: `compaction_group_schedule.rs`
+- **`is_emergency`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`is_empty`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`is_expired`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`is_group_init`** - Found in: `compaction_group_manager.rs`
+- **`is_high_write_throughput`** - Found in: `compaction_group_schedule.rs`
+- **`is_huge_hybrid_group`** - Found in: `compaction_group_schedule.rs`
+- **`is_last_level`** - Found in: `mod.rs`
+- **`is_none`** - Found in: `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`is_some_and`** - Found in: `mod.rs`
+- **`is_sorted`** - Found in: `compaction_group_schedule.rs`
+- **`is_success`** - Found in: `mod.rs`
+- **`is_table_high_write_throughput`** - Found in: `compaction_group_schedule.rs`
+- **`is_table_low_write_throughput`** - Found in: `compaction_group_schedule.rs`
+- **`is_trivial_move`** - Found in: `mod.rs`
+- **`is_trivial_move_task`** - Found in: `mod.rs`
+- **`is_trivial_reclaim`** - Found in: `mod.rs`
+- **`is_write_stop`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`iter`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+
+### J
+
+- **`JoinHandle`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`join_handle`** - Found in: `compaction_event_loop.rs`
+- **`join_handle_vec`** - Found in: `mod.rs`
+- **`join_handler`** - Found in: `compaction_event_loop.rs`
+
+### K
+
+- **`KeyRange`** - Found in: `mod.rs`
+- **`key_range`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`keys`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `mod.rs`
+- **`Level0MaxCompactFileNumber`** - Found in: `compaction_group_manager.rs`
+- **`Level0OverlappingSubLevelCompactLevelCount`** - Found in: `compaction_group_manager.rs`
+- **`Level0StopWriteThresholdMaxSize`** - Found in: `compaction_group_manager.rs`
+- **`Level0StopWriteThresholdMaxSstCount`** - Found in: `compaction_group_manager.rs`
+- **`Level0StopWriteThresholdSubLevelNumber`** - Found in: `compaction_group_manager.rs`
+- **`Level0SubLevelCompactLevelCount`** - Found in: `compaction_group_manager.rs`
+- **`Level0TierCompactFileNumber`** - Found in: `compaction_group_manager.rs`
+- **`LocalSelectorStatistic`** - Found in: `mod.rs`
+- **`last`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`latest_version`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`left_group_id`** - Found in: `compaction_group_schedule.rs`
+- **`left_last_sst`** - Found in: `compaction_group_schedule.rs`
+- **`left_last_sst_id`** - Found in: `compaction_group_schedule.rs`
+- **`left_level`** - Found in: `compaction_group_schedule.rs`
+- **`left_levels`** - Found in: `compaction_group_schedule.rs`
+- **`left_obj_id`** - Found in: `compaction_group_schedule.rs`
+- **`left_sst_id`** - Found in: `compaction_group_schedule.rs`
+- **`len`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`let`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`level0_stop_write_threshold_max_size`** - Found in: `mod.rs`
+- **`level0_stop_write_threshold_max_sst_count`** - Found in: `mod.rs`
+- **`level_count`** - Found in: `mod.rs`
+- **`level_handlers`** - Found in: `mod.rs`
+- **`level_idx`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`level_selector`** - Found in: `mod.rs`
+- **`level_type`** - Found in: `mod.rs`
+- **`level_type_label`** - Found in: `mod.rs`
+- **`list_compaction_group`** - Found in: `compaction_group_manager.rs`
+- **`list_compaction_status`** - Found in: `mod.rs`
+- **`loaded_compaction_groups`** - Found in: `compaction_group_manager.rs`
+- **`local_metrics`** - Found in: `mod.rs`
+- **`lock`** - Found in: `mod.rs`
+- **`log_label`** - Found in: `mod.rs`
+- **`loop_times`** - Found in: `compaction_event_loop.rs`
+- **`low_write_throughput_count`** - Found in: `compaction_group_schedule.rs`
+- **`low_write_throughput_ratio`** - Found in: `compaction_group_schedule.rs`
+
+### M
+
+- **`ManualCanceled`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`ManualCompactionOption`** - Found in: `mod.rs`
+- **`ManualCompactionSelector`** - Found in: `mod.rs`
+- **`MaterializedView`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`MaxBytesForLevelBase`** - Found in: `compaction_group_manager.rs`
+- **`MaxBytesForLevelMultiplier`** - Found in: `compaction_group_manager.rs`
+- **`MaxCompactionBytes`** - Found in: `compaction_group_manager.rs`
+- **`MaxL0CompactLevelCount`** - Found in: `compaction_group_manager.rs`
+- **`MaxOverlappingLevelSize`** - Found in: `compaction_group_manager.rs`
+- **`MaxSpaceReclaimBytes`** - Found in: `compaction_group_manager.rs`
+- **`MaxSubCompaction`** - Found in: `compaction_group_manager.rs`
+- **`MetaMetrics`** - Found in: `compaction_event_loop.rs`
+- **`MetaOpts`** - Found in: `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`MetaSrvEnv`** - Found in: `compaction_group_manager.rs`
+- **`MetaStore`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`MetadataModelError`** - Found in: `compaction_group_manager.rs`
+- **`MonitoredRwLock`** - Found in: `compaction_group_schedule.rs`
+- **`MutableConfig`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`manual_compaction_option`** - Found in: `mod.rs`
+- **`manual_get_compact_task`** - Found in: `mod.rs`
+- **`map`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`map_err`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`
+- **`map_into`** - Found in: `mod.rs`
+- **`mark_next_time_travel_version_snapshot`** - Found in: `compaction_group_schedule.rs`
+- **`match`** - Found in: `mod.rs`
+- **`materialized_view`** - Found in: `compaction_group_manager.rs`
+- **`max`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`max_bytes_for_level_base`** - Found in: `compaction_group_manager.rs`
+- **`max_bytes_for_level_multiplier`** - Found in: `compaction_group_manager.rs`
+- **`max_compaction_bytes`** - Found in: `compaction_group_manager.rs`
+- **`max_estimated_group_size`** - Found in: `compaction_group_schedule.rs`
+- **`max_get_task_probe_times`** - Found in: `compaction_event_loop.rs`
+- **`max_level`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`max_overlapping_level_size`** - Found in: `compaction_group_manager.rs`
+- **`max_select_count`** - Found in: `mod.rs`
+- **`max_space_reclaim_bytes`** - Found in: `compaction_group_manager.rs`
+- **`max_sub_compaction`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`max_trivial_move_task_count_per_loop`** - Found in: `mod.rs`
+- **`member_count`** - Found in: `compaction_group_manager.rs`
+- **`member_table_ids`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`merge_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`merge_compaction_group_count`** - Found in: `compaction_group_schedule.rs`
+- **`merge_compaction_group_for_test`** - Found in: `compaction_group_schedule.rs`
+- **`merge_compaction_group_impl`** - Found in: `compaction_group_schedule.rs`
+- **`meta_opts`** - Found in: `compaction_event_loop.rs`
+- **`meta_store_ref`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`metadata_manager`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`metrics_utils`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`modified_groups`** - Found in: `compaction_group_manager.rs`
+- **`move_state_tables_to_dedicated_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`mutable_config`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`mv_table`** - Found in: `compaction_group_manager.rs`
+
+### N
+
+- **`NewCompactionGroup`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`NoAvailCpuResourceCanceled`** - Found in: `mod.rs`
+- **`NoAvailMemoryResourceCanceled`** - Found in: `mod.rs`
+- **`new`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`new_compaction_group_id`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`new_delta`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`new_entry`** - Found in: `compaction_group_manager.rs`
+- **`new_from_meta_opts`** - Found in: `mod.rs`
+- **`new_group`** - Found in: `compaction_group_manager.rs`
+- **`new_sst_start_id`** - Found in: `compaction_group_schedule.rs`
+- **`new_total_key_count`** - Found in: `mod.rs`
+- **`new_version_delta`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`new_with_config`** - Found in: `compaction_group_manager.rs`
+- **`next`** - Found in: `compaction_event_loop.rs`
+- **`next_compaction_group_id`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`next_compaction_task_id`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`next_compactor`** - Found in: `mod.rs`
+- **`next_group`** - Found in: `compaction_group_schedule.rs`
+- **`next_group_levels`** - Found in: `compaction_group_schedule.rs`
+- **`next_group_size`** - Found in: `compaction_group_schedule.rs`
+- **`next_group_state`** - Found in: `compaction_group_schedule.rs`
+- **`next_sstable_object_id`** - Found in: `compaction_group_schedule.rs`
+- **`no_task_groups`** - Found in: `compaction_event_loop.rs`
+- **`non_pk_prefix_table_watermarks`** - Found in: `mod.rs`
+- **`normal_groups`** - Found in: `mod.rs`
+- **`normal_tasks`** - Found in: `mod.rs`
+- **`notification_manager`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`now`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+
+### O
+
+- **`OnceCell`** - Found in: `compaction_group_manager.rs`
+- **`OneShotReceiver`** - Found in: `compaction_event_loop.rs`
+- **`object_id`** - Found in: `compaction_group_schedule.rs`
+- **`object_timestamps`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`observe`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`ok_or_else`** - Found in: `compaction_group_manager.rs`
+- **`old_version`** - Found in: `mod.rs`
+- **`on_current_version`** - Found in: `mod.rs`
+- **`on_event_locally`** - Found in: `compaction_event_loop.rs`
+- **`on_event_remotely`** - Found in: `compaction_event_loop.rs`
+- **`or_default`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`or_insert`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`original_keys`** - Found in: `mod.rs`
+
+### P
+
+- **`PbCompactStatus`** - Found in: `mod.rs`
+- **`PbCompactTaskAssignment`** - Found in: `mod.rs`
+- **`PbGroupConstruct`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`PbGroupDestroy`** - Found in: `compaction_group_manager.rs`
+- **`PbGroupMerge`** - Found in: `compaction_group_schedule.rs`
+- **`PbStateTableInfoDelta`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`PbTableStatsMap`** - Found in: `mod.rs`
+- **`PickerInfo`** - Found in: `mod.rs`
+- **`PkPrefix`** - Found in: `mod.rs`
+- **`PullTask`** - Found in: `compaction_event_loop.rs`
+- **`PullTaskAck`** - Found in: `compaction_event_loop.rs`
+- **`parent_group_id`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`parent_id`** - Found in: `compaction_group_manager.rs`
+- **`parent_table_ids`** - Found in: `compaction_group_schedule.rs`
+- **`parking_lot`** - Found in: `mod.rs`
+- **`partition`** - Found in: `mod.rs`
+- **`partition_vnode_count`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`peek`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`peekable`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`pending_on_none`** - Found in: `compaction_event_loop.rs`
+- **`pick_tasks`** - Found in: `mod.rs`
+- **`pick_type`** - Found in: `mod.rs`
+- **`pk_prefix_table_watermarks`** - Found in: `mod.rs`
+- **`pre_apply`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`pub`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`pull_task`** - Found in: `compaction_event_loop.rs`
+- **`pull_task_count`** - Found in: `compaction_event_loop.rs`
+- **`purge`** - Found in: `compaction_group_manager.rs`
+- **`purge_prost_table_stats`** - Found in: `mod.rs`
+- **`purge_stale_members`** - Found in: `compaction_group_manager.rs`
+- **`push`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`push_stream`** - Found in: `compaction_event_loop.rs`
+
+### R
+
+- **`Register`** - Found in: `compaction_event_loop.rs`
+- **`ReportTask`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`RequestEvent`** - Found in: `compaction_event_loop.rs`
+- **`ResponseEvent`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`RetentionTimeRejected`** - Found in: `mod.rs`
+- **`RisingWave`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`RwLockWriteGuard`** - Found in: `mod.rs`
+- **`raw_group_id`** - Found in: `compaction_group_manager.rs`
+- **`read`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`reason`** - Found in: `mod.rs`
+- **`recv`** - Found in: `compaction_event_loop.rs`
+- **`register_table_fragments`** - Found in: `compaction_group_manager.rs`
+- **`register_table_ids_for_test`** - Found in: `compaction_group_manager.rs`
+- **`registered_number`** - Found in: `compaction_group_manager.rs`
+- **`remove`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`remove_compaction_group_in_sst_stat`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`remove_compactor`** - Found in: `compaction_event_loop.rs`
+- **`remove_table`** - Found in: `compaction_group_manager.rs`
+- **`remove_task_heartbeat`** - Found in: `mod.rs`
+- **`removed_table_ids`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`removed_table_ids_map`** - Found in: `mod.rs`
+- **`report_compact_task`** - Found in: `mod.rs`
+- **`report_compact_task_for_test`** - Found in: `mod.rs`
+- **`report_compact_task_impl`** - Found in: `mod.rs`
+- **`report_compact_tasks`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`report_compact_tasks_impl`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`report_compaction_sanity_check`** - Found in: `mod.rs`
+- **`report_event`** - Found in: `compaction_event_loop.rs`
+- **`report_events`** - Found in: `compaction_event_loop.rs`
+- **`report_tasks`** - Found in: `mod.rs`
+- **`report_to_metrics`** - Found in: `mod.rs`
+- **`req_stream`** - Found in: `mod.rs`
+- **`reset`** - Found in: `mod.rs`
+- **`result_vec`** - Found in: `compaction_group_schedule.rs`
+- **`retain`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`return`** - Found in: `mod.rs`
+- **`right_first_sst`** - Found in: `compaction_group_schedule.rs`
+- **`right_first_sst_id`** - Found in: `compaction_group_schedule.rs`
+- **`right_group_id`** - Found in: `compaction_group_schedule.rs`
+- **`right_group_max_level`** - Found in: `compaction_group_schedule.rs`
+- **`right_level`** - Found in: `compaction_group_schedule.rs`
+- **`right_levels`** - Found in: `compaction_group_schedule.rs`
+- **`right_obj_id`** - Found in: `compaction_group_schedule.rs`
+- **`right_sst_id`** - Found in: `compaction_group_schedule.rs`
+- **`rise_ctl_update_compaction_config_request`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`risingwave_common`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`risingwave_hummock_sdk`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`risingwave_meta_model`** - Found in: `compaction_group_manager.rs`
+- **`risingwave_pb`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`run`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`rw_futures_util`** - Found in: `compaction_event_loop.rs`
+
+### S
+
+- **`SendError`** - Found in: `mod.rs`
+- **`SendFailCanceled`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`SliceRandom`** - Found in: `mod.rs`
+- **`Some`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`SpaceReclaim`** - Found in: `mod.rs`
+- **`SpaceReclaimCompactionSelector`** - Found in: `mod.rs`
+- **`SplitWeightByVnode`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`SqlMetaStore`** - Found in: `compaction_group_manager.rs`
+- **`SstAllowedTrivialMoveMaxCount`** - Found in: `compaction_group_manager.rs`
+- **`SstAllowedTrivialMoveMinSize`** - Found in: `compaction_group_manager.rs`
+- **`SstableInfo`** - Found in: `mod.rs`
+- **`StateDefault`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`StateTableId`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`StaticCompactionGroupId`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`StoredIdGenerator`** - Found in: `mod.rs`
+- **`StreamExt`** - Found in: `compaction_event_loop.rs`
+- **`StreamJobFragments`** - Found in: `compaction_group_manager.rs`
+- **`SubLevelMaxCompactionBytes`** - Found in: `compaction_group_manager.rs`
+- **`SubscribeCompactionEventRequest`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`SubscribeIcebergCompactionEventRequest`** - Found in: `compaction_event_loop.rs`
+- **`SystemTime`** - Found in: `compaction_event_loop.rs`
+- **`safe_epoch_table_watermarks`** - Found in: `mod.rs`
+- **`sample_size`** - Found in: `compaction_group_schedule.rs`
+- **`saturating_sub`** - Found in: `mod.rs`
+- **`score_levels`** - Found in: `mod.rs`
+- **`sea_orm`** - Found in: `compaction_group_manager.rs`
+- **`send`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`send_compact_task`** - Found in: `compaction_event_loop.rs`
+- **`send_event`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`setup_compute_env`** - Found in: `compaction_group_manager.rs`
+- **`shared`** - Found in: `compaction_event_loop.rs`
+- **`should_forward`** - Found in: `compaction_event_loop.rs`
+- **`shuffle`** - Found in: `mod.rs`
+- **`shutdon_tx`** - Found in: `compaction_event_loop.rs`
+- **`shutdown_rx`** - Found in: `compaction_event_loop.rs`
+- **`shutdown_rx_shared`** - Found in: `compaction_event_loop.rs`
+- **`shutdown_tx`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`size_limit`** - Found in: `compaction_group_schedule.rs`
+- **`skip_times`** - Found in: `compaction_event_loop.rs`
+- **`sort_by`** - Found in: `compaction_group_schedule.rs`
+- **`sorted_output_ssts`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`spawn`** - Found in: `compaction_event_loop.rs`
+- **`split_compaction_group_count`** - Found in: `compaction_group_schedule.rs`
+- **`split_compaction_group_impl`** - Found in: `compaction_group_schedule.rs`
+- **`split_full_key`** - Found in: `compaction_group_schedule.rs`
+- **`split_group_size_ratio`** - Found in: `compaction_group_schedule.rs`
+- **`split_huge_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`split_key`** - Found in: `compaction_group_schedule.rs`
+- **`split_result`** - Found in: `compaction_group_schedule.rs`
+- **`split_sst_count`** - Found in: `compaction_group_schedule.rs`
+- **`split_table_ids`** - Found in: `compaction_group_schedule.rs`
+- **`split_table_ids_with_table_id_and_vnode`** - Found in: `compaction_group_schedule.rs`
+- **`split_tables`** - Found in: `compaction_group_schedule.rs`
+- **`split_weight_by_vnode`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`sst_allowed_trivial_move_max_count`** - Found in: `compaction_group_manager.rs`
+- **`sst_allowed_trivial_move_min_size`** - Found in: `compaction_group_manager.rs`
+- **`sst_id`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`sst_id_set`** - Found in: `compaction_group_schedule.rs`
+- **`sst_size`** - Found in: `mod.rs`
+- **`sstable_info`** - Found in: `mod.rs`
+- **`stale_group`** - Found in: `compaction_group_manager.rs`
+- **`start_compaction_groups_txn`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`start_measure_real_process_timer`** - Found in: `mod.rs`
+- **`start_owned_compaction_groups_txn`** - Found in: `compaction_group_manager.rs`
+- **`start_time`** - Found in: `mod.rs`
+- **`state_table_ids`** - Found in: `compaction_group_manager.rs`
+- **`state_table_info`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`state_table_info_delta`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`statistics_compact_task`** - Found in: `mod.rs`
+- **`stats_size`** - Found in: `compaction_group_manager.rs`
+- **`stream_future`** - Found in: `compaction_event_loop.rs`
+- **`stream_job_id`** - Found in: `compaction_group_manager.rs`
+- **`sub_level`** - Found in: `mod.rs`
+- **`sub_level_max_compaction_bytes`** - Found in: `compaction_group_manager.rs`
+- **`sub_levels`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`subscribe_compaction_event_request`** - Found in: `compaction_event_loop.rs`
+- **`subscribe_compaction_event_response`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`subscribe_iceberg_compaction_event_request`** - Found in: `compaction_event_loop.rs`
+- **`subscribe_iceberg_compaction_event_response`** - Found in: `compaction_event_loop.rs`
+- **`success_count`** - Found in: `mod.rs`
+- **`success_groups`** - Found in: `mod.rs`
+- **`sum`** - Found in: `mod.rs`
+- **`swap`** - Found in: `compaction_group_schedule.rs`
+
+### T
+
+- **`TableId`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`TableOption`** - Found in: `mod.rs`
+- **`TableSchema`** - Found in: `mod.rs`
+- **`TableWriteThroughputStatistic`** - Found in: `compaction_group_schedule.rs`
+- **`TableWriteThroughputStatisticManager`** - Found in: `compaction_group_schedule.rs`
+- **`TargetFileSizeBase`** - Found in: `compaction_group_manager.rs`
+- **`TaskStatus`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`TaskType`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`TombstoneCompactionSelector`** - Found in: `mod.rs`
+- **`TombstoneReclaimRatio`** - Found in: `compaction_group_manager.rs`
+- **`TrivialMove`** - Found in: `mod.rs`
+- **`TrivialReclaim`** - Found in: `mod.rs`
+- **`TtlCompactionSelector`** - Found in: `mod.rs`
+- **`table_fragments`** - Found in: `compaction_group_manager.rs`
+- **`table_fragments_list`** - Found in: `compaction_group_manager.rs`
+- **`table_high_write_throughput_threshold`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`table_id`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`table_id_to_option`** - Found in: `mod.rs`
+- **`table_id_to_split`** - Found in: `compaction_group_schedule.rs`
+- **`table_id_to_table_option`** - Found in: `mod.rs`
+- **`table_ids`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`table_ids_after_split`** - Found in: `compaction_group_schedule.rs`
+- **`table_ids_left`** - Found in: `compaction_group_schedule.rs`
+- **`table_ids_right`** - Found in: `compaction_group_schedule.rs`
+- **`table_infos`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`table_low_write_throughput_threshold`** - Found in: `compaction_group_schedule.rs`
+- **`table_option`** - Found in: `mod.rs`
+- **`table_options`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`table_schemas`** - Found in: `mod.rs`
+- **`table_size`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`table_size_info`** - Found in: `mod.rs`
+- **`table_stat_high_write_throughput_ratio_for_split`** - Found in: `compaction_group_schedule.rs`
+- **`table_stat_low_write_throughput_ratio_for_merge`** - Found in: `compaction_group_schedule.rs`
+- **`table_stat_throuput_window_seconds_for_merge`** - Found in: `compaction_group_schedule.rs`
+- **`table_stat_throuput_window_seconds_for_split`** - Found in: `compaction_group_schedule.rs`
+- **`table_statistic`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`table_stats`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`table_stats_change`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`table_table_ids_vec`** - Found in: `compaction_group_schedule.rs`
+- **`table_throughput`** - Found in: `compaction_group_schedule.rs`
+- **`table_vnode_partition`** - Found in: `mod.rs`
+- **`table_vnode_partition_count`** - Found in: `compaction_group_schedule.rs`
+- **`table_watermark`** - Found in: `mod.rs`
+- **`table_watermarke`** - Found in: `mod.rs`
+- **`table_watermarks`** - Found in: `mod.rs`
+- **`table_with_statistic`** - Found in: `compaction_group_schedule.rs`
+- **`table_write_throughput_statistic`** - Found in: `compaction_group_schedule.rs`
+- **`table_write_throughput_statistic_manager`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`take_event`** - Found in: `compaction_event_loop.rs`
+- **`target_compaction_group_id`** - Found in: `compaction_group_schedule.rs`
+- **`target_file_size`** - Found in: `mod.rs`
+- **`target_file_size_base`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`target_level`** - Found in: `mod.rs`
+- **`target_level_id`** - Found in: `mod.rs`
+- **`target_sub_level_id`** - Found in: `mod.rs`
+- **`task_assignment`** - Found in: `compaction_group_schedule.rs`
+- **`task_id`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`task_ids`** - Found in: `mod.rs`
+- **`task_status`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`task_type`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`test_inner`** - Found in: `compaction_group_manager.rs`
+- **`test_manager`** - Found in: `compaction_group_manager.rs`
+- **`test_utils`** - Found in: `compaction_group_manager.rs`
+- **`thiserror_ext`** - Found in: `mod.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`thread_rng`** - Found in: `mod.rs`
+- **`timestamp`** - Found in: `mod.rs`
+- **`to_owned`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`to_string`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`to_unregister`** - Found in: `compaction_group_manager.rs`
+- **`tombstone_reclaim_ratio`** - Found in: `compaction_group_manager.rs`
+- **`total_file_count`** - Found in: `mod.rs`
+- **`total_file_size`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`total_key_count`** - Found in: `mod.rs`
+- **`total_key_size`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`total_uncompressed_file_size`** - Found in: `mod.rs`
+- **`total_value_size`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`tree_ref`** - Found in: `compaction_group_manager.rs`
+- **`trigger_compact_tasks_stat`** - Found in: `mod.rs`
+- **`trigger_compaction_deterministic`** - Found in: `mod.rs`
+- **`trigger_local_table_stat`** - Found in: `mod.rs`
+- **`trigger_manual_compaction`** - Found in: `mod.rs`
+- **`trivial_move`** - Found in: `mod.rs`
+- **`trivial_task`** - Found in: `mod.rs`
+- **`trivial_tasks`** - Found in: `mod.rs`
+- **`try_create_compaction_groups`** - Found in: `compaction_group_manager.rs`
+- **`try_get_compaction_group_config`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`try_into`** - Found in: `mod.rs`
+- **`try_merge_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`try_move_high_throughput_table_to_dedicated_cg`** - Found in: `compaction_group_schedule.rs`
+- **`try_recv`** - Found in: `compaction_event_loop.rs`
+- **`try_sched_compaction`** - Found in: `mod.rs`
+- **`try_send_compaction_request`** - Found in: `mod.rs`
+- **`try_split_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`try_split_huge_compaction_group`** - Found in: `compaction_group_schedule.rs`
+- **`try_update_write_limits`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`type_complexity`** - Found in: `compaction_group_manager.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`UnboundedSender`** - Found in: `compaction_event_loop.rs`
+- **`unbounded_channel`** - Found in: `compaction_event_loop.rs`
+- **`unique`** - Found in: `compaction_group_manager.rs`
+- **`unregister_table_fragments`** - Found in: `compaction_group_manager.rs`
+- **`unregister_table_fragments_vec`** - Found in: `compaction_group_manager.rs`
+- **`unregister_table_ids`** - Found in: `compaction_group_manager.rs`
+- **`unschedule`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`unschedule_groups`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`unwrap`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_event_loop.rs`, `compaction_group_schedule.rs`
+- **`unwrap_err`** - Found in: `compaction_group_manager.rs`
+- **`unwrap_or`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`unwrap_or_default`** - Found in: `mod.rs`
+- **`update_compaction_config`** - Found in: `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`update_table_id_to_table_option`** - Found in: `compaction_event_loop.rs`
+- **`update_table_stats_for_vnode_watermark_trivial_reclaim`** - Found in: `mod.rs`
+- **`update_task_heartbeats`** - Found in: `compaction_event_loop.rs`
+- **`user_key`** - Found in: `compaction_group_schedule.rs`
+
+### V
+
+- **`VirtualNode`** - Found in: `compaction_group_schedule.rs`
+- **`VnodeWatermark`** - Found in: `mod.rs`
+- **`VnodeWatermarkCompactionSelector`** - Found in: `mod.rs`
+- **`valid_ids`** - Found in: `compaction_group_manager.rs`
+- **`validate_compaction_config`** - Found in: `compaction_group_manager.rs`
+- **`validate_group_merge`** - Found in: `compaction_group_schedule.rs`
+- **`values`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`version_delta`** - Found in: `mod.rs`
+- **`version_stats`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`versioning_guard`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`vnode_partition_count`** - Found in: `mod.rs`
+- **`vnode_to_split`** - Found in: `compaction_group_schedule.rs`
+
+### W
+
+- **`WatermarkSerdeType`** - Found in: `mod.rs`
+- **`WriteLimit`** - Found in: `compaction_group_manager.rs`
+- **`WriteStop`** - Found in: `mod.rs`
+- **`watermark_type`** - Found in: `mod.rs`
+- **`with_capacity`** - Found in: `compaction_group_schedule.rs`
+- **`with_context`** - Found in: `mod.rs`, `compaction_event_loop.rs`
+- **`with_label_values`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`with_latest_version`** - Found in: `compaction_group_schedule.rs`
+- **`with_opt`** - Found in: `compaction_group_manager.rs`
+- **`write`** - Found in: `mod.rs`, `compaction_group_manager.rs`, `compaction_group_schedule.rs`
+- **`write_limit`** - Found in: `mod.rs`, `compaction_group_manager.rs`
+- **`write_limits`** - Found in: `compaction_group_manager.rs`
+- **`write_stop_l0_file_count`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`write_stop_l0_size`** - Found in: `mod.rs`, `compaction_group_schedule.rs`
+- **`write_stop_sub_level_count`** - Found in: `mod.rs`
+- **`write_throughput`** - Found in: `mod.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

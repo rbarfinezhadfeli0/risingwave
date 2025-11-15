@@ -1,0 +1,136 @@
+# Keywords: mod.rs
+
+## File
+- **Path:** `src/common/src/catalog/mod.rs`
+
+## Extracted Keywords
+
+This file contains 87 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### B
+
+- **`BoxStream`** - Identifier found in this file
+- **`BoxedError`** - Identifier found in this file
+#### C
+
+- **`CatalogVersion`** - Identifier found in this file
+- **`ColumnCatalog`** - Identifier found in this file
+- **`ColumnDescVersion`** - Identifier found in this file
+- **`ColumnId`** - Identifier found in this file
+- **`ConflictBehavior`** - Identifier found in this file
+- **`ConnectionId`** - Identifier found in this file
+- **`CreateType`** - Identifier found in this file
+- **`checked_conflict_behaviors`** - Identifier found in this file
+- **`connection_id`** - Identifier found in this file
+- **`contains`** - Identifier found in this file
+#### D
+
+- **`DataChunk`** - Identifier found in this file
+- **`DataType`** - Identifier found in this file
+- **`DatabaseId`** - Identifier found in this file
+- **`DoUpdateIfNotNull`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+- **`debezium_cdc_source_cols`** - Identifier found in this file
+- **`debug_to_string`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`default_key_column_name_version_mapping`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`display`** - Identifier found in this file
+#### E
+
+- **`Engine`** - Identifier found in this file
+- **`external_table`** - Identifier found in this file
+#### F
+
+- **`FieldDisplay`** - Identifier found in this file
+- **`FieldLike`** - Identifier found in this file
+- **`FunctionId`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_proto`** - Identifier found in this file
+- **`from_protobuf`** - Identifier found in this file
+- **`function_id`** - Identifier found in this file
+#### G
+
+- **`get_id`** - Identifier found in this file
+#### H
+
+- **`HandleConflictBehavior`** - Identifier found in this file
+#### I
+
+- **`IgnoreConflict`** - Identifier found in this file
+- **`IndexId`** - Identifier found in this file
+- **`index_id`** - Identifier found in this file
+- **`information_schema`** - Identifier found in this file
+- **`internal_table`** - Identifier found in this file
+- **`is_system_schema`** - Identifier found in this file
+#### M
+
+- **`macro_export`** - Identifier found in this file
+- **`macro_rules`** - Identifier found in this file
+#### N
+
+- **`NoCheck`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`next`** - Identifier found in this file
+#### O
+
+- **`ObjectId`** - Identifier found in this file
+#### P
+
+- **`PartialEq`** - Identifier found in this file
+- **`PartialOrd`** - Identifier found in this file
+- **`PbCreateType`** - Identifier found in this file
+- **`PbEngine`** - Identifier found in this file
+- **`PbHandleConflictBehavior`** - Identifier found in this file
+- **`PbStreamJobStatus`** - Identifier found in this file
+- **`parse_display`** - Identifier found in this file
+- **`pb_create_type`** - Identifier found in this file
+- **`pg_catalog`** - Identifier found in this file
+- **`physical_table`** - Identifier found in this file
+- **`placeholder`** - Identifier found in this file
+- **`plan_common`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`read_table`** - Identifier found in this file
+- **`retention_seconds`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`rw_catalog`** - Identifier found in this file
+#### S
+
+- **`SchemaId`** - Identifier found in this file
+- **`SecretId`** - Identifier found in this file
+- **`SourceVersionId`** - Identifier found in this file
+- **`StreamJobStatus`** - Identifier found in this file
+- **`SysCatalogReader`** - Identifier found in this file
+- **`SysCatalogReaderRef`** - Identifier found in this file
+- **`schema_id`** - Identifier found in this file
+- **`schema_name`** - Identifier found in this file
+- **`schema_test_utils`** - Identifier found in this file
+- **`secret_id`** - Identifier found in this file
+- **`stream_job_status`** - Identifier found in this file
+#### T
+
+- **`TableId`** - Identifier found in this file
+- **`TableOption`** - Identifier found in this file
+- **`TableVersionId`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`table_option`** - Identifier found in this file
+- **`tb_conflict_behavior`** - Identifier found in this file
+- **`test_utils`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_proto`** - Identifier found in this file
+- **`to_protobuf`** - Identifier found in this file
+#### U
+
+- **`UserId`** - Identifier found in this file
+- **`user_id`** - Identifier found in this file
+#### W
+
+- **`with`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

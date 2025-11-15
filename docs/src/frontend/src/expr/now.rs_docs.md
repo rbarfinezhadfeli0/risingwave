@@ -1,0 +1,256 @@
+# Documentation: now.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/expr/now.rs`
+- **Type:** .rs
+- **Size:** 3868 characters, 127 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use risingwave_common::types::DataType;
+use risingwave_common::util::epoch::Epoch;
+use risingwave_pb::expr::ExprNode;
+use risingwave_pb::expr::expr_node::{self, NowRexNode};
+
+use super::{Expr, ExprImpl, ExprRewriter, FunctionCall, Literal};
+use crate::expr::ExprVisitor;
+
+/// The `NOW()` function.
+/// - in streaming queries, it represents a retractable monotonic timestamp stream,
+/// - in batch queries, it represents a constant timestamp.
+///
+/// `NOW()` should only appear during optimization, or in the table catalog for column default
+/// values. Before execution, it should be rewritten to `Literal` in batch queries, or `NowNode` in
+/// streaming queries.
+#[derive(Debug, Clone, PartialEq, Eq, Hash, Default)]
+pub struct Now;
+
+impl Expr for Now {
+    fn return_type(&self) -> DataType {
+        DataType::Timestamptz
+    }
+
+    fn to_expr_proto(&self) -> ExprNode {
+        ExprNode {
+            function_type: expr_node::Type::Unspecified.into(),
+            return_type: Some(self.return_type().into()),
+            rex_node: Some(expr_node::RexNode::Now(NowRexNode {})),
+        }
+    }
+}
+
+/// Expression rewriter to inline `NOW()` and `PROCTIME()` to a literal extracted from the epoch.
+///
+/// This should only be applied for batch queries. See the documentation of [`Now`] for details.
+pub struct InlineNowProcTime {
+    /// The current epoch value.
+    epoch: Epoch,
+}
+
+impl InlineNowProcTime {
+    pub fn new(epoch: Epoch) -> Self {
+        Self { epoch }
+    }
+
+    fn literal(&self) -> ExprImpl {
+        Literal::new(Some(self.epoch.as_scalar()), Now.return_type()).into()
+    }
+}
+
+impl ExprRewriter for InlineNowProcTime {
+    fn rewrite_now(&mut self, _now: Now) -> ExprImpl {
+        self.literal()
+    }
+
+    fn rewrite_function_call(&mut self, func_call: super::FunctionCall) -> ExprImpl {
+        let (func_type, inputs, ret) = func_call.decompose();
+
+        if let expr_node::Type::Proctime = func_type {
+            assert!(inputs.is_empty());
+            return self.literal();
+        }
+
+        let inputs = inputs
+            .into_iter()
+            .map(|expr| self.rewrite_expr(expr))
+            .collect();
+        FunctionCall::new_unchecked(func_type, inputs, ret).into()
+    }
+}
+
+/// Expression rewriter to rewrite `NOW()` to `PROCTIME()`
+///
+/// This is applied for the sink into table query for those column with default expression containing `now()` because streaming execution can not handle `now` expression
+pub struct RewriteNowToProcTime;
+
+impl ExprRewriter for RewriteNowToProcTime {
+    fn rewrite_now(&mut self, _now: Now) -> ExprImpl {
+        FunctionCall::new(expr_node::Type::Proctime, vec![])
+            .unwrap()
+            .into()
+    }
+}
+
+#[derive(Default)]
+pub struct NowProcTimeFinder {
+    has: bool,
+}
+
+impl NowProcTimeFinder {
+    pub fn has(&self) -> bool {
+        self.has
+    }
+}
+
+impl ExprVisitor for NowProcTimeFinder {
+    fn visit_now(&mut self, _: &Now) {
+        self.has = true;
+    }
+
+    fn visit_function_call(&mut self, func_call: &FunctionCall) {
+        if let expr_node::Type::Proctime = func_call.func_type {
+            self.has = true;
+            return;
+        }
+
+        func_call
+            .inputs()
+            .iter()
+            .for_each(|expr| self.visit_expr(expr));
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`now.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 127
+- Total characters: 3868
+- Identifiers found: 51
+
+### Extracted Identifiers
+
+The following 51 identifiers were extracted from this file:
+
+- `DataType`
+- `ExprImpl`
+- `ExprNode`
+- `ExprRewriter`
+- `ExprVisitor`
+- `FunctionCall`
+- `InlineNowProcTime`
+- `NOW`
+- `Now`
+- `NowNode`
+- `NowProcTimeFinder`
+- `NowRexNode`
+- `PROCTIME`
+- `PartialEq`
+- `RewriteNowToProcTime`
+- `RexNode`
+- `RisingWave`
+- `Some`
+- `as_scalar`
+- `collect`
+- `decompose`
+- `derive`
+- `expr_node`
+- `for_each`
+- `func_call`
+- `func_type`
+- `function_type`
+- `has`
+- `inputs`
+- `into`
+- `into_iter`
+- `is_empty`
+- `iter`
+- `let`
+- `literal`
+- `map`
+- `new`
+- `new_unchecked`
+- `now`
+- `return_type`
+- `rewrite_expr`
+- `rewrite_function_call`
+- `rewrite_now`
+- `rex_node`
+- `risingwave_common`
+- `risingwave_pb`
+- `to_expr_proto`
+- `unwrap`
+- `visit_expr`
+- `visit_function_call`
+
+_(... and 1 more)_
+
+## Code Structure
+
+### Functions/Methods (10 found)
+
+- `return_type()`
+- `to_expr_proto()`
+- `new()`
+- `literal()`
+- `rewrite_now()`
+- `rewrite_function_call()`
+- `rewrite_now()`
+- `has()`
+- `visit_now()`
+- `visit_function_call()`
+
+### Types/Classes (4 found)
+
+- `Now`
+- `InlineNowProcTime`
+- `RewriteNowToProcTime`
+- `NowProcTimeFinder`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

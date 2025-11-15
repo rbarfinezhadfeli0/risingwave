@@ -1,0 +1,247 @@
+# Documentation: function.rs
+
+## File Metadata
+- **Path:** `src/meta/model/src/function.rs`
+- **Type:** .rs
+- **Size:** 4206 characters, 125 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::collections::BTreeMap;
+
+use risingwave_pb::catalog::PbFunction;
+use risingwave_pb::catalog::function::Kind;
+use sea_orm::ActiveValue::Set;
+use sea_orm::entity::prelude::*;
+use serde::{Deserialize, Serialize};
+
+use crate::{DataType, DataTypeArray, FunctionId, Property};
+
+#[derive(Clone, Debug, PartialEq, Eq, EnumIter, DeriveActiveEnum, Serialize, Deserialize)]
+#[sea_orm(rs_type = "String", db_type = "string(None)")]
+pub enum FunctionKind {
+    #[sea_orm(string_value = "Scalar")]
+    Scalar,
+    #[sea_orm(string_value = "Table")]
+    Table,
+    #[sea_orm(string_value = "Aggregate")]
+    Aggregate,
+}
+
+#[derive(Clone, Debug, PartialEq, DeriveEntityModel, Eq, Serialize, Deserialize)]
+#[sea_orm(table_name = "function")]
+pub struct Model {
+    #[sea_orm(primary_key, auto_increment = false)]
+    pub function_id: FunctionId,
+    pub name: String,
+    // encode Vec<String> as comma separated string
+    pub arg_names: String,
+    pub arg_types: DataTypeArray,
+    pub return_type: DataType,
+    pub language: String,
+    pub runtime: Option<String>,
+    pub link: Option<String>,
+    pub name_in_runtime: Option<String>,
+    pub body: Option<String>,
+    pub compressed_binary: Option<Vec<u8>>,
+    pub kind: FunctionKind,
+    // To keep compatible with legacy code, this is not included in `options`.
+    pub always_retry_on_network_error: bool,
+    pub options: Option<Property>,
+}
+
+#[derive(Copy, Clone, Debug, EnumIter, DeriveRelation)]
+pub enum Relation {
+    #[sea_orm(
+        belongs_to = "super::object::Entity",
+        from = "Column::FunctionId",
+        to = "super::object::Column::Oid",
+        on_update = "NoAction",
+        on_delete = "Cascade"
+    )]
+    Object,
+}
+
+impl Related<super::object::Entity> for Entity {
+    fn to() -> RelationDef {
+        Relation::Object.def()
+    }
+}
+
+impl ActiveModelBehavior for ActiveModel {}
+
+impl From<Kind> for FunctionKind {
+    fn from(kind: Kind) -> Self {
+        match kind {
+            Kind::Scalar(_) => Self::Scalar,
+            Kind::Table(_) => Self::Table,
+            Kind::Aggregate(_) => Self::Aggregate,
+        }
+    }
+}
+
+impl From<FunctionKind> for Kind {
+    fn from(value: FunctionKind) -> Self {
+        match value {
+            FunctionKind::Scalar => Self::Scalar(Default::default()),
+            FunctionKind::Table => Self::Table(Default::default()),
+            FunctionKind::Aggregate => Self::Aggregate(Default::default()),
+        }
+    }
+}
+
+impl From<PbFunction> for ActiveModel {
+    fn from(function: PbFunction) -> Self {
+        let mut options = BTreeMap::new();
+        if let Some(b) = function.is_batched {
+            options.insert("batch".to_string(), b.to_string());
+        }
+        if let Some(b) = function.is_async {
+            options.insert("async".to_string(), b.to_string());
+        }
+        Self {
+            function_id: Set(function.id as _),
+            name: Set(function.name),
+            arg_names: Set(function.arg_names.join(",")),
+            arg_types: Set(DataTypeArray::from(function.arg_types)),
+            return_type: Set(DataType::from(&function.return_type.unwrap())),
+            language: Set(function.language),
+            runtime: Set(function.runtime),
+            link: Set(function.link),
+            name_in_runtime: Set(function.name_in_runtime),
+            body: Set(function.body),
+            compressed_binary: Set(function.compressed_binary),
+            kind: Set(function.kind.unwrap().into()),
+            always_retry_on_network_error: Set(function.always_retry_on_network_error),
+            options: Set(Some(options.into())),
+        }
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`function.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 125
+- Total characters: 4206
+- Identifiers found: 54
+
+### Extracted Identifiers
+
+The following 54 identifiers were extracted from this file:
+
+- `ActiveModel`
+- `ActiveModelBehavior`
+- `ActiveValue`
+- `Aggregate`
+- `DataType`
+- `DataTypeArray`
+- `DeriveActiveEnum`
+- `DeriveEntityModel`
+- `DeriveRelation`
+- `EnumIter`
+- `FunctionId`
+- `FunctionKind`
+- `Model`
+- `NoAction`
+- `PartialEq`
+- `PbFunction`
+- `Relation`
+- `RelationDef`
+- `RisingWave`
+- `Scalar`
+- `Set`
+- `Some`
+- `Table`
+- `always_retry_on_network_error`
+- `arg_names`
+- `arg_types`
+- `auto_increment`
+- `belongs_to`
+- `compressed_binary`
+- `db_type`
+- `def`
+- `default`
+- `derive`
+- `from`
+- `function_id`
+- `insert`
+- `into`
+- `is_async`
+- `is_batched`
+- `join`
+- `name_in_runtime`
+- `new`
+- `on_delete`
+- `on_update`
+- `primary_key`
+- `return_type`
+- `risingwave_pb`
+- `rs_type`
+- `sea_orm`
+- `string`
+
+_(... and 4 more)_
+
+## Code Structure
+
+### Functions/Methods (4 found)
+
+- `to()`
+- `from()`
+- `from()`
+- `from()`
+
+### Types/Classes (3 found)
+
+- `FunctionKind`
+- `Model`
+- `Relation`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

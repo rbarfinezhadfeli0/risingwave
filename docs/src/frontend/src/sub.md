@@ -1,0 +1,1104 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1018
+
+## Keywords (A-Z)
+
+### A
+
+- **`AclMode`** - Found in: `session.rs`
+- **`ActorCount`** - Found in: `session.rs`
+- **`ActorCountPerParallelism`** - Found in: `session.rs`
+- **`ActorSplit`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`ActorState`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`AddWorkerNode`** - Found in: `session.rs`
+- **`AddWorkerNodeProperty`** - Found in: `session.rs`
+- **`AddressRef`** - Found in: `session.rs`, `test_utils.rs`
+- **`AdhocKind`** - Found in: `error.rs`
+- **`AlreadyExists`** - Found in: `error.rs`
+- **`ArrayError`** - Found in: `error.rs`
+- **`AsReport`** - Found in: `error.rs`
+- **`AssociatedSourceId`** - Found in: `test_utils.rs`
+- **`AuthContext`** - Found in: `session.rs`, `test_utils.rs`
+- **`AuthInfo`** - Found in: `test_utils.rs`
+- **`abort_jobs`** - Found in: `session.rs`
+- **`acquire`** - Found in: `session.rs`
+- **`action_with_opts`** - Found in: `test_utils.rs`
+- **`activate`** - Found in: `session.rs`
+- **`active_sessions`** - Found in: `session.rs`
+- **`add_schema_id`** - Found in: `test_utils.rs`
+- **`add_service`** - Found in: `session.rs`
+- **`add_table_for_test`** - Found in: `test_utils.rs`
+- **`add_table_or_index_id`** - Found in: `test_utils.rs`
+- **`add_table_or_sink_id`** - Found in: `test_utils.rs`
+- **`add_table_or_source_id`** - Found in: `test_utils.rs`
+- **`add_table_or_subscription_id`** - Found in: `test_utils.rs`
+- **`advertise_addr`** - Found in: `lib.rs`, `session.rs`
+- **`allow`** - Found in: `telemetry.rs`, `lib.rs`, `health_service.rs`
+- **`alter_name`** - Found in: `test_utils.rs`
+- **`alter_name_request`** - Found in: `test_utils.rs`
+- **`alter_owner`** - Found in: `test_utils.rs`
+- **`alter_owner_request`** - Found in: `test_utils.rs`
+- **`alter_parallelism`** - Found in: `test_utils.rs`
+- **`alter_resource_group`** - Found in: `test_utils.rs`
+- **`alter_secret`** - Found in: `test_utils.rs`
+- **`alter_set_schema`** - Found in: `test_utils.rs`
+- **`alter_set_schema_request`** - Found in: `test_utils.rs`
+- **`alter_sink_props`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`alter_source`** - Found in: `test_utils.rs`
+- **`alter_swap_rename`** - Found in: `test_utils.rs`
+- **`alter_swap_rename_request`** - Found in: `test_utils.rs`
+- **`alter_table_name_by_id`** - Found in: `test_utils.rs`
+- **`and_then`** - Found in: `session.rs`
+- **`anyhow_kind`** - Found in: `error.rs`
+- **`apply_throttle`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`arg`** - Found in: `test_utils.rs`
+- **`arg_types`** - Found in: `session.rs`
+- **`as_deref`** - Found in: `session.rs`
+- **`as_file`** - Found in: `test_utils.rs`
+- **`as_millis`** - Found in: `session.rs`
+- **`as_ref`** - Found in: `session.rs`, `test_utils.rs`
+- **`as_str`** - Found in: `session.rs`
+- **`assert_eq`** - Found in: `test_utils.rs`
+- **`assert_matches`** - Found in: `lib.rs`
+- **`async_trait`** - Found in: `telemetry.rs`, `test_utils.rs`, `meta_client.rs`, `health_service.rs`
+- **`auth_context`** - Found in: `session.rs`
+- **`auth_info`** - Found in: `session.rs`, `test_utils.rs`
+
+### B
+
+- **`BackgroundShutdownRuntime`** - Found in: `session.rs`
+- **`BatchConfig`** - Found in: `session.rs`
+- **`BatchError`** - Found in: `error.rs`
+- **`BatchSpillMetrics`** - Found in: `session.rs`
+- **`BindError`** - Found in: `error.rs`
+- **`BindErrorRoot`** - Found in: `error.rs`
+- **`BoundStatement`** - Found in: `session.rs`
+- **`BoxedError`** - Found in: `session.rs`, `test_utils.rs`, `error.rs`
+- **`BoxedKind`** - Found in: `error.rs`
+- **`BranchedObject`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`backup_service`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`batch_config`** - Found in: `lib.rs`, `session.rs`
+- **`batch_exchange_connection_pool_size`** - Found in: `session.rs`
+- **`batch_memory`** - Found in: `session.rs`
+- **`batch_memory_limit`** - Found in: `session.rs`
+- **`batch_total_mem`** - Found in: `session.rs`
+- **`bind`** - Found in: `session.rs`
+- **`bind_data_type`** - Found in: `lib.rs`
+- **`boot_metrics_service`** - Found in: `session.rs`
+- **`bound_result`** - Found in: `session.rs`
+- **`box_patterns`** - Found in: `lib.rs`
+- **`build`** - Found in: `session.rs`
+- **`build_graph`** - Found in: `lib.rs`
+- **`builder`** - Found in: `session.rs`
+- **`bypass_cluster_limits`** - Found in: `session.rs`
+
+### C
+
+- **`CancellationToken`** - Found in: `lib.rs`
+- **`CastError`** - Found in: `error.rs`
+- **`Catalog`** - Found in: `session.rs`
+- **`CatalogError`** - Found in: `session.rs`, `error.rs`
+- **`CatalogReader`** - Found in: `session.rs`
+- **`CatalogWriter`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`CatalogWriterImpl`** - Found in: `session.rs`
+- **`CheckRelationError`** - Found in: `session.rs`
+- **`ClearText`** - Found in: `session.rs`
+- **`ClusterLimit`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`ColIndexMapping`** - Found in: `test_utils.rs`
+- **`CompactTaskAssignment`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`CompactTaskProgress`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`CompactionGroupInfo`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`ComputeClientPool`** - Found in: `session.rs`
+- **`ComputeClientPoolRef`** - Found in: `session.rs`
+- **`ConfigReporter`** - Found in: `session.rs`
+- **`ConnectionCatalog`** - Found in: `session.rs`
+- **`ConnectionContext`** - Found in: `lib.rs`
+- **`ConnectionId`** - Found in: `session.rs`, `test_utils.rs`
+- **`ConnectorError`** - Found in: `error.rs`
+- **`CreateDb`** - Found in: `test_utils.rs`
+- **`CreateUser`** - Found in: `test_utils.rs`
+- **`CursorManager`** - Found in: `session.rs`
+- **`CursorMetrics`** - Found in: `session.rs`
+- **`can_create_db`** - Found in: `test_utils.rs`
+- **`can_create_user`** - Found in: `test_utils.rs`
+- **`can_login`** - Found in: `session.rs`, `test_utils.rs`
+- **`cancel`** - Found in: `session.rs`
+- **`cancel_creating_jobs`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`cancel_creating_jobs_in_session`** - Found in: `session.rs`, `test_utils.rs`
+- **`cancel_creating_jobs_request`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`cancel_current_creating_job`** - Found in: `session.rs`
+- **`cancel_current_query`** - Found in: `session.rs`
+- **`cancel_queries_in_session`** - Found in: `session.rs`, `test_utils.rs`
+- **`catalog_id`** - Found in: `telemetry.rs`
+- **`catalog_reader`** - Found in: `session.rs`, `test_utils.rs`
+- **`catalog_service`** - Found in: `session.rs`, `test_utils.rs`
+- **`catalog_updated_rx`** - Found in: `session.rs`
+- **`catalog_updated_tx`** - Found in: `session.rs`
+- **`catalog_writer`** - Found in: `session.rs`
+- **`cell_update`** - Found in: `lib.rs`
+- **`cfg`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`
+- **`changed_props`** - Found in: `meta_client.rs`
+- **`changed_secret_refs`** - Found in: `meta_client.rs`
+- **`channel`** - Found in: `session.rs`
+- **`check`** - Found in: `session.rs`, `health_service.rs`
+- **`check_cluster_limits`** - Found in: `session.rs`
+- **`check_connection_name_duplicated`** - Found in: `session.rs`
+- **`check_function_name_duplicated`** - Found in: `session.rs`
+- **`check_idle_in_transaction_timeout`** - Found in: `session.rs`
+- **`check_idle_txn_interval`** - Found in: `session.rs`
+- **`check_privileges`** - Found in: `session.rs`
+- **`check_relation_name_duplicated`** - Found in: `session.rs`
+- **`check_schema_writable`** - Found in: `session.rs`
+- **`check_secret_name_duplicated`** - Found in: `session.rs`
+- **`checkpoint_version`** - Found in: `meta_client.rs`
+- **`clap`** - Found in: `lib.rs`
+- **`clean_spill_directory`** - Found in: `session.rs`
+- **`clear`** - Found in: `session.rs`
+- **`clear_cancel_query_flag`** - Found in: `session.rs`
+- **`client_pool`** - Found in: `session.rs`
+- **`clone`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`
+- **`clone_from`** - Found in: `test_utils.rs`
+- **`cloned`** - Found in: `session.rs`
+- **`cluster_id`** - Found in: `session.rs`
+- **`cluster_limit`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`code`** - Found in: `error.rs`
+- **`collect`** - Found in: `session.rs`, `meta_client.rs`
+- **`column_index_mapping`** - Found in: `test_utils.rs`
+- **`command`** - Found in: `lib.rs`
+- **`comment_on`** - Found in: `test_utils.rs`
+- **`compute_client_config`** - Found in: `session.rs`
+- **`compute_client_pool`** - Found in: `session.rs`
+- **`compute_runtime`** - Found in: `session.rs`
+- **`config`** - Found in: `session.rs`
+- **`config_entry`** - Found in: `error.rs`
+- **`config_map`** - Found in: `session.rs`
+- **`config_path`** - Found in: `lib.rs`, `session.rs`
+- **`config_value`** - Found in: `error.rs`
+- **`connect`** - Found in: `session.rs`, `test_utils.rs`
+- **`connect_inner`** - Found in: `session.rs`
+- **`connection_catalog`** - Found in: `session.rs`
+- **`connection_name`** - Found in: `session.rs`
+- **`connector_conn_ref`** - Found in: `meta_client.rs`
+- **`connector_name`** - Found in: `telemetry.rs`
+- **`context`** - Found in: `meta_client.rs`
+- **`context_id`** - Found in: `meta_client.rs`
+- **`convert`** - Found in: `session.rs`
+- **`create_connection`** - Found in: `test_utils.rs`
+- **`create_connection_request`** - Found in: `test_utils.rs`
+- **`create_database`** - Found in: `test_utils.rs`
+- **`create_dummy_session`** - Found in: `session.rs`, `test_utils.rs`
+- **`create_function`** - Found in: `test_utils.rs`
+- **`create_index`** - Found in: `test_utils.rs`
+- **`create_materialized_view`** - Found in: `test_utils.rs`
+- **`create_proto_file`** - Found in: `test_utils.rs`
+- **`create_report`** - Found in: `telemetry.rs`
+- **`create_schema`** - Found in: `test_utils.rs`
+- **`create_secret`** - Found in: `test_utils.rs`
+- **`create_sink`** - Found in: `test_utils.rs`
+- **`create_sink_inner`** - Found in: `test_utils.rs`
+- **`create_source`** - Found in: `session.rs`, `test_utils.rs`
+- **`create_source_inner`** - Found in: `test_utils.rs`
+- **`create_subscription`** - Found in: `test_utils.rs`
+- **`create_subscription_inner`** - Found in: `test_utils.rs`
+- **`create_table`** - Found in: `test_utils.rs`
+- **`create_temporary_source`** - Found in: `session.rs`
+- **`create_user`** - Found in: `test_utils.rs`
+- **`create_view`** - Found in: `test_utils.rs`
+- **`creating_streaming_job_tracker`** - Found in: `session.rs`
+- **`creating_streaming_tracker`** - Found in: `session.rs`
+- **`current_query_cancel_flag`** - Found in: `session.rs`
+- **`current_timestamp`** - Found in: `telemetry.rs`
+- **`cursor_manager`** - Found in: `session.rs`
+- **`cursor_metrics`** - Found in: `session.rs`
+
+### D
+
+- **`DataType`** - Found in: `session.rs`
+- **`DatabaseId`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`DdlProgress`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`Deprecated`** - Found in: `error.rs`
+- **`DistributedQueryMetrics`** - Found in: `session.rs`
+- **`Duplicated`** - Found in: `session.rs`
+- **`database`** - Found in: `session.rs`
+- **`database_id`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`database_name`** - Found in: `session.rs`
+- **`db_id`** - Found in: `session.rs`, `test_utils.rs`
+- **`db_name`** - Found in: `session.rs`, `test_utils.rs`
+- **`ddl_progress`** - Found in: `meta_client.rs`
+- **`ddl_service`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`dead_code`** - Found in: `session.rs`
+- **`debug_assertions`** - Found in: `session.rs`
+- **`default`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`
+- **`default_frontend_total_memory_bytes`** - Found in: `lib.rs`
+- **`default_value`** - Found in: `lib.rs`
+- **`default_value_t`** - Found in: `lib.rs`
+- **`delete_session`** - Found in: `session.rs`
+- **`derive`** - Found in: `telemetry.rs`, `lib.rs`, `session.rs`, `error.rs`
+- **`derive_partial_eq_without_eq`** - Found in: `lib.rs`
+- **`describe_portal`** - Found in: `session.rs`
+- **`describe_statement`** - Found in: `session.rs`
+- **`descriptor_set_out`** - Found in: `test_utils.rs`
+- **`distributed_query_limit`** - Found in: `session.rs`
+- **`downgrade`** - Found in: `session.rs`
+- **`drop`** - Found in: `session.rs`
+- **`drop_connection`** - Found in: `test_utils.rs`
+- **`drop_database`** - Found in: `test_utils.rs`
+- **`drop_function`** - Found in: `test_utils.rs`
+- **`drop_index`** - Found in: `test_utils.rs`
+- **`drop_materialized_view`** - Found in: `test_utils.rs`
+- **`drop_schema`** - Found in: `test_utils.rs`
+- **`drop_schema_id`** - Found in: `test_utils.rs`
+- **`drop_secret`** - Found in: `test_utils.rs`
+- **`drop_sink`** - Found in: `test_utils.rs`
+- **`drop_source`** - Found in: `session.rs`, `test_utils.rs`
+- **`drop_subscription`** - Found in: `test_utils.rs`
+- **`drop_table`** - Found in: `test_utils.rs`
+- **`drop_table_or_index_id`** - Found in: `test_utils.rs`
+- **`drop_table_or_sink_id`** - Found in: `test_utils.rs`
+- **`drop_table_or_source_id`** - Found in: `test_utils.rs`
+- **`drop_table_or_subscription_id`** - Found in: `test_utils.rs`
+- **`drop_temporary_source`** - Found in: `session.rs`
+- **`drop_user`** - Found in: `test_utils.rs`
+- **`drop_view`** - Found in: `test_utils.rs`
+- **`dummy_addr`** - Found in: `session.rs`
+- **`duplicated`** - Found in: `session.rs`
+
+### E
+
+- **`EncryptionType`** - Found in: `session.rs`
+- **`Err`** - Found in: `session.rs`, `test_utils.rs`
+- **`ErrorCode`** - Found in: `session.rs`, `test_utils.rs`, `error.rs`
+- **`ErrorKind`** - Found in: `session.rs`
+- **`EventLog`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`ExecContext`** - Found in: `session.rs`
+- **`ExecContextGuard`** - Found in: `session.rs`
+- **`Explicit`** - Found in: `session.rs`
+- **`ExprError`** - Found in: `error.rs`
+- **`elapse_since_last_idle_instant`** - Found in: `session.rs`
+- **`elapse_since_running_sql`** - Found in: `session.rs`
+- **`elapsed`** - Found in: `session.rs`
+- **`empty_result`** - Found in: `session.rs`
+- **`enable_all`** - Found in: `session.rs`
+- **`enable_barrier_read`** - Found in: `lib.rs`, `session.rs`
+- **`enable_spill`** - Found in: `session.rs`
+- **`encode_to_vec`** - Found in: `telemetry.rs`
+- **`encrypted_password`** - Found in: `session.rs`
+- **`encrypted_value`** - Found in: `session.rs`
+- **`encryption_type`** - Found in: `session.rs`
+- **`end_session`** - Found in: `session.rs`, `test_utils.rs`
+- **`env`** - Found in: `lib.rs`, `session.rs`
+- **`error`** - Found in: `session.rs`, `error.rs`
+- **`error_generic_member_access`** - Found in: `lib.rs`
+- **`event_name`** - Found in: `telemetry.rs`
+- **`event_stage`** - Found in: `telemetry.rs`
+- **`exceed_hard_limit`** - Found in: `session.rs`
+- **`exceed_soft_limit`** - Found in: `session.rs`
+- **`exec_context`** - Found in: `session.rs`
+- **`execute`** - Found in: `session.rs`
+- **`expect`** - Found in: `session.rs`, `test_utils.rs`
+- **`explain_stream_graph`** - Found in: `lib.rs`
+- **`extend_one`** - Found in: `lib.rs`
+- **`extend_privileges`** - Found in: `test_utils.rs`
+- **`extended_handle`** - Found in: `session.rs`
+
+### F
+
+- **`FetchCursor`** - Found in: `session.rs`
+- **`FormatIterator`** - Found in: `session.rs`
+- **`FragmentDistribution`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`FrontendClientPool`** - Found in: `session.rs`
+- **`FrontendClientPoolRef`** - Found in: `session.rs`
+- **`FrontendConfig`** - Found in: `session.rs`
+- **`FrontendEnv`** - Found in: `session.rs`, `test_utils.rs`
+- **`FrontendMetaClient`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`FrontendMetaClientImpl`** - Found in: `session.rs`, `meta_client.rs`
+- **`FrontendMetrics`** - Found in: `session.rs`
+- **`FrontendObserverNode`** - Found in: `session.rs`
+- **`FrontendOpts`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`
+- **`FrontendReport`** - Found in: `telemetry.rs`
+- **`FrontendServiceImpl`** - Found in: `session.rs`
+- **`FrontendServiceServer`** - Found in: `session.rs`
+- **`FrontendTelemetryCreator`** - Found in: `telemetry.rs`, `session.rs`
+- **`FrontendTelemetryReport`** - Found in: `telemetry.rs`
+- **`FunctionId`** - Found in: `test_utils.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`fetch_add`** - Found in: `session.rs`, `test_utils.rs`
+- **`fill_bytes`** - Found in: `session.rs`
+- **`first_valid_schema`** - Found in: `session.rs`
+- **`flag_guard`** - Found in: `session.rs`
+- **`flush`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`for`** - Found in: `error.rs`
+- **`for_await`** - Found in: `test_utils.rs`
+- **`for_each`** - Found in: `session.rs`, `test_utils.rs`
+- **`for_test`** - Found in: `session.rs`, `test_utils.rs`
+- **`fragment_id`** - Found in: `meta_client.rs`
+- **`from`** - Found in: `session.rs`, `test_utils.rs`, `error.rs`
+- **`from_millis`** - Found in: `session.rs`
+- **`from_rpc_protobuf`** - Found in: `meta_client.rs`
+- **`from_secs`** - Found in: `lib.rs`, `session.rs`
+- **`from_str`** - Found in: `meta_client.rs`
+- **`from_utf8`** - Found in: `test_utils.rs`
+- **`frontend_address`** - Found in: `session.rs`
+- **`frontend_client_config`** - Found in: `session.rs`
+- **`frontend_client_pool`** - Found in: `session.rs`
+- **`frontend_compute_runtime_worker_threads`** - Found in: `session.rs`
+- **`frontend_config`** - Found in: `lib.rs`, `session.rs`
+- **`frontend_meta_client`** - Found in: `session.rs`
+- **`frontend_metrics`** - Found in: `session.rs`
+- **`frontend_observer_node`** - Found in: `session.rs`
+- **`frontend_rpc_addr`** - Found in: `session.rs`
+- **`frontend_rpc_listener_addr`** - Found in: `lib.rs`, `session.rs`
+- **`frontend_service`** - Found in: `session.rs`
+- **`frontend_service_server`** - Found in: `session.rs`
+- **`frontend_srv`** - Found in: `session.rs`
+- **`frontend_total_memory_bytes`** - Found in: `lib.rs`, `session.rs`
+- **`full_name`** - Found in: `session.rs`
+- **`function_name`** - Found in: `session.rs`
+- **`futures_async_stream`** - Found in: `test_utils.rs`
+
+### G
+
+- **`GrantAllSources`** - Found in: `test_utils.rs`
+- **`GrantAllTables`** - Found in: `test_utils.rs`
+- **`GrantPrivilege`** - Found in: `test_utils.rs`
+- **`GrpcStatus`** - Found in: `error.rs`
+- **`gen_id`** - Found in: `test_utils.rs`
+- **`gen_message`** - Found in: `session.rs`
+- **`get`** - Found in: `session.rs`, `test_utils.rs`
+- **`get_all_indexes_related_to_object`** - Found in: `test_utils.rs`
+- **`get_any_table_by_id`** - Found in: `session.rs`, `test_utils.rs`
+- **`get_cluster_limits`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`get_cluster_recovery_status`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_connection_by_name`** - Found in: `session.rs`
+- **`get_created_table_by_id`** - Found in: `test_utils.rs`
+- **`get_created_table_by_name`** - Found in: `session.rs`
+- **`get_current_version`** - Found in: `meta_client.rs`
+- **`get_cursor_manager`** - Found in: `session.rs`
+- **`get_database_and_schema_id_for_create`** - Found in: `session.rs`
+- **`get_database_by_id`** - Found in: `session.rs`
+- **`get_database_by_name`** - Found in: `session.rs`
+- **`get_database_id_by_schema`** - Found in: `test_utils.rs`
+- **`get_ddl_progress`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_explain_output`** - Found in: `test_utils.rs`
+- **`get_fragment_by_id`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_function_by_name_args`** - Found in: `session.rs`
+- **`get_hummock_checkpoint_version`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_hummock_current_version`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_id`** - Found in: `test_utils.rs`
+- **`get_index_by_id`** - Found in: `test_utils.rs`
+- **`get_meta_snapshot_manifest`** - Found in: `meta_client.rs`
+- **`get_meta_store_endpoint`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_or_init`** - Found in: `lib.rs`
+- **`get_schema_by_id`** - Found in: `session.rs`, `test_utils.rs`
+- **`get_schema_by_name`** - Found in: `session.rs`
+- **`get_secret_by_name`** - Found in: `session.rs`
+- **`get_session_params`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_source`** - Found in: `session.rs`
+- **`get_subscription_by_name`** - Found in: `session.rs`
+- **`get_subscription_by_schema_id_name`** - Found in: `session.rs`
+- **`get_system_params`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_table_by_id`** - Found in: `session.rs`
+- **`get_table_by_name`** - Found in: `session.rs`
+- **`get_tables`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`get_temporary_source`** - Found in: `session.rs`
+- **`get_user_by_name`** - Found in: `session.rs`, `test_utils.rs`
+- **`get_user_mut`** - Found in: `test_utils.rs`
+- **`get_user_name_by_id`** - Found in: `session.rs`, `test_utils.rs`
+- **`grant_privilege`** - Found in: `session.rs`, `test_utils.rs`
+
+### H
+
+- **`HashMap`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`HashSet`** - Found in: `lib.rs`, `test_utils.rs`
+- **`HealthCheckRequest`** - Found in: `health_service.rs`
+- **`HealthCheckResponse`** - Found in: `health_service.rs`
+- **`HealthServer`** - Found in: `session.rs`
+- **`HealthServiceImpl`** - Found in: `session.rs`, `health_service.rs`
+- **`HeapProfiler`** - Found in: `session.rs`
+- **`HostAddr`** - Found in: `session.rs`
+- **`HummockMetaClient`** - Found in: `meta_client.rs`
+- **`HummockSnapshotManager`** - Found in: `session.rs`
+- **`HummockSnapshotManagerRef`** - Found in: `session.rs`, `test_utils.rs`
+- **`HummockVersion`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`HummockVersionDelta`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`HummockVersionId`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`handle`** - Found in: `session.rs`
+- **`handle_bind`** - Found in: `session.rs`
+- **`handle_execute`** - Found in: `session.rs`
+- **`handle_parse`** - Found in: `session.rs`
+- **`hard_limit`** - Found in: `session.rs`
+- **`has_privilege`** - Found in: `session.rs`
+- **`health_check_response`** - Found in: `health_service.rs`
+- **`health_server`** - Found in: `session.rs`, `health_service.rs`
+- **`health_service`** - Found in: `lib.rs`, `session.rs`
+- **`health_srv`** - Found in: `session.rs`
+- **`heap_profiler`** - Found in: `session.rs`
+- **`heap_profiling`** - Found in: `lib.rs`, `session.rs`
+- **`heap_profiling_dir`** - Found in: `lib.rs`
+- **`heartbeat_interval_ms`** - Found in: `session.rs`
+- **`heartbeat_join_handle`** - Found in: `session.rs`
+- **`heartbeat_shutdown_sender`** - Found in: `session.rs`
+- **`hummock_snapshot_manager`** - Found in: `session.rs`, `test_utils.rs`
+
+### I
+
+- **`IcebergTable`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`IdleInTxnTimeout`** - Found in: `session.rs`
+- **`Implicit`** - Found in: `session.rs`
+- **`InTransaction`** - Found in: `session.rs`
+- **`IndexId`** - Found in: `test_utils.rs`
+- **`InternalError`** - Found in: `error.rs`
+- **`InvalidArgument`** - Found in: `error.rs`
+- **`InvalidConfigValue`** - Found in: `error.rs`
+- **`InvalidInput`** - Found in: `session.rs`
+- **`InvalidInputSyntax`** - Found in: `error.rs`
+- **`InvalidParameterValue`** - Found in: `error.rs`
+- **`IoError`** - Found in: `error.rs`
+- **`IpAddr`** - Found in: `session.rs`, `test_utils.rs`
+- **`ItemNotFound`** - Found in: `session.rs`, `test_utils.rs`, `error.rs`
+- **`idle_in_transaction_session_timeout`** - Found in: `session.rs`
+- **`if_let_guard`** - Found in: `lib.rs`
+- **`if_not_exists`** - Found in: `session.rs`
+- **`impl_trait_in_assoc_type`** - Found in: `lib.rs`
+- **`in_file`** - Found in: `test_utils.rs`
+- **`in_path`** - Found in: `test_utils.rs`
+- **`include_dropped_table`** - Found in: `meta_client.rs`
+- **`include_dropped_tables`** - Found in: `meta_client.rs`
+- **`include_imports`** - Found in: `test_utils.rs`
+- **`include_path`** - Found in: `test_utils.rs`
+- **`index_id`** - Found in: `test_utils.rs`
+- **`index_table`** - Found in: `test_utils.rs`
+- **`index_table_id`** - Found in: `test_utils.rs`
+- **`infer`** - Found in: `session.rs`
+- **`infer_describe`** - Found in: `session.rs`
+- **`infer_show_create_object`** - Found in: `session.rs`
+- **`infer_show_object`** - Found in: `session.rs`
+- **`infer_show_variable`** - Found in: `session.rs`
+- **`init`** - Found in: `session.rs`
+- **`init_exec_context`** - Found in: `session.rs`
+- **`inner`** - Found in: `error.rs`
+- **`insert`** - Found in: `session.rs`, `test_utils.rs`
+- **`insert_session`** - Found in: `session.rs`
+- **`internal_rpc_host_addr`** - Found in: `session.rs`
+- **`interval`** - Found in: `session.rs`
+- **`into`** - Found in: `telemetry.rs`, `session.rs`, `test_utils.rs`, `error.rs`
+- **`into_iter`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`into_owned`** - Found in: `test_utils.rs`
+- **`is_barrier_read`** - Found in: `session.rs`
+- **`is_creating`** - Found in: `session.rs`
+- **`is_creating_str`** - Found in: `session.rs`
+- **`is_empty`** - Found in: `session.rs`
+- **`is_none`** - Found in: `session.rs`
+- **`is_some`** - Found in: `session.rs`
+- **`is_super`** - Found in: `session.rs`, `test_utils.rs`
+- **`is_test`** - Found in: `telemetry.rs`
+- **`iter`** - Found in: `lib.rs`, `session.rs`
+- **`iter_databases`** - Found in: `test_utils.rs`
+- **`iter_mut`** - Found in: `session.rs`, `test_utils.rs`
+- **`iter_schemas`** - Found in: `test_utils.rs`
+- **`iter_util`** - Found in: `session.rs`
+- **`iterator_try_collect`** - Found in: `lib.rs`
+
+### J
+
+- **`JoinError`** - Found in: `error.rs`
+- **`JoinHandle`** - Found in: `session.rs`
+- **`jobs`** - Found in: `session.rs`
+- **`join`** - Found in: `session.rs`
+- **`join_error`** - Found in: `error.rs`
+- **`join_handle`** - Found in: `session.rs`
+- **`join_handles`** - Found in: `session.rs`
+
+### K
+
+- **`keys`** - Found in: `session.rs`
+
+### L
+
+- **`Left`** - Found in: `session.rs`
+- **`LocalFrontend`** - Found in: `test_utils.rs`
+- **`LocalSecretManager`** - Found in: `session.rs`
+- **`LocalSystemParamsManager`** - Found in: `session.rs`
+- **`LocalSystemParamsManagerRef`** - Found in: `session.rs`
+- **`last_idle_instant`** - Found in: `session.rs`
+- **`last_instant`** - Found in: `session.rs`
+- **`len`** - Found in: `session.rs`
+- **`let`** - Found in: `session.rs`, `test_utils.rs`
+- **`let_chains`** - Found in: `lib.rs`
+- **`limit_type`** - Found in: `session.rs`
+- **`list_active_write_limit`** - Found in: `meta_client.rs`
+- **`list_actor_splits`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_actor_splits_response`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_actor_states`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_actor_states_response`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_all_nodes`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_branched_object`** - Found in: `meta_client.rs`
+- **`list_branched_objects`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_change_log_epochs`** - Found in: `session.rs`
+- **`list_compact_task_assignment`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_compact_task_progress`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_event_log`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_fragment_distribution`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_fragment_distributions`** - Found in: `meta_client.rs`
+- **`list_hosted_iceberg_tables`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_hummock_active_write_limits`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_hummock_compaction_group_configs`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_hummock_meta_config`** - Found in: `meta_client.rs`
+- **`list_hummock_meta_configs`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_hummock_pinned_versions`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_iceberg_tables_response`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_meta_snapshots`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_object_dependencies`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_object_dependencies_response`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_rate_limits`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_rate_limits_response`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_streaming_job_states`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_streaming_job_states_response`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_table_fragments`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_table_fragments_response`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_version_deltas`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`list_worker_nodes`** - Found in: `meta_client.rs`
+- **`listen_addr`** - Found in: `lib.rs`, `session.rs`
+- **`load_config`** - Found in: `session.rs`
+- **`local_manager`** - Found in: `session.rs`
+- **`lock`** - Found in: `session.rs`
+
+### M
+
+- **`MemComparableError`** - Found in: `error.rs`
+- **`MemoryContext`** - Found in: `session.rs`
+- **`MessageMemoryManager`** - Found in: `lib.rs`
+- **`MetaAddressStrategy`** - Found in: `lib.rs`
+- **`MetaClient`** - Found in: `session.rs`, `meta_client.rs`
+- **`MetaConfig`** - Found in: `session.rs`
+- **`MetaSnapshotMetadata`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`MetricLevel`** - Found in: `lib.rs`, `session.rs`
+- **`MetricsManager`** - Found in: `lib.rs`, `session.rs`
+- **`MissedTickBehavior`** - Found in: `session.rs`
+- **`MockCatalogWriter`** - Found in: `session.rs`, `test_utils.rs`
+- **`MockFrontendMetaClient`** - Found in: `session.rs`, `test_utils.rs`
+- **`MockUserInfoWriter`** - Found in: `session.rs`, `test_utils.rs`
+- **`macro`** - Found in: `error.rs`
+- **`macro_metavar_expr`** - Found in: `lib.rs`
+- **`macro_use`** - Found in: `lib.rs`
+- **`map`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`map_err`** - Found in: `session.rs`
+- **`map_try_insert`** - Found in: `lib.rs`
+- **`max_batch_queries_per_frontend_node`** - Found in: `session.rs`
+- **`max_count`** - Found in: `session.rs`
+- **`max_single_query_size_bytes`** - Found in: `lib.rs`
+- **`max_total_query_size_bytes`** - Found in: `lib.rs`
+- **`maybe_vnode_count`** - Found in: `test_utils.rs`
+- **`md5_hash_with_salt`** - Found in: `session.rs`
+- **`mem_context`** - Found in: `session.rs`
+- **`memory_manager`** - Found in: `lib.rs`
+- **`message`** - Found in: `error.rs`
+- **`message_memory_manager`** - Found in: `lib.rs`
+- **`meta_addr`** - Found in: `lib.rs`, `session.rs`
+- **`meta_client`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`
+- **`meta_client_ref`** - Found in: `session.rs`
+- **`meta_config`** - Found in: `session.rs`
+- **`metrics_level`** - Found in: `lib.rs`, `session.rs`
+- **`min_epoch`** - Found in: `session.rs`
+- **`min_pinned_id`** - Found in: `meta_client.rs`
+- **`min_pinned_version_id`** - Found in: `meta_client.rs`
+- **`min_single_query_size_bytes`** - Found in: `lib.rs`
+- **`min_specialization`** - Found in: `lib.rs`
+- **`mock`** - Found in: `session.rs`, `test_utils.rs`
+- **`mut`** - Found in: `session.rs`
+
+### N
+
+- **`NamedTempFile`** - Found in: `test_utils.rs`
+- **`NoFunction`** - Found in: `error.rs`
+- **`NotFound`** - Found in: `error.rs`
+- **`NotImplemented`** - Found in: `error.rs`
+- **`NotSupported`** - Found in: `test_utils.rs`, `error.rs`
+- **`name`** - Found in: `lib.rs`, `session.rs`
+- **`negative_impls`** - Found in: `lib.rs`
+- **`new`** - Found in: `telemetry.rs`, `lib.rs`, `session.rs`, `test_utils.rs`, `meta_client.rs` (and 2 more)
+- **`new_default`** - Found in: `lib.rs`
+- **`new_multi_thread`** - Found in: `session.rs`
+- **`new_schema_id`** - Found in: `test_utils.rs`
+- **`new_with_meta_client`** - Found in: `session.rs`
+- **`new_without_default`** - Found in: `health_service.rs`
+- **`newtype`** - Found in: `error.rs`
+- **`next_notice`** - Found in: `session.rs`
+- **`node_type`** - Found in: `telemetry.rs`
+- **`none`** - Found in: `session.rs`
+- **`not`** - Found in: `session.rs`
+- **`notice`** - Found in: `session.rs`
+- **`notice_rx`** - Found in: `session.rs`
+- **`notice_to_user`** - Found in: `session.rs`
+- **`notice_tx`** - Found in: `session.rs`
+- **`now`** - Found in: `session.rs`
+
+### O
+
+- **`OAuth`** - Found in: `session.rs`
+- **`ObjectCheckItem`** - Found in: `session.rs`
+- **`ObjectId`** - Found in: `test_utils.rs`
+- **`ObjectName`** - Found in: `session.rs`
+- **`ObserverManager`** - Found in: `session.rs`
+- **`OnceLock`** - Found in: `session.rs`
+- **`OptimizerContext`** - Found in: `lib.rs`
+- **`OptimizerContextRef`** - Found in: `lib.rs`
+- **`OptionalAssociatedSourceId`** - Found in: `test_utils.rs`
+- **`OsString`** - Found in: `lib.rs`
+- **`OverrideConfig`** - Found in: `lib.rs`
+- **`OwnedByUserCatalog`** - Found in: `session.rs`
+- **`object_id`** - Found in: `test_utils.rs`
+- **`object_name`** - Found in: `test_utils.rs`
+- **`observer_join_handle`** - Found in: `session.rs`
+- **`observer_manager`** - Found in: `session.rs`
+- **`ok_or_else`** - Found in: `session.rs`
+- **`old_name`** - Found in: `test_utils.rs`
+- **`only`** - Found in: `session.rs`
+- **`optional_associated_source_id`** - Found in: `test_utils.rs`
+- **`out_file`** - Found in: `test_utils.rs`
+- **`out_path`** - Found in: `test_utils.rs`
+- **`output`** - Found in: `test_utils.rs`
+- **`output_fields`** - Found in: `session.rs`
+- **`override_opts`** - Found in: `lib.rs`
+- **`owner`** - Found in: `session.rs`
+- **`owner_id`** - Found in: `test_utils.rs`
+
+### P
+
+- **`ParserError`** - Found in: `error.rs`
+- **`PbComment`** - Found in: `test_utils.rs`
+- **`PbDatabase`** - Found in: `test_utils.rs`
+- **`PbFieldNotFound`** - Found in: `error.rs`
+- **`PbFunction`** - Found in: `test_utils.rs`
+- **`PbIndex`** - Found in: `test_utils.rs`
+- **`PbJobs`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`PbObjectDependencies`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`PbSchema`** - Found in: `test_utils.rs`
+- **`PbSecretRef`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`PbSink`** - Found in: `test_utils.rs`
+- **`PbSource`** - Found in: `test_utils.rs`
+- **`PbStreamJobStatus`** - Found in: `test_utils.rs`
+- **`PbSubscription`** - Found in: `test_utils.rs`
+- **`PbTable`** - Found in: `test_utils.rs`
+- **`PbTableJobType`** - Found in: `test_utils.rs`
+- **`PbTableParallelism`** - Found in: `test_utils.rs`
+- **`PbTelemetryDatabaseObject`** - Found in: `telemetry.rs`
+- **`PbTelemetryEventStage`** - Found in: `telemetry.rs`
+- **`PbThrottleTarget`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`PbView`** - Found in: `test_utils.rs`
+- **`PermissionDenied`** - Found in: `session.rs`, `error.rs`
+- **`PgFieldDescriptor`** - Found in: `session.rs`
+- **`PgResponse`** - Found in: `session.rs`
+- **`PgResponseStream`** - Found in: `lib.rs`, `session.rs`
+- **`PlanRef`** - Found in: `lib.rs`
+- **`Portal`** - Found in: `session.rs`
+- **`PrepareStatement`** - Found in: `session.rs`
+- **`Prepared`** - Found in: `session.rs`
+- **`PreparedStatement`** - Found in: `session.rs`
+- **`ProtocolError`** - Found in: `session.rs`, `error.rs`
+- **`PsqlError`** - Found in: `session.rs`
+- **`PsqlResult`** - Found in: `session.rs`
+- **`PureStatement`** - Found in: `session.rs`
+- **`param_formats`** - Found in: `session.rs`
+- **`param_types`** - Found in: `session.rs`
+- **`params_types`** - Found in: `session.rs`
+- **`parent`** - Found in: `test_utils.rs`
+- **`parking_lot`** - Found in: `session.rs`, `test_utils.rs`
+- **`parse`** - Found in: `lib.rs`, `session.rs`
+- **`parse_from`** - Found in: `lib.rs`
+- **`parse_sql`** - Found in: `session.rs`
+- **`path`** - Found in: `test_utils.rs`
+- **`pb_compatible`** - Found in: `telemetry.rs`
+- **`pb_report`** - Found in: `telemetry.rs`
+- **`pb_table`** - Found in: `test_utils.rs`
+- **`peer_addr`** - Found in: `session.rs`
+- **`pg_field_descriptor`** - Found in: `session.rs`
+- **`pg_message`** - Found in: `session.rs`
+- **`pg_protocol`** - Found in: `lib.rs`
+- **`pg_response`** - Found in: `session.rs`, `test_utils.rs`
+- **`pg_serve`** - Found in: `lib.rs`
+- **`pg_server`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`
+- **`pin`** - Found in: `lib.rs`
+- **`pinned_versions`** - Found in: `meta_client.rs`
+- **`poll_fn`** - Found in: `session.rs`
+- **`poll_recv`** - Found in: `session.rs`
+- **`prefix`** - Found in: `test_utils.rs`
+- **`prepare_statement`** - Found in: `session.rs`
+- **`pretty_bytes`** - Found in: `session.rs`
+- **`proc_macro_hygiene`** - Found in: `lib.rs`
+- **`process_id`** - Found in: `session.rs`
+- **`prometheus_listener_addr`** - Found in: `lib.rs`, `session.rs`
+- **`proto_data`** - Found in: `test_utils.rs`
+- **`pub`** - Found in: `telemetry.rs`, `lib.rs`, `session.rs`
+- **`push`** - Found in: `session.rs`, `test_utils.rs`
+
+### Q
+
+- **`Query`** - Found in: `session.rs`
+- **`QueryManager`** - Found in: `session.rs`
+- **`queries`** - Found in: `session.rs`
+- **`query_formatted_result`** - Found in: `test_utils.rs`
+- **`query_manager`** - Found in: `session.rs`
+
+### R
+
+- **`RateLimitInfo`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`RecoveryStatus`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`ReplaceJobPlan`** - Found in: `test_utils.rs`
+- **`ReportDebug`** - Found in: `error.rs`
+- **`Resolve`** - Found in: `session.rs`
+- **`ResolveQualifiedNameError`** - Found in: `session.rs`
+- **`Result`** - Found in: `error.rs`
+- **`RevokeAllSources`** - Found in: `test_utils.rs`
+- **`RevokeAllTables`** - Found in: `test_utils.rs`
+- **`Right`** - Found in: `session.rs`
+- **`RisingWave`** - Found in: `telemetry.rs`, `lib.rs`, `session.rs`, `test_utils.rs`, `meta_client.rs` (and 2 more)
+- **`RngCore`** - Found in: `session.rs`
+- **`RpcError`** - Found in: `error.rs`
+- **`RpcResult`** - Found in: `test_utils.rs`
+- **`RwError`** - Found in: `session.rs`, `error.rs`
+- **`RwLock`** - Found in: `session.rs`, `test_utils.rs`
+- **`RwLockReadGuard`** - Found in: `session.rs`
+- **`RwPgResponse`** - Found in: `session.rs`, `test_utils.rs`
+- **`rand_bytes`** - Found in: `test_utils.rs`
+- **`rate_limit`** - Found in: `meta_client.rs`
+- **`read`** - Found in: `session.rs`, `test_utils.rs`
+- **`read_guard`** - Found in: `session.rs`
+- **`read_recursive`** - Found in: `session.rs`
+- **`real_value`** - Found in: `session.rs`
+- **`recover`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`recursion_limit`** - Found in: `lib.rs`
+- **`redact_sql_option_keywords`** - Found in: `lib.rs`
+- **`refining_impl_trait`** - Found in: `telemetry.rs`
+- **`register_new`** - Found in: `session.rs`
+- **`relation_name`** - Found in: `session.rs`
+- **`remove`** - Found in: `session.rs`, `test_utils.rs`
+- **`replace_source`** - Found in: `test_utils.rs`
+- **`replace_table`** - Found in: `test_utils.rs`
+- **`report_event`** - Found in: `telemetry.rs`
+- **`report_event_common`** - Found in: `telemetry.rs`
+- **`report_type`** - Found in: `telemetry.rs`
+- **`reset`** - Found in: `session.rs`
+- **`reset_cancel_query_flag`** - Found in: `session.rs`
+- **`reset_config`** - Found in: `session.rs`
+- **`resolve_schema_qualified_name`** - Found in: `session.rs`
+- **`resource_group`** - Found in: `test_utils.rs`
+- **`resource_util`** - Found in: `lib.rs`
+- **`result_flattening`** - Found in: `lib.rs`
+- **`result_formats`** - Found in: `session.rs`
+- **`revoke_grant_option`** - Found in: `test_utils.rs`
+- **`revoke_privilege`** - Found in: `test_utils.rs`
+- **`revoke_privileges`** - Found in: `test_utils.rs`
+- **`risectl_get_checkpoint_hummock_version`** - Found in: `meta_client.rs`
+- **`risectl_get_pinned_versions_summary`** - Found in: `meta_client.rs`
+- **`risectl_list_compaction_group`** - Found in: `meta_client.rs`
+- **`risingwave_batch`** - Found in: `session.rs`, `error.rs`
+- **`risingwave_batch_executors`** - Found in: `lib.rs`
+- **`risingwave_common`** - Found in: `telemetry.rs`, `lib.rs`, `session.rs`, `test_utils.rs`, `meta_client.rs` (and 1 more)
+- **`risingwave_common_heap_profiling`** - Found in: `session.rs`
+- **`risingwave_common_service`** - Found in: `session.rs`
+- **`risingwave_connector`** - Found in: `session.rs`, `error.rs`
+- **`risingwave_expr`** - Found in: `error.rs`
+- **`risingwave_expr_impl`** - Found in: `lib.rs`
+- **`risingwave_hummock_sdk`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`risingwave_pb`** - Found in: `telemetry.rs`, `session.rs`, `test_utils.rs`, `meta_client.rs`, `error.rs` (and 1 more)
+- **`risingwave_rpc_client`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`, `error.rs`
+- **`risingwave_sqlparser`** - Found in: `session.rs`, `error.rs`
+- **`rng`** - Found in: `session.rs`
+- **`root`** - Found in: `session.rs`
+- **`root_catalog`** - Found in: `session.rs`, `test_utils.rs`
+- **`row_set`** - Found in: `test_utils.rs`
+- **`rpc_addr`** - Found in: `session.rs`
+- **`run_one_query`** - Found in: `session.rs`
+- **`run_sql`** - Found in: `test_utils.rs`
+- **`run_sql_with_session`** - Found in: `test_utils.rs`
+- **`run_statement`** - Found in: `session.rs`, `test_utils.rs`
+- **`run_user_sql`** - Found in: `test_utils.rs`
+- **`running_sql`** - Found in: `session.rs`
+
+### S
+
+- **`SchedulerError`** - Found in: `error.rs`
+- **`SchemaId`** - Found in: `session.rs`, `test_utils.rs`
+- **`SchemaPath`** - Found in: `session.rs`
+- **`SecretCatalog`** - Found in: `session.rs`
+- **`SecretError`** - Found in: `error.rs`
+- **`SecretId`** - Found in: `session.rs`, `test_utils.rs`
+- **`SeqCst`** - Found in: `test_utils.rs`
+- **`ServingStatus`** - Found in: `health_service.rs`
+- **`Session`** - Found in: `session.rs`, `test_utils.rs`
+- **`SessionConfig`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`, `error.rs`
+- **`SessionConfigError`** - Found in: `error.rs`
+- **`SessionId`** - Found in: `session.rs`, `test_utils.rs`
+- **`SessionImpl`** - Found in: `session.rs`, `test_utils.rs`
+- **`SessionManager`** - Found in: `session.rs`, `test_utils.rs`
+- **`SessionManagerImpl`** - Found in: `lib.rs`, `session.rs`
+- **`SessionMapRef`** - Found in: `session.rs`
+- **`SessionNotFound`** - Found in: `error.rs`
+- **`ShowCreateObject`** - Found in: `session.rs`
+- **`ShowObjects`** - Found in: `session.rs`
+- **`ShowTransactionIsolationLevel`** - Found in: `session.rs`
+- **`ShowVariable`** - Found in: `session.rs`
+- **`ShutdownSender`** - Found in: `session.rs`
+- **`ShutdownToken`** - Found in: `session.rs`
+- **`SinkError`** - Found in: `error.rs`
+- **`SocketAddr`** - Found in: `session.rs`, `test_utils.rs`
+- **`Some`** - Found in: `telemetry.rs`, `lib.rs`, `session.rs`, `test_utils.rs`
+- **`SourceCatalog`** - Found in: `session.rs`
+- **`SourceMetrics`** - Found in: `session.rs`
+- **`SpillOp`** - Found in: `session.rs`
+- **`StatementType`** - Found in: `session.rs`, `test_utils.rs`
+- **`StatusRunning`** - Found in: `test_utils.rs`
+- **`StorageError`** - Found in: `error.rs`
+- **`StreamError`** - Found in: `error.rs`
+- **`StreamFragmentGraph`** - Found in: `test_utils.rs`
+- **`StreamingConfig`** - Found in: `session.rs`
+- **`StreamingJobState`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`StreamingJobTracker`** - Found in: `session.rs`
+- **`StreamingJobTrackerRef`** - Found in: `session.rs`
+- **`SubscriptionCatalog`** - Found in: `session.rs`
+- **`SysRowSeqScanExecutor`** - Found in: `meta_client.rs`
+- **`SystemData`** - Found in: `telemetry.rs`
+- **`SystemParams`** - Found in: `test_utils.rs`
+- **`SystemParamsReader`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`sbc_address`** - Found in: `session.rs`
+- **`schema_catalog`** - Found in: `test_utils.rs`
+- **`schema_id`** - Found in: `session.rs`, `test_utils.rs`
+- **`schema_id_to_database_id`** - Found in: `test_utils.rs`
+- **`schema_name`** - Found in: `session.rs`, `test_utils.rs`
+- **`schema_path`** - Found in: `session.rs`
+- **`search_path`** - Found in: `session.rs`
+- **`secret_catalog`** - Found in: `session.rs`
+- **`secret_id`** - Found in: `session.rs`
+- **`secret_key`** - Found in: `session.rs`
+- **`secret_name`** - Found in: `session.rs`
+- **`send`** - Found in: `session.rs`
+- **`serde`** - Found in: `telemetry.rs`
+- **`serde_json`** - Found in: `meta_client.rs`
+- **`serve`** - Found in: `lib.rs`, `session.rs`
+- **`server_addr`** - Found in: `session.rs`
+- **`server_address`** - Found in: `session.rs`
+- **`serverless_backfill_controller_addr`** - Found in: `lib.rs`, `session.rs`
+- **`serverless_backfill_enabled`** - Found in: `lib.rs`
+- **`session_config`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`, `error.rs`
+- **`session_id`** - Found in: `telemetry.rs`, `session.rs`
+- **`session_impl`** - Found in: `session.rs`
+- **`session_mgr`** - Found in: `lib.rs`
+- **`session_params`** - Found in: `session.rs`
+- **`session_params_snapshot`** - Found in: `session.rs`
+- **`session_ref`** - Found in: `test_utils.rs`
+- **`session_user_ref`** - Found in: `test_utils.rs`
+- **`sessions_map`** - Found in: `session.rs`
+- **`set`** - Found in: `session.rs`
+- **`set_config`** - Found in: `session.rs`
+- **`set_config_report`** - Found in: `session.rs`
+- **`set_missed_tick_behavior`** - Found in: `session.rs`
+- **`set_session_param`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`set_system_param`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`set_to_binary`** - Found in: `session.rs`
+- **`shared_config`** - Found in: `session.rs`
+- **`show_object`** - Found in: `session.rs`
+- **`shutdown`** - Found in: `session.rs`
+- **`shutdown_rx`** - Found in: `session.rs`
+- **`shutdown_sender`** - Found in: `session.rs`
+- **`shutdown_senders`** - Found in: `session.rs`
+- **`shutdown_tx`** - Found in: `session.rs`
+- **`signature`** - Found in: `lib.rs`
+- **`sink_id`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`snapshot_metadata`** - Found in: `meta_client.rs`
+- **`soft_limit`** - Found in: `session.rs`
+- **`source_catalog`** - Found in: `session.rs`
+- **`source_id`** - Found in: `test_utils.rs`
+- **`source_metrics`** - Found in: `session.rs`
+- **`spawn`** - Found in: `lib.rs`, `session.rs`
+- **`spill_metrics`** - Found in: `session.rs`
+- **`spill_op`** - Found in: `session.rs`
+- **`sql_str`** - Found in: `session.rs`
+- **`start`** - Found in: `lib.rs`, `session.rs`
+- **`start_heartbeat_loop`** - Found in: `session.rs`
+- **`statement_timeout`** - Found in: `session.rs`
+- **`statement_timeout_in_sec`** - Found in: `session.rs`
+- **`stmt_expr_attributes`** - Found in: `lib.rs`
+- **`stmt_type`** - Found in: `session.rs`, `test_utils.rs`
+- **`stream_fragmenter`** - Found in: `lib.rs`
+- **`stream_job_status`** - Found in: `test_utils.rs`
+- **`stream_plan`** - Found in: `test_utils.rs`
+- **`streaming_config`** - Found in: `session.rs`
+- **`streaming_manager`** - Found in: `session.rs`
+- **`subscription_catalog`** - Found in: `session.rs`
+- **`subscription_id`** - Found in: `test_utils.rs`
+- **`subscription_name`** - Found in: `session.rs`
+- **`success`** - Found in: `test_utils.rs`
+- **`suffix`** - Found in: `test_utils.rs`
+- **`swap_remove`** - Found in: `session.rs`
+- **`system_data`** - Found in: `telemetry.rs`
+- **`system_memory_available_bytes`** - Found in: `lib.rs`
+- **`system_param`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`system_params_manager`** - Found in: `session.rs`
+- **`system_params_reader`** - Found in: `session.rs`
+
+### T
+
+- **`TODO`** - Found in: `session.rs`, `error.rs`
+- **`TableCatalog`** - Found in: `lib.rs`, `session.rs`
+- **`TableFragmentInfo`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`TableId`** - Found in: `session.rs`, `test_utils.rs`
+- **`TableJobType`** - Found in: `test_utils.rs`
+- **`TaskNotFound`** - Found in: `error.rs`
+- **`Tcp`** - Found in: `session.rs`, `test_utils.rs`
+- **`TcpKeepalive`** - Found in: `lib.rs`
+- **`TelemetryManager`** - Found in: `session.rs`
+- **`TelemetryNodeType`** - Found in: `telemetry.rs`
+- **`TelemetryReportBase`** - Found in: `telemetry.rs`
+- **`TelemetryReportCreator`** - Found in: `telemetry.rs`
+- **`TelemetryResult`** - Found in: `telemetry.rs`
+- **`TelemetryToProtobuf`** - Found in: `telemetry.rs`
+- **`TemporarySourceManager`** - Found in: `session.rs`
+- **`TestRecord`** - Found in: `test_utils.rs`
+- **`TestRecordAlterType`** - Found in: `test_utils.rs`
+- **`TestRecordExt`** - Found in: `test_utils.rs`
+- **`TlsConfig`** - Found in: `lib.rs`
+- **`TonicStatusWrapper`** - Found in: `error.rs`
+- **`TransactionStatus`** - Found in: `session.rs`
+- **`table_id`** - Found in: `session.rs`, `test_utils.rs`
+- **`table_id_to_schema_id`** - Found in: `test_utils.rs`
+- **`table_ids`** - Found in: `meta_client.rs`
+- **`table_name`** - Found in: `session.rs`
+- **`take`** - Found in: `session.rs`
+- **`tcp_keepalive`** - Found in: `lib.rs`
+- **`tcp_keepalive_idle_secs`** - Found in: `lib.rs`
+- **`telemetry_enabled`** - Found in: `session.rs`
+- **`telemetry_env_enabled`** - Found in: `session.rs`
+- **`telemetry_manager`** - Found in: `session.rs`
+- **`temp_secret_file_dir`** - Found in: `lib.rs`, `session.rs`
+- **`tempfile`** - Found in: `test_utils.rs`
+- **`temporary_source_manager`** - Found in: `session.rs`
+- **`test_utils`** - Found in: `lib.rs`, `session.rs`
+- **`thiserror_ext`** - Found in: `error.rs`
+- **`thread_name`** - Found in: `session.rs`
+- **`tick`** - Found in: `session.rs`
+- **`time_stamp`** - Found in: `telemetry.rs`
+- **`tls_config`** - Found in: `lib.rs`
+- **`to_lowercase`** - Found in: `lib.rs`, `session.rs`
+- **`to_oid`** - Found in: `session.rs`
+- **`to_owned`** - Found in: `telemetry.rs`, `session.rs`, `test_utils.rs`, `error.rs`
+- **`to_pb_bytes`** - Found in: `telemetry.rs`
+- **`to_pg_field`** - Found in: `session.rs`
+- **`to_prost`** - Found in: `test_utils.rs`
+- **`to_protobuf`** - Found in: `test_utils.rs`
+- **`to_report_string`** - Found in: `error.rs`
+- **`to_string`** - Found in: `session.rs`
+- **`to_string_lossy`** - Found in: `test_utils.rs`
+- **`tokio_util`** - Found in: `lib.rs`
+- **`total_memory`** - Found in: `session.rs`
+- **`total_memory_bytes`** - Found in: `session.rs`
+- **`tracking_id`** - Found in: `telemetry.rs`
+- **`trait_alias`** - Found in: `lib.rs`
+- **`transaction_isolation`** - Found in: `session.rs`
+- **`transaction_status`** - Found in: `session.rs`
+- **`try_from`** - Found in: `session.rs`
+- **`try_unregister`** - Found in: `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`type_alias_impl_trait`** - Found in: `lib.rs`
+- **`type_len`** - Found in: `session.rs`
+
+### U
+
+- **`UdfConfig`** - Found in: `session.rs`
+- **`UnboundedReceiver`** - Found in: `session.rs`
+- **`UnboundedSender`** - Found in: `session.rs`
+- **`Uncategorized`** - Found in: `error.rs`
+- **`UpdateField`** - Found in: `test_utils.rs`
+- **`UserAuthenticator`** - Found in: `session.rs`, `test_utils.rs`
+- **`UserId`** - Found in: `session.rs`, `test_utils.rs`
+- **`UserInfo`** - Found in: `test_utils.rs`
+- **`UserInfoManager`** - Found in: `session.rs`, `test_utils.rs`
+- **`UserInfoReader`** - Found in: `session.rs`
+- **`UserInfoWriter`** - Found in: `session.rs`, `test_utils.rs`
+- **`UserInfoWriterImpl`** - Found in: `session.rs`
+- **`udf_config`** - Found in: `session.rs`
+- **`unbounded_channel`** - Found in: `session.rs`
+- **`unpin_snapshot`** - Found in: `session.rs`
+- **`unused_async`** - Found in: `test_utils.rs`
+- **`unwrap`** - Found in: `lib.rs`, `session.rs`, `test_utils.rs`, `meta_client.rs`
+- **`unwrap_or_else`** - Found in: `session.rs`
+- **`up_time`** - Found in: `telemetry.rs`
+- **`update_database`** - Found in: `session.rs`
+- **`update_fields`** - Found in: `test_utils.rs`
+- **`update_source`** - Found in: `test_utils.rs`
+- **`update_table`** - Found in: `test_utils.rs`
+- **`update_user`** - Found in: `test_utils.rs`
+- **`update_user_request`** - Found in: `test_utils.rs`
+- **`upgrade`** - Found in: `session.rs`
+- **`used_with_arg`** - Found in: `lib.rs`
+- **`user_authentication`** - Found in: `session.rs`
+- **`user_authenticator`** - Found in: `session.rs`
+- **`user_id`** - Found in: `session.rs`, `test_utils.rs`
+- **`user_info`** - Found in: `test_utils.rs`
+- **`user_info_manager`** - Found in: `session.rs`
+- **`user_info_reader`** - Found in: `session.rs`
+- **`user_info_updated_rx`** - Found in: `session.rs`
+- **`user_info_updated_tx`** - Found in: `session.rs`
+- **`user_info_writer`** - Found in: `session.rs`
+- **`user_manager`** - Found in: `session.rs`, `test_utils.rs`
+- **`user_name`** - Found in: `session.rs`, `test_utils.rs`
+- **`user_reader`** - Found in: `session.rs`
+- **`user_service`** - Found in: `session.rs`, `test_utils.rs`
+
+### V
+
+- **`ValueEncodingError`** - Found in: `error.rs`
+- **`ValuesStream`** - Found in: `session.rs`
+- **`VirtualNode`** - Found in: `test_utils.rs`
+- **`VisibilityMode`** - Found in: `session.rs`
+- **`VnodeCount`** - Found in: `test_utils.rs`
+- **`VnodeCountCompat`** - Found in: `test_utils.rs`
+- **`value_encoding`** - Found in: `error.rs`
+- **`values`** - Found in: `session.rs`, `test_utils.rs`
+- **`values_stream`** - Found in: `test_utils.rs`
+- **`visibility_mode`** - Found in: `session.rs`
+- **`vnode_count`** - Found in: `test_utils.rs`
+
+### W
+
+- **`WITH`** - Found in: `lib.rs`
+- **`WebhookService`** - Found in: `lib.rs`
+- **`WithOptions`** - Found in: `lib.rs`
+- **`WithOptionsSecResolved`** - Found in: `lib.rs`
+- **`WorkerNode`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`WorkerNodeManager`** - Found in: `session.rs`, `meta_client.rs`
+- **`WorkerNodeManagerRef`** - Found in: `session.rs`
+- **`WorkerType`** - Found in: `session.rs`
+- **`WriteGuard`** - Found in: `session.rs`
+- **`WriteLimit`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`wait`** - Found in: `test_utils.rs`, `meta_client.rs`
+- **`webhook_listen_addr`** - Found in: `lib.rs`
+- **`webhook_service`** - Found in: `lib.rs`
+- **`with_grant_option`** - Found in: `test_utils.rs`
+- **`with_time`** - Found in: `lib.rs`
+- **`worker_id`** - Found in: `session.rs`, `meta_client.rs`
+- **`worker_id_to_actor_count`** - Found in: `session.rs`
+- **`worker_manager`** - Found in: `session.rs`
+- **`worker_node`** - Found in: `session.rs`
+- **`worker_node_manager`** - Found in: `session.rs`
+- **`worker_node_manager_ref`** - Found in: `session.rs`
+- **`worker_threads`** - Found in: `session.rs`
+- **`worker_util`** - Found in: `test_utils.rs`
+- **`write`** - Found in: `session.rs`, `test_utils.rs`
+- **`write_all`** - Found in: `test_utils.rs`
+- **`write_guard`** - Found in: `session.rs`
+- **`write_limits`** - Found in: `test_utils.rs`, `meta_client.rs`
+
+### Z
+
+- **`ZipEqFast`** - Found in: `session.rs`
+- **`zip_eq_fast`** - Found in: `session.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

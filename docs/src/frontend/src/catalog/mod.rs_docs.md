@@ -1,0 +1,272 @@
+# Documentation: mod.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/catalog/mod.rs`
+- **Type:** .rs
+- **Size:** 4654 characters, 146 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+//! Definitions of catalog structs.
+//!
+//! The main struct is [`root_catalog::Catalog`], which is the root containing other catalog
+//! structs. It is accessed via [`catalog_service::CatalogReader`] and
+//! [`catalog_service::CatalogWriter`], which is held by [`crate::session::FrontendEnv`].
+
+use risingwave_common::catalog::{
+    ROW_ID_COLUMN_NAME, RW_RESERVED_COLUMN_NAME_PREFIX, is_system_schema,
+};
+use risingwave_connector::sink::catalog::SinkCatalog;
+use thiserror::Error;
+
+use crate::error::{ErrorCode, Result, RwError};
+pub(crate) mod catalog_service;
+pub mod purify;
+
+pub(crate) mod connection_catalog;
+pub(crate) mod database_catalog;
+pub(crate) mod function_catalog;
+pub(crate) mod index_catalog;
+pub(crate) mod root_catalog;
+pub(crate) mod schema_catalog;
+pub(crate) mod source_catalog;
+pub(crate) mod subscription_catalog;
+pub(crate) mod system_catalog;
+pub(crate) mod table_catalog;
+pub(crate) mod view_catalog;
+
+pub(crate) mod secret_catalog;
+
+pub(crate) use catalog_service::CatalogReader;
+pub use index_catalog::IndexCatalog;
+pub use table_catalog::TableCatalog;
+
+use crate::user::UserId;
+
+pub(crate) type ConnectionId = u32;
+pub(crate) type SourceId = u32;
+pub(crate) type SinkId = u32;
+pub(crate) type SubscriptionId = u32;
+pub(crate) type ViewId = u32;
+pub(crate) type DatabaseId = u32;
+pub(crate) type SchemaId = u32;
+pub(crate) type TableId = risingwave_common::catalog::TableId;
+pub(crate) type ColumnId = risingwave_common::catalog::ColumnId;
+pub(crate) type FragmentId = u32;
+pub(crate) type SecretId = risingwave_common::catalog::SecretId;
+
+/// Check if the column name does not conflict with the internally reserved column name.
+pub fn check_column_name_not_reserved(column_name: &str) -> Result<()> {
+    if column_name.starts_with(ROW_ID_COLUMN_NAME) {
+        return Err(ErrorCode::InternalError(format!(
+            "column name prefixed with {:?} are reserved word.",
+            ROW_ID_COLUMN_NAME
+        ))
+        .into());
+    }
+
+    if column_name.starts_with(RW_RESERVED_COLUMN_NAME_PREFIX) {
+        return Err(ErrorCode::InternalError(format!(
+            "column name prefixed with {:?} are reserved word.",
+            RW_RESERVED_COLUMN_NAME_PREFIX
+        ))
+        .into());
+    }
+
+    if ["tableoid", "xmin", "cmin", "xmax", "cmax", "ctid"].contains(&column_name) {
+        return Err(ErrorCode::InvalidInputSyntax(format!(
+            "column name \"{column_name}\" conflicts with a system column name"
+        ))
+        .into());
+    }
+
+    Ok(())
+}
+
+/// Check if modifications happen to system catalog.
+pub fn check_schema_writable(schema: &str) -> Result<()> {
+    if is_system_schema(schema) {
+        Err(ErrorCode::ProtocolError(format!(
+            "permission denied to write on \"{}\", System catalog modifications are currently disallowed.",
+            schema
+        )).into())
+    } else {
+        Ok(())
+    }
+}
+
+pub type CatalogResult<T> = std::result::Result<T, CatalogError>;
+
+#[derive(Error, Debug)]
+pub enum CatalogError {
+    #[error("{0} not found: {1}")]
+    NotFound(&'static str, String),
+    #[error(
+        "{0} with name {1} exists{under_creation}", under_creation = (.2).then_some(" but under creation").unwrap_or("")
+    )]
+    Duplicated(
+        &'static str,
+        String,
+        // whether the object is under creation
+        bool,
+    ),
+}
+
+impl CatalogError {
+    pub fn duplicated(object_type: &'static str, name: String) -> Self {
+        Self::Duplicated(object_type, name, false)
+    }
+}
+
+impl From<CatalogError> for RwError {
+    fn from(e: CatalogError) -> Self {
+        ErrorCode::CatalogError(Box::new(e)).into()
+    }
+}
+
+/// A trait for the catalog with owners, including relations (table, index, sink, etc.) and
+/// function, connection.
+///
+/// This trait can be used to reduce code duplication and can be extended if needed in the future.
+pub trait OwnedByUserCatalog {
+    /// Returns the owner of the catalog.
+    fn owner(&self) -> UserId;
+}
+
+impl OwnedByUserCatalog for SinkCatalog {
+    fn owner(&self) -> UserId {
+        self.owner.user_id
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`mod.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 146
+- Total characters: 4654
+- Identifiers found: 67
+
+### Extracted Identifiers
+
+The following 67 identifiers were extracted from this file:
+
+- `CatalogError`
+- `CatalogReader`
+- `CatalogResult`
+- `CatalogWriter`
+- `ColumnId`
+- `ConnectionId`
+- `DatabaseId`
+- `Duplicated`
+- `Err`
+- `ErrorCode`
+- `FragmentId`
+- `FrontendEnv`
+- `IndexCatalog`
+- `InternalError`
+- `InvalidInputSyntax`
+- `NotFound`
+- `OwnedByUserCatalog`
+- `ProtocolError`
+- `RisingWave`
+- `RwError`
+- `SchemaId`
+- `SecretId`
+- `SinkCatalog`
+- `SinkId`
+- `SourceId`
+- `SubscriptionId`
+- `TableCatalog`
+- `TableId`
+- `UserId`
+- `ViewId`
+- `can`
+- `catalog_service`
+- `check_column_name_not_reserved`
+- `check_schema_writable`
+- `column_name`
+- `connection_catalog`
+- `contains`
+- `database_catalog`
+- `derive`
+- `duplicated`
+- `error`
+- `for`
+- `from`
+- `function_catalog`
+- `index_catalog`
+- `into`
+- `is_system_schema`
+- `new`
+- `object_type`
+- `owner`
+
+_(... and 17 more)_
+
+## Code Structure
+
+### Functions/Methods (6 found)
+
+- `check_column_name_not_reserved()`
+- `check_schema_writable()`
+- `duplicated()`
+- `from()`
+- `owner()`
+- `owner()`
+
+### Types/Classes (5 found)
+
+- `is`
+- `CatalogError`
+- `for`
+- `can`
+- `OwnedByUserCatalog`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

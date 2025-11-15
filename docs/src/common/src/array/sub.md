@@ -1,0 +1,984 @@
+# Keyword Index: array
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 898
+
+## Keywords (A-Z)
+
+### A
+
+- **`ArcRef`** - Found in: `stream_chunk.rs`
+- **`Array`** - Found in: `mod.rs`
+- **`ArrayBuilder`** - Found in: `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk_builder.rs`, `primitive_array.rs` (and 11 more)
+- **`ArrayBuilderImpl`** - Found in: `struct_array.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `mod.rs`, `list_array.rs`
+- **`ArrayError`** - Found in: `mod.rs`, `error.rs`
+- **`ArrayImpl`** - Found in: `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 8 more)
+- **`ArrayImplBuilder`** - Found in: `mod.rs`
+- **`ArrayIterator`** - Found in: `mod.rs`, `iterator.rs`
+- **`ArrayRef`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`
+- **`ArrayResult`** - Found in: `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 5 more)
+- **`ArrayType`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`AsReport`** - Found in: `list_array.rs`
+- **`actual_err`** - Found in: `list_array.rs`
+- **`add_null`** - Found in: `jsonb_array.rs`
+- **`add_row`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`add_value`** - Found in: `jsonb_array.rs`
+- **`all`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`, `chrono_array.rs`, `decimal_array.rs` (and 1 more)
+- **`allow`** - Found in: `data_chunk.rs`
+- **`alternate`** - Found in: `stream_chunk.rs`
+- **`always`** - Found in: `mod.rs`
+- **`any_col`** - Found in: `data_chunk.rs`
+- **`append`** - Found in: `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk_builder.rs`, `primitive_array.rs` (and 11 more)
+- **`append_array`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`append_array_element`** - Found in: `mod.rs`
+- **`append_bitmap`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`append_chunk`** - Found in: `data_chunk.rs`
+- **`append_display`** - Found in: `utf8_array.rs`
+- **`append_iter`** - Found in: `stream_chunk_builder.rs`
+- **`append_iter_inner`** - Found in: `stream_chunk_builder.rs`
+- **`append_n`** - Found in: `struct_array.rs`, `primitive_array.rs`, `data_chunk.rs`, `mod.rs`, `num256_array.rs` (and 6 more)
+- **`append_n_null`** - Found in: `mod.rs`
+- **`append_null`** - Found in: `data_chunk.rs`, `mod.rs`, `map_array.rs`, `utf8_array.rs`, `iterator.rs`
+- **`append_one_row`** - Found in: `data_chunk.rs`
+- **`append_owned`** - Found in: `mod.rs`
+- **`append_partial`** - Found in: `bytes_array.rs`
+- **`append_record`** - Found in: `stream_chunk_builder.rs`
+- **`append_row`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`
+- **`append_row_invisible`** - Found in: `stream_chunk_builder.rs`
+- **`append_row_ref`** - Found in: `list_array.rs`
+- **`approx_constant`** - Found in: `decimal_array.rs`
+- **`array`** - Found in: `struct_array.rs`, `map_array.rs`
+- **`array_builder`** - Found in: `interval_array.rs`, `data_chunk.rs`, `num256_array.rs`
+- **`array_builder_impl_enum`** - Found in: `mod.rs`
+- **`array_builders`** - Found in: `data_chunk.rs`
+- **`array_data`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`array_impl`** - Found in: `iterator.rs`
+- **`array_impl_enum`** - Found in: `mod.rs`
+- **`array_impl_variant`** - Found in: `primitive_array.rs`
+- **`array_isspace`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`array_out`** - Found in: `list_array.rs`
+- **`array_type`** - Found in: `struct_array.rs`, `proto_reader.rs`, `primitive_array.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`array_type_pb`** - Found in: `primitive_array.rs`
+- **`as_array`** - Found in: `jsonb_array.rs`
+- **`as_bool`** - Found in: `proto_reader.rs`
+- **`as_bytes`** - Found in: `jsonb_array.rs`, `utf8_array.rs`
+- **`as_date`** - Found in: `proto_reader.rs`
+- **`as_decimal`** - Found in: `proto_reader.rs`
+- **`as_i64_mut_slice`** - Found in: `list_array.rs`
+- **`as_i64_slice`** - Found in: `list_array.rs`
+- **`as_int16`** - Found in: `mod.rs`
+- **`as_int32`** - Found in: `proto_reader.rs`, `data_chunk.rs`
+- **`as_list_element_type`** - Found in: `list_array.rs`
+- **`as_map_kv`** - Found in: `map_array.rs`, `list_array.rs`
+- **`as_mut`** - Found in: `list_array.rs`
+- **`as_mut_slice`** - Found in: `proto_reader.rs`, `primitive_array.rs`, `list_array.rs`
+- **`as_ref`** - Found in: `struct_array.rs`, `mod.rs`, `stream_record.rs`, `list_array.rs`
+- **`as_scalar_ref`** - Found in: `struct_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs`, `map_array.rs` (and 1 more)
+- **`as_scalar_ref_impl`** - Found in: `map_array.rs`
+- **`as_slice`** - Found in: `proto_reader.rs`, `primitive_array.rs`, `num256_array.rs`, `list_array.rs`
+- **`as_struct`** - Found in: `map_array.rs`, `list_array.rs`
+- **`as_time`** - Found in: `proto_reader.rs`
+- **`as_timestamp`** - Found in: `proto_reader.rs`
+- **`as_utf8`** - Found in: `proto_reader.rs`
+- **`assert_eq`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs` (and 15 more)
+- **`assert_gt`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`assert_lt`** - Found in: `list_array.rs`
+- **`assert_valid`** - Found in: `data_chunk.rs`
+- **`auto_enum`** - Found in: `stream_record.rs`
+- **`auto_enums`** - Found in: `stream_record.rs`
+
+### B
+
+- **`BigEndian`** - Found in: `proto_reader.rs`, `primitive_array.rs`
+- **`BigStreamChunk`** - Found in: `stream_chunk_iter.rs`
+- **`BitmapBuilder`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `primitive_array.rs`, `data_chunk.rs` (and 5 more)
+- **`Bool`** - Found in: `mod.rs`
+- **`BoolArray`** - Found in: `proto_reader.rs`, `mod.rs`, `list_array.rs`, `bool_array.rs`
+- **`BoolArrayBuilder`** - Found in: `proto_reader.rs`, `mod.rs`, `bool_array.rs`
+- **`Borrowed`** - Found in: `data_chunk.rs`, `list_array.rs`
+- **`BoxedError`** - Found in: `struct_array.rs`, `map_array.rs`, `error.rs`
+- **`BufMut`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`BuildHasher`** - Found in: `data_chunk.rs`, `mod.rs`, `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`Builder`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`ByteBuf`** - Found in: `list_array.rs`
+- **`Bytea`** - Found in: `mod.rs`
+- **`BytesArray`** - Found in: `mod.rs`, `utf8_array.rs`, `bytes_array.rs`, `list_array.rs`
+- **`BytesArrayBuilder`** - Found in: `proto_reader.rs`, `utf8_array.rs`, `bytes_array.rs`
+- **`BytesGuard`** - Found in: `bytes_array.rs`
+- **`BytesValueReader`** - Found in: `proto_reader.rs`
+- **`BytesWriter`** - Found in: `utf8_array.rs`, `bytes_array.rs`
+- **`begin`** - Found in: `utf8_array.rs`, `bytes_array.rs`
+- **`begin_array`** - Found in: `jsonb_array.rs`
+- **`bench_record_iterator`** - Found in: `stream_chunk_iter.rs`
+- **`bench_rows_iterator`** - Found in: `stream_chunk_iter.rs`
+- **`bench_rows_iterator_from_records`** - Found in: `stream_chunk_iter.rs`
+- **`bench_rows_iterator_vec_of_datum_refs`** - Found in: `stream_chunk_iter.rs`
+- **`black_box`** - Found in: `stream_chunk_iter.rs`
+- **`bool_array`** - Found in: `mod.rs`
+- **`build_hasher`** - Found in: `data_chunk.rs`, `mod.rs`, `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`bytes_array`** - Found in: `mod.rs`, `utf8_array.rs`
+
+### C
+
+- **`CellAlignment`** - Found in: `stream_chunk.rs`
+- **`CheckedAdd`** - Found in: `mod.rs`
+- **`ClickHouse`** - Found in: `map_array.rs`
+- **`CompactableArray`** - Found in: `mod.rs`
+- **`CompressionType`** - Found in: `primitive_array.rs`, `num256_array.rs`, `jsonb_array.rs`, `bytes_array.rs`
+- **`capacity`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `stream_chunk_iter.rs` (and 1 more)
+- **`cardinality`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `data_chunk.rs`
+- **`cfg`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs` (and 13 more)
+- **`chain`** - Found in: `stream_chunk.rs`, `map_array.rs`, `bytes_array.rs`
+- **`char_indices`** - Found in: `list_array.rs`
+- **`chars`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `list_array.rs`
+- **`check_key_type_valid`** - Found in: `map_array.rs`
+- **`checked_add`** - Found in: `list_array.rs`
+- **`children_array`** - Found in: `struct_array.rs`
+- **`children_type`** - Found in: `struct_array.rs`
+- **`chrono_array`** - Found in: `mod.rs`
+- **`chunk_after_serde`** - Found in: `data_chunk.rs`
+- **`chunk_coalesce`** - Found in: `data_chunk.rs`
+- **`chunk_idx`** - Found in: `data_chunk.rs`
+- **`chunk_offset`** - Found in: `data_chunk.rs`
+- **`chunk_size`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`chunk_sizes`** - Found in: `data_chunk.rs`
+- **`chunk_str`** - Found in: `stream_chunk.rs`
+- **`clear`** - Found in: `struct_array.rs`
+- **`clone`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `num256_array.rs` (and 4 more)
+- **`clone_with_vis`** - Found in: `stream_chunk.rs`
+- **`cloned`** - Found in: `primitive_array.rs`, `data_chunk.rs`, `utf8_array.rs`, `bytes_array.rs`, `bool_array.rs`
+- **`cmp`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`cmp_by`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`col_variable`** - Found in: `data_chunk.rs`
+- **`collect`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `primitive_array.rs`, `data_chunk.rs` (and 8 more)
+- **`collect_tuple`** - Found in: `list_array.rs`
+- **`collect_vec`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `stream_chunk_iter.rs`, `chrono_array.rs` (and 3 more)
+- **`column_at`** - Found in: `data_chunk.rs`
+- **`column_builders`** - Found in: `stream_chunk_builder.rs`
+- **`column_idx`** - Found in: `data_chunk.rs`
+- **`column_idxes`** - Found in: `data_chunk.rs`
+- **`column_indices`** - Found in: `data_chunk.rs`
+- **`column_ref`** - Found in: `data_chunk.rs`
+- **`columns`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`
+- **`comfy_table`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`compact`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`
+- **`compact_cow`** - Found in: `data_chunk.rs`
+- **`compute_rate_limit_chunk_permits`** - Found in: `stream_chunk.rs`
+- **`compute_size_of_variable_cols_in_row`** - Found in: `data_chunk.rs`
+- **`concat`** - Found in: `stream_chunk.rs`, `map_array.rs`
+- **`cons_tuples`** - Found in: `mod.rs`
+- **`consume_all`** - Found in: `data_chunk.rs`
+- **`contains`** - Found in: `struct_array.rs`, `data_chunk.rs`, `map_array.rs`, `list_array.rs`
+- **`context`** - Found in: `proto_reader.rs`, `primitive_array.rs`
+- **`count`** - Found in: `data_chunk.rs`, `stream_chunk_iter.rs`
+- **`count_ones`** - Found in: `data_chunk.rs`
+- **`counts`** - Found in: `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`create_array_builder`** - Found in: `struct_array.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `mod.rs`, `map_array.rs` (and 1 more)
+- **`create_builder`** - Found in: `struct_array.rs`, `data_chunk.rs`, `mod.rs`, `list_array.rs`
+- **`cur_idx`** - Found in: `data_chunk.rs`
+
+### D
+
+- **`DataChunk`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`
+- **`DataChunkBuilder`** - Found in: `data_chunk.rs`
+- **`DataChunkRefIter`** - Found in: `data_chunk_iter.rs`, `stream_chunk_iter.rs`
+- **`DataChunkRefIterWithHoles`** - Found in: `data_chunk_iter.rs`
+- **`DataChunkTestExt`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`
+- **`DataType`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `primitive_array.rs`, `data_chunk.rs` (and 9 more)
+- **`DateArray`** - Found in: `proto_reader.rs`, `mod.rs`, `chrono_array.rs`
+- **`DateArrayBuilder`** - Found in: `proto_reader.rs`, `mod.rs`, `chrono_array.rs`
+- **`DatumRef`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `stream_chunk_iter.rs` (and 3 more)
+- **`DecimalArray`** - Found in: `proto_reader.rs`, `mod.rs`, `decimal_array.rs`
+- **`DecimalArrayBuilder`** - Found in: `proto_reader.rs`, `mod.rs`, `decimal_array.rs`
+- **`DecodeError`** - Found in: `error.rs`
+- **`DefaultOrd`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`DefaultOrdered`** - Found in: `stream_chunk.rs`, `map_array.rs`
+- **`DerefMut`** - Found in: `stream_chunk.rs`
+- **`DoubleEndedIterator`** - Found in: `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`data`** - Found in: `bool_array.rs`
+- **`data_buf`** - Found in: `proto_reader.rs`
+- **`data_buffer`** - Found in: `bytes_array.rs`
+- **`data_chunk`** - Found in: `stream_chunk.rs`, `stream_chunk_iter.rs`, `mod.rs`
+- **`data_chunk_iter`** - Found in: `data_chunk.rs`, `stream_chunk_iter.rs`, `mod.rs`
+- **`data_cursor`** - Found in: `proto_reader.rs`
+- **`data_gen`** - Found in: `data_chunk.rs`
+- **`data_type`** - Found in: `struct_array.rs`, `primitive_array.rs`, `data_chunk.rs`, `mod.rs`, `num256_array.rs` (and 7 more)
+- **`data_types`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `stream_record.rs`
+- **`datum_at`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `data_chunk.rs`, `mod.rs`, `list_array.rs`
+- **`datum_at_unchecked`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `list_array.rs`
+- **`datum_ref`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`days`** - Found in: `interval_array.rs`
+- **`debug_assert`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `list_array.rs`
+- **`debug_assert_eq`** - Found in: `stream_chunk_iter.rs`, `map_array.rs`
+- **`debug_list`** - Found in: `data_chunk_iter.rs`, `map_array.rs`, `list_array.rs`
+- **`debug_struct`** - Found in: `stream_chunk.rs`
+- **`decimal_array`** - Found in: `mod.rs`
+- **`decoded_array`** - Found in: `decimal_array.rs`
+- **`default`** - Found in: `proto_reader.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `primitive_array.rs`, `data_chunk.rs` (and 4 more)
+- **`default_cmp`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`delete`** - Found in: `map_array.rs`
+- **`deref`** - Found in: `stream_chunk.rs`
+- **`deref_mut`** - Found in: `stream_chunk.rs`
+- **`derive`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 10 more)
+- **`deserialize`** - Found in: `list_array.rs`
+- **`deserialize_datum_in_composite`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`dimension`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`disallowed_methods`** - Found in: `data_chunk.rs`
+- **`dispatch_array_builder_variants`** - Found in: `mod.rs`
+- **`dispatch_array_variants`** - Found in: `mod.rs`
+- **`dispatching`** - Found in: `struct_array.rs`
+- **`display_for_explain`** - Found in: `list_array.rs`
+- **`does`** - Found in: `mod.rs`
+- **`drop`** - Found in: `stream_chunk_builder.rs`, `bytes_array.rs`
+
+### E
+
+- **`EnumAsInner`** - Found in: `stream_chunk.rs`
+- **`Err`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `map_array.rs`, `list_array.rs`
+- **`EstimateSize`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs`, `mod.rs` (and 7 more)
+- **`ExactSizeIterator`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `primitive_array.rs`, `stream_chunk_iter.rs`, `mod.rs` (and 3 more)
+- **`each_size_limit`** - Found in: `data_chunk.rs`
+- **`easy_ext`** - Found in: `stream_chunk.rs`
+- **`elem_datatype`** - Found in: `list_array.rs`
+- **`eliminate_adjacent_noop_update`** - Found in: `stream_chunk.rs`
+- **`empty`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`end_array`** - Found in: `jsonb_array.rs`
+- **`ends_with`** - Found in: `struct_array.rs`, `data_chunk.rs`, `map_array.rs`
+- **`ensure_eq`** - Found in: `proto_reader.rs`, `num256_array.rs`
+- **`entries`** - Found in: `data_chunk_iter.rs`, `map_array.rs`, `list_array.rs`
+- **`enum_as_inner`** - Found in: `stream_chunk.rs`
+- **`enumerate`** - Found in: `proto_reader.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `mod.rs`
+- **`eoi`** - Found in: `list_array.rs`
+- **`eq_ignore_ascii_case`** - Found in: `list_array.rs`
+- **`erase_array_type`** - Found in: `primitive_array.rs`, `mod.rs`
+- **`error`** - Found in: `error.rs`
+- **`estimate_serialize_datum_size`** - Found in: `struct_array.rs`, `data_chunk.rs`, `list_array.rs`
+- **`estimate_serialize_size_inner`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`estimate_value_encoding_size`** - Found in: `data_chunk.rs`
+- **`estimated_heap_size`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `map_array.rs`, `utf8_array.rs` (and 2 more)
+- **`estimated_size`** - Found in: `list_array.rs`, `bool_array.rs`
+- **`expect`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `stream_chunk_iter.rs`, `map_array.rs`, `decimal_array.rs` (and 1 more)
+- **`expect_end`** - Found in: `list_array.rs`
+- **`ext`** - Found in: `stream_chunk.rs`
+- **`extend`** - Found in: `primitive_array.rs`, `num256_array.rs`
+- **`extend_from_slice`** - Found in: `primitive_array.rs`, `num256_array.rs`, `bytes_array.rs`
+
+### F
+
+- **`F32Array`** - Found in: `mod.rs`
+- **`F32ArrayBuilder`** - Found in: `mod.rs`
+- **`F64Array`** - Found in: `mod.rs`
+- **`F64ArrayBuilder`** - Found in: `mod.rs`
+- **`FIXME`** - Found in: `struct_array.rs`
+- **`FieldGeneratorImpl`** - Found in: `data_chunk.rs`
+- **`Float32`** - Found in: `struct_array.rs`, `primitive_array.rs`
+- **`Float64`** - Found in: `struct_array.rs`, `primitive_array.rs`
+- **`FnOnce`** - Found in: `list_array.rs`
+- **`FromArrow`** - Found in: `error.rs`
+- **`FromIterator`** - Found in: `primitive_array.rs`, `num256_array.rs`, `jsonb_array.rs`, `utf8_array.rs`, `bytes_array.rs` (and 2 more)
+- **`FromStr`** - Found in: `decimal_array.rs`
+- **`FusedIterator`** - Found in: `data_chunk_iter.rs`
+- **`field`** - Found in: `stream_chunk.rs`
+- **`field_at`** - Found in: `struct_array.rs`, `map_array.rs`
+- **`field_at_unchecked`** - Found in: `struct_array.rs`
+- **`field_generator`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`field_len`** - Found in: `data_chunk.rs`
+- **`fields`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `list_array.rs`
+- **`filter`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`, `map_array.rs`
+- **`final_array`** - Found in: `mod.rs`
+- **`finalize_hashers`** - Found in: `data_chunk.rs`
+- **`find`** - Found in: `list_array.rs`
+- **`finish`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs` (and 14 more)
+- **`finish_non_exhaustive`** - Found in: `stream_chunk.rs`
+- **`finish_partial`** - Found in: `bytes_array.rs`
+- **`first`** - Found in: `data_chunk.rs`
+- **`flat_map`** - Found in: `stream_chunk_iter.rs`
+- **`flatten`** - Found in: `interval_array.rs`, `list_array.rs`, `bool_array.rs`
+- **`flatten_len`** - Found in: `list_array.rs`
+- **`fmt`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `map_array.rs` (and 1 more)
+- **`fold`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `chrono_array.rs`, `bytes_array.rs`
+- **`foo_empty`** - Found in: `struct_array.rs`
+- **`for`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs` (and 4 more)
+- **`for_all_native_types`** - Found in: `primitive_array.rs`
+- **`for_all_variant`** - Found in: `mod.rs`
+- **`for_all_variants`** - Found in: `mod.rs`, `iterator.rs`
+- **`for_each`** - Found in: `proto_reader.rs`, `data_chunk.rs`, `mod.rs`, `utf8_array.rs`, `decimal_array.rs` (and 1 more)
+- **`format`** - Found in: `list_array.rs`
+- **`format_args`** - Found in: `map_array.rs`
+- **`format_with`** - Found in: `map_array.rs`, `list_array.rs`
+- **`from`** - Found in: `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 5 more)
+- **`from_be_bytes`** - Found in: `num256_array.rs`
+- **`from_bytes`** - Found in: `jsonb_array.rs`
+- **`from_datum_iter`** - Found in: `map_array.rs`, `list_array.rs`
+- **`from_entries`** - Found in: `map_array.rs`
+- **`from_iter`** - Found in: `struct_array.rs`, `interval_array.rs`, `primitive_array.rs`, `data_chunk.rs`, `num256_array.rs` (and 7 more)
+- **`from_iter_bitmap`** - Found in: `primitive_array.rs`, `bool_array.rs`
+- **`from_iter_display`** - Found in: `utf8_array.rs`
+- **`from_kv`** - Found in: `map_array.rs`
+- **`from_parts`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`from_pretty`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `stream_record.rs`
+- **`from_protobuf`** - Found in: `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 6 more)
+- **`from_rows`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `stream_record.rs`
+- **`from_seed`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`from_str`** - Found in: `struct_array.rs`, `decimal_array.rs`, `list_array.rs`
+- **`from_str_for_test`** - Found in: `map_array.rs`
+- **`from_text`** - Found in: `struct_array.rs`, `data_chunk.rs`, `map_array.rs`, `list_array.rs`
+- **`from_utf8`** - Found in: `proto_reader.rs`
+- **`from_utf8_unchecked`** - Found in: `utf8_array.rs`
+- **`from_ymd`** - Found in: `interval_array.rs`
+- **`functions`** - Found in: `map_array.rs`
+
+### G
+
+- **`gen_data_chunk`** - Found in: `data_chunk.rs`
+- **`gen_data_chunks`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`gen_stream_chunks`** - Found in: `stream_chunk.rs`
+- **`gen_stream_chunks_inner`** - Found in: `stream_chunk.rs`
+- **`generate_datum`** - Found in: `data_chunk.rs`
+- **`get`** - Found in: `stream_chunk.rs`, `jsonb_array.rs`, `list_array.rs`
+- **`get_body`** - Found in: `proto_reader.rs`, `num256_array.rs`, `chrono_array.rs`
+- **`get_cardinality`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`get_columns`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`get_hash_values`** - Found in: `data_chunk.rs`
+- **`get_ident`** - Found in: `mod.rs`
+- **`get_list_array_data`** - Found in: `list_array.rs`
+- **`get_null_bitmap`** - Found in: `struct_array.rs`, `proto_reader.rs`, `num256_array.rs`, `jsonb_array.rs`, `list_array.rs`
+- **`get_ops`** - Found in: `stream_chunk.rs`
+- **`get_struct_array_data`** - Found in: `struct_array.rs`
+- **`get_unchecked`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `primitive_array.rs`, `stream_chunk_iter.rs`, `num256_array.rs` (and 2 more)
+- **`get_values`** - Found in: `proto_reader.rs`, `num256_array.rs`
+
+### H
+
+- **`HashCode`** - Found in: `data_chunk.rs`
+- **`HashCodes`** - Found in: `data_chunk.rs`
+- **`HashSet`** - Found in: `data_chunk_iter.rs`, `map_array.rs`
+- **`has_escape`** - Found in: `list_array.rs`
+- **`has_remaining`** - Found in: `list_array.rs`
+- **`hash`** - Found in: `data_chunk_iter.rs`, `mod.rs`, `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`hash_at`** - Found in: `mod.rs`
+- **`hash_code`** - Found in: `data_chunk.rs`
+- **`hash_datum`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`hash_datums_into`** - Found in: `data_chunk_iter.rs`
+- **`hash_finish`** - Found in: `mod.rs`, `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`hash_scalar`** - Found in: `mod.rs`, `map_array.rs`
+- **`hash_scalar_inner`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`hash_util`** - Found in: `data_chunk.rs`
+- **`hash_vec`** - Found in: `data_chunk.rs`, `mod.rs`
+- **`hasher_builder`** - Found in: `data_chunk.rs`, `mod.rs`, `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`heap_size`** - Found in: `struct_array.rs`
+- **`helper_test_builder`** - Found in: `primitive_array.rs`, `bool_array.rs`
+- **`here`** - Found in: `struct_array.rs`
+
+### I
+
+- **`I16Array`** - Found in: `mod.rs`
+- **`I16ArrayBuilder`** - Found in: `mod.rs`
+- **`I32Array`** - Found in: `mod.rs`
+- **`I32ArrayBuilder`** - Found in: `mod.rs`
+- **`I64Array`** - Found in: `mod.rs`
+- **`I64ArrayBuilder`** - Found in: `mod.rs`
+- **`Int16`** - Found in: `primitive_array.rs`
+- **`Int256`** - Found in: `mod.rs`
+- **`Int256Array`** - Found in: `num256_array.rs`
+- **`Int256ArrayBuilder`** - Found in: `num256_array.rs`
+- **`Int32`** - Found in: `struct_array.rs`, `primitive_array.rs`, `list_array.rs`
+- **`Int64`** - Found in: `primitive_array.rs`, `list_array.rs`
+- **`Internal`** - Found in: `error.rs`
+- **`IntervalArray`** - Found in: `interval_array.rs`, `mod.rs`
+- **`IntervalArrayBuilder`** - Found in: `interval_array.rs`, `mod.rs`
+- **`IntervalTestExt`** - Found in: `interval_array.rs`
+- **`IntoIterator`** - Found in: `struct_array.rs`, `stream_chunk_builder.rs`, `primitive_array.rs`, `num256_array.rs`, `jsonb_array.rs` (and 4 more)
+- **`Item`** - Found in: `data_chunk_iter.rs`, `stream_chunk_iter.rs`, `iterator.rs`
+- **`impl_array_methods`** - Found in: `primitive_array.rs`
+- **`impl_convert`** - Found in: `mod.rs`
+- **`impl_primitive_for_native_types`** - Found in: `primitive_array.rs`
+- **`impl_primitive_for_others`** - Found in: `primitive_array.rs`
+- **`index`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `stream_chunk_iter.rs`
+- **`init_buffer`** - Found in: `data_chunk.rs`
+- **`initial_capacity`** - Found in: `stream_chunk_builder.rs`
+- **`inline`** - Found in: `mod.rs`
+- **`inner`** - Found in: `map_array.rs`
+- **`inner_deserializer`** - Found in: `list_array.rs`
+- **`inner_serializer`** - Found in: `map_array.rs`, `list_array.rs`
+- **`insert`** - Found in: `data_chunk_iter.rs`, `map_array.rs`
+- **`insert_row`** - Found in: `stream_chunk_iter.rs`
+- **`inserts_percent`** - Found in: `stream_chunk.rs`
+- **`internal`** - Found in: `error.rs`
+- **`interval_array`** - Found in: `interval_array.rs`, `mod.rs`
+- **`into`** - Found in: `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 8 more)
+- **`into_array`** - Found in: `map_array.rs`, `list_array.rs`
+- **`into_bool`** - Found in: `bool_array.rs`
+- **`into_boxed_slice`** - Found in: `struct_array.rs`
+- **`into_bytes_array`** - Found in: `utf8_array.rs`
+- **`into_decimal`** - Found in: `decimal_array.rs`
+- **`into_inner`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `num256_array.rs`, `map_array.rs`, `list_array.rs`
+- **`into_int16`** - Found in: `mod.rs`
+- **`into_int32`** - Found in: `data_chunk.rs`
+- **`into_iter`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs`, `num256_array.rs` (and 6 more)
+- **`into_kv`** - Found in: `map_array.rs`
+- **`into_list`** - Found in: `map_array.rs`
+- **`into_map`** - Found in: `map_array.rs`
+- **`into_null_bitmap`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`into_owned_row`** - Found in: `stream_chunk_iter.rs`
+- **`into_parts`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`into_parts_v2`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`into_ref`** - Found in: `struct_array.rs`, `mod.rs`, `map_array.rs`
+- **`into_rows`** - Found in: `stream_chunk_iter.rs`, `stream_record.rs`
+- **`into_struct`** - Found in: `map_array.rs`
+- **`invariants`** - Found in: `map_array.rs`
+- **`is_array`** - Found in: `list_array.rs`
+- **`is_ascii_whitespace`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `list_array.rs`
+- **`is_compacted`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`is_empty`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`, `map_array.rs` (and 1 more)
+- **`is_first`** - Found in: `struct_array.rs`
+- **`is_none`** - Found in: `proto_reader.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `list_array.rs`
+- **`is_null`** - Found in: `mod.rs`
+- **`is_null_unchecked`** - Found in: `mod.rs`
+- **`is_numeric`** - Found in: `data_chunk.rs`
+- **`is_set`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`
+- **`is_set_unchecked`** - Found in: `data_chunk.rs`, `mod.rs`, `bool_array.rs`
+- **`is_some`** - Found in: `struct_array.rs`, `bytes_array.rs`, `list_array.rs`
+- **`is_update_delete`** - Found in: `stream_chunk_builder.rs`
+- **`item_capacity`** - Found in: `utf8_array.rs`, `bytes_array.rs`
+- **`item_datatype`** - Found in: `list_array.rs`
+- **`iter`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs` (and 15 more)
+- **`iter_fields_ref`** - Found in: `struct_array.rs`, `map_array.rs`
+- **`iter_mut`** - Found in: `struct_array.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `mod.rs`
+- **`iter_ones`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `mod.rs`
+- **`iter_sorted`** - Found in: `map_array.rs`
+- **`iter_struct`** - Found in: `map_array.rs`
+- **`iter_util`** - Found in: `struct_array.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `mod.rs`, `chrono_array.rs` (and 4 more)
+
+### J
+
+- **`Jsonb`** - Found in: `mod.rs`
+- **`JsonbArray`** - Found in: `proto_reader.rs`, `mod.rs`, `jsonb_array.rs`
+- **`JsonbArrayBuilder`** - Found in: `mod.rs`, `jsonb_array.rs`
+- **`JsonbRef`** - Found in: `jsonb_array.rs`
+- **`JsonbVal`** - Found in: `jsonb_array.rs`
+- **`jsonb_array`** - Found in: `mod.rs`
+
+### K
+
+- **`Keys`** - Found in: `map_array.rs`
+- **`keep_columns`** - Found in: `data_chunk.rs`
+- **`key`** - Found in: `map_array.rs`
+- **`key_array`** - Found in: `map_array.rs`
+- **`key_builder`** - Found in: `map_array.rs`
+- **`key_type`** - Found in: `map_array.rs`
+- **`keys`** - Found in: `map_array.rs`
+
+### L
+
+- **`Left`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`
+- **`List`** - Found in: `data_chunk.rs`, `mod.rs`, `list_array.rs`
+- **`ListArray`** - Found in: `proto_reader.rs`, `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`ListArrayBuilder`** - Found in: `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`ListArrayData`** - Found in: `list_array.rs`
+- **`ListRef`** - Found in: `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`ListValue`** - Found in: `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`l_body`** - Found in: `struct_array.rs`
+- **`last`** - Found in: `bytes_array.rs`, `list_array.rs`
+- **`last_offset`** - Found in: `bytes_array.rs`
+- **`last_u`** - Found in: `data_chunk.rs`
+- **`len`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs` (and 13 more)
+- **`len_after_last_escaped_char`** - Found in: `list_array.rs`
+- **`len_utf8`** - Found in: `list_array.rs`
+- **`let`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `stream_chunk_iter.rs`, `map_array.rs`, `list_array.rs`
+- **`lhs_serialized`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`list_array`** - Found in: `mod.rs`
+- **`list_array_data`** - Found in: `struct_array.rs`, `primitive_array.rs`, `num256_array.rs`, `jsonb_array.rs`, `bytes_array.rs` (and 2 more)
+- **`list_elem`** - Found in: `map_array.rs`
+- **`list_ref`** - Found in: `list_array.rs`
+- **`list_value_type`** - Found in: `map_array.rs`
+- **`load_preset`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+
+### M
+
+- **`Map`** - Found in: `mod.rs`, `map_array.rs`
+- **`MapArray`** - Found in: `proto_reader.rs`, `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`MapArrayBuilder`** - Found in: `mod.rs`, `map_array.rs`
+- **`MapRef`** - Found in: `mod.rs`, `map_array.rs`
+- **`MapType`** - Found in: `map_array.rs`
+- **`MapValue`** - Found in: `mod.rs`, `map_array.rs`
+- **`Mut`** - Found in: `stream_chunk.rs`
+- **`macro_rules`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `iterator.rs`
+- **`map`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `primitive_array.rs` (and 12 more)
+- **`map_array`** - Found in: `mod.rs`
+- **`map_err`** - Found in: `list_array.rs`
+- **`map_inner`** - Found in: `list_array.rs`
+- **`match`** - Found in: `mod.rs`
+- **`max_chunk_size`** - Found in: `stream_chunk_builder.rs`
+- **`memcmp_deserialize`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`memcmp_encoding`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`memcmp_serialize`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`min`** - Found in: `data_chunk_iter.rs`, `stream_chunk_builder.rs`
+- **`mismatch`** - Found in: `mod.rs`
+- **`mismatches`** - Found in: `mod.rs`
+- **`months`** - Found in: `interval_array.rs`
+- **`more_asserts`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`must`** - Found in: `list_array.rs`
+- **`must_use`** - Found in: `data_chunk_iter.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`
+
+### N
+
+- **`NativeType`** - Found in: `primitive_array.rs`
+- **`NegativeInf`** - Found in: `decimal_array.rs`
+- **`Note`** - Found in: `data_chunk.rs`
+- **`naive_type`** - Found in: `primitive_array.rs`
+- **`need_quote`** - Found in: `list_array.rs`
+- **`new`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs` (and 16 more)
+- **`new_builder`** - Found in: `proto_reader.rs`
+- **`new_chunk_size`** - Found in: `data_chunk.rs`
+- **`new_chunks`** - Found in: `data_chunk.rs`
+- **`new_col`** - Found in: `proto_reader.rs`
+- **`new_cols`** - Found in: `data_chunk.rs`
+- **`new_dummy`** - Found in: `data_chunk.rs`
+- **`new_ops`** - Found in: `stream_chunk.rs`
+- **`new_row`** - Found in: `stream_chunk_builder.rs`, `stream_chunk_iter.rs`, `stream_record.rs`
+- **`new_unchecked`** - Found in: `map_array.rs`
+- **`new_unlimited`** - Found in: `data_chunk.rs`
+- **`new_value`** - Found in: `list_array.rs`
+- **`new_vis`** - Found in: `data_chunk.rs`
+- **`next`** - Found in: `data_chunk_iter.rs`, `data_chunk.rs`, `stream_chunk_iter.rs`, `iterator.rs`, `list_array.rs`
+- **`next_char`** - Found in: `list_array.rs`
+- **`next_set_bit`** - Found in: `data_chunk.rs`
+- **`next_tuple`** - Found in: `map_array.rs`
+- **`next_visible_row_idx`** - Found in: `data_chunk_iter.rs`, `data_chunk.rs`
+- **`normalize_update`** - Found in: `stream_chunk.rs`
+- **`not`** - Found in: `struct_array.rs`, `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`not_null`** - Found in: `proto_reader.rs`, `num256_array.rs`, `bytes_array.rs`
+- **`nth`** - Found in: `iterator.rs`
+- **`null_bitmap`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`num_bits`** - Found in: `bool_array.rs`
+- **`num_chunks`** - Found in: `data_chunk.rs`
+- **`num_full_new_chunk`** - Found in: `data_chunk.rs`
+- **`num_of_chunks`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`num_of_columns`** - Found in: `data_chunk.rs`
+- **`num_traits`** - Found in: `mod.rs`
+
+### O
+
+- **`OpRowMutRef`** - Found in: `stream_chunk.rs`
+- **`OpsMut`** - Found in: `stream_chunk.rs`
+- **`OpsMutState`** - Found in: `stream_chunk.rs`
+- **`Owned`** - Found in: `data_chunk.rs`, `list_array.rs`
+- **`OwnedItem`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`OwnedRow`** - Found in: `stream_chunk_builder.rs`, `stream_record.rs`
+- **`offset_buff`** - Found in: `proto_reader.rs`
+- **`offset_buffer`** - Found in: `bytes_array.rs`
+- **`offset_cursor`** - Found in: `proto_reader.rs`
+- **`offsets`** - Found in: `map_array.rs`, `list_array.rs`
+- **`ok_or`** - Found in: `map_array.rs`
+- **`ok_or_else`** - Found in: `stream_chunk.rs`, `list_array.rs`
+- **`old_row`** - Found in: `stream_chunk_builder.rs`, `stream_chunk_iter.rs`, `stream_record.rs`
+- **`once`** - Found in: `stream_chunk.rs`, `stream_record.rs`, `map_array.rs`, `bytes_array.rs`
+- **`ones`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs`, `mod.rs` (and 3 more)
+- **`ops`** - Found in: `stream_chunk.rs`, `stream_chunk_iter.rs`, `stream_record.rs`
+- **`other_array`** - Found in: `mod.rs`
+- **`other_offset`** - Found in: `bytes_array.rs`
+- **`output_buffer`** - Found in: `primitive_array.rs`, `num256_array.rs`, `chrono_array.rs`
+- **`over`** - Found in: `mod.rs`
+
+### P
+
+- **`Parser`** - Found in: `list_array.rs`
+- **`PartialBytesWriter`** - Found in: `utf8_array.rs`, `bytes_array.rs`
+- **`PartialEq`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 8 more)
+- **`PartialOrd`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `primitive_array.rs`, `map_array.rs`, `list_array.rs`
+- **`PartialStringWriter`** - Found in: `utf8_array.rs`
+- **`PbArray`** - Found in: `struct_array.rs`, `proto_reader.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs` (and 6 more)
+- **`PbArrayType`** - Found in: `struct_array.rs`, `proto_reader.rs`, `jsonb_array.rs`, `map_array.rs`, `list_array.rs`
+- **`PbDataChunk`** - Found in: `data_chunk.rs`
+- **`PbDecode`** - Found in: `error.rs`
+- **`PbFieldNotFound`** - Found in: `error.rs`
+- **`PbOp`** - Found in: `stream_chunk.rs`
+- **`PbStreamChunk`** - Found in: `stream_chunk.rs`
+- **`PositiveInf`** - Found in: `decimal_array.rs`
+- **`PrimitiveArray`** - Found in: `interval_array.rs`, `primitive_array.rs`, `mod.rs`, `chrono_array.rs`, `decimal_array.rs` (and 1 more)
+- **`PrimitiveArrayBuilder`** - Found in: `proto_reader.rs`, `interval_array.rs`, `primitive_array.rs`, `data_chunk.rs`, `mod.rs` (and 2 more)
+- **`PrimitiveArrayItemType`** - Found in: `proto_reader.rs`, `primitive_array.rs`, `mod.rs`, `list_array.rs`
+- **`parse`** - Found in: `list_array.rs`
+- **`parse_array`** - Found in: `list_array.rs`
+- **`parse_quoted`** - Found in: `list_array.rs`
+- **`parse_type`** - Found in: `data_chunk.rs`
+- **`parse_value`** - Found in: `list_array.rs`
+- **`partial_cmp`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`partial_writer`** - Found in: `utf8_array.rs`
+- **`partition_sizes`** - Found in: `data_chunk.rs`
+- **`peek`** - Found in: `list_array.rs`
+- **`pop`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`pred`** - Found in: `mod.rs`
+- **`prev_offset`** - Found in: `proto_reader.rs`
+- **`prev_r`** - Found in: `stream_chunk.rs`
+- **`primitive_array`** - Found in: `mod.rs`
+- **`project`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`project_with_vis`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`prost_array`** - Found in: `decimal_array.rs`
+- **`proto_reader`** - Found in: `mod.rs`
+- **`provides`** - Found in: `mod.rs`
+- **`pub`** - Found in: `struct_array.rs`, `data_chunk.rs`, `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`push`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `bytes_array.rs` (and 1 more)
+- **`push_str`** - Found in: `stream_chunk.rs`
+
+### Q
+
+- **`quote_if_need`** - Found in: `struct_array.rs`
+
+### R
+
+- **`RandomState`** - Found in: `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`ReadBytesExt`** - Found in: `proto_reader.rs`, `primitive_array.rs`
+- **`Record`** - Found in: `stream_record.rs`
+- **`RecordType`** - Found in: `stream_record.rs`
+- **`RefItem`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 6 more)
+- **`Reorder`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`Right`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`
+- **`RisingWave`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs` (and 17 more)
+- **`RowRef`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `data_chunk.rs`, `stream_chunk_iter.rs`, `mod.rs` (and 1 more)
+- **`RowRefIter`** - Found in: `data_chunk_iter.rs`
+- **`r_body`** - Found in: `struct_array.rs`
+- **`random_bool`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`raw_iter`** - Found in: `primitive_array.rs`, `mod.rs`
+- **`raw_text`** - Found in: `struct_array.rs`
+- **`raw_value_at_unchecked`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`read`** - Found in: `proto_reader.rs`
+- **`read_bool_array`** - Found in: `proto_reader.rs`
+- **`read_exact`** - Found in: `proto_reader.rs`, `num256_array.rs`
+- **`read_fn`** - Found in: `primitive_array.rs`
+- **`read_offset`** - Found in: `proto_reader.rs`
+- **`read_primitive_array`** - Found in: `proto_reader.rs`
+- **`read_string_array`** - Found in: `proto_reader.rs`
+- **`rechunk`** - Found in: `data_chunk.rs`
+- **`records`** - Found in: `stream_chunk_iter.rs`
+- **`reorder_columns`** - Found in: `data_chunk.rs`
+- **`reorder_rows`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`repeat`** - Found in: `num256_array.rs`
+- **`repeat_n`** - Found in: `primitive_array.rs`
+- **`replace`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`
+- **`representation`** - Found in: `list_array.rs`
+- **`reserve`** - Found in: `bytes_array.rs`
+- **`resize`** - Found in: `proto_reader.rs`
+- **`resize_with`** - Found in: `data_chunk.rs`, `mod.rs`
+- **`ret_arr`** - Found in: `interval_array.rs`
+- **`rhs_serialized`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`risingwave_common`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`
+- **`risingwave_common_estimate_size`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs`, `mod.rs` (and 7 more)
+- **`risingwave_error`** - Found in: `map_array.rs`
+- **`risingwave_pb`** - Found in: `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 9 more)
+- **`rollback_partial`** - Found in: `bytes_array.rs`
+- **`row`** - Found in: `struct_array.rs`
+- **`row_at`** - Found in: `data_chunk.rs`, `stream_chunk_iter.rs`
+- **`row_at_unchecked_vis`** - Found in: `data_chunk.rs`
+- **`row_idx`** - Found in: `data_chunk_iter.rs`, `data_chunk.rs`
+- **`row_len_fixed`** - Found in: `data_chunk.rs`
+- **`row_ref`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`
+- **`row_with_op_at`** - Found in: `stream_chunk_iter.rs`
+- **`rows`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `data_chunk.rs`, `stream_chunk_iter.rs`
+- **`rows_in`** - Found in: `data_chunk_iter.rs`, `stream_chunk_iter.rs`
+- **`rows_num`** - Found in: `data_chunk.rs`
+- **`rows_with_holes`** - Found in: `data_chunk_iter.rs`, `data_chunk.rs`, `stream_chunk_iter.rs`
+
+### S
+
+- **`SAFETY`** - Found in: `data_chunk.rs`, `mod.rs`
+- **`ScalarImpl`** - Found in: `struct_array.rs`, `data_chunk.rs`, `map_array.rs`, `list_array.rs`
+- **`ScalarRef`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `map_array.rs`
+- **`ScalarRefImpl`** - Found in: `mod.rs`, `map_array.rs`, `list_array.rs`
+- **`ScalarRefType`** - Found in: `primitive_array.rs`, `mod.rs`, `map_array.rs`
+- **`ScalarType`** - Found in: `primitive_array.rs`, `mod.rs`, `map_array.rs`
+- **`SeedableRng`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`SerialArray`** - Found in: `mod.rs`
+- **`SerialArrayBuilder`** - Found in: `mod.rs`
+- **`SmallRng`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`Some`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs` (and 16 more)
+- **`StreamChunk`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `stream_chunk_iter.rs`, `mod.rs` (and 1 more)
+- **`StreamChunkBuilder`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`, `mod.rs`
+- **`StreamChunkMut`** - Found in: `stream_chunk.rs`
+- **`StreamChunkRefIter`** - Found in: `stream_chunk_iter.rs`
+- **`StreamChunkTestExt`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `mod.rs`, `stream_record.rs`
+- **`StringWriter`** - Found in: `utf8_array.rs`
+- **`Struct`** - Found in: `struct_array.rs`, `data_chunk.rs`, `mod.rs`, `map_array.rs`
+- **`StructArray`** - Found in: `struct_array.rs`, `proto_reader.rs`, `data_chunk.rs`, `mod.rs`, `map_array.rs`
+- **`StructArrayBuilder`** - Found in: `struct_array.rs`, `mod.rs`
+- **`StructArrayData`** - Found in: `struct_array.rs`
+- **`StructRef`** - Found in: `struct_array.rs`, `mod.rs`, `map_array.rs`
+- **`StructType`** - Found in: `struct_array.rs`, `data_chunk.rs`
+- **`StructValue`** - Found in: `struct_array.rs`, `mod.rs`, `map_array.rs`
+- **`same_chunk`** - Found in: `stream_chunk.rs`
+- **`scalar_ref`** - Found in: `mod.rs`, `num256_array.rs`, `iterator.rs`
+- **`scalar_type`** - Found in: `primitive_array.rs`
+- **`selectivity`** - Found in: `data_chunk.rs`
+- **`serde_bytes`** - Found in: `list_array.rs`
+- **`serialize`** - Found in: `data_chunk.rs`
+- **`serialize_bytes`** - Found in: `map_array.rs`, `list_array.rs`
+- **`serialize_datum_in_composite`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`serialize_datum_into`** - Found in: `data_chunk.rs`
+- **`serialize_with`** - Found in: `data_chunk.rs`
+- **`set`** - Found in: `stream_chunk.rs`
+- **`set_alignment`** - Found in: `stream_chunk.rs`
+- **`set_bitmap`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`set_header`** - Found in: `stream_chunk.rs`
+- **`set_op`** - Found in: `stream_chunk.rs`
+- **`set_reverse`** - Found in: `list_array.rs`
+- **`set_vis`** - Found in: `stream_chunk.rs`
+- **`set_visibility`** - Found in: `data_chunk.rs`
+- **`size`** - Found in: `stream_chunk_builder.rs`, `num256_array.rs`
+- **`size_hint`** - Found in: `data_chunk_iter.rs`, `primitive_array.rs`, `stream_chunk_iter.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`size_of`** - Found in: `stream_chunk.rs`, `primitive_array.rs`, `bytes_array.rs`, `list_array.rs`
+- **`skip_invisible_row`** - Found in: `data_chunk.rs`
+- **`skip_whitespace`** - Found in: `list_array.rs`
+- **`sort_by_key`** - Found in: `stream_chunk.rs`
+- **`sort_rows`** - Found in: `stream_chunk.rs`
+- **`sorted_by_key`** - Found in: `map_array.rs`
+- **`split`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `map_array.rs`
+- **`split_ascii_whitespace`** - Found in: `data_chunk.rs`
+- **`split_at`** - Found in: `data_chunk.rs`
+- **`split_column_at`** - Found in: `data_chunk.rs`
+- **`split_inclusive`** - Found in: `stream_chunk.rs`
+- **`split_once`** - Found in: `stream_chunk.rs`, `map_array.rs`
+- **`starts_with`** - Found in: `struct_array.rs`, `data_chunk.rs`, `map_array.rs`
+- **`states_scalar`** - Found in: `mod.rs`
+- **`states_vec`** - Found in: `mod.rs`
+- **`stream_chunk`** - Found in: `stream_chunk.rs`, `stream_chunk_iter.rs`, `mod.rs`
+- **`stream_chunk_builder`** - Found in: `stream_chunk.rs`, `mod.rs`
+- **`stream_chunk_iter`** - Found in: `mod.rs`
+- **`stream_record`** - Found in: `stream_chunk_builder.rs`, `stream_chunk_iter.rs`, `mod.rs`
+- **`string_properties`** - Found in: `data_chunk.rs`
+- **`strip_suffix`** - Found in: `data_chunk.rs`
+- **`struct_array`** - Found in: `mod.rs`, `map_array.rs`
+- **`struct_array_data`** - Found in: `struct_array.rs`, `primitive_array.rs`, `num256_array.rs`, `jsonb_array.rs`, `bytes_array.rs` (and 2 more)
+- **`struct_ref`** - Found in: `struct_array.rs`
+- **`struct_type_for_map`** - Found in: `map_array.rs`
+- **`struct_values`** - Found in: `struct_array.rs`
+- **`suffix_name`** - Found in: `mod.rs`, `iterator.rs`
+- **`sum`** - Found in: `struct_array.rs`, `data_chunk.rs`, `list_array.rs`
+- **`systems`** - Found in: `map_array.rs`
+
+### T
+
+- **`TODO`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`Target`** - Found in: `stream_chunk.rs`
+- **`TestStreamChunk`** - Found in: `stream_chunk_iter.rs`
+- **`TimeArray`** - Found in: `proto_reader.rs`, `mod.rs`, `chrono_array.rs`
+- **`TimeArrayBuilder`** - Found in: `proto_reader.rs`, `mod.rs`, `chrono_array.rs`
+- **`TimestampArray`** - Found in: `proto_reader.rs`, `mod.rs`, `chrono_array.rs`
+- **`TimestampArrayBuilder`** - Found in: `proto_reader.rs`, `mod.rs`, `chrono_array.rs`
+- **`TimestamptzArray`** - Found in: `mod.rs`, `chrono_array.rs`
+- **`TimestamptzArrayBuilder`** - Found in: `mod.rs`, `chrono_array.rs`
+- **`ToArrow`** - Found in: `error.rs`
+- **`ToDatumRef`** - Found in: `struct_array.rs`, `mod.rs`, `list_array.rs`
+- **`ToOwnedDatum`** - Found in: `data_chunk.rs`
+- **`ToString`** - Found in: `error.rs`
+- **`ToText`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `map_array.rs`, `list_array.rs`
+- **`TrustedLen`** - Found in: `data_chunk_iter.rs`, `iterator.rs`
+- **`take`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`, `num256_array.rs`
+- **`take_while`** - Found in: `data_chunk.rs`
+- **`test`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`test_append_array`** - Found in: `list_array.rs`
+- **`test_bool_array_hash`** - Found in: `bool_array.rs`
+- **`test_bool_array_serde`** - Found in: `bool_array.rs`
+- **`test_bool_builder`** - Found in: `bool_array.rs`
+- **`test_bool_column_protobuf_conversion`** - Found in: `proto_reader.rs`
+- **`test_builder_pop`** - Found in: `list_array.rs`
+- **`test_case`** - Found in: `data_chunk.rs`
+- **`test_chunk_estimated_size`** - Found in: `data_chunk.rs`
+- **`test_chunk_iter`** - Found in: `data_chunk.rs`
+- **`test_chunk_records`** - Found in: `stream_chunk_iter.rs`
+- **`test_chunk_rows`** - Found in: `stream_chunk_iter.rs`
+- **`test_column_protobuf_conversion`** - Found in: `proto_reader.rs`
+- **`test_date_array_to_protobuf`** - Found in: `chrono_array.rs`
+- **`test_date_builder`** - Found in: `chrono_array.rs`
+- **`test_date_protobuf_conversion`** - Found in: `proto_reader.rs`
+- **`test_decimal_array_hash`** - Found in: `decimal_array.rs`
+- **`test_decimal_array_to_protobuf`** - Found in: `decimal_array.rs`
+- **`test_decimal_builder`** - Found in: `decimal_array.rs`
+- **`test_decimal_protobuf_conversion`** - Found in: `proto_reader.rs`
+- **`test_eliminate_adjacent_noop_update`** - Found in: `stream_chunk.rs`
+- **`test_err`** - Found in: `list_array.rs`
+- **`test_f32_builder`** - Found in: `primitive_array.rs`
+- **`test_f64_builder`** - Found in: `primitive_array.rs`
+- **`test_filter`** - Found in: `mod.rs`
+- **`test_from_to_literal`** - Found in: `list_array.rs`
+- **`test_hash`** - Found in: `mod.rs`, `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`test_i16_builder`** - Found in: `primitive_array.rs`
+- **`test_i32_builder`** - Found in: `primitive_array.rs`
+- **`test_i64_builder`** - Found in: `primitive_array.rs`
+- **`test_interval_array`** - Found in: `interval_array.rs`
+- **`test_into_rows`** - Found in: `stream_record.rs`
+- **`test_list_create_builder`** - Found in: `list_array.rs`
+- **`test_list_nested_layout`** - Found in: `list_array.rs`
+- **`test_list_ref_display`** - Found in: `list_array.rs`
+- **`test_list_value_cmp`** - Found in: `list_array.rs`
+- **`test_listref`** - Found in: `list_array.rs`
+- **`test_memcomparable`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`test_no_column_chunk`** - Found in: `data_chunk.rs`
+- **`test_prelude`** - Found in: `data_chunk_iter.rs`, `stream_record.rs`
+- **`test_protobuf`** - Found in: `list_array.rs`
+- **`test_quote`** - Found in: `struct_array.rs`
+- **`test_rechunk`** - Found in: `data_chunk.rs`
+- **`test_row_ref_hash`** - Found in: `data_chunk_iter.rs`
+- **`test_serialize_deserialize`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`test_split_1`** - Found in: `stream_chunk.rs`
+- **`test_split_2`** - Found in: `stream_chunk.rs`
+- **`test_stream_chunk`** - Found in: `stream_chunk_iter.rs`
+- **`test_stream_chunk_builder`** - Found in: `stream_chunk_builder.rs`
+- **`test_stream_chunk_builder_with_max_size_1`** - Found in: `stream_chunk_builder.rs`
+- **`test_struct_create_builder`** - Found in: `struct_array.rs`
+- **`test_struct_new_empty`** - Found in: `struct_array.rs`
+- **`test_struct_value_cmp`** - Found in: `struct_array.rs`
+- **`test_struct_with_fields`** - Found in: `struct_array.rs`
+- **`test_time_protobuf_conversion`** - Found in: `proto_reader.rs`
+- **`test_timestamp_protobuf_conversion`** - Found in: `proto_reader.rs`
+- **`test_to_pretty_string`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`test_to_stream_chunk`** - Found in: `stream_record.rs`
+- **`test_trusted_len`** - Found in: `iterator.rs`
+- **`test_unlimited_stream_chunk_builder`** - Found in: `stream_chunk_builder.rs`
+- **`test_utf8_array`** - Found in: `utf8_array.rs`
+- **`test_utf8_array_hash`** - Found in: `utf8_array.rs`
+- **`test_utf8_array_to_protobuf`** - Found in: `utf8_array.rs`
+- **`test_utf8_builder`** - Found in: `utf8_array.rs`
+- **`test_utf8_column_conversion`** - Found in: `proto_reader.rs`
+- **`test_utf8_partial_writer`** - Found in: `utf8_array.rs`
+- **`test_utf8_partial_writer_failed`** - Found in: `utf8_array.rs`
+- **`test_util`** - Found in: `mod.rs`, `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`test_utils`** - Found in: `interval_array.rs`, `stream_chunk_iter.rs`
+- **`test_vectorized_add`** - Found in: `mod.rs`
+- **`then_with`** - Found in: `map_array.rs`
+- **`thiserror_ext`** - Found in: `error.rs`, `list_array.rs`
+- **`to_be_bytes`** - Found in: `bytes_array.rs`
+- **`to_bitmap`** - Found in: `bool_array.rs`
+- **`to_datum`** - Found in: `mod.rs`
+- **`to_datum_ref`** - Found in: `struct_array.rs`, `mod.rs`
+- **`to_i16`** - Found in: `stream_chunk.rs`
+- **`to_owned`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `map_array.rs`, `list_array.rs`
+- **`to_owned_datum`** - Found in: `data_chunk.rs`, `mod.rs`
+- **`to_owned_scalar`** - Found in: `struct_array.rs`, `map_array.rs`
+- **`to_pretty`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`to_pretty_inner`** - Found in: `stream_chunk.rs`
+- **`to_pretty_with_schema`** - Found in: `stream_chunk.rs`
+- **`to_protobuf`** - Found in: `struct_array.rs`, `proto_reader.rs`, `stream_chunk.rs`, `primitive_array.rs`, `data_chunk.rs` (and 10 more)
+- **`to_record_type`** - Found in: `stream_record.rs`
+- **`to_report_string`** - Found in: `list_array.rs`
+- **`to_rows_mut`** - Found in: `stream_chunk.rs`
+- **`to_scalar_value`** - Found in: `struct_array.rs`
+- **`to_stream_chunk`** - Found in: `stream_record.rs`
+- **`to_string`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `error.rs`, `list_array.rs`
+- **`to_text`** - Found in: `stream_chunk.rs`, `data_chunk.rs`, `map_array.rs`, `list_array.rs`
+- **`to_varchar`** - Found in: `stream_chunk.rs`
+- **`to_vec`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`, `jsonb_array.rs`, `list_array.rs`
+- **`total_size`** - Found in: `data_chunk.rs`
+- **`track_caller`** - Found in: `struct_array.rs`, `list_array.rs`
+- **`trim`** - Found in: `struct_array.rs`, `data_chunk.rs`
+- **`trim_end`** - Found in: `list_array.rs`
+- **`trim_start`** - Found in: `stream_chunk.rs`
+- **`truncate`** - Found in: `bytes_array.rs`, `list_array.rs`
+- **`try_collect`** - Found in: `struct_array.rs`
+- **`try_consume`** - Found in: `list_array.rs`
+- **`try_for_each`** - Found in: `list_array.rs`
+- **`try_from`** - Found in: `stream_chunk.rs`, `decimal_array.rs`
+- **`try_from_entries`** - Found in: `map_array.rs`
+- **`try_from_kv`** - Found in: `map_array.rs`
+- **`try_get_exact_serialize_datum_size`** - Found in: `data_chunk.rs`
+- **`try_into`** - Found in: `mod.rs`
+- **`try_into_array`** - Found in: `primitive_array.rs`
+- **`try_into_array_ref`** - Found in: `primitive_array.rs`
+- **`try_match_expand`** - Found in: `struct_array.rs`
+- **`try_parse_null`** - Found in: `list_array.rs`
+- **`twox_hash`** - Found in: `utf8_array.rs`, `decimal_array.rs`, `bool_array.rs`
+- **`types`** - Found in: `struct_array.rs`
+
+### U
+
+- **`UpdateDelete`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`, `stream_chunk_iter.rs`, `stream_record.rs`
+- **`UpdateInsert`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`, `stream_chunk_iter.rs`, `stream_record.rs`
+- **`Utf8`** - Found in: `mod.rs`
+- **`Utf8Array`** - Found in: `utf8_array.rs`
+- **`Utf8ArrayBuilder`** - Found in: `utf8_array.rs`
+- **`Utf8ValueReader`** - Found in: `proto_reader.rs`
+- **`uncompact`** - Found in: `data_chunk.rs`
+- **`uncompact_builders`** - Found in: `data_chunk.rs`
+- **`unescape`** - Found in: `list_array.rs`
+- **`unescape_trim_end`** - Found in: `list_array.rs`
+- **`unique`** - Found in: `map_array.rs`
+- **`unique_keys`** - Found in: `map_array.rs`
+- **`unlimited`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`
+- **`unnamed`** - Found in: `struct_array.rs`, `data_chunk.rs`
+- **`unwrap`** - Found in: `struct_array.rs`, `proto_reader.rs`, `interval_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs` (and 12 more)
+- **`unwrap_err`** - Found in: `list_array.rs`
+- **`unwrap_or`** - Found in: `stream_chunk_builder.rs`, `mod.rs`, `list_array.rs`
+- **`unwrap_or_else`** - Found in: `mod.rs`
+
+### V
+
+- **`Value`** - Found in: `map_array.rs`
+- **`ValueRef`** - Found in: `struct_array.rs`
+- **`ValueRowSerializer`** - Found in: `data_chunk.rs`
+- **`VarSizedValueReader`** - Found in: `proto_reader.rs`
+- **`VarcharProperty`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`val_str`** - Found in: `data_chunk.rs`
+- **`valid`** - Found in: `stream_chunk.rs`
+- **`value`** - Found in: `struct_array.rs`, `map_array.rs`
+- **`value_array`** - Found in: `map_array.rs`
+- **`value_at`** - Found in: `struct_array.rs`, `interval_array.rs`, `data_chunk.rs`, `mod.rs`, `utf8_array.rs` (and 1 more)
+- **`value_at_unchecked`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `interval_array.rs`, `data_chunk.rs`, `mod.rs` (and 3 more)
+- **`value_builder`** - Found in: `map_array.rs`
+- **`value_encoding`** - Found in: `struct_array.rs`, `data_chunk.rs`, `list_array.rs`
+- **`value_type`** - Found in: `map_array.rs`, `list_array.rs`
+- **`values`** - Found in: `map_array.rs`, `list_array.rs`
+- **`values_vec`** - Found in: `struct_array.rs`
+- **`varchar_properties`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`variable_cols`** - Found in: `data_chunk.rs`
+- **`variant_name`** - Found in: `mod.rs`, `num256_array.rs`, `iterator.rs`
+- **`vec_add`** - Found in: `mod.rs`
+- **`vis`** - Found in: `stream_chunk.rs`
+- **`vis_builder`** - Found in: `stream_chunk_builder.rs`, `data_chunk.rs`
+- **`vis_cnt`** - Found in: `stream_chunk.rs`
+- **`visibility`** - Found in: `data_chunk_iter.rs`, `struct_array.rs`, `stream_chunk.rs`, `data_chunk.rs`
+- **`visibility_percent`** - Found in: `stream_chunk.rs`, `data_chunk.rs`
+- **`visibility_ratio`** - Found in: `data_chunk.rs`
+- **`visible_size`** - Found in: `data_chunk.rs`
+
+### W
+
+- **`WhatEverStreamChunk`** - Found in: `stream_chunk_iter.rs`
+- **`when`** - Found in: `list_array.rs`
+- **`will`** - Found in: `list_array.rs`
+- **`with_capacity`** - Found in: `struct_array.rs`, `stream_chunk.rs`, `stream_chunk_builder.rs`, `primitive_array.rs`, `data_chunk.rs` (and 7 more)
+- **`with_columns`** - Found in: `data_chunk_iter.rs`, `stream_chunk.rs`
+- **`with_context`** - Found in: `proto_reader.rs`
+- **`with_days_since_ce`** - Found in: `proto_reader.rs`, `chrono_array.rs`
+- **`with_invisible_holes`** - Found in: `data_chunk.rs`
+- **`with_number_random`** - Found in: `data_chunk.rs`
+- **`with_secs_nano`** - Found in: `proto_reader.rs`
+- **`with_secs_nsecs`** - Found in: `proto_reader.rs`
+- **`with_timestamp`** - Found in: `data_chunk.rs`
+- **`with_timestamptz`** - Found in: `data_chunk.rs`
+- **`with_type`** - Found in: `struct_array.rs`, `primitive_array.rs`, `mod.rs`, `num256_array.rs`, `jsonb_array.rs` (and 5 more)
+- **`with_varchar`** - Found in: `data_chunk.rs`
+- **`with_visibility`** - Found in: `stream_chunk.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`
+- **`write`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`write_char`** - Found in: `struct_array.rs`
+- **`write_ref`** - Found in: `utf8_array.rs`, `bytes_array.rs`
+- **`write_str`** - Found in: `struct_array.rs`, `utf8_array.rs`
+- **`write_with_type`** - Found in: `struct_array.rs`, `map_array.rs`, `list_array.rs`
+- **`writer`** - Found in: `utf8_array.rs`, `bytes_array.rs`
+
+### Z
+
+- **`ZeroHeapSize`** - Found in: `primitive_array.rs`
+- **`ZipEqDebug`** - Found in: `struct_array.rs`, `bytes_array.rs`
+- **`ZipEqFast`** - Found in: `struct_array.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `mod.rs`, `chrono_array.rs` (and 3 more)
+- **`zeros`** - Found in: `data_chunk.rs`
+- **`zip`** - Found in: `data_chunk.rs`
+- **`zip_eq_debug`** - Found in: `struct_array.rs`, `bytes_array.rs`
+- **`zip_eq_fast`** - Found in: `struct_array.rs`, `stream_chunk_builder.rs`, `data_chunk.rs`, `mod.rs`, `chrono_array.rs` (and 3 more)
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

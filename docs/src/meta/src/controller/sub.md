@@ -1,0 +1,1640 @@
+# Keyword Index: controller
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1554
+
+## Keywords (A-Z)
+
+### A
+
+- **`ALL`** - Found in: `scale.rs`, `utils.rs`
+- **`AND`** - Found in: `rename.rs`
+- **`ActiveEnum`** - Found in: `streaming_job.rs`
+- **`ActiveModel`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`ActiveModelTrait`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 1 more)
+- **`ActiveValue`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`ActorDispatcher`** - Found in: `scale.rs`
+- **`ActorGraphBuilder`** - Found in: `streaming_job.rs`
+- **`ActorId`** - Found in: `scale.rs`, `id.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`ActorMapping`** - Found in: `fragment.rs`, `utils.rs`
+- **`ActorStatus`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`ActorUpstreams`** - Found in: `fragment.rs`
+- **`AddNodeProperty`** - Found in: `cluster.rs`
+- **`AllOp`** - Found in: `rename.rs`
+- **`ArgTypes`** - Found in: `utils.rs`
+- **`Array`** - Found in: `rename.rs`
+- **`ArrayRangeIndex`** - Found in: `rename.rs`
+- **`ArraySubquery`** - Found in: `rename.rs`
+- **`AsQuery`** - Found in: `rename.rs`
+- **`AsReport`** - Found in: `session_params.rs`, `cluster.rs`, `streaming_job.rs`, `utils.rs`
+- **`AssociatedSourceId`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`AssociatedTableId`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`AtTimeZone`** - Found in: `rename.rs`
+- **`AuthInfo`** - Found in: `user.rs`
+- **`abort_reason`** - Found in: `streaming_job.rs`
+- **`acquire_timeout`** - Found in: `mod.rs`
+- **`acquire_timeout_sec`** - Found in: `mod.rs`
+- **`action_with_opt`** - Found in: `user.rs`
+- **`action_with_opts`** - Found in: `user.rs`, `utils.rs`
+- **`activate_worker`** - Found in: `cluster.rs`
+- **`activate_worker_node`** - Found in: `cluster.rs`
+- **`active_model`** - Found in: `utils.rs`
+- **`active_sink`** - Found in: `streaming_job.rs`
+- **`active_source`** - Found in: `streaming_job.rs`
+- **`active_workers`** - Found in: `cluster.rs`
+- **`actor_bitmaps`** - Found in: `fragment.rs`, `utils.rs`
+- **`actor_cnt`** - Found in: `fragment.rs`
+- **`actor_count`** - Found in: `fragment.rs`
+- **`actor_dispatchers`** - Found in: `scale.rs`
+- **`actor_dispatchers_map`** - Found in: `utils.rs`
+- **`actor_id`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`actor_ids`** - Found in: `scale.rs`, `streaming_job.rs`
+- **`actor_info`** - Found in: `fragment.rs`
+- **`actor_info_stream`** - Found in: `fragment.rs`
+- **`actor_location`** - Found in: `utils.rs`
+- **`actor_locations`** - Found in: `fragment.rs`, `utils.rs`
+- **`actor_map`** - Found in: `scale.rs`
+- **`actor_mapping`** - Found in: `utils.rs`
+- **`actor_migration_plan`** - Found in: `fragment.rs`
+- **`actor_splits`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`actor_status`** - Found in: `fragment.rs`, `utils.rs`
+- **`actor_upstream_actor_ids`** - Found in: `fragment.rs`
+- **`actor_upstreams`** - Found in: `fragment.rs`
+- **`actor_with_type`** - Found in: `fragment.rs`
+- **`actor_workers`** - Found in: `fragment.rs`
+- **`add`** - Found in: `cluster.rs`, `id.rs`
+- **`add_property`** - Found in: `cluster.rs`
+- **`add_sql_options`** - Found in: `streaming_job.rs`
+- **`add_worker`** - Found in: `cluster.rs`
+- **`added_actors`** - Found in: `streaming_job.rs`
+- **`adt_const_params`** - Found in: `id.rs`
+- **`advertise_addr`** - Found in: `cluster.rs`
+- **`agg1`** - Found in: `rename.rs`
+- **`alias_to_entry_name`** - Found in: `session_params.rs`
+- **`all`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 3 more)
+- **`all_actor_bitmaps`** - Found in: `utils.rs`
+- **`all_actor_locations`** - Found in: `utils.rs`
+- **`all_fragment_ids`** - Found in: `scale.rs`
+- **`all_fragment_relations`** - Found in: `scale.rs`
+- **`all_fragments`** - Found in: `fragment.rs`
+- **`all_inuse_worker_slots`** - Found in: `fragment.rs`
+- **`all_node_actors`** - Found in: `fragment.rs`
+- **`all_privilege_ids`** - Found in: `user.rs`
+- **`all_running_fragment_mappings`** - Found in: `fragment.rs`
+- **`all_tables`** - Found in: `streaming_job.rs`
+- **`all_unique`** - Found in: `cluster.rs`
+- **`all_user_privileges`** - Found in: `user.rs`
+- **`allow`** - Found in: `system_param.rs`, `mod.rs`, `fragment.rs`
+- **`alter_relation_rename`** - Found in: `rename.rs`, `utils.rs`
+- **`alter_relation_rename_refs`** - Found in: `rename.rs`, `utils.rs`
+- **`altering_cnt`** - Found in: `streaming_job.rs`
+- **`always_retry_on_network_error`** - Found in: `mod.rs`
+- **`and`** - Found in: `cluster.rs`, `streaming_job.rs`, `rename.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`and_then`** - Found in: `mod.rs`
+- **`and_utc`** - Found in: `mod.rs`
+- **`and_where`** - Found in: `scale.rs`, `utils.rs`
+- **`any`** - Found in: `mod.rs`, `user.rs`
+- **`append_only`** - Found in: `mod.rs`, `rename.rs`
+- **`apply_transaction_id`** - Found in: `cluster.rs`
+- **`arg_list`** - Found in: `rename.rs`
+- **`arg_names`** - Found in: `mod.rs`
+- **`arg_types`** - Found in: `mod.rs`, `utils.rs`
+- **`arguments`** - Found in: `rename.rs`
+- **`as_mut`** - Found in: `rename.rs`
+- **`as_ref`** - Found in: `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs`, `streaming_job.rs` (and 3 more)
+- **`as_report`** - Found in: `session_params.rs`, `cluster.rs`, `streaming_job.rs`, `utils.rs`
+- **`as_secs`** - Found in: `cluster.rs`
+- **`as_str`** - Found in: `system_param.rs`, `streaming_job.rs`, `utils.rs`
+- **`as_str_name`** - Found in: `fragment.rs`
+- **`assert_eq`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 4 more)
+- **`assert_ne`** - Found in: `streaming_job.rs`
+- **`assert_singleton`** - Found in: `utils.rs`
+- **`assigned_parallelism`** - Found in: `fragment.rs`
+- **`associated_source_id`** - Found in: `utils.rs`
+- **`at_most_one`** - Found in: `fragment.rs`
+- **`auth_info`** - Found in: `user.rs`
+- **`auto_schema_change`** - Found in: `utils.rs`
+- **`available_transactional_ids`** - Found in: `cluster.rs`
+- **`available_worker_ids`** - Found in: `cluster.rs`
+
+### B
+
+- **`BatchParallelismChange`** - Found in: `session_params.rs`
+- **`BelongsToJobId`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`BinOper`** - Found in: `streaming_job.rs`
+- **`BinaryOp`** - Found in: `rename.rs`
+- **`BitAnd`** - Found in: `scale.rs`
+- **`BitOrAssign`** - Found in: `scale.rs`
+- **`Bool`** - Found in: `user.rs`
+- **`BoxStream`** - Found in: `fragment.rs`
+- **`backfill_actor_id`** - Found in: `fragment.rs`
+- **`backfill_rate_limit_fragments`** - Found in: `streaming_job.rs`
+- **`bar`** - Found in: `rename.rs`
+- **`base_query`** - Found in: `scale.rs`, `utils.rs`
+- **`batch_parallelism`** - Found in: `session_params.rs`
+- **`begin`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 2 more)
+- **`belonged_obj_query`** - Found in: `utils.rs`
+- **`belongs_to_job_id`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`binary`** - Found in: `streaming_job.rs`
+- **`bitand`** - Found in: `scale.rs`
+- **`bitflag_intersects`** - Found in: `streaming_job.rs`
+- **`bitor_assign`** - Found in: `scale.rs`
+- **`build_actor_split_impls`** - Found in: `fragment.rs`
+- **`build_any`** - Found in: `scale.rs`, `utils.rs`
+- **`build_object_group_for_delete`** - Found in: `streaming_job.rs`, `utils.rs`
+
+### C
+
+- **`COUNT`** - Found in: `utils.rs`
+- **`CatalogController`** - Found in: `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`
+- **`CatalogControllerInner`** - Found in: `fragment.rs`
+- **`ChangeLog`** - Found in: `rename.rs`
+- **`ClusterController`** - Found in: `cluster.rs`
+- **`ClusterControllerInner`** - Found in: `cluster.rs`
+- **`ClusterControllerRef`** - Found in: `cluster.rs`
+- **`ClusterId`** - Found in: `cluster.rs`
+- **`ColIndexMapping`** - Found in: `streaming_job.rs`, `rename.rs`
+- **`ColumnCatalogArray`** - Found in: `streaming_job.rs`
+- **`ColumnTrait`** - Found in: `session_params.rs`, `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`CommonHandler`** - Found in: `system_param.rs`
+- **`CommonTableExpression`** - Found in: `scale.rs`, `utils.rs`
+- **`CompoundIdentifier`** - Found in: `rename.rs`
+- **`ComputeNode`** - Found in: `cluster.rs`
+- **`ComputeNodeTotalCpuCount`** - Found in: `cluster.rs`
+- **`Config`** - Found in: `streaming_job.rs`
+- **`ConnectOptions`** - Found in: `mod.rs`
+- **`Connection`** - Found in: `utils.rs`
+- **`ConnectionId`** - Found in: `utils.rs`
+- **`ConnectionParams`** - Found in: `mod.rs`
+- **`ConnectionTrait`** - Found in: `scale.rs`, `utils.rs`
+- **`ConnectorSplit`** - Found in: `fragment.rs`
+- **`ConnectorSplits`** - Found in: `scale.rs`, `fragment.rs`
+- **`Constant`** - Found in: `rename.rs`
+- **`CreateDb`** - Found in: `user.rs`
+- **`CreateIndex`** - Found in: `rename.rs`
+- **`CreateSink`** - Found in: `streaming_job.rs`, `rename.rs`
+- **`CreateSinkStatement`** - Found in: `rename.rs`
+- **`CreateSource`** - Found in: `rename.rs`
+- **`CreateSourceStatement`** - Found in: `rename.rs`
+- **`CreateSubscription`** - Found in: `rename.rs`
+- **`CreateSubscriptionStatement`** - Found in: `rename.rs`
+- **`CreateTable`** - Found in: `rename.rs`, `utils.rs`
+- **`CreateType`** - Found in: `streaming_job.rs`
+- **`CreateUser`** - Found in: `user.rs`
+- **`CreateView`** - Found in: `rename.rs`
+- **`CreatedAt`** - Found in: `streaming_job.rs`
+- **`CreatedAtClusterVersion`** - Found in: `streaming_job.rs`
+- **`CteInner`** - Found in: `rename.rs`
+- **`Cube`** - Found in: `rename.rs`
+- **`Custom`** - Found in: `streaming_job.rs`
+- **`can_create_db`** - Found in: `user.rs`
+- **`can_create_user`** - Found in: `user.rs`
+- **`can_login`** - Found in: `user.rs`
+- **`cancelled`** - Found in: `streaming_job.rs`
+- **`catalog_duplicated`** - Found in: `utils.rs`
+- **`catalog_id_not_found`** - Found in: `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`catalog_under_creation`** - Found in: `utils.rs`
+- **`cdc_table_id`** - Found in: `mod.rs`
+- **`cdc_table_info`** - Found in: `utils.rs`
+- **`cfg`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`chain`** - Found in: `scale.rs`, `user.rs`
+- **`channel`** - Found in: `cluster.rs`, `system_param.rs`
+- **`check_actors`** - Found in: `fragment.rs`
+- **`check_connection_name_duplicate`** - Found in: `utils.rs`
+- **`check_creation`** - Found in: `utils.rs`
+- **`check_database_name_duplicate`** - Found in: `utils.rs`
+- **`check_duplicated`** - Found in: `utils.rs`
+- **`check_fragment`** - Found in: `fragment.rs`
+- **`check_function_signature_duplicate`** - Found in: `utils.rs`
+- **`check_interval`** - Found in: `cluster.rs`
+- **`check_missing_params`** - Found in: `system_param.rs`
+- **`check_relation_name_duplicate`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`check_schema_name_duplicate`** - Found in: `utils.rs`
+- **`check_secret_name_duplicate`** - Found in: `utils.rs`
+- **`check_sink_into_table_cycle`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`check_subscription_name_duplicate`** - Found in: `utils.rs`
+- **`check_user_name_duplicate`** - Found in: `user.rs`, `utils.rs`
+- **`clean_watermark_index_in_pk`** - Found in: `mod.rs`
+- **`cleaned_by_watermark`** - Found in: `mod.rs`
+- **`clone`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 4 more)
+- **`cloned`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `fragment.rs`
+- **`cluster_controller`** - Found in: `cluster.rs`
+- **`cluster_ctl`** - Found in: `cluster.rs`
+- **`cluster_first_launch`** - Found in: `mod.rs`
+- **`cluster_id`** - Found in: `cluster.rs`
+- **`cmp`** - Found in: `cluster.rs`
+- **`col`** - Found in: `scale.rs`, `id.rs`, `fragment.rs`, `utils.rs`
+- **`col_expr`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`
+- **`col_index_mapping`** - Found in: `streaming_job.rs`
+- **`collect`** - Found in: `cluster.rs`, `scale.rs`, `mod.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`collect_vec`** - Found in: `session_params.rs`, `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`column`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`column_as`** - Found in: `cluster.rs`, `fragment.rs`
+- **`column_index_mapping`** - Found in: `streaming_job.rs`, `rename.rs`
+- **`columns`** - Found in: `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`commit`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 1 more)
+- **`common_handler`** - Found in: `system_param.rs`
+- **`common_job_definitions`** - Found in: `scale.rs`
+- **`common_table_expr`** - Found in: `scale.rs`, `utils.rs`
+- **`compared_column`** - Found in: `scale.rs`
+- **`compose_dispatchers`** - Found in: `utils.rs`
+- **`compose_fragment`** - Found in: `fragment.rs`
+- **`compose_table_fragments`** - Found in: `fragment.rs`
+- **`compressed_binary`** - Found in: `mod.rs`
+- **`compute_node_parallelism`** - Found in: `cluster.rs`
+- **`compute_node_total_cpu_count`** - Found in: `cluster.rs`
+- **`cond_having`** - Found in: `fragment.rs`
+- **`conn_id`** - Found in: `streaming_job.rs`
+- **`conn_with_option`** - Found in: `user.rs`
+- **`connect`** - Found in: `mod.rs`
+- **`connect_timeout`** - Found in: `mod.rs`
+- **`connection_id`** - Found in: `mod.rs`
+- **`connection_timeout_sec`** - Found in: `mod.rs`
+- **`connector_splits`** - Found in: `streaming_job.rs`
+- **`connector_type`** - Found in: `streaming_job.rs`
+- **`construct_no_shuffle_downstream_traverse_query`** - Found in: `scale.rs`
+- **`construct_no_shuffle_traverse_query_helper`** - Found in: `scale.rs`
+- **`construct_no_shuffle_upstream_traverse_query`** - Found in: `scale.rs`
+- **`construct_obj_dependency_query`** - Found in: `utils.rs`
+- **`construct_privilege_dependency_query`** - Found in: `utils.rs`
+- **`construct_sink_cycle_check_query`** - Found in: `utils.rs`
+- **`contains`** - Found in: `cluster.rs`, `mod.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`contains_key`** - Found in: `scale.rs`, `fragment.rs`
+- **`context`** - Found in: `mod.rs`, `fragment.rs`, `utils.rs`
+- **`copied`** - Found in: `fragment.rs`
+- **`count`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`count_alias`** - Found in: `fragment.rs`
+- **`count_ones`** - Found in: `scale.rs`
+- **`count_worker_by_type`** - Found in: `cluster.rs`
+- **`create_internal_table_catalog`** - Found in: `streaming_job.rs`
+- **`create_job_catalog`** - Found in: `streaming_job.rs`
+- **`create_job_catalog_for_replace`** - Found in: `streaming_job.rs`
+- **`create_object`** - Found in: `streaming_job.rs`
+- **`create_streaming_job_obj`** - Found in: `streaming_job.rs`
+- **`create_type`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`create_user`** - Found in: `user.rs`
+- **`create_without_option`** - Found in: `user.rs`
+- **`created_at`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`created_at_cluster_version`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`created_at_epoch`** - Found in: `mod.rs`
+- **`creating_sink_id`** - Found in: `streaming_job.rs`
+- **`creating_table_finish_notifier`** - Found in: `streaming_job.rs`
+- **`creating_tables`** - Found in: `streaming_job.rs`
+- **`crit_check_in_loop`** - Found in: `scale.rs`
+- **`cross_db_snapshot_backfill_info`** - Found in: `fragment.rs`
+- **`cte`** - Found in: `scale.rs`, `utils.rs`
+- **`cte_alias`** - Found in: `scale.rs`, `utils.rs`
+- **`cte_inner`** - Found in: `rename.rs`
+- **`cte_ref_column`** - Found in: `scale.rs`
+- **`cte_referencing`** - Found in: `scale.rs`, `utils.rs`
+- **`cte_return_alias`** - Found in: `utils.rs`
+- **`cte_return_privilege_alias`** - Found in: `utils.rs`
+- **`cte_return_user_alias`** - Found in: `utils.rs`
+- **`cte_table`** - Found in: `rename.rs`
+- **`cte_tables`** - Found in: `rename.rs`
+- **`current_cluster_version`** - Found in: `streaming_job.rs`
+- **`current_parallelism`** - Found in: `cluster.rs`
+- **`current_timestamp`** - Found in: `streaming_job.rs`
+
+### D
+
+- **`DataTypeArray`** - Found in: `utils.rs`
+- **`Database`** - Found in: `utils.rs`
+- **`DatabaseConnection`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `mod.rs`, `id.rs`
+- **`DatabaseId`** - Found in: `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`DatabaseTransaction`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`DbBackend`** - Found in: `mod.rs`
+- **`DbErr`** - Found in: `scale.rs`, `mod.rs`, `fragment.rs`
+- **`Default`** - Found in: `streaming_job.rs`
+- **`DefaultParallelism`** - Found in: `streaming_job.rs`
+- **`DependentId`** - Found in: `utils.rs`
+- **`DependentTableId`** - Found in: `utils.rs`
+- **`DerivePartialModel`** - Found in: `scale.rs`, `utils.rs`
+- **`DispatcherType`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`DistinctOn`** - Found in: `rename.rs`
+- **`DistributionType`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`Dml`** - Found in: `streaming_job.rs`
+- **`DownstreamFragmentRelation`** - Found in: `fragment.rs`
+- **`DropTableConnectorContext`** - Found in: `streaming_job.rs`
+- **`database_fragment_infos`** - Found in: `fragment.rs`
+- **`database_id`** - Found in: `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`database_resource_group`** - Found in: `utils.rs`
+- **`db_name`** - Found in: `mod.rs`
+- **`db_params`** - Found in: `system_param.rs`
+- **`debug_assert`** - Found in: `streaming_job.rs`
+- **`debug_assert_eq`** - Found in: `streaming_job.rs`
+- **`debug_assertions`** - Found in: `scale.rs`
+- **`def`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`default`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `mod.rs`, `streaming_job.rs` (and 3 more)
+- **`default_parallelism`** - Found in: `streaming_job.rs`
+- **`delete_by_id`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`
+- **`delete_many`** - Found in: `session_params.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs`
+- **`delete_notification_objs`** - Found in: `streaming_job.rs`
+- **`delete_sender`** - Found in: `cluster.rs`
+- **`delete_worker`** - Found in: `cluster.rs`
+- **`depend_alias`** - Found in: `utils.rs`
+- **`dependent_connection_ids`** - Found in: `streaming_job.rs`
+- **`dependent_id`** - Found in: `user.rs`, `utils.rs`
+- **`dependent_objects`** - Found in: `utils.rs`
+- **`dependent_objs`** - Found in: `utils.rs`
+- **`dependent_relations`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`dependent_secret_ids`** - Found in: `streaming_job.rs`
+- **`dependent_table_id`** - Found in: `mod.rs`
+- **`deprecated_param`** - Found in: `session_params.rs`, `system_param.rs`
+- **`derive`** - Found in: `cluster.rs`, `scale.rs`, `mod.rs`, `fragment.rs`, `utils.rs`
+- **`derive_missing_fields`** - Found in: `system_param.rs`
+- **`disable_automatic_parallelism_control`** - Found in: `cluster.rs`
+- **`discovered_vnode_count`** - Found in: `scale.rs`
+- **`dispatch_type`** - Found in: `fragment.rs`
+- **`dispatcher_id`** - Found in: `utils.rs`
+- **`dispatcher_type`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`dist_key_in_pk`** - Found in: `mod.rs`
+- **`dist_key_indices`** - Found in: `fragment.rs`, `utils.rs`
+- **`distinct`** - Found in: `scale.rs`, `utils.rs`
+- **`distribution_key`** - Found in: `mod.rs`
+- **`distribution_type`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`dml_fragment_id`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`dml_rate_limit_fragments`** - Found in: `streaming_job.rs`
+- **`do_nothing`** - Found in: `user.rs`
+- **`downstream_actor_id`** - Found in: `utils.rs`
+- **`downstream_fragment_id`** - Found in: `fragment.rs`, `utils.rs`
+- **`downstream_fragment_relations`** - Found in: `fragment.rs`, `utils.rs`
+- **`downstream_fragments`** - Found in: `scale.rs`, `fragment.rs`
+- **`downstream_pk`** - Found in: `mod.rs`
+- **`drop`** - Found in: `cluster.rs`
+- **`drop_table_associated_source`** - Found in: `streaming_job.rs`
+- **`drop_table_connector_ctx`** - Found in: `streaming_job.rs`
+- **`drop_user`** - Found in: `user.rs`
+- **`dropping_sink_id`** - Found in: `streaming_job.rs`
+- **`dup_split_actor`** - Found in: `scale.rs`
+- **`duration_since`** - Found in: `cluster.rs`
+
+### E
+
+- **`EntityTrait`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `id.rs` (and 4 more)
+- **`Err`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 3 more)
+- **`Exists`** - Found in: `rename.rs`
+- **`Expr`** - Found in: `rename.rs`
+- **`ExprContext`** - Found in: `fragment.rs`
+- **`ExprNode`** - Found in: `rename.rs`
+- **`ExprNodeArray`** - Found in: `streaming_job.rs`
+- **`ExprQualifiedWildcard`** - Found in: `rename.rs`
+- **`ExprWithAlias`** - Found in: `rename.rs`
+- **`easy_ext`** - Found in: `mod.rs`
+- **`ensure_object_id`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`ensure_object_not_refer`** - Found in: `utils.rs`
+- **`ensure_privileges_not_referred`** - Found in: `user.rs`, `utils.rs`
+- **`ensure_schema_empty`** - Found in: `utils.rs`
+- **`ensure_user_id`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`entity`** - Found in: `utils.rs`
+- **`entry`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`enumerate`** - Found in: `fragment.rs`
+- **`equals`** - Found in: `fragment.rs`, `utils.rs`
+- **`err_msg`** - Found in: `streaming_job.rs`
+- **`exactly_one`** - Found in: `scale.rs`, `rename.rs`, `utils.rs`
+- **`exec`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`expect`** - Found in: `cluster.rs`, `id.rs`, `rename.rs`, `fragment.rs`, `utils.rs`
+- **`expire_at`** - Found in: `cluster.rs`
+- **`expired_or_changed_workers`** - Found in: `fragment.rs`
+- **`expr`** - Found in: `id.rs`, `utils.rs`
+- **`expr_as`** - Found in: `fragment.rs`
+- **`expr_context`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`expr_node`** - Found in: `rename.rs`
+- **`expr_rewriter`** - Found in: `streaming_job.rs`
+- **`exprs_vec`** - Found in: `rename.rs`
+- **`extend`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`extended_fragment_ids`** - Found in: `scale.rs`
+- **`external_table_name`** - Found in: `utils.rs`
+- **`extra_info`** - Found in: `cluster.rs`
+- **`extract_external_table_name_from_definition`** - Found in: `utils.rs`
+- **`extract_fragment_and_actors_for_new_job`** - Found in: `fragment.rs`
+- **`extract_fragment_and_actors_from_fragments`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`extract_grant_obj_id`** - Found in: `user.rs`, `utils.rs`
+- **`extract_if`** - Found in: `cluster.rs`, `streaming_job.rs`
+
+### F
+
+- **`FROM`** - Found in: `utils.rs`
+- **`FieldIdentifier`** - Found in: `rename.rs`
+- **`Fixed`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`FnMut`** - Found in: `streaming_job.rs`
+- **`FragmentActorDispatchers`** - Found in: `fragment.rs`, `utils.rs`
+- **`FragmentActorInfo`** - Found in: `utils.rs`
+- **`FragmentActorUpstreams`** - Found in: `fragment.rs`
+- **`FragmentDesc`** - Found in: `fragment.rs`, `utils.rs`
+- **`FragmentDistributionType`** - Found in: `fragment.rs`
+- **`FragmentDownstreamRelation`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`FragmentId`** - Found in: `scale.rs`, `id.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`FragmentMappingsDelete`** - Found in: `fragment.rs`
+- **`FragmentMappingsUpsert`** - Found in: `fragment.rs`
+- **`FragmentModel`** - Found in: `fragment.rs`
+- **`FragmentParallelismInfo`** - Found in: `fragment.rs`
+- **`FragmentRelation`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`FragmentReplaceUpstream`** - Found in: `streaming_job.rs`
+- **`FragmentTypeFlag`** - Found in: `streaming_job.rs`
+- **`FragmentTypeMask`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`FragmentWorkerSlotMapping`** - Found in: `fragment.rs`, `utils.rs`
+- **`From`** - Found in: `rename.rs`
+- **`FromQueryResult`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`FsFetch`** - Found in: `streaming_job.rs`
+- **`FsSink`** - Found in: `streaming_job.rs`
+- **`FuncCall`** - Found in: `rename.rs`
+- **`Function`** - Found in: `rename.rs`, `utils.rs`
+- **`FunctionArg`** - Found in: `rename.rs`
+- **`FunctionArgExpr`** - Found in: `rename.rs`
+- **`FunctionArgList`** - Found in: `rename.rs`
+- **`FunctionCall`** - Found in: `rename.rs`
+- **`FunctionId`** - Found in: `utils.rs`
+- **`feature`** - Found in: `id.rs`
+- **`fetch_add`** - Found in: `id.rs`
+- **`file_sink`** - Found in: `streaming_job.rs`
+- **`fill_snapshot_backfill_epoch`** - Found in: `fragment.rs`
+- **`filter`** - Found in: `session_params.rs`, `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`filter_condition`** - Found in: `fragment.rs`
+- **`filter_map`** - Found in: `cluster.rs`, `streaming_job.rs`
+- **`filter_schedulable_workers_by_resource_group`** - Found in: `cluster.rs`
+- **`filter_workers_by_resource_group`** - Found in: `cluster.rs`, `utils.rs`
+- **`filtered_privileges`** - Found in: `user.rs`
+- **`find`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `id.rs` (and 4 more)
+- **`find_also_related`** - Found in: `cluster.rs`, `streaming_job.rs`, `utils.rs`
+- **`find_by_id`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`find_by_statement`** - Found in: `utils.rs`
+- **`find_related`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`find_source_backfill`** - Found in: `fragment.rs`
+- **`find_stream_source`** - Found in: `fragment.rs`, `utils.rs`
+- **`find_with_related`** - Found in: `fragment.rs`, `utils.rs`
+- **`finish_replace_streaming_job`** - Found in: `streaming_job.rs`
+- **`finish_replace_streaming_job_inner`** - Found in: `streaming_job.rs`
+- **`finish_streaming_job`** - Found in: `streaming_job.rs`
+- **`first`** - Found in: `fragment.rs`
+- **`first_value`** - Found in: `rename.rs`
+- **`first_vnode`** - Found in: `utils.rs`
+- **`flag`** - Found in: `streaming_job.rs`
+- **`flat_map`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs`
+- **`flatten`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`flush_params`** - Found in: `session_params.rs`, `system_param.rs`
+- **`foo`** - Found in: `rename.rs`
+- **`for`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `rename.rs`, `user.rs` (and 2 more)
+- **`for_all_params`** - Found in: `system_param.rs`
+- **`for_each`** - Found in: `streaming_job.rs`, `rename.rs`, `user.rs`
+- **`for_replace`** - Found in: `streaming_job.rs`
+- **`for_test`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `mod.rs`, `user.rs` (and 1 more)
+- **`format_desc`** - Found in: `mod.rs`
+- **`fragment_actor_cache`** - Found in: `utils.rs`
+- **`fragment_actor_count`** - Found in: `fragment.rs`
+- **`fragment_actor_dispatchers`** - Found in: `scale.rs`
+- **`fragment_actor_splits`** - Found in: `fragment.rs`
+- **`fragment_actor_status`** - Found in: `fragment.rs`
+- **`fragment_actors`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`fragment_dist`** - Found in: `utils.rs`
+- **`fragment_downstreams`** - Found in: `scale.rs`
+- **`fragment_id`** - Found in: `scale.rs`, `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`fragment_ids`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`fragment_info`** - Found in: `streaming_job.rs`
+- **`fragment_infos`** - Found in: `fragment.rs`
+- **`fragment_job_mapping`** - Found in: `fragment.rs`
+- **`fragment_jobs`** - Found in: `fragment.rs`
+- **`fragment_map`** - Found in: `scale.rs`
+- **`fragment_mapping`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`fragment_mapping_to_notify`** - Found in: `streaming_job.rs`
+- **`fragment_mappings`** - Found in: `fragment.rs`
+- **`fragment_mutation_fn`** - Found in: `streaming_job.rs`
+- **`fragment_opt`** - Found in: `fragment.rs`
+- **`fragment_parallelisms`** - Found in: `fragment.rs`
+- **`fragment_relation`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`fragment_relations`** - Found in: `utils.rs`
+- **`fragment_replace_map`** - Found in: `streaming_job.rs`
+- **`fragment_state_tables`** - Found in: `fragment.rs`
+- **`fragment_type_mask`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`fragment_type_mask_intersects`** - Found in: `streaming_job.rs`
+- **`fragment_upstreams`** - Found in: `scale.rs`
+- **`fragment_vnode_count`** - Found in: `scale.rs`
+- **`fragment_worker_slot_mapping`** - Found in: `utils.rs`
+- **`fragments_mutation_fn`** - Found in: `streaming_job.rs`
+- **`from`** - Found in: `cluster.rs`, `scale.rs`, `mod.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`from_bitmaps`** - Found in: `utils.rs`
+- **`from_item`** - Found in: `rename.rs`
+- **`from_iter`** - Found in: `fragment.rs`
+- **`from_millis`** - Found in: `system_param.rs`
+- **`from_protobuf`** - Found in: `fragment.rs`
+- **`from_secs`** - Found in: `cluster.rs`, `mod.rs`
+- **`from_sql_and_values`** - Found in: `scale.rs`, `utils.rs`
+- **`from_subquery`** - Found in: `fragment.rs`, `utils.rs`
+- **`from_unix_millis`** - Found in: `mod.rs`
+- **`from_worker`** - Found in: `fragment.rs`
+- **`front`** - Found in: `cluster.rs`
+- **`func2`** - Found in: `rename.rs`
+- **`function_arg`** - Found in: `rename.rs`
+- **`function_call`** - Found in: `rename.rs`
+- **`function_id`** - Found in: `mod.rs`
+
+### G
+
+- **`GlobalBarrierManager`** - Found in: `fragment.rs`
+- **`GrantedBy`** - Found in: `user.rs`
+- **`GroupingSets`** - Found in: `rename.rs`
+- **`generate`** - Found in: `id.rs`
+- **`generate_interval`** - Found in: `id.rs`
+- **`generate_merger_stream_node`** - Found in: `fragment.rs`
+- **`generate_upstream_actor_ids_for_actor`** - Found in: `fragment.rs`
+- **`get`** - Found in: `session_params.rs`, `cluster.rs`, `scale.rs`, `mod.rs`, `streaming_job.rs` (and 1 more)
+- **`get_action`** - Found in: `user.rs`
+- **`get_actors_by_job_ids`** - Found in: `fragment.rs`
+- **`get_actual_job_fragment_parallelism`** - Found in: `fragment.rs`
+- **`get_applied_migrations`** - Found in: `mod.rs`
+- **`get_database_backend`** - Found in: `scale.rs`, `utils.rs`
+- **`get_database_resource_group`** - Found in: `utils.rs`
+- **`get_downstream_fragments`** - Found in: `fragment.rs`
+- **`get_existing_job_resource_group`** - Found in: `scale.rs`, `utils.rs`
+- **`get_extra_info_checked`** - Found in: `cluster.rs`
+- **`get_fragment_actor_dispatchers`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`get_fragment_actor_ids`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`get_fragment_actors`** - Found in: `utils.rs`
+- **`get_fragment_desc_by_id`** - Found in: `fragment.rs`
+- **`get_fragment_downstream_relations`** - Found in: `fragment.rs`
+- **`get_fragment_job_id`** - Found in: `fragment.rs`
+- **`get_fragment_mappings`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`get_fragments_for_jobs`** - Found in: `utils.rs`
+- **`get_index_state_tables_by_table_id`** - Found in: `user.rs`, `utils.rs`
+- **`get_inner_read_guard`** - Found in: `cluster.rs`
+- **`get_internal_tables_by_id`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`get_job_actor_mapping`** - Found in: `fragment.rs`
+- **`get_job_fragment_backfill_scan_type`** - Found in: `fragment.rs`
+- **`get_job_fragments_by_id`** - Found in: `fragment.rs`
+- **`get_job_internal_table_ids`** - Found in: `fragment.rs`
+- **`get_max_parallelism_by_id`** - Found in: `fragment.rs`
+- **`get_mut`** - Found in: `cluster.rs`, `streaming_job.rs`, `fragment.rs`
+- **`get_object`** - Found in: `user.rs`
+- **`get_object_owner`** - Found in: `user.rs`, `utils.rs`
+- **`get_params`** - Found in: `session_params.rs`, `system_param.rs`
+- **`get_pb_params`** - Found in: `system_param.rs`
+- **`get_query_builder`** - Found in: `scale.rs`, `utils.rs`
+- **`get_referring_objects`** - Found in: `utils.rs`
+- **`get_referring_objects_cascade`** - Found in: `utils.rs`
+- **`get_referring_privileges_cascade`** - Found in: `user.rs`, `utils.rs`
+- **`get_root_fragment`** - Found in: `fragment.rs`
+- **`get_root_fragments`** - Found in: `fragment.rs`
+- **`get_running_actors_for_source_backfill`** - Found in: `fragment.rs`
+- **`get_running_actors_of_fragment`** - Found in: `fragment.rs`
+- **`get_state`** - Found in: `fragment.rs`
+- **`get_streaming_cluster_info`** - Found in: `cluster.rs`
+- **`get_user`** - Found in: `user.rs`
+- **`get_user_by_name`** - Found in: `user.rs`
+- **`get_user_privilege`** - Found in: `user.rs`, `utils.rs`
+- **`get_worker_actor_ids`** - Found in: `fragment.rs`
+- **`get_worker_by_id`** - Found in: `cluster.rs`
+- **`get_worker_extra_info_by_id`** - Found in: `cluster.rs`
+- **`get_worker_info_by_id`** - Found in: `cluster.rs`
+- **`grant_privilege`** - Found in: `user.rs`, `utils.rs`
+- **`grant_privileges`** - Found in: `user.rs`, `utils.rs`
+- **`granted_by`** - Found in: `user.rs`, `utils.rs`
+- **`granted_privilege_ids`** - Found in: `utils.rs`
+- **`granted_user_name`** - Found in: `user.rs`
+- **`graph_check`** - Found in: `scale.rs`
+- **`group_by`** - Found in: `cluster.rs`, `rename.rs`, `fragment.rs`
+- **`group_by_col`** - Found in: `fragment.rs`
+
+### H
+
+- **`HashMap`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`HashSet`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`HostAddr`** - Found in: `cluster.rs`
+- **`HostAddress`** - Found in: `cluster.rs`
+- **`HummockManager`** - Found in: `cluster.rs`
+- **`handle_change`** - Found in: `system_param.rs`
+- **`handle_pk_conflict_behavior`** - Found in: `mod.rs`
+- **`has_any_running_jobs`** - Found in: `fragment.rs`
+- **`hash_map`** - Found in: `fragment.rs`, `utils.rs`
+- **`hash_mapping`** - Found in: `utils.rs`
+- **`heartbeat`** - Found in: `cluster.rs`
+- **`host_addr`** - Found in: `cluster.rs`
+- **`host_address`** - Found in: `cluster.rs`
+
+### I
+
+- **`I32Array`** - Found in: `fragment.rs`
+- **`IdCategory`** - Found in: `id.rs`
+- **`IdCategoryType`** - Found in: `id.rs`
+- **`IdGenerator`** - Found in: `id.rs`
+- **`IdGeneratorManager`** - Found in: `id.rs`
+- **`IdGeneratorManagerRef`** - Found in: `id.rs`
+- **`Identifier`** - Found in: `rename.rs`
+- **`InList`** - Found in: `rename.rs`
+- **`InSubquery`** - Found in: `rename.rs`
+- **`IncomingSinks`** - Found in: `utils.rs`
+- **`Index`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`IndexId`** - Found in: `streaming_job.rs`
+- **`IndexItems`** - Found in: `streaming_job.rs`
+- **`IndexMap`** - Found in: `streaming_job.rs`
+- **`IndexTableId`** - Found in: `utils.rs`
+- **`InflightActorInfo`** - Found in: `fragment.rs`
+- **`InflightFragmentInfo`** - Found in: `fragment.rs`
+- **`InnerJoin`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`InputRef`** - Found in: `rename.rs`
+- **`Int`** - Found in: `fragment.rs`
+- **`IntoActiveModel`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`IntoColumnRef`** - Found in: `scale.rs`
+- **`IntoSimpleExpr`** - Found in: `streaming_job.rs`
+- **`InvalidValue`** - Found in: `session_params.rs`
+- **`IsDistinctFrom`** - Found in: `rename.rs`
+- **`IsFalse`** - Found in: `rename.rs`
+- **`IsJson`** - Found in: `rename.rs`
+- **`IsNotDistinctFrom`** - Found in: `rename.rs`
+- **`IsNotFalse`** - Found in: `rename.rs`
+- **`IsNotNull`** - Found in: `rename.rs`
+- **`IsNotTrue`** - Found in: `rename.rs`
+- **`IsNotUnknown`** - Found in: `rename.rs`
+- **`IsNull`** - Found in: `rename.rs`
+- **`IsServing`** - Found in: `cluster.rs`
+- **`IsStreaming`** - Found in: `cluster.rs`
+- **`IsTrue`** - Found in: `rename.rs`
+- **`IsUnknown`** - Found in: `rename.rs`
+- **`IsUnschedulable`** - Found in: `cluster.rs`
+- **`id_filter`** - Found in: `fragment.rs`
+- **`idents`** - Found in: `rename.rs`
+- **`idle_timeout`** - Found in: `mod.rs`
+- **`idle_timeout_sec`** - Found in: `mod.rs`
+- **`if_null`** - Found in: `id.rs`, `fragment.rs`
+- **`impl_merge_params`** - Found in: `system_param.rs`
+- **`impl_system_params_from_db`** - Found in: `system_param.rs`
+- **`impl_system_params_to_models`** - Found in: `system_param.rs`
+- **`implicit_flush`** - Found in: `session_params.rs`
+- **`include_inactive`** - Found in: `fragment.rs`
+- **`include_select`** - Found in: `user.rs`
+- **`incoming_sink_id`** - Found in: `streaming_job.rs`
+- **`incoming_sinks`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`incomplete_internal_tables`** - Found in: `streaming_job.rs`
+- **`index_column_properties`** - Found in: `mod.rs`
+- **`index_columns_len`** - Found in: `mod.rs`
+- **`index_id`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`index_item`** - Found in: `mod.rs`
+- **`index_items`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`index_model`** - Found in: `streaming_job.rs`
+- **`index_obj`** - Found in: `streaming_job.rs`
+- **`index_state_table_ids`** - Found in: `user.rs`
+- **`index_table_id`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`index_table_ids`** - Found in: `utils.rs`
+- **`init_params`** - Found in: `session_params.rs`, `system_param.rs`
+- **`initial_params`** - Found in: `system_param.rs`
+- **`initialized_at`** - Found in: `mod.rs`
+- **`initialized_at_cluster_version`** - Found in: `mod.rs`
+- **`initialized_at_epoch`** - Found in: `mod.rs`
+- **`inner_join`** - Found in: `cluster.rs`, `scale.rs`, `fragment.rs`, `utils.rs`
+- **`inner_ref`** - Found in: `streaming_job.rs`
+- **`input_col_idx`** - Found in: `rename.rs`
+- **`insert`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 3 more)
+- **`insert_fragment_relations`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`insert_local_sender`** - Found in: `cluster.rs`
+- **`insert_many`** - Found in: `session_params.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs`
+- **`insert_res`** - Found in: `cluster.rs`
+- **`inspect_err`** - Found in: `utils.rs`
+- **`integrity_check`** - Found in: `scale.rs`
+- **`integrity_check_failed`** - Found in: `scale.rs`
+- **`internal_rpc_host_addr`** - Found in: `cluster.rs`
+- **`internal_table_ids`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`internal_table_objs`** - Found in: `streaming_job.rs`
+- **`interval`** - Found in: `cluster.rs`, `system_param.rs`
+- **`into`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `mod.rs`, `streaming_job.rs` (and 4 more)
+- **`into_active_model`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`into_column_ref`** - Found in: `scale.rs`
+- **`into_group_map`** - Found in: `fragment.rs`, `utils.rs`
+- **`into_inner`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`into_iter`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 4 more)
+- **`into_model`** - Found in: `fragment.rs`
+- **`into_mut`** - Found in: `utils.rs`
+- **`into_partial_model`** - Found in: `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`into_simple_expr`** - Found in: `streaming_job.rs`
+- **`into_table_name`** - Found in: `rename.rs`
+- **`into_tuple`** - Found in: `cluster.rs`, `scale.rs`, `id.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`into_u32_array`** - Found in: `mod.rs`, `fragment.rs`, `utils.rs`
+- **`into_value`** - Found in: `streaming_job.rs`
+- **`into_values`** - Found in: `scale.rs`, `streaming_job.rs`
+- **`inuse_txn_ids`** - Found in: `cluster.rs`
+- **`invalid_parameter`** - Found in: `cluster.rs`, `streaming_job.rs`
+- **`invalid_worker`** - Found in: `cluster.rs`
+- **`is_async`** - Found in: `mod.rs`
+- **`is_batched`** - Found in: `mod.rs`
+- **`is_cancelled`** - Found in: `streaming_job.rs`
+- **`is_empty`** - Found in: `system_param.rs`, `scale.rs`, `streaming_job.rs`, `rename.rs`, `user.rs` (and 2 more)
+- **`is_err`** - Found in: `user.rs`
+- **`is_first_launch`** - Found in: `mod.rs`
+- **`is_fs_source`** - Found in: `streaming_job.rs`
+- **`is_in`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`is_materialized_view`** - Found in: `streaming_job.rs`
+- **`is_mutable`** - Found in: `system_param.rs`
+- **`is_mv`** - Found in: `streaming_job.rs`
+- **`is_new_fs_connector`** - Found in: `streaming_job.rs`
+- **`is_none`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 2 more)
+- **`is_not_null`** - Found in: `fragment.rs`, `utils.rs`
+- **`is_prefix_of`** - Found in: `mod.rs`
+- **`is_serving`** - Found in: `cluster.rs`
+- **`is_shared`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`is_some`** - Found in: `scale.rs`
+- **`is_some_and`** - Found in: `cluster.rs`
+- **`is_streaming`** - Found in: `cluster.rs`
+- **`is_super`** - Found in: `user.rs`
+- **`is_unschedulable`** - Found in: `cluster.rs`
+- **`iter`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`iter_mut`** - Found in: `streaming_job.rs`, `rename.rs`
+- **`iter_util`** - Found in: `fragment.rs`
+- **`iter_vnodes`** - Found in: `utils.rs`
+
+### J
+
+- **`JobId`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`JobReschedulePostUpdates`** - Found in: `streaming_job.rs`
+- **`JobStatus`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`JoinHandle`** - Found in: `cluster.rs`, `system_param.rs`
+- **`JoinType`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`job_actors`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`job_definition`** - Found in: `fragment.rs`
+- **`job_definitions`** - Found in: `fragment.rs`
+- **`job_id`** - Found in: `scale.rs`, `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`job_ids`** - Found in: `scale.rs`, `fragment.rs`
+- **`job_info`** - Found in: `fragment.rs`
+- **`job_internal_table_ids`** - Found in: `fragment.rs`
+- **`job_resource_groups`** - Found in: `scale.rs`
+- **`job_specific_resource_group`** - Found in: `utils.rs`
+- **`job_state_tables`** - Found in: `fragment.rs`
+- **`job_states`** - Found in: `fragment.rs`
+- **`job_status`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`job_type`** - Found in: `streaming_job.rs`
+- **`job_type_str`** - Found in: `streaming_job.rs`
+- **`join`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`join_as`** - Found in: `utils.rs`
+- **`join_handle`** - Found in: `cluster.rs`, `system_param.rs`
+
+### K
+
+- **`key_of`** - Found in: `system_param.rs`
+- **`keys`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+
+### L
+
+- **`LambdaFunction`** - Found in: `rename.rs`
+- **`LeftJoin`** - Found in: `fragment.rs`
+- **`LicenseManager`** - Found in: `cluster.rs`
+- **`LocalNotification`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `fragment.rs`
+- **`last_insert_id`** - Found in: `cluster.rs`
+- **`len`** - Found in: `cluster.rs`, `scale.rs`, `rename.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`let`** - Found in: `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`list_active_serving_workers`** - Found in: `cluster.rs`
+- **`list_active_streaming_workers`** - Found in: `cluster.rs`
+- **`list_active_worker_slots`** - Found in: `cluster.rs`
+- **`list_actor_info`** - Found in: `fragment.rs`
+- **`list_actor_locations`** - Found in: `fragment.rs`
+- **`list_all`** - Found in: `session_params.rs`
+- **`list_fragment_database_ids`** - Found in: `fragment.rs`
+- **`list_fragment_descs`** - Found in: `fragment.rs`
+- **`list_fragment_state_tables`** - Found in: `fragment.rs`
+- **`list_rate_limits`** - Found in: `streaming_job.rs`
+- **`list_rate_limits_response`** - Found in: `streaming_job.rs`
+- **`list_sink_actor_mapping`** - Found in: `fragment.rs`
+- **`list_source_actors`** - Found in: `fragment.rs`
+- **`list_streaming_job_infos`** - Found in: `fragment.rs`
+- **`list_user_info_by_ids`** - Found in: `user.rs`, `utils.rs`
+- **`list_workers`** - Found in: `cluster.rs`
+- **`load_actor_splits`** - Found in: `fragment.rs`
+- **`load_all_actors`** - Found in: `fragment.rs`
+- **`load_backfill_fragment_ids`** - Found in: `fragment.rs`
+- **`load_fragment_actor_distribution`** - Found in: `fragment.rs`
+- **`load_fragment_distribution_type`** - Found in: `fragment.rs`
+- **`load_source_fragment_ids`** - Found in: `fragment.rs`
+
+### M
+
+- **`MaterializedView`** - Found in: `streaming_job.rs`
+- **`MaxParallelism`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`Merge`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`MergeNode`** - Found in: `fragment.rs`
+- **`MetaError`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 4 more)
+- **`MetaResult`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`MetaSrvEnv`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `user.rs`
+- **`MetaStoreBackend`** - Found in: `mod.rs`
+- **`MigrationStatus`** - Found in: `mod.rs`
+- **`MigratorTrait`** - Found in: `mod.rs`
+- **`MissedTickBehavior`** - Found in: `cluster.rs`, `system_param.rs`
+- **`ModelTrait`** - Found in: `mod.rs`, `streaming_job.rs`, `fragment.rs`
+- **`MysqlQueryBuilder`** - Found in: `scale.rs`, `utils.rs`
+- **`macro_rules`** - Found in: `system_param.rs`, `scale.rs`, `utils.rs`
+- **`make_privilege`** - Found in: `user.rs`
+- **`make_test_user`** - Found in: `user.rs`
+- **`map`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`map_err`** - Found in: `system_param.rs`, `scale.rs`, `streaming_job.rs`, `fragment.rs`
+- **`map_or`** - Found in: `utils.rs`
+- **`match`** - Found in: `cluster.rs`, `system_param.rs`, `streaming_job.rs`
+- **`match_sink_name_str`** - Found in: `streaming_job.rs`
+- **`max`** - Found in: `cluster.rs`, `id.rs`, `fragment.rs`
+- **`max_connections`** - Found in: `mod.rs`
+- **`max_fragment_len`** - Found in: `fragment.rs`
+- **`max_heartbeat_interval`** - Found in: `cluster.rs`
+- **`max_lifetime`** - Found in: `mod.rs`
+- **`max_parallelism`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`maybe_vnode_count`** - Found in: `mod.rs`, `fragment.rs`
+- **`merge_params`** - Found in: `system_param.rs`
+- **`meta_node_info`** - Found in: `cluster.rs`
+- **`meta_store`** - Found in: `session_params.rs`, `system_param.rs`
+- **`meta_store_endpoint`** - Found in: `cluster.rs`
+- **`meta_store_ref`** - Found in: `session_params.rs`, `cluster.rs`
+- **`migrate_actors`** - Found in: `fragment.rs`
+- **`min_connections`** - Found in: `mod.rs`
+- **`min_interval`** - Found in: `cluster.rs`
+- **`mock_worker_hosts_for_test`** - Found in: `cluster.rs`
+- **`mut`** - Found in: `session_params.rs`
+- **`mutate_fragment_by_fragment_id`** - Found in: `streaming_job.rs`
+- **`mutate_fragments_by_job_id`** - Found in: `streaming_job.rs`
+- **`mview_definition`** - Found in: `fragment.rs`
+
+### N
+
+- **`Nested`** - Found in: `rename.rs`
+- **`NestedJoin`** - Found in: `rename.rs`
+- **`NoShuffle`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`NoShuffleResolveDirection`** - Found in: `scale.rs`
+- **`Node`** - Found in: `cluster.rs`
+- **`NodeBody`** - Found in: `fragment.rs`
+- **`NonZeroUsize`** - Found in: `streaming_job.rs`
+- **`NotEqual`** - Found in: `streaming_job.rs`
+- **`NotSet`** - Found in: `streaming_job.rs`
+- **`NotificationInfo`** - Found in: `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`NotificationManagerRef`** - Found in: `session_params.rs`, `system_param.rs`
+- **`NotificationOperation`** - Found in: `streaming_job.rs`, `user.rs`, `fragment.rs`
+- **`NotificationService`** - Found in: `cluster.rs`
+- **`NotificationVersion`** - Found in: `streaming_job.rs`, `user.rs`
+- **`Now`** - Found in: `rename.rs`
+- **`name`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`name_in_runtime`** - Found in: `mod.rs`
+- **`new`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`new_a`** - Found in: `rename.rs`
+- **`new_batch_parallelism`** - Found in: `session_params.rs`
+- **`new_config`** - Found in: `streaming_job.rs`
+- **`new_created_actors`** - Found in: `streaming_job.rs`
+- **`new_fragment_id`** - Found in: `streaming_job.rs`
+- **`new_grant_privileges`** - Found in: `user.rs`
+- **`new_name`** - Found in: `rename.rs`
+- **`new_obj_id`** - Found in: `streaming_job.rs`
+- **`new_parallelism`** - Found in: `cluster.rs`
+- **`new_param`** - Found in: `session_params.rs`
+- **`new_params`** - Found in: `session_params.rs`, `system_param.rs`
+- **`new_property`** - Found in: `cluster.rs`
+- **`new_props`** - Found in: `streaming_job.rs`
+- **`new_single`** - Found in: `utils.rs`
+- **`new_sql_options`** - Found in: `streaming_job.rs`
+- **`new_unchecked`** - Found in: `rename.rs`
+- **`new_uniform`** - Found in: `fragment.rs`
+- **`new_value`** - Found in: `system_param.rs`
+- **`new_worker_id`** - Found in: `cluster.rs`
+- **`newly_created_actors`** - Found in: `streaming_job.rs`
+- **`next`** - Found in: `fragment.rs`, `utils.rs`
+- **`no_shuffle`** - Found in: `scale.rs`
+- **`no_shuffle_related_downstream_fragment_ids`** - Found in: `scale.rs`
+- **`no_shuffle_related_upstream_fragment_ids`** - Found in: `scale.rs`
+- **`node_actors`** - Found in: `fragment.rs`
+- **`node_body`** - Found in: `fragment.rs`
+- **`node_id`** - Found in: `fragment.rs`
+- **`node_inner`** - Found in: `streaming_job.rs`
+- **`node_label`** - Found in: `utils.rs`
+- **`node_name`** - Found in: `streaming_job.rs`
+- **`non_snake_case`** - Found in: `id.rs`
+- **`non_upper_case_globals`** - Found in: `id.rs`
+- **`not`** - Found in: `scale.rs`
+- **`not_in_subquery`** - Found in: `streaming_job.rs`
+- **`notification_manager`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `fragment.rs`
+- **`notification_manager_ref`** - Found in: `session_params.rs`, `system_param.rs`
+- **`notification_objs`** - Found in: `streaming_job.rs`
+- **`notification_op`** - Found in: `streaming_job.rs`
+- **`notify_all_without_version`** - Found in: `cluster.rs`
+- **`notify_compute_without_version`** - Found in: `system_param.rs`
+- **`notify_fragment_mapping`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`notify_frontend`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`
+- **`notify_frontend_without_version`** - Found in: `session_params.rs`, `system_param.rs`
+- **`notify_local_subscribers`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `fragment.rs`
+- **`notify_users_update`** - Found in: `streaming_job.rs`, `user.rs`
+- **`notify_workers`** - Found in: `session_params.rs`, `system_param.rs`
+- **`now`** - Found in: `cluster.rs`, `streaming_job.rs`
+
+### O
+
+- **`OVER`** - Found in: `rename.rs`
+- **`ObjType`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`ObjectDependency`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`ObjectGroup`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`ObjectId`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`ObjectModel`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`ObjectName`** - Found in: `rename.rs`
+- **`ObjectType`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`Occupied`** - Found in: `fragment.rs`, `utils.rs`
+- **`OnConflict`** - Found in: `user.rs`
+- **`OptionalAssociatedTableId`** - Found in: `utils.rs`
+- **`OwnerId`** - Found in: `user.rs`, `utils.rs`
+- **`obj_alias`** - Found in: `utils.rs`
+- **`obj_dependency_with_sink`** - Found in: `utils.rs`
+- **`obj_id`** - Found in: `utils.rs`
+- **`obj_owner`** - Found in: `utils.rs`
+- **`obj_type`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`object_dependency`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`object_id`** - Found in: `utils.rs`
+- **`object_ids`** - Found in: `fragment.rs`
+- **`object_info`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`object_name`** - Found in: `utils.rs`
+- **`object_type`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`ok_or_else`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`old_batch_parallelism`** - Found in: `session_params.rs`
+- **`old_fragment_mappings`** - Found in: `streaming_job.rs`
+- **`old_name`** - Found in: `utils.rs`
+- **`on_conflict`** - Found in: `user.rs`
+- **`one`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `id.rs`, `streaming_job.rs` (and 3 more)
+- **`optional_associated_source_id`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`optional_associated_table_id`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`or_default`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`or_insert`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`or_insert_with`** - Found in: `fragment.rs`, `utils.rs`
+- **`order_by`** - Found in: `rename.rs`, `utils.rs`
+- **`original_job_id`** - Found in: `streaming_job.rs`
+- **`original_max_parallelism`** - Found in: `streaming_job.rs`
+- **`original_table_catalogs`** - Found in: `streaming_job.rs`
+- **`original_target_columns`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`output_indices`** - Found in: `fragment.rs`, `utils.rs`
+- **`owned_actions`** - Found in: `user.rs`
+- **`owner`** - Found in: `streaming_job.rs`
+- **`owner_id`** - Found in: `mod.rs`, `streaming_job.rs`
+
+### P
+
+- **`PaginatorTrait`** - Found in: `streaming_job.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`ParserError`** - Found in: `streaming_job.rs`
+- **`PartialActor`** - Found in: `scale.rs`
+- **`PartialActorLocation`** - Found in: `fragment.rs`, `utils.rs`
+- **`PartialFragment`** - Found in: `scale.rs`
+- **`PartialFragmentStateTables`** - Found in: `fragment.rs`, `utils.rs`
+- **`PartialObject`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`PartialUserPrivilege`** - Found in: `user.rs`, `utils.rs`
+- **`PbAction`** - Found in: `user.rs`, `utils.rs`
+- **`PbActionWithGrantOption`** - Found in: `user.rs`, `utils.rs`
+- **`PbActorLocation`** - Found in: `fragment.rs`
+- **`PbActorState`** - Found in: `fragment.rs`
+- **`PbActorStatus`** - Found in: `fragment.rs`
+- **`PbConnection`** - Found in: `mod.rs`, `utils.rs`
+- **`PbConnectionInfo`** - Found in: `mod.rs`
+- **`PbConnectorSplit`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`PbConnectorSplits`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`PbCreateType`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`PbDatabase`** - Found in: `mod.rs`, `utils.rs`
+- **`PbDispatcher`** - Found in: `scale.rs`, `utils.rs`
+- **`PbDispatcherType`** - Found in: `fragment.rs`, `utils.rs`
+- **`PbEngine`** - Found in: `mod.rs`
+- **`PbExprContext`** - Found in: `fragment.rs`
+- **`PbFragmentDistributionType`** - Found in: `fragment.rs`
+- **`PbFragmentTypeFlag`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`PbFragmentWorkerSlotMapping`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`PbFunction`** - Found in: `mod.rs`, `utils.rs`
+- **`PbGrantObject`** - Found in: `utils.rs`
+- **`PbGrantPrivilege`** - Found in: `user.rs`, `utils.rs`
+- **`PbHandleConflictBehavior`** - Found in: `mod.rs`
+- **`PbHostAddress`** - Found in: `cluster.rs`
+- **`PbIndex`** - Found in: `mod.rs`, `utils.rs`
+- **`PbInfo`** - Found in: `mod.rs`
+- **`PbNodeBody`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`PbObject`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`PbObjectGroup`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`PbObjectInfo`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`PbOptionalAssociatedSourceId`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`PbOptionalAssociatedTableId`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`PbProperty`** - Found in: `cluster.rs`
+- **`PbResource`** - Found in: `cluster.rs`
+- **`PbSchema`** - Found in: `mod.rs`, `utils.rs`
+- **`PbSecret`** - Found in: `mod.rs`, `utils.rs`
+- **`PbSink`** - Found in: `mod.rs`, `utils.rs`
+- **`PbSinkType`** - Found in: `mod.rs`
+- **`PbSource`** - Found in: `mod.rs`, `utils.rs`
+- **`PbState`** - Found in: `cluster.rs`, `fragment.rs`
+- **`PbStreamContext`** - Found in: `fragment.rs`
+- **`PbStreamJobStatus`** - Found in: `mod.rs`
+- **`PbStreamNode`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`PbStreamScanType`** - Found in: `fragment.rs`
+- **`PbSubscription`** - Found in: `mod.rs`, `utils.rs`
+- **`PbSystemParams`** - Found in: `system_param.rs`
+- **`PbTable`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`PbTableType`** - Found in: `mod.rs`
+- **`PbUnionNode`** - Found in: `fragment.rs`
+- **`PbUpdateField`** - Found in: `user.rs`
+- **`PbUserInfo`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`PbView`** - Found in: `mod.rs`, `utils.rs`
+- **`PbWorkerNode`** - Found in: `cluster.rs`
+- **`PbWorkerType`** - Found in: `cluster.rs`
+- **`PostgresQueryBuilder`** - Found in: `scale.rs`, `utils.rs`
+- **`PrimaryTableId`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`PrivateLinkService`** - Found in: `mod.rs`
+- **`PrivilegeId`** - Found in: `user.rs`, `utils.rs`
+- **`Property`** - Found in: `streaming_job.rs`
+- **`parallelism`** - Found in: `cluster.rs`
+- **`parallelism_num`** - Found in: `cluster.rs`
+- **`parallelism_updates`** - Found in: `streaming_job.rs`
+- **`params_guard`** - Found in: `session_params.rs`, `system_param.rs`
+- **`parse_sql`** - Found in: `streaming_job.rs`, `rename.rs`, `utils.rs`
+- **`partial_objects`** - Found in: `utils.rs`
+- **`partition_by`** - Found in: `rename.rs`
+- **`pause_on_next_bootstrap`** - Found in: `system_param.rs`
+- **`pb_actor_id`** - Found in: `fragment.rs`
+- **`pb_actor_splits`** - Found in: `fragment.rs`
+- **`pb_actor_status`** - Found in: `fragment.rs`
+- **`pb_actors`** - Found in: `fragment.rs`
+- **`pb_connection`** - Found in: `utils.rs`
+- **`pb_distribution_type`** - Found in: `fragment.rs`
+- **`pb_expr_context`** - Found in: `fragment.rs`
+- **`pb_fragment`** - Found in: `fragment.rs`
+- **`pb_fragment_id`** - Found in: `fragment.rs`
+- **`pb_fragment_type_mask`** - Found in: `fragment.rs`
+- **`pb_fragments`** - Found in: `fragment.rs`
+- **`pb_function`** - Found in: `utils.rs`
+- **`pb_nodes`** - Found in: `streaming_job.rs`
+- **`pb_secret`** - Found in: `utils.rs`
+- **`pb_state_table_ids`** - Found in: `fragment.rs`
+- **`pb_stream_node`** - Found in: `streaming_job.rs`
+- **`pb_subscription`** - Found in: `utils.rs`
+- **`pb_user`** - Found in: `user.rs`
+- **`pb_vnode_bitmap`** - Found in: `fragment.rs`
+- **`permission_denied`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`persisted`** - Found in: `system_param.rs`
+- **`pg_source`** - Found in: `utils.rs`
+- **`pk_column_ids`** - Found in: `mod.rs`
+- **`plan_common`** - Found in: `fragment.rs`
+- **`plan_pk`** - Found in: `mod.rs`
+- **`pop`** - Found in: `fragment.rs`, `utils.rs`
+- **`post_apply_reschedules`** - Found in: `streaming_job.rs`
+- **`post_collect_job_fragments`** - Found in: `streaming_job.rs`
+- **`post_collect_job_fragments_inner`** - Found in: `streaming_job.rs`
+- **`post_updates`** - Found in: `streaming_job.rs`
+- **`prepare_streaming_job`** - Found in: `streaming_job.rs`
+- **`primary_table_id`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`privilege_id`** - Found in: `user.rs`
+- **`pub`** - Found in: `cluster.rs`, `scale.rs`, `user.rs`, `fragment.rs`, `utils.rs`
+- **`push`** - Found in: `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`push_back`** - Found in: `cluster.rs`
+
+### Q
+
+- **`QualifiedWildcard`** - Found in: `rename.rs`
+- **`Query`** - Found in: `rename.rs`
+- **`QueryFilter`** - Found in: `session_params.rs`, `cluster.rs`, `scale.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`QueryRewriter`** - Found in: `rename.rs`
+- **`QuerySelect`** - Found in: `cluster.rs`, `scale.rs`, `id.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`QueryStatementBuilder`** - Found in: `scale.rs`, `utils.rs`
+- **`query`** - Found in: `scale.rs`, `utils.rs`
+- **`query_alias`** - Found in: `fragment.rs`
+- **`query_all`** - Found in: `scale.rs`
+- **`query_one`** - Found in: `utils.rs`
+- **`query_sink_deps`** - Found in: `utils.rs`
+
+### R
+
+- **`RateLimitInfo`** - Found in: `streaming_job.rs`
+- **`RecordNotUpdated`** - Found in: `fragment.rs`
+- **`RelationTrait`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`ReplaceStreamJobPlan`** - Found in: `streaming_job.rs`
+- **`ReplaceTableExprRewriter`** - Found in: `streaming_job.rs`, `rename.rs`
+- **`RescheduleWorkingSet`** - Found in: `scale.rs`
+- **`ResourceGroup`** - Found in: `fragment.rs`, `utils.rs`
+- **`RexNode`** - Found in: `rename.rs`
+- **`RiseCtl`** - Found in: `cluster.rs`
+- **`RisingWave`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 6 more)
+- **`Rollup`** - Found in: `rename.rs`
+- **`Row`** - Found in: `rename.rs`
+- **`RwLock`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`
+- **`RwLockReadGuard`** - Found in: `cluster.rs`
+- **`rate_limit`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`rate_limit_fragments`** - Found in: `streaming_job.rs`
+- **`rate_limits`** - Found in: `streaming_job.rs`
+- **`read`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 2 more)
+- **`read_prefix_len_hint`** - Found in: `mod.rs`
+- **`real_value`** - Found in: `rename.rs`
+- **`rebuild_fragment_mapping_from_actors`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`recursive`** - Found in: `scale.rs`, `utils.rs`
+- **`referring_cnt`** - Found in: `streaming_job.rs`
+- **`related_job_definitions`** - Found in: `scale.rs`
+- **`related_job_ids`** - Found in: `scale.rs`
+- **`related_jobs`** - Found in: `scale.rs`
+- **`relation_info`** - Found in: `streaming_job.rs`
+- **`remove`** - Found in: `cluster.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`removed_actors`** - Found in: `streaming_job.rs`
+- **`rename_all`** - Found in: `fragment.rs`
+- **`rename_flag`** - Found in: `user.rs`
+- **`rename_relation`** - Found in: `utils.rs`
+- **`rename_relation_ref`** - Found in: `utils.rs`
+- **`rename_relation_refer`** - Found in: `utils.rs`
+- **`replace_stream_job_info`** - Found in: `streaming_job.rs`
+- **`replace_table_mapping_update`** - Found in: `streaming_job.rs`
+- **`replace_table_name`** - Found in: `rename.rs`
+- **`replace_upstream`** - Found in: `streaming_job.rs`
+- **`reset`** - Found in: `session_params.rs`
+- **`resolve_no_shuffle_actor_dispatcher`** - Found in: `fragment.rs`, `utils.rs`
+- **`resolve_no_shuffle_query`** - Found in: `scale.rs`
+- **`resolve_streaming_job_definition`** - Found in: `scale.rs`, `fragment.rs`
+- **`resolve_working_set_for_reschedule_fragments`** - Found in: `scale.rs`
+- **`resolve_working_set_for_reschedule_helper`** - Found in: `scale.rs`
+- **`resolve_working_set_for_reschedule_tables`** - Found in: `scale.rs`
+- **`resource_group`** - Found in: `cluster.rs`, `scale.rs`, `mod.rs`, `streaming_job.rs`, `fragment.rs` (and 1 more)
+- **`resource_group_updates`** - Found in: `streaming_job.rs`
+- **`resource_util`** - Found in: `cluster.rs`
+- **`result_bitmap`** - Found in: `scale.rs`
+- **`retain`** - Found in: `cluster.rs`, `system_param.rs`, `fragment.rs`
+- **`retain_mut`** - Found in: `streaming_job.rs`
+- **`retention_seconds`** - Found in: `mod.rs`
+- **`return`** - Found in: `utils.rs`
+- **`return_type`** - Found in: `mod.rs`
+- **`returns`** - Found in: `streaming_job.rs`
+- **`rev`** - Found in: `fragment.rs`
+- **`revoke_by`** - Found in: `user.rs`
+- **`revoke_grant_option`** - Found in: `user.rs`
+- **`revoke_grant_privileges`** - Found in: `user.rs`
+- **`revoke_items`** - Found in: `user.rs`
+- **`revoke_privilege`** - Found in: `user.rs`
+- **`revoke_user`** - Found in: `user.rs`
+- **`rewrite_expr`** - Found in: `streaming_job.rs`, `rename.rs`
+- **`rewrite_function_call`** - Found in: `rename.rs`
+- **`rewrite_query`** - Found in: `rename.rs`
+- **`rewrite_udf`** - Found in: `rename.rs`
+- **`rex_node`** - Found in: `rename.rs`
+- **`risingwave_common`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`risingwave_connector`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`
+- **`risingwave_license`** - Found in: `cluster.rs`
+- **`risingwave_meta`** - Found in: `scale.rs`, `utils.rs`
+- **`risingwave_meta_model`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`risingwave_meta_model_migration`** - Found in: `scale.rs`, `mod.rs`, `fragment.rs`, `utils.rs`
+- **`risingwave_pb`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`risingwave_sqlparser`** - Found in: `streaming_job.rs`, `rename.rs`, `utils.rs`
+- **`root_fragment`** - Found in: `fragment.rs`
+- **`root_fragments`** - Found in: `fragment.rs`
+- **`root_fragments_pb`** - Found in: `fragment.rs`
+- **`root_privilege_ids`** - Found in: `user.rs`
+- **`root_user_privileges`** - Found in: `user.rs`
+- **`row_id_index`** - Found in: `mod.rs`
+- **`rows_affected`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`
+- **`running`** - Found in: `fragment.rs`
+- **`running_fragment_parallelisms`** - Found in: `fragment.rs`
+- **`rw_implicit_flush`** - Found in: `session_params.rs`
+- **`rw_version`** - Found in: `cluster.rs`
+
+### S
+
+- **`Schema`** - Found in: `utils.rs`
+- **`SchemaId`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`Secret`** - Found in: `utils.rs`
+- **`SecretId`** - Found in: `utils.rs`
+- **`Select`** - Found in: `rename.rs`
+- **`SelectGetableTuple`** - Found in: `fragment.rs`
+- **`SelectItem`** - Found in: `rename.rs`
+- **`SelectStatement`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`Self`** - Found in: `id.rs`
+- **`SessionConfig`** - Found in: `session_params.rs`
+- **`SessionConfigError`** - Found in: `session_params.rs`
+- **`SessionParam`** - Found in: `session_params.rs`
+- **`SessionParameter`** - Found in: `session_params.rs`
+- **`SessionParamsController`** - Found in: `session_params.rs`
+- **`SessionParamsControllerRef`** - Found in: `session_params.rs`
+- **`Set`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`SetExpr`** - Found in: `rename.rs`
+- **`SetOperation`** - Found in: `rename.rs`
+- **`SetSessionParamRequest`** - Found in: `session_params.rs`
+- **`SimilarTo`** - Found in: `rename.rs`
+- **`SimpleExpr`** - Found in: `streaming_job.rs`, `user.rs`
+- **`Sink`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`SinkError`** - Found in: `streaming_job.rs`
+- **`SinkId`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`SinkIntoTableContext`** - Found in: `streaming_job.rs`
+- **`SinkType`** - Found in: `streaming_job.rs`
+- **`SnapshotBackfillInfo`** - Found in: `fragment.rs`
+- **`Some`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`SomeOp`** - Found in: `rename.rs`
+- **`Source`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`SourceBackfill`** - Found in: `streaming_job.rs`
+- **`SourceFragmentId`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`SourceId`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`SourceInfo`** - Found in: `utils.rs`
+- **`SourceScan`** - Found in: `fragment.rs`
+- **`SpecificResourceGroup`** - Found in: `fragment.rs`, `utils.rs`
+- **`SplitAssignment`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`SplitImpl`** - Found in: `scale.rs`, `fragment.rs`
+- **`SplitMetaData`** - Found in: `scale.rs`
+- **`SqlMetaStore`** - Found in: `session_params.rs`, `system_param.rs`, `mod.rs`
+- **`SqlOption`** - Found in: `streaming_job.rs`
+- **`SqlStatement`** - Found in: `utils.rs`
+- **`SqliteQueryBuilder`** - Found in: `scale.rs`, `utils.rs`
+- **`StateTableIds`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`StreamActor`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`StreamCdcScan`** - Found in: `streaming_job.rs`
+- **`StreamContext`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`StreamExt`** - Found in: `fragment.rs`
+- **`StreamFragmentGraph`** - Found in: `streaming_job.rs`
+- **`StreamFsFetch`** - Found in: `streaming_job.rs`
+- **`StreamJobFragments`** - Found in: `fragment.rs`
+- **`StreamJobFragmentsToCreate`** - Found in: `streaming_job.rs`
+- **`StreamNode`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`StreamScan`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`StreamScanType`** - Found in: `fragment.rs`
+- **`StreamSourceInfo`** - Found in: `utils.rs`
+- **`StreamingClusterInfo`** - Found in: `cluster.rs`
+- **`StreamingJob`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`StreamingJobInfo`** - Found in: `fragment.rs`
+- **`StreamingJobModel`** - Found in: `streaming_job.rs`
+- **`StreamingJobType`** - Found in: `streaming_job.rs`
+- **`StreamingParallelism`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`StreamingWorkerSlotMapping`** - Found in: `fragment.rs`
+- **`Subquery`** - Found in: `rename.rs`
+- **`Subscription`** - Found in: `utils.rs`
+- **`SubscriptionId`** - Found in: `utils.rs`
+- **`SystemParameter`** - Found in: `system_param.rs`
+- **`SystemParams`** - Found in: `system_param.rs`
+- **`SystemParamsChange`** - Found in: `system_param.rs`
+- **`SystemParamsController`** - Found in: `system_param.rs`
+- **`SystemParamsControllerRef`** - Found in: `system_param.rs`
+- **`SystemParamsReader`** - Found in: `system_param.rs`
+- **`SystemTime`** - Found in: `cluster.rs`
+- **`scan_type`** - Found in: `fragment.rs`
+- **`schedulable_workers`** - Found in: `cluster.rs`
+- **`schema_id`** - Found in: `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`sea_orm`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`sea_query`** - Found in: `scale.rs`, `id.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs` (and 1 more)
+- **`secret_id`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`secret_ref`** - Found in: `mod.rs`
+- **`secret_ref_map`** - Found in: `mod.rs`
+- **`secret_refs`** - Found in: `mod.rs`
+- **`select`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`select_also`** - Found in: `cluster.rs`
+- **`select_fragment_ids`** - Found in: `fragment.rs`
+- **`select_item`** - Found in: `rename.rs`
+- **`select_only`** - Found in: `cluster.rs`, `scale.rs`, `id.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`send`** - Found in: `streaming_job.rs`
+- **`serde`** - Found in: `fragment.rs`
+- **`server_heartbeat`** - Found in: `cluster.rs`
+- **`session_config`** - Found in: `session_params.rs`
+- **`session_param_ctl`** - Found in: `session_params.rs`
+- **`session_parameter`** - Found in: `session_params.rs`
+- **`session_params`** - Found in: `mod.rs`
+- **`set`** - Found in: `session_params.rs`, `mod.rs`, `fragment.rs`
+- **`set_expr`** - Found in: `rename.rs`
+- **`set_missed_tick_behavior`** - Found in: `cluster.rs`, `system_param.rs`
+- **`set_param`** - Found in: `session_params.rs`, `system_param.rs`
+- **`set_system_param`** - Found in: `system_param.rs`
+- **`shuffle_deps`** - Found in: `scale.rs`
+- **`shutdown_rx`** - Found in: `cluster.rs`, `system_param.rs`
+- **`shutdown_tx`** - Found in: `cluster.rs`, `system_param.rs`
+- **`sink_actor_mapping`** - Found in: `fragment.rs`
+- **`sink_definitions`** - Found in: `scale.rs`
+- **`sink_desc`** - Found in: `streaming_job.rs`
+- **`sink_format_desc`** - Found in: `mod.rs`
+- **`sink_from`** - Found in: `rename.rs`
+- **`sink_from_name`** - Found in: `mod.rs`
+- **`sink_id`** - Found in: `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`sink_id_names`** - Found in: `fragment.rs`
+- **`sink_ids`** - Found in: `fragment.rs`
+- **`sink_into_table_context`** - Found in: `streaming_job.rs`
+- **`sink_model`** - Found in: `streaming_job.rs`
+- **`sink_name`** - Found in: `rename.rs`
+- **`sink_name_mapping`** - Found in: `fragment.rs`
+- **`sink_rate_limit_fragments`** - Found in: `streaming_job.rs`
+- **`sink_t`** - Found in: `rename.rs`
+- **`sink_type`** - Found in: `mod.rs`
+- **`snapshot_backfill_info`** - Found in: `fragment.rs`
+- **`source_actor`** - Found in: `fragment.rs`
+- **`source_actor_id`** - Found in: `utils.rs`
+- **`source_actors`** - Found in: `fragment.rs`
+- **`source_backfill_actor`** - Found in: `fragment.rs`
+- **`source_backfill_actors`** - Found in: `fragment.rs`
+- **`source_backfill_distribution_type`** - Found in: `fragment.rs`
+- **`source_backfill_fragment_id`** - Found in: `fragment.rs`
+- **`source_definitions`** - Found in: `scale.rs`
+- **`source_distribution_type`** - Found in: `fragment.rs`
+- **`source_fragment_actors`** - Found in: `utils.rs`
+- **`source_fragment_distribution`** - Found in: `utils.rs`
+- **`source_fragment_id`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`source_fragment_ids`** - Found in: `fragment.rs`, `utils.rs`
+- **`source_id`** - Found in: `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`source_info`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`source_inner`** - Found in: `streaming_job.rs`
+- **`source_model`** - Found in: `streaming_job.rs`
+- **`source_name`** - Found in: `rename.rs`
+- **`source_obj`** - Found in: `streaming_job.rs`
+- **`source_rate_limit_fragments`** - Found in: `streaming_job.rs`
+- **`spawn`** - Found in: `cluster.rs`, `system_param.rs`
+- **`specific_resource_group`** - Found in: `streaming_job.rs`
+- **`specified_parallelism`** - Found in: `streaming_job.rs`
+- **`split`** - Found in: `mod.rs`
+- **`split_assignment`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`split_impl`** - Found in: `scale.rs`
+- **`split_map`** - Found in: `scale.rs`
+- **`split_type`** - Found in: `fragment.rs`
+- **`sql_err`** - Found in: `mod.rs`
+- **`sql_meta_store`** - Found in: `session_params.rs`, `system_param.rs`
+- **`sql_option`** - Found in: `streaming_job.rs`
+- **`sqlite_common`** - Found in: `mod.rs`
+- **`src_obj`** - Found in: `streaming_job.rs`
+- **`start_heartbeat_checker`** - Found in: `cluster.rs`
+- **`start_params_notifier`** - Found in: `system_param.rs`
+- **`started_at`** - Found in: `cluster.rs`
+- **`state_table_id`** - Found in: `streaming_job.rs`
+- **`state_table_ids`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`status`** - Found in: `mod.rs`
+- **`stream`** - Found in: `fragment.rs`
+- **`stream_fragment_graph`** - Found in: `streaming_job.rs`
+- **`stream_graph_visitor`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`stream_job_fragments`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`stream_job_id`** - Found in: `fragment.rs`
+- **`stream_job_status`** - Found in: `mod.rs`
+- **`stream_key`** - Found in: `mod.rs`
+- **`stream_node`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`stream_plan`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`stream_scan_type`** - Found in: `fragment.rs`
+- **`streaming_job`** - Found in: `scale.rs`, `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`streaming_job_id`** - Found in: `utils.rs`
+- **`streaming_job_ids`** - Found in: `streaming_job.rs`
+- **`streaming_jobs`** - Found in: `utils.rs`
+- **`streaming_parallelism`** - Found in: `streaming_job.rs`
+- **`streaming_workers`** - Found in: `cluster.rs`
+- **`strict_mode`** - Found in: `fragment.rs`
+- **`subscribe_active_streaming_compute_nodes`** - Found in: `cluster.rs`
+- **`subscribe_response`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`subscription_from`** - Found in: `rename.rs`
+- **`subscription_id`** - Found in: `mod.rs`, `utils.rs`
+- **`subscription_name`** - Found in: `rename.rs`
+- **`subscription_state`** - Found in: `mod.rs`
+- **`sum`** - Found in: `cluster.rs`
+- **`system_memory_available_bytes`** - Found in: `cluster.rs`
+- **`system_param`** - Found in: `system_param.rs`, `mod.rs`
+- **`system_param_ctl`** - Found in: `system_param.rs`
+- **`system_parameter`** - Found in: `system_param.rs`
+- **`system_params`** - Found in: `session_params.rs`, `system_param.rs`
+- **`system_params_controller`** - Found in: `system_param.rs`
+- **`system_params_for_test`** - Found in: `system_param.rs`
+- **`system_params_from_db`** - Found in: `system_param.rs`
+- **`system_params_to_model`** - Found in: `system_param.rs`
+
+### T
+
+- **`TODO`** - Found in: `streaming_job.rs`
+- **`Table`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`TableAlias`** - Found in: `rename.rs`
+- **`TableFactor`** - Found in: `rename.rs`
+- **`TableFragments`** - Found in: `streaming_job.rs`
+- **`TableFunction`** - Found in: `rename.rs`
+- **`TableId`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`TableParallelism`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`TableType`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`TableWithJoins`** - Found in: `rename.rs`
+- **`TargetFragmentId`** - Found in: `scale.rs`, `fragment.rs`
+- **`TargetTable`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`TransactionId`** - Found in: `cluster.rs`
+- **`TransactionTrait`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `streaming_job.rs` (and 2 more)
+- **`TryCast`** - Found in: `rename.rs`
+- **`TryStreamExt`** - Found in: `fragment.rs`
+- **`TypedString`** - Found in: `rename.rs`
+- **`table`** - Found in: `streaming_job.rs`
+- **`table_col_index_mapping`** - Found in: `streaming_job.rs`, `rename.rs`
+- **`table_definition`** - Found in: `utils.rs`
+- **`table_factor`** - Found in: `rename.rs`
+- **`table_fragments`** - Found in: `fragment.rs`
+- **`table_id`** - Found in: `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`table_id_map`** - Found in: `streaming_job.rs`
+- **`table_ids`** - Found in: `scale.rs`, `utils.rs`
+- **`table_model`** - Found in: `streaming_job.rs`
+- **`table_name`** - Found in: `scale.rs`, `rename.rs`, `utils.rs`
+- **`table_obj`** - Found in: `streaming_job.rs`
+- **`table_type`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`table_with_joins`** - Found in: `rename.rs`
+- **`target_actor_id`** - Found in: `utils.rs`
+- **`target_bitmap`** - Found in: `utils.rs`
+- **`target_fragment_actor_index`** - Found in: `utils.rs`
+- **`target_fragment_actors`** - Found in: `utils.rs`
+- **`target_fragment_distribution`** - Found in: `utils.rs`
+- **`target_fragment_id`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`target_table`** - Found in: `mod.rs`, `streaming_job.rs`, `utils.rs`
+- **`target_table_id`** - Found in: `streaming_job.rs`
+- **`template_actor`** - Found in: `fragment.rs`
+- **`template_upstream_actor_ids`** - Found in: `fragment.rs`
+- **`test_alter_table_rename`** - Found in: `rename.rs`
+- **`test_cluster_controller`** - Found in: `cluster.rs`
+- **`test_compose_fragment`** - Found in: `fragment.rs`
+- **`test_extract_cdc_table_name`** - Found in: `utils.rs`
+- **`test_extract_fragment`** - Found in: `fragment.rs`
+- **`test_rename_index_refs`** - Found in: `rename.rs`
+- **`test_rename_sink_refs`** - Found in: `rename.rs`
+- **`test_rename_with_alias_refs`** - Found in: `rename.rs`
+- **`test_rename_with_complex_funcs`** - Found in: `rename.rs`
+- **`test_session_params`** - Found in: `session_params.rs`
+- **`test_system_params`** - Found in: `system_param.rs`
+- **`test_update_schedulability`** - Found in: `cluster.rs`
+- **`test_user_and_privilege`** - Found in: `user.rs`
+- **`thiserror_ext`** - Found in: `session_params.rs`, `cluster.rs`, `streaming_job.rs`, `utils.rs`
+- **`tick`** - Found in: `cluster.rs`, `system_param.rs`
+- **`time_zone`** - Found in: `fragment.rs`
+- **`timestamp_millis`** - Found in: `mod.rs`
+- **`timestamp_now_sec`** - Found in: `cluster.rs`
+- **`tmp_id`** - Found in: `streaming_job.rs`
+- **`tmp_job_id`** - Found in: `streaming_job.rs`
+- **`to_bitmaps`** - Found in: `fragment.rs`
+- **`to_change_streaming_job_id`** - Found in: `streaming_job.rs`
+- **`to_drop_objects`** - Found in: `streaming_job.rs`
+- **`to_lowercase`** - Found in: `streaming_job.rs`
+- **`to_owned`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 4 more)
+- **`to_protobuf`** - Found in: `cluster.rs`, `scale.rs`, `mod.rs`, `streaming_job.rs`, `fragment.rs` (and 1 more)
+- **`to_string`** - Found in: `system_param.rs`, `scale.rs`, `streaming_job.rs`, `rename.rs`, `utils.rs`
+- **`to_update_relations`** - Found in: `utils.rs`
+- **`to_update_user_ids`** - Found in: `user.rs`
+- **`to_worker_slot`** - Found in: `utils.rs`
+- **`total_cpu_available`** - Found in: `cluster.rs`
+- **`total_cpu_cores`** - Found in: `cluster.rs`
+- **`total_memory_bytes`** - Found in: `cluster.rs`
+- **`transaction_id`** - Found in: `cluster.rs`
+- **`transactional_id`** - Found in: `cluster.rs`
+- **`try_abort_creating_streaming_job`** - Found in: `streaming_job.rs`
+- **`try_abort_replacing_streaming_job`** - Found in: `streaming_job.rs`
+- **`try_collect`** - Found in: `fragment.rs`
+- **`try_from`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `fragment.rs`
+- **`try_get_by`** - Found in: `utils.rs`
+- **`try_get_many_by_index`** - Found in: `scale.rs`
+- **`try_insert`** - Found in: `fragment.rs`
+- **`try_into`** - Found in: `cluster.rs`, `streaming_job.rs`, `utils.rs`
+- **`try_next`** - Found in: `fragment.rs`
+- **`try_read`** - Found in: `fragment.rs`
+- **`txn_id`** - Found in: `cluster.rs`
+- **`type`** - Found in: `cluster.rs`
+- **`type_complexity`** - Found in: `fragment.rs`
+- **`type_mask`** - Found in: `fragment.rs`
+
+### U
+
+- **`Udf`** - Found in: `rename.rs`
+- **`UnaryOp`** - Found in: `rename.rs`
+- **`UnboundedReceiver`** - Found in: `cluster.rs`
+- **`Union`** - Found in: `fragment.rs`
+- **`UnionType`** - Found in: `scale.rs`, `utils.rs`
+- **`Unnamed`** - Found in: `rename.rs`
+- **`UnnamedExpr`** - Found in: `rename.rs`
+- **`UnrecognizedEntry`** - Found in: `session_params.rs`
+- **`UsedBy`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`User`** - Found in: `user.rs`
+- **`UserDefinedFunction`** - Found in: `rename.rs`
+- **`UserId`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`UserPrivilege`** - Found in: `user.rs`, `utils.rs`
+- **`unavailable`** - Found in: `cluster.rs`
+- **`unbounded_channel`** - Found in: `cluster.rs`
+- **`union`** - Found in: `scale.rs`, `utils.rs`
+- **`unique`** - Found in: `scale.rs`
+- **`unrecognized_params`** - Found in: `system_param.rs`
+- **`unschedulable_workers`** - Found in: `cluster.rs`
+- **`unwrap`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `scale.rs`, `mod.rs` (and 5 more)
+- **`unwrap_or`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`unwrap_or_default`** - Found in: `cluster.rs`, `mod.rs`, `id.rs`, `fragment.rs`
+- **`unwrap_or_else`** - Found in: `cluster.rs`, `streaming_job.rs`, `utils.rs`
+- **`unzip`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`update`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 2 more)
+- **`update_actor_splits`** - Found in: `fragment.rs`
+- **`update_backfill_rate_limit`** - Found in: `streaming_job.rs`
+- **`update_backfill_rate_limit_by_job_id`** - Found in: `streaming_job.rs`
+- **`update_column`** - Found in: `user.rs`
+- **`update_columns`** - Found in: `user.rs`
+- **`update_compute_node_total_cpu_count`** - Found in: `cluster.rs`
+- **`update_cpu_core_count`** - Found in: `cluster.rs`
+- **`update_dml_rate_limit`** - Found in: `streaming_job.rs`
+- **`update_dml_rate_limit_by_job_id`** - Found in: `streaming_job.rs`
+- **`update_fields`** - Found in: `user.rs`
+- **`update_fragment_rate_limit_by_fragment_id`** - Found in: `streaming_job.rs`
+- **`update_many`** - Found in: `cluster.rs`, `streaming_job.rs`, `user.rs`, `fragment.rs`
+- **`update_rate_limit`** - Found in: `streaming_job.rs`
+- **`update_resource_and_started_at`** - Found in: `cluster.rs`
+- **`update_schedulability`** - Found in: `cluster.rs`
+- **`update_sink_props_by_sink_id`** - Found in: `streaming_job.rs`
+- **`update_sink_rate_limit`** - Found in: `streaming_job.rs`
+- **`update_sink_rate_limit_by_job_id`** - Found in: `streaming_job.rs`
+- **`update_source_rate_limit_by_source_id`** - Found in: `streaming_job.rs`
+- **`update_started_at`** - Found in: `cluster.rs`
+- **`update_ttl`** - Found in: `cluster.rs`
+- **`update_user`** - Found in: `user.rs`
+- **`update_user_request`** - Found in: `user.rs`
+- **`update_worker_node_schedulability_request`** - Found in: `cluster.rs`
+- **`update_worker_ttl`** - Found in: `cluster.rs`
+- **`updated_sink_catalogs`** - Found in: `streaming_job.rs`
+- **`upstream_actor_id`** - Found in: `fragment.rs`, `utils.rs`
+- **`upstream_actor_ids`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`upstream_fragment_id`** - Found in: `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`upstream_fragment_new_downstreams`** - Found in: `streaming_job.rs`
+- **`upstream_fragments`** - Found in: `scale.rs`, `fragment.rs`
+- **`upstream_source_actor_id`** - Found in: `fragment.rs`
+- **`upstream_source_fragment_id`** - Found in: `fragment.rs`
+- **`upstream_table_id`** - Found in: `utils.rs`
+- **`used_by`** - Found in: `streaming_job.rs`, `utils.rs`
+- **`used_by_alias`** - Found in: `utils.rs`
+- **`used_by_object_ids`** - Found in: `utils.rs`
+- **`used_by_object_ids_with_sink`** - Found in: `utils.rs`
+- **`user_id`** - Found in: `user.rs`, `utils.rs`
+- **`user_ids`** - Found in: `user.rs`, `utils.rs`
+- **`user_info`** - Found in: `user.rs`, `utils.rs`
+- **`user_infos`** - Found in: `streaming_job.rs`, `user.rs`, `utils.rs`
+- **`user_privilege`** - Found in: `user.rs`, `utils.rs`
+- **`user_privileges`** - Found in: `user.rs`, `utils.rs`
+
+### V
+
+- **`Vacant`** - Found in: `fragment.rs`, `utils.rs`
+- **`Value`** - Found in: `rename.rs`, `user.rs`
+- **`Values`** - Found in: `rename.rs`
+- **`VecDeque`** - Found in: `cluster.rs`
+- **`View`** - Found in: `utils.rs`
+- **`ViewId`** - Found in: `utils.rs`
+- **`VirtualNode`** - Found in: `fragment.rs`
+- **`VnodeBitmap`** - Found in: `scale.rs`, `fragment.rs`, `utils.rs`
+- **`VnodeBitmapExt`** - Found in: `utils.rs`
+- **`VnodeCount`** - Found in: `mod.rs`, `fragment.rs`
+- **`VnodeCountCompat`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`val`** - Found in: `fragment.rs`
+- **`validate_alter_config`** - Found in: `streaming_job.rs`
+- **`validate_subscription_deletion`** - Found in: `utils.rs`
+- **`value`** - Found in: `cluster.rs`, `fragment.rs`
+- **`value_indices`** - Found in: `mod.rs`
+- **`values`** - Found in: `cluster.rs`, `scale.rs`, `streaming_job.rs`, `fragment.rs`
+- **`values_mut`** - Found in: `cluster.rs`, `streaming_job.rs`
+- **`vec_init_then_push`** - Found in: `system_param.rs`
+- **`verify_version_for_replace`** - Found in: `streaming_job.rs`
+- **`version_column_index`** - Found in: `mod.rs`
+- **`view_id`** - Found in: `mod.rs`, `utils.rs`
+- **`visit_expr`** - Found in: `rename.rs`
+- **`visit_function`** - Found in: `rename.rs`
+- **`visit_function_arg`** - Found in: `rename.rs`
+- **`visit_function_arg_list`** - Found in: `rename.rs`
+- **`visit_query`** - Found in: `rename.rs`
+- **`visit_select_item`** - Found in: `rename.rs`
+- **`visit_set_expr`** - Found in: `rename.rs`
+- **`visit_stream_node`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`visit_stream_node_mut`** - Found in: `streaming_job.rs`, `fragment.rs`
+- **`visit_table_factor`** - Found in: `rename.rs`
+- **`visit_table_with_joins`** - Found in: `rename.rs`
+- **`vnode_bitmap`** - Found in: `scale.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`vnode_bitmap_updates`** - Found in: `streaming_job.rs`
+- **`vnode_col_index`** - Found in: `mod.rs`
+- **`vnode_count`** - Found in: `scale.rs`, `mod.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+
+### W
+
+- **`WITH`** - Found in: `rename.rs`
+- **`Wildcard`** - Found in: `rename.rs`
+- **`WithClause`** - Found in: `scale.rs`, `utils.rs`
+- **`WithGrantOption`** - Found in: `user.rs`
+- **`WithPropertiesExt`** - Found in: `streaming_job.rs`
+- **`WithQuery`** - Found in: `scale.rs`, `utils.rs`
+- **`WorkerExtraInfo`** - Found in: `cluster.rs`
+- **`WorkerId`** - Found in: `cluster.rs`, `fragment.rs`, `utils.rs`
+- **`WorkerInfo`** - Found in: `cluster.rs`
+- **`WorkerKey`** - Found in: `cluster.rs`
+- **`WorkerNode`** - Found in: `cluster.rs`, `utils.rs`
+- **`WorkerNodeActivated`** - Found in: `cluster.rs`
+- **`WorkerNodeDeleted`** - Found in: `cluster.rs`
+- **`WorkerProperty`** - Found in: `cluster.rs`
+- **`WorkerSlotId`** - Found in: `cluster.rs`, `fragment.rs`, `utils.rs`
+- **`WorkerSlotMapping`** - Found in: `utils.rs`
+- **`WorkerStatus`** - Found in: `cluster.rs`
+- **`WorkerType`** - Found in: `cluster.rs`
+- **`watermark_descs`** - Found in: `mod.rs`
+- **`watermark_indices`** - Found in: `mod.rs`
+- **`webhook_info`** - Found in: `mod.rs`
+- **`where_clause`** - Found in: `rename.rs`
+- **`will`** - Found in: `scale.rs`, `utils.rs`
+- **`with`** - Found in: `scale.rs`, `utils.rs`
+- **`with_grant_option`** - Found in: `user.rs`, `utils.rs`
+- **`with_properties`** - Found in: `mod.rs`, `streaming_job.rs`
+- **`with_quote_unchecked`** - Found in: `rename.rs`
+- **`worker_actor_count`** - Found in: `fragment.rs`
+- **`worker_actors`** - Found in: `fragment.rs`
+- **`worker_cnt_map`** - Found in: `cluster.rs`
+- **`worker_count`** - Found in: `cluster.rs`
+- **`worker_extra_info`** - Found in: `cluster.rs`
+- **`worker_id`** - Found in: `cluster.rs`, `streaming_job.rs`, `fragment.rs`, `utils.rs`
+- **`worker_ids`** - Found in: `cluster.rs`
+- **`worker_info`** - Found in: `cluster.rs`
+- **`worker_infos`** - Found in: `cluster.rs`
+- **`worker_node`** - Found in: `cluster.rs`
+- **`worker_nodes`** - Found in: `cluster.rs`
+- **`worker_parallelisms`** - Found in: `cluster.rs`
+- **`worker_property`** - Found in: `cluster.rs`
+- **`worker_slot`** - Found in: `fragment.rs`
+- **`worker_slot_to_actor`** - Found in: `fragment.rs`
+- **`worker_slots`** - Found in: `cluster.rs`
+- **`worker_state`** - Found in: `cluster.rs`
+- **`worker_status`** - Found in: `cluster.rs`
+- **`worker_to_delete`** - Found in: `cluster.rs`
+- **`worker_type`** - Found in: `cluster.rs`
+- **`worker_util`** - Found in: `cluster.rs`, `utils.rs`
+- **`write`** - Found in: `session_params.rs`, `cluster.rs`, `system_param.rs`, `streaming_job.rs`, `user.rs` (and 1 more)
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `fragment.rs`
+- **`zeros`** - Found in: `scale.rs`
+- **`zip_eq_debug`** - Found in: `fragment.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

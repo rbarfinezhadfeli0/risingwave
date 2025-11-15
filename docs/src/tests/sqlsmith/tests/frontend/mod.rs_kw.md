@@ -1,0 +1,145 @@
+# Keywords: mod.rs
+
+## File
+- **Path:** `src/tests/sqlsmith/tests/frontend/mod.rs`
+
+## Extracted Keywords
+
+This file contains 88 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AsReport`** - Identifier found in this file
+- **`as_report`** - Identifier found in this file
+#### B
+
+- **`bind`** - Identifier found in this file
+- **`block_on`** - Identifier found in this file
+- **`build`** - Identifier found in this file
+- **`build_runtime`** - Identifier found in this file
+#### C
+
+- **`clone`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`create_sql`** - Identifier found in this file
+- **`create_tables`** - Identifier found in this file
+#### D
+
+- **`default`** - Identifier found in this file
+- **`drop_sql`** - Identifier found in this file
+- **`drop_stmt`** - Identifier found in this file
+- **`drop_stmts`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`enable_all`** - Identifier found in this file
+- **`exit`** - Identifier found in this file
+#### F
+
+- **`FrontendOpts`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_args`** - Identifier found in this file
+- **`from_handler_args`** - Identifier found in this file
+- **`from_os_rng`** - Identifier found in this file
+#### G
+
+- **`gen_batch_distributed_plan`** - Identifier found in this file
+- **`gen_batch_plan`** - Identifier found in this file
+- **`get_seed_table_sql`** - Identifier found in this file
+#### H
+
+- **`HandlerArgs`** - Identifier found in this file
+- **`handle`** - Identifier found in this file
+#### I
+
+- **`into`** - Identifier found in this file
+- **`is_permissible_error`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### L
+
+- **`LocalFrontend`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`libtest_mimic`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+- **`message`** - Identifier found in this file
+- **`mview_sql_gen`** - Identifier found in this file
+#### N
+
+- **`new`** - Identifier found in this file
+- **`new_current_thread`** - Identifier found in this file
+- **`new_for_batch`** - Identifier found in this file
+- **`num_tests`** - Identifier found in this file
+#### O
+
+- **`OptimizerContext`** - Identifier found in this file
+- **`OptimizerContextRef`** - Identifier found in this file
+#### P
+
+- **`parse`** - Identifier found in this file
+- **`parse_create_table_statements`** - Identifier found in this file
+- **`parse_first_sql_stmt`** - Identifier found in this file
+- **`parse_sql`** - Identifier found in this file
+- **`plan`** - Identifier found in this file
+- **`plan_root`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+- **`push_str`** - Identifier found in this file
+#### Q
+
+- **`Query`** - Identifier found in this file
+#### R
+
+- **`Result`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`read_to_string`** - Identifier found in this file
+- **`reproduce_failing_queries`** - Identifier found in this file
+- **`risingwave_frontend`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+- **`risingwave_sqlsmith`** - Identifier found in this file
+- **`round_trip`** - Identifier found in this file
+- **`round_trip_parse_test`** - Identifier found in this file
+- **`run`** - Identifier found in this file
+- **`run_batch_query`** - Identifier found in this file
+#### S
+
+- **`SeedableRng`** - Identifier found in this file
+- **`SessionImpl`** - Identifier found in this file
+- **`SmallRng`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SqlsmithEnv`** - Identifier found in this file
+- **`seed_files`** - Identifier found in this file
+- **`seed_from_u64`** - Identifier found in this file
+- **`session_ref`** - Identifier found in this file
+- **`setup_sql`** - Identifier found in this file
+- **`setup_sqlsmith_with_seed`** - Identifier found in this file
+- **`setup_sqlsmith_with_seed_inner`** - Identifier found in this file
+- **`sql_gen`** - Identifier found in this file
+- **`stream_query`** - Identifier found in this file
+#### T
+
+- **`test`** - Identifier found in this file
+- **`test_batch_query`** - Identifier found in this file
+- **`test_stream_query`** - Identifier found in this file
+- **`test_utils`** - Identifier found in this file
+- **`thiserror_ext`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`txn_begin_implicit`** - Identifier found in this file
+#### U
+
+- **`unparse`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`validate_result`** - Identifier found in this file
+- **`var`** - Identifier found in this file
+#### W
+
+- **`with_capacity`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

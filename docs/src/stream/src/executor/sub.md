@@ -1,0 +1,2251 @@
+# Keyword Index: executor
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 2168
+
+## Keywords (A-Z)
+
+### A
+
+- **`Actor`** - Found in: `actor.rs`
+- **`ActorContext`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 14 more)
+- **`ActorContextRef`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 20 more)
+- **`ActorEvalErrorReport`** - Found in: `now.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`ActorId`** - Found in: `subtask.rs`, `receiver.rs`, `merge.rs`, `actor.rs`, `dispatch.rs` (and 8 more)
+- **`ActorMapping`** - Found in: `dispatch.rs`
+- **`Add`** - Found in: `values.rs`, `dispatch.rs`, `mod.rs`, `chain.rs`
+- **`AddAndUpdate`** - Found in: `dispatch.rs`, `mod.rs`
+- **`AddMutation`** - Found in: `values.rs`, `dispatch.rs`, `mod.rs`, `chain.rs`
+- **`AddWithTimeZone`** - Found in: `now.rs`
+- **`AggCall`** - Found in: `integration_tests.rs`
+- **`AlignBarrier`** - Found in: `error.rs`
+- **`AlignedMessage`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `row_merge.rs`, `barrier_align.rs`
+- **`AlignedMessageStream`** - Found in: `mod.rs`, `barrier_align.rs`
+- **`AlignedMessageStreamItem`** - Found in: `barrier_align.rs`
+- **`AppendOnly`** - Found in: `sink.rs`
+- **`AppendOnlyDedupExecutor`** - Found in: `mod.rs`
+- **`ArrangeJoinSide`** - Found in: `lookup.rs`
+- **`ArrayBuilder`** - Found in: `dispatch.rs`, `row_id_gen.rs`
+- **`ArrayError`** - Found in: `error.rs`
+- **`ArrayImpl`** - Found in: `values.rs`, `changelog.rs`, `filter.rs`, `dynamic_filter.rs`
+- **`ArrayRef`** - Found in: `row_id_gen.rs`
+- **`AsOf`** - Found in: `asof_join.rs`
+- **`AsOfDesc`** - Found in: `mod.rs`, `asof_join.rs`
+- **`AsOfInequalityType`** - Found in: `asof_join.rs`
+- **`AsOfJoinExecutor`** - Found in: `asof_join.rs`
+- **`AsOfJoinType`** - Found in: `mod.rs`, `asof_join.rs`
+- **`AsOfJoinTypePrimitive`** - Found in: `asof_join.rs`
+- **`AsRefStr`** - Found in: `error.rs`
+- **`AsReport`** - Found in: `subtask.rs`, `actor.rs`, `sink.rs`
+- **`AtomicBool`** - Found in: `merge.rs`
+- **`AtomicUsize`** - Found in: `actor.rs`
+- **`active_txn_map`** - Found in: `dml.rs`
+- **`actor_context`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `mod.rs`, `now.rs` (and 5 more)
+- **`actor_count`** - Found in: `actor.rs`
+- **`actor_ctx`** - Found in: `dml.rs`, `merge.rs`, `wrapper.rs`, `integration_tests.rs`
+- **`actor_current_epoch`** - Found in: `actor.rs`
+- **`actor_dispatchers`** - Found in: `dispatch.rs`, `mod.rs`
+- **`actor_future`** - Found in: `integration_tests.rs`
+- **`actor_futures`** - Found in: `integration_tests.rs`
+- **`actor_id`** - Found in: `dml.rs`, `subtask.rs`, `receiver.rs`, `merge.rs`, `values.rs` (and 12 more)
+- **`actor_id_str`** - Found in: `dispatch.rs`, `hash_join.rs`, `sync_kv_log_store.rs`, `asof_join.rs`
+- **`actor_ids`** - Found in: `dispatch.rs`
+- **`actor_in_record_cnt`** - Found in: `receiver.rs`, `merge.rs`
+- **`actor_input_buffer_blocking_duration_ns`** - Found in: `receiver.rs`, `merge.rs`
+- **`actor_new_dispatchers`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`
+- **`actor_out_record_cnt`** - Found in: `dispatch.rs`
+- **`actor_output_buffer_blocking_duration_ns`** - Found in: `dispatch.rs`
+- **`actor_splits`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`
+- **`actor_splits_to_protobuf`** - Found in: `mod.rs`
+- **`actor_throttle`** - Found in: `mod.rs`
+- **`actor_to_apply`** - Found in: `dml.rs`, `sink.rs`
+- **`actor_vnode_bitmap_update`** - Found in: `mod.rs`
+- **`actual_output_data_types`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`add`** - Found in: `temporal_join.rs`
+- **`add_actor_splits`** - Found in: `mod.rs`
+- **`add_buffers`** - Found in: `merge.rs`
+- **`add_chunk_to_buffer`** - Found in: `sync_kv_log_store.rs`
+- **`add_dispatchers`** - Found in: `dispatch.rs`
+- **`add_flushed_item_to_buffer`** - Found in: `sync_kv_log_store.rs`
+- **`add_interval_expr`** - Found in: `now.rs`
+- **`add_mutation`** - Found in: `mod.rs`
+- **`add_or_flush_chunk`** - Found in: `sync_kv_log_store.rs`
+- **`add_outputs`** - Found in: `dispatch.rs`
+- **`add_service`** - Found in: `merge.rs`
+- **`add_sink_fail_evet_log`** - Found in: `sink.rs`
+- **`add_upstreams_from`** - Found in: `merge.rs`
+- **`added_actors`** - Found in: `values.rs`, `mod.rs`, `chain.rs`
+- **`added_downstream_actor_id`** - Found in: `dispatch.rs`
+- **`added_subscriber_on_mv_table`** - Found in: `mod.rs`
+- **`added_upstream_actors`** - Found in: `receiver.rs`, `merge.rs`
+- **`affected_row_r`** - Found in: `asof_join.rs`
+- **`agg_calls`** - Found in: `integration_tests.rs`
+- **`agg_executor`** - Found in: `integration_tests.rs`
+- **`align_barrier`** - Found in: `merge.rs`, `lookup_union.rs`, `union.rs`, `temporal_join.rs`
+- **`align_input`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`aligned_stream`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `row_merge.rs`
+- **`all`** - Found in: `hop_window.rs`, `dispatch.rs`, `wrapper.rs`, `hash_join.rs`
+- **`all_data_types`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`all_stop_actors`** - Found in: `mod.rs`
+- **`all_unique`** - Found in: `dispatch.rs`
+- **`allow`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `wrapper.rs` (and 7 more)
+- **`alter_connector_props`** - Found in: `mod.rs`
+- **`and_hms_uncheck`** - Found in: `watermark_filter.rs`
+- **`and_then`** - Found in: `hop_window.rs`, `mod.rs`, `now.rs`, `troublemaker.rs`, `sync_kv_log_store.rs` (and 2 more)
+- **`any`** - Found in: `merge.rs`, `sink.rs`
+- **`append`** - Found in: `dispatch.rs`, `nested_loop_temporal_join.rs`, `row_id_gen.rs`, `temporal_join.rs`, `filter.rs` (and 1 more)
+- **`append_array`** - Found in: `values.rs`
+- **`append_matched_row`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`append_one_row`** - Found in: `row_merge.rs`
+- **`append_only`** - Found in: `hash_join.rs`, `troublemaker.rs`, `watermark_filter.rs`
+- **`append_only_matched_row`** - Found in: `hash_join.rs`
+- **`append_only_optimize`** - Found in: `hash_join.rs`
+- **`append_record`** - Found in: `merge.rs`
+- **`append_row`** - Found in: `dml.rs`, `hop_window.rs`, `now.rs`, `troublemaker.rs`, `temporal_join.rs` (and 3 more)
+- **`append_row_invisible`** - Found in: `temporal_join.rs`
+- **`append_row_matched`** - Found in: `asof_join.rs`
+- **`apply_aligned`** - Found in: `sync_kv_log_store.rs`
+- **`apply_batch`** - Found in: `dynamic_filter.rs`
+- **`apply_dml_rate_limit`** - Found in: `dml.rs`
+- **`apply_indices_map`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`apply_per_vnode`** - Found in: `sync_kv_log_store.rs`
+- **`approx_percentile`** - Found in: `mod.rs`
+- **`arrange_join_key`** - Found in: `lookup.rs`
+- **`arrangement_backfill`** - Found in: `mod.rs`
+- **`arrangement_executor`** - Found in: `lookup.rs`
+- **`array_builders`** - Found in: `values.rs`
+- **`as_barrier`** - Found in: `receiver.rs`, `merge.rs`, `integration_tests.rs`, `rearranged_chain.rs`
+- **`as_barrier_batch`** - Found in: `dispatch.rs`
+- **`as_bool`** - Found in: `hash_join.rs`
+- **`as_chunk`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `batch_query.rs`
+- **`as_deref`** - Found in: `dml.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`, `hash_join.rs` (and 4 more)
+- **`as_int32`** - Found in: `dispatch.rs`, `batch_query.rs`
+- **`as_int64`** - Found in: `integration_tests.rs`
+- **`as_mut`** - Found in: `hash_join.rs`, `troublemaker.rs`, `temporal_join.rs`
+- **`as_nanos`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs` (and 3 more)
+- **`as_ref`** - Found in: `merge.rs`, `actor.rs`, `mod.rs`, `hash_join.rs`, `union.rs` (and 5 more)
+- **`as_report`** - Found in: `subtask.rs`, `actor.rs`, `sink.rs`
+- **`as_scalar`** - Found in: `now.rs`
+- **`as_scalar_ref_impl`** - Found in: `hash_join.rs`
+- **`as_secs_f64`** - Found in: `merge.rs`
+- **`as_serial`** - Found in: `row_id_gen.rs`
+- **`as_slice`** - Found in: `mod.rs`
+- **`as_str`** - Found in: `dispatch.rs`, `hash_join.rs`, `union.rs`, `asof_join.rs`, `sink.rs` (and 1 more)
+- **`as_update_merge`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`
+- **`as_update_vnode_bitmap`** - Found in: `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `row_id_gen.rs`, `temporal_join.rs` (and 5 more)
+- **`as_watermark`** - Found in: `hash_join.rs`
+- **`ascending`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`asof_desc`** - Found in: `asof_join.rs`
+- **`asof_join`** - Found in: `mod.rs`
+- **`assert_eq`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 20 more)
+- **`assert_equal_dispatcher_barrier`** - Found in: `receiver.rs`, `merge.rs`
+- **`assert_matches`** - Found in: `merge.rs`, `hash_join.rs`, `stream_reader.rs`
+- **`assert_recv_pending`** - Found in: `receiver.rs`, `merge.rs`
+- **`assert_stream_chunk_eq`** - Found in: `sync_kv_log_store.rs`
+- **`async_stream`** - Found in: `union.rs`, `barrier_align.rs`
+- **`async_trait`** - Found in: `merge.rs`, `lookup_union.rs`, `lookup.rs`
+- **`attach`** - Found in: `actor.rs`
+- **`await_tree`** - Found in: `actor.rs`, `mod.rs`, `prelude.rs`, `sink.rs`
+
+### B
+
+- **`Barrier`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs` (and 22 more)
+- **`BarrierBatch`** - Found in: `merge.rs`, `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`BarrierInner`** - Found in: `merge.rs`, `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`BarrierKind`** - Found in: `mod.rs`
+- **`BarrierMutation`** - Found in: `mod.rs`
+- **`BarrierMutationType`** - Found in: `mod.rs`
+- **`BarrierRecvExecutor`** - Found in: `barrier_recv.rs`, `values.rs`, `mod.rs`
+- **`BarrierStream`** - Found in: `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`BatchQueryExecutor`** - Found in: `mod.rs`, `batch_query.rs`
+- **`BatchTable`** - Found in: `batch_query.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`Begin`** - Found in: `dml.rs`
+- **`BitmapBuilder`** - Found in: `dispatch.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `filter.rs`, `dynamic_filter.rs`
+- **`Bool`** - Found in: `filter.rs`, `dynamic_filter.rs`
+- **`BoundedInMemLogStoreFactory`** - Found in: `sink.rs`
+- **`BoxFuture`** - Found in: `integration_tests.rs`, `sync_kv_log_store.rs`
+- **`BoxStream`** - Found in: `dml.rs`, `mod.rs`, `stream_reader.rs`
+- **`BoxTxnMessageStream`** - Found in: `dml.rs`
+- **`BoxedError`** - Found in: `error.rs`
+- **`BoxedExpression`** - Found in: `values.rs`
+- **`BoxedInput`** - Found in: `receiver.rs`, `merge.rs`
+- **`BoxedMessageStream`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs` (and 30 more)
+- **`Broadcast`** - Found in: `dispatch.rs`
+- **`BroadcastDispatcher`** - Found in: `dispatch.rs`
+- **`BufferChunks`** - Found in: `merge.rs`
+- **`BufferedWatermarks`** - Found in: `merge.rs`, `hash_join.rs`, `union.rs`, `asof_join.rs`
+- **`BuildActorInfo`** - Found in: `actor.rs`
+- **`BuildHasher`** - Found in: `dispatch.rs`
+- **`back_mut`** - Found in: `sync_kv_log_store.rs`
+- **`backfill_fragment_id`** - Found in: `mod.rs`
+- **`backfill_nodes_to_pause`** - Found in: `values.rs`, `mod.rs`, `chain.rs`
+- **`barrier`** - Found in: `sync_kv_log_store.rs`
+- **`barrier_align`** - Found in: `mod.rs`, `hash_join.rs`, `union.rs`, `dynamic_filter.rs`, `asof_join.rs` (and 2 more)
+- **`barrier_align_duration`** - Found in: `union.rs`, `barrier_align.rs`
+- **`barrier_align_for_test`** - Found in: `barrier_align.rs`
+- **`barrier_batch`** - Found in: `dispatch.rs`, `mod.rs`
+- **`barrier_batch_size`** - Found in: `dispatch.rs`
+- **`barrier_epoch`** - Found in: `merge.rs`, `temporal_join.rs`, `sync_kv_log_store.rs`
+- **`barrier_executor`** - Found in: `values.rs`
+- **`barrier_fn`** - Found in: `mod.rs`
+- **`barrier_join_match_duration_ns`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`barrier_manager`** - Found in: `values.rs`, `actor.rs`, `chain.rs`
+- **`barrier_mutation`** - Found in: `mod.rs`
+- **`barrier_num_during_idle`** - Found in: `watermark_filter.rs`
+- **`barrier_receiver`** - Found in: `barrier_recv.rs`, `values.rs`, `now.rs`
+- **`barrier_receiver_arm`** - Found in: `stream_reader.rs`
+- **`barrier_recv`** - Found in: `barrier_recv.rs`, `mod.rs`
+- **`barrier_rx`** - Found in: `barrier_recv.rs`, `receiver.rs`, `merge.rs`, `stream_reader.rs`
+- **`barrier_start_time`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`barrier_stream`** - Found in: `stream_reader.rs`
+- **`barrier_test_env`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `integration_tests.rs`
+- **`barrier_test_utils`** - Found in: `receiver.rs`, `merge.rs`, `values.rs`, `dispatch.rs`, `integration_tests.rs` (and 1 more)
+- **`barrier_to_message_stream`** - Found in: `stream_reader.rs`
+- **`barrier_tx`** - Found in: `barrier_recv.rs`, `stream_reader.rs`
+- **`barriers`** - Found in: `stream_reader.rs`
+- **`batch`** - Found in: `dml.rs`
+- **`batch_chunk`** - Found in: `dml.rs`
+- **`batch_cnt`** - Found in: `batch_query.rs`
+- **`batch_group`** - Found in: `dml.rs`
+- **`batch_group_cardinality`** - Found in: `dml.rs`
+- **`batch_iter`** - Found in: `batch_query.rs`, `nested_loop_temporal_join.rs`
+- **`batch_iter_with_pk_bounds`** - Found in: `temporal_join.rs`
+- **`batch_query`** - Found in: `mod.rs`
+- **`batch_query_executor_collect_chunk`** - Found in: `batch_query.rs`
+- **`batch_size`** - Found in: `batch_query.rs`
+- **`batch_table`** - Found in: `batch_query.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`begin`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`below_watermark`** - Found in: `dynamic_filter.rs`
+- **`below_watermark_condition`** - Found in: `dynamic_filter.rs`
+- **`blocked_upstreams`** - Found in: `merge.rs`
+- **`bool_array`** - Found in: `filter.rs`
+- **`boolean`** - Found in: `hash_join.rs`
+- **`bound`** - Found in: `dynamic_filter.rs`
+- **`boxed`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs` (and 31 more)
+- **`boxed_input`** - Found in: `receiver.rs`, `merge.rs`
+- **`broadcast_concurrent`** - Found in: `dispatch.rs`
+- **`broadcast_dispatcher`** - Found in: `dispatch.rs`
+- **`broadcast_dispatcher_id`** - Found in: `dispatch.rs`
+- **`buffer_read_count`** - Found in: `sync_kv_log_store.rs`
+- **`buffer_read_size`** - Found in: `sync_kv_log_store.rs`
+- **`buffer_size`** - Found in: `sync_kv_log_store.rs`
+- **`buffer_unconsumed_epoch_count`** - Found in: `sync_kv_log_store.rs`
+- **`buffer_unconsumed_item_count`** - Found in: `sync_kv_log_store.rs`
+- **`buffer_unconsumed_min_epoch`** - Found in: `sync_kv_log_store.rs`
+- **`buffer_unconsumed_row_count`** - Found in: `sync_kv_log_store.rs`
+- **`buffered`** - Found in: `temporal_join.rs`
+- **`buffered_watermarks`** - Found in: `merge.rs`
+- **`build`** - Found in: `sink.rs`
+- **`build_actor_info`** - Found in: `actor.rs`
+- **`build_add_interval_expr`** - Found in: `now.rs`
+- **`build_add_interval_expr_captured`** - Found in: `now.rs`
+- **`build_chunk`** - Found in: `row_merge.rs`
+- **`build_cond`** - Found in: `dynamic_filter.rs`
+- **`build_from_pretty`** - Found in: `hash_join.rs`, `filter.rs`, `watermark_filter.rs`
+- **`build_func_non_strict`** - Found in: `now.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`build_hasher`** - Found in: `dispatch.rs`
+- **`build_many`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`build_non_null_requirement_satisfied`** - Found in: `hash_join.rs`
+- **`build_sink`** - Found in: `sink.rs`
+- **`build_test_chunk`** - Found in: `merge.rs`
+- **`build_watermark_filter_expr`** - Found in: `watermark_filter.rs`
+- **`builder`** - Found in: `merge.rs`
+- **`by_ref`** - Found in: `values.rs`, `temporal_join.rs`
+
+### C
+
+- **`CacheResult`** - Found in: `hash_join.rs`
+- **`CdcBackfillExecutor`** - Found in: `mod.rs`
+- **`CdcScanOptions`** - Found in: `mod.rs`
+- **`ChainExecutor`** - Found in: `mod.rs`, `rearranged_chain.rs`, `chain.rs`
+- **`ChangeLogExecutor`** - Found in: `changelog.rs`, `mod.rs`
+- **`ChannelClosed`** - Found in: `error.rs`
+- **`Chunk`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs` (and 24 more)
+- **`ChunkFlushed`** - Found in: `sync_kv_log_store.rs`
+- **`ChunkId`** - Found in: `sync_kv_log_store.rs`
+- **`ColIndexMapping`** - Found in: `row_merge.rs`
+- **`ColumnCatalog`** - Found in: `sink.rs`
+- **`ColumnDesc`** - Found in: `dml.rs`, `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `asof_join.rs` (and 2 more)
+- **`ColumnId`** - Found in: `dml.rs`, `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `asof_join.rs` (and 2 more)
+- **`ColumnOrder`** - Found in: `watermark_filter.rs`
+- **`Combined`** - Found in: `mod.rs`
+- **`CombinedMutation`** - Found in: `mod.rs`
+- **`Committed`** - Found in: `batch_query.rs`, `watermark_filter.rs`
+- **`ConnectorError`** - Found in: `error.rs`
+- **`ConnectorPropsChange`** - Found in: `mod.rs`, `sink.rs`
+- **`ConnectorPropsChangeMutation`** - Found in: `mod.rs`
+- **`ConnectorPropsInfo`** - Found in: `mod.rs`
+- **`ConnectorSplit`** - Found in: `mod.rs`
+- **`ConnectorSplits`** - Found in: `mod.rs`
+- **`CreateMviewProgressReporter`** - Found in: `values.rs`, `rearranged_chain.rs`, `chain.rs`
+- **`cache_hit`** - Found in: `hash_join.rs`
+- **`cache_lookup_result`** - Found in: `hash_join.rs`
+- **`cache_may_stale`** - Found in: `temporal_join.rs`
+- **`cached_lookup_result`** - Found in: `hash_join.rs`
+- **`cached_rows`** - Found in: `hash_join.rs`
+- **`can_propagate_watermark`** - Found in: `dynamic_filter.rs`
+- **`capacity`** - Found in: `dml.rs`, `dispatch.rs`, `batch_query.rs`, `dynamic_filter.rs`, `expand.rs` (and 1 more)
+- **`capture_context`** - Found in: `now.rs`
+- **`cardinality`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `dispatch.rs` (and 7 more)
+- **`cfg`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 21 more)
+- **`chain`** - Found in: `barrier_recv.rs`, `merge.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs` (and 4 more)
+- **`change_splits`** - Found in: `mod.rs`
+- **`changelog_row_id_array`** - Found in: `changelog.rs`
+- **`channel`** - Found in: `dml.rs`, `subtask.rs`, `merge.rs`, `lookup_union.rs`, `hash_join.rs` (and 7 more)
+- **`channel_closed`** - Found in: `barrier_recv.rs`, `union.rs`, `rearranged_chain.rs`
+- **`channel_for_test`** - Found in: `merge.rs`, `dispatch.rs`, `integration_tests.rs`
+- **`check`** - Found in: `actor.rs`
+- **`check_heap`** - Found in: `merge.rs`
+- **`check_inequal_key_null`** - Found in: `asof_join.rs`
+- **`check_join_condition`** - Found in: `hash_join.rs`
+- **`check_stream_chunk_eq`** - Found in: `sync_kv_log_store.rs`
+- **`chunk`** - Found in: `hash_join.rs`, `sync_kv_log_store.rs`
+- **`chunk_buffer`** - Found in: `sink.rs`
+- **`chunk_builder`** - Found in: `hop_window.rs`, `merge.rs`, `now.rs`, `troublemaker.rs`, `sink.rs`
+- **`chunk_coalesce`** - Found in: `row_merge.rs`
+- **`chunk_data_types`** - Found in: `lookup.rs`
+- **`chunk_id`** - Found in: `sync_kv_log_store.rs`
+- **`chunk_msg`** - Found in: `now.rs`, `sink.rs`
+- **`chunk_opt`** - Found in: `hash_join.rs`
+- **`chunk_out`** - Found in: `merge.rs`
+- **`chunk_progress`** - Found in: `sync_kv_log_store.rs`
+- **`chunk_size`** - Found in: `dml.rs`, `hop_window.rs`, `merge.rs`, `values.rs`, `dispatch.rs` (and 10 more)
+- **`chunk_to_flush`** - Found in: `sync_kv_log_store.rs`
+- **`chunks_until_barrier`** - Found in: `temporal_join.rs`
+- **`clean_state`** - Found in: `hash_join.rs`, `sync_kv_log_store.rs`
+- **`cleaned_by_watermark`** - Found in: `dynamic_filter.rs`
+- **`clear`** - Found in: `merge.rs`, `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`clear_cache`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`clone`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs` (and 22 more)
+- **`clone_from`** - Found in: `now.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`cloned`** - Found in: `dispatch.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs` (and 4 more)
+- **`cmp`** - Found in: `mod.rs`
+- **`cnt_rows_received`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`col_dix`** - Found in: `sink.rs`
+- **`col_idx`** - Found in: `hop_window.rs`, `merge.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs` (and 4 more)
+- **`col_ref`** - Found in: `mod.rs`
+- **`col_types`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`collect`** - Found in: `dml.rs`, `hop_window.rs`, `merge.rs`, `lookup_union.rs`, `values.rs` (and 13 more)
+- **`collect_actors_err`** - Found in: `actor.rs`
+- **`collect_data_chunk`** - Found in: `batch_query.rs`
+- **`collect_outputs`** - Found in: `dispatch.rs`
+- **`collect_upstream_tx`** - Found in: `receiver.rs`, `merge.rs`
+- **`collect_vec`** - Found in: `hop_window.rs`, `merge.rs`, `lookup_union.rs`, `dispatch.rs`, `hash_join.rs` (and 5 more)
+- **`column_at`** - Found in: `hop_window.rs`, `values.rs`, `batch_query.rs`, `row_id_gen.rs`, `integration_tests.rs`
+- **`column_desc`** - Found in: `sink.rs`, `watermark_filter.rs`
+- **`column_descs`** - Found in: `dml.rs`, `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `sync_kv_log_store.rs` (and 1 more)
+- **`column_idx`** - Found in: `hash_join.rs`
+- **`column_index`** - Found in: `watermark_filter.rs`
+- **`column_index_mapping`** - Found in: `row_merge.rs`
+- **`column_mapping`** - Found in: `lookup.rs`
+- **`column_subsets`** - Found in: `expand.rs`
+- **`columns`** - Found in: `dispatch.rs`, `expand.rs`
+- **`commit`** - Found in: `temporal_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`commit_assert_no_update_vnode_bitmap`** - Found in: `now.rs`, `dynamic_filter.rs`
+- **`committed_rhs_row`** - Found in: `dynamic_filter.rs`
+- **`committed_rhs_value`** - Found in: `dynamic_filter.rs`
+- **`compact`** - Found in: `hop_window.rs`, `values.rs`, `hash_join.rs`, `now.rs`, `filter.rs` (and 3 more)
+- **`compact_chunk`** - Found in: `sink.rs`
+- **`compute_chunk`** - Found in: `dispatch.rs`
+- **`compute_rate_limit_chunk_permits`** - Found in: `dml.rs`
+- **`concat`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`concurrent_dispatchers`** - Found in: `dispatch.rs`
+- **`condition_text`** - Found in: `hash_join.rs`
+- **`config`** - Found in: `dispatch.rs`
+- **`connector_error`** - Found in: `error.rs`
+- **`connector_props_change_mutation`** - Found in: `mod.rs`
+- **`connector_props_info`** - Found in: `mod.rs`
+- **`connector_props_infos`** - Found in: `mod.rs`
+- **`consistency_panic`** - Found in: `dynamic_filter.rs`
+- **`const_assert_eq`** - Found in: `error.rs`
+- **`consume_log`** - Found in: `sink.rs`
+- **`consume_log_and_sink`** - Found in: `sink.rs`
+- **`consume_log_stream`** - Found in: `sink.rs`
+- **`consume_log_stream_future`** - Found in: `sink.rs`
+- **`contains`** - Found in: `merge.rs`, `dispatch.rs`, `mod.rs`, `temporal_join.rs`, `sink.rs` (and 1 more)
+- **`contains_key`** - Found in: `merge.rs`
+- **`context`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`, `barrier_align.rs`
+- **`copied`** - Found in: `merge.rs`, `dispatch.rs`, `mod.rs`, `hash_join.rs`, `asof_join.rs`
+- **`count`** - Found in: `dispatch.rs`
+- **`count_ones`** - Found in: `filter.rs`, `dynamic_filter.rs`
+- **`cp_server_run`** - Found in: `merge.rs`
+- **`create`** - Found in: `actor.rs`
+- **`create_append_only_executor`** - Found in: `hash_join.rs`
+- **`create_array_builders`** - Found in: `values.rs`
+- **`create_classical_executor`** - Found in: `hash_join.rs`
+- **`create_cond`** - Found in: `hash_join.rs`
+- **`create_epoch`** - Found in: `rearranged_chain.rs`
+- **`create_executor`** - Found in: `hop_window.rs`, `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`create_in_memory_state_table`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`create_state_store`** - Found in: `now.rs`
+- **`create_watermark_filter_executor`** - Found in: `watermark_filter.rs`
+- **`created_at`** - Found in: `hop_window.rs`
+- **`cur_barrier`** - Found in: `union.rs`
+- **`cur_mem_val`** - Found in: `actor.rs`
+- **`cur_watermark`** - Found in: `watermark_filter.rs`
+- **`curr_epoch`** - Found in: `actor.rs`, `mod.rs`
+- **`curr_is_some`** - Found in: `dynamic_filter.rs`
+- **`curr_timestamp`** - Found in: `now.rs`
+- **`current_barrier`** - Found in: `merge.rs`, `union.rs`
+- **`current_epoch`** - Found in: `actor.rs`
+- **`current_epoch_value`** - Found in: `dynamic_filter.rs`
+- **`current_size`** - Found in: `sync_kv_log_store.rs`
+- **`current_time`** - Found in: `sync_kv_log_store.rs`
+- **`current_watermark`** - Found in: `watermark_filter.rs`
+
+### D
+
+- **`Data`** - Found in: `dml.rs`
+- **`DataChunk`** - Found in: `hop_window.rs`, `values.rs`
+- **`DataChunkBuilder`** - Found in: `row_merge.rs`
+- **`DataType`** - Found in: `dml.rs`, `hop_window.rs`, `merge.rs`, `lookup_union.rs`, `values.rs` (and 19 more)
+- **`DatumFromProtoExt`** - Found in: `mod.rs`
+- **`DatumRef`** - Found in: `prelude.rs`, `temporal_join.rs`
+- **`DatumToProtoExt`** - Found in: `mod.rs`
+- **`DefaultHasher`** - Found in: `temporal_join.rs`
+- **`DefaultOrd`** - Found in: `mod.rs`, `hash_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`DefaultOrdered`** - Found in: `now.rs`
+- **`DerefMut`** - Found in: `merge.rs`, `dispatch.rs`
+- **`DispatchExecutor`** - Found in: `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`DispatchExecutorInner`** - Found in: `dispatch.rs`
+- **`DispatchExecutorMetrics`** - Found in: `dispatch.rs`
+- **`DispatchFuture`** - Found in: `dispatch.rs`
+- **`Dispatcher`** - Found in: `dispatch.rs`
+- **`DispatcherBarrier`** - Found in: `merge.rs`, `mod.rs`
+- **`DispatcherBarriers`** - Found in: `dispatch.rs`, `mod.rs`
+- **`DispatcherId`** - Found in: `dispatch.rs`
+- **`DispatcherImpl`** - Found in: `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`DispatcherMessage`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`
+- **`DispatcherMessageBatch`** - Found in: `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`DispatcherMessageStream`** - Found in: `mod.rs`
+- **`DispatcherMessageStreamItem`** - Found in: `merge.rs`, `mod.rs`
+- **`DispatcherType`** - Found in: `dispatch.rs`
+- **`DispatcherUpdate`** - Found in: `mod.rs`
+- **`DispatcherWithMetrics`** - Found in: `dispatch.rs`
+- **`DmlError`** - Found in: `dml.rs`, `error.rs`
+- **`DmlExecutor`** - Found in: `dml.rs`
+- **`DmlManager`** - Found in: `dml.rs`
+- **`DmlManagerRef`** - Found in: `dml.rs`
+- **`DropSubscriptions`** - Found in: `mod.rs`
+- **`DropSubscriptionsMutation`** - Found in: `mod.rs`
+- **`DummyExecutor`** - Found in: `mod.rs`, `utils.rs`
+- **`DynamicFilterExecutor`** - Found in: `mod.rs`, `dynamic_filter.rs`
+- **`data`** - Found in: `dml.rs`
+- **`data_chunk`** - Found in: `hop_window.rs`, `values.rs`, `dispatch.rs`, `batch_query.rs`, `hash_join.rs` (and 7 more)
+- **`data_stream`** - Found in: `stream_reader.rs`
+- **`data_stream_arm`** - Found in: `stream_reader.rs`
+- **`data_type`** - Found in: `dml.rs`, `merge.rs`, `mod.rs`, `hash_join.rs`, `troublemaker.rs` (and 5 more)
+- **`data_types`** - Found in: `hop_window.rs`, `merge.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `now.rs` (and 7 more)
+- **`datum_at`** - Found in: `batch_query.rs`, `hash_join.rs`, `dynamic_filter.rs`
+- **`datum_at_unchecked`** - Found in: `hash_join.rs`
+- **`datum_ref`** - Found in: `hash_join.rs`
+- **`db_name`** - Found in: `sink.rs`
+- **`dead_code`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`debug_assert`** - Found in: `hop_window.rs`
+- **`debug_assert_ne`** - Found in: `dynamic_filter.rs`
+- **`debug_assertions`** - Found in: `mod.rs`, `wrapper.rs`
+- **`debug_struct`** - Found in: `receiver.rs`, `lookup_union.rs`, `changelog.rs`, `dispatch.rs`, `hash_join.rs` (and 4 more)
+- **`deduped_pk_indices`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`default`** - Found in: `dml.rs`, `receiver.rs`, `merge.rs`, `values.rs`, `actor.rs` (and 7 more)
+- **`default_cmp`** - Found in: `mod.rs`, `hash_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`default_indices`** - Found in: `hop_window.rs`
+- **`degree_join_key_indices_l`** - Found in: `hash_join.rs`
+- **`degree_join_key_indices_r`** - Found in: `hash_join.rs`
+- **`degree_pk_indices_l`** - Found in: `hash_join.rs`
+- **`degree_pk_indices_r`** - Found in: `hash_join.rs`
+- **`degree_state_l`** - Found in: `hash_join.rs`
+- **`degree_state_r`** - Found in: `hash_join.rs`
+- **`degree_state_table`** - Found in: `hash_join.rs`
+- **`degree_state_table_l`** - Found in: `hash_join.rs`
+- **`degree_state_table_r`** - Found in: `hash_join.rs`
+- **`degree_table`** - Found in: `hash_join.rs`
+- **`degree_table_column_descs`** - Found in: `hash_join.rs`
+- **`delete`** - Found in: `temporal_join.rs`, `dynamic_filter.rs`, `sink.rs`
+- **`delete_chunks`** - Found in: `sink.rs`
+- **`delete_handle_degree`** - Found in: `hash_join.rs`
+- **`delete_row`** - Found in: `asof_join.rs`
+- **`delta_expression`** - Found in: `hash_join.rs`
+- **`deref`** - Found in: `merge.rs`, `dispatch.rs`
+- **`deref_mut`** - Found in: `merge.rs`, `dispatch.rs`
+- **`derive`** - Found in: `dml.rs`, `dispatch.rs`, `mod.rs`, `error.rs`, `temporal_join.rs` (and 4 more)
+- **`deserialize`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`disallowed_methods`** - Found in: `hash_join.rs`
+- **`dispatch`** - Found in: `dispatch.rs`
+- **`dispatch_barrier_batch`** - Found in: `dispatch.rs`
+- **`dispatch_barriers`** - Found in: `dispatch.rs`
+- **`dispatch_chunk`** - Found in: `dispatch.rs`
+- **`dispatch_data`** - Found in: `dispatch.rs`
+- **`dispatch_sink`** - Found in: `sink.rs`
+- **`dispatch_watermark`** - Found in: `dispatch.rs`
+- **`dispatcher_id`** - Found in: `dispatch.rs`
+- **`dispatcher_id_str`** - Found in: `dispatch.rs`
+- **`dispatcher_impl`** - Found in: `dispatch.rs`
+- **`dispatcher_update`** - Found in: `mod.rs`
+- **`dispatcher_updates`** - Found in: `dispatch.rs`
+- **`display`** - Found in: `hash_join.rs`
+- **`dist_key_indices`** - Found in: `dispatch.rs`
+- **`distribution_key`** - Found in: `watermark_filter.rs`
+- **`dml_executor`** - Found in: `dml.rs`
+- **`dml_manager`** - Found in: `dml.rs`
+- **`down_id`** - Found in: `dispatch.rs`
+- **`down_stream_pk`** - Found in: `sink.rs`
+- **`downstream_actor`** - Found in: `dispatch.rs`
+- **`downstream_actor_id`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `chain.rs`
+- **`downstream_actors`** - Found in: `dispatch.rs`
+- **`downstream_pk`** - Found in: `sink.rs`
+- **`downstreams`** - Found in: `mod.rs`
+- **`drain`** - Found in: `dml.rs`, `row_merge.rs`
+- **`drive_inputs`** - Found in: `lookup_union.rs`
+- **`drop`** - Found in: `barrier_recv.rs`, `actor.rs`, `now.rs`, `dynamic_filter.rs`, `sync_kv_log_store.rs` (and 1 more)
+- **`drop_either_future`** - Found in: `sync_kv_log_store.rs`
+- **`drop_stream`** - Found in: `actor.rs`
+- **`dropped_actors`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`
+- **`dummy_executor`** - Found in: `barrier_align.rs`
+- **`dynamic_filter`** - Found in: `mod.rs`, `dynamic_filter.rs`
+
+### E
+
+- **`End`** - Found in: `dml.rs`
+- **`EnumAsInner`** - Found in: `mod.rs`, `barrier_align.rs`
+- **`EnvFilter`** - Found in: `sync_kv_log_store.rs`
+- **`Epoch`** - Found in: `mod.rs`
+- **`EpochExt`** - Found in: `integration_tests.rs`
+- **`EpochPair`** - Found in: `actor.rs`, `mod.rs`, `hash_join.rs`, `asof_join.rs`
+- **`EqJoinArgs`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`Err`** - Found in: `barrier_recv.rs`, `subtask.rs`, `merge.rs`, `lookup_union.rs`, `actor.rs` (and 6 more)
+- **`Error`** - Found in: `mod.rs`
+- **`ErrorKind`** - Found in: `error.rs`
+- **`EstimateSize`** - Found in: `temporal_join.rs`, `sink.rs`
+- **`EstimatedVec`** - Found in: `sink.rs`
+- **`EvalErrorReport`** - Found in: `now.rs`
+- **`ExchangeChannelClosed`** - Found in: `merge.rs`, `error.rs`
+- **`ExchangeService`** - Found in: `merge.rs`
+- **`ExchangeServiceServer`** - Found in: `merge.rs`
+- **`Excluded`** - Found in: `dynamic_filter.rs`, `asof_join.rs`
+- **`Execute`** - Found in: `mod.rs`
+- **`Executor`** - Found in: `mod.rs`
+- **`ExecutorInfo`** - Found in: `merge.rs`, `mod.rs`, `wrapper.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs` (and 6 more)
+- **`ExecutorMessageStream`** - Found in: `stream_reader.rs`
+- **`ExpandExecutor`** - Found in: `mod.rs`, `expand.rs`
+- **`ExpandedActorMapping`** - Found in: `dispatch.rs`
+- **`ExprContext`** - Found in: `actor.rs`, `integration_tests.rs`
+- **`ExprError`** - Found in: `hop_window.rs`, `actor.rs`, `hash_join.rs`, `error.rs`
+- **`ExprResult`** - Found in: `watermark_filter.rs`
+- **`ExpressionBoxExt`** - Found in: `now.rs`, `watermark_filter.rs`
+- **`ExternalStorageTable`** - Found in: `mod.rs`
+- **`each_column`** - Found in: `dispatch.rs`
+- **`elapsed`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs` (and 3 more)
+- **`eliminate_adjacent_noop_update`** - Found in: `dispatch.rs`
+- **`empty_indices`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`enable_executor_row_count`** - Found in: `wrapper.rs`
+- **`enable_explain_analyze_stats`** - Found in: `wrapper.rs`
+- **`encode`** - Found in: `hash_join.rs`
+- **`encoded_len`** - Found in: `mod.rs`
+- **`encoded_pk`** - Found in: `hash_join.rs`
+- **`end`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`end_expr`** - Found in: `hop_window.rs`
+- **`end_of_stream`** - Found in: `dispatch.rs`
+- **`end_seq_id`** - Found in: `sync_kv_log_store.rs`
+- **`entry`** - Found in: `merge.rs`, `hash_join.rs`, `union.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`entry_count`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`entry_state`** - Found in: `hash_join.rs`
+- **`entry_state_count`** - Found in: `hash_join.rs`
+- **`entry_state_max_rows`** - Found in: `hash_join.rs`
+- **`enum_as_inner`** - Found in: `mod.rs`, `barrier_align.rs`
+- **`enumerate`** - Found in: `merge.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs`, `dynamic_filter.rs` (and 5 more)
+- **`epoch`** - Found in: `sync_kv_log_store.rs`
+- **`epoch_check`** - Found in: `wrapper.rs`
+- **`epoch_count`** - Found in: `sync_kv_log_store.rs`
+- **`epoch_notifier`** - Found in: `dml.rs`
+- **`epoch_pair`** - Found in: `sink.rs`
+- **`epoch_provide`** - Found in: `wrapper.rs`
+- **`eq_join_left`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`eq_join_oneside`** - Found in: `hash_join.rs`
+- **`eq_join_right`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`error`** - Found in: `subtask.rs`, `error.rs`
+- **`estimated_heap_size`** - Found in: `temporal_join.rs`
+- **`estimated_size`** - Found in: `sink.rs`
+- **`eval_error_report`** - Found in: `now.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`eval_infallible`** - Found in: `hop_window.rs`, `values.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `filter.rs` (and 2 more)
+- **`eval_result`** - Found in: `hash_join.rs`
+- **`eval_row`** - Found in: `hash_join.rs`
+- **`eval_row_infallible`** - Found in: `mod.rs`, `hash_join.rs`, `now.rs`
+- **`event_time_col_idx`** - Found in: `watermark_filter.rs`
+- **`events`** - Found in: `sync_kv_log_store.rs`
+- **`evict`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`evict_cache`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`exact_div`** - Found in: `hop_window.rs`
+- **`exactly_one`** - Found in: `receiver.rs`, `dispatch.rs`, `now.rs`
+- **`exchange_client_test_barrier`** - Found in: `merge.rs`
+- **`exchange_concurrent_dispatchers`** - Found in: `dispatch.rs`
+- **`exchange_service_server`** - Found in: `merge.rs`
+- **`exchange_svc`** - Found in: `merge.rs`
+- **`execute`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs` (and 30 more)
+- **`execute_consume_log`** - Found in: `sink.rs`
+- **`execute_inner`** - Found in: `dml.rs`, `hop_window.rs`, `merge.rs`, `lookup_union.rs`, `values.rs` (and 15 more)
+- **`execute_monitored`** - Found in: `sync_kv_log_store.rs`
+- **`execute_with_epoch`** - Found in: `mod.rs`, `batch_query.rs`, `wrapper.rs`, `rearranged_chain.rs`, `chain.rs`
+- **`execute_write_log`** - Found in: `sink.rs`
+- **`executor_error_ui_test_1`** - Found in: `error.rs`
+- **`executor_error_ui_test_2`** - Found in: `error.rs`
+- **`executor_id`** - Found in: `sink.rs`
+- **`executor_name`** - Found in: `actor.rs`, `barrier_align.rs`
+- **`executor_stats`** - Found in: `merge.rs`
+- **`existing`** - Found in: `mod.rs`
+- **`expect`** - Found in: `receiver.rs`, `dispatch.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs` (and 5 more)
+- **`expect_barrier`** - Found in: `dynamic_filter.rs`
+- **`expect_chunk`** - Found in: `dynamic_filter.rs`
+- **`expect_col`** - Found in: `dispatch.rs`
+- **`expect_first_barrier`** - Found in: `dml.rs`, `receiver.rs`, `merge.rs`, `mod.rs`, `prelude.rs` (and 6 more)
+- **`expect_first_barrier_from_aligned_stream`** - Found in: `mod.rs`, `hash_join.rs`, `prelude.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`expected_barrier`** - Found in: `temporal_join.rs`
+- **`expected_epoch`** - Found in: `hash_join.rs`
+- **`expr_context`** - Found in: `actor.rs`, `now.rs`, `integration_tests.rs`
+- **`expr_context_scope`** - Found in: `actor.rs`
+- **`expr_node`** - Found in: `now.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`extend`** - Found in: `dml.rs`, `merge.rs`, `dispatch.rs`, `union.rs`, `expand.rs`
+- **`extend_active`** - Found in: `merge.rs`
+- **`extra_partition_col_idx`** - Found in: `sink.rs`
+- **`extract_if`** - Found in: `dispatch.rs`
+
+### F
+
+- **`FIXME`** - Found in: `hash_join.rs`, `sync_kv_log_store.rs`
+- **`FakeExchangeService`** - Found in: `merge.rs`
+- **`FieldGeneratorImpl`** - Found in: `troublemaker.rs`
+- **`FilterExecutor`** - Found in: `mod.rs`, `filter.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`Fixed`** - Found in: `dml.rs`
+- **`FlushCurrentEpochOptions`** - Found in: `sink.rs`
+- **`FlushInfo`** - Found in: `sync_kv_log_store.rs`
+- **`FlushedChunkInfo`** - Found in: `sync_kv_log_store.rs`
+- **`FlushedItem`** - Found in: `sync_kv_log_store.rs`
+- **`FlushingChunk`** - Found in: `sync_kv_log_store.rs`
+- **`FnMut`** - Found in: `stream_reader.rs`
+- **`FnOnce`** - Found in: `mod.rs`
+- **`ForceAppendOnly`** - Found in: `sink.rs`
+- **`FragmentId`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `mod.rs`, `union.rs` (and 1 more)
+- **`FullOuter`** - Found in: `hash_join.rs`
+- **`FusedStream`** - Found in: `merge.rs`, `union.rs`
+- **`FutureExt`** - Found in: `receiver.rs`, `merge.rs`, `lookup_union.rs`, `actor.rs`, `dispatch.rs` (and 4 more)
+- **`FuturesUnordered`** - Found in: `merge.rs`, `union.rs`
+- **`fail_point`** - Found in: `actor.rs`
+- **`fetch_matched_rows_and_get_degree_table_ref`** - Found in: `hash_join.rs`
+- **`fetch_or_promote_keys`** - Found in: `temporal_join.rs`
+- **`field`** - Found in: `dispatch.rs`, `hash_join.rs`, `filter.rs`, `asof_join.rs`, `expand.rs`
+- **`field_gen`** - Found in: `troublemaker.rs`
+- **`field_generator`** - Found in: `troublemaker.rs`
+- **`field_generators`** - Found in: `troublemaker.rs`
+- **`fields`** - Found in: `hash_join.rs`, `asof_join.rs`, `row_merge.rs`
+- **`fill`** - Found in: `hash_join.rs`
+- **`filter`** - Found in: `merge.rs`, `filter.rs`, `sink.rs`, `watermark_filter.rs`
+- **`filter_condition`** - Found in: `dynamic_filter.rs`
+- **`filter_map`** - Found in: `hop_window.rs`, `mod.rs`, `hash_join.rs`, `temporal_join.rs`, `sink.rs`
+- **`filter_results`** - Found in: `dynamic_filter.rs`
+- **`find`** - Found in: `dispatch.rs`
+- **`find_dispatcher`** - Found in: `dispatch.rs`
+- **`finish`** - Found in: `receiver.rs`, `lookup_union.rs`, `values.rs`, `changelog.rs`, `dispatch.rs` (and 12 more)
+- **`finish_non_exhaustive`** - Found in: `dispatch.rs`
+- **`first`** - Found in: `hop_window.rs`, `dispatch.rs`
+- **`first_barrier`** - Found in: `sync_kv_log_store.rs`, `rearranged_chain.rs`, `watermark_filter.rs`
+- **`first_epoch`** - Found in: `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`first_key_sorted`** - Found in: `asof_join.rs`
+- **`first_message`** - Found in: `values.rs`
+- **`first_msg`** - Found in: `rearranged_chain.rs`
+- **`first_row`** - Found in: `now.rs`
+- **`first_write_epoch`** - Found in: `sync_kv_log_store.rs`
+- **`flat_map`** - Found in: `dispatch.rs`, `mod.rs`
+- **`flatten`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`, `dynamic_filter.rs`, `sink.rs` (and 2 more)
+- **`flush`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`flush_all_events`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `integration_tests.rs`
+- **`flush_buffers`** - Found in: `row_merge.rs`
+- **`flush_chunk`** - Found in: `sync_kv_log_store.rs`
+- **`flush_count`** - Found in: `sync_kv_log_store.rs`
+- **`flush_current_epoch`** - Found in: `sink.rs`
+- **`flush_data`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`flush_info`** - Found in: `sync_kv_log_store.rs`
+- **`flush_size`** - Found in: `sync_kv_log_store.rs`
+- **`flushed_buffer`** - Found in: `sync_kv_log_store.rs`
+- **`flushed_buffer_read_count`** - Found in: `sync_kv_log_store.rs`
+- **`flushed_buffer_read_metrics`** - Found in: `sync_kv_log_store.rs`
+- **`flushed_buffer_read_size`** - Found in: `sync_kv_log_store.rs`
+- **`flushed_chunk_future`** - Found in: `sync_kv_log_store.rs`
+- **`flushed_chunk_size`** - Found in: `sync_kv_log_store.rs`
+- **`flushed_count`** - Found in: `sync_kv_log_store.rs`
+- **`fmt`** - Found in: `receiver.rs`, `lookup_union.rs`, `changelog.rs`, `dispatch.rs`, `mod.rs` (and 6 more)
+- **`for`** - Found in: `dml.rs`, `merge.rs`, `values.rs`, `dispatch.rs`, `mod.rs` (and 13 more)
+- **`for_all_dispatcher_variants`** - Found in: `dispatch.rs`
+- **`for_await`** - Found in: `dml.rs`, `hop_window.rs`, `changelog.rs`, `batch_query.rs`, `hash_join.rs` (and 16 more)
+- **`for_each`** - Found in: `merge.rs`, `dispatch.rs`, `hash_join.rs`, `row_id_gen.rs`, `asof_join.rs`
+- **`for_test`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 14 more)
+- **`force_append_only`** - Found in: `sink.rs`
+- **`force_delete_only`** - Found in: `sink.rs`
+- **`force_peek`** - Found in: `temporal_join.rs`
+- **`format_desc`** - Found in: `sink.rs`
+- **`forward_exactly_once`** - Found in: `hash_join.rs`
+- **`forward_exactly_once_if_matched`** - Found in: `hash_join.rs`
+- **`forward_if_not_matched`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`fragment_id`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `dispatch.rs`, `hash_join.rs` (and 8 more)
+- **`fragment_id_str`** - Found in: `dispatch.rs`, `hash_join.rs`, `asof_join.rs`
+- **`fragment_ids`** - Found in: `mod.rs`
+- **`fragment_upstreams`** - Found in: `actor.rs`
+- **`from`** - Found in: `actor.rs`, `mod.rs`, `hash_join.rs`, `row_id_gen.rs`, `error.rs` (and 2 more)
+- **`from_bool_vec`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`from_cache`** - Found in: `hash_join.rs`
+- **`from_default_env`** - Found in: `sync_kv_log_store.rs`
+- **`from_iter`** - Found in: `values.rs`, `changelog.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs` (and 4 more)
+- **`from_millis`** - Found in: `merge.rs`, `now.rs`, `sync_kv_log_store.rs`, `barrier_align.rs`
+- **`from_minutes`** - Found in: `hop_window.rs`
+- **`from_nanos`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`from_parts`** - Found in: `values.rs`, `batch_query.rs`, `row_merge.rs`
+- **`from_pb_table`** - Found in: `watermark_filter.rs`
+- **`from_pretty`** - Found in: `dml.rs`, `hop_window.rs`, `lookup_union.rs`, `dispatch.rs`, `hash_join.rs` (and 13 more)
+- **`from_protobuf`** - Found in: `dispatch.rs`, `mod.rs`
+- **`from_protobuf_inner`** - Found in: `mod.rs`
+- **`from_rows`** - Found in: `now.rs`
+- **`from_secs`** - Found in: `merge.rs`, `now.rs`
+- **`from_table_catalog`** - Found in: `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`from_table_catalog_inconsistent_op`** - Found in: `watermark_filter.rs`
+- **`from_ymd_uncheck`** - Found in: `watermark_filter.rs`
+- **`front`** - Found in: `sync_kv_log_store.rs`
+- **`full_schema`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`func_return_error`** - Found in: `error.rs`
+- **`fuse`** - Found in: `lookup_union.rs`
+- **`futures_async_stream`** - Found in: `changelog.rs`, `batch_query.rs`, `nested_loop_temporal_join.rs`, `prelude.rs`, `temporal_join.rs` (and 3 more)
+
+### G
+
+- **`GenerateSeries`** - Found in: `now.rs`
+- **`GetDataRequest`** - Found in: `merge.rs`
+- **`GetDataResponse`** - Found in: `merge.rs`
+- **`GetDataStream`** - Found in: `merge.rs`
+- **`GetStreamRequest`** - Found in: `merge.rs`
+- **`GetStreamResponse`** - Found in: `merge.rs`
+- **`GetStreamStream`** - Found in: `merge.rs`
+- **`GlobalApproxPercentileExecutor`** - Found in: `mod.rs`
+- **`GreaterThan`** - Found in: `dynamic_filter.rs`
+- **`GreaterThanOrEqual`** - Found in: `dynamic_filter.rs`, `watermark_filter.rs`
+- **`gen_basic_table`** - Found in: `batch_query.rs`
+- **`gen_next_actor_id`** - Found in: `integration_tests.rs`
+- **`gen_pbtable`** - Found in: `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`gen_row_id_column_by_op`** - Found in: `row_id_gen.rs`
+- **`gen_test_log_store_table`** - Found in: `sync_kv_log_store.rs`
+- **`generate_agg_schema`** - Found in: `integration_tests.rs`
+- **`generate_datum`** - Found in: `troublemaker.rs`
+- **`get`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `dispatch.rs` (and 5 more)
+- **`get_by_indexed_pk`** - Found in: `asof_join.rs`
+- **`get_column`** - Found in: `mod.rs`
+- **`get_committed_watermark`** - Found in: `dynamic_filter.rs`
+- **`get_curr_epoch`** - Found in: `dml.rs`, `mod.rs`, `now.rs`
+- **`get_data`** - Found in: `merge.rs`
+- **`get_degree_state_mut_ref`** - Found in: `hash_join.rs`
+- **`get_encoded_len`** - Found in: `mod.rs`
+- **`get_epoch`** - Found in: `mod.rs`
+- **`get_first_by_inequality`** - Found in: `asof_join.rs`
+- **`get_from_one_row_table`** - Found in: `dynamic_filter.rs`
+- **`get_from_one_value_table`** - Found in: `now.rs`
+- **`get_global_max_watermark`** - Found in: `watermark_filter.rs`
+- **`get_hash_mapping`** - Found in: `dispatch.rs`
+- **`get_i2o_mapping`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`get_index`** - Found in: `mod.rs`
+- **`get_mut`** - Found in: `dml.rs`, `merge.rs`, `dispatch.rs`, `temporal_join.rs`, `stream_reader.rs`
+- **`get_passed_actors`** - Found in: `mod.rs`
+- **`get_range`** - Found in: `dynamic_filter.rs`
+- **`get_ref`** - Found in: `merge.rs`
+- **`get_row`** - Found in: `dynamic_filter.rs`, `watermark_filter.rs`
+- **`get_stream`** - Found in: `merge.rs`
+- **`get_stream_message_batch`** - Found in: `mod.rs`
+- **`get_type`** - Found in: `dispatch.rs`, `mod.rs`
+- **`get_val`** - Found in: `mod.rs`
+- **`get_vec`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`global_max_watermark`** - Found in: `watermark_filter.rs`
+- **`global_watermark_iter_futures`** - Found in: `watermark_filter.rs`
+- **`global_watermark_table`** - Found in: `watermark_filter.rs`
+- **`global_watermarks`** - Found in: `watermark_filter.rs`
+- **`greater_than`** - Found in: `hash_join.rs`, `filter.rs`
+
+### H
+
+- **`Hash`** - Found in: `dispatch.rs`
+- **`HashDataDispatcher`** - Found in: `dispatch.rs`
+- **`HashJoinExecutor`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`HashKey`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`HashMap`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `dispatch.rs`, `mod.rs` (and 3 more)
+- **`HashSet`** - Found in: `merge.rs`, `actor.rs`, `dispatch.rs`, `mod.rs`, `hash_join.rs` (and 2 more)
+- **`HashValueType`** - Found in: `asof_join.rs`
+- **`Hit`** - Found in: `hash_join.rs`
+- **`HopWindowExecutor`** - Found in: `hop_window.rs`, `mod.rs`
+- **`HummockEpoch`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`HummockReadEpoch`** - Found in: `batch_query.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`handle_chunk`** - Found in: `temporal_join.rs`
+- **`handle_match_row`** - Found in: `hash_join.rs`
+- **`handle_match_rows`** - Found in: `hash_join.rs`
+- **`handle_watermark`** - Found in: `merge.rs`, `hash_join.rs`, `union.rs`, `asof_join.rs`
+- **`handle_watermark_row`** - Found in: `watermark_filter.rs`
+- **`has_more_downstream_fragments`** - Found in: `mod.rs`
+- **`has_new_downstream_actor`** - Found in: `mod.rs`
+- **`hash_builder`** - Found in: `dispatch.rs`
+- **`hash_dispatcher`** - Found in: `dispatch.rs`
+- **`hash_eq_match`** - Found in: `asof_join.rs`
+- **`hash_join`** - Found in: `mod.rs`, `hash_join.rs`, `asof_join.rs`
+- **`hash_join_barrier_align`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`hash_join_entry_state_max_rows`** - Found in: `hash_join.rs`
+- **`hash_map`** - Found in: `temporal_join.rs`
+- **`hash_mapping`** - Found in: `dispatch.rs`
+- **`hash_util`** - Found in: `dispatch.rs`
+- **`hashjoin_chunk_builder`** - Found in: `hash_join.rs`
+- **`helper_make_local_actor`** - Found in: `receiver.rs`, `merge.rs`
+- **`high_join_amplification`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`high_join_amplification_threshold`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`hop_window`** - Found in: `mod.rs`
+
+### I
+
+- **`Included`** - Found in: `dynamic_filter.rs`, `asof_join.rs`
+- **`Inner`** - Found in: `troublemaker.rs`, `temporal_join.rs`
+- **`Input`** - Found in: `union.rs`
+- **`InputRefExpression`** - Found in: `now.rs`, `integration_tests.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`InstrumentAwait`** - Found in: `actor.rs`, `mod.rs`, `prelude.rs`
+- **`Int16`** - Found in: `values.rs`, `changelog.rs`
+- **`Int32`** - Found in: `values.rs`
+- **`Int64`** - Found in: `merge.rs`, `values.rs`, `hash_join.rs`, `union.rs`
+- **`IntGaugeExt`** - Found in: `actor.rs`
+- **`InternalMessage`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`IntervalTestExt`** - Found in: `hop_window.rs`, `now.rs`
+- **`IntoIter`** - Found in: `values.rs`
+- **`IntoIterator`** - Found in: `merge.rs`, `dispatch.rs`
+- **`InvalidParam`** - Found in: `hop_window.rs`
+- **`Item`** - Found in: `merge.rs`, `union.rs`, `stream_reader.rs`
+- **`id_str`** - Found in: `sync_kv_log_store.rs`
+- **`identity`** - Found in: `mod.rs`, `hash_join.rs`, `asof_join.rs`
+- **`idle_input`** - Found in: `watermark_filter.rs`
+- **`impl`** - Found in: `sync_kv_log_store.rs`
+- **`impl_dispatcher`** - Found in: `dispatch.rs`
+- **`in_mem`** - Found in: `sink.rs`
+- **`in_table`** - Found in: `dynamic_filter.rs`
+- **`inc`** - Found in: `actor.rs`, `temporal_join.rs`, `sync_kv_log_store.rs`
+- **`inc_by`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs` (and 4 more)
+- **`inc_epoch`** - Found in: `integration_tests.rs`
+- **`inc_guard`** - Found in: `actor.rs`
+- **`inequal_key`** - Found in: `asof_join.rs`
+- **`inequal_key_idx_l`** - Found in: `asof_join.rs`
+- **`inequal_key_idx_r`** - Found in: `asof_join.rs`
+- **`inequality_index`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`inequality_pairs`** - Found in: `hash_join.rs`
+- **`inequality_type`** - Found in: `asof_join.rs`
+- **`inequality_watermarks`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`info`** - Found in: `dispatch.rs`, `mod.rs`, `wrapper.rs`
+- **`info_span`** - Found in: `actor.rs`, `dispatch.rs`
+- **`information`** - Found in: `mod.rs`
+- **`init`** - Found in: `hash_join.rs`, `sync_kv_log_store.rs`, `asof_join.rs`, `sink.rs`
+- **`init_epoch`** - Found in: `now.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`init_logger`** - Found in: `sync_kv_log_store.rs`
+- **`initial_dispatch_num`** - Found in: `actor.rs`, `mod.rs`
+- **`initial_split_assignment`** - Found in: `mod.rs`
+- **`initial_upstream_actors`** - Found in: `actor.rs`
+- **`initial_write_epoch`** - Found in: `sync_kv_log_store.rs`
+- **`initial_write_state`** - Found in: `sync_kv_log_store.rs`
+- **`inject_barrier`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `integration_tests.rs`
+- **`inject_barrier_request`** - Found in: `actor.rs`
+- **`inline`** - Found in: `actor.rs`
+- **`inner`** - Found in: `mod.rs`, `hash_join.rs`, `error.rs`
+- **`input_columns`** - Found in: `sink.rs`
+- **`input_data_types`** - Found in: `sink.rs`
+- **`input_l`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`input_left`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`input_msg`** - Found in: `dml.rs`
+- **`input_num`** - Found in: `union.rs`
+- **`input_r`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`input_right`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`input_rx`** - Found in: `integration_tests.rs`
+- **`input_schema`** - Found in: `integration_tests.rs`
+- **`input_watermark`** - Found in: `hash_join.rs`
+- **`insane`** - Found in: `dispatch.rs`, `troublemaker.rs`
+- **`insert`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs`, `now.rs` (and 5 more)
+- **`insert_chunks`** - Found in: `sink.rs`
+- **`insert_handle_degree`** - Found in: `hash_join.rs`
+- **`insert_row`** - Found in: `asof_join.rs`
+- **`inspect_ok`** - Found in: `sink.rs`
+- **`instrument`** - Found in: `actor.rs`, `dispatch.rs`
+- **`instrument_await`** - Found in: `subtask.rs`, `values.rs`, `actor.rs`, `dispatch.rs`, `mod.rs` (and 4 more)
+- **`instrument_await_tree`** - Found in: `wrapper.rs`
+- **`int8`** - Found in: `hash_join.rs`
+- **`integration_tests`** - Found in: `mod.rs`
+- **`internal_message`** - Found in: `temporal_join.rs`
+- **`internal_messages_until_barrier`** - Found in: `temporal_join.rs`
+- **`into`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `values.rs` (and 12 more)
+- **`into_barrier`** - Found in: `mod.rs`
+- **`into_bool`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`into_boxed_slice`** - Found in: `troublemaker.rs`
+- **`into_chunk`** - Found in: `dml.rs`, `hop_window.rs`, `values.rs`, `row_id_gen.rs`, `filter.rs` (and 3 more)
+- **`into_compacted_chunks`** - Found in: `sink.rs`
+- **`into_data_stream_for_test`** - Found in: `stream_reader.rs`
+- **`into_dispatcher`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`into_executor`** - Found in: `dml.rs`, `hop_window.rs`, `merge.rs`, `lookup_union.rs`, `hash_join.rs` (and 9 more)
+- **`into_future`** - Found in: `merge.rs`, `union.rs`, `sync_kv_log_store.rs`
+- **`into_group_map`** - Found in: `mod.rs`
+- **`into_inner`** - Found in: `merge.rs`, `changelog.rs`, `now.rs`, `troublemaker.rs`, `row_id_gen.rs` (and 1 more)
+- **`into_iter`** - Found in: `hop_window.rs`, `merge.rs`, `lookup_union.rs`, `values.rs`, `dispatch.rs` (and 12 more)
+- **`into_owned_row`** - Found in: `batch_query.rs`, `troublemaker.rs`, `temporal_join.rs`, `dynamic_filter.rs`
+- **`into_pairs`** - Found in: `dispatch.rs`
+- **`into_parts`** - Found in: `hop_window.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `filter.rs`, `dynamic_filter.rs` (and 1 more)
+- **`into_ref`** - Found in: `values.rs`, `dispatch.rs`, `row_id_gen.rs`, `integration_tests.rs`, `expand.rs`
+- **`into_rows`** - Found in: `troublemaker.rs`
+- **`into_scalar_impl`** - Found in: `watermark_filter.rs`
+- **`into_stream`** - Found in: `dml.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `asof_join.rs` (and 1 more)
+- **`into_vec`** - Found in: `now.rs`, `troublemaker.rs`
+- **`into_watermark`** - Found in: `watermark_filter.rs`
+- **`into_write_chunk_future`** - Found in: `sync_kv_log_store.rs`
+- **`is_append_only`** - Found in: `hash_join.rs`, `integration_tests.rs`
+- **`is_as_of_left_outer`** - Found in: `asof_join.rs`
+- **`is_backfill_pause_on_startup`** - Found in: `mod.rs`
+- **`is_blackhole`** - Found in: `sink.rs`
+- **`is_checkpoint`** - Found in: `mod.rs`, `sync_kv_log_store.rs`, `sink.rs`, `watermark_filter.rs`
+- **`is_compacted`** - Found in: `hop_window.rs`
+- **`is_dirty`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`is_empty`** - Found in: `dml.rs`, `merge.rs`, `values.rs`, `dispatch.rs`, `mod.rs` (and 8 more)
+- **`is_err`** - Found in: `barrier_recv.rs`, `sink.rs`
+- **`is_hidden`** - Found in: `sink.rs`, `watermark_filter.rs`
+- **`is_insert`** - Found in: `dynamic_filter.rs`
+- **`is_left_semi_or_anti`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`is_lower`** - Found in: `dynamic_filter.rs`
+- **`is_lt`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`is_match_end`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`is_newly_added`** - Found in: `values.rs`, `mod.rs`, `rearranged_chain.rs`, `chain.rs`
+- **`is_none`** - Found in: `hop_window.rs`, `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs` (and 6 more)
+- **`is_ok`** - Found in: `actor.rs`
+- **`is_pause_on_startup`** - Found in: `dml.rs`, `values.rs`, `mod.rs`, `now.rs`, `sync_kv_log_store.rs` (and 2 more)
+- **`is_paused`** - Found in: `sink.rs`, `watermark_filter.rs`
+- **`is_replicated`** - Found in: `sync_kv_log_store.rs`
+- **`is_resume`** - Found in: `values.rs`, `mod.rs`
+- **`is_right_semi_or_anti`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`is_set`** - Found in: `dynamic_filter.rs`
+- **`is_sink_into_table`** - Found in: `sink.rs`
+- **`is_some`** - Found in: `hop_window.rs`, `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs` (and 5 more)
+- **`is_some_and`** - Found in: `mod.rs`, `hash_join.rs`
+- **`is_stop`** - Found in: `subtask.rs`, `merge.rs`, `actor.rs`, `mod.rs`, `filter.rs` (and 1 more)
+- **`is_subset`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`is_terminated`** - Found in: `merge.rs`, `union.rs`
+- **`is_with_stop_mutation`** - Found in: `mod.rs`
+- **`item_epoch`** - Found in: `sync_kv_log_store.rs`
+- **`iter`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs` (and 15 more)
+- **`iter_mut`** - Found in: `dispatch.rs`, `troublemaker.rs`, `sync_kv_log_store.rs`
+- **`iter_ones`** - Found in: `dispatch.rs`
+- **`iter_util`** - Found in: `values.rs`, `dispatch.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `troublemaker.rs` (and 5 more)
+- **`iter_vnodes`** - Found in: `row_id_gen.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`iter_with_prefix`** - Found in: `temporal_join.rs`
+- **`iter_with_vnode`** - Found in: `dynamic_filter.rs`
+
+### J
+
+- **`JoinChunkBuilder`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`JoinEntry`** - Found in: `temporal_join.rs`
+- **`JoinEntryState`** - Found in: `hash_join.rs`
+- **`JoinHashEntry`** - Found in: `hash_join.rs`
+- **`JoinHashMap`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`JoinHashMapPostCommit`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`JoinOp`** - Found in: `hash_join.rs`
+- **`JoinOpPrimitive`** - Found in: `hash_join.rs`
+- **`JoinParams`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`JoinRow`** - Found in: `hash_join.rs`
+- **`JoinSide`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`JoinStreamChunkBuilder`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`JoinType`** - Found in: `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`JoinTypePrimitive`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`join_actor_input_waiting_duration_ns`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_all`** - Found in: `lookup_union.rs`, `actor.rs`
+- **`join_cached_entry_count`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_chunk_builder`** - Found in: `asof_join.rs`
+- **`join_condition`** - Found in: `hash_join.rs`
+- **`join_condition_satisfied`** - Found in: `hash_join.rs`
+- **`join_entry`** - Found in: `temporal_join.rs`
+- **`join_handle`** - Found in: `merge.rs`
+- **`join_key`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`join_key_data_types`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`join_key_data_types_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_key_data_types_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_key_indices`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_keys`** - Found in: `temporal_join.rs`
+- **`join_match_duration_ns`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_matched_join_keys`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_matched_rows_cnt`** - Found in: `asof_join.rs`
+- **`join_matched_rows_metrics`** - Found in: `asof_join.rs`
+- **`join_type`** - Found in: `hash_join.rs`, `asof_join.rs`
+
+### K
+
+- **`KvLogStoreItem`** - Found in: `sync_kv_log_store.rs`
+- **`KvLogStoreReadMetrics`** - Found in: `sync_kv_log_store.rs`
+- **`KvSize`** - Found in: `temporal_join.rs`
+- **`keep_columns`** - Found in: `expand.rs`
+- **`key`** - Found in: `temporal_join.rs`
+- **`key_idx`** - Found in: `dispatch.rs`
+- **`key_indices`** - Found in: `dispatch.rs`
+- **`key_indices_mapping`** - Found in: `lookup.rs`
+- **`key_l`** - Found in: `dynamic_filter.rs`
+- **`key_required_larger`** - Found in: `hash_join.rs`
+- **`key_required_smaller`** - Found in: `hash_join.rs`
+- **`keyed_row`** - Found in: `batch_query.rs`
+- **`kind`** - Found in: `mod.rs`
+- **`kv_heap_size`** - Found in: `temporal_join.rs`
+- **`kv_log_store`** - Found in: `sync_kv_log_store.rs`
+
+### L
+
+- **`LabelGuardedIntCounter`** - Found in: `dispatch.rs`, `sync_kv_log_store.rs`
+- **`LabelGuardedIntGauge`** - Found in: `sync_kv_log_store.rs`, `sink.rs`
+- **`LabelGuardedMetric`** - Found in: `merge.rs`
+- **`LazyLock`** - Found in: `actor.rs`
+- **`Left`** - Found in: `dml.rs`, `lookup_union.rs`, `hash_join.rs`, `temporal_join.rs`, `dynamic_filter.rs` (and 6 more)
+- **`LeftAnti`** - Found in: `hash_join.rs`
+- **`LeftOuter`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`LeftOuterWithCond`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`LeftSemi`** - Found in: `hash_join.rs`
+- **`LessThan`** - Found in: `dynamic_filter.rs`
+- **`LessThanOrEqual`** - Found in: `dynamic_filter.rs`
+- **`LiteralExpression`** - Found in: `values.rs`, `now.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`Local`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`
+- **`LocalApproxPercentileExecutor`** - Found in: `mod.rs`
+- **`LocalBarrierManager`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `dispatch.rs`
+- **`LocalBarrierTestEnv`** - Found in: `receiver.rs`, `merge.rs`, `values.rs`, `dispatch.rs`, `integration_tests.rs` (and 1 more)
+- **`LocalInput`** - Found in: `receiver.rs`, `merge.rs`
+- **`LocalStateStore`** - Found in: `sync_kv_log_store.rs`
+- **`LogReader`** - Found in: `sink.rs`
+- **`LogReaderExt`** - Found in: `sink.rs`
+- **`LogReaderMetrics`** - Found in: `sink.rs`
+- **`LogSinker`** - Found in: `sink.rs`
+- **`LogStoreBufferItem`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreFactory`** - Found in: `sink.rs`
+- **`LogStoreItemMergeStream`** - Found in: `sync_kv_log_store.rs`
+- **`LogStorePostSealCurrentEpoch`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreReadState`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreReadStateStreamRangeStart`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreResult`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreRowSerde`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreStateWriteChunkFuture`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreVnodeProgress`** - Found in: `sync_kv_log_store.rs`
+- **`LogStoreWriteState`** - Found in: `sync_kv_log_store.rs`
+- **`LogSuppresser`** - Found in: `actor.rs`
+- **`LogWriter`** - Found in: `sink.rs`
+- **`LogWriterExt`** - Found in: `sink.rs`
+- **`LogWriterMetrics`** - Found in: `sink.rs`
+- **`LookupCache`** - Found in: `lookup.rs`
+- **`LookupExecutor`** - Found in: `lookup.rs`
+- **`LookupExecutorParams`** - Found in: `lookup.rs`
+- **`LookupUnionExecutor`** - Found in: `lookup_union.rs`, `mod.rs`
+- **`l_data_type`** - Found in: `dynamic_filter.rs`
+- **`l_non_null_fields`** - Found in: `hash_join.rs`
+- **`l_state_clean_columns`** - Found in: `hash_join.rs`
+- **`last`** - Found in: `integration_tests.rs`
+- **`last_barrier`** - Found in: `lookup.rs`
+- **`last_checkpoint_watermark`** - Found in: `watermark_filter.rs`
+- **`last_epoch`** - Found in: `actor.rs`
+- **`last_mem_val`** - Found in: `actor.rs`
+- **`last_rearranged_epoch`** - Found in: `rearranged_chain.rs`
+- **`last_res`** - Found in: `filter.rs`, `dynamic_filter.rs`
+- **`last_row`** - Found in: `now.rs`
+- **`last_timestamp`** - Found in: `now.rs`
+- **`last_vnode_when_update_delete`** - Found in: `dispatch.rs`
+- **`left_barrier_align_duration`** - Found in: `barrier_align.rs`
+- **`left_barrier_right_end_1`** - Found in: `barrier_align.rs`
+- **`left_barrier_right_end_2`** - Found in: `barrier_align.rs`
+- **`left_chunk`** - Found in: `temporal_join.rs`
+- **`left_idx`** - Found in: `asof_join.rs`
+- **`left_input_len`** - Found in: `hash_join.rs`
+- **`left_join_cached_entry_count`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`left_join_keys`** - Found in: `temporal_join.rs`
+- **`left_join_match_duration_ns`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`left_len`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`left_map`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`left_pk`** - Found in: `temporal_join.rs`
+- **`left_post_commit`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`left_row`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`left_start_time`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`left_stream_key_indices`** - Found in: `temporal_join.rs`
+- **`left_table`** - Found in: `dynamic_filter.rs`
+- **`left_time`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`left_to_output`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`left_val`** - Found in: `dynamic_filter.rs`
+- **`len`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `values.rs` (and 17 more)
+- **`less_than`** - Found in: `hash_join.rs`
+- **`let`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs` (and 20 more)
+- **`let_and_return`** - Found in: `wrapper.rs`
+- **`lhs_buffer`** - Found in: `row_merge.rs`
+- **`lhs_chunk`** - Found in: `row_merge.rs`
+- **`lhs_input`** - Found in: `row_merge.rs`
+- **`lhs_mapping`** - Found in: `row_merge.rs`
+- **`lhs_row`** - Found in: `row_merge.rs`
+- **`load`** - Found in: `merge.rs`, `actor.rs`
+- **`local_barrier_manager`** - Found in: `receiver.rs`, `merge.rs`, `values.rs`, `dispatch.rs`, `integration_tests.rs` (and 1 more)
+- **`local_state_store`** - Found in: `sync_kv_log_store.rs`
+- **`local_stats_alloc`** - Found in: `temporal_join.rs`
+- **`local_watermark_iter_futures`** - Found in: `watermark_filter.rs`
+- **`local_watermarks`** - Found in: `watermark_filter.rs`
+- **`lock`** - Found in: `integration_tests.rs`
+- **`log_reader`** - Found in: `sink.rs`
+- **`log_sinker`** - Found in: `sink.rs`
+- **`log_store`** - Found in: `sync_kv_log_store.rs`, `sink.rs`
+- **`log_store_executor`** - Found in: `sync_kv_log_store.rs`
+- **`log_store_factory`** - Found in: `sink.rs`
+- **`log_store_first_write_epoch`** - Found in: `sink.rs`
+- **`log_store_impl`** - Found in: `sync_kv_log_store.rs`, `sink.rs`
+- **`log_store_latest_read_epoch`** - Found in: `sink.rs`
+- **`log_store_latest_write_epoch`** - Found in: `sink.rs`
+- **`log_store_read_bytes`** - Found in: `sink.rs`
+- **`log_store_read_rows`** - Found in: `sink.rs`
+- **`log_store_reader_wait_new_future_duration_ns`** - Found in: `sink.rs`
+- **`log_store_stream`** - Found in: `sync_kv_log_store.rs`
+- **`log_store_write_rows`** - Found in: `sink.rs`
+- **`log_writer`** - Found in: `sink.rs`
+- **`log_writer_metrics`** - Found in: `sink.rs`
+- **`logical_window_end_col_idx`** - Found in: `hop_window.rs`
+- **`logical_window_start_col_idx`** - Found in: `hop_window.rs`
+- **`long_running`** - Found in: `sink.rs`
+- **`lookup`** - Found in: `lookup.rs`
+- **`lookup_cache`** - Found in: `lookup.rs`
+- **`lookup_union`** - Found in: `lookup_union.rs`, `mod.rs`
+- **`lower_bound_by_inequality`** - Found in: `asof_join.rs`
+- **`lower_bound_key`** - Found in: `asof_join.rs`
+
+### M
+
+- **`ManagedLruCache`** - Found in: `temporal_join.rs`
+- **`MaterializeExecutor`** - Found in: `mod.rs`
+- **`MemoryStateStore`** - Found in: `hash_join.rs`, `now.rs`, `integration_tests.rs`, `dynamic_filter.rs`, `sync_kv_log_store.rs` (and 2 more)
+- **`Merge`** - Found in: `merge.rs`
+- **`MergeExecutor`** - Found in: `merge.rs`, `mod.rs`, `integration_tests.rs`
+- **`MergeExecutorInput`** - Found in: `merge.rs`, `mod.rs`
+- **`MergeExecutorUpstream`** - Found in: `merge.rs`, `mod.rs`
+- **`MergeUpdate`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`
+- **`Message`** - Found in: `mod.rs`
+- **`MessageBatch`** - Found in: `dispatch.rs`, `mod.rs`
+- **`MessageBatchInner`** - Found in: `mod.rs`
+- **`MessageInner`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`MessageSender`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`MessageStream`** - Found in: `mod.rs`, `wrapper.rs`, `prelude.rs`, `temporal_join.rs`, `rearranged_chain.rs` (and 1 more)
+- **`MessageStreamInner`** - Found in: `mod.rs`
+- **`MessageStreamItem`** - Found in: `subtask.rs`, `mod.rs`, `prelude.rs`, `union.rs`
+- **`MessageStreamItemInner`** - Found in: `mod.rs`
+- **`MetaClient`** - Found in: `actor.rs`
+- **`MetricLevel`** - Found in: `merge.rs`
+- **`MetricsInfo`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`MockConsumer`** - Found in: `integration_tests.rs`
+- **`MockSource`** - Found in: `dml.rs`, `hop_window.rs`, `lookup_union.rs`, `hash_join.rs`, `row_id_gen.rs` (and 8 more)
+- **`ModeVars`** - Found in: `now.rs`
+- **`MonitoredRateLimiter`** - Found in: `dml.rs`
+- **`MultiMap`** - Found in: `hash_join.rs`, `integration_tests.rs`, `asof_join.rs`
+- **`Mutation`** - Found in: `mod.rs`
+- **`MySql`** - Found in: `sync_kv_log_store.rs`
+- **`macro_rules`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs`, `watermark_filter.rs` (and 1 more)
+- **`make_actor`** - Found in: `integration_tests.rs`
+- **`make_hop_window_expression`** - Found in: `hop_window.rs`
+- **`make_some_trouble`** - Found in: `troublemaker.rs`
+- **`map`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `merge.rs`, `lookup_union.rs` (and 18 more)
+- **`map_err`** - Found in: `dml.rs`, `error.rs`, `sync_kv_log_store.rs`, `rearranged_chain.rs`, `sink.rs` (and 1 more)
+- **`map_mutation`** - Found in: `merge.rs`, `mod.rs`
+- **`map_ok`** - Found in: `batch_query.rs`, `sink.rs`, `stream_reader.rs`
+- **`map_or`** - Found in: `actor.rs`, `watermark_filter.rs`
+- **`map_or_else`** - Found in: `asof_join.rs`
+- **`match`** - Found in: `now.rs`, `filter.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`match_degree_state`** - Found in: `hash_join.rs`
+- **`match_degree_table`** - Found in: `hash_join.rs`
+- **`match_end`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`match_order_key_indices`** - Found in: `hash_join.rs`
+- **`match_row`** - Found in: `hash_join.rs`
+- **`match_rows`** - Found in: `hash_join.rs`
+- **`match_table_id`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`matched_count`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`matched_row`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`matched_row_by_inequality`** - Found in: `asof_join.rs`
+- **`matched_row_cache_ref`** - Found in: `hash_join.rs`
+- **`matched_row_ref`** - Found in: `hash_join.rs`
+- **`matched_rows`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`matched_rows_len`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`matched_rows_to_clean`** - Found in: `hash_join.rs`
+- **`matched_start_pos`** - Found in: `hash_join.rs`
+- **`max_barrier_batch_size`** - Found in: `dispatch.rs`
+- **`max_barrier_count_per_batch`** - Found in: `dispatch.rs`
+- **`max_buffer_size`** - Found in: `sync_kv_log_store.rs`
+- **`max_by`** - Found in: `watermark_filter.rs`
+- **`max_chunk`** - Found in: `sync_kv_log_store.rs`
+- **`max_chunk_size`** - Found in: `now.rs`, `sync_kv_log_store.rs`
+- **`max_peek_attempts`** - Found in: `dispatch.rs`
+- **`max_permits`** - Found in: `dml.rs`
+- **`max_size`** - Found in: `sync_kv_log_store.rs`
+- **`max_watermark`** - Found in: `watermark_filter.rs`
+- **`mem_state`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`mem_state_l`** - Found in: `dynamic_filter.rs`
+- **`mem_state_r`** - Found in: `dynamic_filter.rs`
+- **`mem_store`** - Found in: `dynamic_filter.rs`
+- **`mem_usage`** - Found in: `actor.rs`
+- **`memo_row`** - Found in: `temporal_join.rs`
+- **`memo_rows_to_delete`** - Found in: `temporal_join.rs`
+- **`memo_table`** - Found in: `temporal_join.rs`
+- **`memo_table_lookup_prefix`** - Found in: `temporal_join.rs`
+- **`merge`** - Found in: `union.rs`
+- **`merge_barrier_align_duration`** - Found in: `merge.rs`
+- **`merge_chunk_row`** - Found in: `sink.rs`
+- **`merge_update`** - Found in: `mod.rs`
+- **`merge_updates`** - Found in: `receiver.rs`, `merge.rs`
+- **`merged_rows`** - Found in: `row_merge.rs`
+- **`message_stream`** - Found in: `stream_reader.rs`
+- **`message_stream_arm`** - Found in: `stream_reader.rs`
+- **`messages`** - Found in: `mod.rs`, `stream_reader.rs`
+- **`met_delete_before`** - Found in: `troublemaker.rs`
+- **`meta_client`** - Found in: `actor.rs`, `sink.rs`
+- **`metrics_info`** - Found in: `temporal_join.rs`
+- **`min`** - Found in: `values.rs`, `dispatch.rs`
+- **`mode_vars`** - Found in: `now.rs`
+- **`monitor_dispatcher`** - Found in: `dispatch.rs`
+- **`monitored`** - Found in: `dml.rs`, `sink.rs`
+- **`must_match`** - Found in: `sync_kv_log_store.rs`
+- **`must_use`** - Found in: `mod.rs`, `temporal_join.rs`
+- **`mut`** - Found in: `mod.rs`, `temporal_join.rs`, `rearranged_chain.rs`
+- **`mutation_from_pb`** - Found in: `mod.rs`
+- **`mv_table_id`** - Found in: `actor.rs`, `mod.rs`
+- **`mview_definition`** - Found in: `actor.rs`
+
+### N
+
+- **`NOTE`** - Found in: `hash_join.rs`, `sink.rs`, `row_merge.rs`, `watermark_filter.rs`
+- **`NestedLoopTemporalJoinExecutor`** - Found in: `mod.rs`, `nested_loop_temporal_join.rs`
+- **`NeverMatch`** - Found in: `hash_join.rs`
+- **`NewLocalOptions`** - Found in: `sync_kv_log_store.rs`
+- **`NewOutputRequest`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`
+- **`NoOpExecutor`** - Found in: `no_op.rs`, `mod.rs`
+- **`NoShuffle`** - Found in: `dispatch.rs`
+- **`NoWait`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`NonStrictExpression`** - Found in: `hop_window.rs`, `values.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs` (and 6 more)
+- **`NonZeroUsize`** - Found in: `hop_window.rs`
+- **`NotImplemented`** - Found in: `error.rs`
+- **`Note`** - Found in: `dml.rs`
+- **`NowExecutor`** - Found in: `now.rs`
+- **`NowMode`** - Found in: `now.rs`
+- **`NullBitmap`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`NumericOutOfRange`** - Found in: `hash_join.rs`
+- **`name_not_found`** - Found in: `actor.rs`
+- **`need_advance_delete`** - Found in: `sink.rs`
+- **`need_degree_table`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`need_degree_table_l`** - Found in: `hash_join.rs`
+- **`need_degree_table_r`** - Found in: `hash_join.rs`
+- **`need_left_degree`** - Found in: `hash_join.rs`
+- **`need_offset`** - Found in: `hash_join.rs`
+- **`need_op`** - Found in: `changelog.rs`
+- **`need_right_degree`** - Found in: `hash_join.rs`
+- **`need_state_clean`** - Found in: `hash_join.rs`
+- **`need_update_global_max_watermark`** - Found in: `watermark_filter.rs`
+- **`nested_loop_temporal_join`** - Found in: `mod.rs`
+- **`new`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs` (and 30 more)
+- **`new_actor_input_metrics`** - Found in: `receiver.rs`, `merge.rs`
+- **`new_barrier`** - Found in: `receiver.rs`, `merge.rs`
+- **`new_boxed_simple_agg_executor`** - Found in: `integration_tests.rs`
+- **`new_chunk`** - Found in: `changelog.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `filter.rs`, `dynamic_filter.rs`
+- **`new_chunk_size`** - Found in: `sync_kv_log_store.rs`
+- **`new_col_idx`** - Found in: `mod.rs`
+- **`new_cols`** - Found in: `hop_window.rs`
+- **`new_dispatchers`** - Found in: `dispatch.rs`
+- **`new_dummy`** - Found in: `values.rs`
+- **`new_generator`** - Found in: `row_id_gen.rs`
+- **`new_inner`** - Found in: `dispatch.rs`, `stream_reader.rs`
+- **`new_input`** - Found in: `receiver.rs`, `merge.rs`
+- **`new_local`** - Found in: `sync_kv_log_store.rs`
+- **`new_log_sinker`** - Found in: `sink.rs`
+- **`new_log_store_state`** - Found in: `sync_kv_log_store.rs`
+- **`new_ops`** - Found in: `changelog.rs`, `dispatch.rs`, `filter.rs`, `dynamic_filter.rs`
+- **`new_output_request_rx`** - Found in: `dispatch.rs`
+- **`new_output_request_tx`** - Found in: `dispatch.rs`
+- **`new_partial`** - Found in: `watermark_filter.rs`
+- **`new_rate_limit`** - Found in: `dml.rs`, `sink.rs`
+- **`new_row`** - Found in: `hash_join.rs`, `troublemaker.rs`
+- **`new_select_receiver`** - Found in: `merge.rs`
+- **`new_seq_id`** - Found in: `sync_kv_log_store.rs`
+- **`new_simple`** - Found in: `dispatch.rs`
+- **`new_sink_exec_metrics`** - Found in: `sink.rs`
+- **`new_span`** - Found in: `actor.rs`
+- **`new_stream_chunk`** - Found in: `dispatch.rs`
+- **`new_temporal_join_metrics`** - Found in: `temporal_join.rs`
+- **`new_test_barrier`** - Found in: `barrier_recv.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs`, `values.rs` (and 9 more)
+- **`new_test_epoch`** - Found in: `mod.rs`, `hash_join.rs`
+- **`new_timestamp`** - Found in: `now.rs`
+- **`new_upstream`** - Found in: `receiver.rs`
+- **`new_upstream_fragment_id`** - Found in: `receiver.rs`, `merge.rs`
+- **`new_upstreams`** - Found in: `merge.rs`
+- **`new_vis`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`new_visibility`** - Found in: `filter.rs`, `dynamic_filter.rs`
+- **`new_vnode`** - Found in: `sink.rs`
+- **`new_vnode_bitmap`** - Found in: `sync_kv_log_store.rs`, `sink.rs`
+- **`new_with_cache_size`** - Found in: `hash_join.rs`
+- **`newtype`** - Found in: `error.rs`
+- **`next`** - Found in: `dml.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 20 more)
+- **`next_actor_id`** - Found in: `integration_tests.rs`
+- **`next_chunk`** - Found in: `sync_kv_log_store.rs`
+- **`next_chunk_id`** - Found in: `sync_kv_log_store.rs`
+- **`next_epoch`** - Found in: `sync_kv_log_store.rs`
+- **`next_event`** - Found in: `sync_kv_log_store.rs`
+- **`next_inequality_key`** - Found in: `asof_join.rs`
+- **`next_row`** - Found in: `now.rs`, `temporal_join.rs`
+- **`next_unwrap_pending`** - Found in: `barrier_recv.rs`, `hash_join.rs`, `now.rs`, `asof_join.rs`
+- **`next_unwrap_ready`** - Found in: `barrier_recv.rs`
+- **`next_unwrap_ready_barrier`** - Found in: `barrier_recv.rs`, `values.rs`, `hash_join.rs`, `now.rs`, `dynamic_filter.rs` (and 1 more)
+- **`next_unwrap_ready_chunk`** - Found in: `hash_join.rs`, `now.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`next_unwrap_ready_watermark`** - Found in: `hash_join.rs`, `now.rs`
+- **`no_op`** - Found in: `mod.rs`
+- **`no_shuffle_backfill`** - Found in: `mod.rs`
+- **`non_null_fields`** - Found in: `hash_join.rs`
+- **`none`** - Found in: `mod.rs`
+- **`not`** - Found in: `wrapper.rs`
+- **`not_match_end`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`now`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs` (and 3 more)
+- **`now_executor`** - Found in: `now.rs`
+- **`now_or_never`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `stream_reader.rs`
+- **`null_bitmap`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`null_matched`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`null_safe`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`num_outputs`** - Found in: `dispatch.rs`
+
+### O
+
+- **`OpConsistencyLevel`** - Found in: `sync_kv_log_store.rs`
+- **`OrderType`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`OwnedRow`** - Found in: `mod.rs`, `hash_join.rs`, `now.rs`, `troublemaker.rs`, `prelude.rs` (and 3 more)
+- **`observe`** - Found in: `merge.rs`, `dispatch.rs`, `hash_join.rs`, `asof_join.rs`
+- **`ok_or_else`** - Found in: `hop_window.rs`, `dispatch.rs`, `sync_kv_log_store.rs`, `sink.rs`
+- **`old_rate_limit`** - Found in: `dml.rs`
+- **`old_row`** - Found in: `troublemaker.rs`, `dynamic_filter.rs`
+- **`old_simple`** - Found in: `dispatch.rs`
+- **`old_value`** - Found in: `actor.rs`
+- **`on_compute_error`** - Found in: `actor.rs`, `hash_join.rs`
+- **`once`** - Found in: `barrier_recv.rs`, `now.rs`, `dynamic_filter.rs`, `watermark_filter.rs`, `stream_reader.rs`
+- **`one_row`** - Found in: `dispatch.rs`
+- **`one_row_chunk`** - Found in: `values.rs`
+- **`ones`** - Found in: `row_id_gen.rs`, `sync_kv_log_store.rs`, `watermark_filter.rs`
+- **`only`** - Found in: `stream_reader.rs`
+- **`op_consistency_level`** - Found in: `sync_kv_log_store.rs`
+- **`ops`** - Found in: `merge.rs`, `dispatch.rs`, `temporal_join.rs`, `expand.rs`
+- **`ops_array`** - Found in: `changelog.rs`
+- **`or_else`** - Found in: `mod.rs`
+- **`or_insert_with`** - Found in: `merge.rs`, `hash_join.rs`, `union.rs`, `asof_join.rs`
+- **`order_type`** - Found in: `watermark_filter.rs`
+- **`order_types`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`original_output_data_types`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`other_vnodes_bitmap`** - Found in: `watermark_filter.rs`
+- **`out_end_idx`** - Found in: `hop_window.rs`
+- **`out_idx`** - Found in: `hop_window.rs`
+- **`out_index`** - Found in: `row_merge.rs`
+- **`out_start_idx`** - Found in: `hop_window.rs`
+- **`out_window_end_col_idx`** - Found in: `hop_window.rs`
+- **`out_window_start_col_idx`** - Found in: `hop_window.rs`
+- **`output_chunk`** - Found in: `watermark_filter.rs`
+- **`output_cols`** - Found in: `dispatch.rs`
+- **`output_columns`** - Found in: `temporal_join.rs`
+- **`output_idx`** - Found in: `dispatch.rs`, `hash_join.rs`, `asof_join.rs`
+- **`output_indices`** - Found in: `hop_window.rs`, `dispatch.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs` (and 2 more)
+- **`output_ops`** - Found in: `dispatch.rs`
+- **`output_requests`** - Found in: `receiver.rs`, `merge.rs`
+- **`output_rx_vecs`** - Found in: `dispatch.rs`
+- **`output_tx_vecs`** - Found in: `dispatch.rs`
+- **`output_watermark`** - Found in: `hash_join.rs`
+- **`output_watermark_col_idx`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`over_window`** - Found in: `mod.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `mod.rs`, `barrier_align.rs`
+- **`PartialOrd`** - Found in: `mod.rs`
+- **`Pause`** - Found in: `mod.rs`
+- **`PauseMutation`** - Found in: `mod.rs`
+- **`PbAddMutation`** - Found in: `mod.rs`
+- **`PbBarrier`** - Found in: `mod.rs`
+- **`PbBarrierMutation`** - Found in: `mod.rs`
+- **`PbColumnCatalog`** - Found in: `watermark_filter.rs`
+- **`PbDispatcher`** - Found in: `dispatch.rs`, `mod.rs`
+- **`PbDispatcherUpdate`** - Found in: `dispatch.rs`
+- **`PbEpoch`** - Found in: `mod.rs`
+- **`PbExprNodeType`** - Found in: `dynamic_filter.rs`
+- **`PbExprType`** - Found in: `now.rs`
+- **`PbFieldNotFound`** - Found in: `error.rs`
+- **`PbInputRef`** - Found in: `mod.rs`
+- **`PbMutation`** - Found in: `mod.rs`
+- **`PbPermits`** - Found in: `merge.rs`
+- **`PbStreamMessageBatch`** - Found in: `merge.rs`, `mod.rs`
+- **`PbType`** - Found in: `now.rs`
+- **`PbUpdateMutation`** - Found in: `mod.rs`
+- **`PbWatermark`** - Found in: `mod.rs`
+- **`PersistedStream`** - Found in: `sync_kv_log_store.rs`
+- **`PhantomBarrier`** - Found in: `rearranged_chain.rs`
+- **`Phase1Evaluation`** - Found in: `temporal_join.rs`
+- **`PkDataTypes`** - Found in: `mod.rs`, `prelude.rs`
+- **`PkIndices`** - Found in: `mod.rs`, `prelude.rs`, `integration_tests.rs`, `filter.rs`, `expand.rs` (and 2 more)
+- **`PkIndicesRef`** - Found in: `mod.rs`, `prelude.rs`
+- **`PollNext`** - Found in: `temporal_join.rs`, `rearranged_chain.rs`, `stream_reader.rs`
+- **`PrefetchOptions`** - Found in: `batch_query.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`
+- **`PrimitiveArray`** - Found in: `row_id_gen.rs`
+- **`ProjectExecutor`** - Found in: `integration_tests.rs`
+- **`params_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`params_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`parse`** - Found in: `merge.rs`, `now.rs`
+- **`partial_cmp`** - Found in: `mod.rs`
+- **`passed_actors`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`
+- **`passed_bitmap`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`pause`** - Found in: `sink.rs`
+- **`pause_duration_ms`** - Found in: `sync_kv_log_store.rs`
+- **`pause_duration_ns`** - Found in: `sync_kv_log_store.rs`
+- **`pause_mutation`** - Found in: `now.rs`
+- **`pause_stream`** - Found in: `dml.rs`, `sync_kv_log_store.rs`, `stream_reader.rs`
+- **`paused`** - Found in: `sync_kv_log_store.rs`
+- **`paused_on_startup`** - Found in: `values.rs`
+- **`peek`** - Found in: `dispatch.rs`, `temporal_join.rs`, `sync_kv_log_store.rs`
+- **`peek_more_barrier`** - Found in: `dispatch.rs`
+- **`peekable`** - Found in: `dispatch.rs`, `sync_kv_log_store.rs`
+- **`pending`** - Found in: `sync_kv_log_store.rs`, `utils.rs`
+- **`pending_items`** - Found in: `merge.rs`
+- **`pending_new_output_requests`** - Found in: `dispatch.rs`
+- **`persistent_log`** - Found in: `sync_kv_log_store.rs`
+- **`persistent_log_read_count`** - Found in: `sync_kv_log_store.rs`
+- **`persistent_log_read_metrics`** - Found in: `sync_kv_log_store.rs`
+- **`persistent_log_read_size`** - Found in: `sync_kv_log_store.rs`
+- **`phantom_from`** - Found in: `rearranged_chain.rs`
+- **`phantom_into`** - Found in: `rearranged_chain.rs`
+- **`phase1_handle_chunk`** - Found in: `nested_loop_temporal_join.rs`
+- **`pin`** - Found in: `actor.rs`, `sync_kv_log_store.rs`
+- **`pin_mut`** - Found in: `barrier_recv.rs`, `receiver.rs`, `merge.rs`, `dispatch.rs`, `batch_query.rs` (and 9 more)
+- **`pin_project`** - Found in: `union.rs`
+- **`pk_contained_in_jk_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`pk_contained_in_jk_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`pk_id`** - Found in: `hash_join.rs`
+- **`pk_indices`** - Found in: `dml.rs`, `hop_window.rs`, `values.rs`, `mod.rs`, `hash_join.rs` (and 8 more)
+- **`pk_info`** - Found in: `sync_kv_log_store.rs`
+- **`pk_prefix`** - Found in: `temporal_join.rs`
+- **`plan_common`** - Found in: `actor.rs`, `integration_tests.rs`, `watermark_filter.rs`
+- **`poll`** - Found in: `sync_kv_log_store.rs`
+- **`poll_next`** - Found in: `merge.rs`, `union.rs`, `stream_reader.rs`
+- **`poll_next_unpin`** - Found in: `merge.rs`, `stream_reader.rs`
+- **`pop`** - Found in: `receiver.rs`, `merge.rs`
+- **`pop_front`** - Found in: `merge.rs`, `sync_kv_log_store.rs`
+- **`position`** - Found in: `hop_window.rs`, `mod.rs`
+- **`positions`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`post_commit`** - Found in: `temporal_join.rs`, `watermark_filter.rs`
+- **`post_flush`** - Found in: `sink.rs`
+- **`post_mutate_dispatchers`** - Found in: `dispatch.rs`
+- **`post_seal`** - Found in: `sync_kv_log_store.rs`
+- **`post_update_dispatcher`** - Found in: `dispatch.rs`
+- **`post_yield_barrier`** - Found in: `hash_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `sync_kv_log_store.rs`, `asof_join.rs` (and 2 more)
+- **`pre_mutate_dispatchers`** - Found in: `dispatch.rs`
+- **`pre_update_dispatcher`** - Found in: `dispatch.rs`
+- **`pred_output`** - Found in: `filter.rs`, `watermark_filter.rs`
+- **`prefer_left`** - Found in: `barrier_align.rs`
+- **`prefetch_for_large_range_scan`** - Found in: `batch_query.rs`, `nested_loop_temporal_join.rs`
+- **`prefetch_for_small_range_scan`** - Found in: `dynamic_filter.rs`
+- **`prefix`** - Found in: `temporal_join.rs`
+- **`pretty_assertions`** - Found in: `hash_join.rs`, `sync_kv_log_store.rs`
+- **`prev_end_seq_id`** - Found in: `sync_kv_log_store.rs`
+- **`prev_epoch`** - Found in: `merge.rs`, `actor.rs`, `mod.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs` (and 2 more)
+- **`prev_epoch_value`** - Found in: `dynamic_filter.rs`
+- **`prev_inequality_key`** - Found in: `asof_join.rs`
+- **`prev_start_seq_id`** - Found in: `sync_kv_log_store.rs`
+- **`prev_vnodes`** - Found in: `temporal_join.rs`
+- **`previous_vnode_bitmap`** - Found in: `watermark_filter.rs`
+- **`probe_non_null_requirement_satisfied`** - Found in: `hash_join.rs`
+- **`process_dispatcher_msg`** - Found in: `receiver.rs`, `merge.rs`
+- **`process_msg`** - Found in: `sink.rs`
+- **`processed_input`** - Found in: `sink.rs`
+- **`processed_rows`** - Found in: `rearranged_chain.rs`
+- **`project`** - Found in: `dispatch.rs`, `union.rs`, `temporal_join.rs`, `sink.rs`
+- **`projected_flushed_chunk_size`** - Found in: `sync_kv_log_store.rs`
+- **`prost_stream_chunk`** - Found in: `mod.rs`
+- **`pub`** - Found in: `merge.rs`, `dispatch.rs`, `mod.rs`, `temporal_join.rs`, `filter.rs` (and 2 more)
+- **`push`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs` (and 14 more)
+- **`push_back`** - Found in: `merge.rs`, `sync_kv_log_store.rs`
+- **`push_barrier`** - Found in: `dml.rs`, `hash_join.rs`, `row_id_gen.rs`, `dynamic_filter.rs`, `sync_kv_log_store.rs` (and 2 more)
+- **`push_chunk`** - Found in: `dml.rs`, `hash_join.rs`, `row_id_gen.rs`, `dynamic_filter.rs`, `sync_kv_log_store.rs` (and 2 more)
+- **`push_int64_watermark`** - Found in: `hash_join.rs`, `dynamic_filter.rs`
+- **`push_watermark`** - Found in: `hash_join.rs`
+- **`put`** - Found in: `temporal_join.rs`
+
+### R
+
+- **`RandomVariableLength`** - Found in: `troublemaker.rs`
+- **`RateLimit`** - Found in: `dml.rs`, `mod.rs`, `sink.rs`
+- **`RateLimiter`** - Found in: `dml.rs`
+- **`ReadFlushedChunkFuture`** - Found in: `sync_kv_log_store.rs`
+- **`ReadFuture`** - Found in: `sync_kv_log_store.rs`
+- **`ReaderArm`** - Found in: `stream_reader.rs`
+- **`ReadingFlushedChunk`** - Found in: `sync_kv_log_store.rs`
+- **`ReadingPersistedStream`** - Found in: `sync_kv_log_store.rs`
+- **`Ready`** - Found in: `merge.rs`
+- **`RearrangedBarrier`** - Found in: `rearranged_chain.rs`
+- **`RearrangedChainExecutor`** - Found in: `mod.rs`, `rearranged_chain.rs`
+- **`RearrangedMessage`** - Found in: `rearranged_chain.rs`
+- **`RebuildSink`** - Found in: `sink.rs`
+- **`RebuildSinkMessage`** - Found in: `sink.rs`
+- **`ReceiveFromUpstream`** - Found in: `sync_kv_log_store.rs`
+- **`ReceiverExecutor`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`ReceiverStream`** - Found in: `subtask.rs`, `merge.rs`
+- **`RecordType`** - Found in: `troublemaker.rs`
+- **`Remote`** - Found in: `dispatch.rs`
+- **`RemoteInput`** - Found in: `merge.rs`
+- **`ReportDebug`** - Found in: `error.rs`
+- **`Resume`** - Found in: `mod.rs`
+- **`ResumeMutation`** - Found in: `mod.rs`
+- **`Right`** - Found in: `dml.rs`, `lookup_union.rs`, `hash_join.rs`, `temporal_join.rs`, `dynamic_filter.rs` (and 6 more)
+- **`RightAnti`** - Found in: `hash_join.rs`
+- **`RightOuter`** - Found in: `hash_join.rs`
+- **`RightSemi`** - Found in: `hash_join.rs`
+- **`RisingWave`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs` (and 34 more)
+- **`Rollback`** - Found in: `dml.rs`
+- **`RoundRobin`** - Found in: `dispatch.rs`, `integration_tests.rs`
+- **`RoundRobinDataDispatcher`** - Found in: `dispatch.rs`, `integration_tests.rs`
+- **`RowExt`** - Found in: `hash_join.rs`, `temporal_join.rs`
+- **`RowIdGenExecutor`** - Found in: `row_id_gen.rs`
+- **`RowIdGenerator`** - Found in: `row_id_gen.rs`
+- **`RowMerge`** - Found in: `row_merge.rs`
+- **`RowMergeExecutor`** - Found in: `mod.rs`, `row_merge.rs`
+- **`RowRef`** - Found in: `hash_join.rs`, `prelude.rs`
+- **`RpcError`** - Found in: `error.rs`
+- **`r_data_type`** - Found in: `dynamic_filter.rs`
+- **`r_non_null_fields`** - Found in: `hash_join.rs`
+- **`r_state_clean_columns`** - Found in: `hash_join.rs`
+- **`random`** - Found in: `troublemaker.rs`, `barrier_align.rs`
+- **`random_bool`** - Found in: `troublemaker.rs`
+- **`random_range`** - Found in: `troublemaker.rs`
+- **`range_by_inequality`** - Found in: `asof_join.rs`
+- **`rate_limit`** - Found in: `dml.rs`, `mod.rs`, `sink.rs`
+- **`rate_limit_rx`** - Found in: `sink.rs`
+- **`rate_limit_tx`** - Found in: `sink.rs`
+- **`rate_limited`** - Found in: `sink.rs`
+- **`rate_limiter`** - Found in: `dml.rs`
+- **`re_construct_with_sink_pk`** - Found in: `sink.rs`
+- **`read_flushed_chunk`** - Found in: `sync_kv_log_store.rs`
+- **`read_future`** - Found in: `sync_kv_log_store.rs`
+- **`read_future_state`** - Found in: `sync_kv_log_store.rs`
+- **`read_metrics`** - Found in: `sync_kv_log_store.rs`
+- **`read_persisted_log_store`** - Found in: `sync_kv_log_store.rs`
+- **`read_prefix_len_hint`** - Found in: `watermark_filter.rs`
+- **`read_state`** - Found in: `sync_kv_log_store.rs`
+- **`ready_chunks`** - Found in: `now.rs`
+- **`real_chunk`** - Found in: `dispatch.rs`
+- **`real_col`** - Found in: `dispatch.rs`
+- **`real_vals`** - Found in: `dispatch.rs`
+- **`rearrange`** - Found in: `rearranged_chain.rs`
+- **`rearrange_barrier`** - Found in: `rearranged_chain.rs`
+- **`rearranged_barrier`** - Found in: `rearranged_chain.rs`
+- **`rearranged_chain`** - Found in: `mod.rs`
+- **`rearranged_chunks`** - Found in: `rearranged_chain.rs`
+- **`rearranged_from`** - Found in: `rearranged_chain.rs`
+- **`rearranged_msg`** - Found in: `rearranged_chain.rs`
+- **`rebuild_sink_rx`** - Found in: `sink.rs`
+- **`rebuild_sink_tx`** - Found in: `sink.rs`
+- **`receive_from_upstream`** - Found in: `sync_kv_log_store.rs`
+- **`receiver_op`** - Found in: `integration_tests.rs`
+- **`reconstructed_compacted_chunks`** - Found in: `sink.rs`
+- **`record_output_buffer_blocking_duration`** - Found in: `dispatch.rs`
+- **`records`** - Found in: `merge.rs`, `troublemaker.rs`
+- **`recovered_rhs`** - Found in: `dynamic_filter.rs`
+- **`recovered_rhs_value`** - Found in: `dynamic_filter.rs`
+- **`recreate_consume_stream`** - Found in: `sync_kv_log_store.rs`
+- **`recv`** - Found in: `values.rs`, `dispatch.rs`, `sink.rs`
+- **`reference`** - Found in: `sync_kv_log_store.rs`
+- **`register_reader`** - Found in: `dml.rs`
+- **`related_subscriptions`** - Found in: `actor.rs`
+- **`remote_input`** - Found in: `merge.rs`
+- **`remove`** - Found in: `dml.rs`, `dispatch.rs`, `temporal_join.rs`, `sink.rs`
+- **`remove_buffer`** - Found in: `merge.rs`
+- **`remove_outputs`** - Found in: `dispatch.rs`
+- **`remove_upstreams`** - Found in: `merge.rs`
+- **`removed_downstream_actor_id`** - Found in: `dispatch.rs`
+- **`removed_upstream_actor_id`** - Found in: `receiver.rs`, `merge.rs`
+- **`repeat_n`** - Found in: `changelog.rs`, `temporal_join.rs`, `expand.rs`
+- **`repeat_with`** - Found in: `dispatch.rs`
+- **`replace`** - Found in: `hop_window.rs`, `sync_kv_log_store.rs`, `stream_reader.rs`
+- **`replace_data_stream`** - Found in: `stream_reader.rs`
+- **`report`** - Found in: `actor.rs`, `sink.rs`
+- **`requested_actor`** - Found in: `dispatch.rs`
+- **`required_permits`** - Found in: `dml.rs`
+- **`resize`** - Found in: `dispatch.rs`
+- **`resolve_output`** - Found in: `dispatch.rs`
+- **`result`** - Found in: `sink.rs`
+- **`resume`** - Found in: `sink.rs`
+- **`resume_stream`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`resumed`** - Found in: `stream_reader.rs`
+- **`retain`** - Found in: `dispatch.rs`
+- **`retention_seconds`** - Found in: `sync_kv_log_store.rs`
+- **`return_type`** - Found in: `values.rs`, `mod.rs`, `watermark_filter.rs`
+- **`rev`** - Found in: `sync_kv_log_store.rs`
+- **`rewind`** - Found in: `sink.rs`
+- **`rewind_err`** - Found in: `sink.rs`
+- **`rhs_buffer`** - Found in: `row_merge.rs`
+- **`rhs_chunk`** - Found in: `row_merge.rs`
+- **`rhs_input`** - Found in: `row_merge.rs`
+- **`rhs_mapping`** - Found in: `row_merge.rs`
+- **`rhs_row`** - Found in: `row_merge.rs`
+- **`right_barrier_align_duration`** - Found in: `barrier_align.rs`
+- **`right_chunks`** - Found in: `temporal_join.rs`
+- **`right_idx`** - Found in: `asof_join.rs`
+- **`right_inequality_index`** - Found in: `asof_join.rs`
+- **`right_input_len`** - Found in: `hash_join.rs`
+- **`right_join_cached_entry_count`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`right_join_keys`** - Found in: `temporal_join.rs`
+- **`right_join_match_duration_ns`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`right_len`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`right_pk`** - Found in: `temporal_join.rs`
+- **`right_post_commit`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`right_row`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`right_scan_schema`** - Found in: `temporal_join.rs`
+- **`right_size`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`right_start_time`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`right_stream_key_indices`** - Found in: `temporal_join.rs`
+- **`right_table`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`
+- **`right_time`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`right_to_output`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`risingwave_common`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 28 more)
+- **`risingwave_common_estimate_size`** - Found in: `temporal_join.rs`, `sink.rs`
+- **`risingwave_common_rate_limit`** - Found in: `dml.rs`, `sink.rs`
+- **`risingwave_connector`** - Found in: `mod.rs`, `error.rs`, `sync_kv_log_store.rs`, `sink.rs`
+- **`risingwave_dml`** - Found in: `dml.rs`, `error.rs`, `stream_reader.rs`
+- **`risingwave_expr`** - Found in: `dml.rs`, `hop_window.rs`, `values.rs`, `actor.rs`, `mod.rs` (and 9 more)
+- **`risingwave_hummock_sdk`** - Found in: `batch_query.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`risingwave_pb`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `dispatch.rs`, `mod.rs` (and 6 more)
+- **`risingwave_rpc_client`** - Found in: `actor.rs`, `error.rs`
+- **`risingwave_storage`** - Found in: `batch_query.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `now.rs`, `prelude.rs` (and 7 more)
+- **`rng`** - Found in: `troublemaker.rs`
+- **`row`** - Found in: `temporal_join.rs`
+- **`row_concat`** - Found in: `hash_join.rs`
+- **`row_count`** - Found in: `sync_kv_log_store.rs`
+- **`row_count_index`** - Found in: `integration_tests.rs`
+- **`row_id`** - Found in: `row_id_gen.rs`
+- **`row_id_col`** - Found in: `row_id_gen.rs`
+- **`row_id_gen`** - Found in: `mod.rs`
+- **`row_id_gen_executor`** - Found in: `row_id_gen.rs`
+- **`row_id_generator`** - Found in: `row_id_gen.rs`
+- **`row_id_index`** - Found in: `row_id_gen.rs`
+- **`row_idx`** - Found in: `dispatch.rs`
+- **`row_iter`** - Found in: `hop_window.rs`
+- **`row_iters`** - Found in: `hop_window.rs`
+- **`row_l`** - Found in: `asof_join.rs`
+- **`row_matched`** - Found in: `hash_join.rs`
+- **`row_merge`** - Found in: `mod.rs`
+- **`row_pk`** - Found in: `asof_join.rs`
+- **`row_ref`** - Found in: `hash_join.rs`
+- **`row_to_delete`** - Found in: `asof_join.rs`
+- **`row_to_delete_r`** - Found in: `asof_join.rs`
+- **`row_to_insert`** - Found in: `asof_join.rs`
+- **`row_to_insert_r`** - Found in: `asof_join.rs`
+- **`row_update`** - Found in: `hash_join.rs`
+- **`rows`** - Found in: `dml.rs`, `hop_window.rs`, `values.rs`, `nested_loop_temporal_join.rs`, `dynamic_filter.rs` (and 2 more)
+- **`rows_l`** - Found in: `asof_join.rs`
+- **`rows_with_holes`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`rpc_called`** - Found in: `merge.rs`
+- **`run`** - Found in: `actor.rs`, `integration_tests.rs`
+- **`run_consumer`** - Found in: `actor.rs`
+- **`rw_futures_util`** - Found in: `sync_kv_log_store.rs`
+- **`rx_executor`** - Found in: `subtask.rs`
+
+### S
+
+- **`ScalarImpl`** - Found in: `merge.rs`, `values.rs`, `mod.rs`, `hash_join.rs`, `now.rs` (and 4 more)
+- **`ScalarRefImpl`** - Found in: `prelude.rs`
+- **`SelectReceivers`** - Found in: `merge.rs`
+- **`SelectWithStrategy`** - Found in: `stream_reader.rs`
+- **`SendError`** - Found in: `subtask.rs`
+- **`SenderConsumer`** - Found in: `integration_tests.rs`
+- **`SeqCst`** - Found in: `merge.rs`
+- **`SeqId`** - Found in: `sync_kv_log_store.rs`
+- **`SerdeError`** - Found in: `error.rs`
+- **`Serial`** - Found in: `changelog.rs`
+- **`SerialArray`** - Found in: `changelog.rs`
+- **`SerialArrayBuilder`** - Found in: `row_id_gen.rs`
+- **`SharedStatsAlloc`** - Found in: `temporal_join.rs`
+- **`SideType`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`SideTypePrimitive`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`Simple`** - Found in: `dispatch.rs`
+- **`SimpleDispatcher`** - Found in: `dispatch.rs`
+- **`Singleton`** - Found in: `merge.rs`
+- **`SinkError`** - Found in: `error.rs`
+- **`SinkExecutor`** - Found in: `mod.rs`, `sink.rs`
+- **`SinkExt`** - Found in: `lookup_union.rs`
+- **`SinkId`** - Found in: `sink.rs`
+- **`SinkImpl`** - Found in: `sink.rs`
+- **`SinkParam`** - Found in: `sink.rs`
+- **`SinkType`** - Found in: `sink.rs`
+- **`SinkWriterParam`** - Found in: `sink.rs`
+- **`SmallVec`** - Found in: `dispatch.rs`, `mod.rs`, `troublemaker.rs`
+- **`Some`** - Found in: `dml.rs`, `subtask.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 25 more)
+- **`SourceChangeSplit`** - Found in: `mod.rs`
+- **`SourceChangeSplitMutation`** - Found in: `mod.rs`
+- **`SourceChangesSplit`** - Found in: `mod.rs`
+- **`SourceExecutor`** - Found in: `mod.rs`
+- **`SplitAssignments`** - Found in: `mod.rs`
+- **`SplitImpl`** - Found in: `mod.rs`
+- **`Splits`** - Found in: `mod.rs`
+- **`StartFragmentBackfill`** - Found in: `mod.rs`
+- **`StartFragmentBackfillMutation`** - Found in: `mod.rs`
+- **`StateStore`** - Found in: `batch_query.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `now.rs`, `prelude.rs` (and 6 more)
+- **`StateStoreRead`** - Found in: `sync_kv_log_store.rs`
+- **`StateTable`** - Found in: `hash_join.rs`, `now.rs`, `prelude.rs`, `temporal_join.rs`, `dynamic_filter.rs` (and 2 more)
+- **`StateValueType`** - Found in: `hash_join.rs`
+- **`StatelessSimpleAggExecutor`** - Found in: `integration_tests.rs`
+- **`StatsAlloc`** - Found in: `temporal_join.rs`
+- **`Stop`** - Found in: `merge.rs`, `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`StopMutation`** - Found in: `mod.rs`
+- **`Storage`** - Found in: `error.rs`
+- **`StorageError`** - Found in: `error.rs`
+- **`StreamChunk`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs` (and 25 more)
+- **`StreamChunkBuilder`** - Found in: `dml.rs`, `hop_window.rs`, `merge.rs`, `nested_loop_temporal_join.rs`, `now.rs` (and 5 more)
+- **`StreamChunkCompactor`** - Found in: `sink.rs`
+- **`StreamChunkMut`** - Found in: `sink.rs`
+- **`StreamChunkTestExt`** - Found in: `dml.rs`, `hop_window.rs`, `lookup_union.rs`, `dispatch.rs`, `now.rs` (and 8 more)
+- **`StreamConsumer`** - Found in: `actor.rs`, `dispatch.rs`, `mod.rs`, `integration_tests.rs`
+- **`StreamExecutorError`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `merge.rs`, `lookup_union.rs` (and 25 more)
+- **`StreamExecutorResult`** - Found in: `mod.rs`, `hash_join.rs`, `now.rs`, `prelude.rs`, `error.rs` (and 9 more)
+- **`StreamExecutorTestExt`** - Found in: `barrier_recv.rs`, `values.rs`, `hash_join.rs`, `now.rs`, `dynamic_filter.rs` (and 1 more)
+- **`StreamExt`** - Found in: `values.rs`, `actor.rs`, `changelog.rs`, `dispatch.rs`, `mod.rs` (and 8 more)
+- **`StreamFuture`** - Found in: `merge.rs`, `sync_kv_log_store.rs`
+- **`StreamJoinSide`** - Found in: `lookup.rs`
+- **`StreamMessageBatch`** - Found in: `merge.rs`, `mod.rs`
+- **`StreamReaderData`** - Found in: `stream_reader.rs`
+- **`StreamReaderWithPause`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`StreamReaderWithPauseInner`** - Found in: `stream_reader.rs`
+- **`StreamResult`** - Found in: `actor.rs`, `dispatch.rs`, `mod.rs`, `prelude.rs`, `integration_tests.rs`
+- **`StreamScan`** - Found in: `troublemaker.rs`
+- **`StreamingConfig`** - Found in: `actor.rs`
+- **`StreamingMetrics`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `dispatch.rs`, `hash_join.rs` (and 9 more)
+- **`Struct`** - Found in: `values.rs`
+- **`StructArray`** - Found in: `values.rs`
+- **`StructType`** - Found in: `values.rs`
+- **`StructValue`** - Found in: `values.rs`
+- **`SubscriptionUpstreamInfo`** - Found in: `mod.rs`
+- **`SubtaskHandle`** - Found in: `subtask.rs`, `actor.rs`
+- **`SubtaskRxExecutor`** - Found in: `subtask.rs`
+- **`SyncedKvLogStoreExecutor`** - Found in: `mod.rs`, `sync_kv_log_store.rs`
+- **`SyncedKvLogStoreMetrics`** - Found in: `mod.rs`, `sync_kv_log_store.rs`
+- **`SyncedLogStoreBuffer`** - Found in: `sync_kv_log_store.rs`
+- **`satisfied_dyn_filter_cond`** - Found in: `dynamic_filter.rs`
+- **`saturating_sub`** - Found in: `dispatch.rs`
+- **`schema`** - Found in: `hop_window.rs`, `mod.rs`, `batch_query.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs` (and 5 more)
+- **`schema_check`** - Found in: `wrapper.rs`
+- **`schema_fields`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`schema_len`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`scope`** - Found in: `actor.rs`, `now.rs`
+- **`seal_current_epoch`** - Found in: `sync_kv_log_store.rs`
+- **`second_key_sorted`** - Found in: `asof_join.rs`
+- **`second_smallest_pk`** - Found in: `asof_join.rs`
+- **`select`** - Found in: `lookup_union.rs`, `sync_kv_log_store.rs`, `rearranged_chain.rs`, `sink.rs`, `barrier_align.rs`
+- **`select_all`** - Found in: `merge.rs`, `dynamic_filter.rs`
+- **`select_new`** - Found in: `merge.rs`
+- **`select_result`** - Found in: `sync_kv_log_store.rs`, `barrier_align.rs`
+- **`select_with_strategy`** - Found in: `temporal_join.rs`, `rearranged_chain.rs`, `stream_reader.rs`
+- **`selected_watermark`** - Found in: `hash_join.rs`, `union.rs`, `asof_join.rs`
+- **`send`** - Found in: `dml.rs`, `barrier_recv.rs`, `subtask.rs`, `receiver.rs`, `merge.rs` (and 8 more)
+- **`send_error`** - Found in: `receiver.rs`
+- **`seq_id`** - Found in: `sync_kv_log_store.rs`
+- **`serde_error`** - Found in: `error.rs`
+- **`serialize_inequal_key_from_row`** - Found in: `asof_join.rs`
+- **`serialize_pk_from_row`** - Found in: `asof_join.rs`
+- **`serve_with_shutdown`** - Found in: `merge.rs`
+- **`server_run`** - Found in: `merge.rs`
+- **`set`** - Found in: `actor.rs`, `hash_join.rs`, `temporal_join.rs`, `sync_kv_log_store.rs`, `asof_join.rs` (and 1 more)
+- **`set_op`** - Found in: `sink.rs`
+- **`set_vis`** - Found in: `sink.rs`
+- **`shared`** - Found in: `temporal_join.rs`
+- **`should_flush_chunk`** - Found in: `sync_kv_log_store.rs`
+- **`should_panic`** - Found in: `error.rs`, `barrier_align.rs`
+- **`shutdown_recv`** - Found in: `merge.rs`
+- **`shutdown_send`** - Found in: `merge.rs`
+- **`side_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`side_l_column_n`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`side_match`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`side_match_start_pos`** - Found in: `hash_join.rs`
+- **`side_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`side_update`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`side_update_start_pos`** - Found in: `hash_join.rs`
+- **`simple_dispatcher`** - Found in: `dispatch.rs`
+- **`simple_dispatcher_id`** - Found in: `dispatch.rs`
+- **`sink_chunk_buffer_size`** - Found in: `sink.rs`
+- **`sink_chunk_buffer_size_metrics`** - Found in: `sink.rs`
+- **`sink_executor`** - Found in: `sink.rs`
+- **`sink_executor_error`** - Found in: `sink.rs`
+- **`sink_from_name`** - Found in: `sink.rs`
+- **`sink_id`** - Found in: `error.rs`, `sink.rs`
+- **`sink_input_bytes`** - Found in: `sink.rs`
+- **`sink_input_row_count`** - Found in: `sink.rs`
+- **`sink_input_schema`** - Found in: `sink.rs`
+- **`sink_into_table`** - Found in: `mod.rs`
+- **`sink_name`** - Found in: `sink.rs`
+- **`sink_param`** - Found in: `sink.rs`
+- **`sink_type`** - Found in: `sink.rs`
+- **`sink_writer_param`** - Found in: `sink.rs`
+- **`size`** - Found in: `now.rs`, `temporal_join.rs`
+- **`size_hint`** - Found in: `temporal_join.rs`
+- **`size_of`** - Found in: `error.rs`
+- **`sleep`** - Found in: `merge.rs`, `barrier_align.rs`
+- **`sleep_future`** - Found in: `sync_kv_log_store.rs`
+- **`sleep_until`** - Found in: `sync_kv_log_store.rs`
+- **`slice`** - Found in: `temporal_join.rs`
+- **`small_chunk`** - Found in: `dml.rs`
+- **`smallest_pk`** - Found in: `asof_join.rs`
+- **`snapshot_backfill`** - Found in: `mod.rs`
+- **`sort_util`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`source_l`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`source_r`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`source_stream`** - Found in: `stream_reader.rs`
+- **`span_name`** - Found in: `actor.rs`
+- **`spawn`** - Found in: `dml.rs`, `merge.rs`, `integration_tests.rs`
+- **`spawn_blocking`** - Found in: `actor.rs`
+- **`spawn_blocking_drop_stream`** - Found in: `subtask.rs`, `actor.rs`
+- **`split`** - Found in: `dml.rs`, `actor.rs`
+- **`staging_rhs_row`** - Found in: `dynamic_filter.rs`
+- **`staging_rhs_value`** - Found in: `dynamic_filter.rs`
+- **`staging_state_watermark`** - Found in: `dynamic_filter.rs`
+- **`start_actors_err`** - Found in: `actor.rs`
+- **`start_expr`** - Found in: `hop_window.rs`
+- **`start_fragment_backfill`** - Found in: `mod.rs`
+- **`start_instant`** - Found in: `sync_kv_log_store.rs`
+- **`start_pos`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`start_seq_id`** - Found in: `sync_kv_log_store.rs`
+- **`start_time`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs` (and 2 more)
+- **`start_timestamp`** - Found in: `now.rs`
+- **`start_writer`** - Found in: `sync_kv_log_store.rs`
+- **`state_all_data_types_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_all_data_types_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_clean_columns`** - Found in: `hash_join.rs`
+- **`state_cleaning_watermark`** - Found in: `dynamic_filter.rs`
+- **`state_join_key_indices_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_join_key_indices_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_pk_indices_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_pk_indices_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`state_store`** - Found in: `now.rs`, `sync_kv_log_store.rs`
+- **`state_table`** - Found in: `hash_join.rs`, `now.rs`, `prelude.rs`, `temporal_join.rs`, `dynamic_filter.rs` (and 1 more)
+- **`state_table_iter`** - Found in: `temporal_join.rs`
+- **`state_table_l`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`state_table_r`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`static_assertions`** - Found in: `error.rs`
+- **`step_by`** - Found in: `merge.rs`
+- **`stop_barrier`** - Found in: `actor.rs`
+- **`stop_on_finish`** - Found in: `lookup_union.rs`, `chain.rs`
+- **`stop_rearrange_rx`** - Found in: `rearranged_chain.rs`
+- **`stop_rearrange_tx`** - Found in: `rearranged_chain.rs`
+- **`stopped`** - Found in: `mod.rs`
+- **`storage_pause_duration_ns`** - Found in: `sync_kv_log_store.rs`
+- **`storage_read_count`** - Found in: `sync_kv_log_store.rs`
+- **`storage_read_size`** - Found in: `sync_kv_log_store.rs`
+- **`storage_table`** - Found in: `watermark_filter.rs`
+- **`storage_write_count`** - Found in: `sync_kv_log_store.rs`
+- **`storage_write_size`** - Found in: `sync_kv_log_store.rs`
+- **`store`** - Found in: `merge.rs`, `actor.rs`
+- **`store_mem_usage`** - Found in: `actor.rs`
+- **`stream`** - Found in: `stream_reader.rs`
+- **`stream_actor`** - Found in: `actor.rs`
+- **`stream_chunk`** - Found in: `hop_window.rs`, `merge.rs`, `values.rs`, `dispatch.rs`, `mod.rs` (and 6 more)
+- **`stream_chunk_builder`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`
+- **`stream_executor`** - Found in: `lookup.rs`
+- **`stream_join_key`** - Found in: `lookup.rs`
+- **`stream_key`** - Found in: `temporal_join.rs`, `sink.rs`, `watermark_filter.rs`
+- **`stream_key_sink_pk_mismatch`** - Found in: `sink.rs`
+- **`stream_message_batch`** - Found in: `merge.rs`, `mod.rs`
+- **`stream_node_metrics`** - Found in: `wrapper.rs`
+- **`stream_plan`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`, `chain.rs`
+- **`stream_reader`** - Found in: `dml.rs`, `mod.rs`, `stream_reader.rs`
+- **`stream_reader_with_pause`** - Found in: `stream_reader.rs`
+- **`stream_record`** - Found in: `troublemaker.rs`
+- **`stream_service`** - Found in: `actor.rs`
+- **`streaming_config`** - Found in: `actor.rs`, `hash_join.rs`
+- **`streaming_if_null`** - Found in: `integration_tests.rs`
+- **`streaming_metrics`** - Found in: `actor.rs`, `hash_join.rs`, `asof_join.rs`, `sink.rs`, `row_merge.rs`
+- **`streaming_stats`** - Found in: `prelude.rs`
+- **`strict_mode`** - Found in: `integration_tests.rs`
+- **`strum_macros`** - Found in: `error.rs`
+- **`sub`** - Found in: `temporal_join.rs`
+- **`sub_range`** - Found in: `temporal_join.rs`
+- **`subscribe_barrier`** - Found in: `receiver.rs`, `merge.rs`
+- **`subscriber_id`** - Found in: `mod.rs`
+- **`subscriptions_to_add`** - Found in: `values.rs`, `mod.rs`, `chain.rs`
+- **`subscriptions_to_drop`** - Found in: `mod.rs`
+- **`sum`** - Found in: `integration_tests.rs`
+- **`suppressed_count`** - Found in: `actor.rs`
+- **`swap`** - Found in: `dml.rs`
+- **`sync_kv_log_store`** - Found in: `mod.rs`, `sync_kv_log_store.rs`
+- **`sync_kv_log_store_buffer_unconsumed_epoch_count`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_buffer_unconsumed_item_count`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_buffer_unconsumed_min_epoch`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_buffer_unconsumed_row_count`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_read_count`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_read_size`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_state`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_storage_write_count`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_storage_write_size`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_wait_next_poll_ns`** - Found in: `sync_kv_log_store.rs`
+- **`sync_kv_log_store_write_pause_duration_ns`** - Found in: `sync_kv_log_store.rs`
+
+### T
+
+- **`TODO`** - Found in: `actor.rs`, `hash_join.rs`, `sync_kv_log_store.rs`, `sink.rs`
+- **`TableDesc`** - Found in: `watermark_filter.rs`
+- **`TableDmlHandle`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`TableId`** - Found in: `dml.rs`, `actor.rs`, `mod.rs`, `hash_join.rs`, `now.rs` (and 3 more)
+- **`TableInner`** - Found in: `hash_join.rs`
+- **`TableIter`** - Found in: `temporal_join.rs`
+- **`TableOption`** - Found in: `sync_kv_log_store.rs`
+- **`TableVersionId`** - Found in: `dml.rs`
+- **`Target`** - Found in: `merge.rs`, `dispatch.rs`
+- **`TemporalJoinExecutor`** - Found in: `mod.rs`, `temporal_join.rs`
+- **`TemporalJoinMetrics`** - Found in: `temporal_join.rs`
+- **`TemporalSide`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`Throttle`** - Found in: `dml.rs`, `mod.rs`, `sink.rs`
+- **`ThrottleMutation`** - Found in: `mod.rs`
+- **`TimeoutAutoRebuildIter`** - Found in: `sync_kv_log_store.rs`
+- **`Timestamp`** - Found in: `watermark_filter.rs`
+- **`Timestamptz`** - Found in: `now.rs`
+- **`ToDatumRef`** - Found in: `now.rs`, `dynamic_filter.rs`
+- **`ToOwnedDatum`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `row_merge.rs`
+- **`TrAdder`** - Found in: `actor.rs`
+- **`TracingContext`** - Found in: `mod.rs`
+- **`TroublemakerExecutor`** - Found in: `dispatch.rs`, `mod.rs`, `troublemaker.rs`
+- **`TryFrom`** - Found in: `mod.rs`, `sink.rs`
+- **`TryFutureExt`** - Found in: `sink.rs`
+- **`TryStreamExt`** - Found in: `dml.rs`, `lookup_union.rs`, `dispatch.rs`, `batch_query.rs`, `temporal_join.rs` (and 4 more)
+- **`TxnBuffer`** - Found in: `dml.rs`
+- **`TxnId`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`TxnMsg`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`table`** - Found in: `hash_join.rs`
+- **`table_dml_handle`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`table_id`** - Found in: `dml.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `now.rs` (and 4 more)
+- **`table_option`** - Found in: `sync_kv_log_store.rs`
+- **`table_output_indices`** - Found in: `temporal_join.rs`
+- **`table_stream_key_indices`** - Found in: `temporal_join.rs`
+- **`table_version_id`** - Found in: `dml.rs`
+- **`take`** - Found in: `dml.rs`, `hop_window.rs`, `merge.rs`, `lookup_union.rs`, `values.rs` (and 14 more)
+- **`take_pending_new_output_requests`** - Found in: `receiver.rs`, `merge.rs`
+- **`take_state`** - Found in: `asof_join.rs`
+- **`take_state_opt`** - Found in: `hash_join.rs`
+- **`task_local`** - Found in: `mod.rs`
+- **`task_service`** - Found in: `merge.rs`
+- **`temporal_join`** - Found in: `mod.rs`, `nested_loop_temporal_join.rs`
+- **`temporal_join_cache_miss_count`** - Found in: `temporal_join.rs`
+- **`temporal_join_cached_entry_count`** - Found in: `temporal_join.rs`
+- **`temporal_join_total_query_cache_count`** - Found in: `temporal_join.rs`
+- **`test`** - Found in: `hash_join.rs`
+- **`test_as_of_inner_join`** - Found in: `asof_join.rs`
+- **`test_as_of_left_outer_join`** - Found in: `asof_join.rs`
+- **`test_barrier_align`** - Found in: `barrier_align.rs`
+- **`test_barrier_persisted_read`** - Found in: `sync_kv_log_store.rs`
+- **`test_barrier_recv`** - Found in: `barrier_recv.rs`
+- **`test_basic`** - Found in: `batch_query.rs`, `chain.rs`
+- **`test_batch_count`** - Found in: `batch_query.rs`
+- **`test_batch_size`** - Found in: `batch_query.rs`
+- **`test_buffer_chunks`** - Found in: `merge.rs`
+- **`test_configuration_change`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`
+- **`test_dml_executor`** - Found in: `dml.rs`
+- **`test_dynamic_filter_greater_than`** - Found in: `dynamic_filter.rs`
+- **`test_dynamic_filter_greater_than_or_equal`** - Found in: `dynamic_filter.rs`
+- **`test_dynamic_filter_less_than`** - Found in: `dynamic_filter.rs`
+- **`test_dynamic_filter_less_than_or_equal`** - Found in: `dynamic_filter.rs`
+- **`test_dynamic_filter_rhs_recovery_gt`** - Found in: `dynamic_filter.rs`
+- **`test_dynamic_filter_state_cleaning`** - Found in: `dynamic_filter.rs`
+- **`test_empty_barrier_sink`** - Found in: `sink.rs`
+- **`test_env`** - Found in: `merge.rs`, `values.rs`, `chain.rs`
+- **`test_epoch`** - Found in: `dml.rs`, `barrier_recv.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs` (and 15 more)
+- **`test_error`** - Found in: `error.rs`
+- **`test_execute`** - Found in: `hop_window.rs`
+- **`test_expand`** - Found in: `expand.rs`
+- **`test_expr`** - Found in: `filter.rs`
+- **`test_filter`** - Found in: `filter.rs`
+- **`test_force_append_only_sink`** - Found in: `sink.rs`
+- **`test_hash_dispatcher`** - Found in: `dispatch.rs`
+- **`test_hash_dispatcher_complex`** - Found in: `dispatch.rs`
+- **`test_hash_dispatcher_complex_inner`** - Found in: `dispatch.rs`
+- **`test_int_counter`** - Found in: `sync_kv_log_store.rs`
+- **`test_int_gauge`** - Found in: `sync_kv_log_store.rs`
+- **`test_interval_join`** - Found in: `hash_join.rs`
+- **`test_max_chunk_persisted_read`** - Found in: `sync_kv_log_store.rs`
+- **`test_merger`** - Found in: `merge.rs`
+- **`test_merger_sum_aggr`** - Found in: `integration_tests.rs`
+- **`test_now`** - Found in: `now.rs`
+- **`test_now_generate_series`** - Found in: `now.rs`
+- **`test_now_generate_series_inner`** - Found in: `now.rs`
+- **`test_now_start_with_paused`** - Found in: `now.rs`
+- **`test_output_indices`** - Found in: `hop_window.rs`
+- **`test_pause_and_resume`** - Found in: `stream_reader.rs`
+- **`test_payload_schema`** - Found in: `sync_kv_log_store.rs`
+- **`test_prelude`** - Found in: `dml.rs`, `lookup_union.rs`, `now.rs`, `row_id_gen.rs`, `sync_kv_log_store.rs` (and 1 more)
+- **`test_read_write_buffer`** - Found in: `sync_kv_log_store.rs`
+- **`test_row_id_gen_executor`** - Found in: `row_id_gen.rs`
+- **`test_stream_exchange_client`** - Found in: `merge.rs`
+- **`test_streaming_hash_full_outer_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_full_outer_join_update`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_full_outer_join_with_nonequi_condition`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_inner_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_inner_join_append_only`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_inner_join_with_barrier`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_inner_join_with_nonequi_condition`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_inner_join_with_null_and_barrier`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_join_watermark`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_left_anti_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_left_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_left_join_append_only`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_left_semi_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_left_semi_join_append_only`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_right_anti_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_right_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_right_join_append_only`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_right_semi_join`** - Found in: `hash_join.rs`
+- **`test_streaming_hash_right_semi_join_append_only`** - Found in: `hash_join.rs`
+- **`test_streaming_null_safe_hash_inner_join`** - Found in: `hash_join.rs`
+- **`test_streaming_null_safe_hash_left_join`** - Found in: `hash_join.rs`
+- **`test_streaming_null_safe_hash_left_semi_join`** - Found in: `hash_join.rs`
+- **`test_utils`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 16 more)
+- **`test_values`** - Found in: `values.rs`
+- **`test_watermark_filter`** - Found in: `watermark_filter.rs`
+- **`then`** - Found in: `hash_join.rs`
+- **`then_some`** - Found in: `sink.rs`
+- **`this_barrier`** - Found in: `lookup_union.rs`
+- **`thiserror_ext`** - Found in: `subtask.rs`, `actor.rs`, `error.rs`, `sink.rs`
+- **`throttle_mutation`** - Found in: `mod.rs`
+- **`time_col_idx`** - Found in: `hop_window.rs`
+- **`time_zone`** - Found in: `now.rs`, `integration_tests.rs`
+- **`timeout_auto_rebuild`** - Found in: `sync_kv_log_store.rs`
+- **`timestamptz_input`** - Found in: `now.rs`
+- **`to_bitmap`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`to_consume_snapshot`** - Found in: `rearranged_chain.rs`, `chain.rs`
+- **`to_datum`** - Found in: `watermark_filter.rs`
+- **`to_datum_ref`** - Found in: `now.rs`, `dynamic_filter.rs`
+- **`to_delete`** - Found in: `dynamic_filter.rs`
+- **`to_delete_row`** - Found in: `asof_join.rs`
+- **`to_expanded`** - Found in: `dispatch.rs`
+- **`to_fetch_keys`** - Found in: `temporal_join.rs`
+- **`to_i16`** - Found in: `changelog.rs`
+- **`to_index`** - Found in: `dispatch.rs`
+- **`to_insert_row`** - Found in: `asof_join.rs`
+- **`to_le_bytes`** - Found in: `dispatch.rs`
+- **`to_owned`** - Found in: `values.rs`, `actor.rs`, `hash_join.rs`, `now.rs`, `integration_tests.rs` (and 3 more)
+- **`to_owned_datum`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `row_merge.rs`
+- **`to_pretty`** - Found in: `dispatch.rs`
+- **`to_protobuf`** - Found in: `merge.rs`, `mod.rs`, `watermark_filter.rs`
+- **`to_protobuf_inner`** - Found in: `mod.rs`
+- **`to_record_type`** - Found in: `troublemaker.rs`
+- **`to_report_string`** - Found in: `sink.rs`
+- **`to_row_bound`** - Found in: `dynamic_filter.rs`
+- **`to_rows_mut`** - Found in: `sink.rs`
+- **`to_stop`** - Found in: `subtask.rs`
+- **`to_string`** - Found in: `merge.rs`, `actor.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs` (and 4 more)
+- **`to_vec`** - Found in: `dispatch.rs`, `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`, `row_merge.rs` (and 1 more)
+- **`toggle`** - Found in: `stream_reader.rs`
+- **`tokio_stream`** - Found in: `barrier_recv.rs`, `subtask.rs`, `merge.rs`, `actor.rs`, `dispatch.rs` (and 2 more)
+- **`too_many_arguments`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `hash_join.rs` (and 6 more)
+- **`top_n`** - Found in: `mod.rs`
+- **`total_matches`** - Found in: `hash_join.rs`
+- **`total_mem_val`** - Found in: `actor.rs`
+- **`total_read_count`** - Found in: `sync_kv_log_store.rs`
+- **`total_read_size`** - Found in: `sync_kv_log_store.rs`
+- **`trace`** - Found in: `wrapper.rs`
+- **`tracing_context`** - Found in: `actor.rs`, `mod.rs`
+- **`tracing_subscriber`** - Found in: `sync_kv_log_store.rs`
+- **`transaction_id`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`transaction_message`** - Found in: `dml.rs`
+- **`transform_chunk`** - Found in: `sink.rs`
+- **`transform_with_expr`** - Found in: `hop_window.rs`, `mod.rs`
+- **`transform_with_indices`** - Found in: `dispatch.rs`, `mod.rs`
+- **`transpose`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`, `dynamic_filter.rs`, `asof_join.rs` (and 2 more)
+- **`try_batch_barriers`** - Found in: `dispatch.rs`
+- **`try_collect`** - Found in: `lookup_union.rs`, `mod.rs`, `temporal_join.rs`, `barrier_align.rs`
+- **`try_flush`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `watermark_filter.rs`
+- **`try_flush_data`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`try_for_each_concurrent`** - Found in: `dispatch.rs`
+- **`try_from`** - Found in: `hop_window.rs`, `mod.rs`, `row_id_gen.rs`, `sink.rs`
+- **`try_init`** - Found in: `sync_kv_log_store.rs`
+- **`try_insert`** - Found in: `dml.rs`
+- **`try_into`** - Found in: `dispatch.rs`, `mod.rs`
+- **`try_join`** - Found in: `watermark_filter.rs`
+- **`try_join_all`** - Found in: `merge.rs`, `dispatch.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`try_map`** - Found in: `row_merge.rs`
+- **`try_next`** - Found in: `actor.rs`, `sync_kv_log_store.rs`
+- **`try_recv`** - Found in: `dispatch.rs`
+- **`try_stream`** - Found in: `dml.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs` (and 24 more)
+- **`try_to_protobuf`** - Found in: `watermark_filter.rs`
+- **`tx_id`** - Found in: `merge.rs`
+- **`tx_l`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`tx_r`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`txn_buffer`** - Found in: `dml.rs`
+- **`txn_buffer_cardinality`** - Found in: `dml.rs`
+- **`txn_id`** - Found in: `dml.rs`
+- **`txn_msg`** - Found in: `dml.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `barrier_recv.rs`, `receiver.rs`, `merge.rs`, `values.rs`, `dispatch.rs` (and 2 more)
+- **`UnboundedReceiverStream`** - Found in: `barrier_recv.rs`, `now.rs`
+- **`UnboundedSender`** - Found in: `dispatch.rs`, `now.rs`, `rearranged_chain.rs`, `sink.rs`
+- **`Uncategorized`** - Found in: `error.rs`
+- **`UnionExecutor`** - Found in: `mod.rs`, `union.rs`
+- **`Update`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`
+- **`UpdateConfig`** - Found in: `sink.rs`
+- **`UpdateCurrent`** - Found in: `now.rs`
+- **`UpdateDelete`** - Found in: `hop_window.rs`, `dispatch.rs`, `hash_join.rs`, `temporal_join.rs`, `filter.rs` (and 3 more)
+- **`UpdateInsert`** - Found in: `hop_window.rs`, `dispatch.rs`, `hash_join.rs`, `temporal_join.rs`, `filter.rs` (and 3 more)
+- **`UpdateMutation`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`
+- **`UpstreamActors`** - Found in: `actor.rs`
+- **`UpstreamFragmentId`** - Found in: `merge.rs`, `mod.rs`
+- **`UpstreamMessageReceived`** - Found in: `sync_kv_log_store.rs`
+- **`unbounded`** - Found in: `rearranged_chain.rs`
+- **`unbounded_channel`** - Found in: `barrier_recv.rs`, `values.rs`, `dispatch.rs`, `now.rs`, `sink.rs` (and 1 more)
+- **`unbounded_send`** - Found in: `rearranged_chain.rs`
+- **`unbounded_with_hasher_in`** - Found in: `temporal_join.rs`
+- **`unclean_state`** - Found in: `sync_kv_log_store.rs`
+- **`union`** - Found in: `union.rs`
+- **`unlimited`** - Found in: `now.rs`
+- **`unnamed`** - Found in: `dml.rs`, `hop_window.rs`, `lookup_union.rs`, `values.rs`, `hash_join.rs` (and 10 more)
+- **`unused`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `dispatch.rs`, `hash_join.rs` (and 5 more)
+- **`unused_async`** - Found in: `sink.rs`
+- **`unused_imports`** - Found in: `prelude.rs`
+- **`unwrap`** - Found in: `dml.rs`, `barrier_recv.rs`, `hop_window.rs`, `receiver.rs`, `merge.rs` (and 23 more)
+- **`unwrap_err`** - Found in: `receiver.rs`, `dispatch.rs`
+- **`unwrap_or`** - Found in: `receiver.rs`, `merge.rs`, `actor.rs`, `hash_join.rs`, `temporal_join.rs` (and 3 more)
+- **`unwrap_or_clone`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`unwrap_or_default`** - Found in: `hash_join.rs`, `sync_kv_log_store.rs`
+- **`unwrap_or_else`** - Found in: `dml.rs`, `dispatch.rs`
+- **`update`** - Found in: `dml.rs`, `dispatch.rs`, `now.rs`, `temporal_join.rs`, `rearranged_chain.rs`
+- **`update_actor_ids`** - Found in: `merge.rs`
+- **`update_actor_splits`** - Found in: `mod.rs`
+- **`update_check`** - Found in: `wrapper.rs`
+- **`update_degree`** - Found in: `hash_join.rs`
+- **`update_mutation`** - Found in: `receiver.rs`, `dispatch.rs`, `mod.rs`
+- **`update_row`** - Found in: `hash_join.rs`
+- **`update_row_degree`** - Found in: `hash_join.rs`
+- **`update_rows`** - Found in: `asof_join.rs`
+- **`update_start_pos`** - Found in: `hash_join.rs`
+- **`update_state`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`update_table_id`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`update_unconsumed_buffer_metrics`** - Found in: `sync_kv_log_store.rs`
+- **`update_vnode_bitmap`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `sync_kv_log_store.rs` (and 3 more)
+- **`update_watermark`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`upper_bound_by_inequality`** - Found in: `asof_join.rs`
+- **`upper_bound_key`** - Found in: `asof_join.rs`
+- **`upstream`** - Found in: `merge.rs`
+- **`upstream_actor`** - Found in: `receiver.rs`, `merge.rs`
+- **`upstream_actor_id`** - Found in: `merge.rs`, `mod.rs`
+- **`upstream_actor_ids`** - Found in: `merge.rs`
+- **`upstream_fragment_id`** - Found in: `receiver.rs`, `merge.rs`, `mod.rs`
+- **`upstream_id`** - Found in: `receiver.rs`, `merge.rs`
+- **`upstream_mv_table_id`** - Found in: `mod.rs`
+- **`upstream_only`** - Found in: `chain.rs`
+- **`upstream_rx`** - Found in: `rearranged_chain.rs`
+- **`upstream_tx`** - Found in: `rearranged_chain.rs`
+- **`useful_state_clean_columns`** - Found in: `hash_join.rs`
+- **`user_compute_error`** - Found in: `actor.rs`
+- **`user_sink_error`** - Found in: `sink.rs`
+
+### V
+
+- **`Vacant`** - Found in: `temporal_join.rs`
+- **`ValueEncodingError`** - Found in: `error.rs`
+- **`ValueExecutor`** - Found in: `values.rs`
+- **`ValuesExecutor`** - Found in: `values.rs`, `mod.rs`
+- **`VarcharProperty`** - Found in: `troublemaker.rs`
+- **`Vars`** - Found in: `troublemaker.rs`
+- **`VecDeque`** - Found in: `merge.rs`, `sync_kv_log_store.rs`
+- **`VirtualNode`** - Found in: `actor.rs`, `dispatch.rs`, `row_id_gen.rs`, `sync_kv_log_store.rs`, `watermark_filter.rs`
+- **`VnodeBitmapExt`** - Found in: `row_id_gen.rs`, `dynamic_filter.rs`, `watermark_filter.rs`
+- **`val_indices`** - Found in: `watermark_filter.rs`
+- **`value_at`** - Found in: `dispatch.rs`, `row_id_gen.rs`, `integration_tests.rs`, `dynamic_filter.rs`
+- **`value_encoding`** - Found in: `mod.rs`, `error.rs`
+- **`value_indices`** - Found in: `watermark_filter.rs`
+- **`values`** - Found in: `mod.rs`, `temporal_join.rs`
+- **`values_executor`** - Found in: `values.rs`
+- **`values_executor_recv_first_barrier`** - Found in: `values.rs`
+- **`values_executor_struct`** - Found in: `values.rs`
+- **`values_msg`** - Found in: `values.rs`
+- **`values_mut`** - Found in: `merge.rs`, `dispatch.rs`, `hash_join.rs`, `asof_join.rs`
+- **`variant_name`** - Found in: `dispatch.rs`, `error.rs`
+- **`vis_map`** - Found in: `dispatch.rs`
+- **`vis_maps`** - Found in: `dispatch.rs`
+- **`visibility`** - Found in: `dispatch.rs`, `temporal_join.rs`
+- **`visible_columns`** - Found in: `sink.rs`
+- **`vnode_bitmap`** - Found in: `actor.rs`, `sync_kv_log_store.rs`, `sink.rs`, `watermark_filter.rs`
+- **`vnode_bitmaps`** - Found in: `receiver.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`
+- **`vnode_col_index`** - Found in: `watermark_filter.rs`
+- **`vnode_count`** - Found in: `actor.rs`, `dispatch.rs`
+- **`vnodes`** - Found in: `dynamic_filter.rs`, `sync_kv_log_store.rs`, `watermark_filter.rs`
+
+### W
+
+- **`WaterMark`** - Found in: `nested_loop_temporal_join.rs`, `temporal_join.rs`
+- **`Watermark`** - Found in: `hop_window.rs`, `receiver.rs`, `merge.rs`, `lookup_union.rs`, `changelog.rs` (and 17 more)
+- **`WatermarkCacheParameterizedStateTable`** - Found in: `dynamic_filter.rs`
+- **`WatermarkFilterExecutor`** - Found in: `mod.rs`, `watermark_filter.rs`
+- **`WatermarkLeft`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `row_merge.rs`, `barrier_align.rs`
+- **`WatermarkRight`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`, `row_merge.rs`, `barrier_align.rs`
+- **`WrapperExecutor`** - Found in: `mod.rs`, `wrapper.rs`
+- **`WriteFuture`** - Found in: `sync_kv_log_store.rs`
+- **`WriteFutureEvent`** - Found in: `sync_kv_log_store.rs`
+- **`wait`** - Found in: `dml.rs`
+- **`wait_epoch`** - Found in: `watermark_filter.rs`
+- **`wait_first_barrier`** - Found in: `temporal_join.rs`
+- **`wait_next_poll_ns`** - Found in: `sync_kv_log_store.rs`
+- **`watermark_array`** - Found in: `watermark_filter.rs`
+- **`watermark_buffers`** - Found in: `hash_join.rs`, `union.rs`, `asof_join.rs`
+- **`watermark_epoch`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`watermark_expr`** - Found in: `watermark_filter.rs`
+- **`watermark_filter`** - Found in: `mod.rs`
+- **`watermark_filter_expr`** - Found in: `watermark_filter.rs`
+- **`watermark_row`** - Found in: `watermark_filter.rs`
+- **`watermark_sequence`** - Found in: `temporal_join.rs`
+- **`watermark_to_emit`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`watermark_to_propagate`** - Found in: `dynamic_filter.rs`
+- **`watermark_type`** - Found in: `watermark_filter.rs`
+- **`watermarks_to_emit`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`window_end_col`** - Found in: `hop_window.rs`
+- **`window_end_exprs`** - Found in: `hop_window.rs`
+- **`window_offset`** - Found in: `hop_window.rs`
+- **`window_size`** - Found in: `hop_window.rs`
+- **`window_slide`** - Found in: `hop_window.rs`
+- **`window_start_col`** - Found in: `hop_window.rs`
+- **`window_start_exprs`** - Found in: `hop_window.rs`
+- **`with_ansi`** - Found in: `sync_kv_log_store.rs`
+- **`with_capacity`** - Found in: `hop_window.rs`, `merge.rs`, `dispatch.rs`, `mod.rs`, `nested_loop_temporal_join.rs` (and 4 more)
+- **`with_chunks`** - Found in: `hop_window.rs`, `filter.rs`, `expand.rs`, `chain.rs`
+- **`with_condition`** - Found in: `hash_join.rs`
+- **`with_context`** - Found in: `hash_join.rs`
+- **`with_env_filter`** - Found in: `sync_kv_log_store.rs`
+- **`with_guarded_label_values`** - Found in: `merge.rs`, `actor.rs`, `dispatch.rs`, `hash_join.rs`, `union.rs` (and 4 more)
+- **`with_ids`** - Found in: `merge.rs`, `hash_join.rs`, `union.rs`, `asof_join.rs`
+- **`with_idx`** - Found in: `hop_window.rs`, `mod.rs`, `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs` (and 2 more)
+- **`with_match`** - Found in: `hash_join.rs`
+- **`with_match_on_delete`** - Found in: `asof_join.rs`
+- **`with_match_on_insert`** - Found in: `asof_join.rs`
+- **`with_messages`** - Found in: `lookup_union.rs`, `sink.rs`, `chain.rs`
+- **`with_mutation`** - Found in: `receiver.rs`, `merge.rs`, `values.rs`, `dispatch.rs`, `mod.rs` (and 3 more)
+- **`with_name`** - Found in: `hop_window.rs`
+- **`with_number_random`** - Found in: `troublemaker.rs`
+- **`with_prev_epoch_for_test`** - Found in: `merge.rs`, `mod.rs`, `now.rs`
+- **`with_stop`** - Found in: `mod.rs`
+- **`with_varchar`** - Found in: `troublemaker.rs`
+- **`with_visibility`** - Found in: `changelog.rs`, `dispatch.rs`, `nested_loop_temporal_join.rs`, `row_id_gen.rs`, `temporal_join.rs` (and 3 more)
+- **`wm_in_jk`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`wrap`** - Found in: `subtask.rs`, `wrapper.rs`
+- **`wrap_debug`** - Found in: `wrapper.rs`
+- **`write_barrier`** - Found in: `sync_kv_log_store.rs`
+- **`write_chunk`** - Found in: `dml.rs`, `sync_kv_log_store.rs`, `sink.rs`, `stream_reader.rs`
+- **`write_future`** - Found in: `sync_kv_log_store.rs`
+- **`write_future_pause`** - Found in: `sync_kv_log_store.rs`
+- **`write_future_state`** - Found in: `sync_kv_log_store.rs`
+- **`write_handle`** - Found in: `dml.rs`, `stream_reader.rs`
+- **`write_log_stream`** - Found in: `sink.rs`
+- **`write_state`** - Found in: `sync_kv_log_store.rs`
+- **`write_state_post_write_barrier`** - Found in: `sync_kv_log_store.rs`
+- **`write_str`** - Found in: `mod.rs`
+
+### Z
+
+- **`ZipEqDebug`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`ZipEqFast`** - Found in: `values.rs`, `dispatch.rs`, `troublemaker.rs`, `row_id_gen.rs`, `filter.rs`
+- **`zip_eq`** - Found in: `watermark_filter.rs`
+- **`zip_eq_debug`** - Found in: `hash_join.rs`, `nested_loop_temporal_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`zip_eq_fast`** - Found in: `values.rs`, `dispatch.rs`, `troublemaker.rs`, `row_id_gen.rs`, `filter.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,146 @@
+# Keywords: event_log.rs
+
+## File
+- **Path:** `src/meta/src/manager/event_log.rs`
+
+## Extracted Keywords
+
+This file contains 89 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AutoSchemaChangeFail`** - Identifier found in this file
+- **`add_event_logs`** - Identifier found in this file
+- **`any`** - Identifier found in this file
+- **`as_millis`** - Identifier found in this file
+- **`as_ref`** - Identifier found in this file
+#### B
+
+- **`BarrierComplete`** - Identifier found in this file
+#### C
+
+- **`Channel`** - Identifier found in this file
+- **`ChannelId`** - Identifier found in this file
+- **`CollectBarrierFail`** - Identifier found in this file
+- **`CreateStreamJobFail`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`channel`** - Identifier found in this file
+- **`channel_id`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+#### D
+
+- **`DirtyStreamJobClear`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`duration_since`** - Identifier found in this file
+#### E
+
+- **`EventLog`** - Identifier found in this file
+- **`EventLogManagerRef`** - Identifier found in this file
+- **`EventLogManger`** - Identifier found in this file
+- **`EventLogSender`** - Identifier found in this file
+- **`EventStoreRef`** - Identifier found in this file
+- **`entry`** - Identifier found in this file
+- **`event_log`** - Identifier found in this file
+- **`event_log_channel_max_size`** - Identifier found in this file
+- **`event_logs`** - Identifier found in this file
+- **`event_logs_shared`** - Identifier found in this file
+- **`event_rx`** - Identifier found in this file
+- **`event_tx`** - Identifier found in this file
+#### F
+
+- **`FutureExt`** - Identifier found in this file
+- **`flat_map`** - Identifier found in this file
+- **`for_test`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`fuse`** - Identifier found in this file
+#### H
+
+- **`HashMap`** - Identifier found in this file
+- **`has`** - Identifier found in this file
+#### I
+
+- **`InjectBarrierFail`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`is_err`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### J
+
+- **`JoinHandle`** - Identifier found in this file
+#### K
+
+- **`keep_latest_n`** - Identifier found in this file
+#### L
+
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`list_event_logs`** - Identifier found in this file
+#### M
+
+- **`MetaNodeStart`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`max_n`** - Identifier found in this file
+#### N
+
+- **`new`** - Identifier found in this file
+- **`new_v4`** - Identifier found in this file
+- **`now`** - Identifier found in this file
+#### O
+
+- **`or_default`** - Identifier found in this file
+#### P
+
+- **`PbEvent`** - Identifier found in this file
+- **`PbEventLog`** - Identifier found in this file
+- **`parking_lot`** - Identifier found in this file
+- **`pop_front`** - Identifier found in this file
+- **`processing_ts`** - Identifier found in this file
+- **`push_back`** - Identifier found in this file
+#### R
+
+- **`Recovery`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`RwLock`** - Identifier found in this file
+- **`read`** - Identifier found in this file
+- **`recv`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+#### S
+
+- **`ShutdownSender`** - Identifier found in this file
+- **`SinkFail`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SystemTime`** - Identifier found in this file
+- **`select_biased`** - Identifier found in this file
+- **`shared`** - Identifier found in this file
+- **`shutdown_rx`** - Identifier found in this file
+- **`shutdown_rx_shared`** - Identifier found in this file
+- **`shutdown_tx`** - Identifier found in this file
+- **`spawn`** - Identifier found in this file
+- **`start_event_log_manager`** - Identifier found in this file
+#### T
+
+- **`take`** - Identifier found in this file
+- **`take_join_handle`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`try_send`** - Identifier found in this file
+#### U
+
+- **`unique_id`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`VecDeque`** - Identifier found in this file
+- **`values`** - Identifier found in this file
+#### W
+
+- **`WorkerNodePanic`** - Identifier found in this file
+- **`worker_join_handle`** - Identifier found in this file
+- **`worker_loop`** - Identifier found in this file
+- **`write`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,940 @@
+# Keyword Index: parser
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 851
+
+## Keywords (A-Z)
+
+### A
+
+- **`AccessBuilder`** - Found in: `mod.rs`, `json_parser.rs`, `bytes_parser.rs`, `access_builder.rs`
+- **`AccessBuilderImpl`** - Found in: `mod.rs`, `upsert_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`AccessError`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `utils.rs`
+- **`AccessImpl`** - Found in: `json_parser.rs`, `upsert_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`AccessResult`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `utils.rs`
+- **`AdditionalCollectionName`** - Found in: `additional_columns.rs`
+- **`AdditionalColumn`** - Found in: `additional_columns.rs`, `json_parser.rs`, `plain_parser.rs`
+- **`AdditionalColumnFilename`** - Found in: `additional_columns.rs`
+- **`AdditionalColumnHeader`** - Found in: `additional_columns.rs`
+- **`AdditionalColumnHeaders`** - Found in: `additional_columns.rs`
+- **`AdditionalColumnKey`** - Found in: `additional_columns.rs`, `json_parser.rs`
+- **`AdditionalColumnOffset`** - Found in: `additional_columns.rs`
+- **`AdditionalColumnPartition`** - Found in: `additional_columns.rs`
+- **`AdditionalColumnPayload`** - Found in: `additional_columns.rs`
+- **`AdditionalColumnTimestamp`** - Found in: `additional_columns.rs`
+- **`AdditionalColumnType`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `json_parser.rs`, `upsert_parser.rs`
+- **`AdditionalDatabaseName`** - Found in: `additional_columns.rs`
+- **`AdditionalSchemaName`** - Found in: `additional_columns.rs`
+- **`AdditionalSubject`** - Found in: `additional_columns.rs`
+- **`AdditionalTableName`** - Found in: `additional_columns.rs`
+- **`Array`** - Found in: `scalar_adapter.rs`
+- **`ArrayBuilderImpl`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`
+- **`AsReport`** - Found in: `chunk_builder.rs`, `mod.rs`, `sql_server.rs`, `scalar_adapter.rs`, `mysql.rs` (and 1 more)
+- **`Avro`** - Found in: `upsert_parser.rs`, `config.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`AvroAccessBuilder`** - Found in: `access_builder.rs`
+- **`AvroParserConfig`** - Found in: `mod.rs`, `access_builder.rs`
+- **`AvroProperties`** - Found in: `config.rs`
+- **`AwsAuthProps`** - Found in: `config.rs`, `utils.rs`
+- **`accepts`** - Found in: `scalar_adapter.rs`
+- **`access_builder`** - Found in: `mod.rs`
+- **`access_field`** - Found in: `chunk_builder.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`actor_id`** - Found in: `mod.rs`
+- **`actual_txn_id`** - Found in: `chunk_builder.rs`
+- **`additional_col_type`** - Found in: `additional_columns.rs`
+- **`additional_column`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `json_parser.rs`, `upsert_parser.rs` (and 2 more)
+- **`additional_column_type`** - Found in: `parquet_parser.rs`
+- **`additional_columns`** - Found in: `additional_columns.rs`, `mod.rs`
+- **`all`** - Found in: `mod.rs`
+- **`allow`** - Found in: `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs`
+- **`and`** - Found in: `parquet_parser.rs`
+- **`and_then`** - Found in: `chunk_builder.rs`, `scalar_adapter.rs`, `postgres.rs`
+- **`and_utc`** - Found in: `mysql.rs`
+- **`append`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `scalar_adapter.rs`
+- **`append_n`** - Found in: `parquet_parser.rs`
+- **`append_n_null`** - Found in: `parquet_parser.rs`
+- **`applied_columns`** - Found in: `chunk_builder.rs`
+- **`apply`** - Found in: `chunk_builder.rs`
+- **`array_builder`** - Found in: `parquet_parser.rs`
+- **`array_from_arrow_array`** - Found in: `parquet_parser.rs`
+- **`array_impl`** - Found in: `parquet_parser.rs`
+- **`arrow_array_iceberg`** - Found in: `parquet_parser.rs`
+- **`arrow_field`** - Found in: `parquet_parser.rs`
+- **`as_bytes`** - Found in: `csv_parser.rs`, `json_parser.rs`, `scalar_adapter.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`as_deref`** - Found in: `additional_columns.rs`
+- **`as_mut`** - Found in: `json_parser.rs`, `plain_parser.rs`
+- **`as_ref`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`as_report`** - Found in: `chunk_builder.rs`, `mod.rs`, `scalar_adapter.rs`, `utils.rs`
+- **`as_slice`** - Found in: `mysql.rs`
+- **`as_str`** - Found in: `chunk_builder.rs`, `mod.rs`, `sql_server.rs`, `scalar_adapter.rs`, `mysql.rs` (and 1 more)
+- **`assert_debug_eq`** - Found in: `plain_parser.rs`
+- **`assert_eq`** - Found in: `additional_columns.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs` (and 2 more)
+- **`assert_matches`** - Found in: `additional_columns.rs`
+- **`assign_col_id`** - Found in: `additional_columns.rs`
+- **`async_reader`** - Found in: `parquet_parser.rs`
+- **`auto_enum`** - Found in: `mod.rs`
+- **`auto_enums`** - Found in: `mod.rs`
+- **`aws_auth_props`** - Found in: `config.rs`
+- **`aws_utils`** - Found in: `utils.rs`
+
+### B
+
+- **`BigDecimal`** - Found in: `sql_server.rs`
+- **`Binary`** - Found in: `sql_server.rs`
+- **`Bit`** - Found in: `sql_server.rs`, `mysql.rs`
+- **`BitmapBuilder`** - Found in: `chunk_builder.rs`
+- **`Bool`** - Found in: `json_parser.rs`, `sql_server.rs`
+- **`BoxSourceMessageStream`** - Found in: `mod.rs`
+- **`Builtin`** - Found in: `scalar_adapter.rs`
+- **`ByteStreamSourceParser`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`ByteStreamSourceParserImpl`** - Found in: `mod.rs`, `json_parser.rs`
+- **`ByteStreamSourceParserImplTestExt`** - Found in: `mod.rs`, `json_parser.rs`
+- **`Bytea`** - Found in: `sql_server.rs`, `bytes_parser.rs`
+- **`Bytes`** - Found in: `upsert_parser.rs`, `config.rs`, `bytes_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`BytesAccess`** - Found in: `bytes_parser.rs`
+- **`BytesAccessBuilder`** - Found in: `upsert_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`BytesMut`** - Found in: `scalar_adapter.rs`
+- **`BytesProperties`** - Found in: `upsert_parser.rs`, `config.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`batch_len`** - Found in: `mod.rs`
+- **`begin_msg`** - Found in: `plain_parser.rs`
+- **`begin_transaction`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`big_decimal`** - Found in: `scalar_adapter.rs`
+- **`block_on`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`box`** - Found in: `scalar_adapter.rs`
+- **`boxed`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`bucket_name`** - Found in: `utils.rs`
+- **`build_accessor_builder`** - Found in: `upsert_parser.rs`
+- **`build_additional_column_desc`** - Found in: `additional_columns.rs`
+- **`build_header_catalog`** - Found in: `additional_columns.rs`
+- **`build_stream`** - Found in: `config.rs`
+- **`bytes`** - Found in: `utils.rs`
+- **`bytes_from_url`** - Found in: `json_parser.rs`, `utils.rs`
+- **`bytes_parser`** - Found in: `mod.rs`, `upsert_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+
+### C
+
+- **`CanalJson`** - Found in: `mod.rs`
+- **`CanalJsonParser`** - Found in: `mod.rs`
+- **`CdcMessageType`** - Found in: `plain_parser.rs`
+- **`ChangeEventOperation`** - Found in: `upsert_parser.rs`
+- **`CollectionName`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`ColumnCatalog`** - Found in: `additional_columns.rs`, `plain_parser.rs`
+- **`ColumnData`** - Found in: `sql_server.rs`
+- **`ColumnDesc`** - Found in: `additional_columns.rs`, `json_parser.rs`, `plain_parser.rs`
+- **`ColumnId`** - Found in: `additional_columns.rs`
+- **`ColumnType`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `json_parser.rs`, `sql_server.rs` (and 2 more)
+- **`CommonParserConfig`** - Found in: `mod.rs`, `json_parser.rs`, `config.rs`
+- **`ConnectorError`** - Found in: `parquet_parser.rs`, `mod.rs`, `plain_parser.rs`
+- **`ConnectorProperties`** - Found in: `plain_parser.rs`
+- **`ConnectorResult`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs` (and 7 more)
+- **`Csv`** - Found in: `mod.rs`, `config.rs`
+- **`CsvParser`** - Found in: `mod.rs`, `csv_parser.rs`
+- **`CsvProperties`** - Found in: `csv_parser.rs`, `config.rs`
+- **`cardinality`** - Found in: `json_parser.rs`, `plain_parser.rs`
+- **`cdc_message`** - Found in: `plain_parser.rs`
+- **`cdc_meta`** - Found in: `chunk_builder.rs`, `mod.rs`, `plain_parser.rs`, `utils.rs`
+- **`cdc_table_id`** - Found in: `plain_parser.rs`
+- **`cells`** - Found in: `sql_server.rs`
+- **`cfg`** - Found in: `additional_columns.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `mysql.rs` (and 3 more)
+- **`change_event_op`** - Found in: `upsert_parser.rs`
+- **`change_type`** - Found in: `plain_parser.rs`
+- **`channel`** - Found in: `mod.rs`
+- **`check`** - Found in: `chunk_builder.rs`, `mod.rs`, `utils.rs`
+- **`check_available`** - Found in: `config.rs`
+- **`chunk_builder`** - Found in: `mod.rs`
+- **`chunk_columns`** - Found in: `parquet_parser.rs`
+- **`chunk_size`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`chunk_stream`** - Found in: `plain_parser.rs`
+- **`client_config`** - Found in: `config.rs`
+- **`clone`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `json_parser.rs` (and 7 more)
+- **`cloned`** - Found in: `config.rs`
+- **`col_desc`** - Found in: `additional_columns.rs`
+- **`col_name`** - Found in: `additional_columns.rs`
+- **`col_type`** - Found in: `additional_columns.rs`
+- **`collect`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `csv_parser.rs`, `config.rs`, `plain_parser.rs`
+- **`collect_vec`** - Found in: `mod.rs`, `json_parser.rs`, `plain_parser.rs`
+- **`collection_name`** - Found in: `additional_columns.rs`
+- **`column_alias`** - Found in: `additional_columns.rs`
+- **`column_by_name`** - Found in: `parquet_parser.rs`
+- **`column_desc`** - Found in: `additional_columns.rs`, `plain_parser.rs`
+- **`column_descs`** - Found in: `chunk_builder.rs`
+- **`column_id`** - Found in: `additional_columns.rs`, `json_parser.rs`, `plain_parser.rs`
+- **`column_name`** - Found in: `additional_columns.rs`, `upsert_parser.rs`, `config.rs`, `mysql.rs`, `bytes_parser.rs` (and 2 more)
+- **`column_size`** - Found in: `parquet_parser.rs`
+- **`column_type`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `json_parser.rs` (and 4 more)
+- **`columns`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`columns_exist`** - Found in: `additional_columns.rs`
+- **`commit_msg`** - Found in: `plain_parser.rs`
+- **`commit_record`** - Found in: `chunk_builder.rs`
+- **`commit_transaction`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`compat_col_types`** - Found in: `additional_columns.rs`
+- **`compat_cols`** - Found in: `additional_columns.rs`
+- **`compatible_columns`** - Found in: `additional_columns.rs`
+- **`connect`** - Found in: `postgres.rs`
+- **`connector_common`** - Found in: `config.rs`, `utils.rs`
+- **`connector_name`** - Found in: `additional_columns.rs`
+- **`connector_props`** - Found in: `plain_parser.rs`
+- **`connector_service`** - Found in: `plain_parser.rs`
+- **`consume_ready_chunks`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`contains`** - Found in: `additional_columns.rs`, `sql_server.rs`, `scalar_adapter.rs`
+- **`context`** - Found in: `json_parser.rs`, `mysql.rs`
+- **`convert_money_i64_to_type`** - Found in: `sql_server.rs`
+- **`convert_record_batch_to_stream_chunk`** - Found in: `parquet_parser.rs`
+- **`create`** - Found in: `mod.rs`
+- **`create_array_builder`** - Found in: `chunk_builder.rs`, `scalar_adapter.rs`
+- **`create_builders`** - Found in: `chunk_builder.rs`
+- **`create_for_test`** - Found in: `mod.rs`, `json_parser.rs`
+- **`created_at`** - Found in: `json_parser.rs`
+- **`csv_delimiter`** - Found in: `config.rs`
+- **`csv_has_header`** - Found in: `config.rs`
+- **`csv_parser`** - Found in: `mod.rs`
+- **`csv_props`** - Found in: `csv_parser.rs`
+- **`curr_chunk_size`** - Found in: `chunk_builder.rs`
+- **`current_chunk_len`** - Found in: `chunk_builder.rs`
+- **`current_mood`** - Found in: `postgres.rs`
+- **`customer_name`** - Found in: `plain_parser.rs`
+
+### D
+
+- **`DataChunk`** - Found in: `parquet_parser.rs`
+- **`DataType`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `csv_parser.rs`, `json_parser.rs`, `sql_server.rs` (and 5 more)
+- **`DatabaseName`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `utils.rs`
+- **`Date`** - Found in: `json_parser.rs`, `sql_server.rs`
+- **`DateTiberiusWrapper`** - Found in: `sql_server.rs`
+- **`DateTime`** - Found in: `sql_server.rs`
+- **`DateTime2`** - Found in: `sql_server.rs`
+- **`DateTimeOffset`** - Found in: `sql_server.rs`
+- **`DatumCow`** - Found in: `chunk_builder.rs`, `mod.rs`, `utils.rs`
+- **`DatumRef`** - Found in: `mod.rs`, `utils.rs`
+- **`Debezium`** - Found in: `mod.rs`, `config.rs`
+- **`DebeziumAvro`** - Found in: `access_builder.rs`
+- **`DebeziumAvroAccessBuilder`** - Found in: `access_builder.rs`
+- **`DebeziumCdc`** - Found in: `chunk_builder.rs`, `mod.rs`, `plain_parser.rs`, `utils.rs`
+- **`DebeziumCdcMeta`** - Found in: `plain_parser.rs`, `utils.rs`
+- **`DebeziumJson`** - Found in: `plain_parser.rs`, `access_builder.rs`
+- **`DebeziumJsonAccessBuilder`** - Found in: `plain_parser.rs`, `access_builder.rs`
+- **`DebeziumMongo`** - Found in: `mod.rs`, `config.rs`
+- **`DebeziumMongoJson`** - Found in: `mod.rs`, `access_builder.rs`
+- **`DebeziumMongoJsonAccessBuilder`** - Found in: `access_builder.rs`
+- **`DebeziumMongoJsonParser`** - Found in: `mod.rs`
+- **`DebeziumParser`** - Found in: `mod.rs`
+- **`DebeziumProps`** - Found in: `config.rs`
+- **`Decimal`** - Found in: `json_parser.rs`, `sql_server.rs`, `scalar_adapter.rs`
+- **`DecimalTiberiusWrapper`** - Found in: `sql_server.rs`
+- **`DeleteAction`** - Found in: `chunk_builder.rs`
+- **`data_batches`** - Found in: `plain_parser.rs`
+- **`data_chunk`** - Found in: `parquet_parser.rs`
+- **`data_collection`** - Found in: `plain_parser.rs`
+- **`data_collection_order`** - Found in: `plain_parser.rs`
+- **`data_collections`** - Found in: `plain_parser.rs`
+- **`data_msg`** - Found in: `plain_parser.rs`
+- **`data_type`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `csv_parser.rs`, `json_parser.rs` (and 5 more)
+- **`database_name`** - Found in: `additional_columns.rs`
+- **`datum_at`** - Found in: `csv_parser.rs`, `json_parser.rs`, `mysql.rs`, `bytes_parser.rs`
+- **`debezium_cdc_source_cols`** - Found in: `plain_parser.rs`
+- **`debezium_props`** - Found in: `config.rs`
+- **`default`** - Found in: `csv_parser.rs`, `upsert_parser.rs`, `config.rs`, `plain_parser.rs`
+- **`delimiter`** - Found in: `csv_parser.rs`
+- **`deref`** - Found in: `plain_parser.rs`
+- **`derive`** - Found in: `parquet_parser.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `upsert_parser.rs` (and 5 more)
+- **`direct_cdc_event_lag_latency`** - Found in: `mod.rs`
+- **`direct_cdc_event_lag_latency_metrics`** - Found in: `mod.rs`
+- **`display`** - Found in: `utils.rs`
+- **`do_action`** - Found in: `chunk_builder.rs`
+- **`do_delete`** - Found in: `chunk_builder.rs`, `upsert_parser.rs`
+- **`do_insert`** - Found in: `chunk_builder.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`do_update`** - Found in: `chunk_builder.rs`
+- **`download_from_http`** - Found in: `utils.rs`
+- **`drain`** - Found in: `chunk_builder.rs`
+- **`dummy`** - Found in: `mod.rs`, `csv_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`dummy_builder`** - Found in: `plain_parser.rs`
+
+### E
+
+- **`ENUM`** - Found in: `postgres.rs`
+- **`EncodingProperties`** - Found in: `mod.rs`, `upsert_parser.rs`, `config.rs`, `bytes_parser.rs`, `plain_parser.rs` (and 1 more)
+- **`EncodingType`** - Found in: `mod.rs`
+- **`Enum`** - Found in: `scalar_adapter.rs`
+- **`EnumList`** - Found in: `scalar_adapter.rs`
+- **`EnumString`** - Found in: `scalar_adapter.rs`, `postgres.rs`
+- **`Err`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `sql_server.rs`, `scalar_adapter.rs` (and 4 more)
+- **`ExactSizeIterator`** - Found in: `chunk_builder.rs`
+- **`easy_ext`** - Found in: `mod.rs`
+- **`encoding_config`** - Found in: `mod.rs`, `upsert_parser.rs`, `config.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`encoding_properties`** - Found in: `bytes_parser.rs`
+- **`entry`** - Found in: `mod.rs`
+- **`enum_string_integration_test`** - Found in: `postgres.rs`
+- **`enumerate`** - Found in: `plain_parser.rs`
+- **`eq_ignore_ascii_case`** - Found in: `config.rs`
+- **`error_for_status`** - Found in: `utils.rs`
+- **`event_count`** - Found in: `plain_parser.rs`
+- **`event_time`** - Found in: `mod.rs`
+- **`exec_drop`** - Found in: `mysql.rs`
+- **`execute`** - Found in: `postgres.rs`
+- **`existed`** - Found in: `postgres.rs`
+- **`expect`** - Found in: `mod.rs`, `config.rs`, `plain_parser.rs`
+- **`expect_test`** - Found in: `plain_parser.rs`
+- **`expect_tx_id`** - Found in: `plain_parser.rs`
+- **`expected_txn_id`** - Found in: `chunk_builder.rs`
+- **`ext`** - Found in: `mod.rs`
+- **`extend_from_slice`** - Found in: `scalar_adapter.rs`
+- **`extract_cdc_meta_column`** - Found in: `chunk_builder.rs`, `utils.rs`
+- **`extract_database_name`** - Found in: `utils.rs`
+- **`extract_format_encode`** - Found in: `config.rs`
+- **`extract_header_inner`** - Found in: `utils.rs`
+- **`extract_header_inner_from_meta`** - Found in: `chunk_builder.rs`, `utils.rs`
+- **`extract_headers`** - Found in: `utils.rs`
+- **`extract_headers_from_meta`** - Found in: `chunk_builder.rs`, `utils.rs`
+- **`extract_source_struct`** - Found in: `config.rs`
+- **`extract_subject`** - Found in: `utils.rs`
+- **`extract_subject_from_meta`** - Found in: `chunk_builder.rs`, `utils.rs`
+- **`extract_table_name`** - Found in: `utils.rs`
+- **`extract_timestamp`** - Found in: `mod.rs`, `utils.rs`
+- **`extract_timestamp_from_meta`** - Found in: `chunk_builder.rs`, `utils.rs`
+
+### F
+
+- **`F32`** - Found in: `sql_server.rs`
+- **`F64`** - Found in: `sql_server.rs`
+- **`Filename`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`
+- **`Float32`** - Found in: `json_parser.rs`, `sql_server.rs`
+- **`Float64`** - Found in: `json_parser.rs`, `sql_server.rs`
+- **`FnMut`** - Found in: `chunk_builder.rs`
+- **`FromSql`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`FromStr`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`FuturesAsyncReader`** - Found in: `parquet_parser.rs`
+- **`failed`** - Found in: `scalar_adapter.rs`
+- **`fetch_json_schema_and_map_to_columns`** - Found in: `json_parser.rs`
+- **`file_name`** - Found in: `parquet_parser.rs`, `utils.rs`
+- **`file_source_input_row_count_metrics`** - Found in: `parquet_parser.rs`
+- **`fill_secrets`** - Found in: `config.rs`
+- **`filter`** - Found in: `plain_parser.rs`
+- **`filter_map`** - Found in: `additional_columns.rs`
+- **`find_map`** - Found in: `upsert_parser.rs`
+- **`finish`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `scalar_adapter.rs`
+- **`finish_current_chunk`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`first`** - Found in: `json_parser.rs`
+- **`float`** - Found in: `sql_server.rs`
+- **`fold`** - Found in: `additional_columns.rs`
+- **`for`** - Found in: `additional_columns.rs`, `sql_server.rs`, `plain_parser.rs`
+- **`for_await`** - Found in: `parquet_parser.rs`, `mod.rs`
+- **`for_test`** - Found in: `csv_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`format`** - Found in: `access_builder.rs`
+- **`format_encode_options`** - Found in: `config.rs`
+- **`format_encode_options_with_secret`** - Found in: `config.rs`
+- **`format_encode_secret_refs`** - Found in: `config.rs`
+- **`fragment_id`** - Found in: `mod.rs`
+- **`from`** - Found in: `additional_columns.rs`, `json_parser.rs`, `sql_server.rs`, `config.rs`, `scalar_adapter.rs` (and 3 more)
+- **`from_micros`** - Found in: `mysql.rs`
+- **`from_options`** - Found in: `config.rs`
+- **`from_reader`** - Found in: `csv_parser.rs`
+- **`from_scalar`** - Found in: `scalar_adapter.rs`
+- **`from_sql`** - Found in: `sql_server.rs`, `scalar_adapter.rs`, `postgres.rs`
+- **`from_str`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`from_utf8_lossy`** - Found in: `scalar_adapter.rs`
+- **`from_value`** - Found in: `config.rs`
+- **`full_table_name`** - Found in: `mod.rs`
+- **`futures_async_stream`** - Found in: `parquet_parser.rs`, `mod.rs`, `plain_parser.rs`
+
+### G
+
+- **`GenericCounter`** - Found in: `parquet_parser.rs`
+- **`GlueSchemaRegistry`** - Found in: `config.rs`
+- **`GuessNumberUnit`** - Found in: `plain_parser.rs`
+- **`Guid`** - Found in: `sql_server.rs`
+- **`gen_default_addition_col_name`** - Found in: `additional_columns.rs`
+- **`generate_accessor`** - Found in: `json_parser.rs`, `upsert_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`generated_or_default_column`** - Found in: `plain_parser.rs`
+- **`get`** - Found in: `additional_columns.rs`, `config.rs`, `utils.rs`
+- **`get_array_top_level_payload`** - Found in: `json_parser.rs`
+- **`get_config`** - Found in: `config.rs`
+- **`get_conn`** - Found in: `mysql.rs`
+- **`get_kafka_header_item_datatype`** - Found in: `additional_columns.rs`
+- **`get_kafka_topic`** - Found in: `json_parser.rs`, `config.rs`, `utils.rs`
+- **`get_key_column_name`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+- **`get_mut`** - Found in: `csv_parser.rs`
+- **`get_opt`** - Found in: `mysql.rs`
+- **`get_payload`** - Found in: `json_parser.rs`, `bytes_parser.rs`
+- **`get_schema_by_subject`** - Found in: `json_parser.rs`
+- **`get_supported_additional_columns`** - Found in: `additional_columns.rs`
+- **`global`** - Found in: `config.rs`
+- **`got_new`** - Found in: `postgres.rs`
+
+### H
+
+- **`HashMap`** - Found in: `additional_columns.rs`, `mod.rs`
+- **`HashSet`** - Found in: `additional_columns.rs`, `sql_server.rs`, `config.rs`
+- **`HeaderInner`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`Headers`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`handle_data_type`** - Found in: `mysql.rs`, `postgres.rs`
+- **`handle_sr_list`** - Found in: `json_parser.rs`
+- **`has_header`** - Found in: `csv_parser.rs`, `config.rs`
+- **`has_headers`** - Found in: `csv_parser.rs`
+- **`header_inner`** - Found in: `chunk_builder.rs`
+- **`heartbeat`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`heartbeat_msg`** - Found in: `mod.rs`
+- **`http`** - Found in: `utils.rs`
+
+### I
+
+- **`I16`** - Found in: `sql_server.rs`
+- **`I32`** - Found in: `sql_server.rs`
+- **`I64`** - Found in: `sql_server.rs`
+- **`IcebergArrowConvert`** - Found in: `parquet_parser.rs`
+- **`InsertAction`** - Found in: `chunk_builder.rs`
+- **`InstrumentStream`** - Found in: `mod.rs`
+- **`Int16`** - Found in: `json_parser.rs`, `sql_server.rs`
+- **`Int256`** - Found in: `scalar_adapter.rs`
+- **`Int32`** - Found in: `csv_parser.rs`, `json_parser.rs`, `sql_server.rs`
+- **`Int64`** - Found in: `json_parser.rs`, `sql_server.rs`
+- **`Interval`** - Found in: `json_parser.rs`
+- **`IntervalList`** - Found in: `scalar_adapter.rs`
+- **`IntoSql`** - Found in: `sql_server.rs`
+- **`IsNull`** - Found in: `scalar_adapter.rs`
+- **`ignored`** - Found in: `chunk_builder.rs`
+- **`impl_chrono_tiberius_wrapper`** - Found in: `sql_server.rs`
+- **`impl_tiberius_wrapper`** - Found in: `sql_server.rs`
+- **`inc_by`** - Found in: `parquet_parser.rs`
+- **`inc_offset`** - Found in: `parquet_parser.rs`
+- **`info_span`** - Found in: `mod.rs`
+- **`inline`** - Found in: `chunk_builder.rs`
+- **`inner_field`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `utils.rs`
+- **`inner_field_name`** - Found in: `additional_columns.rs`
+- **`inner_type`** - Found in: `scalar_adapter.rs`
+- **`insert`** - Found in: `sql_server.rs`, `config.rs`
+- **`inspect`** - Found in: `plain_parser.rs`
+- **`instrument_with`** - Found in: `mod.rs`
+- **`into`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs` (and 5 more)
+- **`into_chunk_stream`** - Found in: `mod.rs`
+- **`into_inner`** - Found in: `json_parser.rs`
+- **`into_iter`** - Found in: `chunk_builder.rs`, `mod.rs`, `json_parser.rs`, `plain_parser.rs`
+- **`into_owned`** - Found in: `scalar_adapter.rs`
+- **`into_owned_row`** - Found in: `json_parser.rs`
+- **`into_parts`** - Found in: `config.rs`
+- **`into_scalar`** - Found in: `scalar_adapter.rs`, `postgres.rs`
+- **`into_scalar_impl`** - Found in: `scalar_adapter.rs`
+- **`into_sql`** - Found in: `sql_server.rs`
+- **`into_stream`** - Found in: `parquet_parser.rs`
+- **`into_string`** - Found in: `sql_server.rs`
+- **`into_timestamptz`** - Found in: `mysql.rs`
+- **`invisible`** - Found in: `chunk_builder.rs`
+- **`is_cdc_backfill`** - Found in: `additional_columns.rs`
+- **`is_cdc_backfill_table`** - Found in: `additional_columns.rs`
+- **`is_cdc_heartbeat`** - Found in: `mod.rs`
+- **`is_empty`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `upsert_parser.rs` (and 1 more)
+- **`is_err`** - Found in: `csv_parser.rs`
+- **`is_hidden`** - Found in: `plain_parser.rs`
+- **`is_hidden_addition_col`** - Found in: `json_parser.rs`
+- **`is_in_transaction`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`is_none`** - Found in: `plain_parser.rs`
+- **`is_parquet_schema_match_source_schema`** - Found in: `parquet_parser.rs`
+- **`is_pk`** - Found in: `chunk_builder.rs`, `json_parser.rs`
+- **`is_some`** - Found in: `chunk_builder.rs`, `mysql.rs`
+- **`is_some_and`** - Found in: `config.rs`
+- **`iter`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs` (and 3 more)
+- **`iter_mut`** - Found in: `chunk_builder.rs`
+- **`iter_util`** - Found in: `chunk_builder.rs`
+
+### J
+
+- **`Json`** - Found in: `mod.rs`, `json_parser.rs`, `upsert_parser.rs`, `config.rs`, `plain_parser.rs` (and 1 more)
+- **`JsonAccess`** - Found in: `mod.rs`, `json_parser.rs`
+- **`JsonAccessBuilder`** - Found in: `json_parser.rs`, `access_builder.rs`
+- **`JsonParseOptions`** - Found in: `json_parser.rs`
+- **`JsonParser`** - Found in: `json_parser.rs`
+- **`JsonProperties`** - Found in: `json_parser.rs`, `config.rs`
+- **`JsonSchema`** - Found in: `json_parser.rs`
+- **`JsonbVal`** - Found in: `mysql.rs`
+- **`json_parse_options`** - Found in: `json_parser.rs`
+- **`json_parser`** - Found in: `mod.rs`
+- **`json_schema`** - Found in: `json_parser.rs`
+- **`json_schema_to_columns`** - Found in: `json_parser.rs`
+
+### K
+
+- **`Kafka`** - Found in: `chunk_builder.rs`, `mod.rs`, `utils.rs`
+- **`Key`** - Found in: `additional_columns.rs`, `json_parser.rs`, `upsert_parser.rs`
+- **`Kinesis`** - Found in: `utils.rs`
+- **`KvEvent`** - Found in: `chunk_builder.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`kafka_meta`** - Found in: `mod.rs`, `utils.rs`
+- **`key`** - Found in: `parquet_parser.rs`
+- **`key_builder`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+- **`key_column_desc`** - Found in: `json_parser.rs`
+- **`key_column_name`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+- **`key_message_name`** - Found in: `config.rs`
+- **`key_record_name`** - Found in: `config.rs`
+- **`keys`** - Found in: `additional_columns.rs`
+- **`kind`** - Found in: `scalar_adapter.rs`
+- **`kinesis_meta`** - Found in: `utils.rs`
+- **`kv_event`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+
+### L
+
+- **`LabelGuardedMetric`** - Found in: `parquet_parser.rs`
+- **`LazyLock`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `sql_server.rs`, `mysql.rs` (and 1 more)
+- **`List`** - Found in: `additional_columns.rs`, `scalar_adapter.rs`, `mysql.rs`, `postgres.rs`
+- **`ListValue`** - Found in: `scalar_adapter.rs`
+- **`LocalSecretManager`** - Found in: `config.rs`
+- **`LogSuppresser`** - Found in: `chunk_builder.rs`, `mod.rs`, `sql_server.rs`, `mysql.rs`, `postgres.rs`
+- **`lag_ms`** - Found in: `mod.rs`
+- **`last`** - Found in: `mod.rs`
+- **`last_column_id`** - Found in: `additional_columns.rs`
+- **`legacy_dt_name`** - Found in: `additional_columns.rs`
+- **`len`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `sql_server.rs` (and 3 more)
+- **`let`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `config.rs` (and 2 more)
+- **`list`** - Found in: `postgres.rs`
+- **`load_file_descriptor_from_s3`** - Found in: `utils.rs`
+- **`log_error`** - Found in: `sql_server.rs`, `mysql.rs`, `postgres.rs`, `utils.rs`
+- **`logs_contain`** - Found in: `json_parser.rs`
+
+### M
+
+- **`Map`** - Found in: `mysql.rs`, `postgres.rs`
+- **`MapHandling`** - Found in: `mod.rs`, `config.rs`
+- **`Maxwell`** - Found in: `mod.rs`
+- **`MaxwellParser`** - Found in: `mod.rs`
+- **`MessageMeta`** - Found in: `chunk_builder.rs`, `mod.rs`, `plain_parser.rs`
+- **`MongoJson`** - Found in: `mod.rs`, `config.rs`
+- **`MongoProperties`** - Found in: `config.rs`
+- **`MySqlRow`** - Found in: `mysql.rs`
+- **`MysqlCdc`** - Found in: `plain_parser.rs`
+- **`MysqlRow`** - Found in: `mysql.rs`
+- **`macro_export`** - Found in: `utils.rs`
+- **`macro_rules`** - Found in: `csv_parser.rs`, `sql_server.rs`, `mysql.rs`, `postgres.rs`, `utils.rs`
+- **`make_parser`** - Found in: `json_parser.rs`
+- **`make_upsert_parser`** - Found in: `json_parser.rs`
+- **`map`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs` (and 6 more)
+- **`map_err`** - Found in: `csv_parser.rs`, `json_parser.rs`, `config.rs`
+- **`map_handling`** - Found in: `config.rs`
+- **`map_ok`** - Found in: `mod.rs`
+- **`match`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `config.rs`, `scalar_adapter.rs` (and 1 more)
+- **`max_chunk_size`** - Found in: `chunk_builder.rs`
+- **`max_column_id`** - Found in: `additional_columns.rs`
+- **`message_name`** - Found in: `config.rs`
+- **`message_stream`** - Found in: `plain_parser.rs`
+- **`messages_as_jsonb`** - Found in: `config.rs`
+- **`mock_config`** - Found in: `config.rs`
+- **`money_fields`** - Found in: `sql_server.rs`
+- **`msg_meta`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`msg_stream`** - Found in: `mod.rs`
+- **`msg_type`** - Found in: `plain_parser.rs`
+- **`mysql_async`** - Found in: `mysql.rs`
+- **`mysql_datum_index`** - Found in: `mysql.rs`
+- **`mysql_datum_to_rw_datum`** - Found in: `mod.rs`, `mysql.rs`
+- **`mysql_row`** - Found in: `mysql.rs`
+- **`mysql_row_to_owned_row`** - Found in: `mod.rs`, `mysql.rs`
+
+### N
+
+- **`NaiveDate`** - Found in: `sql_server.rs`, `mysql.rs`
+- **`NaiveDateTime`** - Found in: `sql_server.rs`, `mysql.rs`
+- **`NaiveTime`** - Found in: `sql_server.rs`, `mysql.rs`
+- **`Nats`** - Found in: `utils.rs`
+- **`NegativeInf`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`NoTls`** - Found in: `postgres.rs`
+- **`Normalized`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`Numeric`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`NumericList`** - Found in: `scalar_adapter.rs`
+- **`name`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`name_strategy`** - Found in: `config.rs`
+- **`named`** - Found in: `json_parser.rs`
+- **`named_with_additional_column`** - Found in: `additional_columns.rs`
+- **`nats_meta`** - Found in: `utils.rs`
+- **`new`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs` (and 10 more)
+- **`new_default`** - Found in: `upsert_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`new_for_schema_event`** - Found in: `plain_parser.rs`
+- **`new_txn_id`** - Found in: `chunk_builder.rs`
+- **`new_with_options`** - Found in: `json_parser.rs`
+- **`next`** - Found in: `additional_columns.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `mysql.rs` (and 2 more)
+- **`not`** - Found in: `json_parser.rs`
+- **`now`** - Found in: `mod.rs`
+- **`num_rows`** - Found in: `parquet_parser.rs`
+- **`nvarchar`** - Found in: `sql_server.rs`
+
+### O
+
+- **`Offset`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`
+- **`Output`** - Found in: `chunk_builder.rs`
+- **`OwnedRow`** - Found in: `sql_server.rs`, `mysql.rs`, `postgres.rs`
+- **`observe`** - Found in: `mod.rs`
+- **`once`** - Found in: `mod.rs`
+- **`oneshot_rx`** - Found in: `mod.rs`
+- **`oneshot_tx`** - Found in: `mod.rs`
+- **`ongoing_txn`** - Found in: `chunk_builder.rs`
+- **`ongoing_txn_id`** - Found in: `chunk_builder.rs`
+- **`only_parse_payload`** - Found in: `csv_parser.rs`, `utils.rs`
+- **`op_builder`** - Found in: `chunk_builder.rs`
+- **`ops`** - Found in: `chunk_builder.rs`
+- **`options_with_secret`** - Found in: `config.rs`
+- **`or_insert_with`** - Found in: `mod.rs`
+- **`order_date`** - Found in: `plain_parser.rs`
+- **`order_id`** - Found in: `plain_parser.rs`
+- **`order_status`** - Found in: `plain_parser.rs`
+- **`orders_tx`** - Found in: `plain_parser.rs`
+- **`other`** - Found in: `upsert_parser.rs`
+- **`output_for`** - Found in: `chunk_builder.rs`
+- **`owned_row`** - Found in: `mysql.rs`
+
+### P
+
+- **`ParquetParser`** - Found in: `parquet_parser.rs`, `mod.rs`
+- **`ParquetRecordBatchStream`** - Found in: `parquet_parser.rs`
+- **`ParseResult`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`ParserConfig`** - Found in: `mod.rs`, `json_parser.rs`, `config.rs`
+- **`ParserFormat`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`PartialEq`** - Found in: `mod.rs`
+- **`Partition`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`Payload`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`PbDataType`** - Found in: `utils.rs`
+- **`PbSchemaRegistryNameStrategy`** - Found in: `config.rs`
+- **`PgNumeric`** - Found in: `scalar_adapter.rs`, `postgres.rs`
+- **`Plain`** - Found in: `mod.rs`
+- **`PlainParser`** - Found in: `mod.rs`, `json_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`PositiveInf`** - Found in: `sql_server.rs`, `scalar_adapter.rs`
+- **`PostgresCdc`** - Found in: `plain_parser.rs`
+- **`Protobuf`** - Found in: `upsert_parser.rs`, `config.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`ProtobufAccessBuilder`** - Found in: `access_builder.rs`
+- **`ProtobufParserConfig`** - Found in: `access_builder.rs`
+- **`ProtobufProperties`** - Found in: `config.rs`
+- **`ProtocolProperties`** - Found in: `mod.rs`, `json_parser.rs`, `config.rs`, `bytes_parser.rs`
+- **`parquet_column`** - Found in: `parquet_parser.rs`
+- **`parquet_parser`** - Found in: `mod.rs`
+- **`parquet_source_skip_row_count_metrics`** - Found in: `parquet_parser.rs`
+- **`parse`** - Found in: `mod.rs`, `json_parser.rs`, `scalar_adapter.rs`
+- **`parse_bytes`** - Found in: `json_parser.rs`
+- **`parse_field`** - Found in: `chunk_builder.rs`
+- **`parse_inner`** - Found in: `csv_parser.rs`, `upsert_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`, `utils.rs`
+- **`parse_message_stream`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`parse_one`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`parse_one_with_txn`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`parse_rows`** - Found in: `plain_parser.rs`
+- **`parse_schema_change`** - Found in: `plain_parser.rs`
+- **`parse_str`** - Found in: `json_parser.rs`
+- **`parse_stream`** - Found in: `mod.rs`
+- **`parse_string`** - Found in: `csv_parser.rs`
+- **`parse_transaction_meta`** - Found in: `plain_parser.rs`
+- **`parse_upsert`** - Found in: `mod.rs`, `json_parser.rs`
+- **`parser_config`** - Found in: `mod.rs`
+- **`parser_format`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`payload_builder`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+- **`payload_start_idx`** - Found in: `json_parser.rs`
+- **`pb_data_type`** - Found in: `additional_columns.rs`
+- **`person`** - Found in: `postgres.rs`
+- **`pg_bigdecimal`** - Found in: `scalar_adapter.rs`
+- **`pg_name`** - Found in: `scalar_adapter.rs`
+- **`pg_numeric_is_special`** - Found in: `scalar_adapter.rs`
+- **`pg_numeric_to_rw_int256`** - Found in: `scalar_adapter.rs`
+- **`pg_numeric_to_rw_numeric`** - Found in: `scalar_adapter.rs`
+- **`pg_numeric_to_string`** - Found in: `scalar_adapter.rs`
+- **`pg_type`** - Found in: `scalar_adapter.rs`
+- **`pin`** - Found in: `mod.rs`
+- **`pin_mut`** - Found in: `mysql.rs`
+- **`placeholder`** - Found in: `additional_columns.rs`
+- **`plain_parser`** - Found in: `mod.rs`, `bytes_parser.rs`
+- **`plan_common`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `json_parser.rs`, `upsert_parser.rs` (and 1 more)
+- **`pop`** - Found in: `chunk_builder.rs`, `csv_parser.rs`
+- **`position`** - Found in: `csv_parser.rs`
+- **`postgres_cell_to_scalar_impl`** - Found in: `postgres.rs`
+- **`postgres_row_to_owned_row`** - Found in: `mod.rs`, `postgres.rs`
+- **`process_time`** - Found in: `mod.rs`
+- **`process_time_ms`** - Found in: `mod.rs`
+- **`product_id`** - Found in: `plain_parser.rs`
+- **`proto_message_name`** - Found in: `config.rs`
+- **`protocol_config`** - Found in: `mod.rs`, `json_parser.rs`, `config.rs`, `bytes_parser.rs`
+- **`pub`** - Found in: `mod.rs`, `upsert_parser.rs`, `scalar_adapter.rs`, `plain_parser.rs`, `utils.rs`
+- **`push`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `sql_server.rs`, `scalar_adapter.rs`, `mysql.rs` (and 2 more)
+
+### Q
+
+- **`query_iter`** - Found in: `mysql.rs`
+- **`query_one`** - Found in: `postgres.rs`
+
+### R
+
+- **`ReaderBuilder`** - Found in: `csv_parser.rs`
+- **`RecordBatch`** - Found in: `parquet_parser.rs`
+- **`RecordType`** - Found in: `chunk_builder.rs`
+- **`RisingWave`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs` (and 11 more)
+- **`RowId`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `mod.rs`
+- **`RowIdGenExecutor`** - Found in: `mod.rs`
+- **`RowWriterAction`** - Found in: `chunk_builder.rs`
+- **`RustDecimal`** - Found in: `sql_server.rs`, `scalar_adapter.rs`, `mysql.rs`
+- **`RwNumeric`** - Found in: `scalar_adapter.rs`
+- **`read`** - Found in: `utils.rs`
+- **`read_row`** - Found in: `csv_parser.rs`
+- **`reader_builder`** - Found in: `csv_parser.rs`
+- **`ready_chunks`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`record_batch`** - Found in: `parquet_parser.rs`
+- **`record_batch_stream`** - Found in: `parquet_parser.rs`
+- **`record_name`** - Found in: `config.rs`
+- **`records`** - Found in: `csv_parser.rs`
+- **`reject_unknown_connector`** - Found in: `additional_columns.rs`
+- **`replace`** - Found in: `chunk_builder.rs`
+- **`report`** - Found in: `mod.rs`
+- **`reserved_capacity`** - Found in: `chunk_builder.rs`
+- **`result_set`** - Found in: `mysql.rs`
+- **`reverse`** - Found in: `csv_parser.rs`
+- **`risingwave_common`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs` (and 10 more)
+- **`risingwave_connector_codec`** - Found in: `chunk_builder.rs`, `mod.rs`, `json_parser.rs`, `config.rs`, `access_builder.rs`
+- **`risingwave_pb`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `json_parser.rs`, `upsert_parser.rs` (and 3 more)
+- **`rollback`** - Found in: `chunk_builder.rs`
+- **`row`** - Found in: `chunk_builder.rs`
+- **`row_id`** - Found in: `parquet_parser.rs`
+- **`row_meta`** - Found in: `chunk_builder.rs`, `plain_parser.rs`
+- **`row_op`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+- **`row_schema_location`** - Found in: `config.rs`
+- **`row_stream`** - Found in: `mysql.rs`
+- **`row_vec`** - Found in: `json_parser.rs`
+- **`row_writer`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`rows`** - Found in: `chunk_builder.rs`, `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs`
+- **`rust_decimal`** - Found in: `sql_server.rs`, `mysql.rs`
+- **`rust_type`** - Found in: `mysql.rs`
+- **`rw_column_name`** - Found in: `parquet_parser.rs`
+- **`rw_columns`** - Found in: `parquet_parser.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `upsert_parser.rs` (and 2 more)
+- **`rw_data_type`** - Found in: `parquet_parser.rs`, `mysql.rs`
+- **`rw_field`** - Found in: `sql_server.rs`, `mysql.rs`, `postgres.rs`
+- **`rw_key`** - Found in: `json_parser.rs`
+- **`rw_numeric_to_pg_numeric`** - Found in: `scalar_adapter.rs`
+- **`rw_type`** - Found in: `scalar_adapter.rs`, `mysql.rs`
+
+### S
+
+- **`ScalarAdapter`** - Found in: `scalar_adapter.rs`, `postgres.rs`
+- **`ScalarImpl`** - Found in: `parquet_parser.rs`, `csv_parser.rs`, `json_parser.rs`, `sql_server.rs`, `scalar_adapter.rs` (and 3 more)
+- **`ScalarImplTiberiusWrapper`** - Found in: `mod.rs`, `sql_server.rs`
+- **`ScalarRefImpl`** - Found in: `chunk_builder.rs`, `scalar_adapter.rs`
+- **`SchemaChange`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`SchemaChangeEnvelope`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`SchemaLocation`** - Found in: `config.rs`
+- **`SchemaName`** - Found in: `additional_columns.rs`
+- **`SchemaRegistryConfig`** - Found in: `mod.rs`, `json_parser.rs`, `config.rs`
+- **`Self`** - Found in: `sql_server.rs`
+- **`SmallDateTime`** - Found in: `sql_server.rs`
+- **`SmallVec`** - Found in: `chunk_builder.rs`
+- **`Some`** - Found in: `parquet_parser.rs`, `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs` (and 9 more)
+- **`SourceChunkStream`** - Found in: `mod.rs`
+- **`SourceColumnDesc`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs` (and 4 more)
+- **`SourceColumnType`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `mod.rs`, `json_parser.rs`
+- **`SourceContext`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`SourceContextRef`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`SourceCtrlOpts`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`SourceDescBuilder`** - Found in: `config.rs`
+- **`SourceEncode`** - Found in: `config.rs`
+- **`SourceFormat`** - Found in: `config.rs`
+- **`SourceMessage`** - Found in: `chunk_builder.rs`, `mod.rs`, `plain_parser.rs`
+- **`SourceMeta`** - Found in: `chunk_builder.rs`, `mod.rs`, `json_parser.rs`, `bytes_parser.rs`, `plain_parser.rs` (and 2 more)
+- **`SourceParserIntoStreamExt`** - Found in: `mod.rs`
+- **`SourceReader`** - Found in: `config.rs`
+- **`SourceStreamChunkBuilder`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`SourceStreamChunkRowWriter`** - Found in: `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`SpecificParserConfig`** - Found in: `json_parser.rs`, `upsert_parser.rs`, `config.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`SplitId`** - Found in: `plain_parser.rs`
+- **`StreamCdcScan`** - Found in: `additional_columns.rs`
+- **`StreamChunk`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `mod.rs`
+- **`StreamChunkTestExt`** - Found in: `json_parser.rs`
+- **`StreamExt`** - Found in: `mod.rs`, `mysql.rs`, `plain_parser.rs`
+- **`StreamSourceInfo`** - Found in: `config.rs`
+- **`String`** - Found in: `sql_server.rs`
+- **`Struct`** - Found in: `additional_columns.rs`, `json_parser.rs`, `mysql.rs`, `postgres.rs`
+- **`StructType`** - Found in: `additional_columns.rs`, `json_parser.rs`
+- **`StructValue`** - Found in: `json_parser.rs`
+- **`Subject`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`scalar_adapter`** - Found in: `mod.rs`, `postgres.rs`
+- **`schema_arn`** - Found in: `config.rs`
+- **`schema_change`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`schema_change_builder`** - Found in: `plain_parser.rs`
+- **`schema_change_tx`** - Found in: `mod.rs`
+- **`schema_location`** - Found in: `json_parser.rs`, `config.rs`
+- **`schema_name`** - Found in: `additional_columns.rs`
+- **`schema_registry`** - Found in: `mod.rs`, `json_parser.rs`, `config.rs`
+- **`schema_registry_auth`** - Found in: `json_parser.rs`
+- **`scheme`** - Found in: `utils.rs`
+- **`secret_refs`** - Found in: `config.rs`
+- **`send`** - Found in: `mod.rs`
+- **`serde_json`** - Found in: `config.rs`, `mysql.rs`
+- **`server_id`** - Found in: `plain_parser.rs`
+- **`simd_json`** - Found in: `json_parser.rs`
+- **`simd_json_parser`** - Found in: `plain_parser.rs`, `access_builder.rs`
+- **`simple`** - Found in: `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs`
+- **`skip_col_id`** - Found in: `additional_columns.rs`
+- **`source_add_partition_offset_cols`** - Found in: `additional_columns.rs`
+- **`source_column`** - Found in: `parquet_parser.rs`
+- **`source_ctrl_opts`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`source_ctx`** - Found in: `mod.rs`, `csv_parser.rs`, `upsert_parser.rs`, `plain_parser.rs`
+- **`source_id`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`source_message_stream`** - Found in: `plain_parser.rs`
+- **`source_messages`** - Found in: `mod.rs`
+- **`source_meta`** - Found in: `chunk_builder.rs`, `mod.rs`, `upsert_parser.rs`, `plain_parser.rs`, `access_builder.rs`
+- **`source_msg_batch`** - Found in: `plain_parser.rs`
+- **`source_name`** - Found in: `mod.rs`
+- **`source_parse_chunk`** - Found in: `mod.rs`
+- **`source_struct`** - Found in: `config.rs`
+- **`source_ts_ms`** - Found in: `mod.rs`
+- **`spawn`** - Found in: `postgres.rs`
+- **`split`** - Found in: `config.rs`
+- **`split_id`** - Found in: `chunk_builder.rs`, `mod.rs`, `plain_parser.rs`
+- **`split_txn`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`sql_server`** - Found in: `mod.rs`
+- **`sql_server_row_to_owned_row`** - Found in: `mod.rs`, `sql_server.rs`
+- **`standard`** - Found in: `sql_server.rs`
+- **`str_to_bool`** - Found in: `csv_parser.rs`
+- **`stream`** - Found in: `mod.rs`
+- **`stream_record`** - Found in: `chunk_builder.rs`
+- **`string_to_pg_numeric`** - Found in: `scalar_adapter.rs`
+- **`strong_schema`** - Found in: `config.rs`
+- **`struct_inner`** - Found in: `additional_columns.rs`
+- **`suppressed_count`** - Found in: `chunk_builder.rs`, `mod.rs`, `utils.rs`
+- **`system_column`** - Found in: `plain_parser.rs`
+
+### T
+
+- **`TODO`** - Found in: `sql_server.rs`, `scalar_adapter.rs`, `postgres.rs`, `utils.rs`
+- **`TableName`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `utils.rs`
+- **`TableSchemaChange`** - Found in: `plain_parser.rs`
+- **`Time`** - Found in: `sql_server.rs`
+- **`TimeTiberiusWrapper`** - Found in: `sql_server.rs`
+- **`Timestamp`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `json_parser.rs`, `sql_server.rs`, `utils.rs`
+- **`TimestampTiberiusWrapper`** - Found in: `sql_server.rs`
+- **`Timestamptz`** - Found in: `sql_server.rs`
+- **`TimestamptzHandling`** - Found in: `mod.rs`, `config.rs`, `plain_parser.rs`
+- **`TimestamptzTiberiusWrapper`** - Found in: `sql_server.rs`
+- **`TinyInt`** - Found in: `mysql.rs`
+- **`ToOwnedDatum`** - Found in: `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs`
+- **`ToSql`** - Found in: `scalar_adapter.rs`
+- **`Transaction`** - Found in: `chunk_builder.rs`
+- **`TransactionControl`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`TransactionMeta`** - Found in: `plain_parser.rs`
+- **`TryFutureExt`** - Found in: `mod.rs`
+- **`TypeError`** - Found in: `csv_parser.rs`
+- **`table`** - Found in: `additional_columns.rs`
+- **`table_changes`** - Found in: `plain_parser.rs`
+- **`table_id`** - Found in: `mod.rs`
+- **`table_name`** - Found in: `additional_columns.rs`
+- **`take`** - Found in: `chunk_builder.rs`
+- **`take_opt`** - Found in: `mysql.rs`
+- **`test_bytes_parse_object_top_level`** - Found in: `bytes_parser.rs`
+- **`test_bytes_parser`** - Found in: `bytes_parser.rs`
+- **`test_convert_mysql_row_to_owned_row`** - Found in: `mysql.rs`
+- **`test_csv_with_headers`** - Found in: `csv_parser.rs`
+- **`test_csv_without_headers`** - Found in: `csv_parser.rs`
+- **`test_emit_transactional_chunk`** - Found in: `plain_parser.rs`
+- **`test_gen_default_addition_col_name`** - Found in: `additional_columns.rs`
+- **`test_json_parse_array_top_level`** - Found in: `json_parser.rs`
+- **`test_json_parse_object_top_level`** - Found in: `json_parser.rs`
+- **`test_json_parse_struct`** - Found in: `json_parser.rs`
+- **`test_json_parse_struct_from_string`** - Found in: `json_parser.rs`
+- **`test_json_parse_struct_missing_field_warning`** - Found in: `json_parser.rs`
+- **`test_json_parser`** - Found in: `json_parser.rs`
+- **`test_json_parser_failed`** - Found in: `json_parser.rs`
+- **`test_json_upsert_parser`** - Found in: `json_parser.rs`
+- **`test_parse_boolean`** - Found in: `csv_parser.rs`
+- **`test_parse_schema_change`** - Found in: `plain_parser.rs`
+- **`test_parse_transaction_metadata`** - Found in: `plain_parser.rs`
+- **`test_prelude`** - Found in: `json_parser.rs`
+- **`test_utils`** - Found in: `mod.rs`, `json_parser.rs`
+- **`then_some`** - Found in: `mod.rs`
+- **`thiserror_ext`** - Found in: `chunk_builder.rs`, `mod.rs`, `sql_server.rs`, `scalar_adapter.rs`, `mysql.rs` (and 1 more)
+- **`time_zone`** - Found in: `mysql.rs`
+- **`timestamp_micros`** - Found in: `mysql.rs`
+- **`timestamp_millis`** - Found in: `mod.rs`
+- **`timestamptz_handling`** - Found in: `json_parser.rs`, `config.rs`
+- **`tinyint`** - Found in: `mysql.rs`
+- **`to_arrow_field`** - Found in: `parquet_parser.rs`
+- **`to_borrowed_value`** - Found in: `json_parser.rs`
+- **`to_datetime_utc`** - Found in: `sql_server.rs`
+- **`to_file_path`** - Found in: `utils.rs`
+- **`to_lowercase`** - Found in: `additional_columns.rs`
+- **`to_owned`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `config.rs` (and 3 more)
+- **`to_owned_datum`** - Found in: `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs`
+- **`to_protobuf`** - Found in: `additional_columns.rs`
+- **`to_sql`** - Found in: `scalar_adapter.rs`, `postgres.rs`
+- **`to_sql_checked`** - Found in: `scalar_adapter.rs`
+- **`to_string`** - Found in: `parquet_parser.rs`, `mod.rs`, `csv_parser.rs`, `sql_server.rs`, `scalar_adapter.rs`
+- **`to_uppercase`** - Found in: `sql_server.rs`
+- **`to_value`** - Found in: `config.rs`
+- **`to_vec`** - Found in: `mod.rs`, `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs`, `plain_parser.rs`
+- **`tokio_postgres`** - Found in: `scalar_adapter.rs`, `postgres.rs`
+- **`tokio_stream`** - Found in: `mysql.rs`
+- **`tokio_util`** - Found in: `parquet_parser.rs`
+- **`total_order`** - Found in: `plain_parser.rs`
+- **`traced_test`** - Found in: `json_parser.rs`
+- **`tracing_test`** - Found in: `json_parser.rs`
+- **`transaction_control`** - Found in: `plain_parser.rs`
+- **`transaction_meta_builder`** - Found in: `plain_parser.rs`
+- **`transpose`** - Found in: `csv_parser.rs`, `scalar_adapter.rs`
+- **`try_for_each`** - Found in: `chunk_builder.rs`
+- **`try_from`** - Found in: `config.rs`
+- **`try_get`** - Found in: `sql_server.rs`, `postgres.rs`
+- **`try_into`** - Found in: `additional_columns.rs`
+- **`try_match_expand`** - Found in: `bytes_parser.rs`
+- **`try_stream`** - Found in: `parquet_parser.rs`, `mod.rs`, `plain_parser.rs`
+- **`ts_ms`** - Found in: `plain_parser.rs`
+- **`txn_ctl`** - Found in: `mod.rs`
+- **`txn_id`** - Found in: `chunk_builder.rs`
+- **`txn_started_in_last_batch`** - Found in: `mod.rs`
+- **`type`** - Found in: `scalar_adapter.rs`
+
+### U
+
+- **`UnsupportedAdditionalColumn`** - Found in: `utils.rs`
+- **`UnsupportedType`** - Found in: `csv_parser.rs`
+- **`UpdateAction`** - Found in: `chunk_builder.rs`
+- **`Upsert`** - Found in: `mod.rs`
+- **`UpsertParser`** - Found in: `mod.rs`, `json_parser.rs`, `upsert_parser.rs`
+- **`Utf8`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`, `csv_parser.rs`, `json_parser.rs`, `scalar_adapter.rs`
+- **`Uuid`** - Found in: `scalar_adapter.rs`
+- **`UuidList`** - Found in: `scalar_adapter.rs`
+- **`unused_async`** - Found in: `csv_parser.rs`, `json_parser.rs`, `bytes_parser.rs`
+- **`unused_variables`** - Found in: `config.rs`
+- **`unwrap`** - Found in: `additional_columns.rs`, `chunk_builder.rs`, `mod.rs`, `csv_parser.rs`, `json_parser.rs` (and 7 more)
+- **`unwrap_or`** - Found in: `additional_columns.rs`, `chunk_builder.rs`
+- **`unwrap_or_default`** - Found in: `csv_parser.rs`
+- **`unwrap_or_else`** - Found in: `additional_columns.rs`
+- **`upsert_parser`** - Found in: `mod.rs`, `plain_parser.rs`
+- **`upstream_ddl`** - Found in: `plain_parser.rs`
+- **`use_schema_registry`** - Found in: `json_parser.rs`, `config.rs`
+- **`user_source_error`** - Found in: `mod.rs`
+
+### V
+
+- **`VALUES`** - Found in: `postgres.rs`
+- **`valid`** - Found in: `json_parser.rs`
+- **`validate_pg_type_to_rw_type`** - Found in: `scalar_adapter.rs`
+- **`value_for_column`** - Found in: `chunk_builder.rs`, `mod.rs`
+- **`varbinary`** - Found in: `sql_server.rs`
+- **`varchar`** - Found in: `plain_parser.rs`
+- **`variant_name`** - Found in: `mod.rs`, `sql_server.rs`
+- **`vis_builder`** - Found in: `chunk_builder.rs`
+
+### W
+
+- **`WithOptionsSecResolved`** - Found in: `config.rs`
+- **`with_capacity`** - Found in: `parquet_parser.rs`, `chunk_builder.rs`
+- **`with_context`** - Found in: `utils.rs`
+- **`with_guarded_label_values`** - Found in: `mod.rs`
+- **`with_key`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+- **`with_meta`** - Found in: `chunk_builder.rs`, `mod.rs`, `plain_parser.rs`
+- **`with_name`** - Found in: `mysql.rs`
+- **`with_properties`** - Found in: `config.rs`
+- **`with_type`** - Found in: `parquet_parser.rs`
+- **`with_value`** - Found in: `upsert_parser.rs`, `plain_parser.rs`
+- **`with_visibility`** - Found in: `chunk_builder.rs`
+- **`wrapped_f`** - Found in: `chunk_builder.rs`
+- **`wrapper_name`** - Found in: `sql_server.rs`
+
+### X
+
+- **`Xml`** - Found in: `sql_server.rs`
+- **`XmlData`** - Found in: `sql_server.rs`
+
+### Z
+
+- **`ZipEqFast`** - Found in: `chunk_builder.rs`
+- **`zip_eq_fast`** - Found in: `chunk_builder.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

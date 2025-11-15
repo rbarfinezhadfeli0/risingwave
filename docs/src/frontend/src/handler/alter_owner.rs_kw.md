@@ -1,0 +1,132 @@
+# Keywords: alter_owner.rs
+
+## File
+- **Path:** `src/frontend/src/handler/alter_owner.rs`
+
+## Extracted Keywords
+
+This file contains 85 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AclMode`** - Identifier found in this file
+- **`alter_owner`** - Identifier found in this file
+- **`alter_owner_request`** - Identifier found in this file
+- **`as_deref`** - Identifier found in this file
+#### C
+
+- **`CatalogError`** - Identifier found in this file
+- **`ConnectionId`** - Identifier found in this file
+- **`catalog_reader`** - Identifier found in this file
+- **`catalog_writer`** - Identifier found in this file
+- **`check_privilege_for_drop_alter`** - Identifier found in this file
+- **`check_privilege_for_drop_alter_db_schema`** - Identifier found in this file
+- **`check_schema_create_privilege`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`config`** - Identifier found in this file
+#### D
+
+- **`DatabaseId`** - Identifier found in this file
+- **`database`** - Identifier found in this file
+- **`db_name`** - Identifier found in this file
+- **`ddl_service`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`ErrorCode`** - Identifier found in this file
+- **`empty_result`** - Identifier found in this file
+- **`env`** - Identifier found in this file
+#### G
+
+- **`get_connection_by_name`** - Identifier found in this file
+- **`get_created_table_by_name`** - Identifier found in this file
+- **`get_database_by_name`** - Identifier found in this file
+- **`get_schema_by_name`** - Identifier found in this file
+- **`get_sink_by_name`** - Identifier found in this file
+- **`get_source_by_name`** - Identifier found in this file
+- **`get_subscription_by_name`** - Identifier found in this file
+- **`get_user_by_name`** - Identifier found in this file
+- **`get_view_by_name`** - Identifier found in this file
+- **`grant_privilege`** - Identifier found in this file
+#### H
+
+- **`HandlerArgs`** - Identifier found in this file
+- **`handle_alter_owner`** - Identifier found in this file
+- **`handler_args`** - Identifier found in this file
+- **`has_privilege`** - Identifier found in this file
+#### I
+
+- **`into`** - Identifier found in this file
+- **`is_super`** - Identifier found in this file
+- **`is_super_user`** - Identifier found in this file
+#### L
+
+- **`let`** - Identifier found in this file
+#### N
+
+- **`NotFound`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_owner`** - Identifier found in this file
+- **`new_owner_name`** - Identifier found in this file
+#### O
+
+- **`ObjectName`** - Identifier found in this file
+- **`OwnedByUserCatalog`** - Identifier found in this file
+- **`obj_name`** - Identifier found in this file
+- **`ok_or`** - Identifier found in this file
+- **`owner`** - Identifier found in this file
+- **`owner_id`** - Identifier found in this file
+#### P
+
+- **`PermissionDenied`** - Identifier found in this file
+- **`pg_response`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`RwPgResponse`** - Identifier found in this file
+- **`read_guard`** - Identifier found in this file
+- **`real_obj_name`** - Identifier found in this file
+- **`real_value`** - Identifier found in this file
+- **`resolve_schema_qualified_name`** - Identifier found in this file
+- **`resolve_user_name`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+- **`root_catalog`** - Identifier found in this file
+#### S
+
+- **`SchemaId`** - Identifier found in this file
+- **`SchemaPath`** - Identifier found in this file
+- **`SessionImpl`** - Identifier found in this file
+- **`SinkId`** - Identifier found in this file
+- **`SourceId`** - Identifier found in this file
+- **`StatementType`** - Identifier found in this file
+- **`SubscriptionId`** - Identifier found in this file
+- **`schema_id`** - Identifier found in this file
+- **`schema_name`** - Identifier found in this file
+- **`schema_path`** - Identifier found in this file
+- **`search_path`** - Identifier found in this file
+- **`sink_id`** - Identifier found in this file
+- **`stmt_type`** - Identifier found in this file
+- **`subscription_id`** - Identifier found in this file
+#### T
+
+- **`TableId`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+#### U
+
+- **`UserCatalog`** - Identifier found in this file
+- **`user_catalog`** - Identifier found in this file
+- **`user_info_reader`** - Identifier found in this file
+- **`user_name`** - Identifier found in this file
+- **`user_reader`** - Identifier found in this file
+#### V
+
+- **`ViewId`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

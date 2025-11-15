@@ -1,0 +1,90 @@
+# Keyword Index: java
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 46
+
+## Keywords (A-Z)
+
+### B
+
+- **`BigDecimal`** - Found in: `com_risingwave_java_binding_Binding.h`
+
+### C
+
+- **`CheckStyle`** - Found in: `dev.md`
+- **`Code`** - Found in: `dev.md`
+- **`com_risingwave_java_binding_Binding`** - Found in: `com_risingwave_java_binding_Binding.h`
+
+### I
+
+- **`ide_setup`** - Found in: `dev.md`
+
+### J
+
+- **`Java_com_risingwave_java_binding_Binding_defaultVnodeCount`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorClose`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetArrayValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetBooleanValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetByteaValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetDateValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetDecimalValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetDoubleValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetFloatValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetInt16Value`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetInt32Value`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetInt64Value`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetIntervalValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetJsonbValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetKey`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetOp`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetStringValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetTimeValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetTimestampValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorGetTimestamptzValue`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorIsNull`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorNewFromStreamChunkPayload`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorNewFromStreamChunkPretty`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorNewHummock`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_iteratorNext`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_recvSinkCoordinatorRequestFromChannel`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_recvSinkWriterRequestFromChannel`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_sendCdcSourceMsgToChannel`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_sendSinkCoordinatorResponseToChannel`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_sendSinkWriterErrorToChannel`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`Java_com_risingwave_java_binding_Binding_sendSinkWriterResponseToChannel`** - Found in: `com_risingwave_java_binding_Binding.h`
+
+### L
+
+- **`LocalDate`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`LocalDatetime`** - Found in: `com_risingwave_java_binding_Binding.h`
+- **`LocalTime`** - Found in: `com_risingwave_java_binding_Binding.h`
+
+### O
+
+- **`OffsetDatetime`** - Found in: `com_risingwave_java_binding_Binding.h`
+
+### P
+
+- **`Project`** - Found in: `dev.md`
+- **`platform_development`** - Found in: `dev.md`
+
+### R
+
+- **`RisingWave`** - Found in: `dev.md`, `pom.xml`
+
+### S
+
+- **`simpleclient_httpserver`** - Found in: `pom.xml`
+- **`sources`** - Found in: `dev.md`
+
+### T
+
+- **`test_db`** - Found in: `.gitignore`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

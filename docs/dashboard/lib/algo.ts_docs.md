@@ -1,0 +1,211 @@
+# Documentation: algo.ts
+
+## File Metadata
+- **Path:** `dashboard/lib/algo.ts`
+- **Type:** .ts
+- **Size:** 3337 characters, 127 lines
+- **Language:** TS
+
+## Original Source
+
+```ts
+/*
+ * Copyright 2025 RisingWave Labs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *
+ */
+import { newMatrix } from "./util"
+
+export interface GraphNode {
+  nextNodes: Array<GraphNode>
+}
+
+export type GraphTraverseStep = (node: GraphNode) => boolean
+
+/**
+ * Traverse a tree from its root node, and do operation
+ * by calling the step function.
+ * Every node will be visited only once.
+ * return true if you want to stop to traverse its next nodes.
+ */
+export function treeBfs(root: GraphNode, step: GraphTraverseStep) {
+  let bfsList = [root]
+  while (true) {
+    let c = bfsList.shift()
+    if (c === undefined) {
+      break
+    }
+    if (!step(c)) {
+      for (let nextNode of c.nextNodes) {
+        bfsList.push(nextNode)
+      }
+    }
+  }
+}
+
+/**
+ * Traverse a graph from a random node, and do
+ * operation by calling the step function.
+ * Every node will be visited only once.
+ * return true if you want to stop traverse its next nodes
+ */
+export function graphBfs(
+  root: GraphNode,
+  step: GraphTraverseStep,
+  neighborListKey?: string
+) {
+  let key = (neighborListKey || "nextNodes") as keyof typeof root
+  let visitedNodes = new Set()
+  let bfsList = [root]
+  while (true) {
+    let c = bfsList.shift()
+    if (c === undefined) {
+      break
+    }
+    visitedNodes.add(c)
+    if (!step(c)) {
+      for (let nextNode of c[key]) {
+        if (!visitedNodes.has(nextNode)) {
+          bfsList.push(nextNode)
+        }
+      }
+    }
+  }
+}
+
+/**
+ * Group nodes in the same connected component. The method will not
+ * change the input. The output contains the original references.
+ * @param {Array<{nextNodes: []}>} nodes
+ * @returns {Array<Array<any>>} A list of groups containing
+ * nodes in the same connected component
+ */
+export function getConnectedComponent(nodes: Array<GraphNode>) {
+  let node2shellNodes = new Map()
+
+  for (let node of nodes) {
+    let shellNode = {
+      val: node,
+      nextNodes: [],
+      g: -1,
+    }
+    node2shellNodes.set(node, shellNode)
+  }
+
+  // make a shell non-directed graph from the original DAG.
+  for (let node of nodes) {
+    let shellNode = node2shellNodes.get(node)
+    for (let nextNode of node.nextNodes) {
+      let nextShellNode = node2shellNodes.get(nextNode)
+      shellNode.nextNodes.push(nextShellNode)
+      nextShellNode.nextNodes.push(shellNode)
+    }
+  }
+
+  // bfs assign group number
+  let cnt = 0
+  for (let node of node2shellNodes.keys()) {
+    let shellNode = node2shellNodes.get(node)
+    if (shellNode.g === -1) {
+      shellNode.g = cnt++
+      graphBfs(shellNode, (c) => {
+        let g = "g" as keyof typeof c
+        c[g] = shellNode.g
+        return false
+      })
+    }
+  }
+
+  let group = newMatrix(cnt)
+  for (let node of node2shellNodes.keys()) {
+    let shellNode = node2shellNodes.get(node)
+    group[shellNode.g].push(node)
+  }
+
+  return group
+}
+
+```
+
+## High-Level Overview
+
+This file (`algo.ts`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 127
+- Total characters: 3337
+- Identifiers found: 19
+
+### Extracted Identifiers
+
+The following 19 identifiers were extracted from this file:
+
+- `GraphNode`
+- `GraphTraverseStep`
+- `Map`
+- `RisingWave`
+- `Set`
+- `add`
+- `for`
+- `get`
+- `getConnectedComponent`
+- `graphBfs`
+- `has`
+- `keys`
+- `newMatrix`
+- `push`
+- `set`
+- `shift`
+- `step`
+- `treeBfs`
+- `while`
+
+## Code Structure
+
+### Functions/Methods (4 found)
+
+- `treeBfs()`
+- `graphBfs()`
+- `key()`
+- `getConnectedComponent()`
+
+### Types/Classes (2 found)
+
+- `GraphNode`
+- `GraphTraverseStep`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

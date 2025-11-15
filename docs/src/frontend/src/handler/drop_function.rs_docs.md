@@ -1,0 +1,223 @@
+# Documentation: drop_function.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/handler/drop_function.rs`
+- **Type:** .rs
+- **Size:** 4280 characters, 110 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use super::*;
+use crate::catalog::CatalogError;
+use crate::catalog::root_catalog::SchemaPath;
+use crate::{Binder, bind_data_type};
+
+/// Drop a function or an aggregate.
+pub async fn handle_drop_function(
+    handler_args: HandlerArgs,
+    if_exists: bool,
+    mut func_desc: Vec<FunctionDesc>,
+    _option: Option<ReferentialAction>,
+    aggregate: bool,
+) -> Result<RwPgResponse> {
+    if func_desc.len() != 1 {
+        bail_not_implemented!("only support dropping 1 function");
+    }
+    let stmt_type = if aggregate {
+        StatementType::DROP_AGGREGATE
+    } else {
+        StatementType::DROP_FUNCTION
+    };
+    let func_desc = func_desc.remove(0);
+
+    let session = handler_args.session;
+    let db_name = &session.database();
+    let (schema_name, function_name) =
+        Binder::resolve_schema_qualified_name(db_name, func_desc.name)?;
+    let search_path = session.config().search_path();
+    let user_name = &session.user_name();
+    let schema_path = SchemaPath::new(schema_name.as_deref(), &search_path, user_name);
+
+    let arg_types = match func_desc.args {
+        Some(args) => {
+            let mut arg_types = vec![];
+            for arg in args {
+                arg_types.push(bind_data_type(&arg.data_type)?);
+            }
+            Some(arg_types)
+        }
+        None => None,
+    };
+
+    let function_id = {
+        let reader = session.env().catalog_reader().read_guard();
+        let res = match arg_types {
+            Some(arg_types) => {
+                reader.get_function_by_name_args(db_name, schema_path, &function_name, &arg_types)
+            }
+            // check if there is only one function if arguments are not specified
+            None => match reader.get_functions_by_name(db_name, schema_path, &function_name) {
+                Ok((functions, schema_name)) => {
+                    if functions.len() > 1 {
+                        return Err(ErrorCode::CatalogError(format!("function name {function_name:?} is not unique\nHINT: Specify the argument list to select the function unambiguously.").into()).into());
+                    }
+                    Ok((
+                        functions.into_iter().next().expect("no functions"),
+                        schema_name,
+                    ))
+                }
+                Err(e) => Err(e),
+            },
+        };
+        match res {
+            Ok((function, schema_name)) => {
+                session.check_privilege_for_drop_alter(schema_name, &**function)?;
+                if !aggregate && function.kind.is_aggregate() {
+                    return Err(ErrorCode::CatalogError(
+                        format!("\"{function_name}\" is an aggregate function\nHINT:  Use DROP AGGREGATE to drop aggregate functions.").into(),
+                    )
+                    .into());
+                } else if aggregate && !function.kind.is_aggregate() {
+                    return Err(ErrorCode::CatalogError(
+                        format!("\"{function_name}\" is not an aggregate").into(),
+                    )
+                    .into());
+                }
+                function.id
+            }
+            Err(CatalogError::NotFound(kind, _)) if kind == "function" && if_exists => {
+                return Ok(RwPgResponse::builder(stmt_type)
+                    .notice(format!(
+                        "function \"{}\" does not exist, skipping",
+                        function_name
+                    ))
+                    .into());
+            }
+            Err(e) => return Err(e.into()),
+        }
+    };
+
+    let catalog_writer = session.catalog_writer()?;
+    catalog_writer.drop_function(function_id).await?;
+
+    Ok(PgResponse::empty_result(stmt_type))
+}
+
+```
+
+## High-Level Overview
+
+This file (`drop_function.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 110
+- Total characters: 4280
+- Identifiers found: 57
+
+### Extracted Identifiers
+
+The following 57 identifiers were extracted from this file:
+
+- `CatalogError`
+- `Err`
+- `ErrorCode`
+- `FunctionDesc`
+- `HandlerArgs`
+- `NotFound`
+- `PgResponse`
+- `ReferentialAction`
+- `RisingWave`
+- `RwPgResponse`
+- `SchemaPath`
+- `Some`
+- `StatementType`
+- `arg_types`
+- `as_deref`
+- `bail_not_implemented`
+- `bind_data_type`
+- `builder`
+- `catalog_reader`
+- `catalog_writer`
+- `check_privilege_for_drop_alter`
+- `config`
+- `data_type`
+- `database`
+- `db_name`
+- `drop_function`
+- `empty_result`
+- `env`
+- `expect`
+- `func_desc`
+- `function_id`
+- `function_name`
+- `get_function_by_name_args`
+- `get_functions_by_name`
+- `handle_drop_function`
+- `handler_args`
+- `if_exists`
+- `into`
+- `into_iter`
+- `is_aggregate`
+- `len`
+- `let`
+- `name`
+- `new`
+- `next`
+- `notice`
+- `push`
+- `read_guard`
+- `remove`
+- `resolve_schema_qualified_name`
+
+_(... and 7 more)_
+
+## Code Structure
+
+### Functions/Methods (1 found)
+
+- `handle_drop_function()`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,133 @@
+# Keywords: stream_scan.rs
+
+## File
+- **Path:** `src/stream/src/from_proto/stream_scan.rs`
+
+## Extracted Keywords
+
+This file contains 84 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`ArrangementBackfill`** - Identifier found in this file
+- **`ArrangementBackfillExecutor`** - Identifier found in this file
+- **`actor_context`** - Identifier found in this file
+#### B
+
+- **`BackfillExecutor`** - Identifier found in this file
+- **`BasicSerde`** - Identifier found in this file
+- **`BatchTable`** - Identifier found in this file
+- **`barrier_rx`** - Identifier found in this file
+- **`batch_table`** - Identifier found in this file
+- **`boxed`** - Identifier found in this file
+#### C
+
+- **`ChainExecutor`** - Identifier found in this file
+- **`ColumnAwareSerde`** - Identifier found in this file
+- **`ColumnId`** - Identifier found in this file
+- **`CrossDbSnapshotBackfill`** - Identifier found in this file
+- **`chunk_size`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`column_aware_row_encoding`** - Identifier found in this file
+- **`column_ids`** - Identifier found in this file
+- **`config`** - Identifier found in this file
+- **`create_nodes_inner`** - Identifier found in this file
+#### E
+
+- **`ExecutorBuilder`** - Identifier found in this file
+- **`ExecutorParams`** - Identifier found in this file
+- **`executor_stats`** - Identifier found in this file
+#### F
+
+- **`fragment_id`** - Identifier found in this file
+- **`from_table_catalog`** - Identifier found in this file
+- **`from_table_catalog_with_output_column_ids`** - Identifier found in this file
+#### G
+
+- **`get_arrangement_table`** - Identifier found in this file
+- **`get_state_table`** - Identifier found in this file
+- **`get_table_desc`** - Identifier found in this file
+- **`get_version`** - Identifier found in this file
+#### I
+
+- **`insane`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`is_empty`** - Identifier found in this file
+- **`is_ok`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### L
+
+- **`local_barrier_manager`** - Identifier found in this file
+#### M
+
+- **`macro_rules`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+#### N
+
+- **`Node`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_boxed_executor`** - Identifier found in this file
+- **`new_executor`** - Identifier found in this file
+- **`new_partial`** - Identifier found in this file
+#### O
+
+- **`ok_or_else`** - Identifier found in this file
+- **`output_indices`** - Identifier found in this file
+#### P
+
+- **`plan_common`** - Identifier found in this file
+#### R
+
+- **`RearrangedChainExecutor`** - Identifier found in this file
+- **`ReplicatedStateTable`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`rate_limit`** - Identifier found in this file
+- **`register_create_mview_progress`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`risingwave_storage`** - Identifier found in this file
+#### S
+
+- **`SnapshotBackfill`** - Identifier found in this file
+- **`SnapshotBackfillExecutor`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`StateStore`** - Identifier found in this file
+- **`StateTable`** - Identifier found in this file
+- **`StorageTableDesc`** - Identifier found in this file
+- **`StreamActorManager`** - Identifier found in this file
+- **`StreamResult`** - Identifier found in this file
+- **`StreamScanExecutorBuilder`** - Identifier found in this file
+- **`StreamScanNode`** - Identifier found in this file
+- **`StreamScanType`** - Identifier found in this file
+- **`snapshot_backfill_epoch`** - Identifier found in this file
+- **`snapshot_epoch`** - Identifier found in this file
+- **`state_store`** - Identifier found in this file
+- **`state_table`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+- **`stream_scan_type`** - Identifier found in this file
+- **`subscribe_barrier`** - Identifier found in this file
+#### T
+
+- **`TroublemakerExecutor`** - Identifier found in this file
+- **`table_desc`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`try_into`** - Identifier found in this file
+#### U
+
+- **`UpstreamOnly`** - Identifier found in this file
+- **`UpstreamTableExecutor`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`upstream_column_ids`** - Identifier found in this file
+- **`upstream_only`** - Identifier found in this file
+- **`upstream_table`** - Identifier found in this file
+#### V
+
+- **`value_encoding`** - Identifier found in this file
+- **`vnode_bitmap`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

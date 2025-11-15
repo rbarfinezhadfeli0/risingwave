@@ -1,0 +1,350 @@
+# Documentation: show.slt
+
+## File Metadata
+- **Path:** `e2e_test/ddl/show.slt`
+- **Type:** .slt
+- **Size:** 5746 characters, 283 lines
+- **Language:** SLT
+
+## Original Source
+
+```slt
+statement ok
+create table if not exists t3 (v1 int, v2 int, v3 int) append only;
+
+statement ok
+create materialized view mv3 as select sum(v1) as sum_v1 from t3;
+
+statement ok
+create view v3 as select sum(v2) as sum_v2 from t3;
+
+statement ok
+comment on table t3 is 'volutpat vitae';
+
+statement ok
+comment on column t3.v1 is 'turpis vehicula';
+
+statement ok
+comment on column t3.v2 is 'Lorem ipsum dolor sit amet';
+
+statement ok
+comment on column public.t3._row_id is 'consectetur adipiscing elit';
+
+query TTTT
+describe t3;
+----
+v1                 integer  false  turpis vehicula
+v2                 integer  false  Lorem ipsum dolor sit amet
+v3                 integer  false  NULL
+_row_id             serial   true  consectetur adipiscing elit
+_rw_timestamp timestamp with time zone true NULL
+primary key        _row_id   NULL  NULL
+distribution key   _row_id   NULL  NULL
+table description       t3   NULL  volutpat vitae
+
+query TTT
+show columns from t3;
+----
+v1 integer false turpis vehicula
+v2 integer false Lorem ipsum dolor sit amet
+v3 integer false NULL
+_row_id serial true consectetur adipiscing elit
+_rw_timestamp timestamp with time zone true NULL
+
+statement ok
+create index idx1 on t3 (v1,v2);
+
+query TTTTT
+show indexes from t3;
+----
+idx1 t3 v1 ASC, v2 ASC v3 v1
+
+statement ok
+comment on table public.t3 is 'consectetur turpis';
+
+statement ok
+comment on column t3.v1 is 'Nemo enim ipsam';
+
+statement ok
+comment on column t3.v2 is '';
+
+statement ok
+comment on column t3._row_id is NULL;
+
+query TTTT
+describe t3;
+----
+v1                 integer  false  Nemo enim ipsam
+v2                 integer  false  NULL
+v3                 integer  false  NULL
+_row_id             serial   true  NULL
+_rw_timestamp timestamp with time zone true NULL
+primary key        _row_id   NULL  NULL
+distribution key   _row_id   NULL  NULL
+idx1               index(v1 ASC, v2 ASC) include(v3) distributed by(v1) NULL NULL
+table description       t3   NULL  consectetur turpis
+
+query TT
+show create index idx1;
+----
+public.idx1 CREATE INDEX idx1 ON t3(v1, v2)
+
+statement ok
+drop index idx1;
+
+query T
+show databases;
+----
+dev
+
+query T rowsort
+show schemas;
+----
+information_schema
+pg_catalog
+public
+rw_catalog
+
+query T
+show tables;
+----
+t3
+
+query T
+show tables from public;
+----
+t3
+
+query T
+show tables from public like 't_';
+----
+t3
+
+query T
+show tables from public like '_t';
+----
+
+query T
+show views;
+----
+v3
+
+query T
+show views from public;
+----
+v3
+
+query T
+show materialized views from public;
+----
+mv3
+
+query T
+show materialized views;
+----
+mv3
+
+query T
+show sources;
+----
+
+# Show create objects.
+
+# The `WITH` options should be preserved, and the `IF NOT EXISTS` clause should be omitted.
+query TT
+show create table t3;
+----
+public.t3 CREATE TABLE t3 (v1 INT, v2 INT, v3 INT) APPEND ONLY
+
+query TT
+show create materialized view mv3;
+----
+public.mv3 CREATE MATERIALIZED VIEW mv3 AS SELECT sum(v1) AS sum_v1 FROM t3
+
+statement ok
+create view v1 as select * from t3;
+
+query TT
+show create view v1;
+----
+public.v1 CREATE VIEW v1 AS SELECT * FROM t3
+
+statement ok
+drop materialized view mv3;
+
+statement ok
+drop view v3;
+
+statement ok
+drop view v1;
+
+statement ok
+CREATE SINK sink3 AS select * from t3 WITH (
+    connector = 'blackhole'
+);
+
+query TTTT
+describe sink3;
+----
+v1 integer false NULL
+v2 integer false NULL
+v3 integer false NULL
+t3._row_id serial true NULL
+distribution key t3._row_id NULL NULL
+table description sink3 NULL NULL
+
+query TTTT
+show columns from sink3;
+----
+v1 integer false NULL
+v2 integer false NULL
+v3 integer false NULL
+t3._row_id serial true NULL
+
+statement ok
+drop sink sink3;
+
+statement ok
+drop table t3;
+
+query TTTT
+describe pg_matviews;
+----
+schemaname character varying false NULL
+matviewname character varying false NULL
+matviewowner integer false NULL
+tablespace character varying false NULL
+hasindexes boolean false NULL
+ispopulated boolean false NULL
+definition character varying false NULL
+table description pg_matviews NULL NULL
+
+query TTTT
+show columns from pg_catalog.pg_matviews;
+----
+schemaname character varying false NULL
+matviewname character varying false NULL
+matviewowner integer false NULL
+tablespace character varying false NULL
+hasindexes boolean false NULL
+ispopulated boolean false NULL
+definition character varying false NULL
+
+# show tables according to search path
+
+statement ok
+create schema show_another_schema;
+
+statement ok
+create table show_another_schema.t_another (v1 int);
+
+statement ok
+comment on table "show_another_schema"."t_another" IS 'test table description with schema';
+
+statement ok
+comment on column "show_another_schema"."t_another".v1 IS 'test column description with schema';
+
+statement ok
+create table t4 (v1 int);
+
+query T
+show tables;
+----
+t4
+
+statement ok
+set search_path to show_another_schema, public;
+
+query T
+show tables;
+----
+t_another
+t4
+
+statement ok
+drop table t4;
+
+statement ok
+drop table show_another_schema.t_another;
+
+statement ok
+drop schema show_another_schema;
+
+# Composite type should be expanded to multiple rows in `SHOW COLUMNS`.
+statement ok
+create table t5 (v struct<a int, b struct<b int, c struct<d int, e int>[]>>[]);
+
+query TTTT
+show columns from t5;
+----
+v	            struct[]	                false	NULL
+v[1]	        struct	                    false	NULL
+v[1].a	        integer	                    false	NULL
+v[1].b	        struct	                    false	NULL
+v[1].b.b	    integer	                    false	NULL
+v[1].b.c	    struct[]	                false	NULL
+v[1].b.c[1]	    struct	                    false	NULL
+v[1].b.c[1].d	integer	                    false	NULL
+v[1].b.c[1].e	integer	                    false	NULL
+_row_id	        serial	                    true	NULL
+_rw_timestamp	timestamp with time zone	true	NULL
+
+statement ok
+drop table t5;
+
+```
+
+## High-Level Overview
+
+This file (`show.slt`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 283
+- Total characters: 5746
+- Identifiers found: 13
+
+### Extracted Identifiers
+
+The following 13 identifiers were extracted from this file:
+
+- `WITH`
+- `false`
+- `include`
+- `index`
+- `information_schema`
+- `pg_catalog`
+- `pg_matviews`
+- `rw_catalog`
+- `search_path`
+- `should`
+- `show_another_schema`
+- `sum`
+- `t_another`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

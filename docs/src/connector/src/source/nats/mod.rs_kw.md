@@ -1,0 +1,132 @@
+# Keywords: mod.rs
+
+## File
+- **Path:** `src/connector/src/source/nats/mod.rs`
+
+## Extracted Keywords
+
+This file contains 85 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AckPolicy`** - Identifier found in this file
+- **`AckPolicyWrapper`** - Identifier found in this file
+- **`ack_policy`** - Identifier found in this file
+- **`ack_wait`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+- **`async_nats`** - Identifier found in this file
+#### C
+
+- **`ConnectorError`** - Identifier found in this file
+- **`ConnectorResult`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`connect_mode`** - Identifier found in this file
+- **`connector_common`** - Identifier found in this file
+#### D
+
+- **`DisplayFromStr`** - Identifier found in this file
+- **`deliver_policy`** - Identifier found in this file
+- **`deliver_subject`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`deserialize_optional_string_seq_from_string`** - Identifier found in this file
+- **`deserialize_with`** - Identifier found in this file
+- **`durable_consumer_name`** - Identifier found in this file
+- **`durable_foobar`** - Identifier found in this file
+- **`durable_name`** - Identifier found in this file
+#### E
+
+- **`EnforceSecret`** - Identifier found in this file
+- **`Err`** - Identifier found in this file
+- **`enforce_one`** - Identifier found in this file
+- **`enforce_secret`** - Identifier found in this file
+#### F
+
+- **`filter_subject`** - Identifier found in this file
+- **`filter_subjects`** - Identifier found in this file
+- **`fmt`** - Identifier found in this file
+- **`from_secs`** - Identifier found in this file
+- **`from_value`** - Identifier found in this file
+#### G
+
+- **`get_ack_policy`** - Identifier found in this file
+#### H
+
+- **`HashMap`** - Identifier found in this file
+- **`headers_only`** - Identifier found in this file
+#### I
+
+- **`inactive_threshold`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+- **`max_ack_pending`** - Identifier found in this file
+- **`max_batch`** - Identifier found in this file
+- **`max_bytes`** - Identifier found in this file
+- **`max_deliver`** - Identifier found in this file
+- **`max_expires`** - Identifier found in this file
+- **`max_waiting`** - Identifier found in this file
+- **`memory_storage`** - Identifier found in this file
+#### N
+
+- **`NatsCommon`** - Identifier found in this file
+- **`NatsJetStreamError`** - Identifier found in this file
+- **`NatsProperties`** - Identifier found in this file
+- **`NatsPropertiesConsumer`** - Identifier found in this file
+- **`NatsSplit`** - Identifier found in this file
+- **`NatsSplitEnumerator`** - Identifier found in this file
+- **`NatsSplitReader`** - Identifier found in this file
+- **`nats_properties_consumer`** - Identifier found in this file
+- **`num_replicas`** - Identifier found in this file
+#### P
+
+- **`parse_str`** - Identifier found in this file
+- **`prop_iter`** - Identifier found in this file
+#### R
+
+- **`ReplayPolicy`** - Identifier found in this file
+- **`ReplayPolicyWrapper`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`rate_limit`** - Identifier found in this file
+- **`replay_policy`** - Identifier found in this file
+#### S
+
+- **`Some`** - Identifier found in this file
+- **`SourceProperties`** - Identifier found in this file
+- **`Split`** - Identifier found in this file
+- **`SplitEnumerator`** - Identifier found in this file
+- **`SplitReader`** - Identifier found in this file
+- **`sample_frequency`** - Identifier found in this file
+- **`scan_startup_mode`** - Identifier found in this file
+- **`serde`** - Identifier found in this file
+- **`serde_as`** - Identifier found in this file
+- **`serde_json`** - Identifier found in this file
+- **`serde_with`** - Identifier found in this file
+- **`server_url`** - Identifier found in this file
+- **`set_config`** - Identifier found in this file
+- **`start_timestamp_millis`** - Identifier found in this file
+#### T
+
+- **`test_durable_consumer`** - Identifier found in this file
+- **`test_parse_config_consumer`** - Identifier found in this file
+- **`timestamp_millis`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_value`** - Identifier found in this file
+#### U
+
+- **`UnknownFields`** - Identifier found in this file
+- **`unknown_fields`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+#### W
+
+- **`WithOptions`** - Identifier found in this file
+- **`with_options`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

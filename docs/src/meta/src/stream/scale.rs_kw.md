@@ -1,0 +1,599 @@
+# Keywords: scale.rs
+
+## File
+- **Path:** `src/meta/src/stream/scale.rs`
+
+## Extracted Keywords
+
+This file contains 538 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`ActorId`** - Identifier found in this file
+- **`ActorMapping`** - Identifier found in this file
+- **`AdaptiveParallelismStrategy`** - Identifier found in this file
+- **`AsReport`** - Identifier found in this file
+- **`abs`** - Identifier found in this file
+- **`actor_bitmaps`** - Identifier found in this file
+- **`actor_dispatchers`** - Identifier found in this file
+- **`actor_group_map`** - Identifier found in this file
+- **`actor_id`** - Identifier found in this file
+- **`actor_id_to_worker_id`** - Identifier found in this file
+- **`actor_ids`** - Identifier found in this file
+- **`actor_info`** - Identifier found in this file
+- **`actor_location`** - Identifier found in this file
+- **`actor_map`** - Identifier found in this file
+- **`actor_splits`** - Identifier found in this file
+- **`actor_status`** - Identifier found in this file
+- **`actor_template`** - Identifier found in this file
+- **`actor_to_create`** - Identifier found in this file
+- **`actor_vnode`** - Identifier found in this file
+- **`actor_worker_maps`** - Identifier found in this file
+- **`actors_after_reschedule`** - Identifier found in this file
+- **`actors_to_create`** - Identifier found in this file
+- **`actors_to_remove`** - Identifier found in this file
+- **`adaptive_parallelism_strategy`** - Identifier found in this file
+- **`add_worker`** - Identifier found in this file
+- **`added_actor_count`** - Identifier found in this file
+- **`added_actors`** - Identifier found in this file
+- **`analyze_reschedule_plan`** - Identifier found in this file
+- **`and_then`** - Identifier found in this file
+- **`append_bitmap`** - Identifier found in this file
+- **`applied_reschedules`** - Identifier found in this file
+- **`apply_source_change`** - Identifier found in this file
+- **`arrange_no_shuffle_relation`** - Identifier found in this file
+- **`arrange_reschedules`** - Identifier found in this file
+- **`as_mut`** - Identifier found in this file
+- **`as_ref`** - Identifier found in this file
+- **`as_report`** - Identifier found in this file
+- **`as_secs`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+- **`as_str_name`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+- **`assert_ne`** - Identifier found in this file
+- **`available_slot_count`** - Identifier found in this file
+- **`available_worker_slots`** - Identifier found in this file
+#### B
+
+- **`Balance`** - Identifier found in this file
+- **`BitmapBuilder`** - Identifier found in this file
+- **`background_streaming_jobs`** - Identifier found in this file
+- **`balance`** - Identifier found in this file
+- **`barrier_scheduler`** - Identifier found in this file
+- **`batch_parallelism`** - Identifier found in this file
+- **`batch_size`** - Identifier found in this file
+- **`bitmap_a`** - Identifier found in this file
+- **`bitmap_b`** - Identifier found in this file
+- **`build_fragment_dispatcher_index`** - Identifier found in this file
+- **`build_index`** - Identifier found in this file
+- **`build_no_shuffle_relation_index`** - Identifier found in this file
+- **`build_reschedule_context`** - Identifier found in this file
+- **`builder_from_bitmap`** - Identifier found in this file
+#### C
+
+- **`ComputeNode`** - Identifier found in this file
+- **`ConsistentHashRing`** - Identifier found in this file
+- **`CustomActorInfo`** - Identifier found in this file
+- **`CustomFragmentInfo`** - Identifier found in this file
+- **`can`** - Identifier found in this file
+- **`catalog_controller`** - Identifier found in this file
+- **`ceil`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`chain`** - Identifier found in this file
+- **`channel`** - Identifier found in this file
+- **`check_period`** - Identifier found in this file
+- **`chosen_target_worker_id`** - Identifier found in this file
+- **`chunks`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`cluster_controller`** - Identifier found in this file
+- **`cmp`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`compute_node_parallelism`** - Identifier found in this file
+- **`compute_target_parallelism`** - Identifier found in this file
+- **`contains`** - Identifier found in this file
+- **`contains_key`** - Identifier found in this file
+- **`copied`** - Identifier found in this file
+- **`count`** - Identifier found in this file
+- **`count_ones`** - Identifier found in this file
+- **`created_actors`** - Identifier found in this file
+- **`created_balances`** - Identifier found in this file
+- **`curr_actor_ids`** - Identifier found in this file
+- **`current_resource_group`** - Identifier found in this file
+- **`current_slots`** - Identifier found in this file
+- **`current_worker_ids`** - Identifier found in this file
+#### D
+
+- **`DatabaseId`** - Identifier found in this file
+- **`Debug`** - Identifier found in this file
+- **`DefaultHasher`** - Identifier found in this file
+- **`DispatcherId`** - Identifier found in this file
+- **`DispatcherType`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+- **`database_resource_group`** - Identifier found in this file
+- **`decreased_actor_count`** - Identifier found in this file
+- **`dedup`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`diff_worker_slot_changes`** - Identifier found in this file
+- **`difference`** - Identifier found in this file
+- **`dispatcher_id`** - Identifier found in this file
+- **`dispatcher_type`** - Identifier found in this file
+- **`distribute_tasks`** - Identifier found in this file
+- **`distribution`** - Identifier found in this file
+- **`distribution_type`** - Identifier found in this file
+- **`div_rem`** - Identifier found in this file
+- **`downstream_actor`** - Identifier found in this file
+- **`downstream_actor_id`** - Identifier found in this file
+- **`downstream_actors_to_create`** - Identifier found in this file
+- **`downstream_actors_to_remove`** - Identifier found in this file
+- **`downstream_fragment_actors_to_create`** - Identifier found in this file
+- **`downstream_fragment_actors_to_remove`** - Identifier found in this file
+- **`downstream_fragment_id`** - Identifier found in this file
+- **`downstream_fragment_ids`** - Identifier found in this file
+- **`downstream_fragments`** - Identifier found in this file
+- **`downstream_id`** - Identifier found in this file
+- **`downstream_table_ids`** - Identifier found in this file
+- **`downstream_updated_bitmap`** - Identifier found in this file
+- **`dropped_actors`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`educe`** - Identifier found in this file
+- **`entry`** - Identifier found in this file
+- **`exactly_one`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+- **`expr_context`** - Identifier found in this file
+- **`expr_contexts`** - Identifier found in this file
+- **`extend`** - Identifier found in this file
+#### F
+
+- **`Fixed`** - Identifier found in this file
+- **`FragmentDistributionType`** - Identifier found in this file
+- **`FragmentId`** - Identifier found in this file
+- **`FragmentTypeFlag`** - Identifier found in this file
+- **`FragmentWorkerSlotMappings`** - Identifier found in this file
+- **`filter`** - Identifier found in this file
+- **`filter_map`** - Identifier found in this file
+- **`filter_workers_by_resource_group`** - Identifier found in this file
+- **`filtered_worker_ids`** - Identifier found in this file
+- **`find_source_backfill`** - Identifier found in this file
+- **`find_stream_source`** - Identifier found in this file
+- **`finish`** - Identifier found in this file
+- **`first`** - Identifier found in this file
+- **`flat_map`** - Identifier found in this file
+- **`flatten`** - Identifier found in this file
+- **`for`** - Identifier found in this file
+- **`fragment`** - Identifier found in this file
+- **`fragment_actor_bitmap`** - Identifier found in this file
+- **`fragment_actor_id_map`** - Identifier found in this file
+- **`fragment_actor_map`** - Identifier found in this file
+- **`fragment_actor_splits`** - Identifier found in this file
+- **`fragment_actors`** - Identifier found in this file
+- **`fragment_actors_after_reschedule`** - Identifier found in this file
+- **`fragment_actors_to_create`** - Identifier found in this file
+- **`fragment_actors_to_remove`** - Identifier found in this file
+- **`fragment_bitmap`** - Identifier found in this file
+- **`fragment_cache`** - Identifier found in this file
+- **`fragment_created_actors`** - Identifier found in this file
+- **`fragment_dispatcher_map`** - Identifier found in this file
+- **`fragment_distribution_map`** - Identifier found in this file
+- **`fragment_downstreams`** - Identifier found in this file
+- **`fragment_id`** - Identifier found in this file
+- **`fragment_ids`** - Identifier found in this file
+- **`fragment_map`** - Identifier found in this file
+- **`fragment_slots`** - Identifier found in this file
+- **`fragment_state`** - Identifier found in this file
+- **`fragment_to_table`** - Identifier found in this file
+- **`fragment_type_mask`** - Identifier found in this file
+- **`fragment_updated_bitmap`** - Identifier found in this file
+- **`fragment_upstreams`** - Identifier found in this file
+- **`fragment_worker_slots`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_bitmaps`** - Identifier found in this file
+- **`from_iter`** - Identifier found in this file
+- **`from_secs`** - Identifier found in this file
+- **`fulfill_index_by_fragment_ids`** - Identifier found in this file
+#### G
+
+- **`GlobalStreamManager`** - Identifier found in this file
+- **`generate_interval`** - Identifier found in this file
+- **`generate_job_reschedule_plan`** - Identifier found in this file
+- **`generate_table_resize_plan`** - Identifier found in this file
+- **`get`** - Identifier found in this file
+- **`get_all_streaming_parallelisms`** - Identifier found in this file
+- **`get_existing_job_database_resource_group`** - Identifier found in this file
+- **`get_existing_job_resource_group`** - Identifier found in this file
+- **`get_fragment_type_mask`** - Identifier found in this file
+- **`get_job_streaming_parallelisms`** - Identifier found in this file
+- **`get_mut`** - Identifier found in this file
+- **`get_params`** - Identifier found in this file
+- **`get_running_actors_of_fragment`** - Identifier found in this file
+- **`get_type`** - Identifier found in this file
+#### H
+
+- **`HashDistribution`** - Identifier found in this file
+- **`HashMap`** - Identifier found in this file
+- **`HashSet`** - Identifier found in this file
+- **`hash`** - Identifier found in this file
+- **`hash_map`** - Identifier found in this file
+- **`hash_mapping`** - Identifier found in this file
+#### I
+
+- **`IdCategory`** - Identifier found in this file
+- **`id_a`** - Identifier found in this file
+- **`id_b`** - Identifier found in this file
+- **`id_gen_manager`** - Identifier found in this file
+- **`in_degree_types`** - Identifier found in this file
+- **`include_workers`** - Identifier found in this file
+- **`increased_actor_count`** - Identifier found in this file
+- **`insert`** - Identifier found in this file
+- **`insert_local_sender`** - Identifier found in this file
+- **`integrity_check`** - Identifier found in this file
+- **`intersection`** - Identifier found in this file
+- **`interval_at`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+- **`into_keys`** - Identifier found in this file
+- **`into_u32_array`** - Identifier found in this file
+- **`is_empty`** - Identifier found in this file
+- **`is_negative`** - Identifier found in this file
+- **`is_ok`** - Identifier found in this file
+- **`is_positive`** - Identifier found in this file
+- **`is_reschedulable`** - Identifier found in this file
+- **`is_set`** - Identifier found in this file
+- **`is_some`** - Identifier found in this file
+- **`is_streaming`** - Identifier found in this file
+- **`is_streaming_schedulable`** - Identifier found in this file
+- **`is_unschedulable`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+- **`iter_mut`** - Identifier found in this file
+- **`iter_util`** - Identifier found in this file
+#### J
+
+- **`JobParallelismTarget`** - Identifier found in this file
+- **`JobReschedulePlan`** - Identifier found in this file
+- **`JobReschedulePolicy`** - Identifier found in this file
+- **`JobReschedulePostUpdates`** - Identifier found in this file
+- **`JobRescheduleTarget`** - Identifier found in this file
+- **`JobResourceGroupTarget`** - Identifier found in this file
+- **`JobUpdate`** - Identifier found in this file
+- **`JoinHandle`** - Identifier found in this file
+- **`job_definition`** - Identifier found in this file
+- **`job_id`** - Identifier found in this file
+- **`job_ids`** - Identifier found in this file
+- **`job_parallelism_updates`** - Identifier found in this file
+- **`job_reschedule_post_updates`** - Identifier found in this file
+- **`job_resource_groups`** - Identifier found in this file
+- **`job_status`** - Identifier found in this file
+- **`join_handle`** - Identifier found in this file
+#### K
+
+- **`keys`** - Identifier found in this file
+#### L
+
+- **`LocalNotification`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`list_active_serving_compute_nodes`** - Identifier found in this file
+- **`list_active_streaming_compute_nodes`** - Identifier found in this file
+- **`list_active_streaming_workers`** - Identifier found in this file
+- **`list_background_creating_jobs`** - Identifier found in this file
+- **`list_table_fragments`** - Identifier found in this file
+- **`local_notification_rx`** - Identifier found in this file
+- **`local_notification_tx`** - Identifier found in this file
+#### M
+
+- **`MetaError`** - Identifier found in this file
+- **`MetaResult`** - Identifier found in this file
+- **`MetaSrvEnv`** - Identifier found in this file
+- **`MetadataManager`** - Identifier found in this file
+- **`MissedTickBehavior`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`max_parallelism`** - Identifier found in this file
+- **`max_serving_parallelism`** - Identifier found in this file
+- **`metadata_manager`** - Identifier found in this file
+- **`migrate_splits_for_backfill_actors`** - Identifier found in this file
+- **`migrate_splits_for_source_actors`** - Identifier found in this file
+- **`min`** - Identifier found in this file
+- **`modify_actor_upstream_and_downstream`** - Identifier found in this file
+- **`mview_definition`** - Identifier found in this file
+#### N
+
+- **`NOTE`** - Identifier found in this file
+- **`NoShuffle`** - Identifier found in this file
+- **`NodeBody`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_actor`** - Identifier found in this file
+- **`new_actor_id`** - Identifier found in this file
+- **`new_actor_ids`** - Identifier found in this file
+- **`new_created_actors`** - Identifier found in this file
+- **`new_strategy`** - Identifier found in this file
+- **`newly_created_actors`** - Identifier found in this file
+- **`no_shuffle`** - Identifier found in this file
+- **`no_shuffle_downstream_actors_map`** - Identifier found in this file
+- **`no_shuffle_downstreams`** - Identifier found in this file
+- **`no_shuffle_reschedule`** - Identifier found in this file
+- **`no_shuffle_source_fragment_ids`** - Identifier found in this file
+- **`no_shuffle_target_fragment_ids`** - Identifier found in this file
+- **`no_shuffle_upstream_actor_map`** - Identifier found in this file
+- **`node_body`** - Identifier found in this file
+- **`noshuffle_downstream`** - Identifier found in this file
+- **`notification_manager`** - Identifier found in this file
+- **`notify_frontend_without_version`** - Identifier found in this file
+- **`now`** - Identifier found in this file
+- **`num_integer`** - Identifier found in this file
+- **`num_traits`** - Identifier found in this file
+#### O
+
+- **`ObjectId`** - Identifier found in this file
+- **`ok_or_else`** - Identifier found in this file
+- **`or_default`** - Identifier found in this file
+- **`or_insert`** - Identifier found in this file
+- **`order_by_bitmap_desc`** - Identifier found in this file
+- **`original_reschedule_keys`** - Identifier found in this file
+#### P
+
+- **`PartialEq`** - Identifier found in this file
+- **`PbDispatcher`** - Identifier found in this file
+- **`PbDispatcherType`** - Identifier found in this file
+- **`PbFragmentDistributionType`** - Identifier found in this file
+- **`PbState`** - Identifier found in this file
+- **`parallelism_control_batch_size`** - Identifier found in this file
+- **`parallelism_control_trigger_first_delay_sec`** - Identifier found in this file
+- **`parallelism_control_trigger_period_sec`** - Identifier found in this file
+- **`parallelism_update`** - Identifier found in this file
+- **`parallelism_updates`** - Identifier found in this file
+- **`partition`** - Identifier found in this file
+- **`pause_tick`** - Identifier found in this file
+- **`period`** - Identifier found in this file
+- **`pop_back`** - Identifier found in this file
+- **`pop_front`** - Identifier found in this file
+- **`post_apply_reschedule`** - Identifier found in this file
+- **`post_apply_reschedules`** - Identifier found in this file
+- **`post_collect`** - Identifier found in this file
+- **`post_updates`** - Identifier found in this file
+- **`pre_apply_reschedules`** - Identifier found in this file
+- **`prev_actor_ids`** - Identifier found in this file
+- **`prev_bitmap`** - Identifier found in this file
+- **`prev_expected`** - Identifier found in this file
+- **`prev_remain`** - Identifier found in this file
+- **`prev_worker`** - Identifier found in this file
+- **`previous_adaptive_parallelism_strategy`** - Identifier found in this file
+- **`provides`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+- **`push_back`** - Identifier found in this file
+- **`push_front`** - Identifier found in this file
+#### R
+
+- **`RescheduleContext`** - Identifier found in this file
+- **`RescheduleFragment`** - Identifier found in this file
+- **`RescheduleOptions`** - Identifier found in this file
+- **`RescheduleWorkingSet`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`RwLock`** - Identifier found in this file
+- **`RwLockReadGuard`** - Identifier found in this file
+- **`RwLockWriteGuard`** - Identifier found in this file
+- **`range`** - Identifier found in this file
+- **`read`** - Identifier found in this file
+- **`rebalance_actor_vnode`** - Identifier found in this file
+- **`recv`** - Identifier found in this file
+- **`related_job`** - Identifier found in this file
+- **`related_jobs`** - Identifier found in this file
+- **`remove`** - Identifier found in this file
+- **`removed_actor_count`** - Identifier found in this file
+- **`removed_actors`** - Identifier found in this file
+- **`removed_balances`** - Identifier found in this file
+- **`reschedule_actors`** - Identifier found in this file
+- **`reschedule_fragment`** - Identifier found in this file
+- **`reschedule_lock`** - Identifier found in this file
+- **`reschedule_lock_read_guard`** - Identifier found in this file
+- **`reschedule_lock_write_guard`** - Identifier found in this file
+- **`reschedule_plan`** - Identifier found in this file
+- **`reset`** - Identifier found in this file
+- **`resolve_no_shuffle_upstream`** - Identifier found in this file
+- **`resolve_no_shuffle_upstream_fragments`** - Identifier found in this file
+- **`resolve_no_shuffle_upstream_tables`** - Identifier found in this file
+- **`resolve_related_no_shuffle_jobs`** - Identifier found in this file
+- **`resolve_working_set_for_reschedule_fragments`** - Identifier found in this file
+- **`resolve_working_set_for_reschedule_tables`** - Identifier found in this file
+- **`resource_group`** - Identifier found in this file
+- **`resource_group_update`** - Identifier found in this file
+- **`resource_group_updates`** - Identifier found in this file
+- **`rest_balances`** - Identifier found in this file
+- **`retain`** - Identifier found in this file
+- **`rev`** - Identifier found in this file
+- **`reverse`** - Identifier found in this file
+- **`ring_range`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_meta_model`** - Identifier found in this file
+- **`risingwave_meta_service`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`root_actor_id`** - Identifier found in this file
+- **`root_bitmap`** - Identifier found in this file
+- **`root_fragment`** - Identifier found in this file
+- **`run`** - Identifier found in this file
+- **`run_command`** - Identifier found in this file
+- **`running_fragment_parallelisms`** - Identifier found in this file
+#### S
+
+- **`ScaleController`** - Identifier found in this file
+- **`ScaleControllerRef`** - Identifier found in this file
+- **`ScaleService`** - Identifier found in this file
+- **`ServingVnodeMapping`** - Identifier found in this file
+- **`ServingWorkerSlotMappings`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SourceChange`** - Identifier found in this file
+- **`SourceManagerRef`** - Identifier found in this file
+- **`SourceScan`** - Identifier found in this file
+- **`StreamActor`** - Identifier found in this file
+- **`StreamActorWithDispatchers`** - Identifier found in this file
+- **`StreamNode`** - Identifier found in this file
+- **`StreamScan`** - Identifier found in this file
+- **`StreamSource`** - Identifier found in this file
+- **`StreamSourceBackfill`** - Identifier found in this file
+- **`SystemParamsChange`** - Identifier found in this file
+- **`SystemParamsRead`** - Identifier found in this file
+- **`saturating_sub`** - Identifier found in this file
+- **`scale_controller`** - Identifier found in this file
+- **`scale_service`** - Identifier found in this file
+- **`schedulable_worker_ids`** - Identifier found in this file
+- **`schedule_units_for_slots`** - Identifier found in this file
+- **`serving_worker_slot_mapping`** - Identifier found in this file
+- **`session_params_manager_impl_ref`** - Identifier found in this file
+- **`set`** - Identifier found in this file
+- **`set_missed_tick_behavior`** - Identifier found in this file
+- **`should_be_one`** - Identifier found in this file
+- **`should_trigger`** - Identifier found in this file
+- **`shutdown_rx`** - Identifier found in this file
+- **`shutdown_tx`** - Identifier found in this file
+- **`single_worker_id`** - Identifier found in this file
+- **`skip`** - Identifier found in this file
+- **`skip_create_new_actors`** - Identifier found in this file
+- **`skipped_jobs`** - Identifier found in this file
+- **`smallest`** - Identifier found in this file
+- **`soft_limits`** - Identifier found in this file
+- **`sort`** - Identifier found in this file
+- **`sort_by`** - Identifier found in this file
+- **`source_manager`** - Identifier found in this file
+- **`spawn`** - Identifier found in this file
+- **`specific_resource_group`** - Identifier found in this file
+- **`split_assignment`** - Identifier found in this file
+- **`split_fragment_map_by_database`** - Identifier found in this file
+- **`start_auto_parallelism_monitor`** - Identifier found in this file
+- **`state_table_ids`** - Identifier found in this file
+- **`store`** - Identifier found in this file
+- **`stream_graph_visitor`** - Identifier found in this file
+- **`stream_node`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+- **`stream_scan_type`** - Identifier found in this file
+- **`stream_source_actor_splits`** - Identifier found in this file
+- **`stream_source_backfill_fragment_ids`** - Identifier found in this file
+- **`stream_source_dropped_actors`** - Identifier found in this file
+- **`stream_source_fragment_ids`** - Identifier found in this file
+- **`streaming_job`** - Identifier found in this file
+- **`streaming_parallelisms`** - Identifier found in this file
+- **`subscribe_response`** - Identifier found in this file
+- **`sum`** - Identifier found in this file
+- **`system_param`** - Identifier found in this file
+- **`system_params_reader`** - Identifier found in this file
+#### T
+
+- **`TableId`** - Identifier found in this file
+- **`TableParallelism`** - Identifier found in this file
+- **`table_fragment_id_map`** - Identifier found in this file
+- **`table_fragments`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`table_ids`** - Identifier found in this file
+- **`table_parallelisms`** - Identifier found in this file
+- **`take`** - Identifier found in this file
+- **`target_actor_count`** - Identifier found in this file
+- **`target_distribution`** - Identifier found in this file
+- **`target_plan`** - Identifier found in this file
+- **`target_slot_count`** - Identifier found in this file
+- **`target_slots`** - Identifier found in this file
+- **`target_worker_slots`** - Identifier found in this file
+- **`task_count`** - Identifier found in this file
+- **`task_distribution`** - Identifier found in this file
+- **`task_hash`** - Identifier found in this file
+- **`task_hashes`** - Identifier found in this file
+- **`task_idx`** - Identifier found in this file
+- **`task_limit`** - Identifier found in this file
+- **`test_balance_distribution`** - Identifier found in this file
+- **`test_multiple_workers_even_distribution`** - Identifier found in this file
+- **`test_over_capacity`** - Identifier found in this file
+- **`test_single_worker_capacity`** - Identifier found in this file
+- **`test_weighted_distribution`** - Identifier found in this file
+- **`then`** - Identifier found in this file
+- **`thiserror_ext`** - Identifier found in this file
+- **`tick`** - Identifier found in this file
+- **`to_create`** - Identifier found in this file
+- **`to_deleted_fragment_worker_slot_mapping`** - Identifier found in this file
+- **`to_fragment_worker_slot_mapping`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_protobuf`** - Identifier found in this file
+- **`total_tasks`** - Identifier found in this file
+- **`total_unit_size`** - Identifier found in this file
+- **`total_weight`** - Identifier found in this file
+- **`trigger_parallelism_control`** - Identifier found in this file
+- **`try_insert`** - Identifier found in this file
+- **`try_join_all`** - Identifier found in this file
+- **`type`** - Identifier found in this file
+- **`type_complexity`** - Identifier found in this file
+#### U
+
+- **`Update`** - Identifier found in this file
+- **`unbounded_channel`** - Identifier found in this file
+- **`unschedulable_worker_ids`** - Identifier found in this file
+- **`unsigned_abs`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or`** - Identifier found in this file
+- **`unwrap_or_default`** - Identifier found in this file
+- **`up_down_stream_fragment`** - Identifier found in this file
+- **`updates`** - Identifier found in this file
+- **`upsert`** - Identifier found in this file
+- **`upstream_actor`** - Identifier found in this file
+- **`upstream_actor_id`** - Identifier found in this file
+- **`upstream_actor_ids`** - Identifier found in this file
+- **`upstream_dispatcher_mapping`** - Identifier found in this file
+- **`upstream_dispatcher_type`** - Identifier found in this file
+- **`upstream_fragment`** - Identifier found in this file
+- **`upstream_fragment_actor_map`** - Identifier found in this file
+- **`upstream_fragment_bitmap`** - Identifier found in this file
+- **`upstream_fragment_dispatcher_ids`** - Identifier found in this file
+- **`upstream_fragment_dispatcher_set`** - Identifier found in this file
+- **`upstream_fragment_id`** - Identifier found in this file
+- **`upstream_reschedule_plan`** - Identifier found in this file
+- **`upstream_source_fragment_id`** - Identifier found in this file
+- **`upstream_table_id`** - Identifier found in this file
+- **`upstream_table_parallelism`** - Identifier found in this file
+- **`upstream_worker_reverse_index`** - Identifier found in this file
+#### V
+
+- **`VecDeque`** - Identifier found in this file
+- **`VnodeCount`** - Identifier found in this file
+- **`values`** - Identifier found in this file
+- **`virtual_node_key`** - Identifier found in this file
+- **`virtual_nodes`** - Identifier found in this file
+- **`virtual_nodes_count`** - Identifier found in this file
+- **`visit_stream_node_cont`** - Identifier found in this file
+- **`vnode_bitmap`** - Identifier found in this file
+- **`vnode_bitmap_updates`** - Identifier found in this file
+- **`vnode_count`** - Identifier found in this file
+#### W
+
+- **`WorkerId`** - Identifier found in this file
+- **`WorkerNode`** - Identifier found in this file
+- **`WorkerNodeActivated`** - Identifier found in this file
+- **`WorkerNodeDeleted`** - Identifier found in this file
+- **`WorkerReschedule`** - Identifier found in this file
+- **`WorkerType`** - Identifier found in this file
+- **`will`** - Identifier found in this file
+- **`with_capacity`** - Identifier found in this file
+- **`with_context`** - Identifier found in this file
+- **`worker_actor_diff`** - Identifier found in this file
+- **`worker_cache`** - Identifier found in this file
+- **`worker_capacity`** - Identifier found in this file
+- **`worker_id`** - Identifier found in this file
+- **`worker_ids`** - Identifier found in this file
+- **`worker_is_streaming_compute`** - Identifier found in this file
+- **`worker_node`** - Identifier found in this file
+- **`worker_nodes`** - Identifier found in this file
+- **`worker_reverse_index`** - Identifier found in this file
+- **`worker_task_count`** - Identifier found in this file
+- **`worker_to_actors`** - Identifier found in this file
+- **`working_set`** - Identifier found in this file
+- **`write`** - Identifier found in this file
+#### Z
+
+- **`ZipEqDebug`** - Identifier found in this file
+- **`zeroed`** - Identifier found in this file
+- **`zip_eq_debug`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,857 @@
+# Keyword Index: from_proto
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 771
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActorContextRef`** - Found in: `merge.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`AggCall`** - Found in: `simple_agg.rs`, `hash_agg.rs`, `stateless_simple_agg.rs`
+- **`AggCallState`** - Found in: `agg_common.rs`
+- **`AggExecutorArgs`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`AggStateStorage`** - Found in: `agg_common.rs`
+- **`AppendOnlyDedup`** - Found in: `mod.rs`
+- **`AppendOnlyDedupExecutor`** - Found in: `append_only_dedup.rs`
+- **`AppendOnlyDedupExecutorBuilder`** - Found in: `mod.rs`, `append_only_dedup.rs`
+- **`ArrangeExecutorBuilder`** - Found in: `mod.rs`, `mview.rs`
+- **`ArrangeNode`** - Found in: `mview.rs`
+- **`ArrangementBackfill`** - Found in: `stream_scan.rs`
+- **`ArrangementBackfillExecutor`** - Found in: `stream_scan.rs`
+- **`AsOf`** - Found in: `asof_join.rs`
+- **`AsOfDesc`** - Found in: `asof_join.rs`
+- **`AsOfJoin`** - Found in: `mod.rs`
+- **`AsOfJoinExecutor`** - Found in: `asof_join.rs`
+- **`AsOfJoinExecutorBuilder`** - Found in: `mod.rs`, `asof_join.rs`
+- **`AsOfJoinExecutorDispatcherArgs`** - Found in: `asof_join.rs`
+- **`AsOfJoinNode`** - Found in: `asof_join.rs`
+- **`AsOfJoinType`** - Found in: `asof_join.rs`
+- **`AsofInner`** - Found in: `hash_join.rs`
+- **`AsofLeftOuter`** - Found in: `hash_join.rs`
+- **`a_col`** - Found in: `stream_cdc_scan.rs`
+- **`actor_context`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 32 more)
+- **`actor_ctx`** - Found in: `over_window.rs`, `simple_agg.rs`, `sort.rs`, `hash_agg.rs`, `materialized_exprs.rs` (and 1 more)
+- **`actor_id`** - Found in: `sync_log_store.rs`, `sink.rs`
+- **`additional_column`** - Found in: `stream_cdc_scan.rs`
+- **`agg_call_state`** - Found in: `agg_common.rs`
+- **`agg_call_states`** - Found in: `agg_common.rs`
+- **`agg_calls`** - Found in: `simple_agg.rs`, `hash_agg.rs`, `stateless_simple_agg.rs`
+- **`agg_common`** - Found in: `simple_agg.rs`, `mod.rs`, `hash_agg.rs`
+- **`agg_state_store`** - Found in: `agg_common.rs`
+- **`all`** - Found in: `sink.rs`
+- **`always_single_input`** - Found in: `merge.rs`
+- **`append_only`** - Found in: `group_top_n.rs`, `temporal_join.rs`
+- **`append_only_dedup`** - Found in: `mod.rs`
+- **`approx_percentile`** - Found in: `mod.rs`
+- **`arrange_join_key_indices`** - Found in: `lookup.rs`
+- **`arrange_key`** - Found in: `lookup.rs`
+- **`arrange_key_orders`** - Found in: `lookup.rs`, `mview.rs`
+- **`arrangement_col_descs`** - Found in: `lookup.rs`
+- **`arrangement_order_rules`** - Found in: `lookup.rs`
+- **`as_of_desc_proto`** - Found in: `asof_join.rs`
+- **`as_ref`** - Found in: `source_backfill.rs`, `sync_log_store.rs`, `hash_join.rs`, `now.rs`, `lookup.rs` (and 3 more)
+- **`as_str`** - Found in: `sink.rs`
+- **`asof_desc`** - Found in: `asof_join.rs`
+- **`asof_join`** - Found in: `mod.rs`, `asof_join.rs`
+- **`assert_eq`** - Found in: `batch_query.rs`, `stream_cdc_scan.rs`, `asof_join.rs`, `sink.rs`
+
+### B
+
+- **`BackfillExecutor`** - Found in: `stream_scan.rs`
+- **`BackfillStateTableHandler`** - Found in: `source_backfill.rs`
+- **`BarrierRecv`** - Found in: `mod.rs`
+- **`BarrierRecvExecutor`** - Found in: `barrier_recv.rs`, `values.rs`
+- **`BarrierRecvExecutorBuilder`** - Found in: `barrier_recv.rs`, `mod.rs`
+- **`BarrierRecvNode`** - Found in: `barrier_recv.rs`
+- **`BasicSerde`** - Found in: `stream_scan.rs`, `mview.rs`
+- **`BatchPlan`** - Found in: `mod.rs`
+- **`BatchPlanNode`** - Found in: `batch_query.rs`
+- **`BatchQueryExecutor`** - Found in: `batch_query.rs`
+- **`BatchQueryExecutorBuilder`** - Found in: `mod.rs`, `batch_query.rs`
+- **`BatchTable`** - Found in: `batch_query.rs`, `stream_scan.rs`, `lookup.rs`, `temporal_join.rs`, `watermark_filter.rs`
+- **`BoundedInMemLogStoreFactory`** - Found in: `sink.rs`
+- **`backfill_state_table`** - Found in: `source_backfill.rs`
+- **`barrier_receiver`** - Found in: `barrier_recv.rs`, `values.rs`, `now.rs`
+- **`barrier_recv`** - Found in: `mod.rs`
+- **`barrier_rx`** - Found in: `merge.rs`, `stream_scan.rs`
+- **`batch_query`** - Found in: `mod.rs`
+- **`batch_table`** - Found in: `batch_query.rs`, `stream_scan.rs`, `lookup.rs`, `temporal_join.rs`, `watermark_filter.rs`
+- **`boxed`** - Found in: `source_backfill.rs`, `top_n.rs`, `hash_agg.rs`, `stream_scan.rs`, `hash_join.rs` (and 6 more)
+- **`buffer_max_size`** - Found in: `sync_log_store.rs`
+- **`buffer_size`** - Found in: `sync_log_store.rs`
+- **`buffer_table`** - Found in: `sort.rs`
+- **`build_agg_state_storages_from_proto`** - Found in: `simple_agg.rs`, `hash_agg.rs`, `agg_common.rs`
+- **`build_distinct_dedup_table_from_proto`** - Found in: `simple_agg.rs`, `hash_agg.rs`, `agg_common.rs`
+- **`build_executor`** - Found in: `mod.rs`
+- **`build_func_non_strict`** - Found in: `hash_join.rs`
+- **`build_non_strict_from_prost`** - Found in: `hop_window.rs`, `cdc_filter.rs`, `values.rs`, `materialized_exprs.rs`, `hash_join.rs` (and 4 more)
+- **`build_sink`** - Found in: `sink.rs`
+
+### C
+
+- **`CdcBackfillExecutor`** - Found in: `stream_cdc_scan.rs`
+- **`CdcFilter`** - Found in: `cdc_filter.rs`, `mod.rs`
+- **`CdcFilterExecutorBuilder`** - Found in: `cdc_filter.rs`, `mod.rs`
+- **`CdcFilterNode`** - Found in: `cdc_filter.rs`
+- **`CdcScanOptions`** - Found in: `stream_cdc_scan.rs`
+- **`CdcTableType`** - Found in: `stream_cdc_scan.rs`
+- **`ChainExecutor`** - Found in: `stream_scan.rs`
+- **`ChangeLogExecutor`** - Found in: `changelog.rs`
+- **`ChangeLogExecutorBuilder`** - Found in: `changelog.rs`, `mod.rs`
+- **`ChangeLogNode`** - Found in: `changelog.rs`
+- **`ColIndexMapping`** - Found in: `row_merge.rs`
+- **`ColumnAwareSerde`** - Found in: `stream_scan.rs`, `mview.rs`
+- **`ColumnCatalog`** - Found in: `sink.rs`
+- **`ColumnDesc`** - Found in: `lookup.rs`
+- **`ColumnId`** - Found in: `batch_query.rs`, `stream_scan.rs`, `lookup.rs`, `temporal_join.rs`, `watermark_filter.rs`
+- **`ColumnOrder`** - Found in: `over_window.rs`, `top_n.rs`, `lookup.rs`, `group_top_n.rs`, `mview.rs` (and 1 more)
+- **`Config`** - Found in: `sink.rs`
+- **`ConflictBehavior`** - Found in: `mview.rs`
+- **`CrossDbSnapshotBackfill`** - Found in: `stream_scan.rs`
+- **`cache_policy`** - Found in: `over_window.rs`
+- **`cdc_filter`** - Found in: `mod.rs`
+- **`cfg`** - Found in: `sink.rs`
+- **`chunk_size`** - Found in: `over_window.rs`, `dml.rs`, `hop_window.rs`, `merge.rs`, `sort.rs` (and 11 more)
+- **`cleaned_by_watermark`** - Found in: `dynamic_filter.rs`
+- **`clone`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `simple_agg.rs`, `top_n.rs` (and 27 more)
+- **`collect`** - Found in: `source_backfill.rs`, `over_window.rs`, `top_n.rs`, `batch_query.rs`, `project_set.rs` (and 8 more)
+- **`collect_vec`** - Found in: `dml.rs`, `hop_window.rs`, `values.rs`, `hash_agg.rs`, `stream_scan.rs` (and 8 more)
+- **`column_aware_row_encoding`** - Found in: `stream_scan.rs`, `mview.rs`
+- **`column_catalogs`** - Found in: `sink.rs`
+- **`column_catalogs_to_source_column_descs`** - Found in: `source_backfill.rs`
+- **`column_desc`** - Found in: `sink.rs`
+- **`column_descs`** - Found in: `dml.rs`, `lookup.rs`
+- **`column_id`** - Found in: `source_backfill.rs`, `lookup.rs`, `temporal_join.rs`
+- **`column_ids`** - Found in: `batch_query.rs`, `stream_scan.rs`, `lookup.rs`, `temporal_join.rs`, `watermark_filter.rs`
+- **`column_index`** - Found in: `over_window.rs`, `stream_cdc_scan.rs`
+- **`column_index_mapping`** - Found in: `row_merge.rs`
+- **`column_indices`** - Found in: `expand.rs`
+- **`column_mapping`** - Found in: `lookup.rs`
+- **`column_orders`** - Found in: `mview.rs`
+- **`column_subsets`** - Found in: `expand.rs`
+- **`column_type`** - Found in: `stream_cdc_scan.rs`, `sink.rs`
+- **`cond_prost`** - Found in: `hash_join.rs`, `temporal_join.rs`
+- **`config`** - Found in: `over_window.rs`, `dml.rs`, `simple_agg.rs`, `hop_window.rs`, `merge.rs` (and 11 more)
+- **`conflict_behavior`** - Found in: `mview.rs`
+- **`connect_properties`** - Found in: `stream_cdc_scan.rs`
+- **`connector_type`** - Found in: `sink.rs`
+- **`context`** - Found in: `now.rs`, `stream_cdc_scan.rs`, `sink.rs`
+- **`copied`** - Found in: `batch_query.rs`
+- **`create_executor`** - Found in: `mod.rs`
+- **`create_nodes_inner`** - Found in: `stream_scan.rs`
+- **`create_source_desc_builder`** - Found in: `source_backfill.rs`
+
+### D
+
+- **`DataType`** - Found in: `hash_agg.rs`, `hash_join.rs`, `now.rs`, `group_top_n.rs`, `temporal_join.rs` (and 2 more)
+- **`DatumFromProtoExt`** - Found in: `now.rs`
+- **`DedupNode`** - Found in: `append_only_dedup.rs`
+- **`DeltaIndexJoin`** - Found in: `mod.rs`
+- **`DispatcherType`** - Found in: `merge.rs`
+- **`DmlExecutor`** - Found in: `dml.rs`
+- **`DmlExecutorBuilder`** - Found in: `dml.rs`, `mod.rs`
+- **`DmlNode`** - Found in: `dml.rs`
+- **`DummyBatchQueryExecutor`** - Found in: `batch_query.rs`
+- **`DummyExecutor`** - Found in: `batch_query.rs`
+- **`DynamicFilter`** - Found in: `mod.rs`
+- **`DynamicFilterExecutor`** - Found in: `dynamic_filter.rs`
+- **`DynamicFilterExecutorBuilder`** - Found in: `mod.rs`, `dynamic_filter.rs`
+- **`DynamicFilterNode`** - Found in: `dynamic_filter.rs`
+- **`data_type`** - Found in: `mod.rs`, `hash_agg.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs` (and 2 more)
+- **`data_types`** - Found in: `hash_agg.rs`, `batch_query.rs`, `hash_join.rs`, `now.rs`, `group_top_n.rs` (and 4 more)
+- **`database_name`** - Found in: `stream_cdc_scan.rs`
+- **`db_name`** - Found in: `sink.rs`
+- **`dedup_column_indices`** - Found in: `append_only_dedup.rs`
+- **`dedup_tables`** - Found in: `agg_common.rs`
+- **`default`** - Found in: `stream_cdc_scan.rs`
+- **`degree_state_table_l`** - Found in: `hash_join.rs`
+- **`degree_state_table_r`** - Found in: `hash_join.rs`
+- **`degree_table_l`** - Found in: `hash_join.rs`
+- **`degree_table_r`** - Found in: `hash_join.rs`
+- **`delta_expression`** - Found in: `hash_join.rs`
+- **`delta_type`** - Found in: `hash_join.rs`
+- **`disable_backfill`** - Found in: `stream_cdc_scan.rs`
+- **`dispatch`** - Found in: `hash_agg.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`dispatch_impl`** - Found in: `hash_agg.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`dispatcher_args`** - Found in: `temporal_join.rs`
+- **`distinct_col`** - Found in: `agg_common.rs`
+- **`distinct_dedup_tables`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`dml_manager_ref`** - Found in: `dml.rs`
+- **`downstream_pk`** - Found in: `sink.rs`
+- **`dynamic_filter`** - Found in: `mod.rs`
+
+### E
+
+- **`EowcOverWindow`** - Found in: `mod.rs`
+- **`EowcOverWindowExecutor`** - Found in: `eowc_over_window.rs`
+- **`EowcOverWindowExecutorArgs`** - Found in: `eowc_over_window.rs`
+- **`EowcOverWindowExecutorBuilder`** - Found in: `mod.rs`, `eowc_over_window.rs`
+- **`Err`** - Found in: `hash_join.rs`, `temporal_join.rs`, `sink.rs`
+- **`Exchange`** - Found in: `mod.rs`
+- **`ExecutorBuilder`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 36 more)
+- **`ExecutorInfo`** - Found in: `merge.rs`, `mod.rs`, `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`ExecutorParams`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 36 more)
+- **`ExpandExecutor`** - Found in: `expand.rs`
+- **`ExpandExecutorBuilder`** - Found in: `mod.rs`, `expand.rs`
+- **`ExpandNode`** - Found in: `expand.rs`
+- **`ExternalStorageTable`** - Found in: `stream_cdc_scan.rs`
+- **`ExternalTableConfig`** - Found in: `stream_cdc_scan.rs`
+- **`ExternalTableDesc`** - Found in: `stream_cdc_scan.rs`
+- **`emit_on_window_close`** - Found in: `hash_agg.rs`
+- **`eowc_over_window`** - Found in: `mod.rs`
+- **`equals_datatype`** - Found in: `sink.rs`
+- **`eval_error_report`** - Found in: `hop_window.rs`, `cdc_filter.rs`, `values.rs`, `materialized_exprs.rs`, `project_set.rs` (and 7 more)
+- **`event_time_col_idx`** - Found in: `watermark_filter.rs`
+- **`exactly_one`** - Found in: `merge.rs`
+- **`executor_id`** - Found in: `sink.rs`
+- **`executor_stats`** - Found in: `source_backfill.rs`, `over_window.rs`, `merge.rs`, `stream_scan.rs`, `hash_join.rs` (and 8 more)
+- **`expect`** - Found in: `over_window.rs`, `sort.rs`, `hash_agg.rs`, `eowc_over_window.rs`, `hash_join.rs` (and 5 more)
+- **`expr_node`** - Found in: `dynamic_filter.rs`
+- **`external_table`** - Found in: `stream_cdc_scan.rs`
+- **`extra_partition_col_idx`** - Found in: `sink.rs`
+- **`extreme_cache_size`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+
+### F
+
+- **`FilterExecutor`** - Found in: `cdc_filter.rs`, `filter.rs`
+- **`FilterExecutorBuilder`** - Found in: `mod.rs`, `filter.rs`
+- **`FilterNode`** - Found in: `filter.rs`
+- **`FsFetchExecutorBuilder`** - Found in: `mod.rs`
+- **`FsSink`** - Found in: `sink.rs`
+- **`FullOuter`** - Found in: `hash_join.rs`
+- **`file_sink`** - Found in: `sink.rs`
+- **`fill_secret_for_format_desc`** - Found in: `sink.rs`
+- **`fill_secrets`** - Found in: `sink.rs`
+- **`filter`** - Found in: `stream_cdc_scan.rs`, `sink.rs`
+- **`flatten`** - Found in: `merge.rs`
+- **`for`** - Found in: `sink.rs`
+- **`format_desc`** - Found in: `sink.rs`
+- **`format_desc_with_secret`** - Found in: `sink.rs`
+- **`fragment_id`** - Found in: `merge.rs`, `stream_scan.rs`
+- **`from`** - Found in: `sink.rs`
+- **`from_iter`** - Found in: `project_set.rs`, `project.rs`
+- **`from_legacy_type`** - Found in: `sink.rs`
+- **`from_millis`** - Found in: `sync_log_store.rs`
+- **`from_pb_table`** - Found in: `watermark_filter.rs`
+- **`from_properties`** - Found in: `stream_cdc_scan.rs`
+- **`from_prost`** - Found in: `project_set.rs`
+- **`from_proto`** - Found in: `mod.rs`, `sync_log_store.rs`, `stream_cdc_scan.rs`, `sink.rs`, `row_merge.rs`
+- **`from_protobuf`** - Found in: `over_window.rs`, `simple_agg.rs`, `top_n.rs`, `hash_agg.rs`, `eowc_over_window.rs` (and 9 more)
+- **`from_table_catalog`** - Found in: `source_backfill.rs`, `over_window.rs`, `simple_agg.rs`, `top_n.rs`, `sort.rs` (and 12 more)
+- **`from_table_catalog_inconsistent_op`** - Found in: `eowc_over_window.rs`, `watermark_filter.rs`
+- **`from_table_catalog_with_output_column_ids`** - Found in: `stream_scan.rs`
+
+### G
+
+- **`GenerateSeries`** - Found in: `now.rs`
+- **`GlobalApproxPercentile`** - Found in: `mod.rs`
+- **`GlobalApproxPercentileExecutorBuilder`** - Found in: `mod.rs`
+- **`GreaterThan`** - Found in: `dynamic_filter.rs`
+- **`GreaterThanOrEqual`** - Found in: `dynamic_filter.rs`
+- **`GroupTopNExecutorBuilder`** - Found in: `group_top_n.rs`
+- **`GroupTopNExecutorDispatcherArgs`** - Found in: `group_top_n.rs`
+- **`get`** - Found in: `merge.rs`, `sink.rs`
+- **`get_agg_call_states`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`get_agg_calls`** - Found in: `simple_agg.rs`, `hash_agg.rs`, `stateless_simple_agg.rs`
+- **`get_arrangement_table`** - Found in: `stream_scan.rs`
+- **`get_arrangement_table_info`** - Found in: `lookup.rs`
+- **`get_asof_desc`** - Found in: `asof_join.rs`
+- **`get_cache_policy`** - Found in: `over_window.rs`
+- **`get_calls`** - Found in: `over_window.rs`, `eowc_over_window.rs`
+- **`get_cdc_table_desc`** - Found in: `stream_cdc_scan.rs`
+- **`get_cells`** - Found in: `values.rs`
+- **`get_clean_state`** - Found in: `hash_join.rs`
+- **`get_cleaned_by_watermark`** - Found in: `dynamic_filter.rs`
+- **`get_column_index`** - Found in: `eowc_over_window.rs`
+- **`get_condition`** - Found in: `hash_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`
+- **`get_db_name`** - Found in: `sink.rs`
+- **`get_distinct_dedup_tables`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`get_emit_on_window_close`** - Found in: `hash_agg.rs`
+- **`get_exprs`** - Found in: `materialized_exprs.rs`
+- **`get_function_type`** - Found in: `dynamic_filter.rs`
+- **`get_group_key`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`get_id`** - Found in: `sink.rs`
+- **`get_included_upstream_indices`** - Found in: `agg_common.rs`
+- **`get_inequality_pairs`** - Found in: `hash_join.rs`
+- **`get_info`** - Found in: `source_backfill.rs`
+- **`get_inner`** - Found in: `agg_common.rs`
+- **`get_intermediate_state_table`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`get_is_nested_loop`** - Found in: `temporal_join.rs`
+- **`get_join_type`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`get_key_required_larger`** - Found in: `hash_join.rs`
+- **`get_key_required_smaller`** - Found in: `hash_join.rs`
+- **`get_left_deduped_input_pk_indices`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`get_left_degree_table`** - Found in: `hash_join.rs`
+- **`get_left_key`** - Found in: `hash_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`get_left_table`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`get_memo_table`** - Found in: `temporal_join.rs`
+- **`get_mode`** - Found in: `now.rs`
+- **`get_must_output_per_barrier`** - Found in: `simple_agg.rs`
+- **`get_name`** - Found in: `sink.rs`
+- **`get_node_body`** - Found in: `mod.rs`
+- **`get_nondecreasing_exprs`** - Found in: `project_set.rs`, `project.rs`
+- **`get_null_safe`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`get_order_by`** - Found in: `over_window.rs`, `eowc_over_window.rs`
+- **`get_order_type`** - Found in: `stream_cdc_scan.rs`
+- **`get_output_col_idx`** - Found in: `lookup.rs`
+- **`get_output_indices`** - Found in: `hop_window.rs`, `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`get_params`** - Found in: `source_backfill.rs`
+- **`get_partition_by`** - Found in: `over_window.rs`, `eowc_over_window.rs`
+- **`get_pk`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`get_properties`** - Found in: `sink.rs`
+- **`get_right_deduped_input_pk_indices`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`get_right_degree_table`** - Found in: `hash_join.rs`
+- **`get_right_key`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`get_right_table`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`get_row_count_index`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`get_search_condition`** - Found in: `cdc_filter.rs`, `filter.rs`
+- **`get_secret_refs`** - Found in: `sink.rs`
+- **`get_select_list`** - Found in: `project_set.rs`, `project.rs`
+- **`get_sink_from_name`** - Found in: `sink.rs`
+- **`get_sink_type`** - Found in: `sink.rs`
+- **`get_state_table`** - Found in: `over_window.rs`, `sort.rs`, `materialized_exprs.rs`, `stream_scan.rs`, `eowc_over_window.rs` (and 3 more)
+- **`get_table`** - Found in: `top_n.rs`, `group_top_n.rs`, `mview.rs`, `agg_common.rs`
+- **`get_table_desc`** - Found in: `batch_query.rs`, `stream_scan.rs`, `temporal_join.rs`
+- **`get_table_info`** - Found in: `mview.rs`
+- **`get_table_output_indices`** - Found in: `temporal_join.rs`
+- **`get_table_value_indices`** - Found in: `agg_common.rs`
+- **`get_tables`** - Found in: `watermark_filter.rs`
+- **`get_time_col`** - Found in: `hop_window.rs`
+- **`get_tuples`** - Found in: `values.rs`
+- **`get_upstream_dispatcher_type`** - Found in: `merge.rs`
+- **`get_upstream_fragment_id`** - Found in: `merge.rs`
+- **`get_version`** - Found in: `stream_scan.rs`
+- **`get_watermark_descs`** - Found in: `watermark_filter.rs`
+- **`get_watermark_expr_indices`** - Found in: `project_set.rs`
+- **`get_watermark_input_cols`** - Found in: `project_set.rs`, `project.rs`
+- **`get_watermark_output_cols`** - Found in: `project.rs`
+- **`get_window_end_exprs`** - Found in: `hop_window.rs`
+- **`get_window_size`** - Found in: `hop_window.rs`
+- **`get_window_slide`** - Found in: `hop_window.rs`
+- **`get_window_start_exprs`** - Found in: `hop_window.rs`
+- **`global`** - Found in: `sink.rs`
+- **`global_watermark_table`** - Found in: `watermark_filter.rs`
+- **`group_by`** - Found in: `group_top_n.rs`
+- **`group_key_indices`** - Found in: `hash_agg.rs`
+- **`group_key_types`** - Found in: `hash_agg.rs`, `group_top_n.rs`
+- **`group_top_n`** - Found in: `mod.rs`
+
+### H
+
+- **`HashAgg`** - Found in: `mod.rs`
+- **`HashAggExecutor`** - Found in: `hash_agg.rs`
+- **`HashAggExecutorBuilder`** - Found in: `mod.rs`, `hash_agg.rs`
+- **`HashAggExecutorDispatcherArgs`** - Found in: `hash_agg.rs`
+- **`HashAggExecutorExtraArgs`** - Found in: `hash_agg.rs`
+- **`HashAggNode`** - Found in: `hash_agg.rs`
+- **`HashJoin`** - Found in: `mod.rs`
+- **`HashJoinExecutor`** - Found in: `hash_join.rs`
+- **`HashJoinExecutorBuilder`** - Found in: `mod.rs`, `hash_join.rs`
+- **`HashJoinExecutorDispatcherArgs`** - Found in: `hash_join.rs`
+- **`HashJoinNode`** - Found in: `hash_join.rs`
+- **`HashKey`** - Found in: `hash_agg.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`HashKeyDispatcher`** - Found in: `hash_agg.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`HashMap`** - Found in: `agg_common.rs`
+- **`HopWindow`** - Found in: `mod.rs`
+- **`HopWindowExecutor`** - Found in: `hop_window.rs`
+- **`HopWindowExecutorBuilder`** - Found in: `hop_window.rs`, `mod.rs`
+- **`HopWindowNode`** - Found in: `hop_window.rs`
+- **`handle_pk_conflict_behavior`** - Found in: `mview.rs`
+- **`hash_agg`** - Found in: `mod.rs`
+- **`hash_agg_max_dirty_groups_heap_size`** - Found in: `hash_agg.rs`
+- **`hash_join`** - Found in: `mod.rs`, `hash_join.rs`
+- **`high_join_amplification_threshold`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`hop_window`** - Found in: `mod.rs`
+- **`host_str`** - Found in: `sink.rs`
+
+### I
+
+- **`InMemoryLogStore`** - Found in: `sink.rs`
+- **`InputRefExpression`** - Found in: `hash_join.rs`
+- **`in_mem`** - Found in: `sink.rs`
+- **`inequality_pair`** - Found in: `hash_join.rs`
+- **`inequality_pairs`** - Found in: `hash_join.rs`
+- **`info`** - Found in: `sink.rs`
+- **`initial_upstream_actors`** - Found in: `merge.rs`
+- **`input_data_types`** - Found in: `sink.rs`
+- **`input_executor`** - Found in: `sink.rs`
+- **`input_field`** - Found in: `sink.rs`
+- **`input_schema`** - Found in: `sink.rs`
+- **`insane`** - Found in: `stream_scan.rs`
+- **`insert`** - Found in: `sink.rs`
+- **`intermediate_state_table`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`into`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 33 more)
+- **`into_executor`** - Found in: `merge.rs`
+- **`into_inner`** - Found in: `hash_join.rs`
+- **`into_interval`** - Found in: `now.rs`
+- **`into_iter`** - Found in: `hop_window.rs`, `merge.rs`, `sink.rs`, `agg_common.rs`
+- **`into_timestamptz`** - Found in: `now.rs`
+- **`is_append_only`** - Found in: `hash_join.rs`
+- **`is_empty`** - Found in: `barrier_recv.rs`, `stream_scan.rs`, `agg_common.rs`
+- **`is_hidden`** - Found in: `sink.rs`
+- **`is_none`** - Found in: `batch_query.rs`, `temporal_join.rs`, `stream_cdc_scan.rs`
+- **`is_none_or`** - Found in: `stream_cdc_scan.rs`
+- **`is_ok`** - Found in: `stream_scan.rs`
+- **`is_some`** - Found in: `mview.rs`
+- **`iter`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `simple_agg.rs`, `top_n.rs` (and 22 more)
+- **`iter_util`** - Found in: `project_set.rs`, `project.rs`
+
+### J
+
+- **`JdbcUrl`** - Found in: `sink.rs`
+- **`JoinChunkBuilder`** - Found in: `asof_join.rs`
+- **`JoinParams`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`JoinType`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`JoinTypeProto`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`jdbc_url`** - Found in: `sink.rs`
+- **`join_all`** - Found in: `agg_common.rs`
+- **`join_fragment_id`** - Found in: `sync_log_store.rs`
+- **`join_key_data_types`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`join_key_indices`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`join_type`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`join_type_proto`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+
+### K
+
+- **`KvLogStore`** - Found in: `sink.rs`
+- **`KvLogStoreFactory`** - Found in: `sink.rs`
+- **`KvLogStoreMetrics`** - Found in: `sink.rs`
+- **`KvLogStorePkInfo`** - Found in: `sink.rs`
+- **`key_l`** - Found in: `dynamic_filter.rs`
+- **`key_required_larger`** - Found in: `hash_join.rs`
+- **`key_required_smaller`** - Found in: `hash_join.rs`
+- **`kv_log_store`** - Found in: `sync_log_store.rs`, `sink.rs`
+
+### L
+
+- **`LeftAnti`** - Found in: `hash_join.rs`
+- **`LeftOuter`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`LeftSemi`** - Found in: `hash_join.rs`
+- **`LessThan`** - Found in: `dynamic_filter.rs`
+- **`LessThanOrEqual`** - Found in: `dynamic_filter.rs`
+- **`LocalApproxPercentile`** - Found in: `mod.rs`
+- **`LocalApproxPercentileExecutorBuilder`** - Found in: `mod.rs`
+- **`LocalBarrierManager`** - Found in: `merge.rs`
+- **`LocalSecretManager`** - Found in: `sink.rs`
+- **`LogStoreRowSerde`** - Found in: `sync_log_store.rs`
+- **`LookupExecutor`** - Found in: `lookup.rs`
+- **`LookupExecutorBuilder`** - Found in: `mod.rs`, `lookup.rs`
+- **`LookupExecutorParams`** - Found in: `lookup.rs`
+- **`LookupNode`** - Found in: `lookup.rs`
+- **`LookupUnion`** - Found in: `mod.rs`
+- **`LookupUnionExecutor`** - Found in: `lookup_union.rs`
+- **`LookupUnionExecutorBuilder`** - Found in: `lookup_union.rs`, `mod.rs`
+- **`LookupUnionNode`** - Found in: `lookup_union.rs`
+- **`left_join_keys`** - Found in: `temporal_join.rs`
+- **`left_table`** - Found in: `dynamic_filter.rs`
+- **`len`** - Found in: `hash_join.rs`, `stream_cdc_scan.rs`, `sink.rs`
+- **`let`** - Found in: `over_window.rs`
+- **`lhs_input`** - Found in: `row_merge.rs`
+- **`lhs_mapping`** - Found in: `row_merge.rs`
+- **`local_barrier_manager`** - Found in: `source_backfill.rs`, `barrier_recv.rs`, `merge.rs`, `values.rs`, `stream_scan.rs` (and 1 more)
+- **`log_store_col`** - Found in: `sink.rs`
+- **`log_store_col_type`** - Found in: `sink.rs`
+- **`log_store_identity`** - Found in: `sink.rs`
+- **`log_store_impl`** - Found in: `sync_log_store.rs`, `sink.rs`
+- **`log_store_payload_schema`** - Found in: `sink.rs`
+- **`log_store_table`** - Found in: `sync_log_store.rs`, `sink.rs`
+- **`log_store_type`** - Found in: `sink.rs`
+- **`lookup_union`** - Found in: `mod.rs`
+- **`lru_manager`** - Found in: `hash_join.rs`, `asof_join.rs`
+
+### M
+
+- **`MaterializeExecutor`** - Found in: `mview.rs`
+- **`MaterializeExecutorBuilder`** - Found in: `mod.rs`, `mview.rs`
+- **`MaterializeNode`** - Found in: `mview.rs`
+- **`MaterializedExprs`** - Found in: `mod.rs`
+- **`MaterializedExprsArgs`** - Found in: `materialized_exprs.rs`
+- **`MaterializedExprsExecutor`** - Found in: `materialized_exprs.rs`
+- **`MaterializedExprsExecutorBuilder`** - Found in: `mod.rs`, `materialized_exprs.rs`
+- **`MaterializedExprsNode`** - Found in: `materialized_exprs.rs`
+- **`MaterializedInput`** - Found in: `agg_common.rs`
+- **`MaterializedInputState`** - Found in: `agg_common.rs`
+- **`Merge`** - Found in: `merge.rs`
+- **`MergeExecutor`** - Found in: `merge.rs`
+- **`MergeExecutorBuilder`** - Found in: `merge.rs`, `mod.rs`
+- **`MergeExecutorInput`** - Found in: `merge.rs`
+- **`MergeExecutorUpstream`** - Found in: `merge.rs`
+- **`MergeNode`** - Found in: `merge.rs`
+- **`MetaClient`** - Found in: `sink.rs`
+- **`MultiMap`** - Found in: `project_set.rs`, `project.rs`
+- **`macro_rules`** - Found in: `top_n.rs`, `mod.rs`, `stream_scan.rs`, `hash_join.rs`, `group_top_n.rs` (and 3 more)
+- **`map`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `simple_agg.rs`, `top_n.rs` (and 25 more)
+- **`map_err`** - Found in: `sink.rs`
+- **`match`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`match_sink_name_str`** - Found in: `sink.rs`
+- **`materialized_exprs`** - Found in: `mod.rs`
+- **`max_dirty_groups_heap_size`** - Found in: `hash_agg.rs`
+- **`memo_table`** - Found in: `temporal_join.rs`
+- **`meta_client`** - Found in: `sink.rs`
+- **`min`** - Found in: `hash_join.rs`
+- **`must_output_per_barrier`** - Found in: `simple_agg.rs`
+
+### N
+
+- **`NestedLoopTemporalJoinExecutor`** - Found in: `temporal_join.rs`
+- **`NestedLoopTemporalJoinExecutorDispatcherArgs`** - Found in: `temporal_join.rs`
+- **`NoOp`** - Found in: `mod.rs`
+- **`NoOpExecutor`** - Found in: `no_op.rs`
+- **`NoOpExecutorBuilder`** - Found in: `no_op.rs`, `mod.rs`
+- **`NoOpNode`** - Found in: `no_op.rs`
+- **`NoShuffle`** - Found in: `merge.rs`
+- **`Node`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 36 more)
+- **`NodeBody`** - Found in: `mod.rs`
+- **`NonStrictExpression`** - Found in: `hash_join.rs`, `temporal_join.rs`
+- **`NowExecutor`** - Found in: `now.rs`
+- **`NowExecutorBuilder`** - Found in: `mod.rs`, `now.rs`
+- **`NowMode`** - Found in: `now.rs`
+- **`NowNode`** - Found in: `now.rs`
+- **`need_op`** - Found in: `changelog.rs`
+- **`new`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 36 more)
+- **`new_boxed_executor`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 36 more)
+- **`new_executor`** - Found in: `stream_scan.rs`, `mview.rs`
+- **`new_input`** - Found in: `merge.rs`
+- **`new_partial`** - Found in: `batch_query.rs`, `stream_scan.rs`, `lookup.rs`, `temporal_join.rs`, `watermark_filter.rs`
+- **`new_select_receiver`** - Found in: `merge.rs`
+- **`next`** - Found in: `hop_window.rs`
+- **`no_op`** - Found in: `mod.rs`
+- **`nondecreasing_expr_indices`** - Found in: `project_set.rs`, `project.rs`
+- **`noop_update_hint`** - Found in: `project.rs`
+- **`now_node`** - Found in: `now.rs`
+- **`null_safe`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+
+### O
+
+- **`OrderType`** - Found in: `stream_cdc_scan.rs`
+- **`Output`** - Found in: `hash_agg.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`OverWindow`** - Found in: `mod.rs`
+- **`OverWindowCachePolicy`** - Found in: `over_window.rs`
+- **`OverWindowExecutor`** - Found in: `over_window.rs`
+- **`OverWindowExecutorArgs`** - Found in: `over_window.rs`
+- **`OverWindowExecutorBuilder`** - Found in: `over_window.rs`, `mod.rs`
+- **`offset_and_limit`** - Found in: `group_top_n.rs`
+- **`ok_or_else`** - Found in: `stream_scan.rs`, `sink.rs`
+- **`options_with_secret`** - Found in: `source_backfill.rs`
+- **`order_by`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`order_columns`** - Found in: `agg_common.rs`
+- **`order_key`** - Found in: `mview.rs`
+- **`order_key_index`** - Found in: `eowc_over_window.rs`
+- **`order_key_indices`** - Found in: `over_window.rs`
+- **`order_key_order_types`** - Found in: `over_window.rs`
+- **`order_type`** - Found in: `over_window.rs`
+- **`other_len`** - Found in: `sink.rs`
+- **`other_vnodes`** - Found in: `watermark_filter.rs`
+- **`output_columns`** - Found in: `stream_cdc_scan.rs`
+- **`output_indices`** - Found in: `hop_window.rs`, `stream_scan.rs`, `hash_join.rs`, `temporal_join.rs`, `stream_cdc_scan.rs` (and 1 more)
+- **`output_schema`** - Found in: `stream_cdc_scan.rs`
+- **`over_window`** - Found in: `mod.rs`
+
+### P
+
+- **`PbColumnCatalog`** - Found in: `sink.rs`
+- **`PbEowcOverWindowNode`** - Found in: `eowc_over_window.rs`
+- **`PbMode`** - Found in: `now.rs`
+- **`PbNowMode`** - Found in: `now.rs`
+- **`PbNowModeGenerateSeries`** - Found in: `now.rs`
+- **`PbOverWindowNode`** - Found in: `over_window.rs`
+- **`ProjectExecutor`** - Found in: `project.rs`
+- **`ProjectExecutorBuilder`** - Found in: `mod.rs`, `project.rs`
+- **`ProjectNode`** - Found in: `project.rs`
+- **`ProjectSet`** - Found in: `mod.rs`
+- **`ProjectSetExecutor`** - Found in: `project_set.rs`
+- **`ProjectSetExecutorBuilder`** - Found in: `mod.rs`, `project_set.rs`
+- **`ProjectSetNode`** - Found in: `project_set.rs`
+- **`ProjectSetSelectItem`** - Found in: `project_set.rs`
+- **`parameter`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`params_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`params_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`parse`** - Found in: `sink.rs`
+- **`parse_jdbc_url`** - Found in: `sink.rs`
+- **`partition_key_indices`** - Found in: `over_window.rs`, `eowc_over_window.rs`
+- **`path`** - Found in: `sink.rs`
+- **`pause_duration_ms`** - Found in: `sync_log_store.rs`
+- **`pb_mode`** - Found in: `now.rs`
+- **`pk_indices`** - Found in: `append_only_dedup.rs`
+- **`pk_info`** - Found in: `sink.rs`
+- **`plan_common`** - Found in: `batch_query.rs`, `stream_scan.rs`, `hash_join.rs`, `lookup.rs`, `temporal_join.rs` (and 3 more)
+- **`port`** - Found in: `sink.rs`
+- **`predefined_column_len`** - Found in: `sink.rs`
+- **`project_exprs`** - Found in: `project.rs`
+- **`project_set`** - Found in: `mod.rs`
+- **`properties_with_secret`** - Found in: `sink.rs`
+- **`prost_condition`** - Found in: `dynamic_filter.rs`
+- **`proto_type_name`** - Found in: `mod.rs`
+- **`pub`** - Found in: `merge.rs`, `mod.rs`
+- **`push`** - Found in: `hash_join.rs`, `agg_common.rs`
+
+### Q
+
+- **`query_pairs`** - Found in: `sink.rs`
+
+### R
+
+- **`RearrangedChainExecutor`** - Found in: `stream_scan.rs`
+- **`ReceiverExecutor`** - Found in: `merge.rs`
+- **`ReplicatedStateTable`** - Found in: `stream_scan.rs`
+- **`RightAnti`** - Found in: `hash_join.rs`
+- **`RightOuter`** - Found in: `hash_join.rs`
+- **`RightSemi`** - Found in: `hash_join.rs`
+- **`RisingWave`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 37 more)
+- **`RowIdGen`** - Found in: `mod.rs`
+- **`RowIdGenExecutor`** - Found in: `row_id_gen.rs`
+- **`RowIdGenExecutorBuilder`** - Found in: `mod.rs`, `row_id_gen.rs`
+- **`RowIdGenNode`** - Found in: `row_id_gen.rs`
+- **`RowMerge`** - Found in: `mod.rs`
+- **`RowMergeExecutor`** - Found in: `row_merge.rs`
+- **`RowMergeExecutorBuilder`** - Found in: `mod.rs`, `row_merge.rs`
+- **`RowMergeNode`** - Found in: `row_merge.rs`
+- **`rate_limit`** - Found in: `source_backfill.rs`, `dml.rs`, `stream_scan.rs`, `stream_cdc_scan.rs`, `sink.rs`
+- **`register_create_mview_progress`** - Found in: `source_backfill.rs`, `values.rs`, `stream_scan.rs`
+- **`replace`** - Found in: `sink.rs`
+- **`resolve_pk_info`** - Found in: `sink.rs`
+- **`rhs_input`** - Found in: `row_merge.rs`
+- **`rhs_mapping`** - Found in: `row_merge.rs`
+- **`right_join_keys`** - Found in: `temporal_join.rs`
+- **`right_table`** - Found in: `temporal_join.rs`
+- **`risingwave_common`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `top_n.rs`, `hash_agg.rs` (and 17 more)
+- **`risingwave_connector`** - Found in: `source_backfill.rs`, `stream_cdc_scan.rs`, `sink.rs`
+- **`risingwave_expr`** - Found in: `over_window.rs`, `simple_agg.rs`, `hop_window.rs`, `cdc_filter.rs`, `values.rs` (and 9 more)
+- **`risingwave_pb`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 37 more)
+- **`risingwave_storage`** - Found in: `over_window.rs`, `dml.rs`, `values.rs`, `changelog.rs`, `no_op.rs` (and 11 more)
+- **`row_count_index`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`row_id_gen`** - Found in: `mod.rs`, `row_id_gen.rs`
+- **`row_id_index`** - Found in: `source_backfill.rs`, `row_id_gen.rs`
+- **`row_merge`** - Found in: `mod.rs`
+
+### S
+
+- **`SchemaTableName`** - Found in: `stream_cdc_scan.rs`
+- **`SimpleAgg`** - Found in: `mod.rs`
+- **`SimpleAggExecutor`** - Found in: `simple_agg.rs`
+- **`SimpleAggExecutorBuilder`** - Found in: `simple_agg.rs`, `mod.rs`
+- **`SimpleAggExecutorExtraArgs`** - Found in: `simple_agg.rs`
+- **`SimpleAggNode`** - Found in: `simple_agg.rs`, `stateless_simple_agg.rs`
+- **`Singleton`** - Found in: `merge.rs`
+- **`SinkError`** - Found in: `sink.rs`
+- **`SinkExecutor`** - Found in: `sink.rs`
+- **`SinkExecutorBuilder`** - Found in: `mod.rs`, `sink.rs`
+- **`SinkFormatDesc`** - Found in: `sink.rs`
+- **`SinkId`** - Found in: `sink.rs`
+- **`SinkLogStoreType`** - Found in: `sink.rs`
+- **`SinkMetaClient`** - Found in: `sink.rs`
+- **`SinkNode`** - Found in: `sink.rs`
+- **`SinkParam`** - Found in: `sink.rs`
+- **`SinkType`** - Found in: `sink.rs`
+- **`SinkWriterParam`** - Found in: `sink.rs`
+- **`SnapshotBackfill`** - Found in: `stream_scan.rs`
+- **`SnapshotBackfillExecutor`** - Found in: `stream_scan.rs`
+- **`Some`** - Found in: `over_window.rs`, `sort.rs`, `hash_agg.rs`, `stream_scan.rs`, `eowc_over_window.rs` (and 6 more)
+- **`SortExecutor`** - Found in: `sort.rs`
+- **`SortExecutorArgs`** - Found in: `sort.rs`
+- **`SortExecutorBuilder`** - Found in: `sort.rs`, `mod.rs`
+- **`SortNode`** - Found in: `sort.rs`
+- **`SourceBackfill`** - Found in: `mod.rs`
+- **`SourceBackfillExecutor`** - Found in: `source_backfill.rs`
+- **`SourceBackfillExecutorBuilder`** - Found in: `source_backfill.rs`, `mod.rs`
+- **`SourceBackfillExecutorInner`** - Found in: `source_backfill.rs`
+- **`SourceBackfillNode`** - Found in: `source_backfill.rs`
+- **`SourceExecutorBuilder`** - Found in: `mod.rs`
+- **`SourceStateTableHandler`** - Found in: `source_backfill.rs`
+- **`StateStore`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 37 more)
+- **`StateTable`** - Found in: `over_window.rs`, `simple_agg.rs`, `top_n.rs`, `sort.rs`, `hash_agg.rs` (and 13 more)
+- **`StateTableColumnMapping`** - Found in: `agg_common.rs`
+- **`StatelessSimpleAgg`** - Found in: `mod.rs`
+- **`StatelessSimpleAggExecutor`** - Found in: `stateless_simple_agg.rs`
+- **`StatelessSimpleAggExecutorBuilder`** - Found in: `mod.rs`, `stateless_simple_agg.rs`
+- **`StorageTableDesc`** - Found in: `batch_query.rs`, `stream_scan.rs`, `lookup.rs`, `temporal_join.rs`
+- **`StreamActorManager`** - Found in: `stream_scan.rs`
+- **`StreamCdcScan`** - Found in: `mod.rs`
+- **`StreamCdcScanExecutorBuilder`** - Found in: `mod.rs`, `stream_cdc_scan.rs`
+- **`StreamCdcScanNode`** - Found in: `stream_cdc_scan.rs`
+- **`StreamExecutorError`** - Found in: `sink.rs`
+- **`StreamFsFetch`** - Found in: `mod.rs`
+- **`StreamNode`** - Found in: `mod.rs`
+- **`StreamResult`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 36 more)
+- **`StreamScan`** - Found in: `mod.rs`
+- **`StreamScanExecutorBuilder`** - Found in: `mod.rs`, `stream_scan.rs`
+- **`StreamScanNode`** - Found in: `stream_scan.rs`
+- **`StreamScanType`** - Found in: `stream_scan.rs`
+- **`StreamSourceCore`** - Found in: `source_backfill.rs`
+- **`StreamingMetrics`** - Found in: `merge.rs`, `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`SyncLogStore`** - Found in: `mod.rs`
+- **`SyncLogStoreExecutorBuilder`** - Found in: `mod.rs`, `sync_log_store.rs`
+- **`SyncLogStoreNode`** - Found in: `sync_log_store.rs`
+- **`SyncedKvLogStoreExecutor`** - Found in: `sync_log_store.rs`
+- **`SyncedKvLogStoreMetrics`** - Found in: `sync_log_store.rs`
+- **`scan_options`** - Found in: `stream_cdc_scan.rs`
+- **`schema`** - Found in: `hash_agg.rs`, `batch_query.rs`, `hash_join.rs`, `group_top_n.rs`, `temporal_join.rs` (and 2 more)
+- **`schema_name`** - Found in: `sink.rs`
+- **`schema_table_name`** - Found in: `stream_cdc_scan.rs`
+- **`scheme`** - Found in: `sink.rs`
+- **`search_condition`** - Found in: `cdc_filter.rs`, `filter.rs`
+- **`secret_refs`** - Found in: `source_backfill.rs`, `stream_cdc_scan.rs`, `sink.rs`
+- **`select_list`** - Found in: `project_set.rs`
+- **`session_config`** - Found in: `over_window.rs`
+- **`simple_agg`** - Found in: `mod.rs`
+- **`sink_desc`** - Found in: `sink.rs`
+- **`sink_from_name`** - Found in: `sink.rs`
+- **`sink_id`** - Found in: `sink.rs`
+- **`sink_name`** - Found in: `sink.rs`
+- **`sink_param`** - Found in: `sink.rs`
+- **`sink_type`** - Found in: `sink.rs`
+- **`sink_type_str`** - Found in: `sink.rs`
+- **`sink_write_param`** - Found in: `sink.rs`
+- **`snapshot_backfill_epoch`** - Found in: `stream_scan.rs`
+- **`snapshot_epoch`** - Found in: `stream_scan.rs`
+- **`sort_column_index`** - Found in: `sort.rs`
+- **`sort_util`** - Found in: `over_window.rs`, `top_n.rs`, `lookup.rs`, `group_top_n.rs`, `stream_cdc_scan.rs` (and 2 more)
+- **`source_backfill`** - Found in: `mod.rs`
+- **`source_column_ids`** - Found in: `source_backfill.rs`
+- **`source_desc_builder`** - Found in: `source_backfill.rs`
+- **`source_id`** - Found in: `source_backfill.rs`
+- **`source_info`** - Found in: `source_backfill.rs`
+- **`source_l`** - Found in: `hash_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`source_name`** - Found in: `source_backfill.rs`
+- **`source_r`** - Found in: `hash_join.rs`, `temporal_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`start_timestamp`** - Found in: `now.rs`
+- **`starts_with`** - Found in: `sink.rs`
+- **`state_clean_col_idx`** - Found in: `materialized_exprs.rs`
+- **`state_store`** - Found in: `batch_query.rs`, `stream_scan.rs`, `stream_cdc_scan.rs`, `sink.rs`
+- **`state_table`** - Found in: `source_backfill.rs`, `over_window.rs`, `simple_agg.rs`, `top_n.rs`, `sort.rs` (and 14 more)
+- **`state_table_handler`** - Found in: `source_backfill.rs`
+- **`state_table_l`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`state_table_r`** - Found in: `hash_join.rs`, `dynamic_filter.rs`, `asof_join.rs`
+- **`stateless_simple_agg`** - Found in: `mod.rs`
+- **`storage_key`** - Found in: `top_n.rs`, `group_top_n.rs`
+- **`storage_table`** - Found in: `lookup.rs`
+- **`stream_cdc_scan`** - Found in: `mod.rs`
+- **`stream_join_key_indices`** - Found in: `lookup.rs`
+- **`stream_key`** - Found in: `lookup.rs`, `temporal_join.rs`
+- **`stream_node`** - Found in: `mod.rs`
+- **`stream_plan`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `barrier_recv.rs`, `simple_agg.rs` (and 36 more)
+- **`stream_scan`** - Found in: `mod.rs`
+- **`stream_scan_type`** - Found in: `stream_scan.rs`
+- **`stream_source_core`** - Found in: `source_backfill.rs`
+- **`streaming_config`** - Found in: `sync_log_store.rs`, `sink.rs`
+- **`streaming_metrics`** - Found in: `sync_log_store.rs`
+- **`strip_prefix`** - Found in: `sink.rs`
+- **`subscribe_barrier`** - Found in: `barrier_recv.rs`, `merge.rs`, `values.rs`, `stream_scan.rs`, `now.rs`
+- **`switch_jdbc_pg_to_native`** - Found in: `sink.rs`
+- **`sync_log_store`** - Found in: `mod.rs`, `sync_log_store.rs`
+- **`system_params_manager_ref`** - Found in: `source_backfill.rs`
+
+### T
+
+- **`TODO`** - Found in: `append_only_dedup.rs`, `sink.rs`
+- **`TableDesc`** - Found in: `watermark_filter.rs`
+- **`TableId`** - Found in: `source_backfill.rs`, `dml.rs`, `stream_cdc_scan.rs`
+- **`TemporalJoin`** - Found in: `mod.rs`
+- **`TemporalJoinExecutor`** - Found in: `temporal_join.rs`
+- **`TemporalJoinExecutorBuilder`** - Found in: `mod.rs`, `temporal_join.rs`
+- **`TemporalJoinExecutorDispatcherArgs`** - Found in: `temporal_join.rs`
+- **`TemporalJoinNode`** - Found in: `mod.rs`, `temporal_join.rs`
+- **`TopNExecutorBuilder`** - Found in: `top_n.rs`
+- **`TroublemakerExecutor`** - Found in: `stream_scan.rs`
+- **`table_config`** - Found in: `stream_cdc_scan.rs`
+- **`table_desc`** - Found in: `batch_query.rs`, `stream_scan.rs`, `lookup.rs`, `temporal_join.rs`, `stream_cdc_scan.rs`
+- **`table_id`** - Found in: `dml.rs`, `sync_log_store.rs`, `stream_scan.rs`, `stream_cdc_scan.rs`
+- **`table_l`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`table_name`** - Found in: `sink.rs`
+- **`table_output_indices`** - Found in: `temporal_join.rs`
+- **`table_pb`** - Found in: `agg_common.rs`
+- **`table_pk_indices`** - Found in: `stream_cdc_scan.rs`
+- **`table_pk_order_types`** - Found in: `stream_cdc_scan.rs`
+- **`table_r`** - Found in: `hash_join.rs`, `asof_join.rs`
+- **`table_schema`** - Found in: `stream_cdc_scan.rs`
+- **`table_stream_key_indices`** - Found in: `temporal_join.rs`
+- **`table_type`** - Found in: `stream_cdc_scan.rs`
+- **`table_version_id`** - Found in: `dml.rs`
+- **`temporal_join`** - Found in: `mod.rs`
+- **`test_parse_jdbc_url`** - Found in: `sink.rs`
+- **`time_col`** - Found in: `hop_window.rs`
+- **`to_lowercase`** - Found in: `sink.rs`
+- **`to_owned`** - Found in: `batch_query.rs`, `sink.rs`
+- **`to_string`** - Found in: `sink.rs`
+- **`to_vec`** - Found in: `hash_join.rs`, `temporal_join.rs`, `asof_join.rs`
+- **`top_n`** - Found in: `mod.rs`
+- **`try_collect`** - Found in: `over_window.rs`, `simple_agg.rs`, `hop_window.rs`, `hash_agg.rs`, `materialized_exprs.rs` (and 4 more)
+- **`try_from_btreemap`** - Found in: `stream_cdc_scan.rs`
+- **`try_into`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `simple_agg.rs`, `top_n.rs` (and 27 more)
+- **`try_join_all`** - Found in: `merge.rs`
+- **`try_to_protobuf`** - Found in: `watermark_filter.rs`
+
+### U
+
+- **`UnionExecutor`** - Found in: `union.rs`
+- **`UnionExecutorBuilder`** - Found in: `mod.rs`, `union.rs`
+- **`UnionNode`** - Found in: `union.rs`
+- **`UpdateCurrent`** - Found in: `now.rs`
+- **`UpstreamOnly`** - Found in: `stream_scan.rs`
+- **`UpstreamTableExecutor`** - Found in: `stream_scan.rs`
+- **`unaligned_hash_join`** - Found in: `sync_log_store.rs`
+- **`unsafe_extreme_cache_size`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`unwrap`** - Found in: `source_backfill.rs`, `over_window.rs`, `dml.rs`, `simple_agg.rs`, `top_n.rs` (and 33 more)
+- **`unwrap_or`** - Found in: `stream_cdc_scan.rs`
+- **`unwrap_or_default`** - Found in: `over_window.rs`
+- **`unzip`** - Found in: `over_window.rs`
+- **`upstream_actor`** - Found in: `merge.rs`
+- **`upstream_column_ids`** - Found in: `stream_scan.rs`
+- **`upstream_fragment_id`** - Found in: `merge.rs`
+- **`upstream_only`** - Found in: `stream_scan.rs`
+- **`upstream_source_id`** - Found in: `source_backfill.rs`
+- **`upstream_table`** - Found in: `stream_scan.rs`
+- **`use_current_epoch`** - Found in: `lookup.rs`
+
+### V
+
+- **`ValueState`** - Found in: `agg_common.rs`
+- **`ValuesExecutor`** - Found in: `values.rs`
+- **`ValuesExecutorBuilder`** - Found in: `values.rs`, `mod.rs`
+- **`ValuesNode`** - Found in: `values.rs`
+- **`validate_payload_schema`** - Found in: `sink.rs`
+- **`value_encoding`** - Found in: `stream_scan.rs`, `now.rs`, `mview.rs`
+- **`value_indices`** - Found in: `watermark_filter.rs`
+- **`version`** - Found in: `simple_agg.rs`, `hash_agg.rs`
+- **`version_column_index`** - Found in: `mview.rs`
+- **`vnode_bitmap`** - Found in: `over_window.rs`, `top_n.rs`, `sort.rs`, `hash_agg.rs`, `materialized_exprs.rs` (and 16 more)
+
+### W
+
+- **`WatermarkCacheStateTable`** - Found in: `dynamic_filter.rs`
+- **`WatermarkFilter`** - Found in: `mod.rs`
+- **`WatermarkFilterBuilder`** - Found in: `mod.rs`, `watermark_filter.rs`
+- **`WatermarkFilterExecutor`** - Found in: `watermark_filter.rs`
+- **`WatermarkFilterNode`** - Found in: `watermark_filter.rs`
+- **`WindowFuncCall`** - Found in: `over_window.rs`, `eowc_over_window.rs`
+- **`WithOptionsSecResolved`** - Found in: `source_backfill.rs`
+- **`watermark_derivations`** - Found in: `project_set.rs`, `project.rs`
+- **`watermark_desc`** - Found in: `watermark_filter.rs`
+- **`watermark_descs`** - Found in: `watermark_filter.rs`
+- **`watermark_epoch`** - Found in: `over_window.rs`, `simple_agg.rs`, `hash_agg.rs`, `materialized_exprs.rs`, `eowc_over_window.rs` (and 7 more)
+- **`watermark_expr`** - Found in: `watermark_filter.rs`
+- **`watermark_filter`** - Found in: `mod.rs`
+- **`watermark_idx`** - Found in: `watermark_filter.rs`
+- **`window_end_exprs`** - Found in: `hop_window.rs`
+- **`window_function`** - Found in: `over_window.rs`, `eowc_over_window.rs`
+- **`window_size`** - Found in: `hop_window.rs`
+- **`window_slide`** - Found in: `hop_window.rs`
+- **`window_start_exprs`** - Found in: `hop_window.rs`
+- **`with_capacity`** - Found in: `hash_join.rs`
+- **`with_properties`** - Found in: `source_backfill.rs`
+- **`with_ties`** - Found in: `top_n.rs`, `group_top_n.rs`
+
+### Z
+
+- **`ZipEqFast`** - Found in: `project_set.rs`, `project.rs`
+- **`zip_eq`** - Found in: `sink.rs`
+- **`zip_eq_fast`** - Found in: `project_set.rs`, `project.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

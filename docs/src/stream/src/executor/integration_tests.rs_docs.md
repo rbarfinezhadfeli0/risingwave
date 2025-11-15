@@ -1,0 +1,486 @@
+# Documentation: integration_tests.rs
+
+## File Metadata
+- **Path:** `src/stream/src/executor/integration_tests.rs`
+- **Type:** .rs
+- **Size:** 12816 characters, 366 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::sync::Mutex;
+
+use futures::FutureExt;
+use futures::future::BoxFuture;
+use futures_async_stream::try_stream;
+use multimap::MultiMap;
+use risingwave_common::array::*;
+use risingwave_common::catalog::Field;
+use risingwave_common::types::*;
+use risingwave_common::util::epoch::{EpochExt, test_epoch};
+use risingwave_expr::aggregate::AggCall;
+use risingwave_expr::expr::*;
+use risingwave_pb::plan_common::ExprContext;
+use risingwave_storage::memory::MemoryStateStore;
+
+use super::exchange::permit::channel_for_test;
+use super::*;
+use crate::executor::aggregate::StatelessSimpleAggExecutor;
+use crate::executor::dispatch::*;
+use crate::executor::exchange::output::Output;
+use crate::executor::monitor::StreamingMetrics;
+use crate::executor::project::ProjectExecutor;
+use crate::executor::test_utils::agg_executor::{
+    generate_agg_schema, new_boxed_simple_agg_executor,
+};
+use crate::executor::{BarrierInner as Barrier, MessageInner as Message};
+use crate::task::barrier_test_utils::LocalBarrierTestEnv;
+
+/// This test creates a merger-dispatcher pair, and run a sum. Each chunk
+/// has 0~9 elements. We first insert the 10 chunks, then delete them,
+/// and do this again and again.
+#[tokio::test]
+async fn test_merger_sum_aggr() {
+    let expr_context = ExprContext {
+        time_zone: String::from("UTC"),
+        strict_mode: false,
+    };
+
+    let barrier_test_env = LocalBarrierTestEnv::for_test().await;
+    let mut next_actor_id = 0;
+    let next_actor_id = &mut next_actor_id;
+    let mut actors = HashSet::new();
+    let mut gen_next_actor_id = || {
+        *next_actor_id += 1;
+        actors.insert(*next_actor_id);
+        *next_actor_id
+    };
+    // `make_actor` build an actor to do local aggregation
+    let mut make_actor = |input_rx| {
+        let actor_id = gen_next_actor_id();
+        let actor_ctx = ActorContext::for_test(actor_id);
+        let input_schema = Schema {
+            fields: vec![Field::unnamed(DataType::Int64)],
+        };
+        let local_barrier_manager = barrier_test_env.local_barrier_manager.clone();
+        let expr_context = expr_context.clone();
+        let (tx, rx) = channel_for_test();
+        let actor_future = async move {
+            let input = Executor::new(
+                ExecutorInfo::new(
+                    input_schema,
+                    PkIndices::new(),
+                    "ReceiverExecutor".to_owned(),
+                    0,
+                ),
+                ReceiverExecutor::for_test(actor_id, input_rx, local_barrier_manager.clone())
+                    .boxed(),
+            );
+            let agg_calls = vec![
+                AggCall::from_pretty("(count:int8)"),
+                AggCall::from_pretty("(sum:int8 $0:int8)"),
+            ];
+            let schema = generate_agg_schema(&input, &agg_calls, None);
+            // for the local aggregator, we need two states: row count and sum
+            let aggregator =
+                StatelessSimpleAggExecutor::new(actor_ctx.clone(), input, schema, agg_calls)
+                    .unwrap();
+            let consumer = SenderConsumer {
+                input: aggregator.boxed(),
+                channel: Output::new(233, tx),
+            };
+
+            let actor = Actor::new(
+                consumer,
+                vec![],
+                StreamingMetrics::unused().into(),
+                actor_ctx,
+                expr_context,
+                local_barrier_manager.clone(),
+            );
+
+            actor.run().await
+        }
+        .boxed();
+        (actor_future, rx)
+    };
+
+    // join handles of all actors
+    let mut actor_futures: Vec<BoxFuture<'static, _>> = vec![];
+
+    // input and output channels of the local aggregation actors
+    let mut inputs = vec![];
+    let mut outputs = vec![];
+
+    let metrics = Arc::new(StreamingMetrics::unused());
+
+    // create 17 local aggregation actors
+    for _ in 0..17 {
+        let (tx, rx) = channel_for_test();
+        let (actor_future, channel) = make_actor(rx);
+        outputs.push(channel);
+        actor_futures.push(actor_future);
+        inputs.push(Output::new(233, tx));
+    }
+
+    // create a round robin dispatcher, which dispatches messages to the actors
+
+    let actor_id = gen_next_actor_id();
+    let (input, rx) = channel_for_test();
+    let actor_future = {
+        let local_barrier_manager = barrier_test_env.local_barrier_manager.clone();
+        let expr_context = expr_context.clone();
+        async move {
+            let receiver_op = Executor::new(
+                ExecutorInfo::new(
+                    // input schema of local simple agg
+                    Schema::new(vec![Field::unnamed(DataType::Int64)]),
+                    PkIndices::new(),
+                    "ReceiverExecutor".to_owned(),
+                    0,
+                ),
+                ReceiverExecutor::for_test(actor_id, rx, local_barrier_manager.clone()).boxed(),
+            );
+            let (dispatcher, _tx) = DispatchExecutor::for_test(
+                receiver_op,
+                vec![DispatcherImpl::RoundRobin(RoundRobinDataDispatcher::new(
+                    inputs,
+                    vec![0],
+                    0,
+                ))],
+                0,
+                0,
+                local_barrier_manager.clone(),
+                metrics,
+            );
+            let actor = Actor::new(
+                dispatcher,
+                vec![],
+                StreamingMetrics::unused().into(),
+                ActorContext::for_test(actor_id),
+                expr_context,
+                local_barrier_manager.clone(),
+            );
+            actor.run().await
+        }
+        .boxed()
+    };
+    actor_futures.push(actor_future);
+
+    let actor_ctx = ActorContext::for_test(gen_next_actor_id());
+
+    let items = Arc::new(Mutex::new(vec![]));
+    let actor_future = {
+        let local_barrier_manager = barrier_test_env.local_barrier_manager.clone();
+        let expr_context = expr_context.clone();
+        let items = items.clone();
+        async move {
+            // use a merge operator to collect data from dispatchers before sending them to aggregator
+            let schema = Schema::new(vec![
+                Field::unnamed(DataType::Int64),
+                Field::unnamed(DataType::Int64),
+            ]);
+            let merger = Executor::new(
+                ExecutorInfo::new(
+                    // output schema of local simple agg
+                    schema.clone(),
+                    PkIndices::new(),
+                    "MergeExecutor".to_owned(),
+                    0,
+                ),
+                MergeExecutor::for_test(
+                    actor_ctx.id,
+                    outputs,
+                    local_barrier_manager.clone(),
+                    schema,
+                )
+                .boxed(),
+            );
+
+            // for global aggregator, we need to sum data and sum row count
+            let is_append_only = false;
+            let aggregator = new_boxed_simple_agg_executor(
+                actor_ctx.clone(),
+                MemoryStateStore::new(),
+                merger,
+                is_append_only,
+                vec![
+                    AggCall::from_pretty("(sum0:int8 $0:int8)"),
+                    AggCall::from_pretty("(sum:int8 $1:int8)"),
+                    AggCall::from_pretty("(count:int8)"),
+                ],
+                2, // row_count_index
+                vec![],
+                2,
+                false,
+            )
+            .await;
+
+            let projection = ProjectExecutor::new(
+                actor_ctx.clone(),
+                aggregator,
+                vec![
+                    // TODO: use the new streaming_if_null expression here, and add `None` tests
+                    NonStrictExpression::for_test(InputRefExpression::new(DataType::Int64, 1)),
+                ],
+                MultiMap::new(),
+                vec![],
+                false,
+            );
+
+            let consumer = MockConsumer {
+                input: projection.boxed(),
+                data: items.clone(),
+            };
+            let actor = Actor::new(
+                consumer,
+                vec![],
+                StreamingMetrics::unused().into(),
+                actor_ctx.clone(),
+                expr_context,
+                local_barrier_manager.clone(),
+            );
+            actor.run().await
+        }
+        .boxed()
+    };
+    actor_futures.push(actor_future);
+
+    let mut epoch = test_epoch(1);
+    let b1 = Barrier::new_test_barrier(epoch);
+    barrier_test_env.inject_barrier(&b1, actors.clone());
+    barrier_test_env.flush_all_events().await;
+    let handles = actor_futures
+        .into_iter()
+        .map(|actor_future| tokio::spawn(actor_future))
+        .collect_vec();
+
+    input
+        .send(Message::Barrier(b1.into_dispatcher()).into())
+        .await
+        .unwrap();
+    epoch.inc_epoch();
+    for j in 0..11 {
+        let op = if j % 2 == 0 { Op::Insert } else { Op::Delete };
+        for i in 0..10 {
+            let chunk = StreamChunk::new(
+                vec![op; i],
+                vec![I64Array::from_iter(vec![1; i]).into_ref()],
+            );
+            input.send(Message::Chunk(chunk).into()).await.unwrap();
+        }
+        let b = Barrier::new_test_barrier(epoch);
+        barrier_test_env.inject_barrier(&b, actors.clone());
+        input
+            .send(Message::Barrier(b.into_dispatcher()).into())
+            .await
+            .unwrap();
+        epoch.inc_epoch();
+    }
+    let b = Barrier::new_test_barrier(epoch)
+        .with_mutation(Mutation::Stop(actors.clone().into_iter().collect()));
+    barrier_test_env.inject_barrier(&b, actors);
+    input
+        .send(Message::Barrier(b.into_dispatcher()).into())
+        .await
+        .unwrap();
+
+    // wait for all actors
+    for handle in handles {
+        handle.await.unwrap().unwrap();
+    }
+
+    let data = items.lock().unwrap();
+    let array = data.last().unwrap().column_at(0).as_int64();
+    assert_eq!(array.value_at(array.len() - 1), Some((0..10).sum()));
+}
+
+struct MockConsumer {
+    input: Box<dyn Execute>,
+    data: Arc<Mutex<Vec<StreamChunk>>>,
+}
+
+impl StreamConsumer for MockConsumer {
+    type BarrierStream = impl Stream<Item = StreamResult<crate::executor::Barrier>> + Send;
+
+    fn execute(self: Box<Self>) -> Self::BarrierStream {
+        let mut input = self.input.execute();
+        let data = self.data;
+        #[try_stream]
+        async move {
+            while let Some(item) = input.next().await {
+                match item? {
+                    Message::Watermark(_) => {
+                        // TODO: https://github.com/risingwavelabs/risingwave/issues/6042
+                    }
+                    Message::Chunk(chunk) => data.lock().unwrap().push(chunk),
+                    Message::Barrier(barrier) => yield barrier,
+                }
+            }
+        }
+    }
+}
+
+/// `SenderConsumer` consumes data from input executor and send it into a channel.
+pub struct SenderConsumer {
+    input: Box<dyn Execute>,
+    channel: Output,
+}
+
+impl StreamConsumer for SenderConsumer {
+    type BarrierStream = impl Stream<Item = StreamResult<crate::executor::Barrier>> + Send;
+
+    fn execute(self: Box<Self>) -> Self::BarrierStream {
+        let mut input = self.input.execute();
+        let mut channel = self.channel;
+        #[try_stream]
+        async move {
+            while let Some(item) = input.next().await {
+                let msg = item?;
+                let barrier = msg.as_barrier().cloned();
+
+                channel
+                    .send(match msg {
+                        Message::Chunk(chunk) => DispatcherMessageBatch::Chunk(chunk),
+                        Message::Barrier(barrier) => {
+                            DispatcherMessageBatch::BarrierBatch(vec![barrier.into_dispatcher()])
+                        }
+                        Message::Watermark(watermark) => {
+                            DispatcherMessageBatch::Watermark(watermark)
+                        }
+                    })
+                    .await
+                    .expect("failed to send message");
+
+                if let Some(barrier) = barrier {
+                    yield barrier;
+                }
+            }
+        }
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`integration_tests.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 366
+- Total characters: 12816
+- Identifiers found: 116
+
+### Extracted Identifiers
+
+The following 116 identifiers were extracted from this file:
+
+- `ActorContext`
+- `AggCall`
+- `Barrier`
+- `BarrierBatch`
+- `BarrierInner`
+- `BarrierStream`
+- `BoxFuture`
+- `Chunk`
+- `DataType`
+- `DispatchExecutor`
+- `DispatcherImpl`
+- `DispatcherMessageBatch`
+- `EpochExt`
+- `ExecutorInfo`
+- `ExprContext`
+- `FutureExt`
+- `HashSet`
+- `InputRefExpression`
+- `LocalBarrierTestEnv`
+- `MemoryStateStore`
+- `MergeExecutor`
+- `MessageInner`
+- `MockConsumer`
+- `MultiMap`
+- `NonStrictExpression`
+- `PkIndices`
+- `ProjectExecutor`
+- `ReceiverExecutor`
+- `RisingWave`
+- `RoundRobin`
+- `RoundRobinDataDispatcher`
+- `SenderConsumer`
+- `Some`
+- `StatelessSimpleAggExecutor`
+- `Stop`
+- `StreamChunk`
+- `StreamConsumer`
+- `StreamResult`
+- `StreamingMetrics`
+- `Watermark`
+- `actor_ctx`
+- `actor_future`
+- `actor_futures`
+- `actor_id`
+- `agg_calls`
+- `agg_executor`
+- `as_barrier`
+- `as_int64`
+- `assert_eq`
+- `barrier_test_env`
+
+_(... and 66 more)_
+
+## Code Structure
+
+### Functions/Methods (3 found)
+
+- `test_merger_sum_aggr()`
+- `execute()`
+- `execute()`
+
+### Types/Classes (2 found)
+
+- `MockConsumer`
+- `SenderConsumer`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

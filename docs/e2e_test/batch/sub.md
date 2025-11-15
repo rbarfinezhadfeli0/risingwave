@@ -1,0 +1,158 @@
+# Keyword Index: batch
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 84
+
+## Keywords (A-Z)
+
+### A
+
+- **`AVG`** - Found in: `describe_fragments.slt`
+- **`aged_users`** - Found in: `describe_fragments.slt`
+- **`all_data`** - Found in: `describe_fragments.slt`
+- **`appearance_count`** - Found in: `describe_fragments.slt`
+- **`application_name`** - Found in: `config.slt`
+- **`approx_percentile`** - Found in: `explain.slt`
+- **`avg_age`** - Found in: `describe_fragments.slt`
+
+### B
+
+- **`BatchPlanNode`** - Found in: `describe_fragments.slt`
+- **`batch_parallelism`** - Found in: `explain.slt`
+
+### C
+
+- **`COUNT`** - Found in: `describe_fragments.slt`
+- **`complex_mv`** - Found in: `describe_fragments.slt`
+- **`complex_view`** - Found in: `describe_fragments.slt`
+- **`count`** - Found in: `describe_fragments.slt`
+- **`create_tables`** - Found in: `tpch.slt`
+- **`created_at`** - Found in: `describe_fragments.slt`
+
+### D
+
+- **`describe_plan_test`** - Found in: `describe_fragments.slt`
+- **`downstream_pk`** - Found in: `describe_fragments.slt`
+- **`drop_tables`** - Found in: `tpch.slt`
+
+### E
+
+- **`EXPLAIN`** - Found in: `explain.slt`
+- **`ExchangeInfo`** - Found in: `explain.slt`
+- **`errors`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+- **`event_time`** - Found in: `describe_fragments.slt`
+- **`exchange_info`** - Found in: `explain.slt`
+- **`explain`** - Found in: `explain.slt`
+- **`extra_float_digits`** - Found in: `config.slt`
+
+### F
+
+- **`FROM`** - Found in: `describe_fragments.slt`
+- **`fragment_id`** - Found in: `decribe_fragment.slt`
+
+### G
+
+- **`GROUP`** - Found in: `explain.slt`
+- **`group_key`** - Found in: `describe_fragments.slt`
+
+### H
+
+- **`has_table_scan`** - Found in: `explain.slt`
+
+### I
+
+- **`INCLUDE`** - Found in: `describe_fragments.slt`
+- **`INT2_TBL`** - Found in: `issue_7324.slt`
+- **`IsNotNull`** - Found in: `describe_fragments.slt`
+- **`insert_customer`** - Found in: `tpch.slt`
+- **`insert_lineitem`** - Found in: `tpch.slt`
+- **`insert_nation`** - Found in: `tpch.slt`
+- **`insert_orders`** - Found in: `tpch.slt`
+- **`insert_part`** - Found in: `tpch.slt`
+- **`insert_partsupp`** - Found in: `tpch.slt`
+- **`insert_region`** - Found in: `tpch.slt`
+- **`insert_supplier`** - Found in: `tpch.slt`
+
+### J
+
+- **`JsonbAccessStr`** - Found in: `describe_fragments.slt`
+- **`jsonb_agg`** - Found in: `describe_fragments.slt`
+
+### M
+
+- **`MAP`** - Found in: `describe_fragments.slt`
+- **`MergeExecutor`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+
+### N
+
+- **`NoCheck`** - Found in: `describe_fragments.slt`
+- **`non_existent_schema`** - Found in: `describe_fragments.slt`
+- **`non_existent_table`** - Found in: `describe_fragments.slt`
+
+### O
+
+- **`over_window`** - Found in: `local_mode.slt`, `distribution_mode.slt`
+
+### P
+
+- **`pg_catalog`** - Found in: `describe_fragments.slt`
+- **`pg_tables`** - Found in: `describe_fragments.slt`
+- **`pk_columns`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+- **`pk_conflict`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+- **`psql_validate`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+
+### Q
+
+- **`QueryStage`** - Found in: `explain.slt`
+
+### R
+
+- **`rw_catalog`** - Found in: `decribe_fragment.slt`
+- **`rw_fragments`** - Found in: `decribe_fragment.slt`
+- **`rw_system_tables`** - Found in: `describe_fragments.slt`
+- **`rw_tables`** - Found in: `decribe_fragment.slt`
+
+### S
+
+- **`SUM`** - Found in: `decribe_fragment.slt`
+- **`Some`** - Found in: `explain.slt`
+- **`StreamDml`** - Found in: `describe_fragments.slt`
+- **`StreamFilter`** - Found in: `describe_fragments.slt`
+- **`StreamHashAgg`** - Found in: `describe_fragments.slt`
+- **`StreamMaterialize`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+- **`StreamProject`** - Found in: `describe_fragments.slt`
+- **`StreamSink`** - Found in: `describe_fragments.slt`
+- **`StreamSource`** - Found in: `describe_fragments.slt`
+- **`StreamTableScan`** - Found in: `describe_fragments.slt`
+- **`StreamUnion`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+- **`sink_t`** - Found in: `explain.slt`
+- **`some_table`** - Found in: `describe_fragments.slt`
+- **`src`** - Found in: `describe_fragments.slt`
+- **`stream_key`** - Found in: `decribe_fragment.slt`, `describe_fragments.slt`
+- **`sum`** - Found in: `describe_fragments.slt`
+- **`synchronize_seqscans`** - Found in: `config.slt`
+
+### T
+
+- **`table`** - Found in: `describe_fragments.slt`
+- **`table_id`** - Found in: `decribe_fragment.slt`
+- **`tbl`** - Found in: `describe_fragments.slt`
+- **`test_table`** - Found in: `decribe_fragment.slt`
+- **`test_table_mv`** - Found in: `decribe_fragment.slt`
+
+### V
+
+- **`VALUES`** - Found in: `issue_7324.slt`
+
+### W
+
+- **`WITH`** - Found in: `describe_fragments.slt`
+- **`with`** - Found in: `explain.slt`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

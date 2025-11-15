@@ -1,0 +1,602 @@
+# Keywords: create_table.rs
+
+## File
+- **Path:** `src/frontend/src/handler/create_table.rs`
+
+## Extracted Keywords
+
+This file contains 541 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AdditionalColumn`** - Identifier found in this file
+- **`AsQuery`** - Identifier found in this file
+- **`AsReport`** - Identifier found in this file
+- **`AssociatedSourceId`** - Identifier found in this file
+- **`AssociatedTableId`** - Identifier found in this file
+- **`Ast`** - Identifier found in this file
+- **`AstDataType`** - Identifier found in this file
+- **`AwsAuth`** - Identifier found in this file
+- **`access_key_id`** - Identifier found in this file
+- **`additional_column`** - Identifier found in this file
+- **`all`** - Identifier found in this file
+- **`allow`** - Identifier found in this file
+- **`alter_streaming_rate_limit`** - Identifier found in this file
+- **`any`** - Identifier found in this file
+- **`append_only`** - Identifier found in this file
+- **`as_deref`** - Identifier found in this file
+- **`as_function_call`** - Identifier found in this file
+- **`as_mut`** - Identifier found in this file
+- **`as_ref`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+- **`ascending`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+- **`associated_source_id`** - Identifier found in this file
+- **`ast_engine`** - Identifier found in this file
+#### B
+
+- **`BindError`** - Identifier found in this file
+- **`bail_bind_error`** - Identifier found in this file
+- **`bail_not_implemented`** - Identifier found in this file
+- **`bind_cdc_table_schema`** - Identifier found in this file
+- **`bind_cdc_table_schema_externally`** - Identifier found in this file
+- **`bind_columns_from_source`** - Identifier found in this file
+- **`bind_columns_to_context`** - Identifier found in this file
+- **`bind_connector_props`** - Identifier found in this file
+- **`bind_create_source_or_table_with_connector`** - Identifier found in this file
+- **`bind_data_type`** - Identifier found in this file
+- **`bind_expr`** - Identifier found in this file
+- **`bind_pk_and_row_id_on_relation`** - Identifier found in this file
+- **`bind_source_watermark`** - Identifier found in this file
+- **`bind_sql_column_constraints`** - Identifier found in this file
+- **`bind_sql_columns`** - Identifier found in this file
+- **`bind_sql_pk_names`** - Identifier found in this file
+- **`bind_table_constraints`** - Identifier found in this file
+- **`bind_webhook_info`** - Identifier found in this file
+- **`build_cdc_table_id`** - Identifier found in this file
+- **`build_graph`** - Identifier found in this file
+#### C
+
+- **`CdcScanOptions`** - Identifier found in this file
+- **`CdcTableDesc`** - Identifier found in this file
+- **`CdcTableInfo`** - Identifier found in this file
+- **`CdcTableSchemaMap`** - Identifier found in this file
+- **`Char`** - Identifier found in this file
+- **`ColumnCatalog`** - Identifier found in this file
+- **`ColumnDef`** - Identifier found in this file
+- **`ColumnDesc`** - Identifier found in this file
+- **`ColumnDescVersion`** - Identifier found in this file
+- **`ColumnId`** - Identifier found in this file
+- **`ColumnIdGenerator`** - Identifier found in this file
+- **`ColumnOption`** - Identifier found in this file
+- **`ColumnOrder`** - Identifier found in this file
+- **`CompatibleFormatEncode`** - Identifier found in this file
+- **`ConflictBehavior`** - Identifier found in this file
+- **`ConnectionInfo`** - Identifier found in this file
+- **`ConnectionParams`** - Identifier found in this file
+- **`ConnectionRefValue`** - Identifier found in this file
+- **`ConnectionType`** - Identifier found in this file
+- **`CreateSink`** - Identifier found in this file
+- **`CreateSinkStatement`** - Identifier found in this file
+- **`CreateSourceStatement`** - Identifier found in this file
+- **`CreateSourceType`** - Identifier found in this file
+- **`CreateTable`** - Identifier found in this file
+- **`CreateTableInfo`** - Identifier found in this file
+- **`CreateTableProps`** - Identifier found in this file
+- **`cast_assign`** - Identifier found in this file
+- **`catalog_reader`** - Identifier found in this file
+- **`catalog_uri`** - Identifier found in this file
+- **`catalog_writer`** - Identifier found in this file
+- **`cdc_table`** - Identifier found in this file
+- **`cdc_table_desc`** - Identifier found in this file
+- **`cdc_table_id`** - Identifier found in this file
+- **`cdc_table_info`** - Identifier found in this file
+- **`cdc_with_options`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`check_available`** - Identifier found in this file
+- **`check_cluster_limits`** - Identifier found in this file
+- **`check_column_name_not_reserved`** - Identifier found in this file
+- **`check_create_table_with_source`** - Identifier found in this file
+- **`check_generated_column_constraints`** - Identifier found in this file
+- **`check_relation_name_duplicated`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`col_id_gen`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_input_refs`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`column_catalogs`** - Identifier found in this file
+- **`column_def`** - Identifier found in this file
+- **`column_defs`** - Identifier found in this file
+- **`column_desc`** - Identifier found in this file
+- **`column_descs`** - Identifier found in this file
+- **`column_id`** - Identifier found in this file
+- **`column_name`** - Identifier found in this file
+- **`column_type`** - Identifier found in this file
+- **`columns`** - Identifier found in this file
+- **`columns_defs`** - Identifier found in this file
+- **`columns_from_resolve_source`** - Identifier found in this file
+- **`commit_checkpoint_interval`** - Identifier found in this file
+- **`config`** - Identifier found in this file
+- **`conflict_behavior`** - Identifier found in this file
+- **`connect`** - Identifier found in this file
+- **`connect_properties`** - Identifier found in this file
+- **`connection_catalog`** - Identifier found in this file
+- **`connection_name`** - Identifier found in this file
+- **`connection_params`** - Identifier found in this file
+- **`connection_ref`** - Identifier found in this file
+- **`connection_refs`** - Identifier found in this file
+- **`connection_type`** - Identifier found in this file
+- **`contains`** - Identifier found in this file
+- **`contains_key`** - Identifier found in this file
+- **`context`** - Identifier found in this file
+- **`copied`** - Identifier found in this file
+- **`create`** - Identifier found in this file
+- **`create_iceberg_engine_table`** - Identifier found in this file
+- **`create_proto_file`** - Identifier found in this file
+- **`create_sink`** - Identifier found in this file
+- **`create_sink_stmt`** - Identifier found in this file
+- **`create_source`** - Identifier found in this file
+- **`create_source_stmt`** - Identifier found in this file
+- **`create_table`** - Identifier found in this file
+- **`create_table_if_not_exists`** - Identifier found in this file
+#### D
+
+- **`DataType`** - Identifier found in this file
+- **`DatabaseId`** - Identifier found in this file
+- **`DatumToProtoExt`** - Identifier found in this file
+- **`DefaultColumn`** - Identifier found in this file
+- **`DefaultColumnDesc`** - Identifier found in this file
+- **`DefaultValue`** - Identifier found in this file
+- **`DefaultValueInternal`** - Identifier found in this file
+- **`DoUpdateIfNotNull`** - Identifier found in this file
+- **`data_type`** - Identifier found in this file
+- **`database`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+- **`db_name`** - Identifier found in this file
+- **`ddl_service`** - Identifier found in this file
+- **`debug_assert`** - Identifier found in this file
+- **`decode`** - Identifier found in this file
+- **`decouple_checkpoint_log_sink`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`defined_source`** - Identifier found in this file
+- **`dependent_relations`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`derive_with_options_for_cdc_table`** - Identifier found in this file
+- **`drop_table`** - Identifier found in this file
+- **`duplicates`** - Identifier found in this file
+#### E
+
+- **`EitherOnConflict`** - Identifier found in this file
+- **`Err`** - Identifier found in this file
+- **`ErrorCode`** - Identifier found in this file
+- **`ExplainOptions`** - Identifier found in this file
+- **`ExprImpl`** - Identifier found in this file
+- **`ExprRewriter`** - Identifier found in this file
+- **`ExprType`** - Identifier found in this file
+- **`ExternalTableConfig`** - Identifier found in this file
+- **`ExternalTableImpl`** - Identifier found in this file
+- **`emit_mode`** - Identifier found in this file
+- **`empty_result`** - Identifier found in this file
+- **`ensure_column_options_supported`** - Identifier found in this file
+- **`ensure_partition_columns_are_prefix_of_primary_key`** - Identifier found in this file
+- **`enumerate`** - Identifier found in this file
+- **`env`** - Identifier found in this file
+- **`eq_ignore_ascii_case`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+- **`expected_columns`** - Identifier found in this file
+- **`explain_options`** - Identifier found in this file
+- **`explain_to_string`** - Identifier found in this file
+- **`expr_impl`** - Identifier found in this file
+- **`external_table_name`** - Identifier found in this file
+#### F
+
+- **`FeatureNotAvailable`** - Identifier found in this file
+- **`FixedBitSet`** - Identifier found in this file
+- **`FollowChecked`** - Identifier found in this file
+- **`FormatEncodeOptions`** - Identifier found in this file
+- **`From`** - Identifier found in this file
+- **`filter`** - Identifier found in this file
+- **`find`** - Identifier found in this file
+- **`fold_const`** - Identifier found in this file
+- **`for`** - Identifier found in this file
+- **`for_each`** - Identifier found in this file
+- **`format_encode`** - Identifier found in this file
+- **`format_encode_options`** - Identifier found in this file
+- **`found_generated_column`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_handler_args`** - Identifier found in this file
+- **`from_str`** - Identifier found in this file
+- **`from_with_options`** - Identifier found in this file
+- **`full_table_name`** - Identifier found in this file
+- **`func_type`** - Identifier found in this file
+#### G
+
+- **`GeneratedColumn`** - Identifier found in this file
+- **`GeneratedColumnDesc`** - Identifier found in this file
+- **`GeneratedColumns`** - Identifier found in this file
+- **`GeneratedOrDefaultColumn`** - Identifier found in this file
+- **`GraphJobType`** - Identifier found in this file
+- **`gen_create_table_plan`** - Identifier found in this file
+- **`gen_create_table_plan_for_cdc_table`** - Identifier found in this file
+- **`gen_create_table_plan_with_source`** - Identifier found in this file
+- **`gen_create_table_plan_without_source`** - Identifier found in this file
+- **`gen_table_plan`** - Identifier found in this file
+- **`gen_table_plan_inner`** - Identifier found in this file
+- **`gen_table_plan_with_source`** - Identifier found in this file
+- **`generate`** - Identifier found in this file
+- **`generate_stream_graph_for_replace_table`** - Identifier found in this file
+- **`generated_column_names`** - Identifier found in this file
+- **`generated_columns_check_for_cdc_table`** - Identifier found in this file
+- **`generated_or_default_column`** - Identifier found in this file
+- **`get`** - Identifier found in this file
+- **`get_connection_by_name`** - Identifier found in this file
+- **`get_connector`** - Identifier found in this file
+- **`get_created_table_by_name`** - Identifier found in this file
+- **`get_database_and_schema_id_for_create`** - Identifier found in this file
+- **`get_database_by_id`** - Identifier found in this file
+- **`get_meta_store_endpoint`** - Identifier found in this file
+- **`get_or_init`** - Identifier found in this file
+- **`get_schema_by_id`** - Identifier found in this file
+- **`get_secret_by_name`** - Identifier found in this file
+- **`get_source_and_resolved_table_name`** - Identifier found in this file
+- **`get_source_by_name`** - Identifier found in this file
+#### H
+
+- **`HandlerArgs`** - Identifier found in this file
+- **`HashMap`** - Identifier found in this file
+- **`handle_addition_columns`** - Identifier found in this file
+- **`handle_alter_streaming_rate_limit`** - Identifier found in this file
+- **`handle_create_sink`** - Identifier found in this file
+- **`handle_create_source`** - Identifier found in this file
+- **`handle_create_table`** - Identifier found in this file
+- **`handle_create_table_plan`** - Identifier found in this file
+- **`handle_drop_table`** - Identifier found in this file
+- **`handler_args`** - Identifier found in this file
+- **`has_connector`** - Identifier found in this file
+- **`host_str`** - Identifier found in this file
+- **`hosted_catalog`** - Identifier found in this file
+- **`hummock_table`** - Identifier found in this file
+#### I
+
+- **`IgnoreConflict`** - Identifier found in this file
+- **`IncludeOption`** - Identifier found in this file
+- **`InternalError`** - Identifier found in this file
+- **`InvalidInputSyntax`** - Identifier found in this file
+- **`InvalidParameterValue`** - Identifier found in this file
+- **`iceberg_catalog_name`** - Identifier found in this file
+- **`iceberg_database_name`** - Identifier found in this file
+- **`iceberg_engine_connection`** - Identifier found in this file
+- **`iceberg_table_name`** - Identifier found in this file
+- **`id_to_idx`** - Identifier found in this file
+- **`if_not_exists`** - Identifier found in this file
+- **`include_column_options`** - Identifier found in this file
+- **`inline_now_proc_time`** - Identifier found in this file
+- **`input_refs`** - Identifier found in this file
+- **`insert`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_parts`** - Identifier found in this file
+- **`into_table_name`** - Identifier found in this file
+- **`into_v2_with_warning`** - Identifier found in this file
+- **`into_version`** - Identifier found in this file
+- **`is_drop_connector`** - Identifier found in this file
+- **`is_empty`** - Identifier found in this file
+- **`is_err`** - Identifier found in this file
+- **`is_exactly_once`** - Identifier found in this file
+- **`is_for_drop_table_connector`** - Identifier found in this file
+- **`is_for_replace_plan`** - Identifier found in this file
+- **`is_generated`** - Identifier found in this file
+- **`is_hidden`** - Identifier found in this file
+- **`is_impure`** - Identifier found in this file
+- **`is_none`** - Identifier found in this file
+- **`is_primary`** - Identifier found in this file
+- **`is_shareable_cdc_connector`** - Identifier found in this file
+- **`is_some`** - Identifier found in this file
+- **`is_source_connector`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### J
+
+- **`job_type`** - Identifier found in this file
+- **`join`** - Identifier found in this file
+- **`jvm_runtime`** - Identifier found in this file
+#### K
+
+- **`key`** - Identifier found in this file
+#### L
+
+- **`Left`** - Identifier found in this file
+- **`LocalFrontend`** - Identifier found in this file
+- **`LogicalCdcScan`** - Identifier found in this file
+- **`LogicalSource`** - Identifier found in this file
+- **`last`** - Identifier found in this file
+- **`last_mut`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`logical_scan`** - Identifier found in this file
+#### M
+
+- **`MetaBackend`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+- **`match`** - Identifier found in this file
+- **`meta_backend`** - Identifier found in this file
+- **`meta_client`** - Identifier found in this file
+- **`meta_store_backend`** - Identifier found in this file
+- **`meta_store_database`** - Identifier found in this file
+- **`meta_store_endpoint`** - Identifier found in this file
+- **`meta_store_host`** - Identifier found in this file
+- **`meta_store_password`** - Identifier found in this file
+- **`meta_store_port`** - Identifier found in this file
+- **`meta_store_user`** - Identifier found in this file
+- **`multiple_pk_definition_err`** - Identifier found in this file
+- **`must`** - Identifier found in this file
+- **`must_need_pk`** - Identifier found in this file
+#### N
+
+- **`Name`** - Identifier found in this file
+- **`NoCheck`** - Identifier found in this file
+- **`NotImplemented`** - Identifier found in this file
+- **`NotNull`** - Identifier found in this file
+- **`NotSupported`** - Identifier found in this file
+- **`name`** - Identifier found in this file
+- **`name_to_id`** - Identifier found in this file
+- **`need_row_id`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_for_ddl`** - Identifier found in this file
+- **`new_for_ddl_with_secure_compare`** - Identifier found in this file
+- **`new_initial`** - Identifier found in this file
+- **`new_with_logical_plan`** - Identifier found in this file
+- **`next`** - Identifier found in this file
+- **`non_generated_column_descs`** - Identifier found in this file
+- **`non_generated_column_num`** - Identifier found in this file
+- **`none`** - Identifier found in this file
+- **`normalized_sql`** - Identifier found in this file
+- **`not_null_check_for_cdc_table`** - Identifier found in this file
+- **`notice_to_user`** - Identifier found in this file
+- **`now`** - Identifier found in this file
+#### O
+
+- **`ObjectName`** - Identifier found in this file
+- **`OnConflict`** - Identifier found in this file
+- **`OptimizerContext`** - Identifier found in this file
+- **`OptimizerContextRef`** - Identifier found in this file
+- **`OptionalAssociatedSourceId`** - Identifier found in this file
+- **`OptionalAssociatedTableId`** - Identifier found in this file
+- **`OrderType`** - Identifier found in this file
+- **`OverwriteOptions`** - Identifier found in this file
+- **`ok_or_else`** - Identifier found in this file
+- **`on_conflict`** - Identifier found in this file
+- **`ones`** - Identifier found in this file
+- **`option_def`** - Identifier found in this file
+- **`optional_associated_source_id`** - Identifier found in this file
+- **`optional_associated_table_id`** - Identifier found in this file
+- **`original_catalog`** - Identifier found in this file
+- **`overwrite_options`** - Identifier found in this file
+#### P
+
+- **`PROTOBUF`** - Identifier found in this file
+- **`PbRefAsType`** - Identifier found in this file
+- **`PbSecretRef`** - Identifier found in this file
+- **`PbSource`** - Identifier found in this file
+- **`PbTable`** - Identifier found in this file
+- **`PbTableJobType`** - Identifier found in this file
+- **`PbThrottleTarget`** - Identifier found in this file
+- **`PbWebhookSourceInfo`** - Identifier found in this file
+- **`PgResponse`** - Identifier found in this file
+- **`PlanRef`** - Identifier found in this file
+- **`PlanRoot`** - Identifier found in this file
+- **`parse`** - Identifier found in this file
+- **`parse_partition_by_exprs`** - Identifier found in this file
+- **`parse_sql`** - Identifier found in this file
+- **`partition_by`** - Identifier found in this file
+- **`partition_col`** - Identifier found in this file
+- **`partition_columns`** - Identifier found in this file
+- **`password`** - Identifier found in this file
+- **`path`** - Identifier found in this file
+- **`pb_secret_ref`** - Identifier found in this file
+- **`pb_source`** - Identifier found in this file
+- **`pb_webhook_info`** - Identifier found in this file
+- **`pg_response`** - Identifier found in this file
+- **`pinned_snapshot`** - Identifier found in this file
+- **`pk_col_ids`** - Identifier found in this file
+- **`pk_column_ids`** - Identifier found in this file
+- **`pk_column_indices`** - Identifier found in this file
+- **`pk_column_names`** - Identifier found in this file
+- **`pk_names`** - Identifier found in this file
+- **`pk_names_from_table_constraints`** - Identifier found in this file
+- **`placeholder`** - Identifier found in this file
+- **`plan_common`** - Identifier found in this file
+- **`plan_node`** - Identifier found in this file
+- **`plan_root`** - Identifier found in this file
+- **`port`** - Identifier found in this file
+- **`position`** - Identifier found in this file
+- **`primary_key`** - Identifier found in this file
+- **`primary_key_columns`** - Identifier found in this file
+- **`proto_file`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### Q
+
+- **`Query`** - Identifier found in this file
+#### R
+
+- **`RequiredDist`** - Identifier found in this file
+- **`Resolved`** - Identifier found in this file
+- **`Right`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`RwError`** - Identifier found in this file
+- **`RwPgResponse`** - Identifier found in this file
+- **`random`** - Identifier found in this file
+- **`rate_limit`** - Identifier found in this file
+- **`read_guard`** - Identifier found in this file
+- **`real_value`** - Identifier found in this file
+- **`ref_as`** - Identifier found in this file
+- **`referred_generated_column`** - Identifier found in this file
+- **`remove`** - Identifier found in this file
+- **`required_cols`** - Identifier found in this file
+- **`resolve_schema_qualified_name`** - Identifier found in this file
+- **`resolved_table_name`** - Identifier found in this file
+- **`retention_seconds`** - Identifier found in this file
+- **`rewrite_expr`** - Identifier found in this file
+- **`rewritten_expr_impl`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_connector`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+- **`root_catalog`** - Identifier found in this file
+- **`row_id_as_pk`** - Identifier found in this file
+- **`row_id_column`** - Identifier found in this file
+- **`row_id_index`** - Identifier found in this file
+- **`run_sql`** - Identifier found in this file
+- **`rw_db_name`** - Identifier found in this file
+- **`rw_schema_name`** - Identifier found in this file
+#### S
+
+- **`SECURE_COMPARE`** - Identifier found in this file
+- **`SchemaId`** - Identifier found in this file
+- **`SchemaPath`** - Identifier found in this file
+- **`SecretRefAsType`** - Identifier found in this file
+- **`SecureCompare`** - Identifier found in this file
+- **`SecureCompareContext`** - Identifier found in this file
+- **`SessionImpl`** - Identifier found in this file
+- **`SharedCdcSource`** - Identifier found in this file
+- **`SinkDecouple`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SourceCatalog`** - Identifier found in this file
+- **`SourceNodeKind`** - Identifier found in this file
+- **`SourceSchemaCompatExt`** - Identifier found in this file
+- **`SourceWatermark`** - Identifier found in this file
+- **`SqlColumnStrategy`** - Identifier found in this file
+- **`StatementType`** - Identifier found in this file
+- **`StreamFragmentGraph`** - Identifier found in this file
+- **`StructType`** - Identifier found in this file
+- **`sanity_check_for_table_on_cdc_source`** - Identifier found in this file
+- **`scan_node`** - Identifier found in this file
+- **`schema_id`** - Identifier found in this file
+- **`schema_name`** - Identifier found in this file
+- **`schema_path`** - Identifier found in this file
+- **`schema_table_name`** - Identifier found in this file
+- **`scheme`** - Identifier found in this file
+- **`search_path`** - Identifier found in this file
+- **`secret_access_key`** - Identifier found in this file
+- **`secret_catalog`** - Identifier found in this file
+- **`secret_id`** - Identifier found in this file
+- **`secret_name`** - Identifier found in this file
+- **`secret_ref`** - Identifier found in this file
+- **`secret_refs`** - Identifier found in this file
+- **`secure_compare_context`** - Identifier found in this file
+- **`serde_json`** - Identifier found in this file
+- **`session_config`** - Identifier found in this file
+- **`session_ctx`** - Identifier found in this file
+- **`session_ref`** - Identifier found in this file
+- **`set_clause`** - Identifier found in this file
+- **`signature_expr`** - Identifier found in this file
+- **`sink_decouple`** - Identifier found in this file
+- **`sink_from`** - Identifier found in this file
+- **`sink_handler_args`** - Identifier found in this file
+- **`sink_name`** - Identifier found in this file
+- **`sink_schema`** - Identifier found in this file
+- **`sink_with`** - Identifier found in this file
+- **`snapshot_value`** - Identifier found in this file
+- **`sort_util`** - Identifier found in this file
+- **`source_catalog`** - Identifier found in this file
+- **`source_database_name`** - Identifier found in this file
+- **`source_handler_args`** - Identifier found in this file
+- **`source_id`** - Identifier found in this file
+- **`source_info`** - Identifier found in this file
+- **`source_name`** - Identifier found in this file
+- **`source_node`** - Identifier found in this file
+- **`source_rate_limit`** - Identifier found in this file
+- **`source_watermarks`** - Identifier found in this file
+- **`source_with`** - Identifier found in this file
+- **`source_with_properties`** - Identifier found in this file
+- **`split`** - Identifier found in this file
+- **`split_once`** - Identifier found in this file
+- **`sql_column_strategy`** - Identifier found in this file
+- **`stream_fragmenter`** - Identifier found in this file
+- **`stream_key`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+- **`system_column`** - Identifier found in this file
+#### T
+
+- **`TODO`** - Identifier found in this file
+- **`TableCatalog`** - Identifier found in this file
+- **`TableConstraint`** - Identifier found in this file
+- **`TableId`** - Identifier found in this file
+- **`TableJobType`** - Identifier found in this file
+- **`TableVersion`** - Identifier found in this file
+- **`TableWithSource`** - Identifier found in this file
+- **`TestRecord`** - Identifier found in this file
+- **`table`** - Identifier found in this file
+- **`table_catalog`** - Identifier found in this file
+- **`table_constraints`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`table_name`** - Identifier found in this file
+- **`table_pk`** - Identifier found in this file
+- **`table_plan`** - Identifier found in this file
+- **`test_bind_primary_key`** - Identifier found in this file
+- **`test_create_table_handler`** - Identifier found in this file
+- **`test_duplicate_props_options`** - Identifier found in this file
+- **`test_utils`** - Identifier found in this file
+- **`then`** - Identifier found in this file
+- **`thiserror_ext`** - Identifier found in this file
+- **`to_behavior`** - Identifier found in this file
+- **`to_expr_proto`** - Identifier found in this file
+- **`to_lowercase`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_prost`** - Identifier found in this file
+- **`to_protobuf`** - Identifier found in this file
+- **`to_report_string`** - Identifier found in this file
+- **`to_str`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`to_string_pretty`** - Identifier found in this file
+- **`too_many_arguments`** - Identifier found in this file
+- **`transpose`** - Identifier found in this file
+- **`trim`** - Identifier found in this file
+- **`trim_start_matches`** - Identifier found in this file
+- **`try_collect`** - Identifier found in this file
+- **`try_fold_const`** - Identifier found in this file
+- **`try_from_btreemap`** - Identifier found in this file
+- **`try_into`** - Identifier found in this file
+#### U
+
+- **`UpdateFull`** - Identifier found in this file
+- **`UpdateIfNotNull`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or`** - Identifier found in this file
+- **`unwrap_or_else`** - Identifier found in this file
+- **`user_id`** - Identifier found in this file
+- **`user_name`** - Identifier found in this file
+- **`user_test_topic`** - Identifier found in this file
+- **`username`** - Identifier found in this file
+#### V
+
+- **`ValueEnum`** - Identifier found in this file
+- **`value_encoding`** - Identifier found in this file
+#### W
+
+- **`WITH`** - Identifier found in this file
+- **`WatermarkDesc`** - Identifier found in this file
+- **`WebhookSourceInfo`** - Identifier found in this file
+- **`WithOptions`** - Identifier found in this file
+- **`WithOptionsSecResolved`** - Identifier found in this file
+- **`WithProperties`** - Identifier found in this file
+- **`WithPropertiesExt`** - Identifier found in this file
+- **`wait_for_persistence`** - Identifier found in this file
+- **`watermark_descs`** - Identifier found in this file
+- **`webhook_info`** - Identifier found in this file
+- **`wildcard`** - Identifier found in this file
+- **`wildcard_idx`** - Identifier found in this file
+- **`with_capacity`** - Identifier found in this file
+- **`with_common`** - Identifier found in this file
+- **`with_context`** - Identifier found in this file
+- **`with_ids`** - Identifier found in this file
+- **`with_options`** - Identifier found in this file
+- **`with_properties`** - Identifier found in this file
+- **`with_version_column`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

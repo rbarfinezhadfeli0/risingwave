@@ -1,0 +1,897 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 817
+
+## Keywords (A-Z)
+
+### A
+
+- **`AtomicBool`** - Found in: `sync_point_tests.rs`
+- **`acquire`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`add`** - Found in: `compactor_tests.rs`
+- **`all`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `lib.rs`, `compactor_tests.rs`
+- **`allow`** - Found in: `snapshot_tests.rs`
+- **`anchor_prefix_hint`** - Found in: `failpoint_tests.rs`
+- **`any`** - Found in: `lib.rs`, `compactor_tests.rs`, `hummock_read_version_tests.rs`
+- **`apply_test_log_data`** - Found in: `state_store_tests.rs`
+- **`as_bytes`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`as_mut`** - Found in: `state_store_tests.rs`
+- **`as_ref`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`as_secs`** - Found in: `compactor_tests.rs`
+- **`as_slice`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`as_str`** - Found in: `hummock_storage_tests.rs`
+- **`assert_count_backward_range_scan`** - Found in: `snapshot_tests.rs`
+- **`assert_count_range_scan`** - Found in: `snapshot_tests.rs`
+- **`assert_debug_eq`** - Found in: `state_store_tests.rs`
+- **`assert_eq`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 2 more)
+- **`assert_new_value`** - Found in: `state_store_tests.rs`
+- **`assert_old_value`** - Found in: `state_store_tests.rs`
+- **`async_trait`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`await_tree_reg`** - Found in: `compactor_tests.rs`
+
+### B
+
+- **`BackupReader`** - Found in: `test_utils.rs`
+- **`BitmapBuilder`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`BufMut`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`BytesMut`** - Found in: `compactor_tests.rs`
+- **`backup_manager`** - Found in: `test_utils.rs`
+- **`backup_reader`** - Found in: `test_utils.rs`
+- **`backup_service`** - Found in: `mock_notification_client.rs`
+- **`backward_iter`** - Found in: `snapshot_tests.rs`
+- **`base_epoch`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`base_level`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`batch_id`** - Found in: `hummock_read_version_tests.rs`
+- **`batch_id_vec_for_clear`** - Found in: `hummock_read_version_tests.rs`
+- **`bee_prefix_hint`** - Found in: `failpoint_tests.rs`
+- **`bits`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`block_capacity`** - Found in: `compactor_tests.rs`
+- **`block_size_kb`** - Found in: `compactor_tests.rs`
+- **`bloom_false_positive`** - Found in: `compactor_tests.rs`
+- **`bloom_filter_key`** - Found in: `compactor_tests.rs`
+- **`build`** - Found in: `sync_point_tests.rs`
+- **`build_block`** - Found in: `compactor_tests.rs`
+- **`build_shared_buffer_batch_for_test`** - Found in: `hummock_read_version_tests.rs`
+- **`build_shared_buffer_item_batches`** - Found in: `hummock_read_version_tests.rs`
+
+### C
+
+- **`CachePolicy`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`Channel`** - Found in: `mock_notification_client.rs`
+- **`ClusterControllerRef`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`CommitEpochInfo`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`Committed`** - Found in: `failpoint_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`CompactTask`** - Found in: `compactor_tests.rs`
+- **`CompactionCatalogAgent`** - Found in: `compactor_tests.rs`
+- **`CompactionCatalogAgentRef`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`CompactionCatalogManager`** - Found in: `test_utils.rs`
+- **`CompactionCatalogManagerRef`** - Found in: `test_utils.rs`
+- **`CompactionConfigBuilder`** - Found in: `sync_point_tests.rs`
+- **`CompactionExecutor`** - Found in: `compactor_tests.rs`
+- **`CompactionFilterFlag`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`CompactionGroupId`** - Found in: `compactor_tests.rs`
+- **`CompactorContext`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`CompactorMetrics`** - Found in: `compactor_tests.rs`
+- **`CompactorRunner`** - Found in: `compactor_tests.rs`
+- **`CompressionAlgorithm`** - Found in: `compactor_tests.rs`
+- **`ConcatIterator`** - Found in: `compactor_tests.rs`
+- **`ConsistentOldValue`** - Found in: `state_store_tests.rs`
+- **`cache_policy`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`call`** - Found in: `test_utils.rs`
+- **`can_concat`** - Found in: `compactor_tests.rs`
+- **`cfg`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `lib.rs`, `compactor_tests.rs`
+- **`cg_id`** - Found in: `hummock_storage_tests.rs`
+- **`chain`** - Found in: `state_store_tests.rs`
+- **`change_log`** - Found in: `state_store_tests.rs`
+- **`change_log_delta`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`channel`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`check_compaction_result`** - Found in: `compactor_tests.rs`
+- **`check_old_value`** - Found in: `state_store_tests.rs`
+- **`check_version_table_watermark`** - Found in: `hummock_storage_tests.rs`
+- **`checkpoint_frequency`** - Found in: `state_store_tests.rs`
+- **`clear_block_cache`** - Found in: `failpoint_tests.rs`
+- **`clear_meta_cache`** - Found in: `failpoint_tests.rs`
+- **`clear_shared_buffer`** - Found in: `state_store_tests.rs`
+- **`clone`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 4 more)
+- **`cloned`** - Found in: `compactor_tests.rs`, `test_utils.rs`, `hummock_read_version_tests.rs`
+- **`cluster_controller_ref`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`cluster_ctl_ref`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs` (and 1 more)
+- **`cmp`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`collect`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`collect_vec`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`combine_iter`** - Found in: `compactor_tests.rs`
+- **`commit_epoch`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`commit_epoch_with_change_log`** - Found in: `state_store_tests.rs`
+- **`committed`** - Found in: `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`committed_epoch`** - Found in: `hummock_storage_tests.rs`
+- **`compact_all`** - Found in: `compactor_tests.rs`
+- **`compact_ctx`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compact_once`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compact_task`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compact_with_agent`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compaction_catalog_agent`** - Found in: `compactor_tests.rs`
+- **`compaction_catalog_agent_ref`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compaction_catalog_manager`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`compaction_catalog_manager_ref`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`compaction_config`** - Found in: `sync_point_tests.rs`
+- **`compaction_executor`** - Found in: `compactor_tests.rs`
+- **`compaction_filter`** - Found in: `compactor_tests.rs`
+- **`compaction_filter_flag`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compaction_filter_mask`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compaction_group`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`compaction_group_id`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`compaction_test`** - Found in: `lib.rs`
+- **`compactor_metrics`** - Found in: `compactor_tests.rs`
+- **`compactor_runner`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`compactor_tests`** - Found in: `sync_point_tests.rs`, `lib.rs`
+- **`compression_algorithm`** - Found in: `compactor_tests.rs`
+- **`concat`** - Found in: `compactor_tests.rs`
+- **`contains`** - Found in: `compactor_tests.rs`
+- **`context_id`** - Found in: `hummock_storage_tests.rs`
+- **`context_id_map`** - Found in: `hummock_storage_tests.rs`
+- **`copy_from_slice`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`count`** - Found in: `hummock_read_version_tests.rs`
+- **`count_stream`** - Found in: `failpoint_tests.rs`, `state_store_tests.rs`
+- **`create`** - Found in: `compactor_tests.rs`
+- **`create_sst_writer`** - Found in: `compactor_tests.rs`
+- **`created_at`** - Found in: `hummock_storage_tests.rs`
+- **`created_tables`** - Found in: `compactor_tests.rs`
+- **`current_block_size`** - Found in: `compactor_tests.rs`
+- **`current_epoch_time`** - Found in: `compactor_tests.rs`
+- **`current_version`** - Found in: `compactor_tests.rs`
+- **`custom_test_frameworks`** - Found in: `lib.rs`
+
+### D
+
+- **`DummyCompactionFilter`** - Found in: `compactor_tests.rs`
+- **`data_directory`** - Found in: `compactor_tests.rs`
+- **`dedup`** - Found in: `state_store_tests.rs`
+- **`default`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 4 more)
+- **`default_compaction_selector`** - Found in: `compactor_tests.rs`
+- **`default_opts_for_test`** - Found in: `failpoint_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`delete`** - Found in: `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`direction`** - Found in: `hummock_storage_tests.rs`
+- **`drain`** - Found in: `compactor_tests.rs`
+- **`drop`** - Found in: `sync_point_tests.rs`, `state_store_tests.rs`
+- **`drop_table_id`** - Found in: `compactor_tests.rs`
+- **`dummy_sst`** - Found in: `hummock_read_version_tests.rs`
+- **`duration_since`** - Found in: `compactor_tests.rs`
+
+### E
+
+- **`Epoch`** - Found in: `compactor_tests.rs`
+- **`EpochExt`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`EpochPair`** - Found in: `local_state_store_test_utils.rs`
+- **`EpochWithGap`** - Found in: `hummock_storage_tests.rs`
+- **`Excluded`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`enable_commit`** - Found in: `snapshot_tests.rs`
+- **`enable_sync`** - Found in: `snapshot_tests.rs`
+- **`encode`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `hummock_read_version_tests.rs`
+- **`end_bound`** - Found in: `snapshot_tests.rs`, `state_store_tests.rs`
+- **`end_bound_key`** - Found in: `compactor_tests.rs`
+- **`end_epoch_idx`** - Found in: `state_store_tests.rs`
+- **`end_key`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`end_key_idx`** - Found in: `state_store_tests.rs`
+- **`enumerate`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`
+- **`epoch1_indexes`** - Found in: `hummock_storage_tests.rs`
+- **`epoch2_indexes`** - Found in: `hummock_storage_tests.rs`
+- **`epoch_count`** - Found in: `state_store_tests.rs`
+- **`epoch_id_vec_for_clear`** - Found in: `hummock_read_version_tests.rs`
+- **`epoch_set`** - Found in: `compactor_tests.rs`
+- **`epoch_with_gap`** - Found in: `state_store_tests.rs`
+- **`estimated_size`** - Found in: `compactor_tests.rs`
+- **`event_handler`** - Found in: `test_utils.rs`, `hummock_read_version_tests.rs`
+- **`existing_table_id`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`existing_table_ids`** - Found in: `compactor_tests.rs`
+- **`expect_count`** - Found in: `snapshot_tests.rs`, `compactor_tests.rs`
+- **`expect_test`** - Found in: `state_store_tests.rs`
+- **`extend`** - Found in: `compactor_tests.rs`
+- **`extend_from_slice`** - Found in: `compactor_tests.rs`
+
+### F
+
+- **`FastCompactorRunner`** - Found in: `compactor_tests.rs`
+- **`Fill`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`FilterBuilder`** - Found in: `compactor_tests.rs`
+- **`FilterKeyExtractorImpl`** - Found in: `compactor_tests.rs`
+- **`FixedLength`** - Found in: `compactor_tests.rs`
+- **`FixedLengthFilterKeyExtractor`** - Found in: `compactor_tests.rs`
+- **`FullKey`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`FutureExt`** - Found in: `state_store_tests.rs`
+- **`failpoint_tests`** - Found in: `lib.rs`
+- **`fast_compact_runner`** - Found in: `compactor_tests.rs`
+- **`fast_compactor_runner`** - Found in: `compactor_tests.rs`
+- **`fast_iter`** - Found in: `compactor_tests.rs`
+- **`fast_ret`** - Found in: `compactor_tests.rs`
+- **`fast_tables`** - Found in: `compactor_tests.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`file_size`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `hummock_read_version_tests.rs`
+- **`filter`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`finish`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`first`** - Found in: `state_store_tests.rs`
+- **`first_commit_epoch_next_epoch_future`** - Found in: `state_store_tests.rs`
+- **`first_commit_log_data`** - Found in: `state_store_tests.rs`
+- **`first_latest_commit_epoch`** - Found in: `state_store_tests.rs`
+- **`flat_map`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`
+- **`flush`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`flush_and_commit`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`follower_task`** - Found in: `sync_point_tests.rs`
+- **`follower_tasks`** - Found in: `sync_point_tests.rs`
+- **`for`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`for_each`** - Found in: `hummock_read_version_tests.rs`
+- **`for_test`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 3 more)
+- **`freeze`** - Found in: `compactor_tests.rs`
+- **`from`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 2 more)
+- **`from_be_bytes`** - Found in: `compactor_tests.rs`
+- **`from_index`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`from_iter`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs` (and 1 more)
+- **`from_secs`** - Found in: `sync_point_tests.rs`
+- **`full_key`** - Found in: `hummock_storage_tests.rs`
+
+### G
+
+- **`GetObjectId`** - Found in: `sync_point_tests.rs`
+- **`GlobalHummockStorage`** - Found in: `compactor_tests.rs`
+- **`GlobalStateStore`** - Found in: `state_store_tests.rs`
+- **`gc_delete_keys`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`gen_batch`** - Found in: `hummock_storage_tests.rs`
+- **`gen_dummy_batch`** - Found in: `hummock_read_version_tests.rs`
+- **`gen_dummy_sst_info`** - Found in: `hummock_read_version_tests.rs`
+- **`gen_inner_key`** - Found in: `hummock_storage_tests.rs`
+- **`gen_key`** - Found in: `hummock_storage_tests.rs`
+- **`gen_key_from_bytes`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `test_utils.rs`
+- **`gen_key_from_str`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`gen_range`** - Found in: `hummock_storage_tests.rs`
+- **`gen_test_data`** - Found in: `state_store_tests.rs`
+- **`gen_test_sstable_info`** - Found in: `compactor_tests.rs`
+- **`gen_val`** - Found in: `hummock_storage_tests.rs`
+- **`get`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`get_compact_task`** - Found in: `compactor_tests.rs`
+- **`get_compaction_group_id_by_table_id`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`get_compaction_group_levels`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`get_compactor_context`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`get_compactor_context_impl`** - Found in: `compactor_tests.rs`
+- **`get_current_version`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`get_epoch`** - Found in: `compactor_tests.rs`
+- **`get_global_hummock_storage`** - Found in: `compactor_tests.rs`
+- **`get_host`** - Found in: `mock_notification_client.rs`
+- **`get_hummock_storage`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`get_keyed_row`** - Found in: `state_store_tests.rs`
+- **`get_min_pinned_version_id`** - Found in: `sync_point_tests.rs`
+- **`get_new_object_ids`** - Found in: `compactor_tests.rs`
+- **`get_new_sst_ids_err`** - Found in: `sync_point_tests.rs`
+- **`get_new_sst_object_id`** - Found in: `sync_point_tests.rs`
+- **`get_notification_client_for_test`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `lib.rs`, `compactor_tests.rs` (and 2 more)
+- **`get_pinned_version`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`get_result`** - Found in: `sync_point_tests.rs`
+- **`get_sst_ids_by_group_id`** - Found in: `compactor_tests.rs`
+- **`get_val`** - Found in: `compactor_tests.rs`
+- **`get_worker_by_id`** - Found in: `mock_notification_client.rs`
+- **`global_storage`** - Found in: `compactor_tests.rs`
+- **`group_id`** - Found in: `compactor_tests.rs`
+
+### H
+
+- **`HashMap`** - Found in: `mock_notification_client.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`HashSet`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`HostAddr`** - Found in: `mock_notification_client.rs`
+- **`HummockEpoch`** - Found in: `hummock_read_version_tests.rs`
+- **`HummockManager`** - Found in: `mock_notification_client.rs`
+- **`HummockManagerRef`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`HummockMetaClient`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 2 more)
+- **`HummockObserverNode`** - Found in: `test_utils.rs`
+- **`HummockReadEpoch`** - Found in: `failpoint_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`HummockReadVersion`** - Found in: `hummock_read_version_tests.rs`
+- **`HummockStateStoreTestTrait`** - Found in: `state_store_tests.rs`
+- **`HummockStorage`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`HummockTestEnv`** - Found in: `test_utils.rs`
+- **`HummockValue`** - Found in: `compactor_tests.rs`
+- **`HummockVersion`** - Found in: `compactor_tests.rs`
+- **`HummockVersionId`** - Found in: `sync_point_tests.rs`
+- **`HummockVersionUpdate`** - Found in: `test_utils.rs`
+- **`hash_for_bloom_filter`** - Found in: `compactor_tests.rs`
+- **`hook`** - Found in: `sync_point_tests.rs`
+- **`hummock_local`** - Found in: `state_store_tests.rs`
+- **`hummock_manager`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`
+- **`hummock_manager_ref`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 2 more)
+- **`hummock_meta_client`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`hummock_options`** - Found in: `failpoint_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`hummock_read_snapshot`** - Found in: `hummock_read_version_tests.rs`
+- **`hummock_read_version_tests`** - Found in: `lib.rs`
+- **`hummock_storage`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`hummock_storage_clone`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`hummock_storage_tests`** - Found in: `lib.rs`
+- **`hummock_version`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`hummock_version_reader`** - Found in: `hummock_storage_tests.rs`
+- **`hummock_write_limits`** - Found in: `mock_notification_client.rs`
+
+### I
+
+- **`ImmMem`** - Found in: `hummock_read_version_tests.rs`
+- **`Included`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs` (and 1 more)
+- **`InitOptions`** - Found in: `local_state_store_test_utils.rs`
+- **`InputLevel`** - Found in: `compactor_tests.rs`
+- **`Item`** - Found in: `mock_notification_client.rs`
+- **`ignore_range_tombstone`** - Found in: `snapshot_tests.rs`
+- **`imm`** - Found in: `hummock_read_version_tests.rs`
+- **`in_memory_local`** - Found in: `state_store_tests.rs`
+- **`in_memory_state_store`** - Found in: `state_store_tests.rs`
+- **`inc_epoch`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`indexes_after_epoch2`** - Found in: `hummock_storage_tests.rs`
+- **`inf`** - Found in: `compactor_tests.rs`
+- **`info`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`
+- **`ingest_batch`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`init`** - Found in: `local_state_store_test_utils.rs`
+- **`init_epoch`** - Found in: `compactor_tests.rs`
+- **`init_for_test`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `local_state_store_test_utils.rs` (and 2 more)
+- **`init_for_test_with_prev_epoch`** - Found in: `hummock_storage_tests.rs`, `local_state_store_test_utils.rs`, `compactor_tests.rs`
+- **`initial_epoch`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`input_ssts`** - Found in: `compactor_tests.rs`
+- **`insert`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`insert_sender`** - Found in: `mock_notification_client.rs`
+- **`into`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 2 more)
+- **`into_bytes`** - Found in: `compactor_tests.rs`
+- **`into_iter`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`into_stream`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`is_empty`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`is_err`** - Found in: `failpoint_tests.rs`
+- **`is_init`** - Found in: `compactor_tests.rs`
+- **`is_log_store`** - Found in: `state_store_tests.rs`
+- **`is_none`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`is_replicated`** - Found in: `state_store_tests.rs`
+- **`is_share_buffer_compact`** - Found in: `compactor_tests.rs`
+- **`is_some`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`is_valid`** - Found in: `compactor_tests.rs`
+- **`iter`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 2 more)
+- **`iter_log`** - Found in: `state_store_tests.rs`
+- **`iterator_test_table_key_of`** - Found in: `hummock_read_version_tests.rs`
+- **`iterator_test_user_key_of`** - Found in: `hummock_read_version_tests.rs`
+
+### K
+
+- **`KeyRange`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `hummock_read_version_tests.rs`
+- **`KeyValue`** - Found in: `compactor_tests.rs`
+- **`key`** - Found in: `compactor_tests.rs`
+- **`key_count`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`
+- **`key_prefix`** - Found in: `compactor_tests.rs`
+- **`key_range`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`key_range_left`** - Found in: `hummock_read_version_tests.rs`
+- **`key_range_right`** - Found in: `hummock_read_version_tests.rs`
+- **`key_ref`** - Found in: `compactor_tests.rs`
+- **`key_with_epoch`** - Found in: `hummock_read_version_tests.rs`
+- **`keys`** - Found in: `test_utils.rs`
+- **`keys_per_epoch`** - Found in: `compactor_tests.rs`
+- **`kv_count`** - Found in: `compactor_tests.rs`
+- **`kv_map`** - Found in: `hummock_storage_tests.rs`
+- **`kv_pairs`** - Found in: `test_utils.rs`
+
+### L
+
+- **`LevelType`** - Found in: `compactor_tests.rs`
+- **`LocalHummockStorage`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`LocalSstableInfo`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`LocalStateStore`** - Found in: `hummock_storage_tests.rs`, `local_state_store_test_utils.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`LocalStateStoreTestExt`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `local_state_store_test_utils.rs` (and 2 more)
+- **`last`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`
+- **`last_epoch`** - Found in: `compactor_tests.rs`
+- **`last_k`** - Found in: `compactor_tests.rs`
+- **`later_commit_epoch_count`** - Found in: `state_store_tests.rs`
+- **`leader_task`** - Found in: `sync_point_tests.rs`
+- **`len`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs` (and 1 more)
+- **`let`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 4 more)
+- **`level0_tier_compact_file_number`** - Found in: `sync_point_tests.rs`
+- **`level_idx`** - Found in: `compactor_tests.rs`
+- **`level_iter`** - Found in: `compactor_tests.rs`
+- **`level_type`** - Found in: `compactor_tests.rs`
+- **`load`** - Found in: `sync_point_tests.rs`
+- **`local_hummock_storage`** - Found in: `state_store_tests.rs`
+- **`local_state_store_test_utils`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `lib.rs` (and 2 more)
+- **`local_storage`** - Found in: `compactor_tests.rs`
+- **`local_version`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`
+
+### M
+
+- **`ManualCompactionOption`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`MemoryLimiter`** - Found in: `compactor_tests.rs`
+- **`MemoryStateStore`** - Found in: `state_store_tests.rs`
+- **`MessageStatus`** - Found in: `mock_notification_client.rs`
+- **`MetaBackupManifestId`** - Found in: `mock_notification_client.rs`
+- **`MetaSnapshot`** - Found in: `mock_notification_client.rs`
+- **`MetaSrvEnv`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`MockHummockMetaClient`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`MockNotificationClient`** - Found in: `mock_notification_client.rs`
+- **`Multi`** - Found in: `compactor_tests.rs`
+- **`MultiFilterKeyExtractor`** - Found in: `compactor_tests.rs`
+- **`macro_rules`** - Found in: `snapshot_tests.rs`
+- **`manual_compcation_option`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`manual_get_compact_task`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`map`** - Found in: `mock_notification_client.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 2 more)
+- **`map_ok`** - Found in: `hummock_storage_tests.rs`
+- **`map_table_key_range`** - Found in: `hummock_read_version_tests.rs`
+- **`max`** - Found in: `compactor_tests.rs`
+- **`max_bytes_for_level_base`** - Found in: `sync_point_tests.rs`
+- **`max_committed_epoch`** - Found in: `state_store_tests.rs`
+- **`max_epoch`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`
+- **`max_sst_file_size`** - Found in: `compactor_tests.rs`
+- **`may_match_hash`** - Found in: `compactor_tests.rs`
+- **`maybe_vnode_count`** - Found in: `test_utils.rs`
+- **`measure_batch_size`** - Found in: `hummock_read_version_tests.rs`
+- **`mem_read_err`** - Found in: `failpoint_tests.rs`
+- **`mem_upload_err`** - Found in: `failpoint_tests.rs`
+- **`memory_limiter`** - Found in: `compactor_tests.rs`
+- **`merge_compaction_group_for_test`** - Found in: `compactor_tests.rs`
+- **`message`** - Found in: `mock_notification_client.rs`
+- **`meta_backup_manifest_id`** - Found in: `mock_notification_client.rs`
+- **`meta_client`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`meta_offset`** - Found in: `hummock_read_version_tests.rs`
+- **`meta_snapshot`** - Found in: `mock_notification_client.rs`
+- **`millisec_interval_epoch`** - Found in: `compactor_tests.rs`
+- **`min`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`
+- **`min_epoch`** - Found in: `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`mock_hummock_meta_client`** - Found in: `snapshot_tests.rs`
+- **`mock_notification_client`** - Found in: `lib.rs`, `test_utils.rs`
+- **`mock_sstable_store`** - Found in: `failpoint_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`mock_table`** - Found in: `test_utils.rs`
+- **`move_state_tables_to_dedicated_compaction_group`** - Found in: `compactor_tests.rs`
+- **`multi_filter_key_extractor`** - Found in: `compactor_tests.rs`
+
+### N
+
+- **`NewLocalOptions`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`NewTableFragmentInfo`** - Found in: `hummock_storage_tests.rs`
+- **`NextEpochOptions`** - Found in: `state_store_tests.rs`
+- **`NonPkPrefixSkipWatermarkIterator`** - Found in: `compactor_tests.rs`
+- **`NonPkPrefixSkipWatermarkState`** - Found in: `compactor_tests.rs`
+- **`NotificationClient`** - Found in: `mock_notification_client.rs`, `compactor_tests.rs`
+- **`NotificationManagerRef`** - Found in: `mock_notification_client.rs`
+- **`new`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `local_state_store_test_utils.rs` (and 4 more)
+- **`new_cg`** - Found in: `hummock_storage_tests.rs`
+- **`new_cg_id`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`new_committed`** - Found in: `hummock_storage_tests.rs`
+- **`new_delete`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`new_local`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`new_put`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`new_replicated`** - Found in: `state_store_tests.rs`
+- **`new_table_fragment_infos`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`new_table_id`** - Found in: `hummock_storage_tests.rs`
+- **`new_table_watermarks`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`new_test_epoch`** - Found in: `local_state_store_test_utils.rs`
+- **`new_val`** - Found in: `compactor_tests.rs`
+- **`new_with_gap_epoch`** - Found in: `hummock_storage_tests.rs`
+- **`next`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`next_epoch`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`next_key`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`next_u32`** - Found in: `compactor_tests.rs`
+- **`normal_iter`** - Found in: `compactor_tests.rs`
+- **`normal_tables`** - Found in: `compactor_tests.rs`
+- **`notification_client`** - Found in: `compactor_tests.rs`, `test_utils.rs`
+- **`notification_manager`** - Found in: `mock_notification_client.rs`
+- **`notification_manager_ref`** - Found in: `mock_notification_client.rs`
+- **`notify_snapshot`** - Found in: `mock_notification_client.rs`
+- **`now`** - Found in: `compactor_tests.rs`
+- **`now_or_never`** - Found in: `state_store_tests.rs`
+
+### O
+
+- **`ObjectIdManager`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`ObserverError`** - Found in: `mock_notification_client.rs`
+- **`ObserverManager`** - Found in: `test_utils.rs`
+- **`OpConsistencyLevel`** - Found in: `state_store_tests.rs`
+- **`object_id`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`object_id_manager`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`object_id_manager_clone`** - Found in: `sync_point_tests.rs`
+- **`object_ids`** - Found in: `hummock_storage_tests.rs`
+- **`object_timestamps`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`observer_manager`** - Found in: `test_utils.rs`
+- **`old_cg`** - Found in: `hummock_storage_tests.rs`
+- **`old_value_ssts`** - Found in: `state_store_tests.rs`
+- **`on_current_version`** - Found in: `state_store_tests.rs`
+- **`ones`** - Found in: `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`op_consistency_level`** - Found in: `state_store_tests.rs`
+- **`output_level_info`** - Found in: `compactor_tests.rs`
+- **`output_table`** - Found in: `compactor_tests.rs`
+- **`output_tables`** - Found in: `compactor_tests.rs`
+
+### P
+
+- **`PbTable`** - Found in: `test_utils.rs`
+- **`PinnedVersion`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`
+- **`PkPrefix`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`PkPrefixSkipWatermarkIterator`** - Found in: `compactor_tests.rs`
+- **`PkPrefixSkipWatermarkState`** - Found in: `compactor_tests.rs`
+- **`PkPrefixTableWatermarksIndex`** - Found in: `hummock_storage_tests.rs`
+- **`PrefetchOptions`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`parent_group_id`** - Found in: `compactor_tests.rs`
+- **`parking_lot`** - Found in: `hummock_read_version_tests.rs`
+- **`pending_non_checkpoint_epochs`** - Found in: `state_store_tests.rs`
+- **`pin_mut`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`pinned_version`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`, `hummock_read_version_tests.rs`
+- **`pk_prefix_table_watermarks`** - Found in: `compactor_tests.rs`
+- **`pop`** - Found in: `hummock_storage_tests.rs`
+- **`prefetch_for_large_range_scan`** - Found in: `snapshot_tests.rs`
+- **`prefetch_options`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`prefix_hint`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`prefix_key_range`** - Found in: `compactor_tests.rs`
+- **`prefix_slice_with_vnode`** - Found in: `compactor_tests.rs`
+- **`prefixed_range_with_vnode`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`prepare_data`** - Found in: `compactor_tests.rs`
+- **`prepare_first_valid_version`** - Found in: `test_utils.rs`, `hummock_read_version_tests.rs`
+- **`prepare_hummock_test_env`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`
+- **`prepare_test_put_data`** - Found in: `compactor_tests.rs`
+- **`prev_epoch`** - Found in: `hummock_storage_tests.rs`, `local_state_store_test_utils.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`proc_macro_hygiene`** - Found in: `lib.rs`
+- **`prune_overlap`** - Found in: `hummock_read_version_tests.rs`
+- **`pub`** - Found in: `compactor_tests.rs`
+- **`push`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`put`** - Found in: `compactor_tests.rs`
+- **`put_slice`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`put_u16`** - Found in: `compactor_tests.rs`
+- **`put_u32`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`
+
+### R
+
+- **`RangeBounds`** - Found in: `snapshot_tests.rs`
+- **`RangeBoundsExt`** - Found in: `hummock_storage_tests.rs`
+- **`ReadLogOptions`** - Found in: `state_store_tests.rs`
+- **`ReadOptions`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`ReadTableWatermark`** - Found in: `compactor_tests.rs`
+- **`ReadVersion`** - Found in: `state_store_tests.rs`
+- **`RisingWave`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 6 more)
+- **`RngCore`** - Found in: `compactor_tests.rs`
+- **`RwLock`** - Found in: `hummock_read_version_tests.rs`
+- **`ramdom_key`** - Found in: `compactor_tests.rs`
+- **`rand_v`** - Found in: `compactor_tests.rs`
+- **`random_key`** - Found in: `compactor_tests.rs`
+- **`read`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`read_committed`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`read_error`** - Found in: `failpoint_tests.rs`
+- **`read_filter_for_batch`** - Found in: `hummock_read_version_tests.rs`
+- **`read_filter_for_version`** - Found in: `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`read_guard`** - Found in: `hummock_read_version_tests.rs`
+- **`read_options`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`read_prefix_len_hint`** - Found in: `test_utils.rs`
+- **`read_snapshot`** - Found in: `hummock_storage_tests.rs`
+- **`read_version`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`read_version_from_backup`** - Found in: `snapshot_tests.rs`
+- **`read_version_vec`** - Found in: `hummock_read_version_tests.rs`
+- **`read_watermark`** - Found in: `hummock_storage_tests.rs`
+- **`recv`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`register`** - Found in: `compactor_tests.rs`
+- **`register_safe_point`** - Found in: `sync_point_tests.rs`
+- **`register_table`** - Found in: `test_utils.rs`
+- **`register_table_id`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`
+- **`register_table_ids_to_compaction_group`** - Found in: `compactor_tests.rs`, `test_utils.rs`
+- **`register_tables_with_catalog_for_test`** - Found in: `test_utils.rs`
+- **`register_tables_with_id_for_test`** - Found in: `compactor_tests.rs`, `test_utils.rs`
+- **`remain_batch_id_vec`** - Found in: `hummock_read_version_tests.rs`
+- **`remote_dir`** - Found in: `compactor_tests.rs`
+- **`remove`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`
+- **`remove_action`** - Found in: `sync_point_tests.rs`
+- **`repeat`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`report_compact_task`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`restart_interval`** - Found in: `compactor_tests.rs`
+- **`result_task`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`retention_seconds`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`retention_seconds_expire_second`** - Found in: `compactor_tests.rs`
+- **`rev`** - Found in: `hummock_read_version_tests.rs`
+- **`rev_iter`** - Found in: `hummock_storage_tests.rs`
+- **`rev_result`** - Found in: `hummock_storage_tests.rs`
+- **`rev_results`** - Found in: `hummock_storage_tests.rs`
+- **`rewind`** - Found in: `compactor_tests.rs`
+- **`right_exclusive`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`risingwave_common`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 5 more)
+- **`risingwave_common_service`** - Found in: `mock_notification_client.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`risingwave_hummock_sdk`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 3 more)
+- **`risingwave_meta`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 4 more)
+- **`risingwave_pb`** - Found in: `mock_notification_client.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`risingwave_rpc_client`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 2 more)
+- **`risingwave_storage`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `local_state_store_test_utils.rs` (and 4 more)
+- **`risingwave_test_runner`** - Found in: `lib.rs`
+- **`rng`** - Found in: `compactor_tests.rs`
+- **`run`** - Found in: `compactor_tests.rs`
+- **`run_failpont_tests`** - Found in: `lib.rs`
+- **`run_fast_and_normal_runner`** - Found in: `compactor_tests.rs`
+
+### S
+
+- **`SealCurrentEpochOptions`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`SeedableRng`** - Found in: `compactor_tests.rs`
+- **`SharedBufferBatch`** - Found in: `hummock_read_version_tests.rs`
+- **`SharedComapctorObjectIdManager`** - Found in: `compactor_tests.rs`
+- **`Some`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 3 more)
+- **`Sst`** - Found in: `hummock_read_version_tests.rs`
+- **`SstableBuilder`** - Found in: `compactor_tests.rs`
+- **`SstableBuilderOptions`** - Found in: `compactor_tests.rs`
+- **`SstableInfo`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`SstableInfoInner`** - Found in: `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`SstableIteratorReadOptions`** - Found in: `compactor_tests.rs`
+- **`SstableStoreRef`** - Found in: `compactor_tests.rs`
+- **`SstableWriterOptions`** - Found in: `compactor_tests.rs`
+- **`Staging`** - Found in: `hummock_read_version_tests.rs`
+- **`StagingData`** - Found in: `hummock_read_version_tests.rs`
+- **`StagingSstableInfo`** - Found in: `hummock_read_version_tests.rs`
+- **`StateDefault`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`StateStore`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `snapshot_tests.rs`
+- **`StateStoreIter`** - Found in: `snapshot_tests.rs`
+- **`StateStoreTestReadOptions`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`StaticCompactionGroupId`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`StdRng`** - Found in: `compactor_tests.rs`
+- **`StorageOpts`** - Found in: `compactor_tests.rs`
+- **`StorageResult`** - Found in: `local_state_store_test_utils.rs`, `test_utils.rs`
+- **`StorageValue`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`StoreLocalStatistic`** - Found in: `compactor_tests.rs`
+- **`StreamExt`** - Found in: `state_store_tests.rs`
+- **`SubscribeResponse`** - Found in: `mock_notification_client.rs`
+- **`SubscribeType`** - Found in: `mock_notification_client.rs`
+- **`SyncResult`** - Found in: `state_store_tests.rs`
+- **`SystemTime`** - Found in: `compactor_tests.rs`
+- **`same_key`** - Found in: `compactor_tests.rs`
+- **`scan`** - Found in: `compactor_tests.rs`
+- **`scan_count`** - Found in: `compactor_tests.rs`
+- **`scan_result`** - Found in: `compactor_tests.rs`
+- **`seal_and_sync_epoch`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`seal_current_epoch`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 1 more)
+- **`second_commit_log_data`** - Found in: `state_store_tests.rs`
+- **`seed_from_u64`** - Found in: `compactor_tests.rs`
+- **`select_file_count`** - Found in: `compactor_tests.rs`
+- **`serial_test`** - Found in: `sync_point_tests.rs`
+- **`set`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`setup_compute_env`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs` (and 1 more)
+- **`setup_compute_env_with_config`** - Found in: `sync_point_tests.rs`
+- **`shared_buffer`** - Found in: `hummock_read_version_tests.rs`
+- **`shared_buffer_batch`** - Found in: `hummock_read_version_tests.rs`
+- **`shared_buffer_manager`** - Found in: `state_store_tests.rs`
+- **`size`** - Found in: `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`skip_flag`** - Found in: `sync_point_tests.rs`
+- **`skip_flag_hook`** - Found in: `sync_point_tests.rs`
+- **`slow_compact_runner`** - Found in: `compactor_tests.rs`
+- **`snapshot_tests`** - Found in: `lib.rs`
+- **`sort_by`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`sorted`** - Found in: `state_store_tests.rs`
+- **`sorted_items`** - Found in: `hummock_read_version_tests.rs`
+- **`sorted_output_ssts`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`spawn`** - Found in: `sync_point_tests.rs`
+- **`spill_offset`** - Found in: `state_store_tests.rs`
+- **`split_table_ids`** - Found in: `compactor_tests.rs`
+- **`sst_id`** - Found in: `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`sst_info`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`sst_infos`** - Found in: `compactor_tests.rs`
+- **`sst_input`** - Found in: `compactor_tests.rs`
+- **`sst_object_id`** - Found in: `hummock_read_version_tests.rs`
+- **`sst_size`** - Found in: `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`sst_to_context`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`sstable`** - Found in: `compactor_tests.rs`
+- **`sstable_id_remote_fetch_number`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`sstable_info`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `hummock_read_version_tests.rs`
+- **`sstable_infos`** - Found in: `hummock_read_version_tests.rs`
+- **`sstable_size_mb`** - Found in: `compactor_tests.rs`
+- **`sstable_store`** - Found in: `failpoint_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`staging`** - Found in: `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`staging_imm`** - Found in: `hummock_read_version_tests.rs`
+- **`staging_imm_iter`** - Found in: `hummock_read_version_tests.rs`
+- **`staging_sst`** - Found in: `hummock_read_version_tests.rs`
+- **`staging_sst_iter`** - Found in: `hummock_read_version_tests.rs`
+- **`staging_ssts`** - Found in: `hummock_read_version_tests.rs`
+- **`stale_key_count`** - Found in: `hummock_read_version_tests.rs`
+- **`start`** - Found in: `test_utils.rs`
+- **`start_bound`** - Found in: `snapshot_tests.rs`, `state_store_tests.rs`
+- **`start_bound_key`** - Found in: `compactor_tests.rs`
+- **`start_epoch`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`start_epoch_idx`** - Found in: `state_store_tests.rs`
+- **`start_idx`** - Found in: `compactor_tests.rs`
+- **`start_key`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`start_key_idx`** - Found in: `state_store_tests.rs`
+- **`state_store`** - Found in: `state_store_tests.rs`
+- **`state_store_tests`** - Found in: `lib.rs`
+- **`state_table_info`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`
+- **`stmt_expr_attributes`** - Found in: `lib.rs`
+- **`storage_existing_table_id`** - Found in: `compactor_tests.rs`
+- **`storage_opts`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`storage_value`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`store`** - Found in: `sync_point_tests.rs`
+- **`store_impl`** - Found in: `state_store_tests.rs`
+- **`sub_level`** - Found in: `hummock_storage_tests.rs`
+- **`sub_levels`** - Found in: `hummock_storage_tests.rs`
+- **`subscribe`** - Found in: `mock_notification_client.rs`
+- **`subscribe_type`** - Found in: `mock_notification_client.rs`
+- **`sum`** - Found in: `hummock_read_version_tests.rs`
+- **`swap`** - Found in: `compactor_tests.rs`
+- **`switch_op_consistency_level`** - Found in: `hummock_storage_tests.rs`
+- **`sync_point`** - Found in: `sync_point_tests.rs`, `lib.rs`
+- **`sync_point_tests`** - Found in: `lib.rs`
+- **`sync_result`** - Found in: `state_store_tests.rs`
+
+### T
+
+- **`TableId`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 2 more)
+- **`TableKey`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`TableKeyRange`** - Found in: `state_store_tests.rs`
+- **`TableOption`** - Found in: `compactor_tests.rs`, `state_store_tests.rs`
+- **`TableStats`** - Found in: `hummock_storage_tests.rs`
+- **`TableWatermarks`** - Found in: `compactor_tests.rs`
+- **`TaskProgress`** - Found in: `compactor_tests.rs`
+- **`TestChannel`** - Found in: `mock_notification_client.rs`
+- **`TestIngestBatch`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 1 more)
+- **`TryStreamExt`** - Found in: `hummock_storage_tests.rs`
+- **`TryWaitEpochOptions`** - Found in: `failpoint_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`table_committed_epoch`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`table_id`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 3 more)
+- **`table_id_set`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs`
+- **`table_id_to_vnode`** - Found in: `compactor_tests.rs`
+- **`table_id_to_watermark_serde`** - Found in: `compactor_tests.rs`
+- **`table_ids`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`, `test_utils.rs`, `hummock_read_version_tests.rs`
+- **`table_infos`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`table_key`** - Found in: `compactor_tests.rs`
+- **`table_key_l`** - Found in: `hummock_storage_tests.rs`
+- **`table_key_r`** - Found in: `hummock_storage_tests.rs`
+- **`table_key_range`** - Found in: `snapshot_tests.rs`
+- **`table_option`** - Found in: `state_store_tests.rs`
+- **`table_options`** - Found in: `compactor_tests.rs`
+- **`table_stats`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`table_watermark`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`table_watermarks`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`tables_from_version`** - Found in: `compactor_tests.rs`
+- **`tables_to_commit`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`take`** - Found in: `state_store_tests.rs`, `hummock_read_version_tests.rs`
+- **`target_file_size`** - Found in: `compactor_tests.rs`
+- **`target_level`** - Found in: `compactor_tests.rs`
+- **`target_table_size`** - Found in: `compactor_tests.rs`
+- **`task_id`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`task_progress_manager`** - Found in: `compactor_tests.rs`
+- **`task_stats`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`task_status`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`test_after_epoch2`** - Found in: `hummock_storage_tests.rs`
+- **`test_basic`** - Found in: `state_store_tests.rs`
+- **`test_clear_shared_buffer`** - Found in: `state_store_tests.rs`
+- **`test_commit_multi_epoch`** - Found in: `hummock_storage_tests.rs`
+- **`test_commit_with_large_size`** - Found in: `hummock_storage_tests.rs`
+- **`test_compaction_delete_range`** - Found in: `compactor_tests.rs`
+- **`test_compaction_drop_all_key`** - Found in: `compactor_tests.rs`
+- **`test_compaction_drop_key_by_existing_table_id`** - Found in: `compactor_tests.rs`
+- **`test_compaction_drop_key_by_retention_seconds`** - Found in: `compactor_tests.rs`
+- **`test_compaction_same_key_not_split`** - Found in: `compactor_tests.rs`
+- **`test_compaction_with_filter_key_extractor`** - Found in: `compactor_tests.rs`
+- **`test_delete_get`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`test_empty_read`** - Found in: `state_store_tests.rs`
+- **`test_env`** - Found in: `hummock_storage_tests.rs`
+- **`test_epoch`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `state_store_tests.rs` (and 1 more)
+- **`test_failpoints_state_store_read_upload`** - Found in: `failpoint_tests.rs`
+- **`test_fast_compact`** - Found in: `compactor_tests.rs`
+- **`test_fast_compact_cut_file`** - Found in: `compactor_tests.rs`
+- **`test_fast_compact_impl`** - Found in: `compactor_tests.rs`
+- **`test_get`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`test_get_keyed_row`** - Found in: `state_store_tests.rs`
+- **`test_get_with_min_epoch`** - Found in: `hummock_storage_tests.rs`
+- **`test_global_read`** - Found in: `hummock_storage_tests.rs`
+- **`test_hummock_version_reader`** - Found in: `hummock_storage_tests.rs`
+- **`test_iter_log`** - Found in: `state_store_tests.rs`
+- **`test_iter_with_min_epoch`** - Found in: `hummock_storage_tests.rs`
+- **`test_key`** - Found in: `state_store_tests.rs`
+- **`test_key_count`** - Found in: `state_store_tests.rs`
+- **`test_log_data`** - Found in: `state_store_tests.rs`
+- **`test_multiple_epoch_sync`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`test_read_filter_basic`** - Found in: `hummock_read_version_tests.rs`
+- **`test_read_filter_for_batch_issue_14659`** - Found in: `hummock_read_version_tests.rs`
+- **`test_read_log_next_epoch`** - Found in: `state_store_tests.rs`
+- **`test_read_options`** - Found in: `state_store_tests.rs`
+- **`test_read_version_basic`** - Found in: `hummock_read_version_tests.rs`
+- **`test_reload_storage`** - Found in: `state_store_tests.rs`
+- **`test_replicated_local_hummock_storage`** - Found in: `state_store_tests.rs`
+- **`test_runner`** - Found in: `lib.rs`
+- **`test_skip_watermark`** - Found in: `compactor_tests.rs`
+- **`test_snapshot_inner`** - Found in: `snapshot_tests.rs`
+- **`test_snapshot_range_scan_inner`** - Found in: `snapshot_tests.rs`
+- **`test_snapshot_range_scan_v2`** - Found in: `snapshot_tests.rs`
+- **`test_snapshot_range_scan_with_commit_v2`** - Found in: `snapshot_tests.rs`
+- **`test_snapshot_range_scan_with_sync_v2`** - Found in: `snapshot_tests.rs`
+- **`test_snapshot_v2`** - Found in: `snapshot_tests.rs`
+- **`test_snapshot_with_commit_v2`** - Found in: `snapshot_tests.rs`
+- **`test_snapshot_with_sync_v2`** - Found in: `snapshot_tests.rs`
+- **`test_split_and_merge`** - Found in: `compactor_tests.rs`
+- **`test_state_store_sync`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`test_storage_basic`** - Found in: `hummock_storage_tests.rs`
+- **`test_syncpoints_get_in_delete_range_boundary`** - Found in: `sync_point_tests.rs`
+- **`test_syncpoints_hummock_version_safe_point`** - Found in: `sync_point_tests.rs`
+- **`test_syncpoints_object_id_manager`** - Found in: `sync_point_tests.rs`
+- **`test_syncpoints_test_failpoints_fetch_ids`** - Found in: `sync_point_tests.rs`
+- **`test_table_watermark`** - Found in: `hummock_storage_tests.rs`
+- **`test_tombstone_recycle`** - Found in: `compactor_tests.rs`
+- **`test_utils`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `lib.rs` (and 4 more)
+- **`test_write_anytime`** - Found in: `state_store_tests.rs`
+- **`test_write_anytime_inner`** - Found in: `state_store_tests.rs`
+- **`to_be_bytes`** - Found in: `compactor_tests.rs`
+- **`to_owned`** - Found in: `compactor_tests.rs`
+- **`to_owned_item`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`to_prost_table_stats_map`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`
+- **`to_protobuf`** - Found in: `mock_notification_client.rs`
+- **`to_ref`** - Found in: `compactor_tests.rs`
+- **`to_vec`** - Found in: `sync_point_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs`, `hummock_read_version_tests.rs`
+- **`total_compressed_size`** - Found in: `hummock_storage_tests.rs`
+- **`total_key_count`** - Found in: `compactor_tests.rs`, `hummock_read_version_tests.rs`
+- **`try_collect`** - Found in: `hummock_storage_tests.rs`
+- **`try_into`** - Found in: `compactor_tests.rs`
+- **`try_next`** - Found in: `hummock_storage_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`try_wait_epoch`** - Found in: `failpoint_tests.rs`, `snapshot_tests.rs`, `state_store_tests.rs`
+- **`type_alias_impl_trait`** - Found in: `lib.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`UnboundedSender`** - Found in: `test_utils.rs`
+- **`UserIterator`** - Found in: `compactor_tests.rs`
+- **`UserKey`** - Found in: `hummock_storage_tests.rs`, `state_store_tests.rs`
+- **`unbounded_channel`** - Found in: `mock_notification_client.rs`, `test_utils.rs`
+- **`uncommitted_ssts`** - Found in: `state_store_tests.rs`
+- **`uncompressed_file_size`** - Found in: `hummock_read_version_tests.rs`
+- **`unlimit`** - Found in: `compactor_tests.rs`
+- **`unregister_safe_point`** - Found in: `sync_point_tests.rs`
+- **`unregister_table_ids_from_compaction_group`** - Found in: `compactor_tests.rs`
+- **`unused`** - Found in: `compactor_tests.rs`, `test_utils.rs`
+- **`unused_macros`** - Found in: `snapshot_tests.rs`
+- **`unwrap`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs` (and 4 more)
+- **`unwrap_err`** - Found in: `sync_point_tests.rs`
+- **`update`** - Found in: `test_utils.rs`, `hummock_read_version_tests.rs`
+- **`update_filter_key_extractor_for_table_ids`** - Found in: `compactor_tests.rs`, `test_utils.rs`
+- **`update_filter_key_extractor_for_tables`** - Found in: `test_utils.rs`
+- **`update_vnode_bitmap`** - Found in: `hummock_storage_tests.rs`, `hummock_read_version_tests.rs`
+- **`upload_error`** - Found in: `failpoint_tests.rs`
+- **`user_key`** - Found in: `sync_point_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`user_value`** - Found in: `test_utils.rs`
+
+### V
+
+- **`VecDeque`** - Found in: `compactor_tests.rs`
+- **`VerifyStateStore`** - Found in: `state_store_tests.rs`
+- **`VersionUpdate`** - Found in: `hummock_read_version_tests.rs`
+- **`VirtualNode`** - Found in: `sync_point_tests.rs`, `failpoint_tests.rs`, `hummock_storage_tests.rs`, `snapshot_tests.rs`, `compactor_tests.rs` (and 3 more)
+- **`VnodeWatermark`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`val_str`** - Found in: `compactor_tests.rs`
+- **`value`** - Found in: `compactor_tests.rs`
+- **`value_size`** - Found in: `compactor_tests.rs`
+- **`verify_iter_log`** - Found in: `state_store_tests.rs`
+- **`verify_state_store`** - Found in: `state_store_tests.rs`
+- **`version_reader`** - Found in: `hummock_storage_tests.rs`
+- **`vnode_bitmap`** - Found in: `hummock_storage_tests.rs`
+- **`vnode_builder`** - Found in: `compactor_tests.rs`
+- **`vnode_id`** - Found in: `compactor_tests.rs`
+- **`vnode_watermarks`** - Found in: `compactor_tests.rs`
+
+### W
+
+- **`WatermarkDirection`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`WatermarkSerdeType`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`WorkerKey`** - Found in: `mock_notification_client.rs`
+- **`WriteLimiter`** - Found in: `test_utils.rs`
+- **`WriteLimits`** - Found in: `mock_notification_client.rs`
+- **`WriteOptions`** - Found in: `state_store_tests.rs`
+- **`wait_sync_committed_version`** - Found in: `hummock_storage_tests.rs`, `test_utils.rs`
+- **`wait_timeout`** - Found in: `sync_point_tests.rs`
+- **`wait_version`** - Found in: `sync_point_tests.rs`, `compactor_tests.rs`, `test_utils.rs`
+- **`wait_version_sync`** - Found in: `test_utils.rs`
+- **`watermark_idx`** - Found in: `compactor_tests.rs`
+- **`watermark_key`** - Found in: `compactor_tests.rs`
+- **`watermark_type`** - Found in: `compactor_tests.rs`
+- **`with_capacity`** - Found in: `failpoint_tests.rs`, `hummock_storage_tests.rs`, `compactor_tests.rs`
+- **`with_hummock_storage`** - Found in: `snapshot_tests.rs`, `test_utils.rs`, `state_store_tests.rs`
+- **`worker_id`** - Found in: `mock_notification_client.rs`, `sync_point_tests.rs`, `failpoint_tests.rs`, `compactor_tests.rs`, `test_utils.rs` (and 2 more)
+- **`worker_key`** - Found in: `mock_notification_client.rs`
+- **`worker_node`** - Found in: `mock_notification_client.rs`, `hummock_read_version_tests.rs`
+- **`write`** - Found in: `hummock_read_version_tests.rs`
+- **`write_conflict_detection_enabled`** - Found in: `compactor_tests.rs`
+- **`write_data`** - Found in: `compactor_tests.rs`
+- **`write_limiter`** - Found in: `test_utils.rs`
+- **`write_limits`** - Found in: `mock_notification_client.rs`
+- **`writer_output`** - Found in: `compactor_tests.rs`
+
+### Z
+
+- **`zeroed`** - Found in: `hummock_storage_tests.rs`, `compactor_tests.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

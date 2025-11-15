@@ -1,0 +1,995 @@
+# Keyword Index: compactor
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 912
+
+## Keywords (A-Z)
+
+### A
+
+- **`AsReport`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`AtomicUsize`** - Found in: `shared_buffer_compact.rs`, `task_progress.rs`
+- **`abort`** - Found in: `compactor_runner.rs`
+- **`abort_handle`** - Found in: `compactor_runner.rs`
+- **`abort_handles`** - Found in: `compactor_runner.rs`
+- **`acquire`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`acquire_table_ids`** - Found in: `compactor_runner.rs`
+- **`add`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`add_full_key`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`add_raw_block`** - Found in: `fast_compactor_runner.rs`
+- **`add_rewritten_full_key`** - Found in: `compactor_runner.rs`
+- **`add_table_stats_map`** - Found in: `compactor_runner.rs`
+- **`advance_peek_to_next_key`** - Found in: `shared_buffer_compact.rs`
+- **`all`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`all_ssts_are_blocked_filter`** - Found in: `compaction_utils.rs`
+- **`allow`** - Found in: `compaction_utils.rs`
+- **`and_then`** - Found in: `compaction_utils.rs`
+- **`any`** - Found in: `compactor_runner.rs`, `iterator.rs`, `compaction_filter.rs`, `compaction_utils.rs`
+- **`as_bytes`** - Found in: `shared_buffer_compact.rs`
+- **`as_millis`** - Found in: `mod.rs`
+- **`as_mut`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`as_ref`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`as_report`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`as_secs_f64`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`as_slice`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`assert_eq`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `task_progress.rs`, `fast_compactor_runner.rs`
+- **`assert_ge`** - Found in: `mod.rs`
+- **`assert_gt`** - Found in: `compaction_executor.rs`
+- **`assert_ne`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`async_trait`** - Found in: `compaction_utils.rs`
+- **`await_tree`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `context.rs` (and 1 more)
+- **`await_tree_key`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `context.rs`
+- **`await_tree_reg`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `context.rs`
+
+### B
+
+- **`BackgroundShutdownRuntime`** - Found in: `compaction_executor.rs`
+- **`BinaryHeap`** - Found in: `compactor_runner.rs`
+- **`BlockBuilder`** - Found in: `fast_compactor_runner.rs`
+- **`BlockDataStream`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`BlockHolder`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`BlockIterator`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`BlockMeta`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`BlockStream`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`BlockStreamIterator`** - Found in: `fast_compactor_runner.rs`
+- **`BloomFilterType`** - Found in: `compaction_utils.rs`
+- **`batch_id`** - Found in: `shared_buffer_compact.rs`
+- **`block`** - Found in: `iterator.rs`
+- **`block_capacity`** - Found in: `compaction_utils.rs`
+- **`block_id`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`block_idx`** - Found in: `iterator.rs`
+- **`block_iter`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`block_key_count`** - Found in: `fast_compactor_runner.rs`
+- **`block_len`** - Found in: `fast_compactor_runner.rs`
+- **`block_meta`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`block_metas`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`block_metas_to_search`** - Found in: `iterator.rs`
+- **`block_size_kb`** - Found in: `compactor_runner.rs`
+- **`block_stream`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`bloom_false_positive`** - Found in: `compaction_utils.rs`
+- **`bloom_filter_kind`** - Found in: `compaction_utils.rs`
+- **`buffer_unordered`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`build`** - Found in: `compaction_executor.rs`
+- **`build_compact_table_ids`** - Found in: `compactor_runner.rs`, `mod.rs`, `compaction_utils.rs`
+- **`build_compaction_catalog_agent`** - Found in: `mod.rs`
+- **`build_multi_compaction_filter`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`build_shared_buffer_batch_for_test`** - Found in: `shared_buffer_compact.rs`
+- **`build_sst_iter`** - Found in: `compactor_runner.rs`
+- **`builder_factory`** - Found in: `mod.rs`, `fast_compactor_runner.rs`
+- **`builder_finish`** - Found in: `mod.rs`
+
+### C
+
+- **`CachePolicy`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`CancelCompactTask`** - Found in: `mod.rs`
+- **`CapacitySplitTableBuilder`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`
+- **`CompactOutput`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`CompactRunner`** - Found in: `compactor_runner.rs`, `context.rs`
+- **`CompactSharedBuffer`** - Found in: `shared_buffer_compact.rs`, `context.rs`
+- **`CompactTask`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`CompactTaskExecutor`** - Found in: `fast_compactor_runner.rs`
+- **`CompactTaskProgress`** - Found in: `mod.rs`, `task_progress.rs`
+- **`Compaction`** - Found in: `context.rs`
+- **`CompactionAwaitTreeRegRef`** - Found in: `mod.rs`, `context.rs`
+- **`CompactionCatalogAgentRef`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`CompactionCatalogManager`** - Found in: `mod.rs`
+- **`CompactionCatalogManagerRef`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`CompactionExecutor`** - Found in: `mod.rs`, `compaction_executor.rs`, `context.rs`
+- **`CompactionFilter`** - Found in: `compactor_runner.rs`, `mod.rs`, `compaction_filter.rs`
+- **`CompactionFilterFlag`** - Found in: `compaction_utils.rs`
+- **`CompactionShutdownMap`** - Found in: `mod.rs`
+- **`CompactionStatistics`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`Compactor`** - Found in: `mod.rs`
+- **`CompactorContext`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `context.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`CompactorMetrics`** - Found in: `compactor_runner.rs`, `mod.rs`, `context.rs`, `fast_compactor_runner.rs`
+- **`CompactorRunner`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`CompressionAlgorithm`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`ConcatSstableIterator`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`cache_policy`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`calculate_task_parallelism`** - Found in: `mod.rs`, `compaction_utils.rs`
+- **`calculate_task_parallelism_impl`** - Found in: `compaction_utils.rs`
+- **`calculate_vnode_partition`** - Found in: `shared_buffer_compact.rs`
+- **`can_concat`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`cancel_compact_task`** - Found in: `mod.rs`
+- **`capacity_hint`** - Found in: `compaction_utils.rs`
+- **`ceil`** - Found in: `mod.rs`, `compaction_executor.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`cfg`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `task_progress.rs` (and 1 more)
+- **`cfg_attr`** - Found in: `mod.rs`
+- **`channel`** - Found in: `mod.rs`
+- **`check_compact_result`** - Found in: `fast_compactor_runner.rs`
+- **`check_compaction_result`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`check_flush_result`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`check_result`** - Found in: `compaction_utils.rs`
+- **`check_table_id`** - Found in: `compactor_runner.rs`
+- **`clear`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`clone`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `task_progress.rs` (and 2 more)
+- **`clone_from`** - Found in: `compactor_runner.rs`
+- **`clone_trait_object`** - Found in: `compaction_filter.rs`
+- **`cloned`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`cloned_grpc_proxy_client`** - Found in: `mod.rs`
+- **`cmp`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`collect`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`collect_local_statistic`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`collect_vec`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`column_aware_row_encoding`** - Found in: `compactor_runner.rs`
+- **`column_ids`** - Found in: `compactor_runner.rs`
+- **`combine_iter`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`compact`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`compact_and_build_sst`** - Found in: `compactor_runner.rs`, `mod.rs`, `compaction_utils.rs`
+- **`compact_data_size`** - Found in: `shared_buffer_compact.rs`
+- **`compact_done`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`compact_fast_runner_bytes`** - Found in: `fast_compactor_runner.rs`
+- **`compact_iceberg`** - Found in: `mod.rs`
+- **`compact_key_range`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`compact_key_range_impl`** - Found in: `mod.rs`
+- **`compact_read_current_level`** - Found in: `compaction_utils.rs`
+- **`compact_read_next_level`** - Found in: `compaction_utils.rs`
+- **`compact_read_sstn_current_level`** - Found in: `compaction_utils.rs`
+- **`compact_read_sstn_next_level`** - Found in: `compaction_utils.rs`
+- **`compact_shared_buffer`** - Found in: `shared_buffer_compact.rs`
+- **`compact_sst_duration`** - Found in: `mod.rs`
+- **`compact_stat`** - Found in: `compactor_runner.rs`
+- **`compact_success`** - Found in: `shared_buffer_compact.rs`
+- **`compact_table_ids`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`compact_task`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`compact_task_duration`** - Found in: `compactor_runner.rs`
+- **`compact_task_output_to_string`** - Found in: `compactor_runner.rs`
+- **`compact_task_pending_num`** - Found in: `compactor_runner.rs`
+- **`compact_task_pending_parallelism`** - Found in: `compactor_runner.rs`
+- **`compact_task_statistics`** - Found in: `compactor_runner.rs`
+- **`compact_task_to_string`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`
+- **`compact_timer`** - Found in: `mod.rs`
+- **`compact_with_agent`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`compact_write_bytes`** - Found in: `compactor_runner.rs`
+- **`compact_write_sstn`** - Found in: `compactor_runner.rs`
+- **`compaction`** - Found in: `context.rs`
+- **`compaction_catalog_agent_ref`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`compaction_catalog_manager`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`compaction_catalog_manager_ref`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`compaction_event_consumed_latency`** - Found in: `mod.rs`
+- **`compaction_event_loop_iteration_latency`** - Found in: `mod.rs`
+- **`compaction_executor`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `context.rs`, `compaction_utils.rs`
+- **`compaction_filter`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`compaction_filter_flag`** - Found in: `compaction_utils.rs`
+- **`compaction_filter_mask`** - Found in: `compaction_utils.rs`
+- **`compaction_futures`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`compaction_group`** - Found in: `compactor_runner.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`compaction_group_id`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`compaction_size`** - Found in: `compaction_utils.rs`
+- **`compaction_stat`** - Found in: `compactor_runner.rs`
+- **`compaction_statistics`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`
+- **`compaction_upload_sst_counts`** - Found in: `mod.rs`
+- **`compaction_utils`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`compaction_write_bytes`** - Found in: `compactor_runner.rs`
+- **`compactor_concurrent_uploading_sst_count`** - Found in: `mod.rs`, `fast_compactor_runner.rs`
+- **`compactor_context`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`compactor_fast_max_compact_delete_ratio`** - Found in: `compaction_utils.rs`
+- **`compactor_fast_max_compact_task_size`** - Found in: `compaction_utils.rs`
+- **`compactor_iter_max_io_retry_times`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`compactor_max_overlap_sst_count`** - Found in: `compactor_runner.rs`
+- **`compactor_max_preload_meta_file_count`** - Found in: `compaction_utils.rs`
+- **`compactor_max_task_multiplier`** - Found in: `mod.rs`
+- **`compactor_metrics`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `context.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`compactor_runner`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`
+- **`compare_encoded_full_key`** - Found in: `compactor_runner.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`compress_block`** - Found in: `fast_compactor_runner.rs`
+- **`compression_algorithm`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`consume_budget`** - Found in: `shared_buffer_compact.rs`
+- **`consume_stream`** - Found in: `mod.rs`
+- **`consumed_latency_ms`** - Found in: `mod.rs`
+- **`contains`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`contains_range_tombstone`** - Found in: `compaction_utils.rs`
+- **`contains_split_sst`** - Found in: `compaction_utils.rs`
+- **`contains_ttl`** - Found in: `compaction_utils.rs`
+- **`copied`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`cost_time`** - Found in: `compactor_runner.rs`
+- **`coverage`** - Found in: `mod.rs`
+- **`create`** - Found in: `compaction_utils.rs`
+- **`create_at`** - Found in: `mod.rs`
+- **`create_sst_writer`** - Found in: `compaction_utils.rs`
+- **`create_stream`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`create_stream_err`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`created_at`** - Found in: `compactor_runner.rs`
+- **`cur_idx`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`cur_level_label`** - Found in: `compaction_utils.rs`
+- **`current_block_largest`** - Found in: `fast_compactor_runner.rs`
+- **`current_epoch_time`** - Found in: `compaction_utils.rs`
+- **`current_key_entry`** - Found in: `shared_buffer_compact.rs`
+- **`current_sstable`** - Found in: `fast_compactor_runner.rs`
+
+### D
+
+- **`Direction`** - Found in: `iterator.rs`
+- **`DispatchCompactionTaskRequest`** - Found in: `mod.rs`
+- **`DummyCompactionFilter`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `compaction_filter.rs`
+- **`DynClone`** - Found in: `compaction_filter.rs`
+- **`data_size`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`dead_code`** - Found in: `compaction_utils.rs`
+- **`debug_assert`** - Found in: `compactor_runner.rs`, `mod.rs`, `compaction_utils.rs`
+- **`dec`** - Found in: `compactor_runner.rs`
+- **`dec_num_pending_read_io`** - Found in: `iterator.rs`, `task_progress.rs`, `fast_compactor_runner.rs`
+- **`dec_num_pending_write_io`** - Found in: `mod.rs`, `task_progress.rs`
+- **`decode`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`dedup`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`default`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `context.rs` (and 3 more)
+- **`default_builder_opt_for_test`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`delete_key_count`** - Found in: `compaction_utils.rs`
+- **`delete_ratio`** - Found in: `compaction_utils.rs`
+- **`delta_drop_stat`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`derive`** - Found in: `context.rs`, `compaction_filter.rs`, `task_progress.rs`, `compaction_utils.rs`
+- **`disable_drop_column_optimization`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`dispatch_compaction_task_request`** - Found in: `mod.rs`
+- **`dispatch_task`** - Found in: `mod.rs`
+- **`div_ceil`** - Found in: `compaction_utils.rs`
+- **`download_next_block`** - Found in: `fast_compactor_runner.rs`
+- **`drop`** - Found in: `iterator.rs`, `task_progress.rs`, `fast_compactor_runner.rs`
+- **`dummy_compaction_filter`** - Found in: `shared_buffer_compact.rs`
+- **`duration_since`** - Found in: `mod.rs`
+- **`dyn_clone`** - Found in: `compaction_filter.rs`
+
+### E
+
+- **`Epoch`** - Found in: `compaction_filter.rs`
+- **`EpochWithGap`** - Found in: `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`Err`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`ExecuteFailed`** - Found in: `compactor_runner.rs`
+- **`elapsed`** - Found in: `mod.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`enable_all`** - Found in: `compaction_executor.rs`
+- **`enable_check_compaction_result`** - Found in: `mod.rs`
+- **`enable_fast_compaction`** - Found in: `compaction_utils.rs`
+- **`encode`** - Found in: `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`encoded_full_key_less_than`** - Found in: `compactor_runner.rs`
+- **`encoded_len`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`end_block_table_id`** - Found in: `iterator.rs`
+- **`end_index`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`end_key`** - Found in: `compactor_runner.rs`
+- **`entry`** - Found in: `shared_buffer_compact.rs`, `task_progress.rs`
+- **`enumerate`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`epoch_with_gap`** - Found in: `shared_buffer_compact.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`epochs`** - Found in: `shared_buffer_compact.rs`
+- **`equal_key`** - Found in: `fast_compactor_runner.rs`
+- **`estimate_memory_for_compact_task`** - Found in: `compactor_runner.rs`
+- **`estimate_task_output_capacity`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`event_handler`** - Found in: `shared_buffer_compact.rs`
+- **`event_loop_iteration_now`** - Found in: `mod.rs`
+- **`exceed_key_range_left`** - Found in: `iterator.rs`
+- **`exceed_key_range_right`** - Found in: `iterator.rs`
+- **`exist_table`** - Found in: `compactor_runner.rs`
+- **`existing_table_ids`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`expect`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `task_progress.rs`
+- **`expire_epoch`** - Found in: `compaction_filter.rs`
+- **`extend`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+
+### F
+
+- **`Fill`** - Found in: `shared_buffer_compact.rs`
+- **`Filter`** - Found in: `compaction_utils.rs`
+- **`FilterBuilder`** - Found in: `mod.rs`, `compaction_utils.rs`
+- **`FullKey`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`FullKeyTracker`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`
+- **`FullScanTask`** - Found in: `mod.rs`
+- **`FutureExt`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`fail_point`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`fast_compactor_runner`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`fetch_add`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `task_progress.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`fetch_sub`** - Found in: `mod.rs`, `task_progress.rs`
+- **`file_size`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`filter`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`filter_block`** - Found in: `fast_compactor_runner.rs`
+- **`filter_block_metas`** - Found in: `iterator.rs`
+- **`filter_data`** - Found in: `fast_compactor_runner.rs`
+- **`filter_key_range`** - Found in: `iterator.rs`
+- **`filter_map`** - Found in: `compaction_utils.rs`
+- **`filter_reader`** - Found in: `fast_compactor_runner.rs`
+- **`filter_vec`** - Found in: `compaction_filter.rs`
+- **`finish`** - Found in: `mod.rs`, `fast_compactor_runner.rs`
+- **`first_item_key`** - Found in: `shared_buffer_compact.rs`
+- **`flat_map`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`fold`** - Found in: `mod.rs`
+- **`for`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `context.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`for_compactor`** - Found in: `compactor_runner.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`for_test`** - Found in: `iterator.rs`
+- **`forward_iters`** - Found in: `shared_buffer_compact.rs`
+- **`from`** - Found in: `mod.rs`, `compaction_utils.rs`
+- **`from_bits`** - Found in: `compaction_utils.rs`
+- **`from_index`** - Found in: `shared_buffer_compact.rs`
+- **`from_iter`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`from_millis`** - Found in: `mod.rs`
+- **`from_owned_block`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`from_safe_epoch_watermarks`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`from_secs`** - Found in: `mod.rs`
+- **`from_slice`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`from_static`** - Found in: `shared_buffer_compact.rs`
+- **`full_key`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`full_key_can_concat`** - Found in: `compactor_runner.rs`
+- **`full_key_overlap`** - Found in: `compactor_runner.rs`
+- **`full_key_tracker`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`
+- **`future_result`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+
+### G
+
+- **`GetObjectId`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`GrpcCompactorProxyClient`** - Found in: `mod.rs`
+- **`gc_delete_keys`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`gen_test_sstable_info`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`generate_key`** - Found in: `shared_buffer_compact.rs`
+- **`generate_splits`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`generate_splits_fast`** - Found in: `compaction_utils.rs`
+- **`generate_splits_for_task`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`get`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `compaction_filter.rs`
+- **`get_algorithm`** - Found in: `fast_compactor_runner.rs`
+- **`get_block_raw_filter`** - Found in: `fast_compactor_runner.rs`
+- **`get_id_time`** - Found in: `mod.rs`, `fast_compactor_runner.rs`
+- **`get_inner`** - Found in: `iterator.rs`
+- **`get_memory_usage`** - Found in: `compactor_runner.rs`
+- **`get_new_sst_object_id`** - Found in: `compaction_utils.rs`
+- **`get_stream_for_blocks`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`get_table_id_total_time_duration`** - Found in: `mod.rs`
+- **`get_table_ids_from_input_ssts`** - Found in: `compaction_utils.rs`
+- **`get_task_progress`** - Found in: `mod.rs`
+- **`gets`** - Found in: `shared_buffer_compact.rs`
+- **`global_old_value_size`** - Found in: `shared_buffer_compact.rs`
+- **`group_label`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`grpc_proxy_client`** - Found in: `mod.rs`
+- **`guard`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+
+### H
+
+- **`HashMap`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `compaction_filter.rs`, `task_progress.rs` (and 1 more)
+- **`HashSet`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`HeartBeat`** - Found in: `mod.rs`
+- **`HummockCompactionTaskId`** - Found in: `mod.rs`, `task_progress.rs`
+- **`HummockError`** - Found in: `mod.rs`, `shared_buffer_compact.rs`
+- **`HummockIterator`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`HummockMetaClient`** - Found in: `mod.rs`
+- **`HummockResult`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`HummockSstableObjectId`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`HummockValue`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`has_old_value`** - Found in: `shared_buffer_compact.rs`
+- **`has_watermark`** - Found in: `fast_compactor_runner.rs`
+- **`hummock_meta_client`** - Found in: `mod.rs`
+
+### I
+
+- **`IcebergCompactorRunner`** - Found in: `mod.rs`
+- **`ImmutableMemtable`** - Found in: `shared_buffer_compact.rs`
+- **`Insert`** - Found in: `shared_buffer_compact.rs`
+- **`InstrumentAwait`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`iceberg_compaction`** - Found in: `mod.rs`
+- **`iceberg_compaction_task`** - Found in: `mod.rs`
+- **`iceberg_compactor_runner`** - Found in: `mod.rs`
+- **`iceberg_runner`** - Found in: `mod.rs`
+- **`id_to_ttl`** - Found in: `compaction_utils.rs`
+- **`imm_iters`** - Found in: `shared_buffer_compact.rs`
+- **`inc`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`inc_by`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`inc_key_num`** - Found in: `task_progress.rs`
+- **`inc_num_pending_read_io`** - Found in: `iterator.rs`, `task_progress.rs`, `fast_compactor_runner.rs`
+- **`inc_num_pending_write_io`** - Found in: `task_progress.rs`
+- **`inc_progress_key`** - Found in: `iterator.rs`, `task_progress.rs`, `fast_compactor_runner.rs`
+- **`inc_ssts_sealed`** - Found in: `task_progress.rs`
+- **`inc_ssts_uploaded`** - Found in: `mod.rs`, `task_progress.rs`
+- **`inf`** - Found in: `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`init_block_iter`** - Found in: `fast_compactor_runner.rs`
+- **`inline`** - Found in: `fast_compactor_runner.rs`
+- **`inner`** - Found in: `mod.rs`
+- **`input_ssts`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`insert`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`
+- **`instrument`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`instrument_await`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`interval`** - Found in: `mod.rs`
+- **`into`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `compaction_executor.rs`, `iterator.rs` (and 1 more)
+- **`into_directed_iter`** - Found in: `shared_buffer_compact.rs`
+- **`into_forward_iter`** - Found in: `shared_buffer_compact.rs`
+- **`into_inner`** - Found in: `mod.rs`
+- **`into_iter`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`
+- **`into_user_value`** - Found in: `iterator.rs`
+- **`io_retry_times`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`is_delete`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`is_empty`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`is_err`** - Found in: `mod.rs`
+- **`is_first_or_new_user_key`** - Found in: `fast_compactor_runner.rs`
+- **`is_ge`** - Found in: `iterator.rs`
+- **`is_gt`** - Found in: `iterator.rs`
+- **`is_kv_count_too_large`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`is_lt`** - Found in: `iterator.rs`
+- **`is_new_user_key`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`is_none`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`is_object_error`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`is_share_buffer_compact`** - Found in: `mod.rs`, `context.rs`
+- **`is_some`** - Found in: `mod.rs`, `fast_compactor_runner.rs`
+- **`is_some_and`** - Found in: `iterator.rs`
+- **`is_sorted`** - Found in: `mod.rs`, `shared_buffer_compact.rs`
+- **`is_valid`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`is_value_rewritten`** - Found in: `compactor_runner.rs`
+- **`iter`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`iter_drop_key_counts`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`iter_key`** - Found in: `compactor_runner.rs`
+- **`iter_mut`** - Found in: `compaction_filter.rs`, `fast_compactor_runner.rs`
+- **`iter_next`** - Found in: `compactor_runner.rs`
+- **`iter_next_in_drop`** - Found in: `compactor_runner.rs`
+- **`iter_seek`** - Found in: `compactor_runner.rs`
+- **`iter_total_key_counts`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`iterator`** - Found in: `iterator.rs`
+
+### J
+
+- **`JoinHandle`** - Found in: `mod.rs`, `compaction_executor.rs`
+- **`JoinHandleFailed`** - Found in: `compactor_runner.rs`
+- **`join_handle`** - Found in: `mod.rs`
+
+### K
+
+- **`KeyComparator`** - Found in: `compactor_runner.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`KeyRange`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`KeyRangeCommon`** - Found in: `compactor_runner.rs`
+- **`key`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`key_before_last`** - Found in: `shared_buffer_compact.rs`
+- **`key_count`** - Found in: `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`key_entry`** - Found in: `shared_buffer_compact.rs`
+- **`key_range`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`key_range_left`** - Found in: `iterator.rs`
+- **`key_range_right`** - Found in: `iterator.rs`
+- **`key_range_right_exclusive`** - Found in: `iterator.rs`
+- **`key_split_append`** - Found in: `shared_buffer_compact.rs`
+- **`kv_count`** - Found in: `compactor_runner.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `shared_buffer_compact.rs`
+- **`LevelType`** - Found in: `compactor_runner.rs`
+- **`LocalSstableInfo`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`
+- **`largest_key`** - Found in: `fast_compactor_runner.rs`
+- **`last_buffer_size`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`last_entry`** - Found in: `shared_buffer_compact.rs`
+- **`last_key`** - Found in: `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`last_key_is_delete`** - Found in: `fast_compactor_runner.rs`
+- **`last_mut`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`last_split_key_count`** - Found in: `compaction_utils.rs`
+- **`last_table`** - Found in: `compaction_filter.rs`
+- **`last_table_and_ttl`** - Found in: `compaction_filter.rs`
+- **`last_table_id`** - Found in: `compactor_runner.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs`
+- **`last_table_stats`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`last_user_key`** - Found in: `shared_buffer_compact.rs`
+- **`latest_user_key`** - Found in: `shared_buffer_compact.rs`
+- **`left_count`** - Found in: `compaction_utils.rs`
+- **`left_future`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`left_iter`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`len`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `task_progress.rs` (and 2 more)
+- **`length`** - Found in: `shared_buffer_compact.rs`
+- **`let`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`level_idx`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`level_label`** - Found in: `compactor_runner.rs`
+- **`level_type`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`load`** - Found in: `mod.rs`, `task_progress.rs`
+- **`local_stats`** - Found in: `compactor_runner.rs`
+- **`lock`** - Found in: `mod.rs`, `task_progress.rs`
+- **`lock_api`** - Found in: `mod.rs`
+- **`log_store_new_value_future`** - Found in: `shared_buffer_compact.rs`
+- **`log_store_new_value_payload`** - Found in: `shared_buffer_compact.rs`
+- **`log_store_new_value_ssts`** - Found in: `shared_buffer_compact.rs`
+
+### M
+
+- **`ManualCanceled`** - Found in: `compactor_runner.rs`
+- **`MemoryLimiter`** - Found in: `context.rs`, `compaction_utils.rs`
+- **`MemoryTracker`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`MergeIterator`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`MergingTask`** - Found in: `context.rs`
+- **`MonitoredCompactorIterator`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`MultiCompactionFilter`** - Found in: `mod.rs`, `compaction_filter.rs`, `compaction_utils.rs`
+- **`map`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`match`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`max`** - Found in: `compaction_utils.rs`
+- **`max_block_count`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`max_imm_id`** - Found in: `shared_buffer_compact.rs`
+- **`max_io_retry_times`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`max_key`** - Found in: `compactor_runner.rs`
+- **`max_pull_task_count`** - Found in: `mod.rs`
+- **`max_right_bound`** - Found in: `compactor_runner.rs`
+- **`max_sst_key`** - Found in: `iterator.rs`
+- **`max_sub_compaction`** - Found in: `compaction_utils.rs`
+- **`max_target_file_size`** - Found in: `compaction_utils.rs`
+- **`max_task_parallelism`** - Found in: `mod.rs`
+- **`may_report_process_key`** - Found in: `fast_compactor_runner.rs`
+- **`mem_table`** - Found in: `shared_buffer_compact.rs`
+- **`memory_detector`** - Found in: `compactor_runner.rs`
+- **`memory_limiter`** - Found in: `compactor_runner.rs`, `mod.rs`, `context.rs`, `fast_compactor_runner.rs`
+- **`memory_quota`** - Found in: `compactor_runner.rs`
+- **`memory_tracker`** - Found in: `shared_buffer_compact.rs`
+- **`memory_usage`** - Found in: `compactor_runner.rs`
+- **`merge_imms_in_memory`** - Found in: `mod.rs`, `shared_buffer_compact.rs`
+- **`merged_entries`** - Found in: `shared_buffer_compact.rs`
+- **`merged_size`** - Found in: `shared_buffer_compact.rs`
+- **`message`** - Found in: `mod.rs`
+- **`meta_offset`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`metrics_report_for_task`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`min`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`min_epoch`** - Found in: `shared_buffer_compact.rs`, `compaction_filter.rs`
+- **`min_interval`** - Found in: `mod.rs`
+- **`min_sstable_size`** - Found in: `shared_buffer_compact.rs`
+- **`min_sstable_size_mb`** - Found in: `shared_buffer_compact.rs`
+- **`mock_sstable_store`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`more_asserts`** - Found in: `mod.rs`, `compaction_executor.rs`
+- **`multi_builder`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`multi_filter`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`must_use`** - Found in: `mod.rs`
+
+### N
+
+- **`NoAvailCpuResourceCanceled`** - Found in: `mod.rs`
+- **`NoAvailMemoryResourceCanceled`** - Found in: `compactor_runner.rs`
+- **`NonPkPrefixSkipWatermarkIterator`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`NonPkPrefixSkipWatermarkState`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`NotFill`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`need_check_task`** - Found in: `mod.rs`
+- **`need_clean_state_table`** - Found in: `compaction_utils.rs`
+- **`need_deleted`** - Found in: `fast_compactor_runner.rs`
+- **`need_flush`** - Found in: `fast_compactor_runner.rs`
+- **`need_recreate_io_stream`** - Found in: `iterator.rs`
+- **`new`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `compaction_executor.rs`, `iterator.rs` (and 5 more)
+- **`new_compaction_await_tree_reg_ref`** - Found in: `mod.rs`, `context.rs`
+- **`new_local_compact_context`** - Found in: `context.rs`
+- **`new_max_epoch`** - Found in: `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`new_multi_thread`** - Found in: `compaction_executor.rs`
+- **`new_put`** - Found in: `compactor_runner.rs`
+- **`new_value`** - Found in: `compactor_runner.rs`
+- **`new_value_ssts`** - Found in: `shared_buffer_compact.rs`
+- **`new_values`** - Found in: `shared_buffer_compact.rs`
+- **`new_with_gap_epoch`** - Found in: `shared_buffer_compact.rs`
+- **`new_with_multi_epoch_batches`** - Found in: `shared_buffer_compact.rs`
+- **`next`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`next_block`** - Found in: `iterator.rs`
+- **`next_block_impl`** - Found in: `fast_compactor_runner.rs`
+- **`next_block_index`** - Found in: `fast_compactor_runner.rs`
+- **`next_block_largest`** - Found in: `fast_compactor_runner.rs`
+- **`next_block_smallest`** - Found in: `fast_compactor_runner.rs`
+- **`next_full_key`** - Found in: `iterator.rs`
+- **`next_level_label`** - Found in: `compaction_utils.rs`
+- **`next_sstable`** - Found in: `fast_compactor_runner.rs`
+- **`non_log_store_new_value_future`** - Found in: `shared_buffer_compact.rs`
+- **`non_log_store_new_value_payload`** - Found in: `shared_buffer_compact.rs`
+- **`non_log_store_new_value_ssts`** - Found in: `shared_buffer_compact.rs`
+- **`non_pk_prefix_skip_watermark_state`** - Found in: `fast_compactor_runner.rs`
+- **`non_pk_prefix_state`** - Found in: `fast_compactor_runner.rs`
+- **`non_pk_prefix_table_watermarks`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`now`** - Found in: `mod.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`num_pending_read_io`** - Found in: `task_progress.rs`
+- **`num_pending_write_io`** - Found in: `task_progress.rs`
+- **`num_progress_key`** - Found in: `task_progress.rs`
+- **`num_ssts_sealed`** - Found in: `task_progress.rs`
+- **`num_ssts_uploaded`** - Found in: `task_progress.rs`
+
+### O
+
+- **`ObjectIdManager`** - Found in: `mod.rs`
+- **`ObjectIdManagerRef`** - Found in: `shared_buffer_compact.rs`
+- **`object_id`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`object_id_getter`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`object_id_manager`** - Found in: `mod.rs`, `shared_buffer_compact.rs`
+- **`object_store_config`** - Found in: `compactor_runner.rs`
+- **`object_timestamps`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`observe`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`
+- **`observe_duration`** - Found in: `mod.rs`
+- **`observe_multi_version`** - Found in: `shared_buffer_compact.rs`
+- **`old_end_index`** - Found in: `iterator.rs`
+- **`old_start_index`** - Found in: `iterator.rs`
+- **`old_value_future`** - Found in: `shared_buffer_compact.rs`
+- **`old_value_payload`** - Found in: `shared_buffer_compact.rs`
+- **`old_value_size`** - Found in: `shared_buffer_compact.rs`
+- **`old_value_ssts`** - Found in: `shared_buffer_compact.rs`
+- **`old_values`** - Found in: `shared_buffer_compact.rs`
+- **`open_builder`** - Found in: `compaction_utils.rs`
+- **`optimize_by_copy_block`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`or_default`** - Found in: `task_progress.rs`
+- **`or_insert`** - Found in: `shared_buffer_compact.rs`
+- **`origin_infos`** - Found in: `compactor_runner.rs`
+- **`output_object_ids`** - Found in: `mod.rs`
+- **`output_object_ids_deque`** - Found in: `mod.rs`
+- **`output_ssts`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`
+
+### P
+
+- **`PartialEq`** - Found in: `compactor_runner.rs`, `context.rs`
+- **`PartialOrd`** - Found in: `compactor_runner.rs`
+- **`PbCompactTask`** - Found in: `mod.rs`
+- **`PbLevelType`** - Found in: `compaction_utils.rs`
+- **`PbTableSchema`** - Found in: `compaction_utils.rs`
+- **`PbTaskType`** - Found in: `compaction_utils.rs`
+- **`PhantomData`** - Found in: `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`PkPrefixSkipWatermarkIterator`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`PkPrefixSkipWatermarkState`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`PullTask`** - Found in: `mod.rs`
+- **`PullTaskAck`** - Found in: `mod.rs`
+- **`Put`** - Found in: `compactor_runner.rs`
+- **`parallel_compact_size`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`parallel_compact_size_mb`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`parallel_key_count`** - Found in: `compaction_utils.rs`
+- **`parking_lot`** - Found in: `mod.rs`, `task_progress.rs`
+- **`partial_cmp`** - Found in: `compactor_runner.rs`
+- **`partition_overlapping_sstable_infos`** - Found in: `compactor_runner.rs`
+- **`partition_point`** - Found in: `iterator.rs`
+- **`peek_mut`** - Found in: `compactor_runner.rs`
+- **`pending_pull_task_count`** - Found in: `mod.rs`
+- **`periodic_event_interval`** - Found in: `mod.rs`
+- **`periodic_event_update_interval`** - Found in: `mod.rs`
+- **`pin_mut`** - Found in: `mod.rs`
+- **`pk_prefix_table_watermarks`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`prefix_slice_with_vnode`** - Found in: `shared_buffer_compact.rs`
+- **`prev_block_id`** - Found in: `compactor_runner.rs`
+- **`prev_full_key`** - Found in: `iterator.rs`
+- **`prev_group`** - Found in: `compactor_runner.rs`
+- **`processed_key_num`** - Found in: `iterator.rs`
+- **`progress_key_num`** - Found in: `fast_compactor_runner.rs`
+- **`progress_list`** - Found in: `mod.rs`
+- **`progress_manager`** - Found in: `task_progress.rs`
+- **`prune_from_valid_block_iter`** - Found in: `iterator.rs`
+- **`pub`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`pull_task_ack`** - Found in: `mod.rs`
+- **`pull_task_count`** - Found in: `mod.rs`
+- **`pure_epoch`** - Found in: `compactor_runner.rs`, `compaction_filter.rs`
+- **`push`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs` (and 1 more)
+- **`put`** - Found in: `compactor_runner.rs`, `iterator.rs`
+
+### Q
+
+- **`quota`** - Found in: `compactor_runner.rs`
+
+### R
+
+- **`RawMutex`** - Found in: `mod.rs`
+- **`RemoteBuilderFactory`** - Found in: `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`ReportCompactionTaskEvent`** - Found in: `mod.rs`
+- **`ReportCompactionTaskRequest`** - Found in: `mod.rs`
+- **`ReportSharedTask`** - Found in: `mod.rs`
+- **`ReportTask`** - Found in: `mod.rs`
+- **`RequestEvent`** - Found in: `mod.rs`
+- **`ResponseEvent`** - Found in: `mod.rs`
+- **`RisingWave`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `compaction_executor.rs`, `iterator.rs` (and 5 more)
+- **`range_tombstone_count`** - Found in: `compaction_utils.rs`
+- **`raw_value`** - Found in: `iterator.rs`
+- **`recv`** - Found in: `mod.rs`
+- **`recv_buffer_size`** - Found in: `compactor_runner.rs`
+- **`register`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `compaction_filter.rs`, `compaction_utils.rs`
+- **`remaining_blocks`** - Found in: `iterator.rs`
+- **`remaining_size`** - Found in: `compaction_utils.rs`
+- **`remote_io_time`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`remote_rpc_cost`** - Found in: `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`remove`** - Found in: `mod.rs`, `task_progress.rs`
+- **`report_compaction_task`** - Found in: `mod.rs`
+- **`report_compaction_task_request`** - Found in: `mod.rs`
+- **`report_compactor`** - Found in: `compactor_runner.rs`
+- **`report_heartbeat_client`** - Found in: `mod.rs`
+- **`report_progress`** - Found in: `mod.rs`, `fast_compactor_runner.rs`
+- **`request_sender`** - Found in: `mod.rs`
+- **`reserve`** - Found in: `compactor_runner.rs`
+- **`reset_watermark`** - Found in: `fast_compactor_runner.rs`
+- **`resource_util`** - Found in: `compaction_executor.rs`
+- **`response_event_stream`** - Found in: `mod.rs`
+- **`rest_data`** - Found in: `fast_compactor_runner.rs`
+- **`retain`** - Found in: `shared_buffer_compact.rs`
+- **`retain_multiple_version`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`retention_seconds`** - Found in: `compaction_utils.rs`
+- **`return`** - Found in: `compactor_runner.rs`
+- **`returns`** - Found in: `iterator.rs`
+- **`rev`** - Found in: `shared_buffer_compact.rs`
+- **`rewind`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`rewind_no_await`** - Found in: `shared_buffer_compact.rs`
+- **`right_count`** - Found in: `compaction_utils.rs`
+- **`right_exclusive`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`right_future`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`right_iter`** - Found in: `compaction_utils.rs`
+- **`right_key`** - Found in: `fast_compactor_runner.rs`
+- **`risingwave_common`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `compaction_executor.rs`, `iterator.rs`, `compaction_filter.rs` (and 1 more)
+- **`risingwave_hummock_sdk`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs` (and 3 more)
+- **`risingwave_meta`** - Found in: `shared_buffer_compact.rs`
+- **`risingwave_pb`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `task_progress.rs`, `compaction_utils.rs`
+- **`risingwave_rpc_client`** - Found in: `mod.rs`
+- **`round`** - Found in: `compaction_utils.rs`
+- **`run`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`
+- **`running_parallelism_count`** - Found in: `mod.rs`
+- **`running_task_parallelism`** - Found in: `mod.rs`
+
+### S
+
+- **`SeqCst`** - Found in: `mod.rs`, `task_progress.rs`
+- **`SharedBuffer`** - Found in: `shared_buffer_compact.rs`
+- **`SharedBufferBatch`** - Found in: `shared_buffer_compact.rs`
+- **`SharedBufferBatchInner`** - Found in: `shared_buffer_compact.rs`
+- **`SharedBufferBatchOldValues`** - Found in: `shared_buffer_compact.rs`
+- **`SharedBufferCompactRunner`** - Found in: `shared_buffer_compact.rs`
+- **`SharedBufferKeyEntry`** - Found in: `shared_buffer_compact.rs`
+- **`SharedBufferValue`** - Found in: `shared_buffer_compact.rs`
+- **`SharedComapctorObjectIdManager`** - Found in: `mod.rs`
+- **`SharedHeartBeat`** - Found in: `mod.rs`
+- **`SkipWatermarkState`** - Found in: `fast_compactor_runner.rs`
+- **`Some`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `compaction_executor.rs`, `iterator.rs` (and 4 more)
+- **`SpanExt`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`SpawnUploadTask`** - Found in: `context.rs`
+- **`SstableBuilder`** - Found in: `compaction_utils.rs`
+- **`SstableBuilderOptions`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`SstableGroup`** - Found in: `compactor_runner.rs`
+- **`SstableInfo`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`SstableInfoInner`** - Found in: `iterator.rs`
+- **`SstableStoreRef`** - Found in: `compactor_runner.rs`, `iterator.rs`, `context.rs`, `fast_compactor_runner.rs`
+- **`SstableStreamIterator`** - Found in: `mod.rs`, `iterator.rs`
+- **`SstableWriterFactory`** - Found in: `mod.rs`, `compaction_utils.rs`
+- **`SstableWriterOptions`** - Found in: `compaction_utils.rs`
+- **`StateCleanUpCompactionFilter`** - Found in: `mod.rs`, `compaction_filter.rs`, `compaction_utils.rs`
+- **`StateTableId`** - Found in: `compactor_runner.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`StorageOpts`** - Found in: `shared_buffer_compact.rs`, `context.rs`
+- **`StoreLocalStatistic`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`StreamExt`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`SubscribeCompactionEventRequest`** - Found in: `mod.rs`
+- **`SubscribeCompactionEventResponse`** - Found in: `mod.rs`
+- **`SubscribeIcebergCompactionEventRequest`** - Found in: `mod.rs`
+- **`SubscribeIcebergCompactionEventResponse`** - Found in: `mod.rs`
+- **`SystemTime`** - Found in: `mod.rs`
+- **`same`** - Found in: `compactor_runner.rs`
+- **`saturating_sub`** - Found in: `iterator.rs`
+- **`seek`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`seek_idx`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`seek_key`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`seek_to_first`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`select_size`** - Found in: `compaction_utils.rs`
+- **`select_table_infos`** - Found in: `compaction_utils.rs`
+- **`send`** - Found in: `mod.rs`
+- **`send_report_task_event`** - Found in: `mod.rs`
+- **`set`** - Found in: `shared_buffer_compact.rs`, `fast_compactor_runner.rs`
+- **`sets`** - Found in: `iterator.rs`
+- **`shall_copy_raw_block`** - Found in: `fast_compactor_runner.rs`
+- **`share_buffer_compaction_worker_threads_number`** - Found in: `context.rs`
+- **`share_buffers_sync_parallelism`** - Found in: `shared_buffer_compact.rs`
+- **`shared_buffer`** - Found in: `shared_buffer_compact.rs`
+- **`shared_buffer_batch`** - Found in: `shared_buffer_compact.rs`
+- **`shared_buffer_compact`** - Found in: `mod.rs`, `shared_buffer_compact.rs`
+- **`shared_buffer_compact_log_store_new_value`** - Found in: `shared_buffer_compact.rs`
+- **`shared_buffer_compact_log_store_old_value`** - Found in: `shared_buffer_compact.rs`
+- **`shared_buffer_compact_non_log_store_new_value`** - Found in: `shared_buffer_compact.rs`
+- **`shared_buffer_to_sstable_size`** - Found in: `mod.rs`
+- **`shared_compactor_object_id_manager`** - Found in: `mod.rs`
+- **`should_count`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`should_delete`** - Found in: `compactor_runner.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs`
+- **`shutdown_map`** - Found in: `mod.rs`
+- **`shutdown_rx`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`shutdown_tx`** - Found in: `mod.rs`
+- **`single_table`** - Found in: `compaction_utils.rs`
+- **`size`** - Found in: `shared_buffer_compact.rs`
+- **`size_and_start_user_keys`** - Found in: `shared_buffer_compact.rs`
+- **`skip_delete_key_count`** - Found in: `compactor_runner.rs`
+- **`skip_multi_version_key_count`** - Found in: `compactor_runner.rs`
+- **`skip_raw_block_count`** - Found in: `fast_compactor_runner.rs`
+- **`skip_raw_block_size`** - Found in: `fast_compactor_runner.rs`
+- **`skip_schema_check`** - Found in: `compactor_runner.rs`
+- **`skip_watermark_iter`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`skip_watermark_state`** - Found in: `fast_compactor_runner.rs`
+- **`skipped_by_watermark_table_stats`** - Found in: `compactor_runner.rs`
+- **`smallest_key`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`snapshot`** - Found in: `mod.rs`, `task_progress.rs`
+- **`sort`** - Found in: `shared_buffer_compact.rs`
+- **`sort_by`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`sort_by_key`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`sort_ssts`** - Found in: `compaction_utils.rs`
+- **`sorted_output_ssts`** - Found in: `compactor_runner.rs`, `mod.rs`, `compaction_utils.rs`
+- **`spawn`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `compaction_executor.rs`
+- **`split_index`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `context.rs`
+- **`split_key`** - Found in: `iterator.rs`
+- **`split_table_outputs`** - Found in: `mod.rs`
+- **`splits`** - Found in: `compactor_runner.rs`
+- **`sst_builder`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`
+- **`sst_debug_info`** - Found in: `iterator.rs`
+- **`sst_group`** - Found in: `compactor_runner.rs`
+- **`sst_groups`** - Found in: `compactor_runner.rs`
+- **`sst_id`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`sst_info`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`
+- **`sst_infos`** - Found in: `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`sst_size`** - Found in: `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`sstable`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`sstable_id_remote_fetch_number`** - Found in: `mod.rs`
+- **`sstable_info`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`sstable_infos`** - Found in: `compaction_utils.rs`
+- **`sstable_iter`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`sstable_size`** - Found in: `shared_buffer_compact.rs`
+- **`sstable_size_mb`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`sstable_store`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `context.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`sstable_table_ids`** - Found in: `iterator.rs`
+- **`sstable_writer_factory`** - Found in: `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`stale_key_count`** - Found in: `compaction_utils.rs`
+- **`start_block_table_id`** - Found in: `iterator.rs`
+- **`start_compactor`** - Found in: `mod.rs`
+- **`start_compactor_iceberg`** - Found in: `mod.rs`
+- **`start_index`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`start_shared_compactor`** - Found in: `mod.rs`
+- **`start_stream`** - Found in: `mod.rs`
+- **`start_timer`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`start_user_key`** - Found in: `shared_buffer_compact.rs`
+- **`state_clean_up_filter`** - Found in: `compaction_utils.rs`
+- **`statistics_compact_task`** - Found in: `compactor_runner.rs`
+- **`stats_ptr`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`stats_target_table_ids`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`stop_and_record`** - Found in: `compactor_runner.rs`
+- **`storage_opts`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `context.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`store`** - Found in: `mod.rs`
+- **`stream_iter_get_stream`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`stream_iter_sstable`** - Found in: `iterator.rs`, `fast_compactor_runner.rs`
+- **`stream_retry_interval`** - Found in: `mod.rs`
+- **`sub`** - Found in: `compactor_runner.rs`
+- **`sub_compaction`** - Found in: `compaction_utils.rs`
+- **`sub_compaction_data_size`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`sub_compaction_sstable_size`** - Found in: `shared_buffer_compact.rs`
+- **`subscribe_compaction_event`** - Found in: `mod.rs`
+- **`subscribe_compaction_event_request`** - Found in: `mod.rs`
+- **`subscribe_compaction_event_response`** - Found in: `mod.rs`
+- **`subscribe_iceberg_compaction_event`** - Found in: `mod.rs`
+- **`subscribe_iceberg_compaction_event_request`** - Found in: `mod.rs`
+- **`subscribe_iceberg_compaction_event_response`** - Found in: `mod.rs`
+- **`subtract_ms`** - Found in: `compaction_filter.rs`
+- **`sum`** - Found in: `shared_buffer_compact.rs`
+- **`switch_op_consistency`** - Found in: `shared_buffer_compact.rs`
+- **`symmetric_difference`** - Found in: `compactor_runner.rs`
+
+### T
+
+- **`TableBuilderFactory`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`TableHolder`** - Found in: `fast_compactor_runner.rs`
+- **`TableId`** - Found in: `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `compaction_utils.rs`
+- **`TableKey`** - Found in: `shared_buffer_compact.rs`, `compaction_filter.rs`
+- **`TableSchema`** - Found in: `compaction_utils.rs`
+- **`TableStats`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`TableStatsMap`** - Found in: `compactor_runner.rs`, `mod.rs`, `compaction_utils.rs`
+- **`TaskConfig`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`TaskId`** - Found in: `fast_compactor_runner.rs`
+- **`TaskProgress`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `task_progress.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`TaskProgressGuard`** - Found in: `compactor_runner.rs`, `task_progress.rs`
+- **`TaskProgressManagerRef`** - Found in: `context.rs`, `task_progress.rs`
+- **`TaskStatus`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`TaskType`** - Found in: `shared_buffer_compact.rs`
+- **`TtlCompactionFilter`** - Found in: `mod.rs`, `compaction_filter.rs`, `compaction_utils.rs`
+- **`table_id`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`table_id_set`** - Found in: `compaction_filter.rs`
+- **`table_id_to_catalog`** - Found in: `mod.rs`
+- **`table_id_to_ttl`** - Found in: `compaction_filter.rs`
+- **`table_ids`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`table_ids_from_input_ssts`** - Found in: `compaction_utils.rs`
+- **`table_ids_with_old_value`** - Found in: `shared_buffer_compact.rs`
+- **`table_idx`** - Found in: `iterator.rs`
+- **`table_info`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `compaction_utils.rs`
+- **`table_infos`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`table_iters`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`table_key`** - Found in: `shared_buffer_compact.rs`
+- **`table_options`** - Found in: `compaction_utils.rs`
+- **`table_schemas`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`table_size`** - Found in: `shared_buffer_compact.rs`
+- **`table_size_infos`** - Found in: `shared_buffer_compact.rs`
+- **`table_stats`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`table_stats_change`** - Found in: `mod.rs`
+- **`table_stats_drop`** - Found in: `compactor_runner.rs`
+- **`table_stats_map`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`table_vnode_partition`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`take`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`take_statistics`** - Found in: `fast_compactor_runner.rs`
+- **`target_file_size`** - Found in: `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`target_key`** - Found in: `fast_compactor_runner.rs`
+- **`target_level`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`target_level_read_bytes`** - Found in: `compaction_utils.rs`
+- **`target_table_ids`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`target_table_infos`** - Found in: `compaction_utils.rs`
+- **`task_config`** - Found in: `compactor_runner.rs`, `mod.rs`, `fast_compactor_runner.rs`
+- **`task_id`** - Found in: `compactor_runner.rs`, `mod.rs`, `context.rs`, `task_progress.rs`, `fast_compactor_runner.rs`
+- **`task_memory_capacity_with_parallelism`** - Found in: `compactor_runner.rs`
+- **`task_parallelism`** - Found in: `mod.rs`
+- **`task_progress`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `context.rs`, `fast_compactor_runner.rs`
+- **`task_progress_guard`** - Found in: `compactor_runner.rs`
+- **`task_progress_manager`** - Found in: `compactor_runner.rs`, `mod.rs`, `context.rs`, `task_progress.rs`
+- **`task_status`** - Found in: `compactor_runner.rs`, `mod.rs`
+- **`task_type`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`test_concat_iterator`** - Found in: `iterator.rs`
+- **`test_concat_iterator_seek_idx`** - Found in: `iterator.rs`
+- **`test_epoch`** - Found in: `shared_buffer_compact.rs`, `compaction_filter.rs`
+- **`test_filter_block_metas`** - Found in: `iterator.rs`
+- **`test_generate_splits_in_order`** - Found in: `shared_buffer_compact.rs`
+- **`test_iterator_same_obj`** - Found in: `iterator.rs`
+- **`test_key_of`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`test_partition_overlapping_level`** - Found in: `compactor_runner.rs`
+- **`test_progress_removal`** - Found in: `task_progress.rs`
+- **`test_ttl_u32`** - Found in: `compaction_filter.rs`
+- **`test_utils`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`test_value_of`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`thiserror_ext`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`
+- **`thread_name`** - Found in: `compaction_executor.rs`
+- **`tick`** - Found in: `mod.rs`
+- **`to_prost_table_stats_map`** - Found in: `mod.rs`
+- **`to_ref`** - Found in: `compactor_runner.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs`
+- **`to_string`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`to_vec`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+- **`total_cpu_available`** - Found in: `compaction_executor.rs`
+- **`total_input_uncompressed_file_size`** - Found in: `compaction_utils.rs`
+- **`total_key_count`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`total_key_size`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`total_read_bytes`** - Found in: `fast_compactor_runner.rs`
+- **`total_value_size`** - Found in: `compactor_runner.rs`, `fast_compactor_runner.rs`
+- **`tree_root`** - Found in: `shared_buffer_compact.rs`
+- **`try_drop_invalid_columns`** - Found in: `compactor_runner.rs`
+- **`try_join`** - Found in: `shared_buffer_compact.rs`
+- **`try_require_memory`** - Found in: `compactor_runner.rs`
+- **`ttl_filter`** - Found in: `compaction_filter.rs`, `compaction_utils.rs`
+- **`ttl_mill`** - Found in: `compaction_filter.rs`
+
+### U
+
+- **`UnboundedReceiver`** - Found in: `mod.rs`
+- **`UnboundedSender`** - Found in: `mod.rs`
+- **`UnifiedSstableWriterFactory`** - Found in: `mod.rs`, `fast_compactor_runner.rs`
+- **`UploadTaskOutput`** - Found in: `shared_buffer_compact.rs`
+- **`UserIterator`** - Found in: `shared_buffer_compact.rs`, `compaction_utils.rs`
+- **`UserKey`** - Found in: `shared_buffer_compact.rs`
+- **`uncompressed_capacity`** - Found in: `fast_compactor_runner.rs`
+- **`uncompressed_file_size`** - Found in: `compaction_utils.rs`
+- **`uncompressed_size`** - Found in: `fast_compactor_runner.rs`
+- **`unlimit`** - Found in: `context.rs`
+- **`unwrap`** - Found in: `mod.rs`, `shared_buffer_compact.rs`, `compaction_executor.rs`, `iterator.rs`, `fast_compactor_runner.rs` (and 1 more)
+- **`unwrap_or`** - Found in: `compactor_runner.rs`
+- **`unwrap_or_default`** - Found in: `compaction_utils.rs`
+- **`unwrap_or_else`** - Found in: `iterator.rs`
+- **`use_block_based_filter`** - Found in: `compactor_runner.rs`, `mod.rs`, `shared_buffer_compact.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`user_key`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`, `iterator.rs`, `compaction_filter.rs`, `fast_compactor_runner.rs` (and 1 more)
+
+### V
+
+- **`VacuumTask`** - Found in: `mod.rs`
+- **`ValidationTask`** - Found in: `mod.rs`
+- **`ValueMeta`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`VecDeque`** - Found in: `mod.rs`
+- **`VersionedSharedBufferValue`** - Found in: `shared_buffer_compact.rs`
+- **`VirtualNode`** - Found in: `shared_buffer_compact.rs`
+- **`validate_ssts`** - Found in: `mod.rs`
+- **`validation_task`** - Found in: `mod.rs`
+- **`value`** - Found in: `compactor_runner.rs`, `iterator.rs`, `fast_compactor_runner.rs`, `compaction_utils.rs`
+- **`value_count`** - Found in: `shared_buffer_compact.rs`
+- **`value_encoding`** - Found in: `compactor_runner.rs`
+- **`value_meta`** - Found in: `compactor_runner.rs`, `iterator.rs`
+- **`value_offset`** - Found in: `shared_buffer_compact.rs`
+- **`value_size`** - Found in: `compactor_runner.rs`
+- **`value_size_change`** - Found in: `compactor_runner.rs`
+- **`verbose`** - Found in: `compactor_runner.rs`, `mod.rs`, `iterator.rs`, `fast_compactor_runner.rs`
+
+### W
+
+- **`Writer`** - Found in: `compaction_utils.rs`
+- **`wait_poll_timer`** - Found in: `shared_buffer_compact.rs`
+- **`watermark_should_delete`** - Found in: `fast_compactor_runner.rs`
+- **`with_capacity`** - Found in: `compactor_runner.rs`, `shared_buffer_compact.rs`
+- **`with_label_values`** - Found in: `compactor_runner.rs`, `compaction_utils.rs`
+- **`worker_num`** - Found in: `mod.rs`, `compaction_executor.rs`, `compaction_utils.rs`
+- **`worker_threads`** - Found in: `compaction_executor.rs`
+- **`worker_threads_num`** - Found in: `compaction_executor.rs`
+- **`writer_factory`** - Found in: `mod.rs`
+- **`writer_options`** - Found in: `compaction_utils.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

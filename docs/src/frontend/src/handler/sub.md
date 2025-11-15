@@ -1,0 +1,2575 @@
+# Keyword Index: handler
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 2489
+
+## Keywords (A-Z)
+
+### A
+
+- **`AccessMode`** - Found in: `transaction.rs`
+- **`AclMode`** - Found in: `privilege.rs`, `create_schema.rs`, `alter_owner.rs`, `alter_rename.rs`, `use_db.rs`
+- **`ActionWithGrantOption`** - Found in: `handle_privilege.rs`, `create_user.rs`
+- **`Actions`** - Found in: `handle_privilege.rs`
+- **`Adaptive`** - Found in: `alter_parallelism.rs`
+- **`AdaptiveParallelism`** - Found in: `alter_parallelism.rs`
+- **`AddColumn`** - Found in: `mod.rs`, `alter_table_column.rs`, `alter_source_column.rs`
+- **`AddConstraint`** - Found in: `mod.rs`
+- **`AdditionalColumn`** - Found in: `create_table.rs`
+- **`AdditionalColumnType`** - Found in: `create_source.rs`
+- **`Aggregate`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`AggregateFunction`** - Found in: `create_aggregate.rs`
+- **`AllConnectionsInSchema`** - Found in: `handle_privilege.rs`
+- **`AllFunctionsInSchema`** - Found in: `handle_privilege.rs`
+- **`AllMviewsInSchema`** - Found in: `handle_privilege.rs`
+- **`AllSecretsInSchema`** - Found in: `handle_privilege.rs`
+- **`AllSinksInSchema`** - Found in: `handle_privilege.rs`
+- **`AllSourcesInSchema`** - Found in: `handle_privilege.rs`
+- **`AllSubscriptionsInSchema`** - Found in: `handle_privilege.rs`
+- **`AllTablesInSchema`** - Found in: `handle_privilege.rs`
+- **`AllViewsInSchema`** - Found in: `handle_privilege.rs`
+- **`AlterBackfillRateLimit`** - Found in: `mod.rs`
+- **`AlterColumn`** - Found in: `mod.rs`, `alter_table_column.rs`
+- **`AlterColumnOperation`** - Found in: `alter_table_column.rs`
+- **`AlterConnection`** - Found in: `mod.rs`
+- **`AlterConnectionOperation`** - Found in: `mod.rs`
+- **`AlterDatabase`** - Found in: `mod.rs`
+- **`AlterDatabaseOperation`** - Found in: `mod.rs`
+- **`AlterFragment`** - Found in: `mod.rs`
+- **`AlterFragmentOperation`** - Found in: `mod.rs`
+- **`AlterFunction`** - Found in: `mod.rs`
+- **`AlterFunctionOperation`** - Found in: `mod.rs`
+- **`AlterIndex`** - Found in: `mod.rs`
+- **`AlterIndexOperation`** - Found in: `mod.rs`
+- **`AlterSchema`** - Found in: `mod.rs`
+- **`AlterSchemaOperation`** - Found in: `mod.rs`
+- **`AlterSecret`** - Found in: `mod.rs`
+- **`AlterSecretOperation`** - Found in: `alter_secret.rs`
+- **`AlterSink`** - Found in: `mod.rs`
+- **`AlterSinkOperation`** - Found in: `mod.rs`
+- **`AlterSource`** - Found in: `mod.rs`
+- **`AlterSourceOperation`** - Found in: `mod.rs`, `alter_source_column.rs`
+- **`AlterSubscription`** - Found in: `mod.rs`
+- **`AlterSubscriptionOperation`** - Found in: `mod.rs`
+- **`AlterSystem`** - Found in: `mod.rs`
+- **`AlterTable`** - Found in: `mod.rs`
+- **`AlterTableOperation`** - Found in: `mod.rs`, `alter_table_column.rs`
+- **`AlterUser`** - Found in: `mod.rs`
+- **`AlterUserMode`** - Found in: `alter_user.rs`
+- **`AlterUserStatement`** - Found in: `alter_user.rs`
+- **`AlterView`** - Found in: `mod.rs`
+- **`AlterViewOperation`** - Found in: `mod.rs`
+- **`AnalyzeTarget`** - Found in: `explain_analyze_stream_job.rs`
+- **`AppendOnly`** - Found in: `create_sink.rs`
+- **`Array`** - Found in: `describe.rs`
+- **`ArrowDataType`** - Found in: `create_sink.rs`
+- **`AsQuery`** - Found in: `create_table.rs`, `create_sink.rs`, `extended_handle.rs`
+- **`AsReport`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `alter_parallelism.rs`, `explain.rs` (and 3 more)
+- **`AssociatedSourceId`** - Found in: `create_table.rs`
+- **`AssociatedTableId`** - Found in: `create_table.rs`
+- **`Ast`** - Found in: `create_table.rs`
+- **`AstDataType`** - Found in: `create_table.rs`, `create_aggregate.rs`
+- **`AstOption`** - Found in: `mod.rs`
+- **`AstString`** - Found in: `create_source.rs`
+- **`AuthInfo`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`AvroParserConfig`** - Found in: `create_source.rs`
+- **`AwsAuth`** - Found in: `create_table.rs`, `create_source.rs`
+- **`AzblobSink`** - Found in: `create_sink.rs`
+- **`access_key_id`** - Found in: `create_table.rs`, `create_source.rs`
+- **`access_mode`** - Found in: `transaction.rs`
+- **`action_with_opts`** - Found in: `handle_privilege.rs`, `create_user.rs`
+- **`actor_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`actor_ids`** - Found in: `describe.rs`, `explain_analyze_stream_job.rs`
+- **`adaptive_parallelism`** - Found in: `alter_parallelism.rs`
+- **`add_query_cursor`** - Found in: `declare_cursor.rs`
+- **`add_subscription_cursor`** - Found in: `declare_cursor.rs`
+- **`added_columns`** - Found in: `alter_source_with_sr.rs`
+- **`additional_column`** - Found in: `create_table.rs`, `create_source.rs`
+- **`additional_column_names`** - Found in: `create_source.rs`
+- **`additional_columns`** - Found in: `create_source.rs`, `alter_table_drop_connector.rs`
+- **`adjacency_list`** - Found in: `explain_analyze_stream_job.rs`
+- **`affected_table_change`** - Found in: `drop_sink.rs`
+- **`after`** - Found in: `create_source.rs`
+- **`aggregate`** - Found in: `explain_analyze_stream_job.rs`
+- **`aggregated_stats`** - Found in: `explain_analyze_stream_job.rs`
+- **`all`** - Found in: `create_table.rs`, `handle_privilege.rs`, `create_index.rs`
+- **`all_nodes`** - Found in: `explain_analyze_stream_job.rs`
+- **`all_variables`** - Found in: `variable.rs`
+- **`allow`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`
+- **`allowed_types`** - Found in: `util.rs`
+- **`alter_definition_format_encode`** - Found in: `alter_source_with_sr.rs`
+- **`alter_name`** - Found in: `alter_rename.rs`
+- **`alter_name_request`** - Found in: `alter_rename.rs`
+- **`alter_owner`** - Found in: `mod.rs`, `alter_owner.rs`
+- **`alter_owner_request`** - Found in: `alter_owner.rs`
+- **`alter_parallelism`** - Found in: `alter_parallelism.rs`, `mod.rs`
+- **`alter_prost_user_info`** - Found in: `alter_user.rs`
+- **`alter_rename`** - Found in: `mod.rs`
+- **`alter_rename_prost_user_info`** - Found in: `alter_user.rs`
+- **`alter_resource_group`** - Found in: `create_database.rs`, `mod.rs`, `alter_resource_group.rs`
+- **`alter_secret`** - Found in: `alter_secret.rs`, `mod.rs`
+- **`alter_set_schema`** - Found in: `alter_set_schema.rs`, `mod.rs`
+- **`alter_set_schema_request`** - Found in: `alter_set_schema.rs`
+- **`alter_sink_props`** - Found in: `mod.rs`, `alter_sink_props.rs`
+- **`alter_source`** - Found in: `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`alter_source_column`** - Found in: `mod.rs`
+- **`alter_source_with_sr`** - Found in: `mod.rs`
+- **`alter_streaming_rate_limit`** - Found in: `create_table.rs`, `mod.rs`
+- **`alter_swap_rename`** - Found in: `alter_swap_rename.rs`, `mod.rs`
+- **`alter_swap_rename_request`** - Found in: `alter_swap_rename.rs`
+- **`alter_system`** - Found in: `mod.rs`
+- **`alter_table_column`** - Found in: `create_sink.rs`, `alter_table_with_sr.rs`, `mod.rs`, `drop_sink.rs`
+- **`alter_table_drop_connector`** - Found in: `mod.rs`
+- **`alter_table_with_sr`** - Found in: `mod.rs`
+- **`alter_user`** - Found in: `mod.rs`
+- **`altered_columns`** - Found in: `alter_table_column.rs`, `alter_source_column.rs`
+- **`altered_source`** - Found in: `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`altered_table`** - Found in: `alter_table_column.rs`
+- **`altered_table_name`** - Found in: `alter_rename.rs`
+- **`always_retry_on_network_error`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`and_then`** - Found in: `alter_table_with_sr.rs`, `create_index.rs`
+- **`any`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_user.rs`, `create_table_as.rs` (and 4 more)
+- **`append_only`** - Found in: `create_table.rs`, `create_source.rs`, `explain.rs`, `create_table_as.rs`, `mod.rs` (and 1 more)
+- **`application_name`** - Found in: `variable.rs`
+- **`apply_throttle`** - Found in: `alter_streaming_rate_limit.rs`
+- **`arg_name`** - Found in: `create_sql_function.rs`
+- **`arg_names`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`arg_types`** - Found in: `drop_function.rs`, `handle_privilege.rs`, `create_sql_function.rs`, `create_aggregate.rs`, `alter_set_schema.rs` (and 2 more)
+- **`arrow_schema_iceberg`** - Found in: `create_sink.rs`, `create_source.rs`
+- **`arrow_type`** - Found in: `create_sink.rs`
+- **`as_bytes`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`as_deref`** - Found in: `comment.rs`, `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `handle_privilege.rs` (and 27 more)
+- **`as_function_call`** - Found in: `create_table.rs`
+- **`as_input_ref`** - Found in: `comment.rs`
+- **`as_millis`** - Found in: `show.rs`
+- **`as_mut`** - Found in: `create_table.rs`, `util.rs`
+- **`as_of`** - Found in: `util.rs`
+- **`as_ref`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_with_sr.rs` (and 12 more)
+- **`as_report`** - Found in: `alter_parallelism.rs`, `explain.rs`, `create_mv.rs`, `show.rs`
+- **`as_scalar_ref_impl`** - Found in: `mod.rs`
+- **`as_secs_f64`** - Found in: `query.rs`, `explain_analyze_stream_job.rs`
+- **`as_slice`** - Found in: `comment.rs`, `create_sink.rs`, `query.rs`, `fetch_cursor.rs`
+- **`as_str`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `create_sql_function.rs` (and 9 more)
+- **`as_str_name`** - Found in: `alter_parallelism.rs`, `describe.rs`, `show.rs`, `create_index.rs`, `alter_rename.rs` (and 2 more)
+- **`as_unix_millis`** - Found in: `declare_cursor.rs`, `util.rs`
+- **`ascending`** - Found in: `create_table.rs`
+- **`assemble_materialize`** - Found in: `create_index.rs`
+- **`assert_debug_eq`** - Found in: `create_source.rs`, `alter_source_column.rs`, `show.rs`
+- **`assert_eq`** - Found in: `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs`, `create_user.rs` (and 10 more)
+- **`associated_source_id`** - Found in: `create_table.rs`, `alter_table_drop_connector.rs`, `alter_streaming_rate_limit.rs`, `drop_table.rs`
+- **`associated_table_id`** - Found in: `create_source.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`, `show.rs`, `alter_rename.rs`
+- **`ast_engine`** - Found in: `create_table.rs`, `create_table_as.rs`
+- **`at_most_one`** - Found in: `alter_table_column.rs`
+- **`auth_context`** - Found in: `alter_table_drop_connector.rs`, `alter_resource_group.rs`
+- **`auth_info`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`available_privilege_actions`** - Found in: `handle_privilege.rs`
+
+### B
+
+- **`Base64`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`BaseTable`** - Found in: `describe.rs`, `show.rs`
+- **`BatchPlanFragmenter`** - Found in: `query.rs`, `explain.rs`
+- **`BatchPlanFragmenterResult`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`BatchQueryPlanResult`** - Found in: `query.rs`, `create_view.rs`
+- **`BindError`** - Found in: `comment.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs` (and 2 more)
+- **`BindErrorRoot`** - Found in: `create_sql_function.rs`
+- **`Bool`** - Found in: `util.rs`
+- **`Boolean`** - Found in: `create_source.rs`
+- **`BoundCreateView`** - Found in: `query.rs`
+- **`BoundQuery`** - Found in: `create_mv.rs`
+- **`BoundResult`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`BoundSetExpr`** - Found in: `create_mv.rs`
+- **`BoundStatement`** - Found in: `query.rs`, `create_table_as.rs`, `fetch_cursor.rs`
+- **`BoxStream`** - Found in: `mod.rs`
+- **`BoxedError`** - Found in: `util.rs`, `mod.rs`
+- **`Bucket`** - Found in: `create_sink.rs`
+- **`BytesMut`** - Found in: `util.rs`
+- **`backfill_order`** - Found in: `create_mv.rs`
+- **`backfill_order_strategy`** - Found in: `explain.rs`, `create_mv.rs`
+- **`bad_drop_error`** - Found in: `drop_index.rs`, `drop_source.rs`, `drop_table.rs`, `drop_mv.rs`
+- **`bail_bind_error`** - Found in: `create_table.rs`
+- **`bail_not_implemented`** - Found in: `create_secret.rs`, `drop_function.rs`, `create_table.rs`, `query.rs`, `create_source.rs` (and 14 more)
+- **`barrier_interval_ms`** - Found in: `alter_system.rs`
+- **`batch_parallelism`** - Found in: `query.rs`, `explain.rs`
+- **`batch_plan`** - Found in: `query.rs`
+- **`batch_plan_fragmenter`** - Found in: `explain.rs`
+- **`batch_plan_fragmenter_fmt`** - Found in: `explain.rs`
+- **`batch_query_epoch`** - Found in: `query.rs`
+- **`binary_format`** - Found in: `util.rs`
+- **`bind`** - Found in: `query.rs`, `create_table_as.rs`
+- **`bind_all_columns`** - Found in: `create_source.rs`
+- **`bind_cdc_table_schema`** - Found in: `create_table.rs`
+- **`bind_cdc_table_schema_externally`** - Found in: `create_table.rs`
+- **`bind_column`** - Found in: `comment.rs`
+- **`bind_columns_from_source`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`bind_columns_to_context`** - Found in: `comment.rs`, `create_table.rs`, `create_source.rs`
+- **`bind_connector_props`** - Found in: `create_table.rs`, `create_source.rs`
+- **`bind_create_source_or_table_with_connector`** - Found in: `create_table.rs`, `create_source.rs`
+- **`bind_data_type`** - Found in: `drop_function.rs`, `create_table.rs`, `handle_privilege.rs`, `create_source.rs`, `create_sql_function.rs` (and 4 more)
+- **`bind_expr`** - Found in: `create_table.rs`, `create_source.rs`, `create_sql_function.rs`, `create_index.rs`
+- **`bind_fetch_cursor`** - Found in: `fetch_cursor.rs`
+- **`bind_parameter`** - Found in: `extended_handle.rs`
+- **`bind_pk_and_row_id_on_relation`** - Found in: `create_table.rs`, `create_source.rs`
+- **`bind_project`** - Found in: `create_mv.rs`
+- **`bind_query`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`bind_relation`** - Found in: `explain_analyze_stream_job.rs`
+- **`bind_relation_by_name`** - Found in: `describe.rs`, `show.rs`
+- **`bind_result`** - Found in: `query.rs`
+- **`bind_sink_by_name`** - Found in: `describe.rs`, `show.rs`
+- **`bind_sink_format_desc`** - Found in: `create_sink.rs`
+- **`bind_source_pk`** - Found in: `create_source.rs`
+- **`bind_source_watermark`** - Found in: `create_table.rs`, `create_source.rs`
+- **`bind_sql_column_constraints`** - Found in: `create_table.rs`, `create_source.rs`
+- **`bind_sql_columns`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_column.rs`
+- **`bind_sql_pk_names`** - Found in: `create_table.rs`, `create_source.rs`
+- **`bind_table`** - Found in: `comment.rs`, `create_index.rs`
+- **`bind_table_constraints`** - Found in: `create_table.rs`, `create_source.rs`
+- **`bind_view_by_name`** - Found in: `describe.rs`, `show.rs`
+- **`bind_webhook_info`** - Found in: `create_table.rs`
+- **`body`** - Found in: `create_sql_function.rs`
+- **`bound_column`** - Found in: `alter_source_column.rs`
+- **`bound_query`** - Found in: `create_mv.rs`
+- **`bound_result`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`boxed`** - Found in: `mod.rs`
+- **`build_additional_column_desc`** - Found in: `create_source.rs`
+- **`build_cdc_table_id`** - Found in: `create_table.rs`
+- **`build_fetch_cursor_response`** - Found in: `fetch_cursor.rs`
+- **`build_graph`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `explain.rs`, `create_table_as.rs` (and 1 more)
+- **`build_graph_with_strategy`** - Found in: `create_mv.rs`
+- **`build_index_item`** - Found in: `create_index.rs`
+- **`build_oauth_info`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`builder`** - Found in: `create_secret.rs`, `drop_function.rs`, `drop_database.rs`, `drop_view.rs`, `query.rs` (and 27 more)
+
+### C
+
+- **`CancelJobs`** - Found in: `mod.rs`
+- **`CancelRow`** - Found in: `cancel_job.rs`
+- **`CatalogError`** - Found in: `drop_function.rs`, `declare_cursor.rs`, `handle_privilege.rs`, `create_source.rs`, `alter_parallelism.rs` (and 12 more)
+- **`CatalogReadGuard`** - Found in: `show.rs`
+- **`CdcAutoSchemaChange`** - Found in: `create_source.rs`
+- **`CdcScanOptions`** - Found in: `create_table.rs`
+- **`CdcTable`** - Found in: `mod.rs`, `alter_streaming_rate_limit.rs`
+- **`CdcTableDesc`** - Found in: `create_table.rs`
+- **`CdcTableInfo`** - Found in: `create_table.rs`
+- **`CdcTableSchemaMap`** - Found in: `create_table.rs`
+- **`ChangeColumn`** - Found in: `mod.rs`
+- **`ChangeCredential`** - Found in: `alter_secret.rs`
+- **`ChangeOwner`** - Found in: `mod.rs`
+- **`Char`** - Found in: `create_table.rs`
+- **`CloseCursor`** - Found in: `mod.rs`
+- **`CloseCursorStatement`** - Found in: `close_cursor.rs`
+- **`ColIndexMapping`** - Found in: `alter_table_column.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`ColumnCatalog`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_table_as.rs`, `describe.rs` (and 3 more)
+- **`ColumnCatelog`** - Found in: `create_table_as.rs`
+- **`ColumnDef`** - Found in: `create_table.rs`, `create_source.rs`, `create_table_as.rs`, `alter_table_drop_connector.rs`
+- **`ColumnDesc`** - Found in: `create_table.rs`, `create_source.rs`, `create_table_as.rs`, `describe.rs`, `show.rs`
+- **`ColumnDescVersion`** - Found in: `create_table.rs`
+- **`ColumnId`** - Found in: `create_table.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_with_sr.rs`
+- **`ColumnIdGenerator`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_table_as.rs`, `alter_table_column.rs`
+- **`ColumnOption`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_column.rs`
+- **`ColumnOrder`** - Found in: `create_table.rs`, `create_index.rs`
+- **`ColumnType`** - Found in: `create_source.rs`
+- **`CommentObject`** - Found in: `comment.rs`
+- **`CompatibleFormatEncode`** - Found in: `create_table.rs`, `util.rs`, `alter_source_with_sr.rs`
+- **`ConfigEntry`** - Found in: `variable.rs`
+- **`ConfigReporter`** - Found in: `variable.rs`
+- **`ConflictBehavior`** - Found in: `create_table.rs`
+- **`ConnectionId`** - Found in: `create_sink.rs`, `handle_privilege.rs`, `alter_set_schema.rs`, `alter_owner.rs`
+- **`ConnectionInfo`** - Found in: `create_table.rs`
+- **`ConnectionParams`** - Found in: `create_table.rs`, `show.rs`, `create_connection.rs`
+- **`ConnectionRefValue`** - Found in: `create_table.rs`
+- **`ConnectionType`** - Found in: `create_table.rs`, `create_connection.rs`
+- **`Connections`** - Found in: `handle_privilege.rs`
+- **`ConnectorProperties`** - Found in: `create_source.rs`, `drop_table.rs`
+- **`ConstEvalRewriter`** - Found in: `create_index.rs`
+- **`CreateAggregate`** - Found in: `mod.rs`
+- **`CreateConnection`** - Found in: `mod.rs`
+- **`CreateConnectionStatement`** - Found in: `mod.rs`, `create_connection.rs`
+- **`CreateDatabase`** - Found in: `mod.rs`
+- **`CreateDb`** - Found in: `alter_user.rs`
+- **`CreateFunction`** - Found in: `mod.rs`
+- **`CreateFunctionBody`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`CreateFunctionReturns`** - Found in: `create_sql_function.rs`, `create_function.rs`
+- **`CreateFunctionUsing`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`CreateFunctionWithOptions`** - Found in: `create_function.rs`
+- **`CreateIndex`** - Found in: `explain.rs`, `mod.rs`
+- **`CreateOptions`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`CreateSchema`** - Found in: `mod.rs`
+- **`CreateSecret`** - Found in: `mod.rs`
+- **`CreateSecretStatement`** - Found in: `create_secret.rs`
+- **`CreateSharedSource`** - Found in: `create_source.rs`
+- **`CreateSink`** - Found in: `create_table.rs`, `create_sink.rs`, `explain.rs`, `mod.rs`, `extended_handle.rs`
+- **`CreateSinkStatement`** - Found in: `create_table.rs`, `create_sink.rs`, `mod.rs`
+- **`CreateSource`** - Found in: `mod.rs`, `alter_source_with_sr.rs`
+- **`CreateSourceStatement`** - Found in: `create_table.rs`, `create_source.rs`, `mod.rs`, `alter_source_with_sr.rs`
+- **`CreateSourceType`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`CreateSubscription`** - Found in: `explain.rs`, `mod.rs`
+- **`CreateSubscriptionStatement`** - Found in: `mod.rs`, `create_subscription.rs`
+- **`CreateTable`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_table_with_sr.rs`, `explain.rs`, `mod.rs` (and 4 more)
+- **`CreateTableInfo`** - Found in: `create_table.rs`
+- **`CreateTableProps`** - Found in: `create_table.rs`, `create_table_as.rs`
+- **`CreateUser`** - Found in: `create_user.rs`, `mod.rs`, `alter_user.rs`
+- **`CreateUserStatement`** - Found in: `create_user.rs`
+- **`CreateView`** - Found in: `query.rs`, `explain.rs`, `mod.rs`, `extended_handle.rs`
+- **`CreatingJobIds`** - Found in: `cancel_job.rs`, `drop_mv.rs`
+- **`CreatingStreamingJobInfo`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_subscription.rs`, `create_index.rs`
+- **`CursorDataChunkStream`** - Found in: `declare_cursor.rs`
+- **`callback`** - Found in: `query.rs`
+- **`can_create_db`** - Found in: `create_user.rs`, `create_database.rs`, `alter_rename.rs`, `alter_user.rs`
+- **`can_create_user`** - Found in: `create_user.rs`, `drop_user.rs`, `alter_user.rs`
+- **`can_dml`** - Found in: `create_sink.rs`
+- **`can_login`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`can_timeout_cancel`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`cancel_creating_jobs`** - Found in: `cancel_job.rs`, `drop_mv.rs`
+- **`cancel_creating_jobs_in_session`** - Found in: `kill_process.rs`
+- **`cancel_creating_jobs_request`** - Found in: `cancel_job.rs`, `drop_mv.rs`
+- **`cancel_job`** - Found in: `mod.rs`
+- **`cancel_queries_in_session`** - Found in: `kill_process.rs`
+- **`canceled_jobs`** - Found in: `cancel_job.rs`, `drop_mv.rs`
+- **`captures`** - Found in: `alter_table_with_sr.rs`
+- **`cast_assign`** - Found in: `create_table.rs`
+- **`catalog`** - Found in: `create_sql_function.rs`
+- **`catalog_reader`** - Found in: `drop_function.rs`, `drop_database.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs` (and 36 more)
+- **`catalog_service`** - Found in: `show.rs`
+- **`catalog_uri`** - Found in: `create_table.rs`
+- **`catalog_writer`** - Found in: `create_secret.rs`, `comment.rs`, `drop_function.rs`, `drop_database.rs`, `create_table.rs` (and 35 more)
+- **`cdc_source_wait_streaming_start_timeout`** - Found in: `create_source.rs`
+- **`cdc_table`** - Found in: `create_table.rs`
+- **`cdc_table_desc`** - Found in: `create_table.rs`
+- **`cdc_table_id`** - Found in: `create_table.rs`
+- **`cdc_table_info`** - Found in: `create_table.rs`, `explain.rs`, `mod.rs`, `alter_table_drop_connector.rs`
+- **`cdc_with_options`** - Found in: `create_table.rs`
+- **`cfg`** - Found in: `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs`, `handle_privilege.rs` (and 18 more)
+- **`chain`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_index.rs`
+- **`change_self_password`** - Found in: `alter_user.rs`
+- **`changed_props`** - Found in: `mod.rs`, `alter_sink_props.rs`
+- **`changed_secret_refs`** - Found in: `alter_sink_props.rs`
+- **`check`** - Found in: `create_sql_function.rs`
+- **`check_and_add_timestamp_column`** - Found in: `create_source.rs`
+- **`check_available`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_secret.rs` (and 4 more)
+- **`check_ban_ddl_for_iceberg_engine_table`** - Found in: `mod.rs`
+- **`check_cluster_limits`** - Found in: `create_table.rs`, `create_sink.rs`, `create_mv.rs`
+- **`check_column_name_not_reserved`** - Found in: `create_table.rs`, `create_mv.rs`
+- **`check_connection_name_duplicated`** - Found in: `alter_set_schema.rs`, `create_connection.rs`
+- **`check_connector_match_connection_type`** - Found in: `create_sink.rs`, `create_source.rs`, `util.rs`
+- **`check_create_table_with_source`** - Found in: `create_table.rs`
+- **`check_cursor_unix_millis`** - Found in: `declare_cursor.rs`
+- **`check_format_encode`** - Found in: `create_source.rs`, `alter_source_with_sr.rs`
+- **`check_function_name_duplicated`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `alter_set_schema.rs`, `create_function.rs`
+- **`check_generated_column_constraints`** - Found in: `create_table.rs`
+- **`check_items`** - Found in: `privilege.rs`
+- **`check_nexmark_schema`** - Found in: `create_source.rs`
+- **`check_no_alter_sys`** - Found in: `alter_system.rs`
+- **`check_privilege_for_drop_alter`** - Found in: `drop_function.rs`, `drop_view.rs`, `privilege.rs`, `alter_parallelism.rs`, `drop_secret.rs` (and 16 more)
+- **`check_privilege_for_drop_alter_db_schema`** - Found in: `drop_database.rs`, `privilege.rs`, `alter_owner.rs`, `drop_schema.rs`, `alter_rename.rs`
+- **`check_privilege_type`** - Found in: `handle_privilege.rs`
+- **`check_privileges`** - Found in: `privilege.rs`, `create_schema.rs`, `use_db.rs`
+- **`check_relation_name_duplicated`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_table_as.rs`, `alter_set_schema.rs` (and 4 more)
+- **`check_schema_create_privilege`** - Found in: `alter_owner.rs`
+- **`check_secret_name_duplicated`** - Found in: `create_secret.rs`
+- **`check_swap_rename_privilege`** - Found in: `alter_swap_rename.rs`
+- **`checking`** - Found in: `create_source.rs`
+- **`checkpoint_frequency`** - Found in: `alter_system.rs`
+- **`child_prefix`** - Found in: `explain_analyze_stream_job.rs`
+- **`chunk_data_types`** - Found in: `util.rs`
+- **`chunk_result`** - Found in: `util.rs`
+- **`chunk_stream`** - Found in: `declare_cursor.rs`, `util.rs`
+- **`city_type`** - Found in: `create_source.rs`, `create_mv.rs`
+- **`clear`** - Found in: `alter_table_column.rs`
+- **`clear_cancel_query_flag`** - Found in: `mod.rs`, `extended_handle.rs`
+- **`client_pool`** - Found in: `explain_analyze_stream_job.rs`
+- **`clone`** - Found in: `create_secret.rs`, `comment.rs`, `declare_cursor.rs`, `drop_database.rs`, `create_table.rs` (and 46 more)
+- **`clone_from`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`cloned`** - Found in: `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_user.rs` (and 7 more)
+- **`close_cursor`** - Found in: `mod.rs`
+- **`col_a`** - Found in: `alter_source_with_sr.rs`
+- **`col_alias`** - Found in: `alter_table_drop_connector.rs`
+- **`col_b`** - Found in: `alter_source_with_sr.rs`
+- **`col_data_type`** - Found in: `create_source.rs`
+- **`col_def`** - Found in: `alter_table_drop_connector.rs`
+- **`col_defs`** - Found in: `create_source.rs`
+- **`col_defs_from_sql`** - Found in: `create_source.rs`
+- **`col_from_source`** - Found in: `create_source.rs`
+- **`col_id`** - Found in: `create_source.rs`
+- **`col_id_gen`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_table_as.rs`, `alter_table_column.rs`
+- **`col_index_mapping`** - Found in: `alter_table_with_sr.rs`, `alter_table_column.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`, `alter_table_drop_connector.rs`
+- **`col_name`** - Found in: `create_source.rs`, `alter_table_drop_connector.rs`
+- **`col_names`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_index.rs`
+- **`collapsible_else_if`** - Found in: `create_sink.rs`, `create_source.rs`
+- **`collect`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `handle_privilege.rs`, `create_source.rs` (and 16 more)
+- **`collect_input_refs`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`collect_vec`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs`, `util.rs` (and 6 more)
+- **`collect_with`** - Found in: `create_sink.rs`, `query.rs`, `create_mv.rs`
+- **`cols_from_source`** - Found in: `create_source.rs`
+- **`cols_from_sql`** - Found in: `create_source.rs`
+- **`column`** - Found in: `create_source.rs`
+- **`column_alias`** - Found in: `alter_table_drop_connector.rs`
+- **`column_catalogs`** - Found in: `create_table.rs`, `create_source.rs`, `show.rs`
+- **`column_def`** - Found in: `create_table.rs`, `alter_table_column.rs`, `alter_source_column.rs`
+- **`column_defs`** - Found in: `create_table.rs`, `create_table_as.rs`
+- **`column_desc`** - Found in: `create_table.rs`, `create_source.rs`, `create_table_as.rs`, `describe.rs`, `alter_source_column.rs` (and 3 more)
+- **`column_descs`** - Found in: `create_table.rs`
+- **`column_id`** - Found in: `create_table.rs`, `describe.rs`, `alter_table_column.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`column_index`** - Found in: `comment.rs`, `describe.rs`, `create_index.rs`
+- **`column_index_mapping`** - Found in: `alter_table_column.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`column_name`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`column_type`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_column.rs`, `alter_table_drop_connector.rs`
+- **`column_types`** - Found in: `query.rs`, `util.rs`
+- **`columns`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_column.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`columns_a`** - Found in: `alter_source_with_sr.rs`
+- **`columns_b`** - Found in: `alter_source_with_sr.rs`
+- **`columns_defs`** - Found in: `create_table.rs`
+- **`columns_exist`** - Found in: `create_source.rs`
+- **`columns_from_resolve_source`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`columns_from_sql`** - Found in: `create_source.rs`
+- **`columns_minus`** - Found in: `alter_source_with_sr.rs`
+- **`columns_without_rw_timestamp`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`comment_on`** - Found in: `comment.rs`
+- **`commit_checkpoint_interval`** - Found in: `create_table.rs`
+- **`compatibility`** - Found in: `create_source.rs`
+- **`compatible_encodes`** - Found in: `create_sink.rs`
+- **`compatible_formats`** - Found in: `create_sink.rs`
+- **`completed_query_counter`** - Found in: `query.rs`
+- **`compressed_binary`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`compute_client`** - Found in: `explain_analyze_stream_job.rs`
+- **`concat`** - Found in: `describe.rs`
+- **`config`** - Found in: `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `query.rs`, `handle_privilege.rs` (and 29 more)
+- **`config_reader`** - Found in: `variable.rs`, `transaction.rs`
+- **`conflict_behavior`** - Found in: `create_table.rs`
+- **`conn_name`** - Found in: `handle_privilege.rs`
+- **`connect`** - Found in: `create_table.rs`, `create_mv.rs`
+- **`connect_properties`** - Found in: `create_table.rs`
+- **`connection_catalog`** - Found in: `create_table.rs`
+- **`connection_id`** - Found in: `create_sink.rs`, `create_source.rs`, `drop_connection.rs`
+- **`connection_name`** - Found in: `create_table.rs`, `drop_connection.rs`, `create_connection.rs`
+- **`connection_params`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `util.rs`, `create_connection.rs`
+- **`connection_ref`** - Found in: `create_table.rs`, `create_connection.rs`
+- **`connection_refs`** - Found in: `create_table.rs`, `create_table_as.rs`, `create_view.rs`
+- **`connection_type`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `util.rs`, `create_connection.rs`
+- **`connection_type_flag`** - Found in: `create_sink.rs`
+- **`connection_type_to_connector`** - Found in: `util.rs`
+- **`connector_common`** - Found in: `create_connection.rs`
+- **`connector_conn_ref`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_sink_props.rs`
+- **`connector_name`** - Found in: `alter_table_drop_connector.rs`
+- **`const`** - Found in: `create_sql_function.rs`
+- **`const_eval`** - Found in: `create_index.rs`
+- **`consume_aws_config_from_options`** - Found in: `create_source.rs`
+- **`consume_string_from_options`** - Found in: `create_source.rs`
+- **`contains`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_sql_function.rs`, `util.rs` (and 3 more)
+- **`contains_key`** - Found in: `create_table.rs`, `create_source.rs`
+- **`contains_param`** - Found in: `alter_system.rs`
+- **`context`** - Found in: `create_table.rs`, `alter_table_with_sr.rs`, `variable.rs`, `create_aggregate.rs`, `util.rs` (and 2 more)
+- **`convention`** - Found in: `explain.rs`
+- **`convert_args`** - Found in: `create_sink.rs`, `create_source.rs`
+- **`convert_interval_to_u64_seconds`** - Found in: `util.rs`
+- **`convert_logstore_u64_to_unix_millis`** - Found in: `util.rs`
+- **`convert_unix_millis_to_logstore_u64`** - Found in: `declare_cursor.rs`, `util.rs`
+- **`copied`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `alter_table_column.rs`, `drop_sink.rs` (and 1 more)
+- **`count`** - Found in: `create_mv.rs`
+- **`create`** - Found in: `create_table.rs`, `create_index.rs`
+- **`create_aggregate`** - Found in: `mod.rs`
+- **`create_catalog`** - Found in: `drop_table.rs`
+- **`create_cdc_source_job`** - Found in: `create_source.rs`
+- **`create_chunk_stream_for_cursor`** - Found in: `declare_cursor.rs`
+- **`create_compaction_group_for_mv`** - Found in: `create_mv.rs`
+- **`create_connection`** - Found in: `mod.rs`, `show.rs`, `create_connection.rs`
+- **`create_connection_payload`** - Found in: `create_connection.rs`
+- **`create_connection_request`** - Found in: `create_connection.rs`
+- **`create_database`** - Found in: `create_database.rs`, `mod.rs`
+- **`create_fn`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`create_function`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `mod.rs`, `create_function.rs`
+- **`create_iceberg_engine_table`** - Found in: `create_table.rs`
+- **`create_index`** - Found in: `explain.rs`, `mod.rs`, `create_index.rs`
+- **`create_materialized_view`** - Found in: `create_mv.rs`
+- **`create_mock_udf_context`** - Found in: `create_sql_function.rs`
+- **`create_mv`** - Found in: `create_sink.rs`, `query.rs`, `explain.rs`, `mod.rs`
+- **`create_proto_file`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`create_schema`** - Found in: `create_schema.rs`, `mod.rs`
+- **`create_secret`** - Found in: `create_secret.rs`, `alter_secret.rs`, `mod.rs`
+- **`create_sink`** - Found in: `create_table.rs`, `create_sink.rs`, `explain.rs`, `mod.rs`, `alter_table_column.rs` (and 1 more)
+- **`create_sink_stmt`** - Found in: `create_table.rs`
+- **`create_source`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `mod.rs` (and 4 more)
+- **`create_source_stmt`** - Found in: `create_table.rs`
+- **`create_source_type`** - Found in: `create_source.rs`
+- **`create_sql`** - Found in: `show.rs`
+- **`create_sql_ast`** - Found in: `alter_table_with_sr.rs`, `alter_table_column.rs`, `alter_source_with_sr.rs`
+- **`create_sql_ast_purified`** - Found in: `create_sink.rs`, `alter_table_with_sr.rs`, `alter_table_column.rs`, `alter_source_with_sr.rs`, `alter_table_drop_connector.rs`
+- **`create_sql_function`** - Found in: `mod.rs`
+- **`create_sql_purified`** - Found in: `alter_source_with_sr.rs`, `show.rs`
+- **`create_stream`** - Found in: `query.rs`
+- **`create_stream_for_cursor_stmt`** - Found in: `declare_cursor.rs`
+- **`create_subscription`** - Found in: `mod.rs`, `create_subscription.rs`
+- **`create_subscription_catalog`** - Found in: `create_subscription.rs`
+- **`create_table`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `explain.rs`, `create_table_as.rs` (and 3 more)
+- **`create_table_as`** - Found in: `mod.rs`
+- **`create_table_if_not_exists`** - Found in: `create_table.rs`, `create_sink.rs`
+- **`create_temporary_source`** - Found in: `create_source.rs`
+- **`create_type`** - Found in: `mod.rs`
+- **`create_user`** - Found in: `create_user.rs`, `mod.rs`
+- **`create_view`** - Found in: `mod.rs`, `create_view.rs`
+- **`created_at_cluster_version`** - Found in: `create_source.rs`, `create_subscription.rs`, `create_index.rs`
+- **`created_at_epoch`** - Found in: `declare_cursor.rs`, `create_source.rs`, `create_subscription.rs`, `create_index.rs`
+- **`creating_streaming_job_tracker`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_subscription.rs`, `create_index.rs`
+- **`ctx`** - Found in: `create_sink.rs`, `explain.rs`, `create_mv.rs`, `create_index.rs`
+- **`current_schema`** - Found in: `create_sink.rs`
+- **`current_user`** - Found in: `drop_user.rs`, `show.rs`
+- **`cursor_manager`** - Found in: `declare_cursor.rs`, `explain.rs`, `close_cursor.rs`, `fetch_cursor.rs`, `show.rs`
+- **`cursor_metrics`** - Found in: `declare_cursor.rs`
+- **`cursor_name`** - Found in: `declare_cursor.rs`, `query.rs`, `explain.rs`, `close_cursor.rs`, `fetch_cursor.rs` (and 1 more)
+
+### D
+
+- **`DataChunk`** - Found in: `util.rs`
+- **`DataChunkToRowSetAdapter`** - Found in: `query.rs`, `util.rs`, `mod.rs`
+- **`DataType`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs`, `create_sql_function.rs` (and 10 more)
+- **`DataTypeToAst`** - Found in: `alter_table_drop_connector.rs`
+- **`DatabaseId`** - Found in: `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_user.rs`, `drop_secret.rs` (and 5 more)
+- **`Databases`** - Found in: `handle_privilege.rs`
+- **`DatumToProtoExt`** - Found in: `create_table.rs`
+- **`DebeziumAvroParserConfig`** - Found in: `create_source.rs`
+- **`DebeziumMongo`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`DebeziumMongoJson`** - Found in: `create_source.rs`
+- **`DeclareCursor`** - Found in: `declare_cursor.rs`, `query.rs`, `mod.rs`, `extended_handle.rs`
+- **`DeclareCursorStatement`** - Found in: `declare_cursor.rs`
+- **`DefaultColumn`** - Found in: `create_table.rs`
+- **`DefaultColumnDesc`** - Found in: `create_table.rs`
+- **`DefaultValue`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`DefaultValueInternal`** - Found in: `create_table.rs`
+- **`Deprecated`** - Found in: `create_connection.rs`
+- **`DescribeFragment`** - Found in: `mod.rs`
+- **`DescribeKind`** - Found in: `describe.rs`, `mod.rs`
+- **`Discard`** - Found in: `mod.rs`
+- **`DispatchMetrics`** - Found in: `explain_analyze_stream_job.rs`
+- **`DistSql`** - Found in: `explain.rs`
+- **`DistributedDataChunk`** - Found in: `declare_cursor.rs`
+- **`DistributedQuery`** - Found in: `query.rs`, `mod.rs`
+- **`DistributedQueryStream`** - Found in: `query.rs`, `mod.rs`
+- **`DoUpdateIfNotNull`** - Found in: `create_table.rs`
+- **`DoubleDollarDef`** - Found in: `create_sql_function.rs`
+- **`DoubleQuotedString`** - Found in: `create_secret.rs`, `variable.rs`
+- **`Drop`** - Found in: `mod.rs`
+- **`DropAggregate`** - Found in: `mod.rs`
+- **`DropColumn`** - Found in: `mod.rs`, `alter_table_column.rs`
+- **`DropConnector`** - Found in: `mod.rs`
+- **`DropConstraint`** - Found in: `mod.rs`
+- **`DropFunction`** - Found in: `mod.rs`
+- **`DropMode`** - Found in: `mod.rs`
+- **`DropStatement`** - Found in: `mod.rs`
+- **`Duplicated`** - Found in: `create_database.rs`
+- **`data_type`** - Found in: `drop_function.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `handle_privilege.rs` (and 14 more)
+- **`data_types`** - Found in: `util.rs`
+- **`database`** - Found in: `create_secret.rs`, `comment.rs`, `drop_function.rs`, `declare_cursor.rs`, `drop_database.rs` (and 42 more)
+- **`database_id`** - Found in: `create_secret.rs`, `comment.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs` (and 14 more)
+- **`database_name`** - Found in: `drop_database.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_schema.rs`, `create_database.rs` (and 3 more)
+- **`database_owner`** - Found in: `create_database.rs`
+- **`db_id`** - Found in: `create_schema.rs`, `alter_rename.rs`
+- **`db_name`** - Found in: `create_secret.rs`, `drop_function.rs`, `declare_cursor.rs`, `create_table.rs`, `drop_view.rs` (and 34 more)
+- **`db_owner`** - Found in: `create_schema.rs`
+- **`db_schema`** - Found in: `privilege.rs`
+- **`ddl_service`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_swap_rename.rs`, `create_table_as.rs`, `alter_set_schema.rs` (and 6 more)
+- **`dead_code`** - Found in: `explain_analyze_stream_job.rs`
+- **`debezium_cdc_source_cols`** - Found in: `create_source.rs`
+- **`debug_assert`** - Found in: `create_table.rs`, `create_sql_function.rs`, `util.rs`
+- **`debug_assert_column_ids_distinct`** - Found in: `create_source.rs`
+- **`debug_assertions`** - Found in: `util.rs`
+- **`declare_cursor`** - Found in: `declare_cursor.rs`, `query.rs`, `mod.rs`
+- **`decode`** - Found in: `create_table.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`decouple_checkpoint_log_sink`** - Found in: `create_table.rs`, `alter_table_drop_connector.rs`
+- **`default`** - Found in: `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs`, `handle_privilege.rs` (and 20 more)
+- **`default_col_expr`** - Found in: `create_sink.rs`
+- **`default_column_exprs`** - Found in: `create_sink.rs`
+- **`default_partition_spec`** - Found in: `create_sink.rs`
+- **`default_partition_type`** - Found in: `create_sink.rs`
+- **`defined_source`** - Found in: `create_table.rs`
+- **`definition`** - Found in: `create_sql_function.rs`
+- **`dependent_relations`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_mv.rs`, `create_view.rs` (and 3 more)
+- **`dependent_table_id`** - Found in: `declare_cursor.rs`, `create_subscription.rs`
+- **`dependent_udfs`** - Found in: `create_sink.rs`, `query.rs`, `create_mv.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`deref_secrets`** - Found in: `create_connection.rs`
+- **`derive`** - Found in: `create_table.rs`, `query.rs`, `privilege.rs`, `cancel_job.rs`, `create_source.rs` (and 7 more)
+- **`derive_default_column_project_for_sink`** - Found in: `create_sink.rs`
+- **`derive_output_exprs_from_generated_columns`** - Found in: `create_sink.rs`
+- **`derive_sink_to_table_expr`** - Found in: `create_sink.rs`
+- **`derive_with_options_for_cdc_table`** - Found in: `create_table.rs`
+- **`determine_query_mode`** - Found in: `query.rs`
+- **`dimension`** - Found in: `util.rs`
+- **`direct_sink`** - Found in: `create_sink.rs`
+- **`dispatch_fragment_ids`** - Found in: `explain_analyze_stream_job.rs`
+- **`dispatch_fragment_output_blocking_duration_ns`** - Found in: `explain_analyze_stream_job.rs`
+- **`dispatch_fragment_output_row_count`** - Found in: `explain_analyze_stream_job.rs`
+- **`dispatch_metrics`** - Found in: `explain_analyze_stream_job.rs`
+- **`dispatch_stats`** - Found in: `explain_analyze_stream_job.rs`
+- **`dispatcher_fragment_ids`** - Found in: `explain_analyze_stream_job.rs`
+- **`display`** - Found in: `describe.rs`, `show.rs`
+- **`display_comma_separated`** - Found in: `describe.rs`, `show.rs`
+- **`display_elems`** - Found in: `describe.rs`
+- **`dist_columns`** - Found in: `describe.rs`
+- **`dist_type`** - Found in: `describe.rs`
+- **`distribute_execute`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`distributed_by`** - Found in: `explain.rs`, `mod.rs`, `show.rs`, `create_index.rs`
+- **`distributed_by_columns`** - Found in: `describe.rs`, `show.rs`
+- **`distributed_by_columns_len`** - Found in: `create_index.rs`
+- **`distributed_columns_expr`** - Found in: `create_index.rs`
+- **`distribution_key`** - Found in: `describe.rs`
+- **`distribution_type`** - Found in: `describe.rs`
+- **`dns_entries`** - Found in: `show.rs`
+- **`do_flush`** - Found in: `query.rs`, `flush.rs`
+- **`do_handle_explain`** - Found in: `explain.rs`
+- **`do_recover`** - Found in: `recover.rs`
+- **`do_wait`** - Found in: `wait.rs`
+- **`dollar`** - Found in: `create_sql_function.rs`
+- **`dot_formatted_backfill_order`** - Found in: `explain.rs`
+- **`downstream_backpressure_ratio`** - Found in: `explain_analyze_stream_job.rs`
+- **`downstream_pk_indices`** - Found in: `describe.rs`
+- **`drain`** - Found in: `explain_analyze_stream_job.rs`
+- **`drivers`** - Found in: `transaction.rs`
+- **`drop_connection`** - Found in: `drop_connection.rs`, `mod.rs`
+- **`drop_database`** - Found in: `drop_database.rs`, `mod.rs`
+- **`drop_function`** - Found in: `drop_function.rs`, `mod.rs`
+- **`drop_index`** - Found in: `mod.rs`, `drop_index.rs`
+- **`drop_materialized_view`** - Found in: `drop_mv.rs`
+- **`drop_mode`** - Found in: `mod.rs`
+- **`drop_mv`** - Found in: `mod.rs`
+- **`drop_schema`** - Found in: `mod.rs`, `drop_schema.rs`
+- **`drop_secret`** - Found in: `alter_secret.rs`, `drop_secret.rs`, `mod.rs`
+- **`drop_sink`** - Found in: `mod.rs`, `drop_sink.rs`, `drop_table.rs`
+- **`drop_source`** - Found in: `mod.rs`, `drop_source.rs`, `drop_table.rs`
+- **`drop_subscription`** - Found in: `mod.rs`, `drop_subscription.rs`
+- **`drop_table`** - Found in: `create_table.rs`, `mod.rs`, `drop_table.rs`
+- **`drop_temporary_source`** - Found in: `drop_source.rs`
+- **`drop_user`** - Found in: `mod.rs`, `drop_user.rs`
+- **`drop_view`** - Found in: `drop_view.rs`, `mod.rs`
+- **`dropped_columns`** - Found in: `alter_source_with_sr.rs`
+- **`dst_object_id`** - Found in: `alter_swap_rename.rs`
+- **`duplicated`** - Found in: `create_source.rs`, `create_user.rs`, `create_schema.rs`
+- **`duplicated_name`** - Found in: `create_source.rs`
+- **`duplicates`** - Found in: `create_table.rs`, `create_source.rs`
+- **`duration_secs`** - Found in: `mod.rs`, `explain_analyze_stream_job.rs`
+
+### E
+
+- **`EXPLAIN`** - Found in: `explain.rs`
+- **`EitherOnConflict`** - Found in: `create_table.rs`
+- **`EmitMode`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`EncodeType`** - Found in: `create_source.rs`, `alter_source_with_sr.rs`
+- **`EncryptedPassword`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`EncryptionType`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`Err`** - Found in: `create_secret.rs`, `comment.rs`, `drop_function.rs`, `declare_cursor.rs`, `drop_database.rs` (and 48 more)
+- **`ErrMsgType`** - Found in: `create_sql_function.rs`
+- **`ErrorCode`** - Found in: `create_secret.rs`, `comment.rs`, `drop_function.rs`, `declare_cursor.rs`, `drop_database.rs` (and 40 more)
+- **`EventType`** - Found in: `create_source.rs`
+- **`ExecutionContext`** - Found in: `query.rs`
+- **`ExecutionContextRef`** - Found in: `query.rs`
+- **`ExecutionModeDecider`** - Found in: `query.rs`
+- **`ExecutorId`** - Found in: `explain_analyze_stream_job.rs`
+- **`ExecutorMetrics`** - Found in: `explain_analyze_stream_job.rs`
+- **`ExecutorStats`** - Found in: `explain_analyze_stream_job.rs`
+- **`ExplainAnalyzeStreamJob`** - Found in: `mod.rs`
+- **`ExplainAnalyzeStreamJobOutput`** - Found in: `explain_analyze_stream_job.rs`
+- **`ExplainFormat`** - Found in: `explain.rs`
+- **`ExplainOptions`** - Found in: `create_table.rs`, `create_sink.rs`, `explain.rs`
+- **`ExplainRow`** - Found in: `explain.rs`, `describe.rs`
+- **`ExplainType`** - Found in: `explain.rs`
+- **`ExprImpl`** - Found in: `create_table.rs`, `create_sink.rs`, `create_sql_function.rs`, `alter_table_column.rs`, `create_index.rs`
+- **`ExprNode`** - Found in: `create_index.rs`
+- **`ExprRewriter`** - Found in: `create_table.rs`, `create_index.rs`
+- **`ExprType`** - Found in: `create_table.rs`
+- **`ExternalTableConfig`** - Found in: `create_table.rs`
+- **`ExternalTableImpl`** - Found in: `create_table.rs`
+- **`easy_ext`** - Found in: `util.rs`, `mod.rs`
+- **`elapsed`** - Found in: `query.rs`
+- **`elapsed_millis`** - Found in: `show.rs`
+- **`elasticsearch_opensearch`** - Found in: `util.rs`, `create_connection.rs`
+- **`emit_mode`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `explain.rs`, `mod.rs` (and 1 more)
+- **`emit_on_window_close`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`empty`** - Found in: `explain_analyze_stream_job.rs`
+- **`empty_result`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `drop_function.rs`, `declare_cursor.rs` (and 48 more)
+- **`enable_embedded_javascript_udf`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`enable_embedded_python_udf`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`enable_embedded_wasm_udf`** - Found in: `create_function.rs`
+- **`enable_shared_source`** - Found in: `create_source.rs`
+- **`enable_transaction_metadata`** - Found in: `create_source.rs`
+- **`encode_to_vec`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`encode_type_to_encode`** - Found in: `alter_source_with_sr.rs`
+- **`encrypted_password`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`encrypted_value`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`encryption_type`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`endpoint_id`** - Found in: `show.rs`
+- **`enforce_secret`** - Found in: `create_sink.rs`, `create_source.rs`, `create_connection.rs`
+- **`enforce_secret_connection`** - Found in: `create_connection.rs`
+- **`enforce_secret_sink`** - Found in: `create_sink.rs`
+- **`enforce_secret_source`** - Found in: `create_source.rs`
+- **`ensure_column_options_supported`** - Found in: `create_table.rs`
+- **`ensure_connection_type_allowed`** - Found in: `create_sink.rs`, `create_source.rs`, `util.rs`
+- **`ensure_partition_columns_are_prefix_of_primary_key`** - Found in: `create_table.rs`
+- **`ensure_schema_empty`** - Found in: `drop_schema.rs`
+- **`entry`** - Found in: `create_sink.rs`, `create_source.rs`, `explain_analyze_stream_job.rs`
+- **`enum_variant_names`** - Found in: `extended_handle.rs`
+- **`enumerate`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_sql_function.rs`, `create_table_as.rs` (and 5 more)
+- **`env`** - Found in: `wait.rs`, `drop_function.rs`, `declare_cursor.rs`, `drop_database.rs`, `create_table.rs` (and 50 more)
+- **`epoch_in_micros`** - Found in: `util.rs`
+- **`eq_ignore_ascii_case`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_parallelism.rs`, `variable.rs`, `mod.rs` (and 1 more)
+- **`equals_datatype`** - Found in: `util.rs`
+- **`err_msg`** - Found in: `show.rs`
+- **`err_msg_type`** - Found in: `create_sql_function.rs`
+- **`escape`** - Found in: `create_sql_function.rs`
+- **`exactly_one`** - Found in: `describe.rs`
+- **`execute`** - Found in: `query.rs`
+- **`execution_context`** - Found in: `query.rs`
+- **`executor_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`executor_ids`** - Found in: `explain_analyze_stream_job.rs`
+- **`executor_stats`** - Found in: `explain_analyze_stream_job.rs`
+- **`existing_sink`** - Found in: `create_sink.rs`
+- **`exists`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`expect`** - Found in: `drop_function.rs`, `create_table.rs`, `handle_privilege.rs`, `create_user.rs`, `alter_set_schema.rs` (and 4 more)
+- **`expect_test`** - Found in: `create_source.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`, `show.rs`
+- **`expected_columns`** - Found in: `create_table.rs`, `create_source.rs`, `describe.rs`, `create_mv.rs`
+- **`explain_analyze`** - Found in: `explain.rs`
+- **`explain_analyze_stream_job`** - Found in: `mod.rs`, `explain_analyze_stream_job.rs`
+- **`explain_backfill`** - Found in: `explain.rs`
+- **`explain_backfill_order_in_dot_format`** - Found in: `explain.rs`
+- **`explain_format`** - Found in: `explain.rs`
+- **`explain_node`** - Found in: `describe.rs`
+- **`explain_options`** - Found in: `create_table.rs`, `create_sink.rs`, `explain.rs`
+- **`explain_stream_graph`** - Found in: `explain.rs`
+- **`explain_stream_graph_as_dot`** - Found in: `explain.rs`
+- **`explain_to_dot`** - Found in: `explain.rs`
+- **`explain_to_json`** - Found in: `explain.rs`
+- **`explain_to_string`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `explain.rs`, `create_mv.rs` (and 1 more)
+- **`explain_to_xml`** - Found in: `explain.rs`
+- **`explain_to_yaml`** - Found in: `explain.rs`
+- **`explain_trace`** - Found in: `create_sink.rs`, `explain.rs`, `create_mv.rs`, `create_index.rs`
+- **`explain_type`** - Found in: `explain.rs`
+- **`explain_verbose`** - Found in: `explain.rs`
+- **`export_param_types`** - Found in: `query.rs`, `fetch_cursor.rs`
+- **`expr_context`** - Found in: `query.rs`
+- **`expr_impl`** - Found in: `create_table.rs`, `create_index.rs`
+- **`expr_proto`** - Found in: `create_source.rs`
+- **`expression`** - Found in: `create_mv.rs`
+- **`expressions`** - Found in: `create_mv.rs`
+- **`ext`** - Found in: `util.rs`, `mod.rs`
+- **`extend`** - Found in: `create_source.rs`, `explain.rs`, `describe.rs`, `alter_source_with_sr.rs`, `show.rs` (and 1 more)
+- **`extended_handle`** - Found in: `query.rs`, `mod.rs`, `fetch_cursor.rs`
+- **`external_schema`** - Found in: `create_source.rs`
+- **`external_table_name`** - Found in: `create_table.rs`
+- **`extract`** - Found in: `drop_table.rs`
+- **`extract_debezium_avro_table_pk_columns`** - Found in: `create_source.rs`
+- **`extract_executor_infos`** - Found in: `explain_analyze_stream_job.rs`
+- **`extract_hint_display_target`** - Found in: `create_sql_function.rs`
+- **`extract_iceberg_columns`** - Found in: `create_source.rs`
+- **`extract_if`** - Found in: `alter_table_column.rs`
+- **`extract_source_struct`** - Found in: `alter_source_column.rs`
+- **`extract_stream_node_info`** - Found in: `explain_analyze_stream_job.rs`
+- **`extract_stream_node_infos`** - Found in: `explain_analyze_stream_job.rs`
+- **`extract_table_parallelism`** - Found in: `alter_parallelism.rs`
+- **`extract_udf_expression`** - Found in: `create_sql_function.rs`
+
+### F
+
+- **`FeatureNotAvailable`** - Found in: `create_table.rs`
+- **`FetchCursor`** - Found in: `explain.rs`, `mod.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`FetchCursorStatement`** - Found in: `explain.rs`, `fetch_cursor.rs`
+- **`FileSink`** - Found in: `create_sink.rs`
+- **`Fixed`** - Found in: `alter_parallelism.rs`
+- **`FixedBitSet`** - Found in: `create_table.rs`, `create_index.rs`
+- **`FixedParallelism`** - Found in: `alter_parallelism.rs`
+- **`Float32`** - Found in: `util.rs`
+- **`Float64`** - Found in: `util.rs`
+- **`FnMut`** - Found in: `show.rs`
+- **`FollowChecked`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_column.rs`
+- **`FollowUnchecked`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_table_column.rs`, `alter_table_drop_connector.rs`
+- **`FormatEncode`** - Found in: `mod.rs`
+- **`FormatEncodeOptions`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `util.rs` (and 1 more)
+- **`FormatIterator`** - Found in: `util.rs`
+- **`FormatType`** - Found in: `create_source.rs`, `alter_source_with_sr.rs`
+- **`FragmentDistribution`** - Found in: `describe.rs`
+- **`FragmentDistributionType`** - Found in: `describe.rs`
+- **`FragmentId`** - Found in: `explain_analyze_stream_job.rs`
+- **`FragmentInfo`** - Found in: `explain_analyze_stream_job.rs`
+- **`From`** - Found in: `create_table.rs`, `create_sink.rs`
+- **`FromStr`** - Found in: `util.rs`
+- **`FrontendClientPoolRef`** - Found in: `show.rs`
+- **`FrontendEnv`** - Found in: `explain_analyze_stream_job.rs`
+- **`FrontendMetaClient`** - Found in: `explain_analyze_stream_job.rs`
+- **`FsSink`** - Found in: `create_sink.rs`
+- **`FunctionCall`** - Found in: `create_index.rs`
+- **`FunctionDefinition`** - Found in: `create_sql_function.rs`
+- **`FunctionDesc`** - Found in: `drop_function.rs`
+- **`FunctionId`** - Found in: `query.rs`, `handle_privilege.rs`, `create_sql_function.rs`, `create_aggregate.rs`, `alter_set_schema.rs` (and 2 more)
+- **`Functions`** - Found in: `handle_privilege.rs`
+- **`fancy_regex`** - Found in: `alter_table_with_sr.rs`, `create_sql_function.rs`
+- **`fetch_cursor`** - Found in: `mod.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`fetch_incoming_sinks`** - Found in: `create_sink.rs`, `alter_table_column.rs`, `drop_sink.rs`
+- **`fetch_json_schema_and_map_to_columns`** - Found in: `create_source.rs`
+- **`fetch_schema_info`** - Found in: `alter_table_drop_connector.rs`
+- **`fetch_secret_catalog_with_db_schema_id`** - Found in: `alter_secret.rs`, `drop_secret.rs`
+- **`fetch_source_catalog_with_db_schema_id`** - Found in: `alter_source_with_sr.rs`
+- **`fetch_table_catalog_for_alter`** - Found in: `create_sink.rs`, `alter_table_with_sr.rs`, `alter_table_column.rs`
+- **`field_by_id`** - Found in: `create_sink.rs`
+- **`field_data_type`** - Found in: `show.rs`
+- **`field_name`** - Found in: `show.rs`
+- **`fields`** - Found in: `create_sink.rs`, `query.rs`, `cancel_job.rs`, `explain.rs`, `variable.rs` (and 6 more)
+- **`fields_to_descriptors`** - Found in: `variable.rs`, `describe.rs`, `mod.rs`, `show.rs`
+- **`file_sink`** - Found in: `create_sink.rs`
+- **`fill_purified_create_sql`** - Found in: `alter_source_column.rs`
+- **`fill_secrets`** - Found in: `create_sink.rs`
+- **`filter`** - Found in: `comment.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs` (and 6 more)
+- **`filter_map`** - Found in: `create_source.rs`, `show.rs`
+- **`find`** - Found in: `create_table.rs`, `create_source.rs`, `create_sql_function.rs`, `alter_table_column.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`find_map`** - Found in: `create_source.rs`
+- **`find_root_nodes`** - Found in: `explain_analyze_stream_job.rs`
+- **`find_target`** - Found in: `create_sql_function.rs`
+- **`find_udf_impl`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`finish_record`** - Found in: `explain_analyze_stream_job.rs`
+- **`first`** - Found in: `query.rs`
+- **`first_field_format`** - Found in: `query.rs`
+- **`fixed_parallelism`** - Found in: `alter_parallelism.rs`
+- **`flat_map`** - Found in: `explain.rs`, `describe.rs`, `show.rs`
+- **`flatten`** - Found in: `create_database.rs`, `show.rs`, `alter_resource_group.rs`
+- **`flush`** - Found in: `flush.rs`
+- **`fmt`** - Found in: `extended_handle.rs`
+- **`fold_const`** - Found in: `create_table.rs`
+- **`for`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_parallelism.rs`, `create_sql_function.rs` (and 5 more)
+- **`for_await`** - Found in: `describe.rs`, `show.rs`
+- **`for_each`** - Found in: `create_table.rs`, `handle_privilege.rs`, `create_source.rs`, `create_table_as.rs`
+- **`for_newly_created`** - Found in: `create_source.rs`
+- **`for_replace`** - Found in: `create_source.rs`, `alter_source_with_sr.rs`
+- **`force_append_only`** - Found in: `create_sink.rs`
+- **`format`** - Found in: `describe.rs`
+- **`format_desc`** - Found in: `create_sink.rs`
+- **`format_encode`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `explain.rs`, `mod.rs` (and 2 more)
+- **`format_encode_options`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`format_encode_secret_ref`** - Found in: `alter_source_with_sr.rs`
+- **`format_encode_secret_refs`** - Found in: `alter_source_with_sr.rs`
+- **`format_iter`** - Found in: `util.rs`
+- **`format_type_to_format`** - Found in: `alter_source_with_sr.rs`
+- **`found_generated_column`** - Found in: `create_table.rs`
+- **`fragment_dist`** - Found in: `describe.rs`
+- **`fragment_graph`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`fragment_id`** - Found in: `describe.rs`, `mod.rs`, `explain_analyze_stream_job.rs`
+- **`fragment_id_to_merge_operator_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`fragment_job_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`fragment_map`** - Found in: `explain_analyze_stream_job.rs`
+- **`fragment_parallelism`** - Found in: `explain_analyze_stream_job.rs`
+- **`fragment_parallelisms`** - Found in: `explain_analyze_stream_job.rs`
+- **`freeze`** - Found in: `util.rs`
+- **`from`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs`, `util.rs` (and 10 more)
+- **`from_bools`** - Found in: `create_index.rs`
+- **`from_btreemap`** - Found in: `create_sink.rs`, `drop_table.rs`
+- **`from_catalog`** - Found in: `describe.rs`, `show.rs`
+- **`from_expr_proto`** - Found in: `alter_table_column.rs`
+- **`from_field_with_column_id`** - Found in: `describe.rs`, `show.rs`
+- **`from_field_without_column_id`** - Found in: `create_table_as.rs`
+- **`from_handler_args`** - Found in: `declare_cursor.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs` (and 5 more)
+- **`from_legacy_type`** - Found in: `create_sink.rs`
+- **`from_micros`** - Found in: `util.rs`
+- **`from_name`** - Found in: `create_sink.rs`, `util.rs`
+- **`from_nanos`** - Found in: `explain_analyze_stream_job.rs`
+- **`from_pretty`** - Found in: `util.rs`
+- **`from_secs`** - Found in: `show.rs`, `explain_analyze_stream_job.rs`
+- **`from_str`** - Found in: `create_table.rs`, `util.rs`
+- **`from_unix_millis`** - Found in: `util.rs`
+- **`from_utf8`** - Found in: `describe.rs`, `show.rs`
+- **`from_with_options`** - Found in: `create_table.rs`
+- **`front_env`** - Found in: `query.rs`
+- **`frontend_client_pool`** - Found in: `show.rs`
+- **`frontend_metrics`** - Found in: `query.rs`
+- **`frontend_service`** - Found in: `show.rs`
+- **`full_columns`** - Found in: `create_sink.rs`, `describe.rs`, `show.rs`
+- **`full_name`** - Found in: `create_source.rs`
+- **`full_schema`** - Found in: `create_sink.rs`
+- **`full_table_name`** - Found in: `create_table.rs`, `drop_table.rs`
+- **`func_args`** - Found in: `alter_set_schema.rs`
+- **`func_desc`** - Found in: `drop_function.rs`, `handle_privilege.rs`, `mod.rs`
+- **`func_descs`** - Found in: `handle_privilege.rs`
+- **`func_name`** - Found in: `handle_privilege.rs`, `create_index.rs`
+- **`func_type`** - Found in: `create_table.rs`, `create_index.rs`
+- **`function_id`** - Found in: `drop_function.rs`, `create_sink.rs`, `handle_privilege.rs`, `alter_set_schema.rs`, `create_mv.rs`
+- **`function_name`** - Found in: `drop_function.rs`, `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`futures_async_stream`** - Found in: `describe.rs`, `show.rs`
+
+### G
+
+- **`GET_COLUMN_FROM_CATALOG`** - Found in: `create_source.rs`
+- **`GcsSink`** - Found in: `create_sink.rs`
+- **`GeneratedColumn`** - Found in: `create_table.rs`
+- **`GeneratedColumnDesc`** - Found in: `create_table.rs`, `create_source.rs`
+- **`GeneratedColumns`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`GeneratedOrDefaultColumn`** - Found in: `create_table.rs`
+- **`GenericPlanRef`** - Found in: `explain.rs`, `create_mv.rs`
+- **`GetProfileStatsRequest`** - Found in: `explain_analyze_stream_job.rs`
+- **`GetProfileStatsResponse`** - Found in: `explain_analyze_stream_job.rs`
+- **`GetRunningSqlsRequest`** - Found in: `show.rs`
+- **`GooglePubSubSink`** - Found in: `create_sink.rs`
+- **`GrantObject`** - Found in: `use_db.rs`
+- **`GrantObjects`** - Found in: `handle_privilege.rs`
+- **`GrantPrivilege`** - Found in: `create_user.rs`
+- **`GraphJobType`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_table_as.rs`, `create_mv.rs` (and 1 more)
+- **`gen_batch_distributed_plan`** - Found in: `query.rs`
+- **`gen_batch_local_plan`** - Found in: `query.rs`
+- **`gen_batch_plan`** - Found in: `query.rs`
+- **`gen_batch_plan_by_statement`** - Found in: `declare_cursor.rs`, `query.rs`, `explain.rs`, `create_view.rs`
+- **`gen_batch_plan_fragmenter`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`gen_batch_plan_with_subscription_cursor`** - Found in: `explain.rs`
+- **`gen_batch_query_plan`** - Found in: `query.rs`
+- **`gen_bound`** - Found in: `query.rs`
+- **`gen_col_name`** - Found in: `alter_table_with_sr.rs`
+- **`gen_create_index_plan`** - Found in: `explain.rs`, `create_index.rs`
+- **`gen_create_mv_plan`** - Found in: `explain.rs`, `create_mv.rs`
+- **`gen_create_mv_plan_bound`** - Found in: `create_mv.rs`
+- **`gen_create_table_plan`** - Found in: `create_table.rs`
+- **`gen_create_table_plan_for_cdc_table`** - Found in: `create_table.rs`
+- **`gen_create_table_plan_with_source`** - Found in: `create_table.rs`
+- **`gen_create_table_plan_without_source`** - Found in: `create_table.rs`, `create_table_as.rs`
+- **`gen_default_addition_col_name`** - Found in: `alter_table_drop_connector.rs`
+- **`gen_index_plan`** - Found in: `create_index.rs`
+- **`gen_materialize_plan`** - Found in: `create_mv.rs`
+- **`gen_query_from_table_name`** - Found in: `create_sink.rs`, `util.rs`
+- **`gen_sink_plan`** - Found in: `create_sink.rs`, `explain.rs`
+- **`gen_table_plan`** - Found in: `create_table.rs`
+- **`gen_table_plan_inner`** - Found in: `create_table.rs`
+- **`gen_table_plan_with_source`** - Found in: `create_table.rs`
+- **`generate`** - Found in: `create_table.rs`, `create_source.rs`, `create_table_as.rs`
+- **`generate_complete_query`** - Found in: `declare_cursor.rs`, `query.rs`, `explain.rs`
+- **`generate_enhanced_fragment_string`** - Found in: `describe.rs`
+- **`generate_fragments_string`** - Found in: `describe.rs`
+- **`generate_stream_graph_for_replace_table`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_table_column.rs`
+- **`generate_stream_graph_for_source`** - Found in: `create_source.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`generated_cols_from_sql`** - Found in: `create_source.rs`
+- **`generated_column`** - Found in: `create_source.rs`
+- **`generated_column_names`** - Found in: `create_table.rs`
+- **`generated_columns_check_for_cdc_table`** - Found in: `create_table.rs`
+- **`generated_expr`** - Found in: `alter_table_column.rs`
+- **`generated_or_default_column`** - Found in: `create_table.rs`
+- **`get`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_with_sr.rs` (and 7 more)
+- **`get_all`** - Found in: `variable.rs`
+- **`get_all_database_names`** - Found in: `show.rs`
+- **`get_all_schema_names`** - Found in: `show.rs`
+- **`get_any_table_by_id`** - Found in: `drop_sink.rs`, `alter_rename.rs`
+- **`get_any_table_by_name`** - Found in: `alter_table_drop_connector.rs`, `alter_streaming_rate_limit.rs`, `explain_analyze_stream_job.rs`, `drop_mv.rs`
+- **`get_column_binding_index`** - Found in: `create_source.rs`
+- **`get_column_desc`** - Found in: `alter_table_column.rs`
+- **`get_column_names`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`get_columns_from_sink`** - Found in: `show.rs`
+- **`get_columns_from_table`** - Found in: `show.rs`
+- **`get_columns_from_view`** - Found in: `show.rs`
+- **`get_connection_by_name`** - Found in: `create_table.rs`, `handle_privilege.rs`, `drop_connection.rs`, `alter_set_schema.rs`, `alter_owner.rs`
+- **`get_connection_property_required`** - Found in: `create_connection.rs`
+- **`get_connection_type`** - Found in: `show.rs`
+- **`get_connector`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`
+- **`get_created_table_by_name`** - Found in: `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `alter_parallelism.rs`, `alter_swap_rename.rs` (and 15 more)
+- **`get_cursor_manager`** - Found in: `declare_cursor.rs`, `explain.rs`, `transaction.rs`, `close_cursor.rs`, `fetch_cursor.rs` (and 1 more)
+- **`get_database_and_schema_id_for_create`** - Found in: `create_secret.rs`, `comment.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs` (and 9 more)
+- **`get_database_by_id`** - Found in: `create_table.rs`
+- **`get_database_by_name`** - Found in: `drop_database.rs`, `handle_privilege.rs`, `create_user.rs`, `flush.rs`, `drop_secret.rs` (and 5 more)
+- **`get_ddl_progress`** - Found in: `show.rs`
+- **`get_delimiter`** - Found in: `create_source.rs`
+- **`get_event_data_types_with_names`** - Found in: `create_source.rs`
+- **`get_executor_stats`** - Found in: `explain_analyze_stream_job.rs`
+- **`get_fields_with_cursor`** - Found in: `fetch_cursor.rs`
+- **`get_format_encode_from_source`** - Found in: `alter_source_with_sr.rs`
+- **`get_format_encode_from_table`** - Found in: `alter_table_with_sr.rs`
+- **`get_fragment_by_id`** - Found in: `describe.rs`
+- **`get_fragments`** - Found in: `explain_analyze_stream_job.rs`
+- **`get_function_by_name_args`** - Found in: `drop_function.rs`, `handle_privilege.rs`, `alter_set_schema.rs`
+- **`get_functions_by_name`** - Found in: `drop_function.rs`, `handle_privilege.rs`, `alter_set_schema.rs`
+- **`get_id`** - Found in: `alter_table_column.rs`
+- **`get_index_by_name`** - Found in: `drop_index.rs`, `alter_rename.rs`, `explain_analyze_stream_job.rs`
+- **`get_indexes_from_table`** - Found in: `show.rs`
+- **`get_meta_store_endpoint`** - Found in: `create_table.rs`
+- **`get_mut`** - Found in: `explain_analyze_stream_job.rs`
+- **`get_name`** - Found in: `util.rs`, `describe.rs`
+- **`get_new_table_definition_for_cdc_table`** - Found in: `mod.rs`, `alter_table_column.rs`
+- **`get_or_init`** - Found in: `create_table.rs`
+- **`get_params`** - Found in: `create_sink.rs`, `create_source.rs`, `create_connection.rs`
+- **`get_partition_compute_info`** - Found in: `create_sink.rs`
+- **`get_partition_compute_info_for_iceberg`** - Found in: `create_sink.rs`
+- **`get_pb_secret_backend`** - Found in: `alter_secret.rs`
+- **`get_profile_stats`** - Found in: `explain_analyze_stream_job.rs`
+- **`get_properties`** - Found in: `create_connection.rs`
+- **`get_prost_action`** - Found in: `handle_privilege.rs`
+- **`get_provider`** - Found in: `show.rs`
+- **`get_ref_as`** - Found in: `create_connection.rs`
+- **`get_replace_table_plan`** - Found in: `alter_table_with_sr.rs`, `mod.rs`, `alter_table_column.rs`, `alter_table_drop_connector.rs`
+- **`get_rows_with_cursor`** - Found in: `fetch_cursor.rs`
+- **`get_running_sqls`** - Found in: `show.rs`
+- **`get_schema_by_id`** - Found in: `create_table.rs`
+- **`get_schema_by_name`** - Found in: `privilege.rs`, `handle_privilege.rs`, `drop_secret.rs`, `create_schema.rs`, `alter_owner.rs` (and 3 more)
+- **`get_schema_location`** - Found in: `create_source.rs`
+- **`get_secret`** - Found in: `alter_secret.rs`
+- **`get_secret_by_id`** - Found in: `create_connection.rs`
+- **`get_secret_by_name`** - Found in: `create_table.rs`, `handle_privilege.rs`, `drop_secret.rs`
+- **`get_secret_payload`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`get_secret_refs`** - Found in: `create_connection.rs`
+- **`get_sink_by_id`** - Found in: `show.rs`
+- **`get_sink_by_name`** - Found in: `create_sink.rs`, `handle_privilege.rs`, `alter_parallelism.rs`, `alter_swap_rename.rs`, `alter_set_schema.rs` (and 8 more)
+- **`get_sink_ids_by_connection`** - Found in: `show.rs`
+- **`get_source`** - Found in: `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`get_source_and_resolved_table_name`** - Found in: `create_table.rs`
+- **`get_source_by_id`** - Found in: `alter_table_drop_connector.rs`, `show.rs`
+- **`get_source_by_name`** - Found in: `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs`, `alter_parallelism.rs` (and 11 more)
+- **`get_source_ids_by_connection`** - Found in: `show.rs`
+- **`get_state`** - Found in: `show.rs`
+- **`get_subscription_by_name`** - Found in: `declare_cursor.rs`, `handle_privilege.rs`, `alter_swap_rename.rs`, `alter_set_schema.rs`, `alter_owner.rs` (and 3 more)
+- **`get_supported_additional_columns`** - Found in: `create_source.rs`
+- **`get_system_params`** - Found in: `variable.rs`
+- **`get_table`** - Found in: `alter_table_column.rs`
+- **`get_table_by_name`** - Found in: `create_subscription.rs`
+- **`get_table_catalog_by_table_name`** - Found in: `util.rs`, `mod.rs`
+- **`get_temporary_source`** - Found in: `create_source.rs`, `drop_source.rs`
+- **`get_timezone`** - Found in: `variable.rs`
+- **`get_type`** - Found in: `show.rs`
+- **`get_type_oid`** - Found in: `util.rs`
+- **`get_user_by_name`** - Found in: `drop_database.rs`, `privilege.rs`, `handle_privilege.rs`, `create_user.rs`, `create_schema.rs` (and 6 more)
+- **`get_view_by_name`** - Found in: `drop_view.rs`, `handle_privilege.rs`, `alter_swap_rename.rs`, `alter_set_schema.rs`, `alter_owner.rs` (and 2 more)
+- **`get_with_options`** - Found in: `create_mv.rs`
+- **`global`** - Found in: `create_sink.rs`, `alter_secret.rs`
+- **`google_pubsub`** - Found in: `create_sink.rs`
+- **`grant_objs`** - Found in: `handle_privilege.rs`
+- **`grant_privilege`** - Found in: `privilege.rs`, `handle_privilege.rs`, `create_user.rs`, `create_schema.rs`, `alter_owner.rs` (and 2 more)
+- **`grant_privileges`** - Found in: `handle_privilege.rs`, `create_user.rs`
+- **`granted_by`** - Found in: `handle_privilege.rs`, `create_user.rs`
+- **`granted_by_id`** - Found in: `handle_privilege.rs`
+- **`group`** - Found in: `create_source.rs`
+- **`guard`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_subscription.rs`, `create_index.rs`
+
+### H
+
+- **`HandlerArgs`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `drop_function.rs`, `declare_cursor.rs` (and 61 more)
+- **`HashMap`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_sql_function.rs`, `create_user.rs` (and 6 more)
+- **`HashSet`** - Found in: `create_sink.rs`, `query.rs`, `create_source.rs`, `util.rs`, `create_mv.rs` (and 5 more)
+- **`HashShard`** - Found in: `create_index.rs`
+- **`HashicorpVault`** - Found in: `alter_secret.rs`
+- **`HostAddr`** - Found in: `show.rs`
+- **`handle`** - Found in: `mod.rs`, `extended_handle.rs`
+- **`handle_addition_columns`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_drop_connector.rs`
+- **`handle_alter_owner`** - Found in: `mod.rs`, `alter_owner.rs`
+- **`handle_alter_parallelism`** - Found in: `alter_parallelism.rs`, `mod.rs`
+- **`handle_alter_resource_group`** - Found in: `mod.rs`, `alter_resource_group.rs`
+- **`handle_alter_secret`** - Found in: `alter_secret.rs`, `mod.rs`
+- **`handle_alter_set_schema`** - Found in: `alter_set_schema.rs`, `mod.rs`
+- **`handle_alter_sink_props`** - Found in: `mod.rs`, `alter_sink_props.rs`
+- **`handle_alter_source_column`** - Found in: `mod.rs`, `alter_source_column.rs`
+- **`handle_alter_source_with_sr`** - Found in: `mod.rs`, `alter_source_with_sr.rs`
+- **`handle_alter_streaming_rate_limit`** - Found in: `create_table.rs`, `mod.rs`, `alter_streaming_rate_limit.rs`
+- **`handle_alter_streaming_rate_limit_by_id`** - Found in: `mod.rs`, `alter_streaming_rate_limit.rs`
+- **`handle_alter_system`** - Found in: `mod.rs`, `alter_system.rs`
+- **`handle_alter_table_column`** - Found in: `mod.rs`, `alter_table_column.rs`
+- **`handle_alter_table_drop_connector`** - Found in: `mod.rs`, `alter_table_drop_connector.rs`
+- **`handle_alter_user`** - Found in: `mod.rs`, `alter_user.rs`
+- **`handle_args`** - Found in: `create_sink.rs`, `create_subscription.rs`, `close_cursor.rs`, `show.rs`
+- **`handle_begin`** - Found in: `mod.rs`, `transaction.rs`
+- **`handle_bind`** - Found in: `extended_handle.rs`
+- **`handle_bound_declare_query_cursor`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`handle_cancel`** - Found in: `cancel_job.rs`, `mod.rs`
+- **`handle_close_cursor`** - Found in: `mod.rs`, `close_cursor.rs`
+- **`handle_comment`** - Found in: `comment.rs`, `mod.rs`
+- **`handle_commit`** - Found in: `mod.rs`, `transaction.rs`
+- **`handle_create_aggregate`** - Found in: `create_aggregate.rs`, `mod.rs`
+- **`handle_create_as`** - Found in: `create_table_as.rs`, `mod.rs`
+- **`handle_create_connection`** - Found in: `mod.rs`, `create_connection.rs`
+- **`handle_create_database`** - Found in: `create_database.rs`, `mod.rs`
+- **`handle_create_function`** - Found in: `mod.rs`, `create_function.rs`
+- **`handle_create_index`** - Found in: `mod.rs`, `create_index.rs`
+- **`handle_create_mv`** - Found in: `mod.rs`, `create_mv.rs`
+- **`handle_create_mv_bound`** - Found in: `query.rs`, `create_mv.rs`
+- **`handle_create_schema`** - Found in: `create_schema.rs`, `mod.rs`
+- **`handle_create_secret`** - Found in: `create_secret.rs`, `mod.rs`
+- **`handle_create_sink`** - Found in: `create_table.rs`, `create_sink.rs`, `mod.rs`
+- **`handle_create_source`** - Found in: `create_table.rs`, `create_source.rs`, `mod.rs`
+- **`handle_create_sql_function`** - Found in: `create_sql_function.rs`, `mod.rs`
+- **`handle_create_subscription`** - Found in: `mod.rs`, `create_subscription.rs`
+- **`handle_create_table`** - Found in: `create_table.rs`, `mod.rs`
+- **`handle_create_table_plan`** - Found in: `create_table.rs`, `explain.rs`
+- **`handle_create_user`** - Found in: `create_user.rs`, `mod.rs`
+- **`handle_create_view`** - Found in: `mod.rs`, `create_view.rs`
+- **`handle_declare_cursor`** - Found in: `declare_cursor.rs`, `mod.rs`
+- **`handle_declare_query_cursor`** - Found in: `declare_cursor.rs`
+- **`handle_declare_subscription_cursor`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`handle_describe`** - Found in: `describe.rs`, `mod.rs`
+- **`handle_describe_fragment`** - Found in: `describe.rs`, `mod.rs`
+- **`handle_describe_fragments`** - Found in: `describe.rs`, `mod.rs`
+- **`handle_discard`** - Found in: `mod.rs`, `discard.rs`
+- **`handle_drop_connection`** - Found in: `drop_connection.rs`, `mod.rs`
+- **`handle_drop_database`** - Found in: `drop_database.rs`, `mod.rs`
+- **`handle_drop_function`** - Found in: `drop_function.rs`, `mod.rs`
+- **`handle_drop_index`** - Found in: `mod.rs`, `drop_index.rs`
+- **`handle_drop_mv`** - Found in: `mod.rs`, `drop_mv.rs`
+- **`handle_drop_schema`** - Found in: `mod.rs`, `drop_schema.rs`
+- **`handle_drop_secret`** - Found in: `drop_secret.rs`, `mod.rs`
+- **`handle_drop_sink`** - Found in: `mod.rs`, `drop_sink.rs`, `drop_table.rs`
+- **`handle_drop_source`** - Found in: `mod.rs`, `drop_source.rs`, `drop_table.rs`
+- **`handle_drop_subscription`** - Found in: `mod.rs`, `drop_subscription.rs`
+- **`handle_drop_table`** - Found in: `create_table.rs`, `mod.rs`, `drop_table.rs`
+- **`handle_drop_user`** - Found in: `mod.rs`, `drop_user.rs`
+- **`handle_drop_view`** - Found in: `drop_view.rs`, `mod.rs`
+- **`handle_execute`** - Found in: `query.rs`, `extended_handle.rs`
+- **`handle_explain`** - Found in: `explain.rs`, `mod.rs`
+- **`handle_explain_analyze_stream_job`** - Found in: `mod.rs`, `explain_analyze_stream_job.rs`
+- **`handle_fetch_cursor`** - Found in: `mod.rs`, `fetch_cursor.rs`
+- **`handle_fetch_cursor_execute`** - Found in: `fetch_cursor.rs`, `extended_handle.rs`
+- **`handle_flush`** - Found in: `flush.rs`, `mod.rs`
+- **`handle_grant_privilege`** - Found in: `handle_privilege.rs`, `mod.rs`
+- **`handle_kill`** - Found in: `kill_process.rs`, `mod.rs`
+- **`handle_parse`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`handle_privilege`** - Found in: `mod.rs`
+- **`handle_query`** - Found in: `query.rs`, `create_table_as.rs`, `mod.rs`
+- **`handle_recover`** - Found in: `recover.rs`, `mod.rs`
+- **`handle_refresh_schema`** - Found in: `alter_table_with_sr.rs`, `mod.rs`
+- **`handle_rename_database`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_rename_index`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_rename_schema`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_rename_sink`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_rename_source`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_rename_subscription`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_rename_table`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_rename_view`** - Found in: `mod.rs`, `alter_rename.rs`
+- **`handle_revoke_privilege`** - Found in: `handle_privilege.rs`, `mod.rs`
+- **`handle_rollback`** - Found in: `mod.rs`, `transaction.rs`
+- **`handle_set`** - Found in: `variable.rs`, `mod.rs`, `transaction.rs`
+- **`handle_set_time_zone`** - Found in: `variable.rs`, `mod.rs`
+- **`handle_show`** - Found in: `variable.rs`, `mod.rs`
+- **`handle_show_all`** - Found in: `variable.rs`
+- **`handle_show_create_object`** - Found in: `mod.rs`, `show.rs`
+- **`handle_show_isolation_level`** - Found in: `mod.rs`, `transaction.rs`
+- **`handle_show_object`** - Found in: `mod.rs`, `show.rs`
+- **`handle_show_system_params`** - Found in: `variable.rs`
+- **`handle_swap_rename`** - Found in: `alter_swap_rename.rs`, `mod.rs`
+- **`handle_use_db`** - Found in: `mod.rs`, `use_db.rs`
+- **`handle_wait`** - Found in: `wait.rs`, `mod.rs`
+- **`handler_args`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `drop_function.rs`, `declare_cursor.rs` (and 58 more)
+- **`handler_refresh_schema`** - Found in: `mod.rs`, `alter_source_with_sr.rs`
+- **`has_access_to_object`** - Found in: `show.rs`
+- **`has_connector`** - Found in: `create_table.rs`
+- **`has_generated_column`** - Found in: `alter_table_column.rs`
+- **`has_order_by`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`has_privilege`** - Found in: `privilege.rs`, `alter_owner.rs`, `alter_rename.rs`
+- **`has_regular_cols_from_sql`** - Found in: `create_source.rs`
+- **`has_select_query`** - Found in: `query.rs`
+- **`has_sparse_partition`** - Found in: `create_sink.rs`
+- **`has_sys_table`** - Found in: `query.rs`
+- **`hashicorp_vault`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`have_parameter_in_query`** - Found in: `extended_handle.rs`
+- **`header_col`** - Found in: `create_source.rs`
+- **`header_inner_expect_type`** - Found in: `alter_table_drop_connector.rs`
+- **`hidden`** - Found in: `create_source.rs`
+- **`hijack_merger_for_target_table`** - Found in: `create_sink.rs`, `alter_table_column.rs`, `drop_sink.rs`
+- **`hint_format_encode`** - Found in: `create_source.rs`
+- **`host_str`** - Found in: `create_table.rs`
+- **`hosted_catalog`** - Found in: `create_table.rs`
+- **`hummock_snapshot_manager`** - Found in: `flush.rs`
+- **`hummock_table`** - Found in: `create_table.rs`
+
+### I
+
+- **`ILike`** - Found in: `show.rs`
+- **`Iceberg`** - Found in: `create_sink.rs`, `drop_table.rs`
+- **`IcebergArrowConvert`** - Found in: `create_sink.rs`, `create_source.rs`
+- **`IcebergConfig`** - Found in: `create_sink.rs`, `drop_table.rs`
+- **`IcebergPartitionInfo`** - Found in: `create_sink.rs`
+- **`Ident`** - Found in: `alter_parallelism.rs`, `variable.rs`, `alter_resource_group.rs`
+- **`Identifier`** - Found in: `create_sql_function.rs`, `create_index.rs`
+- **`Ids`** - Found in: `cancel_job.rs`, `drop_mv.rs`
+- **`IgnoreConflict`** - Found in: `create_table.rs`
+- **`IncludeOption`** - Found in: `create_table.rs`, `create_source.rs`
+- **`IncludeOptionItem`** - Found in: `create_source.rs`
+- **`Index`** - Found in: `explain_analyze_stream_job.rs`
+- **`IndexCatalog`** - Found in: `describe.rs`, `show.rs`
+- **`IndexId`** - Found in: `create_index.rs`, `alter_rename.rs`
+- **`InputRef`** - Found in: `create_sink.rs`, `create_mv.rs`, `alter_table_column.rs`, `create_index.rs`
+- **`InternalError`** - Found in: `create_table.rs`, `query.rs`, `explain.rs`, `util.rs`, `create_mv.rs` (and 3 more)
+- **`InternalTable`** - Found in: `show.rs`
+- **`IntoIterator`** - Found in: `describe.rs`, `mod.rs`
+- **`InvalidInputSyntax`** - Found in: `create_secret.rs`, `create_table.rs`, `query.rs`, `handle_privilege.rs`, `create_source.rs` (and 10 more)
+- **`InvalidParameterValue`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sql_function.rs`, `create_user.rs`, `create_aggregate.rs` (and 5 more)
+- **`IsolationLevel`** - Found in: `transaction.rs`
+- **`Item`** - Found in: `util.rs`, `mod.rs`
+- **`i_like_default`** - Found in: `show.rs`
+- **`iana_time_zone`** - Found in: `variable.rs`
+- **`iceberg_catalog`** - Found in: `drop_table.rs`
+- **`iceberg_catalog_name`** - Found in: `create_table.rs`
+- **`iceberg_config`** - Found in: `create_sink.rs`, `drop_table.rs`
+- **`iceberg_database_name`** - Found in: `create_table.rs`
+- **`iceberg_engine_connection`** - Found in: `create_table.rs`
+- **`iceberg_properties`** - Found in: `drop_table.rs`
+- **`iceberg_table_name`** - Found in: `create_table.rs`
+- **`id_column`** - Found in: `create_source.rs`
+- **`id_data_type`** - Found in: `create_source.rs`
+- **`id_matches`** - Found in: `alter_table_column.rs`
+- **`id_to_idx`** - Found in: `create_table.rs`
+- **`identity_rendered`** - Found in: `explain_analyze_stream_job.rs`
+- **`idle_duration`** - Found in: `show.rs`
+- **`idle_duration_ms`** - Found in: `show.rs`
+- **`if_exist`** - Found in: `drop_schema.rs`
+- **`if_exists`** - Found in: `drop_function.rs`, `drop_database.rs`, `drop_view.rs`, `drop_secret.rs`, `drop_connection.rs` (and 9 more)
+- **`if_not_exist`** - Found in: `create_schema.rs`, `create_database.rs`
+- **`if_not_exists`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs` (and 11 more)
+- **`implicit_flush`** - Found in: `query.rs`
+- **`inc`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`include`** - Found in: `describe.rs`
+- **`include_column_options`** - Found in: `create_table.rs`, `create_source.rs`, `explain.rs`, `mod.rs`, `alter_table_drop_connector.rs`
+- **`include_columns`** - Found in: `describe.rs`, `show.rs`, `create_index.rs`
+- **`include_columns_expr`** - Found in: `create_index.rs`
+- **`include_key_column_name`** - Found in: `create_source.rs`
+- **`included_relations`** - Found in: `create_sink.rs`, `query.rs`, `create_mv.rs`, `fetch_cursor.rs`
+- **`included_udfs`** - Found in: `create_sink.rs`, `query.rs`, `create_mv.rs`, `fetch_cursor.rs`
+- **`incoming_sink_ids`** - Found in: `create_sink.rs`, `alter_table_column.rs`, `drop_sink.rs`
+- **`incoming_sinks`** - Found in: `create_sink.rs`, `alter_table_with_sr.rs`, `alter_table_column.rs`, `drop_sink.rs`
+- **`incr_global_count`** - Found in: `create_sql_function.rs`
+- **`index`** - Found in: `describe.rs`, `show.rs`
+- **`index_column_properties`** - Found in: `create_index.rs`
+- **`index_columns`** - Found in: `create_index.rs`
+- **`index_columns_len`** - Found in: `create_index.rs`
+- **`index_columns_ordered_expr`** - Found in: `create_index.rs`
+- **`index_columns_with_ordering`** - Found in: `describe.rs`, `show.rs`
+- **`index_database_id`** - Found in: `create_index.rs`
+- **`index_display`** - Found in: `describe.rs`, `show.rs`
+- **`index_id`** - Found in: `drop_index.rs`, `create_index.rs`, `alter_rename.rs`, `explain_analyze_stream_job.rs`
+- **`index_item`** - Found in: `alter_table_column.rs`, `create_index.rs`
+- **`index_name`** - Found in: `mod.rs`, `drop_index.rs`, `create_index.rs`, `alter_rename.rs`
+- **`index_prost`** - Found in: `create_index.rs`
+- **`index_schema_id`** - Found in: `create_index.rs`
+- **`index_table`** - Found in: `drop_index.rs`, `create_index.rs`
+- **`index_table_id`** - Found in: `create_index.rs`
+- **`index_table_name`** - Found in: `explain.rs`, `create_index.rs`
+- **`index_table_prost`** - Found in: `create_index.rs`
+- **`infer_describe`** - Found in: `describe.rs`
+- **`infer_from_statement`** - Found in: `query.rs`
+- **`infer_show_create_object`** - Found in: `show.rs`
+- **`infer_show_object`** - Found in: `show.rs`
+- **`infer_show_variable`** - Found in: `variable.rs`
+- **`initialized_at_cluster_version`** - Found in: `create_source.rs`, `create_subscription.rs`, `create_index.rs`
+- **`initialized_at_epoch`** - Found in: `create_source.rs`, `create_subscription.rs`, `create_index.rs`
+- **`inline`** - Found in: `create_connection.rs`
+- **`inline_now_proc_time`** - Found in: `create_table.rs`
+- **`inner`** - Found in: `create_sql_function.rs`
+- **`inner_field`** - Found in: `alter_table_drop_connector.rs`
+- **`input_ref`** - Found in: `comment.rs`, `create_index.rs`
+- **`input_refs`** - Found in: `create_table.rs`
+- **`input_type`** - Found in: `create_sink.rs`
+- **`insert`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_sql_function.rs`, `describe.rs` (and 2 more)
+- **`insert_merger_to_union_with_project`** - Found in: `create_sink.rs`, `alter_table_column.rs`
+- **`instant_local`** - Found in: `util.rs`
+- **`instead`** - Found in: `create_source.rs`
+- **`into`** - Found in: `create_secret.rs`, `comment.rs`, `drop_function.rs`, `declare_cursor.rs`, `drop_database.rs` (and 56 more)
+- **`into_catalog`** - Found in: `create_sink.rs`
+- **`into_connector_props`** - Found in: `create_source.rs`, `create_connection.rs`
+- **`into_format_encode_v2`** - Found in: `util.rs`
+- **`into_inner`** - Found in: `create_mv.rs`, `show.rs`, `explain_analyze_stream_job.rs`
+- **`into_iter`** - Found in: `drop_function.rs`, `create_sink.rs`, `query.rs`, `handle_privilege.rs`, `cancel_job.rs` (and 15 more)
+- **`into_owned_row`** - Found in: `mod.rs`
+- **`into_parts`** - Found in: `create_table.rs`, `create_sink.rs`, `create_table_as.rs`, `create_view.rs`, `alter_source_with_sr.rs` (and 2 more)
+- **`into_table_name`** - Found in: `create_table.rs`, `create_sink.rs`
+- **`into_timestamptz`** - Found in: `util.rs`
+- **`into_v2_with_warning`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `explain.rs`, `util.rs` (and 2 more)
+- **`into_version`** - Found in: `create_table.rs`, `create_table_as.rs`
+- **`invalid_item_name`** - Found in: `create_sql_function.rs`
+- **`invalid_msg`** - Found in: `create_sql_function.rs`
+- **`is_aggregate`** - Found in: `drop_function.rs`
+- **`is_async`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`is_barrier_read`** - Found in: `query.rs`, `explain.rs`
+- **`is_batched`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`is_cdc_connector`** - Found in: `alter_source_with_sr.rs`
+- **`is_connector_additional_column`** - Found in: `alter_source_with_sr.rs`
+- **`is_create_source`** - Found in: `create_source.rs`
+- **`is_desc`** - Found in: `create_index.rs`
+- **`is_descending`** - Found in: `create_index.rs`
+- **`is_dml`** - Found in: `query.rs`
+- **`is_drop_connector`** - Found in: `create_table.rs`
+- **`is_empty`** - Found in: `comment.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_with_sr.rs` (and 13 more)
+- **`is_err`** - Found in: `drop_database.rs`, `create_table.rs`, `privilege.rs`, `create_user.rs`, `create_database.rs` (and 4 more)
+- **`is_exactly_once`** - Found in: `create_table.rs`
+- **`is_explain_backfill`** - Found in: `explain.rs`
+- **`is_explain_trace`** - Found in: `create_sink.rs`, `explain.rs`, `create_mv.rs`, `create_index.rs`
+- **`is_explain_verbose`** - Found in: `explain.rs`
+- **`is_for_drop_table_connector`** - Found in: `create_table.rs`
+- **`is_for_replace_plan`** - Found in: `create_table.rs`
+- **`is_generated`** - Found in: `create_table.rs`, `create_source.rs`
+- **`is_hidden`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_table_as.rs`, `describe.rs` (and 3 more)
+- **`is_iceberg_connector`** - Found in: `create_source.rs`
+- **`is_iceberg_engine_internal`** - Found in: `create_sink.rs`
+- **`is_iceberg_engine_table`** - Found in: `mod.rs`
+- **`is_impure`** - Found in: `create_table.rs`, `create_index.rs`
+- **`is_index`** - Found in: `show.rs`, `create_index.rs`
+- **`is_insert_using_select`** - Found in: `query.rs`
+- **`is_mview`** - Found in: `alter_swap_rename.rs`, `show.rs`
+- **`is_mysql_cdc_connector`** - Found in: `create_source.rs`
+- **`is_none`** - Found in: `drop_database.rs`, `create_table.rs`, `handle_privilege.rs`, `create_source.rs`, `create_sql_function.rs` (and 7 more)
+- **`is_ok`** - Found in: `create_sink.rs`, `privilege.rs`, `create_source.rs`, `create_sql_function.rs`, `create_user.rs` (and 2 more)
+- **`is_primary`** - Found in: `create_table.rs`
+- **`is_root`** - Found in: `explain_analyze_stream_job.rs`
+- **`is_rw_timestamp_column`** - Found in: `alter_table_column.rs`
+- **`is_serverless_backfill`** - Found in: `create_mv.rs`
+- **`is_serving`** - Found in: `show.rs`
+- **`is_shareable_cdc_connector`** - Found in: `create_table.rs`, `create_source.rs`
+- **`is_shareable_non_cdc_connector`** - Found in: `create_source.rs`
+- **`is_shareable_only_cdc_connector`** - Found in: `create_source.rs`
+- **`is_shared`** - Found in: `create_source.rs`, `alter_parallelism.rs`, `describe.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`is_some`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_user.rs`, `create_schema.rs` (and 11 more)
+- **`is_some_and`** - Found in: `alter_table_with_sr.rs`
+- **`is_source_connector`** - Found in: `create_table.rs`
+- **`is_streaming`** - Found in: `show.rs`, `explain_analyze_stream_job.rs`
+- **`is_super`** - Found in: `privilege.rs`, `create_user.rs`, `create_database.rs`, `alter_owner.rs`, `drop_user.rs` (and 2 more)
+- **`is_super_user`** - Found in: `comment.rs`, `privilege.rs`, `alter_swap_rename.rs`, `recover.rs`, `alter_owner.rs` (and 1 more)
+- **`is_system_schema`** - Found in: `drop_schema.rs`, `alter_rename.rs`
+- **`is_system_view`** - Found in: `show.rs`
+- **`is_unpartitioned`** - Found in: `create_sink.rs`
+- **`is_unschedulable`** - Found in: `show.rs`
+- **`is_user_table`** - Found in: `alter_swap_rename.rs`, `show.rs`
+- **`iter`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `handle_privilege.rs`, `create_source.rs` (and 20 more)
+- **`iter_all_mvs`** - Found in: `handle_privilege.rs`
+- **`iter_connections`** - Found in: `handle_privilege.rs`, `show.rs`
+- **`iter_created_mvs_with_acl`** - Found in: `show.rs`
+- **`iter_function`** - Found in: `handle_privilege.rs`, `show.rs`
+- **`iter_internal_table_with_acl`** - Found in: `show.rs`
+- **`iter_mut`** - Found in: `alter_table_column.rs`
+- **`iter_query_cursors`** - Found in: `show.rs`
+- **`iter_schema_items`** - Found in: `show.rs`
+- **`iter_schemas`** - Found in: `create_sink.rs`
+- **`iter_secret`** - Found in: `handle_privilege.rs`, `show.rs`
+- **`iter_sink`** - Found in: `create_sink.rs`, `handle_privilege.rs`
+- **`iter_sink_with_acl`** - Found in: `show.rs`
+- **`iter_source`** - Found in: `handle_privilege.rs`
+- **`iter_source_with_acl`** - Found in: `show.rs`
+- **`iter_subscription`** - Found in: `handle_privilege.rs`, `show.rs`
+- **`iter_subscription_cursors`** - Found in: `show.rs`
+- **`iter_user_table`** - Found in: `handle_privilege.rs`
+- **`iter_user_table_with_acl`** - Found in: `show.rs`
+- **`iter_util`** - Found in: `create_source.rs`, `util.rs`, `mod.rs`, `create_view.rs`
+- **`iter_view`** - Found in: `handle_privilege.rs`
+- **`iter_view_with_acl`** - Found in: `show.rs`
+
+### J
+
+- **`JobIdents`** - Found in: `cancel_job.rs`
+- **`job_id`** - Found in: `alter_parallelism.rs`, `describe.rs`, `explain_analyze_stream_job.rs`
+- **`job_ids`** - Found in: `cancel_job.rs`, `drop_mv.rs`
+- **`job_type`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_table_with_sr.rs`, `alter_table_column.rs`, `drop_sink.rs`
+- **`join`** - Found in: `create_secret.rs`, `create_table.rs`, `variable.rs`, `describe.rs`, `alter_source_with_sr.rs` (and 2 more)
+- **`join_all`** - Found in: `show.rs`
+- **`jvm_runtime`** - Found in: `create_table.rs`
+
+### K
+
+- **`KEY`** - Found in: `create_source.rs`
+- **`KafkaSink`** - Found in: `create_sink.rs`
+- **`Key`** - Found in: `create_source.rs`
+- **`Kill`** - Found in: `mod.rs`
+- **`KinesisSink`** - Found in: `create_sink.rs`
+- **`key`** - Found in: `create_table.rs`
+- **`key_column_name`** - Found in: `create_source.rs`
+- **`key_data_type`** - Found in: `create_source.rs`
+- **`key_encode`** - Found in: `create_sink.rs`
+- **`key_name`** - Found in: `create_source.rs`
+- **`keys`** - Found in: `create_mv.rs`, `show.rs`, `explain_analyze_stream_job.rs`, `create_connection.rs`
+- **`kill_process`** - Found in: `mod.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_table_drop_connector.rs`
+- **`Left`** - Found in: `create_table.rs`, `create_source.rs`, `drop_table.rs`
+- **`Like`** - Found in: `show.rs`
+- **`Link`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`List`** - Found in: `variable.rs`, `show.rs`
+- **`Literal`** - Found in: `alter_parallelism.rs`, `create_sql_function.rs`, `variable.rs`, `alter_table_column.rs`, `alter_resource_group.rs`
+- **`LocalDataChunk`** - Found in: `declare_cursor.rs`
+- **`LocalFrontend`** - Found in: `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs`, `handle_privilege.rs` (and 17 more)
+- **`LocalQuery`** - Found in: `query.rs`, `mod.rs`
+- **`LocalQueryExecution`** - Found in: `query.rs`
+- **`LocalQueryStream`** - Found in: `query.rs`, `mod.rs`
+- **`LocalSecretManager`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_secret.rs`
+- **`LogicalCdcScan`** - Found in: `create_table.rs`
+- **`LogicalProject`** - Found in: `create_index.rs`
+- **`LogicalScan`** - Found in: `create_index.rs`
+- **`LogicalSource`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`
+- **`last`** - Found in: `create_table.rs`, `create_sink.rs`, `create_sql_function.rs`
+- **`last_child`** - Found in: `explain_analyze_stream_job.rs`
+- **`last_mut`** - Found in: `create_table.rs`
+- **`latency_local_execution`** - Found in: `query.rs`
+- **`len`** - Found in: `drop_function.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs` (and 13 more)
+- **`let`** - Found in: `create_secret.rs`, `comment.rs`, `drop_function.rs`, `declare_cursor.rs`, `create_table.rs` (and 46 more)
+- **`like_default`** - Found in: `show.rs`
+- **`lines`** - Found in: `explain.rs`
+- **`list_all_nodes`** - Found in: `show.rs`, `explain_analyze_stream_job.rs`
+- **`list_frontend_nodes`** - Found in: `show.rs`
+- **`list_stream_worker_nodes`** - Found in: `explain_analyze_stream_job.rs`
+- **`list_table_fragments`** - Found in: `describe.rs`, `explain_analyze_stream_job.rs`
+- **`list_table_fragments_response`** - Found in: `describe.rs`, `explain_analyze_stream_job.rs`
+- **`load`** - Found in: `create_sink.rs`, `create_source.rs`, `create_connection.rs`
+- **`load_table`** - Found in: `create_sink.rs`
+- **`local_execute`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`logical`** - Found in: `create_view.rs`
+- **`logical_project`** - Found in: `create_sink.rs`, `create_index.rs`
+- **`logical_scan`** - Found in: `create_table.rs`, `create_index.rs`
+- **`lookahead`** - Found in: `create_sql_function.rs`
+- **`lookbehind`** - Found in: `create_sql_function.rs`
+- **`lookup_time_zone`** - Found in: `util.rs`
+
+### M
+
+- **`MaterializedView`** - Found in: `handle_privilege.rs`, `alter_parallelism.rs`, `mod.rs`, `create_mv.rs`, `show.rs` (and 5 more)
+- **`Merge`** - Found in: `create_sink.rs`, `explain_analyze_stream_job.rs`
+- **`MergeExecutor`** - Found in: `describe.rs`
+- **`MergeNode`** - Found in: `create_sink.rs`, `explain_analyze_stream_job.rs`
+- **`Meta`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`MetaBackend`** - Found in: `create_table.rs`
+- **`MqttSink`** - Found in: `create_sink.rs`
+- **`Mviews`** - Found in: `handle_privilege.rs`
+- **`macro_rules`** - Found in: `transaction.rs`
+- **`make_prost_privilege`** - Found in: `handle_privilege.rs`
+- **`make_prost_user_info`** - Found in: `create_user.rs`
+- **`map`** - Found in: `comment.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `handle_privilege.rs` (and 27 more)
+- **`map_err`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `handle_privilege.rs` (and 9 more)
+- **`map_or`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`match`** - Found in: `create_table.rs`, `query.rs`, `create_source.rs`, `alter_parallelism.rs`, `alter_resource_group.rs`
+- **`max`** - Found in: `declare_cursor.rs`, `describe.rs`, `explain_analyze_stream_job.rs`
+- **`max_column_id`** - Found in: `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`max_width`** - Found in: `describe.rs`
+- **`maybe_vnode_count`** - Found in: `alter_table_column.rs`
+- **`merge_node`** - Found in: `explain_analyze_stream_job.rs`
+- **`merge_operator_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`merged_cols`** - Found in: `create_source.rs`
+- **`merged_cols_r`** - Found in: `create_source.rs`
+- **`meta_backend`** - Found in: `create_table.rs`
+- **`meta_client`** - Found in: `wait.rs`, `create_table.rs`, `cancel_job.rs`, `recover.rs`, `flush.rs` (and 8 more)
+- **`meta_store_backend`** - Found in: `create_table.rs`
+- **`meta_store_database`** - Found in: `create_table.rs`
+- **`meta_store_endpoint`** - Found in: `create_table.rs`
+- **`meta_store_host`** - Found in: `create_table.rs`
+- **`meta_store_password`** - Found in: `create_table.rs`
+- **`meta_store_port`** - Found in: `create_table.rs`
+- **`meta_store_user`** - Found in: `create_table.rs`
+- **`metadata`** - Found in: `create_sink.rs`
+- **`min`** - Found in: `create_source.rs`
+- **`min_unix_millis`** - Found in: `declare_cursor.rs`
+- **`mismatch`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_swap_rename.rs`, `create_sql_function.rs`
+- **`mismatches`** - Found in: `create_sql_function.rs`
+- **`mock_expr`** - Found in: `create_sql_function.rs`
+- **`monitor_client`** - Found in: `explain_analyze_stream_job.rs`
+- **`monitor_service`** - Found in: `explain_analyze_stream_job.rs`
+- **`multiple_pk_definition_err`** - Found in: `create_table.rs`
+- **`must`** - Found in: `create_table.rs`, `create_sql_function.rs`, `create_function.rs`
+- **`must_dist`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`must_local`** - Found in: `query.rs`
+- **`must_need_pk`** - Found in: `create_table.rs`
+- **`must_run_in_distributed_mode`** - Found in: `query.rs`
+- **`must_run_in_local_mode`** - Found in: `query.rs`
+
+### N
+
+- **`NOTE`** - Found in: `alter_table_with_sr.rs`, `explain.rs`
+- **`Name`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_table_column.rs` (and 7 more)
+- **`NoCheck`** - Found in: `create_table.rs`
+- **`NoCreateUser`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`NoLogin`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`NoSuperUser`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`NodeBody`** - Found in: `create_sink.rs`, `explain_analyze_stream_job.rs`
+- **`NodeGroupControllerServiceClient`** - Found in: `create_mv.rs`
+- **`NonShared`** - Found in: `create_source.rs`
+- **`NotFound`** - Found in: `drop_function.rs`, `handle_privilege.rs`, `alter_parallelism.rs`, `alter_swap_rename.rs`, `create_user.rs` (and 9 more)
+- **`NotImplemented`** - Found in: `create_table.rs`
+- **`NotNull`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_column.rs`
+- **`NotSupported`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `explain.rs`, `describe.rs` (and 3 more)
+- **`Number`** - Found in: `alter_parallelism.rs`
+- **`name`** - Found in: `drop_function.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs` (and 11 more)
+- **`name_column`** - Found in: `alter_source_with_sr.rs`
+- **`name_in_runtime`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `create_function.rs`
+- **`name_strategy_from_str`** - Found in: `create_source.rs`
+- **`name_to_id`** - Found in: `create_table.rs`
+- **`named`** - Found in: `create_source.rs`
+- **`navailability_zones`** - Found in: `show.rs`
+- **`need_boundaries`** - Found in: `describe.rs`
+- **`need_row_id`** - Found in: `create_table.rs`
+- **`nendpoint_id`** - Found in: `show.rs`
+- **`new`** - Found in: `drop_function.rs`, `drop_database.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs` (and 46 more)
+- **`new_alter`** - Found in: `create_sink.rs`, `alter_table_column.rs`
+- **`new_bound`** - Found in: `extended_handle.rs`
+- **`new_bound_result`** - Found in: `extended_handle.rs`
+- **`new_c`** - Found in: `alter_table_column.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`new_column`** - Found in: `alter_table_column.rs`
+- **`new_column_name`** - Found in: `alter_table_column.rs`, `alter_source_column.rs`
+- **`new_columns`** - Found in: `alter_table_column.rs`
+- **`new_credential`** - Found in: `alter_secret.rs`
+- **`new_data_type`** - Found in: `alter_table_column.rs`
+- **`new_database_name`** - Found in: `alter_rename.rs`
+- **`new_definition`** - Found in: `alter_table_column.rs`
+- **`new_for_batch`** - Found in: `query.rs`
+- **`new_for_batch_dql`** - Found in: `query.rs`
+- **`new_for_ddl`** - Found in: `comment.rs`, `create_table.rs`, `create_source.rs`
+- **`new_for_ddl_with_secure_compare`** - Found in: `create_table.rs`
+- **`new_for_dispatcher`** - Found in: `explain_analyze_stream_job.rs`
+- **`new_for_iceberg_table_engine_sink`** - Found in: `create_sink.rs`
+- **`new_for_stream`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_index.rs`
+- **`new_for_system`** - Found in: `create_sql_function.rs`, `describe.rs`, `show.rs`
+- **`new_format_encode`** - Found in: `alter_source_with_sr.rs`
+- **`new_index_name`** - Found in: `alter_rename.rs`
+- **`new_initial`** - Found in: `create_table.rs`, `create_source.rs`, `create_table_as.rs`
+- **`new_name`** - Found in: `alter_user.rs`
+- **`new_owner`** - Found in: `alter_owner.rs`
+- **`new_owner_name`** - Found in: `mod.rs`, `alter_owner.rs`
+- **`new_schema_id`** - Found in: `alter_set_schema.rs`
+- **`new_schema_name`** - Found in: `alter_set_schema.rs`, `mod.rs`, `alter_rename.rs`
+- **`new_secret_value_bytes`** - Found in: `alter_secret.rs`
+- **`new_sink_name`** - Found in: `alter_rename.rs`
+- **`new_source_name`** - Found in: `alter_rename.rs`
+- **`new_statement`** - Found in: `alter_table_drop_connector.rs`
+- **`new_subscription_name`** - Found in: `alter_rename.rs`
+- **`new_table_name`** - Found in: `alter_rename.rs`
+- **`new_unchecked`** - Found in: `mod.rs`
+- **`new_val`** - Found in: `variable.rs`
+- **`new_view_name`** - Found in: `alter_rename.rs`
+- **`new_with_logical_plan`** - Found in: `create_table.rs`, `create_index.rs`
+- **`new_with_param_types`** - Found in: `query.rs`, `fetch_cursor.rs`
+- **`next`** - Found in: `drop_function.rs`, `create_table.rs`, `handle_privilege.rs`, `create_source.rs`, `alter_set_schema.rs` (and 4 more)
+- **`next_col_id`** - Found in: `alter_source_with_sr.rs`
+- **`next_column_id`** - Found in: `alter_table_column.rs`
+- **`node_body`** - Found in: `create_sink.rs`, `explain_analyze_stream_job.rs`
+- **`node_group_controller_service_client`** - Found in: `create_mv.rs`
+- **`node_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`node_pretty`** - Found in: `describe.rs`
+- **`non_generated_column_descs`** - Found in: `create_table.rs`
+- **`non_generated_column_num`** - Found in: `create_table.rs`
+- **`non_generated_sql_columns`** - Found in: `create_source.rs`
+- **`non_generated_sql_defined_columns`** - Found in: `create_source.rs`
+- **`none`** - Found in: `create_table.rs`
+- **`normal_column`** - Found in: `create_source.rs`
+- **`normalize_sql`** - Found in: `mod.rs`
+- **`normalized_sql`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs`, `mod.rs` (and 3 more)
+- **`not_found_err`** - Found in: `describe.rs`
+- **`not_impl`** - Found in: `transaction.rs`
+- **`not_null_check_for_cdc_table`** - Found in: `create_table.rs`
+- **`notice`** - Found in: `create_secret.rs`, `drop_function.rs`, `drop_database.rs`, `drop_view.rs`, `alter_parallelism.rs` (and 20 more)
+- **`notice_to_user`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `util.rs`
+- **`notices`** - Found in: `mod.rs`, `create_mv.rs`
+- **`now`** - Found in: `declare_cursor.rs`, `create_table.rs`, `query.rs`
+- **`nservice_name`** - Found in: `show.rs`
+- **`nth`** - Found in: `create_sql_function.rs`
+- **`nullable`** - Found in: `create_sink.rs`
+- **`nulls_are_first`** - Found in: `create_index.rs`
+- **`nulls_first`** - Found in: `create_index.rs`
+- **`num_executors`** - Found in: `explain_analyze_stream_job.rs`
+
+### O
+
+- **`OAuth`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`ObjectCheckItem`** - Found in: `privilege.rs`, `create_schema.rs`, `use_db.rs`
+- **`ObjectId`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`ObjectName`** - Found in: `comment.rs`, `declare_cursor.rs`, `drop_database.rs`, `create_table.rs`, `drop_view.rs` (and 40 more)
+- **`ObjectNameSwapPair`** - Found in: `alter_swap_rename.rs`
+- **`ObjectType`** - Found in: `mod.rs`
+- **`OnConflict`** - Found in: `create_table.rs`, `create_table_as.rs`
+- **`OnWindowClose`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`OperateFunctionArg`** - Found in: `create_sql_function.rs`, `create_aggregate.rs`, `alter_set_schema.rs`, `create_function.rs`
+- **`OperatorId`** - Found in: `explain_analyze_stream_job.rs`
+- **`OperatorMetrics`** - Found in: `explain_analyze_stream_job.rs`
+- **`OperatorStats`** - Found in: `explain_analyze_stream_job.rs`
+- **`OptimizerContext`** - Found in: `declare_cursor.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs` (and 7 more)
+- **`OptimizerContextRef`** - Found in: `create_table.rs`, `query.rs`, `explain.rs`, `create_mv.rs`, `create_subscription.rs` (and 1 more)
+- **`OptionalAssociatedSourceId`** - Found in: `create_table.rs`
+- **`OptionalAssociatedTableId`** - Found in: `create_table.rs`
+- **`Options`** - Found in: `alter_user.rs`
+- **`OrderByExpr`** - Found in: `create_index.rs`
+- **`OrderType`** - Found in: `create_table.rs`, `create_index.rs`
+- **`OverwriteOptions`** - Found in: `create_table.rs`, `create_source.rs`
+- **`OwnedByUserCatalog`** - Found in: `privilege.rs`, `create_schema.rs`, `alter_owner.rs`
+- **`obj_name`** - Found in: `alter_parallelism.rs`, `alter_set_schema.rs`, `alter_owner.rs`, `alter_resource_group.rs`
+- **`object_name`** - Found in: `comment.rs`, `describe.rs`, `mod.rs`, `show.rs`
+- **`object_type`** - Found in: `comment.rs`, `mod.rs`
+- **`observe`** - Found in: `query.rs`
+- **`ok_or`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_secret.rs`, `alter_owner.rs`, `alter_user.rs`
+- **`ok_or_else`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `explain.rs`, `create_user.rs` (and 7 more)
+- **`old_c`** - Found in: `alter_table_column.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`old_catalog`** - Found in: `alter_table_column.rs`
+- **`old_columns`** - Found in: `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`old_format`** - Found in: `alter_source_with_sr.rs`
+- **`old_info`** - Found in: `alter_user.rs`
+- **`old_row_encode`** - Found in: `alter_source_with_sr.rs`
+- **`old_schema_name`** - Found in: `alter_set_schema.rs`
+- **`on_conflict`** - Found in: `create_table.rs`, `explain.rs`, `create_table_as.rs`, `mod.rs`, `alter_table_drop_connector.rs`
+- **`on_error`** - Found in: `show.rs`
+- **`one_line_explain`** - Found in: `describe.rs`
+- **`ones`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`opendal_sink`** - Found in: `create_sink.rs`
+- **`operator_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`operator_id_to_stream_node`** - Found in: `explain_analyze_stream_job.rs`
+- **`operator_map`** - Found in: `explain_analyze_stream_job.rs`
+- **`operator_stats`** - Found in: `explain_analyze_stream_job.rs`
+- **`operator_to_executor`** - Found in: `explain_analyze_stream_job.rs`
+- **`ops`** - Found in: `transaction.rs`
+- **`option_def`** - Found in: `create_table.rs`
+- **`optional_associated_source_id`** - Found in: `create_table.rs`
+- **`optional_associated_table_id`** - Found in: `create_table.rs`
+- **`or_default`** - Found in: `explain_analyze_stream_job.rs`
+- **`or_insert`** - Found in: `create_sink.rs`, `create_source.rs`
+- **`or_insert_with`** - Found in: `explain_analyze_stream_job.rs`
+- **`or_replace`** - Found in: `query.rs`, `explain.rs`, `create_sql_function.rs`, `create_aggregate.rs`, `mod.rs` (and 2 more)
+- **`order_by`** - Found in: `create_sink.rs`, `util.rs`
+- **`order_type`** - Found in: `create_index.rs`
+- **`ordinal`** - Found in: `create_mv.rs`
+- **`original_catalog`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`original_data_type`** - Found in: `create_source.rs`, `alter_table_column.rs`
+- **`original_definition`** - Found in: `alter_table_drop_connector.rs`
+- **`original_pb_secret_bytes`** - Found in: `alter_secret.rs`
+- **`original_secret_backend`** - Found in: `alter_secret.rs`
+- **`original_source`** - Found in: `alter_source_with_sr.rs`
+- **`original_source_def`** - Found in: `alter_table_drop_connector.rs`
+- **`original_statement`** - Found in: `alter_table_drop_connector.rs`
+- **`original_table`** - Found in: `alter_table_with_sr.rs`
+- **`original_table_def`** - Found in: `alter_table_drop_connector.rs`
+- **`original_target_columns`** - Found in: `create_sink.rs`, `alter_table_column.rs`
+- **`out_names`** - Found in: `create_index.rs`
+- **`output_latency`** - Found in: `explain_analyze_stream_job.rs`
+- **`output_rows_per_second`** - Found in: `explain_analyze_stream_job.rs`
+- **`output_throughput`** - Found in: `explain_analyze_stream_job.rs`
+- **`overwrite_options`** - Found in: `create_table.rs`, `create_source.rs`
+- **`owner`** - Found in: `privilege.rs`, `create_schema.rs`, `alter_owner.rs`
+- **`owner_id`** - Found in: `alter_owner.rs`, `use_db.rs`
+
+### P
+
+- **`PROTOBUF`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`ParameterStatus`** - Found in: `variable.rs`
+- **`ParserError`** - Found in: `create_sql_function.rs`
+- **`PartialEq`** - Found in: `create_source.rs`
+- **`PartitionComputeInfo`** - Found in: `create_sink.rs`
+- **`Password`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`PbComment`** - Found in: `comment.rs`
+- **`PbConnectionParams`** - Found in: `create_connection.rs`
+- **`PbConnectionType`** - Found in: `create_sink.rs`, `create_source.rs`, `util.rs`
+- **`PbFunction`** - Found in: `create_sql_function.rs`, `create_function.rs`
+- **`PbGrantPrivilege`** - Found in: `handle_privilege.rs`
+- **`PbIndex`** - Found in: `create_index.rs`
+- **`PbIndexColumnProperties`** - Found in: `create_index.rs`
+- **`PbJobs`** - Found in: `cancel_job.rs`, `drop_mv.rs`
+- **`PbNodeBody`** - Found in: `create_sink.rs`, `alter_table_column.rs`
+- **`PbObject`** - Found in: `privilege.rs`, `handle_privilege.rs`
+- **`PbParallelism`** - Found in: `alter_parallelism.rs`
+- **`PbRefAsType`** - Found in: `create_table.rs`
+- **`PbSchemaRegistryNameStrategy`** - Found in: `create_source.rs`
+- **`PbSecretRef`** - Found in: `create_table.rs`
+- **`PbSink`** - Found in: `create_sink.rs`
+- **`PbSource`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_table_with_sr.rs`
+- **`PbStreamFragmentGraph`** - Found in: `create_source.rs`
+- **`PbStreamJobStatus`** - Found in: `create_index.rs`
+- **`PbStreamNode`** - Found in: `explain_analyze_stream_job.rs`
+- **`PbTable`** - Found in: `create_table.rs`, `create_mv.rs`, `create_index.rs`
+- **`PbTableJobType`** - Found in: `create_table.rs`
+- **`PbTableParallelism`** - Found in: `alter_parallelism.rs`
+- **`PbThrottleTarget`** - Found in: `create_table.rs`, `mod.rs`, `alter_streaming_rate_limit.rs`
+- **`PbView`** - Found in: `create_view.rs`
+- **`PbWebhookSourceInfo`** - Found in: `create_table.rs`
+- **`PermissionDenied`** - Found in: `comment.rs`, `drop_database.rs`, `privilege.rs`, `alter_swap_rename.rs`, `recover.rs` (and 8 more)
+- **`PgFieldDescriptor`** - Found in: `query.rs`, `variable.rs`, `util.rs`, `describe.rs`, `mod.rs` (and 2 more)
+- **`PgResponse`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `drop_function.rs`, `declare_cursor.rs` (and 47 more)
+- **`PgResponseBuilder`** - Found in: `mod.rs`
+- **`PgResponseStream`** - Found in: `query.rs`, `util.rs`, `describe.rs`, `mod.rs`, `fetch_cursor.rs`
+- **`PhysicalDist`** - Found in: `create_index.rs`
+- **`PlanRef`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `explain.rs`, `create_mv.rs` (and 1 more)
+- **`PlanRoot`** - Found in: `create_table.rs`, `create_index.rs`
+- **`Portal`** - Found in: `create_connection.rs`, `extended_handle.rs`
+- **`PortalResult`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`PrepareStatement`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`Prepared`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`PreparedResult`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`PrettyConfig`** - Found in: `describe.rs`
+- **`PrivateLinkService`** - Found in: `show.rs`
+- **`ProcessList`** - Found in: `show.rs`
+- **`ProcessTime`** - Found in: `declare_cursor.rs`
+- **`Project`** - Found in: `alter_table_column.rs`
+- **`ProjectNode`** - Found in: `alter_table_column.rs`
+- **`ProtobufParserConfig`** - Found in: `create_source.rs`
+- **`ProtocolError`** - Found in: `create_sink.rs`, `create_source.rs`, `create_schema.rs`, `util.rs`, `create_mv.rs` (and 4 more)
+- **`ProvisionRequest`** - Found in: `create_mv.rs`
+- **`PulsarSink`** - Found in: `create_sink.rs`
+- **`PureStatement`** - Found in: `extended_handle.rs`
+- **`parallelism`** - Found in: `show.rs`
+- **`param_formats`** - Found in: `extended_handle.rs`
+- **`param_name`** - Found in: `alter_system.rs`
+- **`param_types`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`parameters`** - Found in: `extended_handle.rs`
+- **`parse`** - Found in: `create_table.rs`
+- **`parse_column_names`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`parse_partition_by_exprs`** - Found in: `create_table.rs`
+- **`parse_result`** - Found in: `create_sql_function.rs`
+- **`parse_sql`** - Found in: `create_table.rs`, `create_sql_function.rs`
+- **`parsed_params`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`partition_by`** - Found in: `create_table.rs`
+- **`partition_col`** - Found in: `create_table.rs`
+- **`partition_columns`** - Found in: `create_table.rs`
+- **`partition_fields`** - Found in: `create_sink.rs`
+- **`partition_info`** - Found in: `create_sink.rs`
+- **`partition_spec`** - Found in: `create_sink.rs`
+- **`partition_type`** - Found in: `create_sink.rs`
+- **`password`** - Found in: `create_table.rs`
+- **`path`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`pb_project`** - Found in: `alter_table_column.rs`
+- **`pb_secret_ref`** - Found in: `create_table.rs`
+- **`pb_source`** - Found in: `create_table.rs`, `alter_source_with_sr.rs`
+- **`pb_webhook_info`** - Found in: `create_table.rs`
+- **`peer_addr`** - Found in: `show.rs`
+- **`persistence`** - Found in: `alter_source_with_sr.rs`
+- **`pg_descs`** - Found in: `query.rs`, `fetch_cursor.rs`
+- **`pg_field`** - Found in: `util.rs`
+- **`pg_field_descriptor`** - Found in: `query.rs`, `variable.rs`, `util.rs`, `describe.rs`, `mod.rs` (and 2 more)
+- **`pg_protocol`** - Found in: `variable.rs`, `show.rs`
+- **`pg_response`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `declare_cursor.rs`, `drop_database.rs` (and 57 more)
+- **`pg_server`** - Found in: `util.rs`, `mod.rs`, `show.rs`
+- **`pg_value_format`** - Found in: `util.rs`
+- **`pin_project`** - Found in: `util.rs`
+- **`pin_project_lite`** - Found in: `util.rs`
+- **`pinned_snapshot`** - Found in: `create_table.rs`, `query.rs`
+- **`pk_col_ids`** - Found in: `create_table.rs`, `create_source.rs`, `describe.rs`
+- **`pk_column_catalogs`** - Found in: `describe.rs`
+- **`pk_column_ids`** - Found in: `create_table.rs`
+- **`pk_column_indices`** - Found in: `create_table.rs`
+- **`pk_column_names`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`pk_columns`** - Found in: `describe.rs`
+- **`pk_name`** - Found in: `create_source.rs`
+- **`pk_names`** - Found in: `create_table.rs`, `create_source.rs`
+- **`pk_names_from_table_constraints`** - Found in: `create_table.rs`
+- **`placeholder`** - Found in: `create_table.rs`, `create_source.rs`, `create_sql_function.rs`, `create_aggregate.rs`, `create_subscription.rs` (and 2 more)
+- **`plan`** - Found in: `query.rs`
+- **`plan_backfill_order`** - Found in: `create_mv.rs`
+- **`plan_common`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`plan_expr_rewriter`** - Found in: `create_index.rs`
+- **`plan_fragmenter`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`plan_fragmenter_result`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`plan_node`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs`, `explain.rs` (and 2 more)
+- **`plan_query`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`plan_result`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`plan_root`** - Found in: `create_table.rs`, `create_sink.rs`, `create_mv.rs`
+- **`poll_next`** - Found in: `util.rs`, `mod.rs`
+- **`poll_next_unpin`** - Found in: `mod.rs`
+- **`pop`** - Found in: `explain_analyze_stream_job.rs`
+- **`port`** - Found in: `create_table.rs`
+- **`portal_result`** - Found in: `fetch_cursor.rs`
+- **`position`** - Found in: `create_table.rs`, `alter_table_column.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`positions`** - Found in: `create_sink.rs`
+- **`postgres_fdw`** - Found in: `transaction.rs`
+- **`postgres_types`** - Found in: `util.rs`
+- **`prepare_statement`** - Found in: `extended_handle.rs`
+- **`prepared_result`** - Found in: `extended_handle.rs`
+- **`pretty_xmlish`** - Found in: `describe.rs`
+- **`primary_key`** - Found in: `create_table.rs`
+- **`primary_key_columns`** - Found in: `create_table.rs`
+- **`primary_table`** - Found in: `show.rs`
+- **`primary_table_desc`** - Found in: `create_index.rs`
+- **`primary_table_desc_map`** - Found in: `create_index.rs`
+- **`primary_table_id`** - Found in: `create_index.rs`
+- **`primary_table_name`** - Found in: `create_index.rs`
+- **`primary_table_name_prefix`** - Found in: `create_index.rs`
+- **`print_connection_params`** - Found in: `show.rs`, `create_connection.rs`
+- **`print_secret_ref`** - Found in: `create_connection.rs`
+- **`process_id`** - Found in: `kill_process.rs`, `mod.rs`, `show.rs`
+- **`profiling_duration`** - Found in: `explain_analyze_stream_job.rs`
+- **`profiling_duration_secs`** - Found in: `explain_analyze_stream_job.rs`
+- **`project`** - Found in: `util.rs`
+- **`project_node`** - Found in: `create_sink.rs`
+- **`project_required_cols`** - Found in: `create_index.rs`
+- **`prost_privileges`** - Found in: `handle_privilege.rs`
+- **`proto_file`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`provision`** - Found in: `create_mv.rs`
+- **`provision_resource_group`** - Found in: `create_mv.rs`
+- **`pub`** - Found in: `create_secret.rs`, `wait.rs`, `create_table.rs`, `create_sink.rs`, `query.rs` (and 13 more)
+- **`push`** - Found in: `drop_function.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs` (and 13 more)
+- **`push_str`** - Found in: `describe.rs`
+
+### Q
+
+- **`Query`** - Found in: `declare_cursor.rs`, `create_table.rs`, `query.rs`, `create_table_as.rs`, `mod.rs` (and 2 more)
+- **`QueryMode`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`qualified_index_name`** - Found in: `create_index.rs`
+- **`query_counter_local_execution`** - Found in: `query.rs`
+- **`query_formatted_result`** - Found in: `show.rs`
+- **`query_latency`** - Found in: `query.rs`
+- **`query_manager`** - Found in: `query.rs`
+- **`query_metrics`** - Found in: `query.rs`
+- **`query_mode`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`query_plan`** - Found in: `explain.rs`, `describe.rs`
+- **`query_start_time`** - Found in: `query.rs`
+- **`quote`** - Found in: `create_sql_function.rs`
+
+### R
+
+- **`ReadOnly`** - Found in: `transaction.rs`
+- **`ReadStorageTableVisitor`** - Found in: `query.rs`
+- **`ReadWrite`** - Found in: `transaction.rs`
+- **`Ready`** - Found in: `util.rs`
+- **`RedisSink`** - Found in: `create_sink.rs`
+- **`ReferentialAction`** - Found in: `drop_function.rs`
+- **`RefreshSchema`** - Found in: `mod.rs`
+- **`RelationCollectorVisitor`** - Found in: `create_sink.rs`, `query.rs`, `create_mv.rs`
+- **`Rename`** - Found in: `alter_user.rs`
+- **`RenameColumn`** - Found in: `mod.rs`
+- **`RenameConstraint`** - Found in: `mod.rs`
+- **`RenameDatabase`** - Found in: `mod.rs`
+- **`RenameIndex`** - Found in: `mod.rs`
+- **`RenameSchema`** - Found in: `mod.rs`
+- **`RenameSink`** - Found in: `mod.rs`
+- **`RenameSource`** - Found in: `mod.rs`
+- **`RenameSubscription`** - Found in: `mod.rs`
+- **`RenameTable`** - Found in: `mod.rs`
+- **`RenameView`** - Found in: `mod.rs`
+- **`RepeatableRead`** - Found in: `transaction.rs`
+- **`ReplaceJob`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`ReplaceJobPlan`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`ReplaceTable`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`Reporter`** - Found in: `variable.rs`
+- **`RequiredDist`** - Found in: `create_table.rs`, `create_index.rs`
+- **`Resolved`** - Found in: `create_table.rs`
+- **`ResourceGroup`** - Found in: `create_database.rs`, `create_mv.rs`, `alter_resource_group.rs`
+- **`Right`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_sql_function.rs`, `create_aggregate.rs` (and 8 more)
+- **`RisingWave`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `drop_function.rs`, `declare_cursor.rs` (and 63 more)
+- **`Row`** - Found in: `show.rs`
+- **`RowFormat`** - Found in: `util.rs`, `alter_source_with_sr.rs`
+- **`RowSet`** - Found in: `util.rs`
+- **`RowSetResult`** - Found in: `util.rs`, `mod.rs`
+- **`Rows`** - Found in: `mod.rs`
+- **`RwError`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs`, `util.rs` (and 5 more)
+- **`RwPgResponse`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `drop_function.rs`, `declare_cursor.rs` (and 61 more)
+- **`RwPgResponseBuilder`** - Found in: `mod.rs`, `explain_analyze_stream_job.rs`
+- **`RwPgResponseBuilderExt`** - Found in: `cancel_job.rs`, `explain.rs`, `variable.rs`, `describe.rs`, `mod.rs` (and 3 more)
+- **`RwResult`** - Found in: `util.rs`
+- **`random`** - Found in: `create_table.rs`
+- **`random_range`** - Found in: `create_source.rs`
+- **`rate_limit`** - Found in: `create_table.rs`, `create_source.rs`, `mod.rs`, `alter_streaming_rate_limit.rs`
+- **`raw_params`** - Found in: `util.rs`
+- **`read`** - Found in: `show.rs`
+- **`read_guard`** - Found in: `drop_function.rs`, `drop_database.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs` (and 36 more)
+- **`read_storage_tables`** - Found in: `declare_cursor.rs`, `query.rs`
+- **`real_index_name`** - Found in: `alter_rename.rs`
+- **`real_obj_name`** - Found in: `alter_set_schema.rs`, `alter_owner.rs`
+- **`real_path`** - Found in: `show.rs`
+- **`real_sink_name`** - Found in: `alter_rename.rs`
+- **`real_source_name`** - Found in: `alter_source_column.rs`, `alter_source_with_sr.rs`, `alter_rename.rs`
+- **`real_subscription_name`** - Found in: `alter_rename.rs`
+- **`real_table_name`** - Found in: `alter_parallelism.rs`, `util.rs`, `alter_table_column.rs`, `alter_table_drop_connector.rs`, `alter_streaming_rate_limit.rs` (and 3 more)
+- **`real_value`** - Found in: `comment.rs`, `declare_cursor.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs` (and 19 more)
+- **`real_view_name`** - Found in: `alter_rename.rs`
+- **`recover`** - Found in: `recover.rs`
+- **`ref_as`** - Found in: `create_table.rs`
+- **`refed_column`** - Found in: `alter_table_column.rs`
+- **`referred_generated_column`** - Found in: `create_table.rs`
+- **`refresh_sr_and_get_columns_diff`** - Found in: `alter_source_with_sr.rs`
+- **`regular`** - Found in: `create_source.rs`
+- **`remove`** - Found in: `drop_function.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs` (and 4 more)
+- **`remove_all_cursor`** - Found in: `close_cursor.rs`
+- **`remove_all_query_cursor`** - Found in: `transaction.rs`
+- **`remove_cursor`** - Found in: `close_cursor.rs`
+- **`removed_column`** - Found in: `alter_table_column.rs`
+- **`render_graph_with_metrics`** - Found in: `explain_analyze_stream_job.rs`
+- **`reparse_table_for_sink`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`repeat`** - Found in: `create_sql_function.rs`
+- **`replace`** - Found in: `transaction.rs`, `alter_source_with_sr.rs`
+- **`replace_job`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`replace_job_plan`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`replace_source`** - Found in: `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`replace_table`** - Found in: `alter_table_with_sr.rs`, `alter_table_column.rs`, `alter_table_drop_connector.rs`
+- **`report_status`** - Found in: `variable.rs`
+- **`require_super`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`required_cols`** - Found in: `create_table.rs`
+- **`res_str`** - Found in: `alter_source_with_sr.rs`
+- **`reset_config`** - Found in: `use_db.rs`, `alter_system.rs`
+- **`resolve_connection_ref_and_secret_ref`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_sink_props.rs`
+- **`resolve_create_connection_payload`** - Found in: `create_connection.rs`
+- **`resolve_database_name`** - Found in: `drop_database.rs`, `handle_privilege.rs`, `create_database.rs`, `alter_rename.rs`, `use_db.rs`
+- **`resolve_index_name`** - Found in: `create_index.rs`, `alter_rename.rs`
+- **`resolve_index_schema`** - Found in: `explain.rs`, `create_index.rs`
+- **`resolve_privatelink_in_with_option`** - Found in: `create_sink.rs`, `create_source.rs`, `create_connection.rs`
+- **`resolve_resource_group`** - Found in: `create_database.rs`, `alter_resource_group.rs`
+- **`resolve_schema_name`** - Found in: `handle_privilege.rs`, `create_schema.rs`, `alter_set_schema.rs`, `drop_schema.rs`, `alter_rename.rs`
+- **`resolve_schema_qualified_name`** - Found in: `create_secret.rs`, `comment.rs`, `drop_function.rs`, `declare_cursor.rs`, `create_table.rs` (and 35 more)
+- **`resolve_secret_ref_in_with_options`** - Found in: `create_source.rs`, `alter_source_with_sr.rs`, `create_connection.rs`
+- **`resolve_sink_name`** - Found in: `alter_rename.rs`
+- **`resolve_source_name`** - Found in: `alter_rename.rs`
+- **`resolve_subscription_name`** - Found in: `alter_rename.rs`
+- **`resolve_table_name`** - Found in: `alter_rename.rs`
+- **`resolve_user_name`** - Found in: `create_user.rs`, `create_schema.rs`, `create_database.rs`, `alter_owner.rs`, `drop_user.rs` (and 1 more)
+- **`resolve_view_name`** - Found in: `alter_rename.rs`
+- **`resolved_table_name`** - Found in: `create_table.rs`
+- **`resolved_with_options`** - Found in: `create_sink.rs`, `alter_sink_props.rs`
+- **`resource_group`** - Found in: `create_database.rs`, `mod.rs`, `create_mv.rs`, `alter_resource_group.rs`
+- **`result_formats`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`result_string`** - Found in: `util.rs`
+- **`retain`** - Found in: `create_source.rs`, `alter_table_drop_connector.rs`
+- **`retention_seconds`** - Found in: `declare_cursor.rs`, `create_table.rs`, `create_subscription.rs`, `show.rs`, `create_index.rs`
+- **`return_type`** - Found in: `create_source.rs`, `create_sql_function.rs`, `create_aggregate.rs`, `show.rs`, `create_function.rs`
+- **`returning_schema`** - Found in: `fetch_cursor.rs`
+- **`rev`** - Found in: `alter_table_drop_connector.rs`
+- **`revoke_grant_option`** - Found in: `handle_privilege.rs`
+- **`revoke_privilege`** - Found in: `handle_privilege.rs`
+- **`rewrite_expr`** - Found in: `create_table.rs`, `create_index.rs`
+- **`rewrite_now_to_proctime`** - Found in: `create_sink.rs`
+- **`rewrite_table_definition`** - Found in: `alter_table_drop_connector.rs`
+- **`rewritten_expr_impl`** - Found in: `create_table.rs`
+- **`risingwave_batch`** - Found in: `query.rs`, `explain.rs`, `show.rs`
+- **`risingwave_common`** - Found in: `create_secret.rs`, `declare_cursor.rs`, `create_table.rs`, `create_sink.rs`, `query.rs` (and 46 more)
+- **`risingwave_connector`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `util.rs`, `alter_table_column.rs` (and 6 more)
+- **`risingwave_expr`** - Found in: `query.rs`, `create_aggregate.rs`, `describe.rs`, `show.rs`, `create_function.rs`
+- **`risingwave_pb`** - Found in: `create_secret.rs`, `comment.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs` (and 32 more)
+- **`risingwave_rpc_client`** - Found in: `show.rs`
+- **`risingwave_sqlparser`** - Found in: `create_secret.rs`, `comment.rs`, `declare_cursor.rs`, `drop_database.rs`, `create_table.rs` (and 55 more)
+- **`rng`** - Found in: `create_source.rs`
+- **`root_catalog`** - Found in: `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs`, `handle_privilege.rs` (and 26 more)
+- **`root_node`** - Found in: `explain_analyze_stream_job.rs`
+- **`root_or_dispatch_nodes`** - Found in: `explain_analyze_stream_job.rs`
+- **`row_cnt_format_opt`** - Found in: `query.rs`
+- **`row_cnt_opt`** - Found in: `fetch_cursor.rs`
+- **`row_encode`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`row_id_as_pk`** - Found in: `create_table.rs`
+- **`row_id_column`** - Found in: `create_table.rs`
+- **`row_id_index`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_column.rs`
+- **`row_options`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`row_set`** - Found in: `describe.rs`, `show.rs`
+- **`row_stream`** - Found in: `query.rs`
+- **`rows`** - Found in: `cancel_job.rs`, `explain.rs`, `variable.rs`, `util.rs`, `describe.rs` (and 4 more)
+- **`run_in_local_mode`** - Found in: `query.rs`
+- **`run_sql`** - Found in: `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs`, `handle_privilege.rs` (and 17 more)
+- **`run_sql_with_session`** - Found in: `create_source.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`run_user_sql`** - Found in: `drop_database.rs`, `create_user.rs`, `create_database.rs`
+- **`running_sqls`** - Found in: `show.rs`
+- **`rw_db_name`** - Found in: `create_table.rs`
+- **`rw_key`** - Found in: `create_source.rs`
+- **`rw_schema_name`** - Found in: `create_table.rs`
+- **`rw_timestamp`** - Found in: `declare_cursor.rs`, `query.rs`
+
+### S
+
+- **`SECURE_COMPARE`** - Found in: `create_table.rs`
+- **`Scalar`** - Found in: `create_sql_function.rs`, `create_function.rs`
+- **`ScalarFunction`** - Found in: `create_sql_function.rs`, `create_function.rs`
+- **`ScalarRefImpl`** - Found in: `util.rs`
+- **`SchemaCatalog`** - Found in: `show.rs`, `create_connection.rs`
+- **`SchemaId`** - Found in: `create_table.rs`, `create_sink.rs`, `privilege.rs`, `handle_privilege.rs`, `drop_secret.rs` (and 3 more)
+- **`SchemaLocation`** - Found in: `create_source.rs`
+- **`SchemaPath`** - Found in: `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs`, `handle_privilege.rs` (and 26 more)
+- **`SchemaRegistry`** - Found in: `create_sink.rs`, `create_connection.rs`
+- **`SchemaRegistryConfig`** - Found in: `create_source.rs`
+- **`Schemas`** - Found in: `handle_privilege.rs`
+- **`SearchPath`** - Found in: `show.rs`
+- **`SecretBackend`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`SecretCatalog`** - Found in: `drop_secret.rs`
+- **`SecretId`** - Found in: `handle_privilege.rs`, `create_connection.rs`
+- **`SecretManagement`** - Found in: `create_secret.rs`, `create_sink.rs`, `create_source.rs`, `alter_secret.rs`, `drop_secret.rs`
+- **`SecretMetaBackend`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`SecretRef`** - Found in: `create_connection.rs`
+- **`SecretRefAsType`** - Found in: `create_table.rs`
+- **`Secrets`** - Found in: `handle_privilege.rs`
+- **`SecureCompare`** - Found in: `create_table.rs`
+- **`SecureCompareContext`** - Found in: `create_table.rs`
+- **`Select`** - Found in: `query.rs`, `util.rs`, `create_mv.rs`
+- **`SelectItem`** - Found in: `util.rs`
+- **`SessionConfig`** - Found in: `alter_system.rs`
+- **`SessionImpl`** - Found in: `wait.rs`, `declare_cursor.rs`, `create_table.rs`, `create_sink.rs`, `query.rs` (and 20 more)
+- **`SessionNotFound`** - Found in: `kill_process.rs`
+- **`SetBackfillRateLimit`** - Found in: `mod.rs`
+- **`SetDataType`** - Found in: `alter_table_column.rs`
+- **`SetDmlRateLimit`** - Found in: `mod.rs`
+- **`SetExpr`** - Found in: `query.rs`, `util.rs`
+- **`SetOperation`** - Found in: `query.rs`
+- **`SetParallelism`** - Found in: `mod.rs`
+- **`SetResourceGroup`** - Found in: `mod.rs`
+- **`SetSchema`** - Found in: `mod.rs`
+- **`SetSinkProps`** - Found in: `mod.rs`
+- **`SetSinkRateLimit`** - Found in: `mod.rs`
+- **`SetSourceRateLimit`** - Found in: `mod.rs`
+- **`SetTimeZone`** - Found in: `mod.rs`
+- **`SetTimeZoneValue`** - Found in: `variable.rs`
+- **`SetTransaction`** - Found in: `mod.rs`
+- **`SetVariable`** - Found in: `mod.rs`
+- **`SetVariableValue`** - Found in: `alter_parallelism.rs`, `variable.rs`, `create_database.rs`, `alter_system.rs`, `alter_resource_group.rs`
+- **`SetVariableValueSingle`** - Found in: `alter_parallelism.rs`, `alter_resource_group.rs`
+- **`Share`** - Found in: `describe.rs`
+- **`SharedCdc`** - Found in: `create_source.rs`
+- **`SharedCdcSource`** - Found in: `create_table.rs`
+- **`SharedNonCdc`** - Found in: `create_source.rs`
+- **`ShowClusterRow`** - Found in: `show.rs`
+- **`ShowColumnRow`** - Found in: `describe.rs`, `show.rs`
+- **`ShowConnectionRow`** - Found in: `show.rs`
+- **`ShowCreateObject`** - Found in: `mod.rs`
+- **`ShowCreateObjectRow`** - Found in: `show.rs`
+- **`ShowCreateType`** - Found in: `show.rs`
+- **`ShowCursorRow`** - Found in: `show.rs`
+- **`ShowFunctionRow`** - Found in: `show.rs`
+- **`ShowIndexRow`** - Found in: `show.rs`
+- **`ShowJobRow`** - Found in: `show.rs`
+- **`ShowObject`** - Found in: `show.rs`
+- **`ShowObjectRow`** - Found in: `show.rs`
+- **`ShowObjects`** - Found in: `mod.rs`
+- **`ShowProcessListRow`** - Found in: `show.rs`
+- **`ShowStatementFilter`** - Found in: `show.rs`
+- **`ShowSubscriptionCursorRow`** - Found in: `show.rs`
+- **`ShowSubscriptionRow`** - Found in: `show.rs`
+- **`ShowTransactionIsolationLevel`** - Found in: `mod.rs`
+- **`ShowVariable`** - Found in: `mod.rs`
+- **`ShowVariableAllRow`** - Found in: `variable.rs`
+- **`ShowVariableParamsRow`** - Found in: `variable.rs`
+- **`ShowVariableRow`** - Found in: `variable.rs`, `transaction.rs`
+- **`Single`** - Found in: `alter_parallelism.rs`, `variable.rs`, `alter_resource_group.rs`
+- **`SingleQuotedDef`** - Found in: `create_sql_function.rs`
+- **`SingleQuotedString`** - Found in: `create_secret.rs`, `variable.rs`, `alter_resource_group.rs`
+- **`Sink`** - Found in: `alter_swap_rename.rs`, `explain_analyze_stream_job.rs`
+- **`SinkCatalog`** - Found in: `create_sink.rs`, `alter_table_column.rs`
+- **`SinkDecouple`** - Found in: `create_table.rs`
+- **`SinkEncode`** - Found in: `create_sink.rs`
+- **`SinkError`** - Found in: `create_sink.rs`
+- **`SinkFormat`** - Found in: `create_sink.rs`
+- **`SinkFormatDesc`** - Found in: `create_sink.rs`
+- **`SinkId`** - Found in: `create_sink.rs`, `handle_privilege.rs`, `alter_set_schema.rs`, `alter_owner.rs`, `alter_rename.rs`
+- **`SinkPlanContext`** - Found in: `create_sink.rs`
+- **`Sinks`** - Found in: `handle_privilege.rs`
+- **`SnowflakeSink`** - Found in: `create_sink.rs`
+- **`Some`** - Found in: `create_secret.rs`, `drop_function.rs`, `declare_cursor.rs`, `create_table.rs`, `create_sink.rs` (and 41 more)
+- **`Source`** - Found in: `alter_swap_rename.rs`, `describe.rs`, `show.rs`
+- **`SourceBackfillExecutor`** - Found in: `create_source.rs`
+- **`SourceCatalog`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`, `alter_table_drop_connector.rs`
+- **`SourceEncode`** - Found in: `alter_source_column.rs`
+- **`SourceExecutor`** - Found in: `create_source.rs`
+- **`SourceId`** - Found in: `handle_privilege.rs`, `alter_set_schema.rs`, `alter_owner.rs`, `alter_rename.rs`
+- **`SourceNodeKind`** - Found in: `create_table.rs`, `create_source.rs`
+- **`SourceSchemaCompatExt`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `explain.rs`, `util.rs` (and 2 more)
+- **`SourceStruct`** - Found in: `alter_source_column.rs`
+- **`SourceWatermark`** - Found in: `create_table.rs`, `create_source.rs`
+- **`Sources`** - Found in: `handle_privilege.rs`
+- **`SpecificParserConfig`** - Found in: `create_source.rs`
+- **`SqlColumnStrategy`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `alter_table_column.rs` (and 1 more)
+- **`SqlOption`** - Found in: `create_secret.rs`, `alter_secret.rs`, `alter_source_with_sr.rs`, `alter_sink_props.rs`
+- **`SqlOptionValue`** - Found in: `create_source.rs`
+- **`StartTransaction`** - Found in: `mod.rs`
+- **`StatementType`** - Found in: `create_secret.rs`, `comment.rs`, `wait.rs`, `drop_function.rs`, `declare_cursor.rs` (and 61 more)
+- **`StaticSessionData`** - Found in: `util.rs`
+- **`StreamExt`** - Found in: `util.rs`, `mod.rs`
+- **`StreamFragmentGraph`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_table_column.rs`
+- **`StreamGraphFormatter`** - Found in: `describe.rs`
+- **`StreamJobStatus`** - Found in: `drop_mv.rs`
+- **`StreamJobTracker`** - Found in: `create_mv.rs`
+- **`StreamMaterialize`** - Found in: `alter_table_column.rs`, `create_index.rs`
+- **`StreamNode`** - Found in: `create_sink.rs`, `describe.rs`, `explain_analyze_stream_job.rs`
+- **`StreamProject`** - Found in: `create_sink.rs`
+- **`StreamSourceInfo`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`Struct`** - Found in: `create_sink.rs`, `show.rs`
+- **`StructType`** - Found in: `create_table.rs`, `create_source.rs`, `create_sql_function.rs`, `create_mv.rs`, `create_function.rs`
+- **`Subscription`** - Found in: `declare_cursor.rs`, `query.rs`, `alter_swap_rename.rs`
+- **`SubscriptionCatalog`** - Found in: `create_subscription.rs`
+- **`SubscriptionCursor`** - Found in: `show.rs`
+- **`SubscriptionId`** - Found in: `handle_privilege.rs`, `alter_set_schema.rs`, `alter_owner.rs`, `create_subscription.rs`, `alter_rename.rs`
+- **`SubscriptionState`** - Found in: `create_subscription.rs`
+- **`Subscriptions`** - Found in: `handle_privilege.rs`
+- **`SuperUser`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`SwapRenameSchema`** - Found in: `mod.rs`
+- **`SwapRenameSink`** - Found in: `mod.rs`
+- **`SwapRenameSource`** - Found in: `mod.rs`
+- **`SwapRenameSubscription`** - Found in: `mod.rs`
+- **`SwapRenameTable`** - Found in: `mod.rs`
+- **`SwapRenameView`** - Found in: `mod.rs`
+- **`SysTableVisitor`** - Found in: `query.rs`
+- **`SystemParamsRead`** - Found in: `create_sink.rs`, `create_source.rs`, `variable.rs`, `alter_system.rs`, `create_connection.rs`
+- **`SystemTable`** - Found in: `describe.rs`, `show.rs`
+- **`s_shared`** - Found in: `alter_source_column.rs`
+- **`sanity_check_for_table_on_cdc_source`** - Found in: `create_table.rs`
+- **`sbc_addr`** - Found in: `create_mv.rs`
+- **`sbc_address`** - Found in: `create_mv.rs`
+- **`scan_node`** - Found in: `create_table.rs`
+- **`schedule`** - Found in: `query.rs`
+- **`schema`** - Found in: `create_sink.rs`, `query.rs`, `create_table_as.rs`, `create_index.rs`
+- **`schema_catalog`** - Found in: `show.rs`, `create_connection.rs`
+- **`schema_has_schema_registry`** - Found in: `create_source.rs`, `alter_table_with_sr.rs`, `alter_source_with_sr.rs`
+- **`schema_id`** - Found in: `create_secret.rs`, `comment.rs`, `create_table.rs`, `create_sink.rs`, `create_source.rs` (and 12 more)
+- **`schema_name`** - Found in: `create_secret.rs`, `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs` (and 36 more)
+- **`schema_or_search_path`** - Found in: `show.rs`
+- **`schema_owner`** - Found in: `privilege.rs`, `create_schema.rs`
+- **`schema_path`** - Found in: `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs`, `handle_privilege.rs` (and 25 more)
+- **`schema_registry`** - Found in: `create_source.rs`
+- **`schema_registry_conn_ref`** - Found in: `create_sink.rs`
+- **`schema_table_name`** - Found in: `create_table.rs`
+- **`scheme`** - Found in: `create_table.rs`
+- **`search_path`** - Found in: `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `handle_privilege.rs`, `alter_parallelism.rs` (and 24 more)
+- **`secret_access_key`** - Found in: `create_table.rs`, `create_source.rs`
+- **`secret_backend`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`secret_catalog`** - Found in: `create_table.rs`, `alter_secret.rs`, `drop_secret.rs`
+- **`secret_id`** - Found in: `create_table.rs`, `handle_privilege.rs`, `alter_secret.rs`, `create_connection.rs`
+- **`secret_name`** - Found in: `create_secret.rs`, `create_table.rs`, `handle_privilege.rs`, `alter_secret.rs`, `drop_secret.rs` (and 1 more)
+- **`secret_payload`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`secret_ref`** - Found in: `create_table.rs`, `create_connection.rs`
+- **`secret_refs`** - Found in: `create_table.rs`, `create_sink.rs`, `create_table_as.rs`, `create_view.rs`, `create_connection.rs`
+- **`secret_to_str`** - Found in: `create_secret.rs`, `alter_secret.rs`
+- **`secure_compare_context`** - Found in: `create_table.rs`
+- **`select_list`** - Found in: `alter_table_column.rs`
+- **`serde_json`** - Found in: `create_table.rs`, `explain.rs`, `create_table_as.rs`, `show.rs`, `create_index.rs` (and 1 more)
+- **`serverless_backfill_controller`** - Found in: `create_mv.rs`
+- **`serverless_backfill_enabled`** - Found in: `create_mv.rs`
+- **`service_name`** - Found in: `show.rs`
+- **`session_config`** - Found in: `declare_cursor.rs`, `create_table.rs`, `query.rs`, `variable.rs`, `show.rs` (and 1 more)
+- **`session_ctx`** - Found in: `create_table.rs`, `create_mv.rs`
+- **`session_data`** - Found in: `util.rs`
+- **`session_database_id`** - Found in: `handle_privilege.rs`
+- **`session_exists`** - Found in: `kill_process.rs`
+- **`session_id`** - Found in: `create_sink.rs`, `kill_process.rs`, `create_mv.rs`, `create_subscription.rs`, `show.rs` (and 1 more)
+- **`session_impl`** - Found in: `alter_swap_rename.rs`
+- **`session_ref`** - Found in: `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs`, `handle_privilege.rs` (and 15 more)
+- **`session_timezone`** - Found in: `create_index.rs`
+- **`session_user`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`session_user_ref`** - Found in: `privilege.rs`
+- **`sessions_map`** - Found in: `show.rs`
+- **`set`** - Found in: `alter_table_column.rs`
+- **`set_clause`** - Found in: `create_table.rs`
+- **`set_config`** - Found in: `variable.rs`, `alter_system.rs`
+- **`set_config_report`** - Found in: `variable.rs`
+- **`set_expr`** - Found in: `query.rs`
+- **`set_out_names`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`set_retention_seconds`** - Found in: `create_subscription.rs`
+- **`set_session_param`** - Found in: `alter_system.rs`
+- **`set_system_param`** - Found in: `alter_system.rs`
+- **`set_var_to_param_str`** - Found in: `variable.rs`, `mod.rs`, `alter_system.rs`
+- **`show_all`** - Found in: `variable.rs`
+- **`show_create_type`** - Found in: `show.rs`
+- **`show_object`** - Found in: `mod.rs`
+- **`show_process_list_impl`** - Found in: `show.rs`
+- **`signature_expr`** - Found in: `create_table.rs`
+- **`simple_record`** - Found in: `describe.rs`
+- **`sink_catalog`** - Found in: `create_sink.rs`, `describe.rs`, `show.rs`
+- **`sink_col_expr`** - Found in: `create_sink.rs`
+- **`sink_col_idx`** - Found in: `create_sink.rs`
+- **`sink_columns`** - Found in: `alter_table_column.rs`
+- **`sink_database_id`** - Found in: `create_sink.rs`
+- **`sink_decouple`** - Found in: `create_table.rs`
+- **`sink_desc`** - Found in: `create_sink.rs`
+- **`sink_from`** - Found in: `create_table.rs`, `create_sink.rs`, `extended_handle.rs`
+- **`sink_from_table_name`** - Found in: `create_sink.rs`
+- **`sink_handler_args`** - Found in: `create_table.rs`
+- **`sink_id`** - Found in: `create_sink.rs`, `handle_privilege.rs`, `alter_parallelism.rs`, `alter_swap_rename.rs`, `describe.rs` (and 8 more)
+- **`sink_into_table_name`** - Found in: `create_sink.rs`
+- **`sink_name`** - Found in: `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `mod.rs`, `drop_sink.rs` (and 2 more)
+- **`sink_names`** - Found in: `show.rs`
+- **`sink_plan`** - Found in: `create_sink.rs`, `explain.rs`
+- **`sink_schema`** - Found in: `create_table.rs`, `create_sink.rs`
+- **`sink_schema_id`** - Found in: `create_sink.rs`
+- **`sink_schema_name`** - Found in: `create_sink.rs`
+- **`sink_table_name`** - Found in: `create_sink.rs`
+- **`sink_visible_col_idxes`** - Found in: `create_sink.rs`
+- **`sink_visible_col_idxes_by_name`** - Found in: `create_sink.rs`
+- **`sink_with`** - Found in: `create_table.rs`
+- **`skip`** - Found in: `create_source.rs`, `create_index.rs`
+- **`sleep`** - Found in: `explain_analyze_stream_job.rs`
+- **`snapshot_value`** - Found in: `create_table.rs`
+- **`sort`** - Found in: `show.rs`
+- **`sort_util`** - Found in: `create_table.rs`, `create_index.rs`
+- **`sorted_by_key`** - Found in: `describe.rs`, `show.rs`
+- **`source`** - Found in: `create_source.rs`
+- **`source_add_partition_offset_cols`** - Found in: `create_source.rs`
+- **`source_catalog`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`, `alter_table_drop_connector.rs`
+- **`source_database_name`** - Found in: `create_table.rs`
+- **`source_def`** - Found in: `alter_table_drop_connector.rs`
+- **`source_f`** - Found in: `create_sink.rs`
+- **`source_handler_args`** - Found in: `create_table.rs`
+- **`source_id`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_table_drop_connector.rs`, `alter_streaming_rate_limit.rs`, `drop_table.rs` (and 1 more)
+- **`source_info`** - Found in: `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`source_name`** - Found in: `create_table.rs`, `handle_privilege.rs`, `create_source.rs`, `mod.rs`, `alter_source_column.rs` (and 2 more)
+- **`source_names`** - Found in: `show.rs`
+- **`source_node`** - Found in: `create_table.rs`, `create_source.rs`
+- **`source_object`** - Found in: `alter_swap_rename.rs`
+- **`source_rate_limit`** - Found in: `create_table.rs`, `create_source.rs`
+- **`source_watermark`** - Found in: `create_source.rs`
+- **`source_watermarks`** - Found in: `create_table.rs`, `create_source.rs`, `explain.rs`, `mod.rs`, `alter_table_drop_connector.rs`
+- **`source_with`** - Found in: `create_table.rs`
+- **`source_with_properties`** - Found in: `create_table.rs`
+- **`specific_param_types`** - Found in: `query.rs`, `fetch_cursor.rs`, `extended_handle.rs`
+- **`split`** - Found in: `create_table.rs`
+- **`split_ascii_whitespace`** - Found in: `explain_analyze_stream_job.rs`
+- **`split_off`** - Found in: `create_source.rs`
+- **`split_once`** - Found in: `create_table.rs`
+- **`split_whitespace`** - Found in: `create_sql_function.rs`
+- **`sql_column_strategy`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_column.rs`
+- **`sql_columns_defs`** - Found in: `create_source.rs`
+- **`sql_create_index`** - Found in: `drop_index.rs`
+- **`sql_create_mv`** - Found in: `drop_sink.rs`, `drop_mv.rs`
+- **`sql_create_sink`** - Found in: `drop_sink.rs`
+- **`sql_create_table`** - Found in: `drop_sink.rs`, `drop_index.rs`, `drop_table.rs`, `drop_mv.rs`
+- **`sql_defined_pk`** - Found in: `create_source.rs`
+- **`sql_defined_pk_names`** - Found in: `create_source.rs`
+- **`sql_drop_index`** - Found in: `drop_index.rs`
+- **`sql_drop_mv`** - Found in: `drop_mv.rs`
+- **`sql_drop_sink`** - Found in: `drop_sink.rs`
+- **`sql_drop_table`** - Found in: `drop_table.rs`
+- **`sql_options`** - Found in: `alter_secret.rs`
+- **`sql_pk_names`** - Found in: `create_source.rs`
+- **`src`** - Found in: `alter_source_with_sr.rs`
+- **`src_obj_name`** - Found in: `alter_swap_rename.rs`
+- **`src_object_id`** - Found in: `alter_swap_rename.rs`
+- **`src_owner`** - Found in: `alter_swap_rename.rs`
+- **`src_schema_name`** - Found in: `alter_swap_rename.rs`
+- **`src_schema_path`** - Found in: `alter_swap_rename.rs`
+- **`src_sink`** - Found in: `alter_swap_rename.rs`
+- **`src_source`** - Found in: `alter_swap_rename.rs`
+- **`src_subscription`** - Found in: `alter_swap_rename.rs`
+- **`src_table`** - Found in: `alter_swap_rename.rs`
+- **`src_view`** - Found in: `alter_swap_rename.rs`
+- **`stage_graph`** - Found in: `explain.rs`
+- **`start`** - Found in: `create_sql_function.rs`
+- **`start_record`** - Found in: `explain_analyze_stream_job.rs`
+- **`start_rw_timestamp`** - Found in: `declare_cursor.rs`
+- **`started_at`** - Found in: `show.rs`
+- **`starts_with`** - Found in: `create_source.rs`, `create_schema.rs`, `create_index.rs`
+- **`state_info_string`** - Found in: `show.rs`
+- **`state_table_ids`** - Found in: `describe.rs`
+- **`statement_timeout`** - Found in: `query.rs`
+- **`statement_type`** - Found in: `mod.rs`
+- **`static_session`** - Found in: `util.rs`
+- **`status`** - Found in: `variable.rs`
+- **`stmt_type`** - Found in: `drop_function.rs`, `query.rs`, `alter_parallelism.rs`, `alter_swap_rename.rs`, `alter_set_schema.rs` (and 8 more)
+- **`stream_fragmenter`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `explain.rs`, `create_table_as.rs` (and 2 more)
+- **`stream_graph_formatter`** - Found in: `describe.rs`
+- **`stream_job_status`** - Found in: `create_index.rs`, `drop_mv.rs`
+- **`stream_key`** - Found in: `create_table.rs`, `describe.rs`
+- **`stream_node`** - Found in: `create_sink.rs`, `alter_table_column.rs`, `explain_analyze_stream_job.rs`
+- **`stream_node_output_blocking_duration_ns`** - Found in: `explain_analyze_stream_job.rs`
+- **`stream_node_output_row_count`** - Found in: `explain_analyze_stream_job.rs`
+- **`stream_nodes`** - Found in: `explain_analyze_stream_job.rs`
+- **`stream_plan`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `describe.rs`, `alter_table_column.rs` (and 1 more)
+- **`stream_rows`** - Found in: `query.rs`
+- **`stream_worker_nodes`** - Found in: `explain_analyze_stream_job.rs`
+- **`streaming_config`** - Found in: `create_source.rs`
+- **`streaming_manager`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_subscription.rs`, `create_index.rs`
+- **`streaming_use_arrangement_backfill`** - Found in: `create_mv.rs`
+- **`streaming_use_shared_source`** - Found in: `create_source.rs`, `alter_source_column.rs`, `alter_source_with_sr.rs`
+- **`string_val`** - Found in: `variable.rs`
+- **`strong_schema`** - Found in: `create_source.rs`
+- **`struct_fields`** - Found in: `create_sink.rs`
+- **`struct_from_fields`** - Found in: `create_sink.rs`
+- **`sub_name`** - Found in: `declare_cursor.rs`, `query.rs`, `handle_privilege.rs`
+- **`sub_schema_name`** - Found in: `declare_cursor.rs`
+- **`subscription_build_millis`** - Found in: `declare_cursor.rs`
+- **`subscription_catalog`** - Found in: `create_subscription.rs`
+- **`subscription_cursor_error_count`** - Found in: `declare_cursor.rs`
+- **`subscription_database_id`** - Found in: `create_subscription.rs`
+- **`subscription_from`** - Found in: `create_subscription.rs`
+- **`subscription_from_table_name`** - Found in: `create_subscription.rs`
+- **`subscription_id`** - Found in: `handle_privilege.rs`, `alter_swap_rename.rs`, `alter_set_schema.rs`, `alter_owner.rs`, `show.rs` (and 2 more)
+- **`subscription_name`** - Found in: `mod.rs`, `create_subscription.rs`, `show.rs`, `drop_subscription.rs`, `alter_rename.rs`
+- **`subscription_schema_id`** - Found in: `create_subscription.rs`
+- **`subscription_schema_name`** - Found in: `create_subscription.rs`
+- **`subscription_state`** - Found in: `create_subscription.rs`
+- **`support_barrier_read`** - Found in: `query.rs`
+- **`supports`** - Found in: `create_sql_function.rs`
+- **`sync_scope`** - Found in: `query.rs`
+- **`sys_table_catalog`** - Found in: `describe.rs`, `show.rs`
+- **`system`** - Found in: `create_source.rs`
+- **`system_column`** - Found in: `create_table.rs`
+- **`system_param`** - Found in: `create_sink.rs`, `create_source.rs`, `variable.rs`, `alter_system.rs`, `create_connection.rs`
+- **`system_params_manager`** - Found in: `create_sink.rs`, `create_source.rs`, `create_connection.rs`
+
+### T
+
+- **`TODO`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs`, `create_mv.rs` (and 4 more)
+- **`Table`** - Found in: `alter_swap_rename.rs`, `create_sql_function.rs`, `explain_analyze_stream_job.rs`, `create_function.rs`
+- **`TableCatalog`** - Found in: `create_table.rs`, `create_sink.rs`, `alter_table_with_sr.rs`, `util.rs`, `alter_table_column.rs` (and 2 more)
+- **`TableConstraint`** - Found in: `create_table.rs`, `create_source.rs`
+- **`TableDesc`** - Found in: `create_index.rs`
+- **`TableDml`** - Found in: `mod.rs`, `alter_streaming_rate_limit.rs`
+- **`TableFactor`** - Found in: `util.rs`
+- **`TableFragmentInfo`** - Found in: `describe.rs`
+- **`TableFunction`** - Found in: `create_sql_function.rs`, `create_function.rs`
+- **`TableId`** - Found in: `create_table.rs`, `query.rs`, `handle_privilege.rs`, `create_source.rs`, `alter_set_schema.rs` (and 4 more)
+- **`TableJobType`** - Found in: `create_table.rs`, `create_sink.rs`, `create_table_as.rs`, `alter_table_column.rs`, `alter_table_drop_connector.rs`
+- **`TableParallelism`** - Found in: `alter_parallelism.rs`
+- **`TableType`** - Found in: `handle_privilege.rs`, `alter_parallelism.rs`, `mod.rs`, `alter_table_column.rs`, `drop_index.rs` (and 5 more)
+- **`TableVersion`** - Found in: `create_table.rs`
+- **`TableWithJoins`** - Found in: `util.rs`
+- **`TableWithSource`** - Found in: `create_table.rs`, `mod.rs`, `alter_streaming_rate_limit.rs`
+- **`Tables`** - Found in: `handle_privilege.rs`
+- **`TelemetryDatabaseObject`** - Found in: `create_sink.rs`, `create_source.rs`
+- **`TestRecord`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`TestRecordAlterType`** - Found in: `alter_source_with_sr.rs`
+- **`TestRecordExt`** - Found in: `alter_source_with_sr.rs`
+- **`ThrottleTarget`** - Found in: `alter_streaming_rate_limit.rs`
+- **`TimestampMsNum`** - Found in: `declare_cursor.rs`
+- **`Timestamptz`** - Found in: `util.rs`
+- **`TimestamptzHandling`** - Found in: `create_source.rs`
+- **`TimestamptzHandlingMode`** - Found in: `create_sink.rs`
+- **`ToSql`** - Found in: `util.rs`
+- **`ToStream`** - Found in: `create_source.rs`
+- **`ToStreamContext`** - Found in: `create_source.rs`
+- **`TokenizerError`** - Found in: `create_sql_function.rs`
+- **`TransactionAccessMode`** - Found in: `transaction.rs`
+- **`TransactionMode`** - Found in: `transaction.rs`
+- **`Truncate`** - Found in: `create_sink.rs`
+- **`TruncatedFmt`** - Found in: `show.rs`
+- **`table`** - Found in: `create_table.rs`, `create_mv.rs`, `alter_table_column.rs`, `create_index.rs`
+- **`table_catalog`** - Found in: `comment.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `alter_parallelism.rs` (and 12 more)
+- **`table_col_index_mapping`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`table_columns_without_rw_timestamp`** - Found in: `create_sink.rs`
+- **`table_constraints`** - Found in: `create_table.rs`
+- **`table_database_id`** - Found in: `create_subscription.rs`
+- **`table_def`** - Found in: `alter_table_drop_connector.rs`
+- **`table_desc`** - Found in: `create_index.rs`
+- **`table_factor`** - Found in: `util.rs`
+- **`table_fragment_info`** - Found in: `explain_analyze_stream_job.rs`
+- **`table_fragments`** - Found in: `describe.rs`
+- **`table_id`** - Found in: `comment.rs`, `create_table.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs` (and 16 more)
+- **`table_indexes`** - Found in: `describe.rs`, `show.rs`
+- **`table_name`** - Found in: `create_table.rs`, `drop_view.rs`, `create_sink.rs`, `handle_privilege.rs`, `create_source.rs` (and 15 more)
+- **`table_parallelism`** - Found in: `alter_parallelism.rs`
+- **`table_pk`** - Found in: `create_table.rs`
+- **`table_plan`** - Found in: `create_table.rs`
+- **`table_schema_id`** - Found in: `create_subscription.rs`
+- **`table_schema_name`** - Found in: `create_subscription.rs`
+- **`table_type`** - Found in: `handle_privilege.rs`, `alter_parallelism.rs`, `alter_swap_rename.rs`, `alter_table_column.rs`, `drop_index.rs` (and 5 more)
+- **`take_logical`** - Found in: `explain.rs`
+- **`take_trace`** - Found in: `explain.rs`
+- **`target_columns`** - Found in: `alter_table_column.rs`
+- **`target_job_type`** - Found in: `create_sink.rs`, `drop_sink.rs`
+- **`target_obj_name`** - Found in: `alter_swap_rename.rs`
+- **`target_object`** - Found in: `alter_swap_rename.rs`
+- **`target_owner`** - Found in: `alter_swap_rename.rs`
+- **`target_parallelism`** - Found in: `alter_parallelism.rs`
+- **`target_relation`** - Found in: `explain_analyze_stream_job.rs`
+- **`target_schema`** - Found in: `mod.rs`
+- **`target_schema_name`** - Found in: `alter_swap_rename.rs`
+- **`target_schema_path`** - Found in: `alter_swap_rename.rs`
+- **`target_sink`** - Found in: `alter_swap_rename.rs`, `mod.rs`
+- **`target_source`** - Found in: `alter_swap_rename.rs`, `mod.rs`
+- **`target_subscription`** - Found in: `alter_swap_rename.rs`, `mod.rs`
+- **`target_table`** - Found in: `alter_swap_rename.rs`, `mod.rs`, `drop_sink.rs`, `alter_streaming_rate_limit.rs`, `alter_sink_props.rs`
+- **`target_table_catalog`** - Found in: `create_sink.rs`
+- **`target_table_columns`** - Found in: `create_sink.rs`
+- **`target_table_id`** - Found in: `drop_sink.rs`
+- **`target_table_replace_plan`** - Found in: `create_sink.rs`
+- **`target_type`** - Found in: `create_sink.rs`
+- **`target_view`** - Found in: `alter_swap_rename.rs`, `mod.rs`
+- **`temporary_source_manager`** - Found in: `show.rs`
+- **`test_add_column_handler`** - Found in: `alter_table_column.rs`
+- **`test_alter_source_column_handler`** - Found in: `alter_source_column.rs`
+- **`test_alter_source_with_sr_handler`** - Found in: `alter_source_with_sr.rs`
+- **`test_alter_table_name_handler`** - Found in: `alter_rename.rs`
+- **`test_alter_user`** - Found in: `alter_user.rs`
+- **`test_bind_primary_key`** - Found in: `create_table.rs`
+- **`test_check_privileges`** - Found in: `privilege.rs`
+- **`test_create_database`** - Found in: `create_database.rs`
+- **`test_create_mv_handler`** - Found in: `create_mv.rs`
+- **`test_create_mv_with_order_by`** - Found in: `create_mv.rs`
+- **`test_create_schema`** - Found in: `create_schema.rs`
+- **`test_create_sink_handler`** - Found in: `create_sink.rs`
+- **`test_create_source_handler`** - Found in: `create_source.rs`
+- **`test_create_table_handler`** - Found in: `create_table.rs`
+- **`test_create_user`** - Found in: `create_user.rs`
+- **`test_describe_handler`** - Found in: `describe.rs`
+- **`test_drop_database`** - Found in: `drop_database.rs`
+- **`test_drop_index_handler`** - Found in: `drop_index.rs`
+- **`test_drop_mv_handler`** - Found in: `drop_mv.rs`
+- **`test_drop_sink_handler`** - Found in: `drop_sink.rs`
+- **`test_drop_table_handler`** - Found in: `drop_table.rs`
+- **`test_drop_user`** - Found in: `drop_user.rs`
+- **`test_duplicate_props_options`** - Found in: `create_table.rs`, `create_source.rs`
+- **`test_grant_privilege`** - Found in: `handle_privilege.rs`
+- **`test_multi_table_cdc_create_source_handler`** - Found in: `create_source.rs`
+- **`test_no_alias`** - Found in: `create_mv.rs`
+- **`test_show_column`** - Found in: `show.rs`
+- **`test_show_source`** - Found in: `show.rs`
+- **`test_source`** - Found in: `create_source.rs`
+- **`test_source_addition_columns`** - Found in: `create_source.rs`
+- **`test_to_pg_field`** - Found in: `util.rs`
+- **`test_to_pg_rows`** - Found in: `util.rs`
+- **`test_to_pg_rows_mix_format`** - Found in: `util.rs`
+- **`test_utils`** - Found in: `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs`, `handle_privilege.rs` (and 17 more)
+- **`test_value_format`** - Found in: `util.rs`
+- **`text_format`** - Found in: `util.rs`, `mod.rs`
+- **`that`** - Found in: `util.rs`
+- **`the`** - Found in: `create_sink.rs`
+- **`then`** - Found in: `create_table.rs`
+- **`thiserror_ext`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_with_sr.rs`, `alter_parallelism.rs`, `explain.rs` (and 3 more)
+- **`time_zone`** - Found in: `util.rs`
+- **`timeout_seconds`** - Found in: `fetch_cursor.rs`
+- **`timestamptz_to_string_with_session_data`** - Found in: `util.rs`
+- **`timezone`** - Found in: `query.rs`, `explain.rs`, `util.rs`
+- **`to_ast`** - Found in: `alter_table_drop_connector.rs`
+- **`to_behavior`** - Found in: `create_table.rs`
+- **`to_datetime_in_zone`** - Found in: `util.rs`
+- **`to_expr_proto`** - Found in: `create_table.rs`, `create_source.rs`, `alter_table_column.rs`, `create_index.rs`
+- **`to_lowercase`** - Found in: `create_secret.rs`, `create_table.rs`, `create_source.rs`, `create_sql_function.rs`, `variable.rs` (and 3 more)
+- **`to_oid`** - Found in: `util.rs`, `describe.rs`, `mod.rs`
+- **`to_owned`** - Found in: `create_secret.rs`, `declare_cursor.rs`, `drop_database.rs`, `create_table.rs`, `create_sink.rs` (and 35 more)
+- **`to_petgraph`** - Found in: `explain.rs`
+- **`to_pg_field`** - Found in: `query.rs`, `util.rs`
+- **`to_pg_rows`** - Found in: `util.rs`
+- **`to_prost`** - Found in: `create_table.rs`, `create_source.rs`, `alter_parallelism.rs`, `create_mv.rs`, `create_view.rs` (and 6 more)
+- **`to_proto`** - Found in: `create_sink.rs`, `create_subscription.rs`
+- **`to_protobuf`** - Found in: `create_table.rs`, `alter_table_column.rs`
+- **`to_report_string`** - Found in: `create_table.rs`, `alter_table_with_sr.rs`, `util.rs`
+- **`to_sql`** - Found in: `util.rs`
+- **`to_str`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_with_sr.rs` (and 1 more)
+- **`to_stream`** - Found in: `create_source.rs`
+- **`to_string`** - Found in: `create_secret.rs`, `create_table.rs`, `cancel_job.rs`, `create_source.rs`, `alter_parallelism.rs` (and 13 more)
+- **`to_string_pretty`** - Found in: `create_table.rs`, `explain.rs`, `create_table_as.rs`, `create_index.rs`
+- **`to_string_unquoted`** - Found in: `variable.rs`
+- **`to_vec`** - Found in: `create_secret.rs`, `comment.rs`, `create_source.rs`, `create_user.rs`, `alter_secret.rs` (and 6 more)
+- **`toggle_range`** - Found in: `create_index.rs`
+- **`tokio_util`** - Found in: `drop_table.rs`
+- **`too_many_arguments`** - Found in: `create_table.rs`, `create_source.rs`
+- **`total_output_pending_ns`** - Found in: `explain_analyze_stream_job.rs`
+- **`total_output_throughput`** - Found in: `explain_analyze_stream_job.rs`
+- **`trace`** - Found in: `create_sink.rs`, `create_mv.rs`, `create_index.rs`
+- **`transaction_isolation`** - Found in: `transaction.rs`
+- **`transpose`** - Found in: `create_table.rs`, `create_sink.rs`, `util.rs`, `create_database.rs`, `fetch_cursor.rs` (and 1 more)
+- **`trim`** - Found in: `create_table.rs`
+- **`trim_start_matches`** - Found in: `create_table.rs`
+- **`truncated_fmt`** - Found in: `show.rs`
+- **`try_collect`** - Found in: `create_table.rs`, `create_source.rs`, `util.rs`, `create_function.rs`
+- **`try_consume_schema_registry_config_from_options`** - Found in: `create_source.rs`
+- **`try_consume_string_from_options`** - Found in: `create_source.rs`
+- **`try_find`** - Found in: `show.rs`
+- **`try_fold_const`** - Found in: `create_table.rs`
+- **`try_from`** - Found in: `create_secret.rs`, `create_sink.rs`, `query.rs`, `alter_secret.rs`, `describe.rs` (and 4 more)
+- **`try_from_btreemap`** - Found in: `create_table.rs`
+- **`try_into`** - Found in: `create_table.rs`
+- **`try_purify_table_source_create_sql_ast`** - Found in: `alter_table_column.rs`
+- **`txn_begin_explicit`** - Found in: `transaction.rs`
+- **`txn_begin_implicit`** - Found in: `mod.rs`, `extended_handle.rs`
+- **`txn_commit_explicit`** - Found in: `transaction.rs`
+- **`txn_rollback_explicit`** - Found in: `transaction.rs`
+- **`txn_write_guard`** - Found in: `query.rs`
+- **`type`** - Found in: `create_sink.rs`
+- **`type_len`** - Found in: `util.rs`, `describe.rs`, `mod.rs`
+- **`type_matches`** - Found in: `alter_table_column.rs`
+- **`type_to_arrow_type`** - Found in: `create_sink.rs`
+- **`types`** - Found in: `describe.rs`
+- **`tz_info`** - Found in: `variable.rs`
+
+### U
+
+- **`UdfContext`** - Found in: `create_sql_function.rs`
+- **`UdfKind`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`Union`** - Found in: `create_sink.rs`
+- **`UpdateField`** - Found in: `alter_user.rs`
+- **`UpdateFull`** - Found in: `create_table.rs`
+- **`UpdateIfNotNull`** - Found in: `create_table.rs`
+- **`UserCatalog`** - Found in: `create_user.rs`, `alter_owner.rs`, `alter_user.rs`
+- **`UserId`** - Found in: `create_sink.rs`, `privilege.rs`, `alter_swap_rename.rs`, `create_subscription.rs`
+- **`UserInfo`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`UserOption`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`UserOptions`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`udf_config`** - Found in: `create_aggregate.rs`, `create_function.rs`
+- **`udf_context`** - Found in: `create_sql_function.rs`
+- **`udf_context_mut`** - Found in: `create_sql_function.rs`
+- **`unambiguously`** - Found in: `drop_function.rs`, `handle_privilege.rs`, `alter_set_schema.rs`
+- **`unicode`** - Found in: `describe.rs`
+- **`uniq_identify`** - Found in: `alter_table_column.rs`
+- **`uniq_identity`** - Found in: `create_sink.rs`
+- **`unique_executor_id_from_unique_operator_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`unique_identity`** - Found in: `create_sink.rs`, `alter_table_column.rs`, `drop_sink.rs`
+- **`unique_operator_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`unix_millis`** - Found in: `declare_cursor.rs`, `util.rs`
+- **`unparsed`** - Found in: `mod.rs`
+- **`unused_async`** - Found in: `create_sink.rs`, `transaction.rs`
+- **`unwrap`** - Found in: `declare_cursor.rs`, `drop_database.rs`, `create_table.rs`, `create_sink.rs`, `privilege.rs` (and 28 more)
+- **`unwrap_err`** - Found in: `create_mv.rs`, `alter_source_with_sr.rs`
+- **`unwrap_or`** - Found in: `create_table.rs`, `create_sink.rs`, `query.rs`, `handle_privilege.rs`, `create_source.rs` (and 6 more)
+- **`unwrap_or_default`** - Found in: `create_sql_function.rs`, `create_mv.rs`, `show.rs`, `create_function.rs`
+- **`unwrap_or_else`** - Found in: `create_table.rs`, `explain_analyze_stream_job.rs`
+- **`update_context`** - Found in: `create_sql_function.rs`
+- **`update_database`** - Found in: `use_db.rs`
+- **`update_fields`** - Found in: `alter_user.rs`
+- **`update_user`** - Found in: `alter_user.rs`
+- **`update_user_request`** - Found in: `alter_user.rs`
+- **`upstream_fragment_id`** - Found in: `explain_analyze_stream_job.rs`
+- **`upstream_fragment_ids`** - Found in: `describe.rs`
+- **`use_db`** - Found in: `mod.rs`
+- **`use_schema_registry`** - Found in: `alter_source_column.rs`
+- **`used`** - Found in: `explain_analyze_stream_job.rs`
+- **`user_authentication`** - Found in: `create_user.rs`, `alter_user.rs`
+- **`user_catalog`** - Found in: `create_user.rs`, `alter_owner.rs`, `alter_user.rs`
+- **`user_id`** - Found in: `create_secret.rs`, `comment.rs`, `drop_database.rs`, `create_table.rs`, `create_sink.rs` (and 17 more)
+- **`user_info`** - Found in: `handle_privilege.rs`, `create_user.rs`, `drop_user.rs`, `alter_user.rs`
+- **`user_info_reader`** - Found in: `drop_database.rs`, `privilege.rs`, `handle_privilege.rs`, `create_user.rs`, `create_schema.rs` (and 6 more)
+- **`user_info_writer`** - Found in: `handle_privilege.rs`, `create_user.rs`, `drop_user.rs`, `alter_user.rs`
+- **`user_name`** - Found in: `drop_function.rs`, `create_table.rs`, `drop_view.rs`, `create_sink.rs`, `privilege.rs` (and 30 more)
+- **`user_privilege`** - Found in: `handle_privilege.rs`
+- **`user_reader`** - Found in: `drop_database.rs`, `privilege.rs`, `handle_privilege.rs`, `create_user.rs`, `create_database.rs` (and 4 more)
+- **`user_specified_columns`** - Found in: `create_sink.rs`
+- **`user_test_topic`** - Found in: `create_table.rs`, `create_source.rs`
+- **`username`** - Found in: `create_table.rs`
+- **`using_link`** - Found in: `create_aggregate.rs`, `create_function.rs`
+
+### V
+
+- **`Value`** - Found in: `create_source.rs`, `create_sql_function.rs`, `create_function.rs`
+- **`ValueEnum`** - Found in: `create_table.rs`
+- **`Values`** - Found in: `query.rs`
+- **`View`** - Found in: `alter_swap_rename.rs`
+- **`ViewId`** - Found in: `handle_privilege.rs`, `alter_set_schema.rs`, `alter_owner.rs`, `alter_rename.rs`
+- **`Views`** - Found in: `handle_privilege.rs`
+- **`VnodeCount`** - Found in: `alter_table_column.rs`
+- **`validate_compatibility`** - Found in: `create_sink.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`validate_cross_db_reference`** - Found in: `describe.rs`
+- **`validate_err_msg`** - Found in: `create_sql_function.rs`
+- **`value`** - Found in: `create_sink.rs`
+- **`value_data_type`** - Found in: `create_source.rs`
+- **`value_encoding`** - Found in: `create_table.rs`
+- **`values`** - Found in: `query.rs`, `util.rs`, `mod.rs`, `fetch_cursor.rs`, `show.rs` (and 1 more)
+- **`values_mut`** - Found in: `alter_table_column.rs`
+- **`values_stream`** - Found in: `describe.rs`, `show.rs`
+- **`version_id`** - Found in: `flush.rs`, `alter_table_column.rs`
+- **`view_catalog`** - Found in: `describe.rs`, `show.rs`
+- **`view_id`** - Found in: `drop_view.rs`, `alter_rename.rs`
+- **`view_name`** - Found in: `handle_privilege.rs`, `mod.rs`, `create_view.rs`, `show.rs`, `alter_rename.rs`
+- **`vnode_count`** - Found in: `describe.rs`, `alter_table_column.rs`
+
+### W
+
+- **`WITH`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `create_mv.rs`, `alter_source_column.rs` (and 3 more)
+- **`WatermarkDesc`** - Found in: `create_table.rs`, `create_source.rs`
+- **`WebhdfsSink`** - Found in: `create_sink.rs`
+- **`WebhookSourceInfo`** - Found in: `create_table.rs`
+- **`Where`** - Found in: `show.rs`
+- **`Wildcard`** - Found in: `util.rs`
+- **`WithOptions`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs` (and 7 more)
+- **`WithOptionsSecResolved`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`
+- **`WithProperties`** - Found in: `create_table.rs`
+- **`WithPropertiesExt`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `alter_source_with_sr.rs`
+- **`WorkerNode`** - Found in: `explain_analyze_stream_job.rs`
+- **`WorkerNodeManagerRef`** - Found in: `show.rs`
+- **`WorkerNodeSelector`** - Found in: `query.rs`, `explain.rs`
+- **`wait`** - Found in: `wait.rs`, `flush.rs`
+- **`wait_for_persistence`** - Found in: `create_table.rs`
+- **`warn_to_user`** - Found in: `create_sink.rs`, `create_mv.rs`
+- **`watermark_col_type`** - Found in: `create_source.rs`
+- **`watermark_descs`** - Found in: `create_table.rs`, `create_source.rs`
+- **`watermark_expr_type`** - Found in: `create_source.rs`
+- **`watermark_idx`** - Found in: `create_source.rs`
+- **`webhook_info`** - Found in: `create_table.rs`, `explain.rs`, `create_table_as.rs`, `mod.rs`, `alter_table_column.rs` (and 1 more)
+- **`wildcard`** - Found in: `create_table.rs`, `create_source.rs`
+- **`wildcard_idx`** - Found in: `create_table.rs`, `create_source.rs`, `explain.rs`, `mod.rs`, `alter_table_drop_connector.rs`
+- **`with`** - Found in: `create_source.rs`, `alter_source_column.rs`, `drop_sink.rs`
+- **`with_capacity`** - Found in: `create_table.rs`, `create_sink.rs`, `create_source.rs`, `describe.rs`, `alter_set_schema.rs` (and 1 more)
+- **`with_catalog`** - Found in: `create_source.rs`
+- **`with_common`** - Found in: `create_table.rs`
+- **`with_context`** - Found in: `create_table.rs`
+- **`with_grant_option`** - Found in: `handle_privilege.rs`, `create_user.rs`
+- **`with_ids`** - Found in: `create_table.rs`, `create_source.rs`, `create_mv.rs`
+- **`with_name`** - Found in: `util.rs`
+- **`with_options`** - Found in: `create_secret.rs`, `create_table.rs`, `create_sink.rs`, `query.rs`, `create_source.rs` (and 12 more)
+- **`with_properties`** - Found in: `create_secret.rs`, `create_table.rs`, `create_source.rs`, `alter_source_with_sr.rs`, `fetch_cursor.rs` (and 2 more)
+- **`with_quote_unchecked`** - Found in: `create_index.rs`
+- **`with_version_column`** - Found in: `create_table.rs`, `explain.rs`, `create_table_as.rs`, `mod.rs`, `alter_table_drop_connector.rs`
+- **`without_backfill`** - Found in: `create_sink.rs`
+- **`work`** - Found in: `extended_handle.rs`
+- **`worker_id`** - Found in: `show.rs`
+- **`worker_manager`** - Found in: `query.rs`, `explain.rs`, `show.rs`
+- **`worker_node_manager`** - Found in: `query.rs`, `explain.rs`, `show.rs`
+- **`worker_node_manager_reader`** - Found in: `query.rs`, `explain.rs`
+- **`worker_node_manager_ref`** - Found in: `query.rs`, `explain.rs`, `show.rs`
+- **`worker_nodes`** - Found in: `explain_analyze_stream_job.rs`
+- **`worker_util`** - Found in: `create_database.rs`, `alter_resource_group.rs`
+- **`write_date_time_tz`** - Found in: `util.rs`
+
+### Z
+
+- **`ZipEqFast`** - Found in: `create_source.rs`, `util.rs`, `mod.rs`, `create_view.rs`
+- **`zip_eq_fast`** - Found in: `create_source.rs`, `util.rs`, `mod.rs`, `create_view.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

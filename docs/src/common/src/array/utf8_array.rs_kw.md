@@ -1,0 +1,142 @@
+# Keywords: utf8_array.rs
+
+## File
+- **Path:** `src/common/src/array/utf8_array.rs`
+
+## Extracted Keywords
+
+This file contains 87 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`ArrayBuilder`** - Identifier found in this file
+- **`ArrayType`** - Identifier found in this file
+- **`append`** - Identifier found in this file
+- **`append_array`** - Identifier found in this file
+- **`append_display`** - Identifier found in this file
+- **`append_n`** - Identifier found in this file
+- **`append_null`** - Identifier found in this file
+- **`array_type`** - Identifier found in this file
+- **`as_bytes`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+#### B
+
+- **`BuildHasher`** - Identifier found in this file
+- **`Builder`** - Identifier found in this file
+- **`BytesArray`** - Identifier found in this file
+- **`BytesArrayBuilder`** - Identifier found in this file
+- **`BytesWriter`** - Identifier found in this file
+- **`begin`** - Identifier found in this file
+- **`build_hasher`** - Identifier found in this file
+- **`bytes_array`** - Identifier found in this file
+#### C
+
+- **`cfg`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`counts`** - Identifier found in this file
+#### D
+
+- **`DataType`** - Identifier found in this file
+- **`data_type`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`EstimateSize`** - Identifier found in this file
+- **`estimated_heap_size`** - Identifier found in this file
+#### F
+
+- **`FromIterator`** - Identifier found in this file
+- **`finish`** - Identifier found in this file
+- **`for_each`** - Identifier found in this file
+- **`from_iter`** - Identifier found in this file
+- **`from_iter_display`** - Identifier found in this file
+- **`from_utf8_unchecked`** - Identifier found in this file
+#### H
+
+- **`hash`** - Identifier found in this file
+- **`hash_finish`** - Identifier found in this file
+- **`hasher_builder`** - Identifier found in this file
+#### I
+
+- **`IntoIterator`** - Identifier found in this file
+- **`into_bytes_array`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+- **`into_null_bitmap`** - Identifier found in this file
+- **`item_capacity`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+- **`iter_util`** - Identifier found in this file
+#### L
+
+- **`len`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+#### N
+
+- **`new`** - Identifier found in this file
+- **`null_bitmap`** - Identifier found in this file
+#### O
+
+- **`OwnedItem`** - Identifier found in this file
+#### P
+
+- **`PartialBytesWriter`** - Identifier found in this file
+- **`PartialEq`** - Identifier found in this file
+- **`PartialStringWriter`** - Identifier found in this file
+- **`PbArray`** - Identifier found in this file
+- **`partial_writer`** - Identifier found in this file
+- **`pop`** - Identifier found in this file
+#### R
+
+- **`RandomState`** - Identifier found in this file
+- **`RefItem`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`raw_value_at_unchecked`** - Identifier found in this file
+- **`risingwave_common_estimate_size`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+#### S
+
+- **`Some`** - Identifier found in this file
+- **`StringWriter`** - Identifier found in this file
+- **`set_bitmap`** - Identifier found in this file
+- **`size_hint`** - Identifier found in this file
+#### T
+
+- **`test_hash`** - Identifier found in this file
+- **`test_utf8_array`** - Identifier found in this file
+- **`test_utf8_array_hash`** - Identifier found in this file
+- **`test_utf8_array_to_protobuf`** - Identifier found in this file
+- **`test_utf8_builder`** - Identifier found in this file
+- **`test_utf8_partial_writer`** - Identifier found in this file
+- **`test_utf8_partial_writer_failed`** - Identifier found in this file
+- **`test_util`** - Identifier found in this file
+- **`to_protobuf`** - Identifier found in this file
+- **`twox_hash`** - Identifier found in this file
+#### U
+
+- **`Utf8Array`** - Identifier found in this file
+- **`Utf8ArrayBuilder`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`value_at`** - Identifier found in this file
+- **`value_at_unchecked`** - Identifier found in this file
+#### W
+
+- **`with_type`** - Identifier found in this file
+- **`write_ref`** - Identifier found in this file
+- **`write_str`** - Identifier found in this file
+- **`writer`** - Identifier found in this file
+#### Z
+
+- **`ZipEqFast`** - Identifier found in this file
+- **`zip_eq_fast`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,1196 @@
+# Keyword Index: types
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1110
+
+## Keywords (A-Z)
+
+### A
+
+- **`AddAssign`** - Found in: `ordered_float.rs`
+- **`Array`** - Found in: `jsonb.rs`
+- **`ArrayBuilder`** - Found in: `mod.rs`, `macros.rs`
+- **`ArrayBuilderImpl`** - Found in: `mod.rs`, `macros.rs`
+- **`ArrayError`** - Found in: `mod.rs`, `datetime.rs`
+- **`ArrayImpl`** - Found in: `mod.rs`, `macros.rs`
+- **`ArrayResult`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `native_type.rs`, `mod.rs` (and 2 more)
+- **`ArrayType`** - Found in: `num256.rs`
+- **`AsMut`** - Found in: `ordered_float.rs`
+- **`AsRef`** - Found in: `ordered_float.rs`
+- **`AsReport`** - Found in: `mod.rs`, `jsonb.rs`
+- **`abs`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`
+- **`abs_sub`** - Found in: `ordered_float.rs`
+- **`accepts`** - Found in: `to_sql.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs`, `from_sql.rs` (and 2 more)
+- **`access_array_element`** - Found in: `jsonb.rs`
+- **`access_object_field`** - Found in: `jsonb.rs`
+- **`accessor`** - Found in: `to_binary.rs`
+- **`account`** - Found in: `datetime.rs`
+- **`acos`** - Found in: `ordered_float.rs`
+- **`acosh`** - Found in: `ordered_float.rs`
+- **`actual_deserialize`** - Found in: `interval.rs`
+- **`add`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`
+- **`add_assign`** - Found in: `ordered_float.rs`
+- **`alias`** - Found in: `mod.rs`
+- **`aliases`** - Found in: `macros.rs`
+- **`all`** - Found in: `struct_type.rs`
+- **`allow`** - Found in: `fields.rs`, `to_binary.rs`, `ordered.rs`, `macros.rs`
+- **`alternate`** - Found in: `struct_type.rs`
+- **`and`** - Found in: `to_binary.rs`
+- **`and_hms_micro_uncheck`** - Found in: `datetime.rs`
+- **`and_hms_nano_uncheck`** - Found in: `datetime.rs`
+- **`and_hms_uncheck`** - Found in: `datetime.rs`
+- **`and_then`** - Found in: `interval.rs`, `timestamptz.rs`
+- **`and_time`** - Found in: `datetime.rs`
+- **`and_utc`** - Found in: `mod.rs`, `datetime.rs`
+- **`append`** - Found in: `mod.rs`, `jsonb.rs`
+- **`append_null`** - Found in: `mod.rs`
+- **`array`** - Found in: `jsonb.rs`
+- **`array_alias`** - Found in: `macros.rs`
+- **`array_builder_alias`** - Found in: `macros.rs`
+- **`array_elements`** - Found in: `jsonb.rs`
+- **`array_impl`** - Found in: `macros.rs`
+- **`array_len`** - Found in: `jsonb.rs`
+- **`array_ndims`** - Found in: `mod.rs`
+- **`array_type`** - Found in: `num256.rs`
+- **`array_type_oid`** - Found in: `postgres_type.rs`
+- **`as_alternate`** - Found in: `interval.rs`
+- **`as_array`** - Found in: `jsonb.rs`
+- **`as_bool`** - Found in: `jsonb.rs`
+- **`as_bytes`** - Found in: `interval.rs`, `to_text.rs`, `mod.rs`
+- **`as_f64`** - Found in: `num256.rs`, `jsonb.rs`
+- **`as_i256`** - Found in: `num256.rs`
+- **`as_inner`** - Found in: `ordered.rs`
+- **`as_int16`** - Found in: `mod.rs`
+- **`as_integral`** - Found in: `mod.rs`
+- **`as_iso_8601`** - Found in: `interval.rs`
+- **`as_justified`** - Found in: `interval.rs`
+- **`as_list_element_type`** - Found in: `mod.rs`
+- **`as_map`** - Found in: `mod.rs`
+- **`as_mut`** - Found in: `ordered_float.rs`
+- **`as_mut_slice`** - Found in: `interval.rs`
+- **`as_normal`** - Found in: `sentinel.rs`
+- **`as_normal_expect`** - Found in: `sentinel.rs`
+- **`as_null`** - Found in: `jsonb.rs`
+- **`as_number`** - Found in: `jsonb.rs`
+- **`as_object`** - Found in: `jsonb.rs`
+- **`as_ref`** - Found in: `scalar_impl.rs`, `to_binary.rs`, `mod.rs`, `ordered_float.rs`, `num256.rs` (and 2 more)
+- **`as_report`** - Found in: `jsonb.rs`
+- **`as_row_id`** - Found in: `serial.rs`
+- **`as_scalar_ref`** - Found in: `scalar_impl.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`as_scalar_ref_impl`** - Found in: `mod.rs`, `ordered.rs`
+- **`as_str`** - Found in: `interval.rs`, `decimal.rs`, `mod.rs`, `jsonb.rs`, `struct_type.rs`
+- **`as_string`** - Found in: `jsonb.rs`
+- **`as_struct`** - Found in: `to_binary.rs`, `mod.rs`
+- **`asin`** - Found in: `ordered_float.rs`
+- **`asinh`** - Found in: `ordered_float.rs`
+- **`assert_eq`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `timestamptz.rs`, `fields.rs` (and 5 more)
+- **`assert_equal`** - Found in: `map_type.rs`
+- **`assert_item_size_eq`** - Found in: `mod.rs`
+- **`assert_ne`** - Found in: `ordered_float.rs`
+- **`assign_imp`** - Found in: `ordered_float.rs`
+- **`assign_method`** - Found in: `ordered_float.rs`
+- **`atan`** - Found in: `ordered_float.rs`
+- **`atan2`** - Found in: `ordered_float.rs`
+- **`atanh`** - Found in: `ordered_float.rs`
+- **`auto_impl`** - Found in: `mod.rs`
+
+### B
+
+- **`BigEndian`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `datetime.rs`
+- **`Bool`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `jsonb.rs`
+- **`BoolArray`** - Found in: `macros.rs`
+- **`BoolArrayBuilder`** - Found in: `macros.rs`
+- **`Borrowed`** - Found in: `cow.rs`
+- **`BoxedError`** - Found in: `mod.rs`
+- **`BufMut`** - Found in: `interval.rs`, `decimal.rs`, `to_binary.rs`, `mod.rs`, `num256.rs` (and 1 more)
+- **`BuildHasher`** - Found in: `mod.rs`
+- **`ByteBuf`** - Found in: `mod.rs`
+- **`Bytea`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`
+- **`BytesArray`** - Found in: `macros.rs`
+- **`BytesArrayBuilder`** - Found in: `macros.rs`
+- **`BytesMut`** - Found in: `to_sql.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs`, `to_binary.rs` (and 5 more)
+- **`bail_not_implemented`** - Found in: `to_sql.rs`, `to_binary.rs`, `from_sql.rs`, `jsonb.rs`
+- **`base_field`** - Found in: `jsonb.rs`
+- **`basic_test`** - Found in: `decimal.rs`
+- **`begin_array_value`** - Found in: `jsonb.rs`
+- **`begin_object_key`** - Found in: `jsonb.rs`
+- **`begin_object_value`** - Found in: `jsonb.rs`
+- **`binary64`** - Found in: `jsonb.rs`
+- **`binary_format`** - Found in: `mod.rs`
+- **`boolean`** - Found in: `jsonb.rs`
+- **`borrow`** - Found in: `ordered_float.rs`
+- **`bound`** - Found in: `mod.rs`
+- **`bounds`** - Found in: `mod.rs`
+- **`buf`** - Found in: `to_binary.rs`
+- **`build_hasher`** - Found in: `mod.rs`
+
+### C
+
+- **`CheckedAdd`** - Found in: `interval.rs`, `decimal.rs`, `mod.rs`, `ordered_float.rs`, `num256.rs` (and 2 more)
+- **`CheckedDiv`** - Found in: `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`CheckedMul`** - Found in: `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`CheckedNeg`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`CheckedRem`** - Found in: `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`CheckedSub`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`ColumnDesc`** - Found in: `struct_type.rs`
+- **`ColumnId`** - Found in: `mod.rs`, `struct_type.rs`
+- **`ConversionTo`** - Found in: `decimal.rs`
+- **`Copyright`** - Found in: `ordered_float.rs`
+- **`can`** - Found in: `fields.rs`, `mod.rs`
+- **`can_alter`** - Found in: `mod.rs`
+- **`capacity`** - Found in: `jsonb.rs`
+- **`captures`** - Found in: `interval.rs`
+- **`case`** - Found in: `decimal.rs`
+- **`cases_float`** - Found in: `interval.rs`
+- **`cases_int`** - Found in: `interval.rs`
+- **`cbrt`** - Found in: `ordered_float.rs`
+- **`ceil`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`cfg`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `timestamptz.rs`, `fields.rs` (and 5 more)
+- **`cfg_attr`** - Found in: `mod.rs`
+- **`char_buf`** - Found in: `interval.rs`
+- **`chars`** - Found in: `interval.rs`
+- **`check`** - Found in: `decimal.rs`
+- **`check_checked_op`** - Found in: `num256.rs`
+- **`check_key_type_valid`** - Found in: `map_type.rs`
+- **`check_op`** - Found in: `num256.rs`
+- **`check_op_with_float`** - Found in: `decimal.rs`
+- **`check_unit`** - Found in: `interval.rs`
+- **`checked_add`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `ordered_float.rs`, `num256.rs` (and 3 more)
+- **`checked_add_days`** - Found in: `datetime.rs`
+- **`checked_add_signed`** - Found in: `successor.rs`, `datetime.rs`
+- **`checked_div`** - Found in: `decimal.rs`, `timestamptz.rs`, `ordered_float.rs`, `num256.rs`
+- **`checked_exp`** - Found in: `decimal.rs`
+- **`checked_ln`** - Found in: `decimal.rs`
+- **`checked_log10`** - Found in: `decimal.rs`
+- **`checked_mul`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `ordered_float.rs`, `num256.rs`
+- **`checked_mul_int`** - Found in: `interval.rs`
+- **`checked_neg`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`checked_powd`** - Found in: `decimal.rs`
+- **`checked_proxy`** - Found in: `decimal.rs`
+- **`checked_rem`** - Found in: `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`checked_sub`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`checked_sub_days`** - Found in: `datetime.rs`
+- **`choices`** - Found in: `interval.rs`
+- **`chrono_tz`** - Found in: `timestamptz.rs`
+- **`chunk_coalesce`** - Found in: `fields.rs`
+- **`classify`** - Found in: `to_text.rs`, `ordered_float.rs`
+- **`clear`** - Found in: `interval.rs`
+- **`clone`** - Found in: `interval.rs`, `mod.rs`, `map_type.rs`
+- **`cloned`** - Found in: `mod.rs`, `ordered_float.rs`
+- **`cmp`** - Found in: `interval.rs`, `decimal.rs`, `sentinel.rs`, `ordered_float.rs`, `jsonb.rs` (and 1 more)
+- **`cmp_by`** - Found in: `sentinel.rs`
+- **`cmp_datum`** - Found in: `ordered.rs`
+- **`cmp_fn`** - Found in: `sentinel.rs`
+- **`cmp_value`** - Found in: `interval.rs`
+- **`collect`** - Found in: `fields.rs`, `scalar_impl.rs`, `mod.rs`, `struct_type.rs`
+- **`collect_tuple`** - Found in: `map_type.rs`
+- **`collect_vec`** - Found in: `decimal.rs`, `mod.rs`
+- **`const_assert_eq`** - Found in: `mod.rs`
+- **`contains`** - Found in: `interval.rs`, `mod.rs`, `ordered_float.rs`
+- **`context`** - Found in: `interval.rs`, `timestamptz.rs`, `map_type.rs`, `datetime.rs`
+- **`convert_digit`** - Found in: `interval.rs`
+- **`convert_hms`** - Found in: `interval.rs`
+- **`convert_unit`** - Found in: `interval.rs`
+- **`copied`** - Found in: `mod.rs`, `struct_type.rs`
+- **`cos`** - Found in: `ordered_float.rs`
+- **`cosh`** - Found in: `ordered_float.rs`
+- **`create_array_builder`** - Found in: `mod.rs`, `jsonb.rs`
+- **`custom`** - Found in: `interval.rs`
+
+### D
+
+- **`Data`** - Found in: `fields.rs`
+- **`DataChunkBuilder`** - Found in: `fields.rs`
+- **`DataType`** - Found in: `postgres_type.rs`, `interval.rs`, `decimal.rs`, `to_text.rs`, `timestamptz.rs` (and 11 more)
+- **`DataTypeName`** - Found in: `mod.rs`
+- **`Date`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `successor.rs`
+- **`DateArray`** - Found in: `macros.rs`
+- **`DateArrayBuilder`** - Found in: `macros.rs`
+- **`DateTime`** - Found in: `timestamptz.rs`, `mod.rs`, `datetime.rs`
+- **`DateTimeField`** - Found in: `interval.rs`, `mod.rs`
+- **`Datum`** - Found in: `mod.rs`
+- **`DatumCow`** - Found in: `mod.rs`, `cow.rs`
+- **`DatumRef`** - Found in: `to_text.rs`, `mod.rs`, `cow.rs`, `ordered.rs`
+- **`Decimal`** - Found in: `to_sql.rs`, `decimal.rs`, `to_binary.rs`, `mod.rs`
+- **`DecimalArray`** - Found in: `mod.rs`, `macros.rs`
+- **`DecimalArrayBuilder`** - Found in: `macros.rs`
+- **`DecimalPowError`** - Found in: `mod.rs`
+- **`DecimalValueReader`** - Found in: `decimal.rs`
+- **`DefaultOrd`** - Found in: `ordered.rs`
+- **`DefaultOrdered`** - Found in: `mod.rs`, `ordered.rs`
+- **`DefaultPartialOrd`** - Found in: `ordered.rs`
+- **`DivAssign`** - Found in: `ordered_float.rs`
+- **`d_lhs`** - Found in: `decimal.rs`
+- **`d_rhs`** - Found in: `decimal.rs`
+- **`data_chunk_builder`** - Found in: `fields.rs`
+- **`data_type`** - Found in: `to_text.rs`, `to_binary.rs`, `mod.rs`, `map_type.rs`, `macros.rs`
+- **`data_types`** - Found in: `mod.rs`
+- **`date`** - Found in: `datetime.rs`
+- **`date_in`** - Found in: `postgres_type.rs`
+- **`date_naive`** - Found in: `timestamptz.rs`
+- **`datetime`** - Found in: `datetime.rs`
+- **`day`** - Found in: `timestamptz.rs`, `datetime.rs`
+- **`days`** - Found in: `interval.rs`, `successor.rs`, `datetime.rs`
+- **`days_field`** - Found in: `interval.rs`
+- **`days_fract`** - Found in: `interval.rs`
+- **`days_fract_whole`** - Found in: `interval.rs`
+- **`days_round_usecs`** - Found in: `interval.rs`
+- **`dead_code`** - Found in: `fields.rs`
+- **`debug_assert`** - Found in: `mod.rs`
+- **`debug_assertions`** - Found in: `mod.rs`, `map_type.rs`
+- **`debug_struct`** - Found in: `struct_type.rs`
+- **`decimal`** - Found in: `decimal.rs`
+- **`default`** - Found in: `interval.rs`, `decimal.rs`, `mod.rs`, `ordered.rs`
+- **`default_cmp`** - Found in: `ordered.rs`
+- **`default_data_type`** - Found in: `with_data_type.rs`
+- **`default_partial_cmp`** - Found in: `ordered.rs`
+- **`default_partial_cmp_scalar_ref_impl`** - Found in: `ordered.rs`
+- **`deref`** - Found in: `ordered.rs`
+- **`derive`** - Found in: `postgres_type.rs`, `interval.rs`, `decimal.rs`, `sentinel.rs`, `timestamptz.rs` (and 12 more)
+- **`deserialize`** - Found in: `interval.rs`, `decimal.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`deserialize_decimal`** - Found in: `mod.rs`
+- **`dimensions`** - Found in: `to_binary.rs`
+- **`directly`** - Found in: `scalar_impl.rs`
+- **`dispatch_array_builder_variants`** - Found in: `macros.rs`
+- **`dispatch_array_variants`** - Found in: `macros.rs`
+- **`dispatch_data_types`** - Found in: `mod.rs`, `macros.rs`
+- **`dispatch_scalar_ref_variants`** - Found in: `to_text.rs`, `scalar_impl.rs`, `mod.rs`, `ordered.rs`, `macros.rs`
+- **`dispatch_scalar_variants`** - Found in: `scalar_impl.rs`, `mod.rs`, `macros.rs`
+- **`dispatch_xx_variants`** - Found in: `macros.rs`
+- **`display`** - Found in: `decimal.rs`, `mod.rs`
+- **`div`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`div_assign`** - Found in: `ordered_float.rs`
+- **`div_euclid`** - Found in: `timestamptz.rs`, `datetime.rs`
+- **`div_float`** - Found in: `interval.rs`
+- **`do_dispatch_data_types`** - Found in: `macros.rs`
+- **`do_dispatch_variants`** - Found in: `macros.rs`
+- **`do_expand_alias`** - Found in: `macros.rs`
+- **`do_stuff`** - Found in: `macros.rs`
+- **`do_stuff_dispatch`** - Found in: `macros.rs`
+- **`doc`** - Found in: `ordered_float.rs`
+- **`does`** - Found in: `mod.rs`
+
+### E
+
+- **`EnumAsInner`** - Found in: `sentinel.rs`
+- **`EnumDiscriminants`** - Found in: `mod.rs`
+- **`EnumIter`** - Found in: `mod.rs`
+- **`Err`** - Found in: `postgres_type.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs`, `mod.rs` (and 6 more)
+- **`Error`** - Found in: `decimal.rs`, `mod.rs`, `ordered_float.rs`
+- **`ErrorKind`** - Found in: `jsonb.rs`, `datetime.rs`
+- **`EstimateSize`** - Found in: `decimal.rs`, `sentinel.rs`, `mod.rs`, `ordered_float.rs`, `num256.rs` (and 2 more)
+- **`ExactSizeIterator`** - Found in: `struct_type.rs`
+- **`easy_ext`** - Found in: `ordered_float.rs`
+- **`elem_type`** - Found in: `jsonb.rs`
+- **`element_ty`** - Found in: `to_binary.rs`
+- **`empty`** - Found in: `struct_type.rs`
+- **`empty_array`** - Found in: `jsonb.rs`
+- **`empty_object`** - Found in: `jsonb.rs`
+- **`empty_string`** - Found in: `jsonb.rs`
+- **`encode`** - Found in: `to_text.rs`
+- **`ends_with`** - Found in: `struct_type.rs`, `map_type.rs`
+- **`enum_as_inner`** - Found in: `sentinel.rs`
+- **`enumerate`** - Found in: `interval.rs`, `struct_type.rs`
+- **`epoch_in_micros`** - Found in: `interval.rs`
+- **`epsilon`** - Found in: `ordered_float.rs`
+- **`eq_ignore_ascii_case`** - Found in: `decimal.rs`
+- **`equals_datatype`** - Found in: `mod.rs`, `struct_type.rs`
+- **`error`** - Found in: `postgres_type.rs`, `interval.rs`, `to_binary.rs`, `datetime.rs`
+- **`estimated_heap_size`** - Found in: `sentinel.rs`, `num256.rs`, `jsonb.rs`, `ordered.rs`
+- **`estimated_size`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`exact_div`** - Found in: `interval.rs`
+- **`exact_size`** - Found in: `interval.rs`
+- **`exp`** - Found in: `ordered_float.rs`
+- **`exp2`** - Found in: `ordered_float.rs`
+- **`exp_m1`** - Found in: `ordered_float.rs`
+- **`expect`** - Found in: `interval.rs`, `sentinel.rs`, `mod.rs`
+- **`ext`** - Found in: `ordered_float.rs`
+- **`extra_days`** - Found in: `interval.rs`
+- **`extra_months`** - Found in: `interval.rs`
+
+### F
+
+- **`F32`** - Found in: `mod.rs`
+- **`F64`** - Found in: `mod.rs`
+- **`Fields`** - Found in: `fields.rs`
+- **`FirstI64`** - Found in: `datetime.rs`
+- **`Float32`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`
+- **`Float64`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`
+- **`FloatExt`** - Found in: `mod.rs`, `ordered_float.rs`
+- **`FmtToIoUnchecked`** - Found in: `jsonb.rs`
+- **`FnOnce`** - Found in: `sentinel.rs`
+- **`FpCategory`** - Found in: `to_text.rs`, `ordered_float.rs`
+- **`FromSql`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `mod.rs`, `from_sql.rs` (and 2 more)
+- **`FromStr`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `mod.rs`, `ordered_float.rs` (and 5 more)
+- **`FromStrRadixErr`** - Found in: `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`FunctionCall`** - Found in: `mod.rs`
+- **`f_lhs`** - Found in: `decimal.rs`
+- **`f_rhs`** - Found in: `decimal.rs`
+- **`field`** - Found in: `mod.rs`, `struct_type.rs`
+- **`field_can_alter`** - Found in: `mod.rs`
+- **`field_ids`** - Found in: `mod.rs`, `struct_type.rs`
+- **`field_name`** - Found in: `struct_type.rs`
+- **`field_names`** - Found in: `mod.rs`
+- **`field_ty`** - Found in: `to_binary.rs`
+- **`field_type`** - Found in: `mod.rs`, `struct_type.rs`
+- **`fields`** - Found in: `fields.rs`, `with_data_type.rs`
+- **`files`** - Found in: `ordered_float.rs`
+- **`finish`** - Found in: `mod.rs`, `jsonb.rs`, `struct_type.rs`
+- **`first`** - Found in: `interval.rs`, `mod.rs`
+- **`first_day`** - Found in: `datetime.rs`
+- **`float4send`** - Found in: `ordered_float.rs`
+- **`float_bytes`** - Found in: `ordered_float.rs`
+- **`floor`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`flush`** - Found in: `jsonb.rs`
+- **`fmt`** - Found in: `interval.rs`, `timestamptz.rs`, `ordered_float.rs`, `num256.rs`, `jsonb.rs` (and 3 more)
+- **`following_neg`** - Found in: `interval.rs`
+- **`for`** - Found in: `interval.rs`, `decimal.rs`, `to_binary.rs`, `mod.rs`, `num256.rs` (and 3 more)
+- **`for_all_base_types`** - Found in: `postgres_type.rs`
+- **`for_all_native_types`** - Found in: `scalar_impl.rs`, `mod.rs`
+- **`for_all_variants`** - Found in: `mod.rs`, `macros.rs`
+- **`force_str`** - Found in: `jsonb.rs`
+- **`force_string`** - Found in: `jsonb.rs`
+- **`format`** - Found in: `to_text.rs`, `timestamptz.rs`
+- **`format_finite`** - Found in: `to_text.rs`
+- **`fract`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`
+- **`fract_str`** - Found in: `interval.rs`
+- **`freeze`** - Found in: `to_binary.rs`, `num256.rs`
+- **`from`** - Found in: `interval.rs`, `decimal.rs`, `sentinel.rs`, `to_text.rs`, `timestamptz.rs` (and 10 more)
+- **`from_be_bytes`** - Found in: `ordered_float.rs`, `num256.rs`
+- **`from_binary`** - Found in: `mod.rs`, `num256.rs`
+- **`from_datum_iter`** - Found in: `jsonb.rs`
+- **`from_days`** - Found in: `interval.rs`
+- **`from_entries`** - Found in: `mod.rs`, `map_type.rs`
+- **`from_floats`** - Found in: `interval.rs`
+- **`from_hms_micro_opt`** - Found in: `datetime.rs`
+- **`from_hms_micro_uncheck`** - Found in: `datetime.rs`
+- **`from_hms_nano_opt`** - Found in: `datetime.rs`
+- **`from_hms_nano_uncheck`** - Found in: `datetime.rs`
+- **`from_hms_uncheck`** - Found in: `mod.rs`, `datetime.rs`
+- **`from_i128_with_scale`** - Found in: `decimal.rs`
+- **`from_iso_8601`** - Found in: `interval.rs`
+- **`from_iter`** - Found in: `mod.rs`
+- **`from_kv`** - Found in: `mod.rs`, `map_type.rs`
+- **`from_le_bytes`** - Found in: `num256.rs`
+- **`from_micros`** - Found in: `timestamptz.rs`, `mod.rs`
+- **`from_millis`** - Found in: `interval.rs`, `timestamptz.rs`
+- **`from_minutes`** - Found in: `interval.rs`
+- **`from_month`** - Found in: `interval.rs`
+- **`from_month_day_usec`** - Found in: `interval.rs`, `mod.rs`, `datetime.rs`
+- **`from_nanos`** - Found in: `timestamptz.rs`
+- **`from_ne_bytes`** - Found in: `num256.rs`
+- **`from_num_days_from_ce_opt`** - Found in: `datetime.rs`
+- **`from_num_days_from_ce_uncheck`** - Found in: `datetime.rs`
+- **`from_num_seconds_from_midnight_opt`** - Found in: `datetime.rs`
+- **`from_num_seconds_from_midnight_uncheck`** - Found in: `datetime.rs`
+- **`from_oid`** - Found in: `postgres_type.rs`
+- **`from_over_into`** - Found in: `interval.rs`
+- **`from_protobuf`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `num256.rs`, `datetime.rs`
+- **`from_scientific`** - Found in: `decimal.rs`
+- **`from_secs`** - Found in: `timestamptz.rs`
+- **`from_sql`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `mod.rs`, `from_sql.rs` (and 2 more)
+- **`from_str`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `mod.rs`, `ordered_float.rs` (and 5 more)
+- **`from_str_exact`** - Found in: `interval.rs`
+- **`from_str_for_test`** - Found in: `mod.rs`
+- **`from_str_hex`** - Found in: `num256.rs`
+- **`from_str_insensitive`** - Found in: `timestamptz.rs`
+- **`from_str_prefixed`** - Found in: `num256.rs`
+- **`from_str_radix`** - Found in: `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`from_text`** - Found in: `mod.rs`, `jsonb.rs`
+- **`from_text_for_test`** - Found in: `mod.rs`
+- **`from_timestamp`** - Found in: `datetime.rs`
+- **`from_timestamp_uncheck`** - Found in: `mod.rs`, `datetime.rs`
+- **`from_utf8`** - Found in: `interval.rs`
+- **`from_utf8_unchecked`** - Found in: `jsonb.rs`
+- **`from_words`** - Found in: `num256.rs`
+- **`from_ymd`** - Found in: `interval.rs`, `datetime.rs`
+- **`from_ymd_opt`** - Found in: `datetime.rs`
+- **`from_ymd_uncheck`** - Found in: `mod.rs`, `datetime.rs`
+- **`func`** - Found in: `decimal.rs`, `num256.rs`
+
+### G
+
+- **`generate_checked_op_test`** - Found in: `num256.rs`
+- **`generate_op_test`** - Found in: `num256.rs`
+- **`get`** - Found in: `interval.rs`, `jsonb.rs`
+- **`get_i128_ne`** - Found in: `interval.rs`
+- **`get_id`** - Found in: `mod.rs`
+- **`get_ident`** - Found in: `scalar_impl.rs`, `mod.rs`
+- **`get_mouth_days`** - Found in: `datetime.rs`
+- **`get_nums_days_unix_epoch`** - Found in: `datetime.rs`
+- **`get_timestamp_nanos`** - Found in: `datetime.rs`
+- **`get_type_name`** - Found in: `mod.rs`
+- **`get_u8`** - Found in: `jsonb.rs`
+
+### H
+
+- **`HashKey`** - Found in: `interval.rs`
+- **`HashKeyDe`** - Found in: `interval.rs`
+- **`HashKeySer`** - Found in: `interval.rs`
+- **`HashMap`** - Found in: `ordered_float.rs`
+- **`HashSet`** - Found in: `ordered_float.rs`
+- **`HopWindow`** - Found in: `interval.rs`
+- **`has`** - Found in: `mod.rs`, `datetime.rs`
+- **`has_ids`** - Found in: `mod.rs`, `struct_type.rs`
+- **`hash`** - Found in: `interval.rs`, `scalar_impl.rs`, `mod.rs`, `ordered_float.rs`, `num256.rs` (and 1 more)
+- **`hash_at`** - Found in: `mod.rs`
+- **`hash_datum`** - Found in: `mod.rs`
+- **`hash_float`** - Found in: `ordered_float.rs`
+- **`hash_from_array`** - Found in: `mod.rs`
+- **`hash_from_datum`** - Found in: `mod.rs`
+- **`hash_from_datum_ref`** - Found in: `mod.rs`
+- **`hash_scalar`** - Found in: `scalar_impl.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`hash_scalar_inner`** - Found in: `scalar_impl.rs`
+- **`hash_util`** - Found in: `mod.rs`
+- **`hex_to_int256`** - Found in: `num256.rs`
+- **`hour`** - Found in: `datetime.rs`
+- **`hour_min_sec`** - Found in: `interval.rs`
+- **`hours_field`** - Found in: `interval.rs`
+- **`hypot`** - Found in: `ordered_float.rs`
+
+### I
+
+- **`Int16`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `successor.rs`
+- **`Int256`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `num256.rs`
+- **`Int256Ref`** - Found in: `num256.rs`
+- **`Int32`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `successor.rs`
+- **`Int64`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `successor.rs`
+- **`Interval`** - Found in: `to_sql.rs`, `interval.rs`, `to_binary.rs`, `mod.rs`
+- **`IntervalArray`** - Found in: `mod.rs`, `macros.rs`
+- **`IntervalArrayBuilder`** - Found in: `macros.rs`
+- **`IntervalCmpValue`** - Found in: `interval.rs`
+- **`IntervalDisplay`** - Found in: `interval.rs`, `mod.rs`
+- **`IntervalParseError`** - Found in: `interval.rs`
+- **`IntervalTestExt`** - Found in: `interval.rs`
+- **`IntoEnumIterator`** - Found in: `mod.rs`
+- **`IntoIterator`** - Found in: `struct_type.rs`
+- **`IntoOrdered`** - Found in: `mod.rs`, `ordered_float.rs`, `jsonb.rs`
+- **`Invalid`** - Found in: `interval.rs`
+- **`InvalidIso8601`** - Found in: `interval.rs`
+- **`InvalidParamsError`** - Found in: `datetime.rs`
+- **`InvalidUnit`** - Found in: `interval.rs`
+- **`IsNegative`** - Found in: `mod.rs`, `ops.rs`
+- **`IsNull`** - Found in: `to_sql.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs`, `mod.rs` (and 4 more)
+- **`ids`** - Found in: `mod.rs`, `struct_type.rs`
+- **`ids_or_placeholder`** - Found in: `struct_type.rs`
+- **`impl_all_native_scalar`** - Found in: `scalar_impl.rs`
+- **`impl_checked_op`** - Found in: `num256.rs`
+- **`impl_chrono_wrapper`** - Found in: `datetime.rs`
+- **`impl_convert`** - Found in: `mod.rs`
+- **`impl_convert_float`** - Found in: `decimal.rs`
+- **`impl_convert_from`** - Found in: `num256.rs`
+- **`impl_convert_int`** - Found in: `decimal.rs`
+- **`impl_distribution`** - Found in: `ordered_float.rs`
+- **`impl_from`** - Found in: `ordered_float.rs`
+- **`impl_from_approx`** - Found in: `ordered_float.rs`
+- **`impl_from_lossless`** - Found in: `ordered_float.rs`
+- **`impl_from_oid`** - Found in: `postgres_type.rs`
+- **`impl_into_ordered`** - Found in: `ordered_float.rs`
+- **`impl_ordered_float_binop`** - Found in: `ordered_float.rs`
+- **`impl_pg_name`** - Found in: `postgres_type.rs`
+- **`impl_rand`** - Found in: `ordered_float.rs`
+- **`impl_self_as_scalar_ref`** - Found in: `mod.rs`
+- **`impl_to_oid`** - Found in: `postgres_type.rs`
+- **`impl_try_from_even`** - Found in: `ordered_float.rs`
+- **`impl_type_len`** - Found in: `postgres_type.rs`
+- **`impl_uniform_sampler`** - Found in: `ordered_float.rs`
+- **`impl_with_data_type`** - Found in: `with_data_type.rs`
+- **`implement_using_itoa`** - Found in: `to_text.rs`
+- **`implement_using_ryu`** - Found in: `to_text.rs`
+- **`implement_using_to_sql`** - Found in: `to_binary.rs`
+- **`implement_using_to_string`** - Found in: `to_text.rs`
+- **`inf`** - Found in: `decimal.rs`
+- **`infinity`** - Found in: `ordered_float.rs`
+- **`information`** - Found in: `postgres_type.rs`
+- **`inline`** - Found in: `mod.rs`
+- **`inner_type`** - Found in: `mod.rs`
+- **`insert`** - Found in: `ordered_float.rs`
+- **`inside`** - Found in: `mod.rs`
+- **`instant_local`** - Found in: `timestamptz.rs`
+- **`integer_decode`** - Found in: `ordered_float.rs`
+- **`internal`** - Found in: `datetime.rs`
+- **`interval`** - Found in: `interval.rs`
+- **`interval_in`** - Found in: `postgres_type.rs`
+- **`interval_months`** - Found in: `datetime.rs`
+- **`interval_unit`** - Found in: `interval.rs`
+- **`into`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `scalar_impl.rs`, `to_binary.rs` (and 6 more)
+- **`into_boxed_slice`** - Found in: `from_sql.rs`
+- **`into_boxed_str`** - Found in: `mod.rs`
+- **`into_inner`** - Found in: `interval.rs`, `native_type.rs`, `ordered_float.rs`, `num256.rs`, `ordered.rs` (and 1 more)
+- **`into_int16`** - Found in: `mod.rs`
+- **`into_iter`** - Found in: `interval.rs`, `fields.rs`, `mod.rs`, `struct_type.rs`
+- **`into_list`** - Found in: `map_type.rs`
+- **`into_list_element_type`** - Found in: `mod.rs`
+- **`into_map`** - Found in: `mod.rs`
+- **`into_ordered`** - Found in: `ordered_float.rs`, `jsonb.rs`
+- **`into_owned_row`** - Found in: `fields.rs`
+- **`into_scalar_impl`** - Found in: `mod.rs`
+- **`into_struct`** - Found in: `mod.rs`, `jsonb.rs`, `map_type.rs`
+- **`into_vec`** - Found in: `mod.rs`
+- **`into_words`** - Found in: `num256.rs`
+- **`invalid`** - Found in: `interval.rs`
+- **`invalid_iso8601`** - Found in: `interval.rs`
+- **`invalid_unit`** - Found in: `interval.rs`
+- **`is_array`** - Found in: `mod.rs`, `jsonb.rs`
+- **`is_ascii_alphabetic`** - Found in: `interval.rs`
+- **`is_ascii_digit`** - Found in: `interval.rs`
+- **`is_ascii_whitespace`** - Found in: `interval.rs`
+- **`is_composite`** - Found in: `mod.rs`
+- **`is_empty`** - Found in: `interval.rs`, `mod.rs`, `jsonb.rs`, `struct_type.rs`
+- **`is_eq`** - Found in: `interval.rs`
+- **`is_err`** - Found in: `interval.rs`, `timestamptz.rs`, `ordered_float.rs`
+- **`is_finite`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`is_infinite`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`is_int`** - Found in: `mod.rs`
+- **`is_jsonb_null`** - Found in: `jsonb.rs`
+- **`is_leap_year`** - Found in: `datetime.rs`
+- **`is_map`** - Found in: `mod.rs`
+- **`is_nan`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`
+- **`is_neg`** - Found in: `interval.rs`
+- **`is_negative`** - Found in: `num256.rs`, `ops.rs`
+- **`is_never_negative`** - Found in: `interval.rs`
+- **`is_none`** - Found in: `timestamptz.rs`
+- **`is_normal`** - Found in: `ordered_float.rs`
+- **`is_null`** - Found in: `jsonb.rs`
+- **`is_nullable`** - Found in: `mod.rs`
+- **`is_numeric`** - Found in: `mod.rs`
+- **`is_object`** - Found in: `jsonb.rs`
+- **`is_ok`** - Found in: `ordered_float.rs`
+- **`is_one`** - Found in: `decimal.rs`
+- **`is_positive`** - Found in: `interval.rs`, `num256.rs`
+- **`is_scalar`** - Found in: `jsonb.rs`
+- **`is_sentinel`** - Found in: `sentinel.rs`
+- **`is_sign_negative`** - Found in: `decimal.rs`, `to_text.rs`, `ordered_float.rs`, `ops.rs`
+- **`is_sign_positive`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`is_simple`** - Found in: `mod.rs`
+- **`is_some`** - Found in: `jsonb.rs`, `struct_type.rs`
+- **`is_struct`** - Found in: `mod.rs`
+- **`is_unnamed`** - Found in: `mod.rs`, `struct_type.rs`
+- **`is_v1_format_state`** - Found in: `datetime.rs`
+- **`is_zero`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`iter`** - Found in: `decimal.rs`, `to_text.rs`, `to_binary.rs`, `mod.rs`, `jsonb.rs` (and 2 more)
+- **`iter_fields_ref`** - Found in: `scalar_impl.rs`, `to_binary.rs`, `jsonb.rs`
+- **`iter_util`** - Found in: `decimal.rs`, `jsonb.rs`, `struct_type.rs`
+
+### J
+
+- **`Jsonb`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `jsonb.rs`
+- **`JsonbArray`** - Found in: `macros.rs`
+- **`JsonbArrayBuilder`** - Found in: `macros.rs`
+- **`JsonbRef`** - Found in: `mod.rs`, `jsonb.rs`, `with_data_type.rs`, `macros.rs`
+- **`JsonbVal`** - Found in: `mod.rs`, `from_sql.rs`, `jsonb.rs`, `with_data_type.rs`, `macros.rs`
+- **`join`** - Found in: `struct_type.rs`
+- **`json_each`** - Found in: `jsonb.rs`
+- **`jsonb_each`** - Found in: `jsonb.rs`
+- **`jsonb_in`** - Found in: `postgres_type.rs`
+- **`jsonb_object_keys`** - Found in: `jsonb.rs`
+- **`justify_hour`** - Found in: `interval.rs`
+- **`justify_interval`** - Found in: `interval.rs`
+
+### K
+
+- **`key`** - Found in: `mod.rs`, `jsonb.rs`, `map_type.rs`
+- **`key_type`** - Found in: `map_type.rs`
+- **`keys`** - Found in: `jsonb.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `interval.rs`
+- **`Left`** - Found in: `struct_type.rs`
+- **`List`** - Found in: `to_sql.rs`, `postgres_type.rs`, `fields.rs`, `to_binary.rs`, `mod.rs` (and 3 more)
+- **`ListArray`** - Found in: `mod.rs`, `macros.rs`
+- **`ListArrayBuilder`** - Found in: `macros.rs`
+- **`ListRef`** - Found in: `scalar_impl.rs`, `to_binary.rs`, `mod.rs`, `macros.rs`
+- **`ListValue`** - Found in: `scalar_impl.rs`, `mod.rs`, `jsonb.rs`, `macros.rs`
+- **`last`** - Found in: `interval.rs`
+- **`leading_field`** - Found in: `interval.rs`
+- **`leftover_days`** - Found in: `interval.rs`
+- **`leftover_days_fract`** - Found in: `interval.rs`
+- **`leftover_usecs`** - Found in: `interval.rs`
+- **`len`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `to_binary.rs`, `jsonb.rs` (and 2 more)
+- **`length`** - Found in: `postgres_type.rs`
+- **`let`** - Found in: `interval.rs`, `timestamptz.rs`, `mod.rs`, `ordered_float.rs`, `num256.rs` (and 2 more)
+- **`lhs_days`** - Found in: `interval.rs`
+- **`lhs_months`** - Found in: `interval.rs`
+- **`lhs_usecs`** - Found in: `interval.rs`
+- **`list_entries_type`** - Found in: `mod.rs`, `map_type.rs`
+- **`literal_type_match`** - Found in: `mod.rs`
+- **`ln_1p`** - Found in: `ordered_float.rs`
+- **`local_inner_macros`** - Found in: `macros.rs`
+- **`log`** - Found in: `ordered_float.rs`
+- **`log10`** - Found in: `ordered_float.rs`
+- **`log2`** - Found in: `ordered_float.rs`
+- **`lookup_time_zone`** - Found in: `timestamptz.rs`
+
+### M
+
+- **`Map`** - Found in: `to_sql.rs`, `postgres_type.rs`, `to_binary.rs`, `mod.rs`, `map_type.rs`
+- **`MapArray`** - Found in: `map_type.rs`, `macros.rs`
+- **`MapArrayBuilder`** - Found in: `macros.rs`
+- **`MapRef`** - Found in: `mod.rs`, `macros.rs`
+- **`MapType`** - Found in: `mod.rs`, `jsonb.rs`, `map_type.rs`
+- **`MapValue`** - Found in: `mod.rs`, `jsonb.rs`, `macros.rs`
+- **`MathematicalOps`** - Found in: `decimal.rs`
+- **`Message`** - Found in: `mod.rs`, `jsonb.rs`
+- **`MidpointAwayFromZero`** - Found in: `decimal.rs`
+- **`MulAssign`** - Found in: `ordered_float.rs`
+- **`macro_export`** - Found in: `postgres_type.rs`, `mod.rs`, `macros.rs`
+- **`macro_metavar_expr`** - Found in: `macros.rs`
+- **`macro_rules`** - Found in: `postgres_type.rs`, `decimal.rs`, `to_text.rs`, `scalar_impl.rs`, `to_binary.rs` (and 6 more)
+- **`mantissa`** - Found in: `decimal.rs`
+- **`map`** - Found in: `interval.rs`, `decimal.rs`, `sentinel.rs`, `timestamptz.rs`, `fields.rs` (and 9 more)
+- **`map_err`** - Found in: `timestamptz.rs`, `native_type.rs`, `to_binary.rs`, `mod.rs`, `num256.rs` (and 3 more)
+- **`map_fn`** - Found in: `sentinel.rs`
+- **`map_type`** - Found in: `mod.rs`
+- **`match`** - Found in: `interval.rs`, `decimal.rs`, `sentinel.rs`, `to_binary.rs`, `mod.rs`
+- **`matrix`** - Found in: `mod.rs`
+- **`max`** - Found in: `interval.rs`, `ordered_float.rs`
+- **`max_value`** - Found in: `ordered_float.rs`, `num256.rs`
+- **`may`** - Found in: `successor.rs`
+- **`memcmp_deserialize`** - Found in: `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`memcmp_serialize`** - Found in: `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`method`** - Found in: `ordered_float.rs`
+- **`methods`** - Found in: `mod.rs`
+- **`micros`** - Found in: `datetime.rs`
+- **`microseconds`** - Found in: `datetime.rs`
+- **`might`** - Found in: `mod.rs`
+- **`min`** - Found in: `interval.rs`, `ordered_float.rs`, `datetime.rs`
+- **`min_positive_value`** - Found in: `ordered_float.rs`
+- **`min_value`** - Found in: `ordered_float.rs`, `num256.rs`
+- **`minute`** - Found in: `datetime.rs`
+- **`minutes_field`** - Found in: `interval.rs`
+- **`month`** - Found in: `timestamptz.rs`, `datetime.rs`
+- **`month0`** - Found in: `datetime.rs`
+- **`month_diff`** - Found in: `datetime.rs`
+- **`months`** - Found in: `interval.rs`, `datetime.rs`
+- **`months_field`** - Found in: `interval.rs`
+- **`months_fract`** - Found in: `interval.rs`
+- **`months_round_usecs`** - Found in: `interval.rs`
+- **`mul`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`mul_add`** - Found in: `ordered_float.rs`
+- **`mul_assign`** - Found in: `ordered_float.rs`
+- **`mul_float`** - Found in: `interval.rs`
+- **`must_use`** - Found in: `decimal.rs`
+
+### N
+
+- **`NOTE`** - Found in: `mod.rs`
+- **`NaiveDate`** - Found in: `mod.rs`, `datetime.rs`
+- **`NaiveDateTime`** - Found in: `mod.rs`, `datetime.rs`
+- **`NaiveTime`** - Found in: `mod.rs`, `datetime.rs`
+- **`NativeType`** - Found in: `native_type.rs`
+- **`NegInf`** - Found in: `decimal.rs`
+- **`NegativeFract`** - Found in: `decimal.rs`
+- **`NegativeInf`** - Found in: `decimal.rs`
+- **`NetworkEndian`** - Found in: `interval.rs`
+- **`None`** - Found in: `interval.rs`
+- **`Normal`** - Found in: `sentinel.rs`
+- **`Normalized`** - Found in: `decimal.rs`
+- **`NotImplemented`** - Found in: `to_binary.rs`
+- **`Num`** - Found in: `interval.rs`
+- **`NumCast`** - Found in: `ordered_float.rs`
+- **`Number`** - Found in: `jsonb.rs`
+- **`Numeric`** - Found in: `postgres_type.rs`
+- **`naive_local`** - Found in: `timestamptz.rs`
+- **`naive_utc`** - Found in: `datetime.rs`
+- **`name`** - Found in: `mod.rs`, `from_sql.rs`, `jsonb.rs`
+- **`named_fields`** - Found in: `struct_type.rs`
+- **`names`** - Found in: `mod.rs`, `struct_type.rs`, `map_type.rs`
+- **`nan`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`nan_prim`** - Found in: `ordered_float.rs`
+- **`nanosecond`** - Found in: `interval.rs`, `mod.rs`, `datetime.rs`
+- **`nanoseconds`** - Found in: `successor.rs`
+- **`native_type`** - Found in: `mod.rs`
+- **`needless_borrow`** - Found in: `ordered.rs`
+- **`neg`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`neg_infinity`** - Found in: `ordered_float.rs`
+- **`neg_zero`** - Found in: `ordered_float.rs`
+- **`new`** - Found in: `postgres_type.rs`, `interval.rs`, `decimal.rs`, `to_text.rs`, `fields.rs` (and 11 more)
+- **`new_d`** - Found in: `decimal.rs`
+- **`new_inclusive`** - Found in: `ordered_float.rs`
+- **`new_res`** - Found in: `interval.rs`
+- **`new_scale`** - Found in: `decimal.rs`
+- **`new_unchecked`** - Found in: `mod.rs`
+- **`next`** - Found in: `interval.rs`, `struct_type.rs`
+- **`non_canonical_partial_ord_impl`** - Found in: `ordered.rs`
+- **`normalize`** - Found in: `decimal.rs`, `scalar_impl.rs`
+- **`normalized`** - Found in: `ordered_float.rs`
+- **`nsecs`** - Found in: `datetime.rs`
+- **`null`** - Found in: `mod.rs`, `jsonb.rs`
+- **`num_buf`** - Found in: `interval.rs`
+- **`num_days_from_ce`** - Found in: `mod.rs`, `datetime.rs`
+- **`num_seconds_from_midnight`** - Found in: `interval.rs`, `mod.rs`, `datetime.rs`
+- **`num_traits`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`, `ops.rs`
+- **`number`** - Found in: `jsonb.rs`, `successor.rs`
+- **`numbers`** - Found in: `decimal.rs`
+- **`numeric_in`** - Found in: `postgres_type.rs`
+
+### O
+
+- **`Object`** - Found in: `jsonb.rs`
+- **`OrderType`** - Found in: `ordered.rs`
+- **`OrderedFloat`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `mod.rs`, `ordered_float.rs`
+- **`Output`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`, `ops.rs` (and 1 more)
+- **`Owned`** - Found in: `cow.rs`
+- **`OwnedItem`** - Found in: `mod.rs`, `macros.rs`
+- **`OwnedRow`** - Found in: `fields.rs`
+- **`object`** - Found in: `jsonb.rs`
+- **`object_key_values`** - Found in: `jsonb.rs`
+- **`object_keys`** - Found in: `jsonb.rs`
+- **`oid_array`** - Found in: `postgres_type.rs`
+- **`ok_or`** - Found in: `timestamptz.rs`
+- **`ok_or_else`** - Found in: `interval.rs`, `mod.rs`, `jsonb.rs`, `datetime.rs`
+- **`old_res`** - Found in: `interval.rs`
+- **`old_scale`** - Found in: `decimal.rs`
+- **`one`** - Found in: `decimal.rs`, `ordered_float.rs`, `num256.rs`
+- **`only`** - Found in: `num256.rs`
+- **`or_else`** - Found in: `interval.rs`, `timestamptz.rs`, `num256.rs`
+- **`ordered_float`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `mod.rs`, `ordered_float.rs`
+- **`ordering`** - Found in: `interval.rs`
+- **`other_scalar`** - Found in: `mod.rs`
+- **`over`** - Found in: `mod.rs`
+
+### P
+
+- **`ParseDate`** - Found in: `datetime.rs`
+- **`ParseIntError`** - Found in: `num256.rs`
+- **`ParseResult`** - Found in: `interval.rs`
+- **`ParseTime`** - Found in: `datetime.rs`
+- **`ParseTimestamp`** - Found in: `datetime.rs`
+- **`PartialEq`** - Found in: `interval.rs`, `decimal.rs`, `sentinel.rs`, `timestamptz.rs`, `native_type.rs` (and 10 more)
+- **`PartialOrd`** - Found in: `interval.rs`, `decimal.rs`, `sentinel.rs`, `timestamptz.rs`, `native_type.rs` (and 9 more)
+- **`PbDataType`** - Found in: `mod.rs`
+- **`PbInterval`** - Found in: `interval.rs`
+- **`PbTypeName`** - Found in: `mod.rs`
+- **`PgType`** - Found in: `postgres_type.rs`
+- **`PositiveInf`** - Found in: `decimal.rs`
+- **`PowError`** - Found in: `decimal.rs`, `mod.rs`
+- **`PrettyFormatter`** - Found in: `jsonb.rs`
+- **`PrimitiveArray`** - Found in: `decimal.rs`
+- **`PrimitiveArrayItemType`** - Found in: `scalar_impl.rs`, `mod.rs`
+- **`parse`** - Found in: `interval.rs`, `timestamptz.rs`, `mod.rs`, `jsonb.rs`, `map_type.rs` (and 1 more)
+- **`parse_display`** - Found in: `decimal.rs`, `mod.rs`
+- **`parse_from_str`** - Found in: `timestamptz.rs`
+- **`parse_interval`** - Found in: `interval.rs`
+- **`parse_postgres`** - Found in: `interval.rs`
+- **`parse_sql_standard`** - Found in: `interval.rs`
+- **`parse_str`** - Found in: `datetime.rs`
+- **`parse_str_rfc3339`** - Found in: `timestamptz.rs`, `datetime.rs`
+- **`parse_with_fields`** - Found in: `interval.rs`
+- **`partial_cmp`** - Found in: `interval.rs`, `sentinel.rs`, `scalar_impl.rs`, `ordered_float.rs`, `jsonb.rs` (and 1 more)
+- **`partial_cmp_datum`** - Found in: `ordered.rs`
+- **`patterns`** - Found in: `ordered_float.rs`
+- **`pg_cast`** - Found in: `to_text.rs`
+- **`pg_name`** - Found in: `postgres_type.rs`
+- **`pg_type`** - Found in: `postgres_type.rs`, `datetime.rs`
+- **`placeholder`** - Found in: `struct_type.rs`
+- **`populate_composite`** - Found in: `jsonb.rs`
+- **`populate_struct`** - Found in: `jsonb.rs`
+- **`position`** - Found in: `to_text.rs`
+- **`postgres_type`** - Found in: `mod.rs`
+- **`postgres_types`** - Found in: `to_sql.rs`, `postgres_type.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs` (and 7 more)
+- **`pow`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`powf`** - Found in: `ordered_float.rs`
+- **`powi`** - Found in: `ordered_float.rs`
+- **`preserve_order`** - Found in: `jsonb.rs`
+- **`pretty`** - Found in: `jsonb.rs`
+- **`primary_key`** - Found in: `fields.rs`
+- **`product`** - Found in: `ordered_float.rs`
+- **`prost_type_name`** - Found in: `mod.rs`
+- **`proxied_func`** - Found in: `num256.rs`
+- **`proxied_trait`** - Found in: `num256.rs`
+- **`pub`** - Found in: `num256.rs`, `jsonb.rs`, `serial.rs`
+- **`push`** - Found in: `interval.rs`, `jsonb.rs`, `struct_type.rs`
+- **`put`** - Found in: `to_binary.rs`
+- **`put_i16`** - Found in: `decimal.rs`
+- **`put_i32`** - Found in: `interval.rs`, `to_binary.rs`
+- **`put_i64`** - Found in: `interval.rs`
+- **`put_slice`** - Found in: `interval.rs`, `num256.rs`
+- **`put_u16`** - Found in: `decimal.rs`
+- **`put_u8`** - Found in: `jsonb.rs`
+
+### R
+
+- **`ReadBytesExt`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `datetime.rs`
+- **`RefItem`** - Found in: `macros.rs`
+- **`RemAssign`** - Found in: `ordered_float.rs`
+- **`Result`** - Found in: `to_binary.rs`, `datetime.rs`
+- **`Right`** - Found in: `struct_type.rs`
+- **`RisingWave`** - Found in: `to_sql.rs`, `postgres_type.rs`, `interval.rs`, `decimal.rs`, `sentinel.rs` (and 21 more)
+- **`RoundingStrategy`** - Found in: `decimal.rs`
+- **`RowId`** - Found in: `serial.rs`
+- **`RustDecimal`** - Found in: `decimal.rs`
+- **`range_frame_datetime`** - Found in: `mod.rs`
+- **`range_frame_numeric`** - Found in: `mod.rs`
+- **`raw_double_bits`** - Found in: `ordered_float.rs`
+- **`read`** - Found in: `interval.rs`
+- **`read_exact`** - Found in: `decimal.rs`, `num256.rs`
+- **`recip`** - Found in: `ordered_float.rs`
+- **`redundant_closure_call`** - Found in: `to_binary.rs`
+- **`rem`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`rem_assign`** - Found in: `ordered_float.rs`
+- **`rem_euclid`** - Found in: `interval.rs`, `timestamptz.rs`, `datetime.rs`
+- **`remaining_days`** - Found in: `interval.rs`
+- **`remaining_months`** - Found in: `interval.rs`
+- **`remaining_usecs`** - Found in: `interval.rs`
+- **`repeat_n`** - Found in: `struct_type.rs`
+- **`repr`** - Found in: `timestamptz.rs`, `ordered_float.rs`, `datetime.rs`
+- **`rescale`** - Found in: `decimal.rs`
+- **`reserve`** - Found in: `decimal.rs`
+- **`restrictive`** - Found in: `map_type.rs`
+- **`result_usecs`** - Found in: `interval.rs`
+- **`rhs_days`** - Found in: `interval.rs`
+- **`rhs_months`** - Found in: `interval.rs`
+- **`rhs_str`** - Found in: `interval.rs`
+- **`rhs_usecs`** - Found in: `interval.rs`
+- **`risingwave_common`** - Found in: `to_sql.rs`, `interval.rs`, `fields.rs`, `mod.rs`, `from_sql.rs` (and 1 more)
+- **`risingwave_common_estimate_size`** - Found in: `decimal.rs`, `sentinel.rs`, `timestamptz.rs`, `mod.rs`, `ordered_float.rs` (and 5 more)
+- **`risingwave_fields_derive`** - Found in: `mod.rs`
+- **`risingwave_pb`** - Found in: `interval.rs`, `mod.rs`, `num256.rs`
+- **`round`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`round_dp_ties_away`** - Found in: `decimal.rs`
+- **`round_dp_with_strategy`** - Found in: `decimal.rs`
+- **`round_left_ties_away`** - Found in: `decimal.rs`
+- **`round_ties_even`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`
+- **`row_id`** - Found in: `serial.rs`
+- **`rust_decimal`** - Found in: `interval.rs`, `decimal.rs`, `mod.rs`, `with_data_type.rs`
+- **`rw_catch_unwind`** - Found in: `interval.rs`
+- **`rw_iter_util`** - Found in: `to_binary.rs`, `mod.rs`
+
+### S
+
+- **`SampleBorrow`** - Found in: `ordered_float.rs`
+- **`SampleUniform`** - Found in: `ordered_float.rs`
+- **`Sampler`** - Found in: `ordered_float.rs`
+- **`Scalar`** - Found in: `mod.rs`
+- **`ScalarAdapter`** - Found in: `from_sql.rs`
+- **`ScalarBounds`** - Found in: `mod.rs`
+- **`ScalarImpl`** - Found in: `to_sql.rs`, `scalar_impl.rs`, `mod.rs`, `from_sql.rs`, `jsonb.rs` (and 3 more)
+- **`ScalarPartialOrd`** - Found in: `scalar_impl.rs`
+- **`ScalarRef`** - Found in: `to_text.rs`, `scalar_impl.rs`, `to_binary.rs`, `mod.rs`, `num256.rs` (and 3 more)
+- **`ScalarRefImpl`** - Found in: `to_sql.rs`, `to_text.rs`, `scalar_impl.rs`, `to_binary.rs`, `mod.rs` (and 2 more)
+- **`ScalarRefType`** - Found in: `scalar_impl.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`ScalarType`** - Found in: `scalar_impl.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`Second`** - Found in: `interval.rs`
+- **`Self`** - Found in: `interval.rs`, `timestamptz.rs`, `ordered_float.rs`, `num256.rs`, `jsonb.rs` (and 5 more)
+- **`SelfAsScalarRef`** - Found in: `mod.rs`
+- **`Sentinelled`** - Found in: `sentinel.rs`
+- **`Serial`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `serial.rs`
+- **`SerialArray`** - Found in: `macros.rs`
+- **`SerialArrayBuilder`** - Found in: `macros.rs`
+- **`Some`** - Found in: `interval.rs`, `decimal.rs`, `sentinel.rs`, `to_text.rs`, `fields.rs` (and 8 more)
+- **`StandardUniform`** - Found in: `ordered_float.rs`
+- **`String`** - Found in: `jsonb.rs`
+- **`Struct`** - Found in: `to_sql.rs`, `postgres_type.rs`, `fields.rs`, `to_binary.rs`, `mod.rs` (and 3 more)
+- **`StructArray`** - Found in: `mod.rs`, `macros.rs`
+- **`StructArrayBuilder`** - Found in: `macros.rs`
+- **`StructRef`** - Found in: `scalar_impl.rs`, `to_binary.rs`, `mod.rs`, `jsonb.rs`, `macros.rs`
+- **`StructType`** - Found in: `fields.rs`, `mod.rs`, `jsonb.rs`, `struct_type.rs`, `with_data_type.rs` (and 1 more)
+- **`StructTypeInner`** - Found in: `struct_type.rs`
+- **`StructValue`** - Found in: `scalar_impl.rs`, `mod.rs`, `jsonb.rs`, `macros.rs`
+- **`Sub`** - Found in: `fields.rs`
+- **`SubAssign`** - Found in: `ordered_float.rs`
+- **`Successor`** - Found in: `successor.rs`
+- **`s_without_zone`** - Found in: `datetime.rs`
+- **`sample`** - Found in: `ordered_float.rs`
+- **`saturating_add`** - Found in: `decimal.rs`
+- **`scalar`** - Found in: `num256.rs`
+- **`scalar_alias`** - Found in: `macros.rs`
+- **`scalar_cmp`** - Found in: `scalar_impl.rs`
+- **`scalar_impl`** - Found in: `mod.rs`
+- **`scalar_impl_enum`** - Found in: `mod.rs`
+- **`scalar_ref`** - Found in: `mod.rs`, `num256.rs`, `macros.rs`
+- **`scalar_ref_alias`** - Found in: `macros.rs`
+- **`scalar_type`** - Found in: `to_text.rs`, `scalar_impl.rs`, `to_binary.rs`
+- **`scale`** - Found in: `decimal.rs`
+- **`schema`** - Found in: `struct_type.rs`
+- **`second`** - Found in: `datetime.rs`
+- **`seconds_in_micros`** - Found in: `interval.rs`
+- **`secs`** - Found in: `datetime.rs`
+- **`secs_fract`** - Found in: `interval.rs`
+- **`secs_from_day_month`** - Found in: `interval.rs`
+- **`serde_bytes`** - Found in: `mod.rs`
+- **`serde_json`** - Found in: `jsonb.rs`
+- **`serialize`** - Found in: `interval.rs`, `decimal.rs`, `mod.rs`, `num256.rs`, `jsonb.rs` (and 1 more)
+- **`serialize_bytes`** - Found in: `mod.rs`
+- **`serialize_decimal`** - Found in: `mod.rs`
+- **`serialize_i64`** - Found in: `serial.rs`
+- **`serialize_into`** - Found in: `interval.rs`
+- **`set_scale`** - Found in: `decimal.rs`
+- **`set_sign_positive`** - Found in: `decimal.rs`
+- **`sign`** - Found in: `decimal.rs`
+- **`signum`** - Found in: `decimal.rs`, `ordered_float.rs`
+- **`sin`** - Found in: `ordered_float.rs`
+- **`sin_cos`** - Found in: `ordered_float.rs`
+- **`sinh`** - Found in: `ordered_float.rs`
+- **`size`** - Found in: `num256.rs`
+- **`size_of`** - Found in: `mod.rs`, `num256.rs`
+- **`smallest`** - Found in: `sentinel.rs`
+- **`sort`** - Found in: `ordered_float.rs`
+- **`sort_util`** - Found in: `mod.rs`, `ordered.rs`
+- **`split`** - Found in: `struct_type.rs`, `map_type.rs`
+- **`split_whitespace`** - Found in: `struct_type.rs`
+- **`sqrt`** - Found in: `ordered_float.rs`
+- **`starts_with`** - Found in: `interval.rs`, `struct_type.rs`, `map_type.rs`
+- **`static_assertions`** - Found in: `mod.rs`
+- **`str_from_hex`** - Found in: `num256.rs`
+- **`str_from_prefixed`** - Found in: `num256.rs`
+- **`str_to_bool`** - Found in: `mod.rs`
+- **`str_to_bytea`** - Found in: `mod.rs`
+- **`string`** - Found in: `jsonb.rs`
+- **`strip_suffix`** - Found in: `to_text.rs`
+- **`struct`** - Found in: `postgres_type.rs`
+- **`struct_can_alter`** - Found in: `mod.rs`
+- **`struct_type`** - Found in: `mod.rs`, `map_type.rs`
+- **`struct_type_for_map`** - Found in: `map_type.rs`
+- **`strum_discriminants`** - Found in: `mod.rs`
+- **`strum_macros`** - Found in: `mod.rs`
+- **`sub`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`
+- **`sub_assign`** - Found in: `ordered_float.rs`
+- **`subsec_nanosecond`** - Found in: `datetime.rs`
+- **`successor`** - Found in: `successor.rs`
+- **`suffix_name`** - Found in: `mod.rs`, `macros.rs`
+- **`sum`** - Found in: `ordered_float.rs`
+- **`system`** - Found in: `macros.rs`
+
+### T
+
+- **`Target`** - Found in: `ordered.rs`
+- **`Time`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`
+- **`TimeArray`** - Found in: `macros.rs`
+- **`TimeArrayBuilder`** - Found in: `macros.rs`
+- **`TimeStrToken`** - Found in: `interval.rs`
+- **`TimeUnit`** - Found in: `interval.rs`
+- **`TimeZone`** - Found in: `timestamptz.rs`
+- **`Timestamp`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `successor.rs`
+- **`TimestampArray`** - Found in: `mod.rs`, `macros.rs`
+- **`TimestampArrayBuilder`** - Found in: `macros.rs`
+- **`Timestamptz`** - Found in: `to_sql.rs`, `timestamptz.rs`, `to_binary.rs`, `mod.rs`
+- **`TimestamptzArray`** - Found in: `macros.rs`
+- **`TimestamptzArrayBuilder`** - Found in: `macros.rs`
+- **`ToBinary`** - Found in: `to_binary.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`ToBinaryError`** - Found in: `to_binary.rs`
+- **`ToDatumRef`** - Found in: `mod.rs`, `cow.rs`
+- **`ToOwnedDatum`** - Found in: `fields.rs`, `mod.rs`, `jsonb.rs`, `cow.rs`
+- **`ToPrimitive`** - Found in: `ordered_float.rs`
+- **`ToSql`** - Found in: `to_sql.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs`, `to_binary.rs` (and 5 more)
+- **`ToString`** - Found in: `to_text.rs`
+- **`ToText`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `timestamptz.rs`, `mod.rs` (and 4 more)
+- **`ToTextFormatter`** - Found in: `jsonb.rs`
+- **`TryFrom`** - Found in: `decimal.rs`, `mod.rs`, `ordered_float.rs`
+- **`TryInto`** - Found in: `interval.rs`
+- **`TypeOid`** - Found in: `postgres_type.rs`
+- **`TypeUnspecified`** - Found in: `mod.rs`
+- **`take`** - Found in: `jsonb.rs`
+- **`tan`** - Found in: `ordered_float.rs`
+- **`tanh`** - Found in: `ordered_float.rs`
+- **`test`** - Found in: `mod.rs`
+- **`test_can_alter`** - Found in: `mod.rs`
+- **`test_cast_to_f64`** - Found in: `ordered_float.rs`
+- **`test_checked_op`** - Found in: `num256.rs`
+- **`test_data_type_display`** - Found in: `mod.rs`
+- **`test_data_type_from_str`** - Found in: `mod.rs`
+- **`test_decimal_estimate_size`** - Found in: `decimal.rs`
+- **`test_deserialize_alternate`** - Found in: `interval.rs`
+- **`test_deserialize_justify`** - Found in: `interval.rs`
+- **`test_div_float`** - Found in: `interval.rs`
+- **`test_exact_div`** - Found in: `interval.rs`
+- **`test_float64`** - Found in: `num256.rs`
+- **`test_float_to_text`** - Found in: `to_text.rs`
+- **`test_from_f32`** - Found in: `ordered_float.rs`
+- **`test_hash_implementation`** - Found in: `mod.rs`
+- **`test_interval_estimate_size`** - Found in: `interval.rs`
+- **`test_into_f32`** - Found in: `ordered_float.rs`
+- **`test_into_f64`** - Found in: `ordered_float.rs`
+- **`test_iso_8601`** - Found in: `interval.rs`
+- **`test_macro`** - Found in: `fields.rs`
+- **`test_memcomparable`** - Found in: `interval.rs`
+- **`test_nan_eq`** - Found in: `ordered_float.rs`
+- **`test_neg`** - Found in: `num256.rs`
+- **`test_num256_estimate_size`** - Found in: `num256.rs`
+- **`test_op`** - Found in: `num256.rs`
+- **`test_order`** - Found in: `decimal.rs`
+- **`test_ordered_float_cast`** - Found in: `ordered_float.rs`
+- **`test_ordered_float_estimate_size`** - Found in: `ordered_float.rs`
+- **`test_parse`** - Found in: `interval.rs`
+- **`test_serialize_deserialize`** - Found in: `interval.rs`
+- **`test_size`** - Found in: `mod.rs`
+- **`test_to_string`** - Found in: `interval.rs`
+- **`test_utils`** - Found in: `interval.rs`, `mod.rs`
+- **`test_zero`** - Found in: `num256.rs`
+- **`text_format`** - Found in: `mod.rs`
+- **`that`** - Found in: `mod.rs`
+- **`then`** - Found in: `decimal.rs`
+- **`thiserror_ext`** - Found in: `interval.rs`, `mod.rs`, `jsonb.rs`
+- **`time`** - Found in: `datetime.rs`
+- **`time_in`** - Found in: `postgres_type.rs`
+- **`time_zone`** - Found in: `timestamptz.rs`
+- **`timestamp`** - Found in: `timestamptz.rs`, `mod.rs`, `datetime.rs`
+- **`timestamp_in`** - Found in: `postgres_type.rs`
+- **`timestamp_micros`** - Found in: `timestamptz.rs`, `datetime.rs`
+- **`timestamp_millis`** - Found in: `timestamptz.rs`, `datetime.rs`
+- **`timestamp_nanos`** - Found in: `timestamptz.rs`
+- **`timestamp_nanos_opt`** - Found in: `datetime.rs`
+- **`timestamp_opt`** - Found in: `timestamptz.rs`
+- **`timestamp_secs`** - Found in: `timestamptz.rs`
+- **`timestamp_size`** - Found in: `datetime.rs`
+- **`timestamp_subsec_nanos`** - Found in: `timestamptz.rs`, `mod.rs`, `datetime.rs`
+- **`timestamp_subsec_nanos_size`** - Found in: `datetime.rs`
+- **`timestamp_tz`** - Found in: `timestamptz.rs`
+- **`timestamptz_in`** - Found in: `postgres_type.rs`
+- **`to_ascii_lowercase`** - Found in: `decimal.rs`
+- **`to_be_bytes`** - Found in: `timestamptz.rs`, `native_type.rs`, `ordered_float.rs`, `num256.rs`, `datetime.rs`
+- **`to_binary`** - Found in: `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`to_binary_with_type`** - Found in: `to_binary.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`to_datetime_in_zone`** - Found in: `timestamptz.rs`
+- **`to_datetime_utc`** - Found in: `timestamptz.rs`, `to_binary.rs`
+- **`to_datum`** - Found in: `jsonb.rs`
+- **`to_datum_ref`** - Found in: `mod.rs`, `cow.rs`
+- **`to_degrees`** - Found in: `ordered_float.rs`
+- **`to_le_bytes`** - Found in: `num256.rs`
+- **`to_list`** - Found in: `jsonb.rs`
+- **`to_lowercase`** - Found in: `interval.rs`, `num256.rs`
+- **`to_map`** - Found in: `jsonb.rs`
+- **`to_ne_bytes`** - Found in: `interval.rs`, `num256.rs`
+- **`to_oid`** - Found in: `postgres_type.rs`, `to_binary.rs`
+- **`to_owned`** - Found in: `interval.rs`, `to_text.rs`, `mod.rs`, `jsonb.rs`, `struct_type.rs`
+- **`to_owned_datum`** - Found in: `scalar_impl.rs`, `mod.rs`, `jsonb.rs`, `cow.rs`
+- **`to_owned_scalar`** - Found in: `scalar_impl.rs`, `mod.rs`, `num256.rs`, `jsonb.rs`
+- **`to_pg_type`** - Found in: `postgres_type.rs`
+- **`to_protobuf`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `native_type.rs`, `mod.rs` (and 2 more)
+- **`to_radians`** - Found in: `ordered_float.rs`
+- **`to_report_string`** - Found in: `mod.rs`
+- **`to_scalar_value`** - Found in: `mod.rs`
+- **`to_sql`** - Found in: `to_sql.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs`, `to_binary.rs` (and 5 more)
+- **`to_sql_checked`** - Found in: `to_sql.rs`, `interval.rs`, `decimal.rs`, `timestamptz.rs`, `ordered_float.rs` (and 3 more)
+- **`to_string`** - Found in: `interval.rs`, `mod.rs`, `jsonb.rs`, `datetime.rs`
+- **`to_struct`** - Found in: `jsonb.rs`
+- **`to_text`** - Found in: `decimal.rs`, `to_text.rs`, `timestamptz.rs`, `mod.rs`, `num256.rs` (and 3 more)
+- **`to_text_with_type`** - Found in: `to_text.rs`, `mod.rs`
+- **`to_vec`** - Found in: `scalar_impl.rs`
+- **`token_iter`** - Found in: `interval.rs`
+- **`total_secs`** - Found in: `interval.rs`
+- **`trim`** - Found in: `interval.rs`, `struct_type.rs`
+- **`trim_end_matches`** - Found in: `interval.rs`, `datetime.rs`
+- **`trunc`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`
+- **`trunc_fract`** - Found in: `interval.rs`
+- **`truncate_century`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_day`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_decade`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_hour`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_micros`** - Found in: `datetime.rs`
+- **`truncate_millennium`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_millis`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_minute`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_month`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_quarter`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_second`** - Found in: `interval.rs`, `datetime.rs`
+- **`truncate_week`** - Found in: `datetime.rs`
+- **`truncate_year`** - Found in: `interval.rs`, `datetime.rs`
+- **`try_from`** - Found in: `decimal.rs`, `mod.rs`, `ordered_float.rs`
+- **`try_from_entries`** - Found in: `map_type.rs`
+- **`try_from_kv`** - Found in: `jsonb.rs`, `map_type.rs`
+- **`try_into`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `ordered.rs`
+- **`type`** - Found in: `postgres_type.rs`, `mod.rs`, `jsonb.rs`, `struct_type.rs`, `map_type.rs`
+- **`type_at`** - Found in: `struct_type.rs`
+- **`type_len`** - Found in: `postgres_type.rs`
+- **`type_name`** - Found in: `decimal.rs`, `mod.rs`, `jsonb.rs`
+- **`types`** - Found in: `to_binary.rs`, `mod.rs`, `struct_type.rs`
+- **`tz_offset`** - Found in: `timestamptz.rs`
+
+### U
+
+- **`UTC`** - Found in: `timestamptz.rs`
+- **`Uncategorized`** - Found in: `interval.rs`
+- **`UniformFloat`** - Found in: `ordered_float.rs`
+- **`UniformOrdered`** - Found in: `ordered_float.rs`
+- **`UniformSampler`** - Found in: `ordered_float.rs`
+- **`UnsupportedOid`** - Found in: `postgres_type.rs`
+- **`Utf8`** - Found in: `to_sql.rs`, `to_binary.rs`, `mod.rs`, `jsonb.rs`, `macros.rs`
+- **`uncategorized`** - Found in: `interval.rs`
+- **`unnamed`** - Found in: `mod.rs`, `struct_type.rs`
+- **`unnest_list`** - Found in: `postgres_type.rs`, `mod.rs`
+- **`unordered_deserialize`** - Found in: `decimal.rs`
+- **`unordered_serialize`** - Found in: `decimal.rs`
+- **`unused_braces`** - Found in: `macros.rs`
+- **`unwrap`** - Found in: `postgres_type.rs`, `interval.rs`, `decimal.rs`, `to_text.rs`, `timestamptz.rs` (and 7 more)
+- **`unwrap_err`** - Found in: `interval.rs`, `datetime.rs`
+- **`unwrap_or`** - Found in: `interval.rs`
+- **`unwrap_or_clone`** - Found in: `struct_type.rs`
+- **`unwrap_or_else`** - Found in: `ordered.rs`
+- **`usecs`** - Found in: `interval.rs`, `datetime.rs`
+- **`usecs_of_day`** - Found in: `interval.rs`, `datetime.rs`
+- **`using`** - Found in: `interval.rs`
+
+### V
+
+- **`ValueRef`** - Found in: `scalar_impl.rs`, `jsonb.rs`
+- **`value`** - Found in: `mod.rs`, `jsonb.rs`, `map_type.rs`
+- **`value_deserialize`** - Found in: `mod.rs`, `jsonb.rs`
+- **`value_serialize`** - Found in: `jsonb.rs`
+- **`value_type`** - Found in: `map_type.rs`
+- **`variant`** - Found in: `macros.rs`
+- **`variant_name`** - Found in: `mod.rs`, `datetime.rs`, `macros.rs`
+- **`variant_name_alias`** - Found in: `macros.rs`
+- **`vis`** - Found in: `mod.rs`
+
+### W
+
+- **`WithDataType`** - Found in: `fields.rs`, `mod.rs`, `with_data_type.rs`
+- **`WriteBytesExt`** - Found in: `interval.rs`
+- **`week`** - Found in: `datetime.rs`
+- **`whole_day`** - Found in: `interval.rs`
+- **`window_of`** - Found in: `mod.rs`
+- **`with`** - Found in: `mod.rs`
+- **`with_capacity`** - Found in: `jsonb.rs`
+- **`with_data_type`** - Found in: `mod.rs`
+- **`with_day`** - Found in: `datetime.rs`
+- **`with_days_since_ce`** - Found in: `mod.rs`, `datetime.rs`
+- **`with_days_since_unix_epoch`** - Found in: `datetime.rs`
+- **`with_formatter`** - Found in: `jsonb.rs`
+- **`with_ids`** - Found in: `mod.rs`, `struct_type.rs`
+- **`with_indent`** - Found in: `jsonb.rs`
+- **`with_micro`** - Found in: `datetime.rs`
+- **`with_micros`** - Found in: `datetime.rs`
+- **`with_milli`** - Found in: `datetime.rs`
+- **`with_millis`** - Found in: `datetime.rs`
+- **`with_nano`** - Found in: `datetime.rs`
+- **`with_nanosecond`** - Found in: `datetime.rs`
+- **`with_secs_nano`** - Found in: `mod.rs`, `datetime.rs`
+- **`with_secs_nsecs`** - Found in: `mod.rs`, `datetime.rs`
+- **`with_timezone`** - Found in: `timestamptz.rs`
+- **`with_type`** - Found in: `mod.rs`
+- **`without`** - Found in: `cow.rs`
+- **`write`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `timestamptz.rs`, `native_type.rs` (and 4 more)
+- **`write_all`** - Found in: `decimal.rs`, `jsonb.rs`
+- **`write_date_time_tz`** - Found in: `timestamptz.rs`
+- **`write_i32`** - Found in: `interval.rs`
+- **`write_str`** - Found in: `jsonb.rs`
+- **`write_with_type`** - Found in: `interval.rs`, `decimal.rs`, `to_text.rs`, `timestamptz.rs`, `num256.rs` (and 3 more)
+- **`writes`** - Found in: `jsonb.rs`
+
+### Y
+
+- **`year`** - Found in: `datetime.rs`
+- **`year_ce`** - Found in: `timestamptz.rs`, `datetime.rs`
+- **`year_diff`** - Found in: `datetime.rs`
+- **`years_field`** - Found in: `interval.rs`
+
+### Z
+
+- **`ZeroHeapSize`** - Found in: `interval.rs`, `decimal.rs`, `timestamptz.rs`, `mod.rs`, `ordered_float.rs` (and 2 more)
+- **`ZeroNegative`** - Found in: `decimal.rs`
+- **`ZipEqDebug`** - Found in: `jsonb.rs`
+- **`ZipEqFast`** - Found in: `decimal.rs`, `to_binary.rs`, `mod.rs`, `struct_type.rs`
+- **`zero`** - Found in: `interval.rs`, `decimal.rs`, `ordered_float.rs`, `num256.rs`, `ops.rs`
+- **`zip_eq_debug`** - Found in: `jsonb.rs`
+- **`zip_eq_fast`** - Found in: `decimal.rs`, `to_binary.rs`, `mod.rs`, `struct_type.rs`
+- **`zone`** - Found in: `timestamptz.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,167 @@
+# Documentation: json.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/handler/create_source/external_schema/json.rs`
+- **Type:** .rs
+- **Size:** 2774 characters, 71 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use super::*;
+
+pub fn json_schema_infer_use_schema_registry(schema_config: &Option<(AstString, bool)>) -> bool {
+    match schema_config {
+        None => false,
+        Some((_, use_registry)) => *use_registry,
+    }
+}
+
+/// Map a JSON schema to a relational schema
+pub async fn extract_json_table_schema(
+    schema_config: &Option<(AstString, bool)>,
+    with_properties: &BTreeMap<String, String>,
+    format_encode_options: &mut BTreeMap<String, String>,
+) -> Result<Option<Vec<ColumnCatalog>>> {
+    match schema_config {
+        None => Ok(None),
+        Some((schema_location, use_schema_registry)) => {
+            let schema_registry_auth = use_schema_registry.then(|| {
+                let config: SchemaRegistryConfig =
+                    SchemaRegistryConfig::from(&*format_encode_options);
+                try_consume_schema_registry_config_from_options(format_encode_options);
+                config
+            });
+            Ok(Some(
+                fetch_json_schema_and_map_to_columns(
+                    &schema_location.0,
+                    schema_registry_auth,
+                    with_properties,
+                )
+                .await?
+                .into_iter()
+                .map(|col| ColumnCatalog {
+                    column_desc: ColumnDesc::from_field_without_column_id(&col),
+                    is_hidden: false,
+                })
+                .collect_vec(),
+            ))
+        }
+    }
+}
+
+pub fn get_json_schema_location(
+    format_encode_options: &mut BTreeMap<String, String>,
+) -> Result<Option<(AstString, bool)>> {
+    let schema_location = try_consume_string_from_options(format_encode_options, "schema.location");
+    let schema_registry = try_consume_string_from_options(format_encode_options, "schema.registry");
+    match (schema_location, schema_registry) {
+        (None, None) => Ok(None),
+        (None, Some(schema_registry)) => Ok(Some((schema_registry, true))),
+        (Some(schema_location), None) => Ok(Some((schema_location, false))),
+        (Some(_), Some(_)) => Err(RwError::from(ProtocolError(
+            "only need either the schema location or the schema registry".to_owned(),
+        ))),
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`json.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 71
+- Total characters: 2774
+- Identifiers found: 33
+
+### Extracted Identifiers
+
+The following 33 identifiers were extracted from this file:
+
+- `AstString`
+- `ColumnCatalog`
+- `ColumnDesc`
+- `Err`
+- `ProtocolError`
+- `RisingWave`
+- `RwError`
+- `SchemaRegistryConfig`
+- `Some`
+- `collect_vec`
+- `column_desc`
+- `extract_json_table_schema`
+- `fetch_json_schema_and_map_to_columns`
+- `format_encode_options`
+- `from`
+- `from_field_without_column_id`
+- `get_json_schema_location`
+- `into_iter`
+- `is_hidden`
+- `json_schema_infer_use_schema_registry`
+- `map`
+- `match`
+- `schema_config`
+- `schema_location`
+- `schema_registry`
+- `schema_registry_auth`
+- `then`
+- `to_owned`
+- `try_consume_schema_registry_config_from_options`
+- `try_consume_string_from_options`
+- `use_registry`
+- `use_schema_registry`
+- `with_properties`
+
+## Code Structure
+
+### Functions/Methods (3 found)
+
+- `json_schema_infer_use_schema_registry()`
+- `extract_json_table_schema()`
+- `get_json_schema_location()`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

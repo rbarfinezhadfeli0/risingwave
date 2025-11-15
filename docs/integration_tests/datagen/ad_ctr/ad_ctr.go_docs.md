@@ -1,0 +1,252 @@
+# Documentation: ad_ctr.go
+
+## File Metadata
+- **Path:** `integration_tests/datagen/ad_ctr/ad_ctr.go`
+- **Type:** .go
+- **Size:** 2771 characters, 128 lines
+- **Language:** GO
+
+## Original Source
+
+```go
+package ad_ctr
+
+import (
+	"context"
+	"datagen/gen"
+	"datagen/sink"
+	"encoding/json"
+	"fmt"
+	"strconv"
+	"time"
+
+	"github.com/brianvoe/gofakeit/v6"
+)
+
+type adImpressionEvent struct {
+	sink.BaseSinkRecord
+
+	BidId               int64  `json:"bid_id"`
+	AdId                int64  `json:"ad_id"`
+	ImpressionTimestamp string `json:"impression_timestamp"`
+}
+
+func (r *adImpressionEvent) Topic() string {
+	return "ad_impression"
+}
+
+func (r *adImpressionEvent) Key() string {
+	return fmt.Sprint(r.BidId)
+}
+
+func (r *adImpressionEvent) ToPostgresSql() string {
+	return fmt.Sprintf("INSERT INTO %s (bid_id, ad_id, impression_timestamp) values ('%d', '%d', '%s')",
+		"ad_impression", r.BidId, r.AdId, r.ImpressionTimestamp)
+}
+
+func (r *adImpressionEvent) ToJson() []byte {
+	data, _ := json.Marshal(r)
+	return data
+}
+
+type adClickEvent struct {
+	sink.BaseSinkRecord
+
+	BidId          int64  `json:"bid_id"`
+	ClickTimestamp string `json:"click_timestamp"`
+}
+
+func (r *adClickEvent) Topic() string {
+	return "ad_click"
+}
+
+func (r *adClickEvent) Key() string {
+	return fmt.Sprint(r.BidId)
+}
+
+func (r *adClickEvent) ToPostgresSql() string {
+	return fmt.Sprintf("INSERT INTO %s (bid_id, click_timestamp) values ('%d',  '%s')",
+		"ad_click", r.BidId, r.ClickTimestamp)
+}
+
+func (r *adClickEvent) ToJson() []byte {
+	data, _ := json.Marshal(r)
+	return data
+}
+
+type adCtrGen struct {
+	faker *gofakeit.Faker
+	ctr   map[int64]float64
+}
+
+func NewAdCtrGen() gen.LoadGenerator {
+	return &adCtrGen{
+		ctr:   make(map[int64]float64),
+		faker: gofakeit.New(1), // Use seed=1 to make it deterministic
+	}
+}
+
+func (g *adCtrGen) getCtr(adId int64) float64 {
+	if ctr, ok := g.ctr[adId]; ok {
+		return ctr
+	}
+	ctr := g.faker.Float64Range(0, 1)
+	g.ctr[adId] = ctr
+	return ctr
+}
+
+func (g *adCtrGen) hasClick(adId int64) bool {
+	return g.faker.Float64Range(0, 1) < g.getCtr(adId)
+}
+
+func (g *adCtrGen) generate() []sink.SinkRecord {
+	bidId, _ := strconv.ParseInt(g.faker.DigitN(8), 10, 64)
+	adId := int64(g.faker.IntRange(1, 10))
+
+	events := []sink.SinkRecord{
+		&adImpressionEvent{
+			BidId:               bidId,
+			AdId:                adId,
+			ImpressionTimestamp: time.Now().Format(gen.RwTimestamptzLayout),
+		},
+	}
+	if g.hasClick(adId) {
+		randomDelay := time.Duration(g.faker.IntRange(1, 10) * int(time.Second))
+		events = append(events, &adClickEvent{
+			BidId:          bidId,
+			ClickTimestamp: time.Now().Add(randomDelay).Format(gen.RwTimestamptzLayout),
+		})
+	}
+	return events
+}
+
+func (g *adCtrGen) KafkaTopics() []string {
+	return []string{"ad_impression", "ad_click"}
+}
+
+func (g *adCtrGen) Load(ctx context.Context, outCh chan<- sink.SinkRecord) {
+	for {
+		records := g.generate()
+		for _, record := range records {
+			select {
+			case outCh <- record:
+			case <-ctx.Done():
+				return
+			}
+		}
+	}
+}
+
+```
+
+## High-Level Overview
+
+This file (`ad_ctr.go`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 128
+- Total characters: 2771
+- Identifiers found: 48
+
+### Extracted Identifiers
+
+The following 48 identifiers were extracted from this file:
+
+- `AdId`
+- `Add`
+- `BaseSinkRecord`
+- `BidId`
+- `ClickTimestamp`
+- `DigitN`
+- `Done`
+- `Duration`
+- `Float64Range`
+- `Format`
+- `ImpressionTimestamp`
+- `IntRange`
+- `KafkaTopics`
+- `Key`
+- `Load`
+- `LoadGenerator`
+- `Marshal`
+- `New`
+- `NewAdCtrGen`
+- `Now`
+- `ParseInt`
+- `RwTimestamptzLayout`
+- `SinkRecord`
+- `Sprint`
+- `Sprintf`
+- `ToJson`
+- `ToPostgresSql`
+- `Topic`
+- `adClickEvent`
+- `adCtrGen`
+- `adImpressionEvent`
+- `ad_click`
+- `ad_ctr`
+- `ad_id`
+- `ad_impression`
+- `append`
+- `bid_id`
+- `click_timestamp`
+- `func`
+- `generate`
+- `getCtr`
+- `hasClick`
+- `import`
+- `impression_timestamp`
+- `int`
+- `int64`
+- `make`
+- `values`
+
+## Code Structure
+
+### Functions/Methods (14 found)
+
+- `Topic()`
+- `Key()`
+- `ToPostgresSql()`
+- `ToJson()`
+- `Topic()`
+- `Key()`
+- `ToPostgresSql()`
+- `ToJson()`
+- `NewAdCtrGen()`
+- `getCtr()`
+- `hasClick()`
+- `generate()`
+- `KafkaTopics()`
+- `Load()`
+
+### Types/Classes (3 found)
+
+- `adImpressionEvent`
+- `adClickEvent`
+- `adCtrGen`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

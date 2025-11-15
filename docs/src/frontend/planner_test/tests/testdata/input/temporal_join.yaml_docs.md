@@ -1,0 +1,252 @@
+# Documentation: temporal_join.yaml
+
+## File Metadata
+- **Path:** `src/frontend/planner_test/tests/testdata/input/temporal_join.yaml`
+- **Type:** .yaml
+- **Size:** 8643 characters, 177 lines
+- **Language:** YAML
+
+## Original Source
+
+```yaml
+- name: Left join type for temporal join
+  sql: |
+    create table stream(id1 int, a1 int, b1 int) APPEND ONLY;
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on id1= id2
+  expected_outputs:
+  - batch_error
+  - stream_plan
+- name: Inner join type for temporal join
+  sql: |
+    create table stream(id1 int, a1 int, b1 int) APPEND ONLY;
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    select id1, a1, id2, a2 from stream join version FOR SYSTEM_TIME AS OF PROCTIME() on id1 = id2 where a2 < 10;
+  expected_outputs:
+  - stream_plan
+- name: implicit join with temporal tables
+  sql: |
+    create table stream(id1 int, a1 int, b1 int) APPEND ONLY;
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    select id1, a1, id2, a2 from stream, version FOR SYSTEM_TIME AS OF PROCTIME() where id1 = id2 AND a2 < 10;
+  expected_outputs:
+  - stream_plan
+- name: Multi join key for temporal join
+  sql: |
+    create table stream(id1 int, a1 int, b1 int) APPEND ONLY;
+    create table version(id2 int, a2 int, b2 int, primary key (id2, a2));
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on a1 = a2 and id1 = id2 where b2 != a2;
+  expected_outputs:
+  - stream_plan
+- name: Temporal join with Aggregation
+  sql: |
+    create table stream(id1 int, a1 int, b1 int) APPEND ONLY;
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    select count(*) from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on id1 = id2 where a2 < 10;
+  expected_outputs:
+  - stream_plan
+- name: Temporal join join keys requirement test
+  sql: |
+    create table stream(id1 int, a1 int, b1 int) APPEND ONLY;
+    create table version(id2 int, a2 int, b2 int, primary key (id2, a2));
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on id1 = id2 where a2 < 10;
+  expected_outputs:
+  - stream_error
+- name: Temporal join append only test
+  sql: |
+    create table stream(id1 int, a1 int, b1 int) append only;
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on id1 = id2 where a2 < 10;
+  expected_outputs:
+  - stream_plan
+- name: Temporal join type test
+  sql: |
+    create table stream(id1 int, a1 int, b1 int);
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    select id1, a1, id2, a2 from stream right join version FOR SYSTEM_TIME AS OF PROCTIME() on id1 = id2 where a2 < 10;
+  expected_outputs:
+  - stream_error
+- name: multi-way temporal join with the same key
+  sql: |
+    create table stream(k int, a1 int, b1 int);
+    create table version1(k int, x1 int, y2 int, primary key (k));
+    create table version2(k int, x2 int, y2 int, primary key (k));
+    select stream.k, x1, x2, a1, b1
+    from stream
+    join version1 FOR SYSTEM_TIME AS OF PROCTIME() on stream.k = version1.k
+    join version2 FOR SYSTEM_TIME AS OF PROCTIME() on stream.k = version2.k where a1 < 10;
+  expected_outputs:
+  - stream_plan
+- name: multi-way temporal join with different keys
+  sql: |
+    create table stream(id1 int, id2 int, a1 int, b1 int);
+    create table version1(id1 int, x1 int, y2 int, primary key (id1));
+    create table version2(id2 int, x2 int, y2 int, primary key (id2));
+    select stream.id1, x1, stream.id2, x2, a1, b1
+    from stream
+    join version1 FOR SYSTEM_TIME AS OF PROCTIME() on stream.id1 = version1.id1
+    join version2 FOR SYSTEM_TIME AS OF PROCTIME() on stream.id2 = version2.id2 where a1 < 10;
+  expected_outputs:
+  - stream_plan
+- name: multi-way temporal join with different keys
+  sql: |
+    create table stream(id1 int, id2 int, a1 int, b1 int);
+    create table version1(id1 int, x1 int, y2 int, primary key (id1));
+    create table version2(id2 int, x2 int, y2 int, primary key (id2));
+    select stream.id1, x1, stream.id2, x2, a1, b1
+    from stream
+    join version1 FOR SYSTEM_TIME AS OF PROCTIME() on stream.id1 = version1.id1
+    join version2 FOR SYSTEM_TIME AS OF PROCTIME() on stream.id2 = version2.id2 where a1 < 10;
+  expected_outputs:
+  - stream_plan
+- name: multi-way temporal join with different keys
+  sql: |
+    create table stream(id1 int, id2 int, a1 int, b1 int);
+    create table version1(id1 int, x1 int, y2 int, primary key (id1));
+    create table version2(id2 int, x2 int, y2 int, primary key (id2));
+    create table version3(id3 int, x3 int, y3 int, primary key (id3));
+    select stream.id1, x1, stream.id2, x2, a1, b1, x3
+    from stream
+    join version1 FOR SYSTEM_TIME AS OF PROCTIME() on stream.id1 = version1.id1
+    join version2 FOR SYSTEM_TIME AS OF PROCTIME() on stream.id2 = version2.id2
+    join version3 FOR SYSTEM_TIME AS OF PROCTIME() on stream.id1 = version3.id3 where a1 < 10;
+  expected_outputs:
+    - stream_plan
+- name: temporal join with an index (distribution key size = 1)
+  sql: |
+    create table stream(id1 int, a1 int, b1 int);
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    create index idx2 on version (a2, b2) distributed by (a2);
+    select id1, a1, id2, a2 from stream left join idx2 FOR SYSTEM_TIME AS OF PROCTIME() on a1 = a2 and b1 = b2;
+  expected_outputs:
+  - stream_plan
+- name: temporal join with an index (distribution key size = 2)
+  sql: |
+    create table stream(id1 int, a1 int, b1 int);
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    create index idx2 on version (a2, b2);
+    select id1, a1, id2, a2 from stream left join idx2 FOR SYSTEM_TIME AS OF PROCTIME() on a1 = a2 and b1 = b2;
+  expected_outputs:
+  - stream_plan
+- name: temporal join with an index (index column size = 1)
+  sql: |
+    create table stream(id1 int, a1 int, b1 int);
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    create index idx2 on version (b2);
+    select id1, a1, id2, a2 from stream left join idx2 FOR SYSTEM_TIME AS OF PROCTIME() on a1 = a2 and b1 = b2;
+  expected_outputs:
+  - stream_plan
+- name: temporal join with singleton table
+  sql: |
+    create table t (a int);
+    create materialized view v as select count(*) from t;
+    select * from t left join v FOR SYSTEM_TIME AS OF PROCTIME() on a = count;
+  expected_outputs:
+  - stream_plan
+- name: index selection for temporal join (with one index).
+  sql: |
+    create table stream(id1 int, a1 int, b1 int);
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    create index idx on version (a2, b2);
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on a1 = a2 and b1 = b2;
+  expected_outputs:
+    - stream_plan
+- name: index selection for temporal join (with two indexes) and should choose the index with a longer prefix..
+  sql: |
+    create table stream(id1 int, a1 int, b1 int);
+    create table version(id2 int, a2 int, b2 int, primary key (id2));
+    create index idx1 on version (a2);
+    create index idx2 on version (a2, b2);
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on a1 = a2 and b1 = b2;
+  expected_outputs:
+    - stream_plan
+- name: index selection for temporal join (with three indexes) and should choose primary table.
+  sql: |
+    create table stream(id1 int, a1 int, b1 int, c1 int);
+    create table version(id2 int, a2 int, b2 int, c2 int, primary key (id2));
+    create index idx1 on version (a2);
+    create index idx2 on version (b2);
+    create index idx3 on version (c2);
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on a1 = a2 and b1 = b2 and c1 = c2 and id1 = id2;
+  expected_outputs:
+    - stream_plan
+- name: index selection for temporal join (two index) and no one matches.
+  sql: |
+    create table stream(id1 int, a1 int, b1 int, c1 int);
+    create table version(id2 int, a2 int, b2 int, c2 int, primary key (id2));
+    create index idx1 on version (a2);
+    create index idx2 on version (a2, b2);
+    select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on c1 = c2;
+  expected_outputs:
+    - stream_error
+- name: use CTE as temporal join right table. https://github.com/risingwavelabs/risingwave/issues/18703
+  sql: |
+    create table stream(id1 int, a1 int, b1 int, c1 int);
+    create table version(id2 int, a2 int, b2 int, c2 int, primary key (id2));
+    with version as (select * from version) select id1, a1, id2, a2 from stream left join version FOR SYSTEM_TIME AS OF PROCTIME() on id1= id2;
+  expected_outputs:
+    - binder_error
+```
+
+## High-Level Overview
+
+This file (`temporal_join.yaml`) is part of the RisingWave repository.
+
+### YAML Configuration
+
+This is a YAML configuration file. YAML is a human-friendly data serialization standard.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 177
+- Total characters: 8643
+- Identifiers found: 17
+
+### Extracted Identifiers
+
+The following 17 identifiers were extracted from this file:
+
+- `PROCTIME`
+- `batch_error`
+- `binder_error`
+- `count`
+- `expected_outputs`
+- `for`
+- `index`
+- `join`
+- `key`
+- `stream`
+- `stream_error`
+- `stream_plan`
+- `test`
+- `version`
+- `version1`
+- `version2`
+- `version3`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,190 @@
+# Documentation: manager.rs
+
+## File Metadata
+- **Path:** `src/compute/src/memory/manager.rs`
+- **Type:** .rs
+- **Size:** 2938 characters, 90 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::sync::atomic::{AtomicU64, Ordering};
+use std::sync::{Arc, Mutex};
+use std::time::Duration;
+
+use risingwave_common::sequence::AtomicSequence;
+use risingwave_stream::executor::monitor::StreamingMetrics;
+
+use super::controller::LruWatermarkController;
+
+pub struct MemoryManagerConfig {
+    /// [`MemoryManager`] will try to control the jemalloc-reported memory usage
+    /// to be lower than this
+    pub target_memory: usize,
+
+    pub threshold_aggressive: f64,
+    pub threshold_graceful: f64,
+    pub threshold_stable: f64,
+
+    pub eviction_factor_stable: f64,
+    pub eviction_factor_graceful: f64,
+    pub eviction_factor_aggressive: f64,
+
+    pub metrics: Arc<StreamingMetrics>,
+}
+
+/// Compute node uses [`MemoryManager`] to limit the memory usage.
+pub struct MemoryManager {
+    /// All cached data before the watermark should be evicted.
+    watermark_sequence: Arc<AtomicSequence>,
+
+    metrics: Arc<StreamingMetrics>,
+
+    controller: Mutex<LruWatermarkController>,
+}
+
+impl MemoryManager {
+    // Arbitrarily set a minimal barrier interval in case it is too small,
+    // especially when it's 0.
+    const MIN_INTERVAL: Duration = Duration::from_millis(10);
+
+    pub fn new(config: MemoryManagerConfig) -> Arc<Self> {
+        let controller = Mutex::new(LruWatermarkController::new(&config));
+        tracing::info!("LRU watermark controller: {:?}", &controller);
+
+        Arc::new(Self {
+            watermark_sequence: Arc::new(0.into()),
+            metrics: config.metrics,
+            controller,
+        })
+    }
+
+    pub fn get_watermark_sequence(&self) -> Arc<AtomicU64> {
+        self.watermark_sequence.clone()
+    }
+
+    pub async fn run(self: Arc<Self>, interval: Duration) {
+        // Loop interval of running control policy
+        let interval = std::cmp::max(interval, Self::MIN_INTERVAL);
+        tracing::info!("start running MemoryManager with interval {interval:?}",);
+
+        // Keep same interval with the barrier interval
+        let mut tick_interval = tokio::time::interval(interval);
+
+        loop {
+            tick_interval.tick().await;
+
+            let new_watermark_sequence = self.controller.lock().unwrap().tick();
+
+            self.watermark_sequence
+                .store(new_watermark_sequence, Ordering::Relaxed);
+
+            self.metrics.lru_runtime_loop_count.inc();
+        }
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`manager.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 90
+- Total characters: 2938
+- Identifiers found: 32
+
+### Extracted Identifiers
+
+The following 32 identifiers were extracted from this file:
+
+- `AtomicSequence`
+- `LruWatermarkController`
+- `MemoryManager`
+- `MemoryManagerConfig`
+- `RisingWave`
+- `StreamingMetrics`
+- `clone`
+- `eviction_factor_aggressive`
+- `eviction_factor_graceful`
+- `eviction_factor_stable`
+- `from_millis`
+- `get_watermark_sequence`
+- `inc`
+- `interval`
+- `into`
+- `lock`
+- `lru_runtime_loop_count`
+- `max`
+- `new`
+- `new_watermark_sequence`
+- `risingwave_common`
+- `risingwave_stream`
+- `run`
+- `store`
+- `target_memory`
+- `threshold_aggressive`
+- `threshold_graceful`
+- `threshold_stable`
+- `tick`
+- `tick_interval`
+- `unwrap`
+- `watermark_sequence`
+
+## Code Structure
+
+### Functions/Methods (3 found)
+
+- `new()`
+- `get_watermark_sequence()`
+- `run()`
+
+### Types/Classes (2 found)
+
+- `MemoryManagerConfig`
+- `MemoryManager`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

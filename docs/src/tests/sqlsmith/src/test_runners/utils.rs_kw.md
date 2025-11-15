@@ -1,0 +1,139 @@
+# Keywords: utils.rs
+
+## File
+- **Path:** `src/tests/sqlsmith/src/test_runners/utils.rs`
+
+## Extracted Keywords
+
+This file contains 88 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`actual_count`** - Identifier found in this file
+- **`as_db_error`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+#### B
+
+- **`base_tables`** - Identifier found in this file
+#### C
+
+- **`ChaChaRng`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`create_base_tables`** - Identifier found in this file
+- **`create_mviews`** - Identifier found in this file
+- **`create_sql`** - Identifier found in this file
+#### D
+
+- **`drop_alltypes`** - Identifier found in this file
+- **`drop_mview_table`** - Identifier found in this file
+- **`drop_nexmark`** - Identifier found in this file
+- **`drop_tables`** - Identifier found in this file
+- **`drop_tpch`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`expected_count`** - Identifier found in this file
+- **`extend_from_slice`** - Identifier found in this file
+#### F
+
+- **`format_drop_mview`** - Identifier found in this file
+- **`from_os_rng`** - Identifier found in this file
+- **`from_rng`** - Identifier found in this file
+- **`from_secs`** - Identifier found in this file
+#### G
+
+- **`generate_rng`** - Identifier found in this file
+- **`generate_update_statements`** - Identifier found in this file
+- **`get_seed_table_sql`** - Identifier found in this file
+#### I
+
+- **`insert_sql_gen`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+- **`is_permissible_error`** - Identifier found in this file
+- **`is_recovery_in_progress_error`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### L
+
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`lines`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+- **`mview_sql_gen`** - Identifier found in this file
+- **`mvs_and_base_tables`** - Identifier found in this file
+#### N
+
+- **`next`** - Identifier found in this file
+- **`not`** - Identifier found in this file
+#### P
+
+- **`PgError`** - Identifier found in this file
+- **`PgResult`** - Identifier found in this file
+- **`parse_create_table_statements`** - Identifier found in this file
+- **`parse_sql`** - Identifier found in this file
+- **`populate_tables`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### Q
+
+- **`query_task`** - Identifier found in this file
+#### R
+
+- **`Result`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`rand_chacha`** - Identifier found in this file
+- **`read_file_contents`** - Identifier found in this file
+- **`rev`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+- **`row_count`** - Identifier found in this file
+- **`run_query`** - Identifier found in this file
+- **`run_query_inner`** - Identifier found in this file
+#### S
+
+- **`SeedableRng`** - Identifier found in this file
+- **`SimpleQueryMessage`** - Identifier found in this file
+- **`SmallRng`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`sample_size`** - Identifier found in this file
+- **`seed_files`** - Identifier found in this file
+- **`seed_from_u64`** - Identifier found in this file
+- **`session_sql`** - Identifier found in this file
+- **`session_sql_gen`** - Identifier found in this file
+- **`set_variable`** - Identifier found in this file
+- **`simple_query`** - Identifier found in this file
+- **`skip_count`** - Identifier found in this file
+- **`skip_timeout`** - Identifier found in this file
+- **`skipped_count`** - Identifier found in this file
+- **`skipped_percentage`** - Identifier found in this file
+- **`sleep`** - Identifier found in this file
+- **`sql_gen`** - Identifier found in this file
+- **`stream_query`** - Identifier found in this file
+#### T
+
+- **`test_batch_queries`** - Identifier found in this file
+- **`test_population_count`** - Identifier found in this file
+- **`test_session_variable`** - Identifier found in this file
+- **`test_sqlsmith`** - Identifier found in this file
+- **`test_stream_queries`** - Identifier found in this file
+- **`timeout`** - Identifier found in this file
+- **`timeout_duration`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`tokio_postgres`** - Identifier found in this file
+#### U
+
+- **`unwrap`** - Identifier found in this file
+- **`update_base_tables`** - Identifier found in this file
+- **`update_statement`** - Identifier found in this file
+- **`update_statements`** - Identifier found in this file
+#### V
+
+- **`validate_response`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

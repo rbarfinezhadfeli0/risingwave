@@ -1,0 +1,188 @@
+# Documentation: share.yaml
+
+## File Metadata
+- **Path:** `src/frontend/planner_test/tests/testdata/input/share.yaml`
+- **Type:** .yaml
+- **Size:** 3108 characters, 98 lines
+- **Language:** YAML
+
+## Original Source
+
+```yaml
+- id: create_sources
+  sql: |
+    create source auction (id BIGINT, "item_name" VARCHAR, description VARCHAR, "initial_bid" BIGINT, reserve BIGINT, "date_time" TIMESTAMP, expires TIMESTAMP, seller BIGINT, category BIGINT, "extra" VARCHAR)
+    with (
+    connector = 'nexmark',
+    nexmark.table.type = 'Auction',
+    nexmark.split.num = '4',
+    nexmark.min.event.gap.in.ns = '1000'
+    );
+    create source bid (auction BIGINT, bidder BIGINT, price BIGINT, "channel" VARCHAR, "url" VARCHAR, "date_time" TIMESTAMP, "extra" VARCHAR)
+    with (
+    connector = 'nexmark',
+    nexmark.table.type = 'Bid',
+    nexmark.split.num = '4',
+    nexmark.min.event.gap.in.ns = '1000'
+    );
+    create table table_for_fixed_now_timestamp;
+  expected_outputs: []
+- id: self_join
+  before:
+  - create_sources
+  sql: |
+    select count(*) cnt from auction A join auction B on A.id = B.id where A.initial_bid = 1 and B.initial_bid = 2;
+  expected_outputs:
+  - batch_plan
+  - stream_plan
+- id: nexmark_q5
+  before:
+  - create_sources
+  sql: |
+    SELECT AuctionBids.auction, AuctionBids.num FROM (
+      SELECT
+        bid.auction,
+        count(*) AS num,
+        window_start AS starttime
+      FROM
+        HOP(bid, date_time, INTERVAL '2' SECOND, INTERVAL '10' SECOND)
+      GROUP BY
+        window_start,
+        bid.auction
+    ) AS AuctionBids
+    JOIN (
+      SELECT
+        max(CountBids.num) AS maxn,
+        CountBids.starttime_c
+      FROM (
+        SELECT
+          count(*) AS num,
+          window_start AS starttime_c
+        FROM HOP(bid, date_time, INTERVAL '2' SECOND, INTERVAL '10' SECOND)
+        GROUP BY
+          bid.auction,
+          window_start
+      ) AS CountBids
+      GROUP BY
+        CountBids.starttime_c
+    ) AS MaxBids
+    ON AuctionBids.starttime = MaxBids.starttime_c AND AuctionBids.num >= MaxBids.maxn;
+  expected_outputs:
+  - stream_plan
+  - logical_plan
+  - batch_plan
+- sql: |
+    set enable_share_plan=true;
+    create table t(a int, b int);
+    with cte as (select count(*) from t) select * from cte union all select * from cte;
+  expected_outputs:
+  - stream_plan
+- sql: |
+    set enable_share_plan=false;
+    create table t(a int, b int);
+    with cte as (select count(*) from t) select * from cte union all select * from cte;
+  expected_outputs:
+  - stream_plan
+- id: force_share_source_for_self_join
+  before:
+  - create_sources
+  sql: |
+    set enable_share_plan=false;
+    select count(*) cnt from auction A join auction B on A.id = B.id;
+  expected_outputs:
+  - stream_plan
+- id: self_join_multiple_edges
+  sql: |
+    create table t (a int, b int);
+    with cte as (select a, sum(b) sum from t group by a) select count(*) from cte c1 join cte c2 on c1.a = c2.a;
+  expected_outputs:
+  - stream_plan
+  - stream_dist_plan
+- id: self_join_with_temporal_filter_one_side
+  before:
+  - create_sources
+  sql: |
+    select A.id as a_id, B.id as b_id, A.date_time as A_ts, B.date_time as B_ts from auction A join auction B on A.id = B.id where A.initial_bid = 1 and B.initial_bid = 2 and A.date_time > now() - INTERVAL '1' SECOND;
+  expected_outputs:
+  - batch_plan
+  - stream_plan
+
+```
+
+## High-Level Overview
+
+This file (`share.yaml`) is part of the RisingWave repository.
+
+### YAML Configuration
+
+This is a YAML configuration file. YAML is a human-friendly data serialization standard.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 98
+- Total characters: 3108
+- Identifiers found: 32
+
+### Extracted Identifiers
+
+The following 32 identifiers were extracted from this file:
+
+- `AuctionBids`
+- `CountBids`
+- `FROM`
+- `HOP`
+- `JOIN`
+- `MaxBids`
+- `a_id`
+- `auction`
+- `b_id`
+- `batch_plan`
+- `bid`
+- `count`
+- `create_sources`
+- `date_time`
+- `enable_share_plan`
+- `expected_outputs`
+- `force_share_source_for_self_join`
+- `initial_bid`
+- `item_name`
+- `logical_plan`
+- `max`
+- `now`
+- `self_join`
+- `self_join_multiple_edges`
+- `self_join_with_temporal_filter_one_side`
+- `starttime_c`
+- `stream_dist_plan`
+- `stream_plan`
+- `sum`
+- `table_for_fixed_now_timestamp`
+- `window_start`
+- `with`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

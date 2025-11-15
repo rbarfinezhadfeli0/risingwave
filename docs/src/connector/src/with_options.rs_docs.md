@@ -1,0 +1,434 @@
+# Documentation: with_options.rs
+
+## File Metadata
+- **Path:** `src/connector/src/with_options.rs`
+- **Type:** .rs
+- **Size:** 9390 characters, 282 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::collections::{BTreeMap, HashMap};
+use std::marker::PhantomData;
+use std::time::Duration;
+
+use risingwave_pb::secret::PbSecretRef;
+
+use crate::sink::catalog::SinkFormatDesc;
+use crate::source::cdc::MYSQL_CDC_CONNECTOR;
+use crate::source::cdc::external::CdcTableType;
+use crate::source::iceberg::ICEBERG_CONNECTOR;
+use crate::source::{
+    AZBLOB_CONNECTOR, GCS_CONNECTOR, KAFKA_CONNECTOR, LEGACY_S3_CONNECTOR, OPENDAL_S3_CONNECTOR,
+    POSIX_FS_CONNECTOR, UPSTREAM_SOURCE_KEY,
+};
+
+/// Marker trait for `WITH` options. Only for `#[derive(WithOptions)]`, should not be used manually.
+///
+/// This is used to ensure the `WITH` options types have reasonable structure.
+///
+/// TODO: add this bound for sink. There's a `SourceProperties` trait for sources, but no similar
+/// things for sinks.
+pub trait WithOptions {
+    #[doc(hidden)]
+    #[inline(always)]
+    fn assert_receiver_is_with_options(&self) {}
+}
+
+// Currently CDC properties are handled specially.
+// - It simply passes HashMap to Java DBZ.
+// - It's not handled by serde.
+// - It contains fields other than WITH options.
+// TODO: remove the workaround here. And also use #[derive] for it.
+
+impl<T: crate::source::cdc::CdcSourceTypeTrait> WithOptions
+    for crate::source::cdc::CdcProperties<T>
+{
+}
+
+// impl the trait for value types
+
+impl<T: WithOptions> WithOptions for Option<T> {}
+impl WithOptions for Vec<String> {}
+impl WithOptions for Vec<u64> {}
+impl WithOptions for HashMap<String, String> {}
+impl WithOptions for BTreeMap<String, String> {}
+
+impl WithOptions for String {}
+impl WithOptions for bool {}
+impl WithOptions for usize {}
+impl WithOptions for u8 {}
+impl WithOptions for u16 {}
+impl WithOptions for u32 {}
+impl WithOptions for u64 {}
+impl WithOptions for i32 {}
+impl WithOptions for i64 {}
+impl WithOptions for f64 {}
+impl WithOptions for std::time::Duration {}
+impl WithOptions for crate::connector_common::MqttQualityOfService {}
+impl WithOptions for crate::sink::file_sink::opendal_sink::PathPartitionPrefix {}
+impl WithOptions for crate::sink::kafka::CompressionCodec {}
+impl WithOptions for crate::source::filesystem::file_common::CompressionFormat {}
+impl WithOptions for nexmark::config::RateShape {}
+impl WithOptions for nexmark::event::EventType {}
+impl<T> WithOptions for PhantomData<T> {}
+
+pub trait Get {
+    fn get(&self, key: &str) -> Option<&String>;
+}
+
+pub trait GetKeyIter {
+    fn key_iter(&self) -> impl Iterator<Item = &str>;
+}
+
+impl GetKeyIter for HashMap<String, String> {
+    fn key_iter(&self) -> impl Iterator<Item = &str> {
+        self.keys().map(|s| s.as_str())
+    }
+}
+
+impl Get for HashMap<String, String> {
+    fn get(&self, key: &str) -> Option<&String> {
+        self.get(key)
+    }
+}
+
+impl Get for BTreeMap<String, String> {
+    fn get(&self, key: &str) -> Option<&String> {
+        self.get(key)
+    }
+}
+
+impl GetKeyIter for BTreeMap<String, String> {
+    fn key_iter(&self) -> impl Iterator<Item = &str> {
+        self.keys().map(|s| s.as_str())
+    }
+}
+
+/// Utility methods for `WITH` properties (`HashMap` and `BTreeMap`).
+pub trait WithPropertiesExt: Get + GetKeyIter + Sized {
+    #[inline(always)]
+    fn get_connector(&self) -> Option<String> {
+        self.get(UPSTREAM_SOURCE_KEY).map(|s| s.to_lowercase())
+    }
+
+    #[inline(always)]
+    fn is_kafka_connector(&self) -> bool {
+        let Some(connector) = self.get_connector() else {
+            return false;
+        };
+        connector == KAFKA_CONNECTOR
+    }
+
+    #[inline(always)]
+    fn is_mysql_cdc_connector(&self) -> bool {
+        let Some(connector) = self.get_connector() else {
+            return false;
+        };
+        connector == MYSQL_CDC_CONNECTOR
+    }
+
+    #[inline(always)]
+    fn get_sync_call_timeout(&self) -> Option<Duration> {
+        const SYNC_CALL_TIMEOUT_KEY: &str = "properties.sync.call.timeout"; // only from kafka props, add more if needed
+        self.get(SYNC_CALL_TIMEOUT_KEY)
+            // ignore the error is ok here, because we will parse the field again when building the properties and has more precise error message
+            .and_then(|s| duration_str::parse_std(s).ok())
+    }
+
+    #[inline(always)]
+    fn is_cdc_connector(&self) -> bool {
+        let Some(connector) = self.get_connector() else {
+            return false;
+        };
+        connector.contains("-cdc")
+    }
+
+    /// It is shared when `CREATE SOURCE`, and not shared when `CREATE TABLE`. So called "shareable".
+    fn is_shareable_cdc_connector(&self) -> bool {
+        self.is_cdc_connector() && CdcTableType::from_properties(self).can_backfill()
+    }
+
+    /// Tables with MySQL and PostgreSQL connectors are maintained for backward compatibility.
+    /// The newly added SQL Server CDC connector is only supported when created as shared.
+    fn is_shareable_only_cdc_connector(&self) -> bool {
+        self.is_cdc_connector() && CdcTableType::from_properties(self).shareable_only()
+    }
+
+    fn enable_transaction_metadata(&self) -> bool {
+        CdcTableType::from_properties(self).enable_transaction_metadata()
+    }
+
+    fn is_shareable_non_cdc_connector(&self) -> bool {
+        self.is_kafka_connector()
+    }
+
+    #[inline(always)]
+    fn is_iceberg_connector(&self) -> bool {
+        let Some(connector) = self.get_connector() else {
+            return false;
+        };
+        connector == ICEBERG_CONNECTOR
+    }
+
+    fn connector_need_pk(&self) -> bool {
+        // Currently only iceberg connector doesn't need primary key
+        // introduced in https://github.com/risingwavelabs/risingwave/pull/14971
+        // XXX: This seems not the correct way. Iceberg doesn't necessarily lack a PK.
+        // "batch source" doesn't need a PK?
+        // For streaming, if it has a PK, do we want to use it? It seems not safe.
+        !self.is_iceberg_connector()
+    }
+
+    fn is_legacy_fs_connector(&self) -> bool {
+        self.get(UPSTREAM_SOURCE_KEY)
+            .map(|s| s.eq_ignore_ascii_case(LEGACY_S3_CONNECTOR))
+            .unwrap_or(false)
+    }
+
+    fn is_new_fs_connector(&self) -> bool {
+        self.get(UPSTREAM_SOURCE_KEY)
+            .map(|s| {
+                s.eq_ignore_ascii_case(OPENDAL_S3_CONNECTOR)
+                    || s.eq_ignore_ascii_case(POSIX_FS_CONNECTOR)
+                    || s.eq_ignore_ascii_case(GCS_CONNECTOR)
+                    || s.eq_ignore_ascii_case(AZBLOB_CONNECTOR)
+            })
+            .unwrap_or(false)
+    }
+}
+
+impl<T: Get + GetKeyIter> WithPropertiesExt for T {}
+
+/// Options or properties extracted from the `WITH` clause of DDLs.
+#[derive(Default, Clone, Debug, PartialEq, Eq, Hash)]
+pub struct WithOptionsSecResolved {
+    inner: BTreeMap<String, String>,
+    secret_ref: BTreeMap<String, PbSecretRef>,
+}
+
+impl std::ops::Deref for WithOptionsSecResolved {
+    type Target = BTreeMap<String, String>;
+
+    fn deref(&self) -> &Self::Target {
+        &self.inner
+    }
+}
+
+impl std::ops::DerefMut for WithOptionsSecResolved {
+    fn deref_mut(&mut self) -> &mut Self::Target {
+        &mut self.inner
+    }
+}
+
+impl WithOptionsSecResolved {
+    /// Create a new [`WithOptions`] from a option [`BTreeMap`] and resolved secret ref.
+    pub fn new(inner: BTreeMap<String, String>, secret_ref: BTreeMap<String, PbSecretRef>) -> Self {
+        Self { inner, secret_ref }
+    }
+
+    /// Create a new [`WithOptions`] from a [`BTreeMap`].
+    pub fn without_secrets(inner: BTreeMap<String, String>) -> Self {
+        Self {
+            inner,
+            secret_ref: Default::default(),
+        }
+    }
+
+    /// Take the value of the option map and secret refs.
+    pub fn into_parts(self) -> (BTreeMap<String, String>, BTreeMap<String, PbSecretRef>) {
+        (self.inner, self.secret_ref)
+    }
+
+    pub fn value_eq_ignore_case(&self, key: &str, val: &str) -> bool {
+        if let Some(inner_val) = self.inner.get(key) {
+            if inner_val.eq_ignore_ascii_case(val) {
+                return true;
+            }
+        }
+        false
+    }
+}
+
+/// For `planner_test` crate so that it does not depend directly on `connector` crate just for `SinkFormatDesc`.
+impl TryFrom<&WithOptionsSecResolved> for Option<SinkFormatDesc> {
+    type Error = crate::sink::SinkError;
+
+    fn try_from(value: &WithOptionsSecResolved) -> std::result::Result<Self, Self::Error> {
+        let connector = value.get(crate::sink::CONNECTOR_TYPE_KEY);
+        let r#type = value.get(crate::sink::SINK_TYPE_OPTION);
+        match (connector, r#type) {
+            (Some(c), Some(t)) => SinkFormatDesc::from_legacy_type(c, t),
+            _ => Ok(None),
+        }
+    }
+}
+
+impl Get for WithOptionsSecResolved {
+    fn get(&self, key: &str) -> Option<&String> {
+        self.inner.get(key)
+    }
+}
+
+impl GetKeyIter for WithOptionsSecResolved {
+    fn key_iter(&self) -> impl Iterator<Item = &str> {
+        self.inner.keys().map(|s| s.as_str())
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`with_options.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 282
+- Total characters: 9390
+- Identifiers found: 79
+
+### Extracted Identifiers
+
+The following 79 identifiers were extracted from this file:
+
+- `CdcProperties`
+- `CdcSourceTypeTrait`
+- `CdcTableType`
+- `CompressionCodec`
+- `CompressionFormat`
+- `DerefMut`
+- `Error`
+- `EventType`
+- `Get`
+- `GetKeyIter`
+- `HashMap`
+- `MqttQualityOfService`
+- `PartialEq`
+- `PathPartitionPrefix`
+- `PbSecretRef`
+- `PhantomData`
+- `RateShape`
+- `RisingWave`
+- `SinkError`
+- `SinkFormatDesc`
+- `Some`
+- `SourceProperties`
+- `Target`
+- `TryFrom`
+- `WithOptions`
+- `WithOptionsSecResolved`
+- `WithPropertiesExt`
+- `and_then`
+- `as_str`
+- `assert_receiver_is_with_options`
+- `can_backfill`
+- `connector_common`
+- `connector_need_pk`
+- `contains`
+- `default`
+- `deref`
+- `deref_mut`
+- `derive`
+- `doc`
+- `duration_str`
+- `enable_transaction_metadata`
+- `eq_ignore_ascii_case`
+- `file_common`
+- `file_sink`
+- `for`
+- `from_legacy_type`
+- `from_properties`
+- `get`
+- `get_connector`
+- `get_sync_call_timeout`
+
+_(... and 29 more)_
+
+## Code Structure
+
+### Functions/Methods (29 found)
+
+- `assert_receiver_is_with_options()`
+- `get()`
+- `key_iter()`
+- `key_iter()`
+- `get()`
+- `get()`
+- `key_iter()`
+- `get_connector()`
+- `is_kafka_connector()`
+- `is_mysql_cdc_connector()`
+- `get_sync_call_timeout()`
+- `is_cdc_connector()`
+- `is_shareable_cdc_connector()`
+- `is_shareable_only_cdc_connector()`
+- `enable_transaction_metadata()`
+- `is_shareable_non_cdc_connector()`
+- `is_iceberg_connector()`
+- `connector_need_pk()`
+- `is_legacy_fs_connector()`
+- `is_new_fs_connector()`
+- `deref()`
+- `deref_mut()`
+- `new()`
+- `without_secrets()`
+- `into_parts()`
+- `value_eq_ignore_case()`
+- `try_from()`
+- `get()`
+- `key_iter()`
+
+### Types/Classes (8 found)
+
+- `for`
+- `for`
+- `WithOptions`
+- `for`
+- `Get`
+- `GetKeyIter`
+- `WithPropertiesExt`
+- `WithOptionsSecResolved`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

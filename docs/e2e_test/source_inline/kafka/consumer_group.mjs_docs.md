@@ -1,0 +1,205 @@
+# Documentation: consumer_group.mjs
+
+## File Metadata
+- **Path:** `e2e_test/source_inline/kafka/consumer_group.mjs`
+- **Type:** .mjs
+- **Size:** 3226 characters, 116 lines
+- **Language:** MJS
+
+## Original Source
+
+```mjs
+#!/usr/bin/env zx
+
+// zx: A tool for writing better scripts
+// https://google.github.io/zx/
+
+const { mv: mv, _: _command } = minimist(process.argv.slice(3), {
+  string: ["mv"],
+  _: ["list-members", "list-lags"],
+});
+const command = _command[0];
+
+async function get_fragment_id_of_mv(mv_name) {
+  const id = (
+    await $`
+    psql -h $RISEDEV_RW_FRONTEND_LISTEN_ADDRESS -p $RISEDEV_RW_FRONTEND_PORT -U root -d dev \
+    --csv -t -c "select fragment_id from rw_materialized_views JOIN rw_fragments on rw_materialized_views.id = rw_fragments.table_id where name='${mv_name}';"
+  `
+  )
+    .toString()
+    .trim();
+  if (id == "") {
+    throw new Error(`Materialized view ${mv_name} not found`);
+  }
+  return id;
+}
+
+async function list_consumer_groups(fragment_id) {
+  let all_groups = (await $`rpk group list`)
+    .toString()
+    .trim()
+    .split("\n")
+    .slice(1)
+    .map((line) => {
+      const [_broker_id, group_name] = line.split(/\s+/);
+      return group_name;
+    });
+  if (fragment_id) {
+    return all_groups.filter((group_name) => {
+      return group_name.endsWith(`-${fragment_id}`);
+    });
+  } else {
+    return all_groups;
+  }
+}
+
+async function count_consumer_groups() {
+  let map = (await $`rpk group list`)
+    .toString()
+    .trim()
+    .split("\n")
+    .slice(1)
+    .map((line) => {
+      const [_broker_id, group_name] = line.split(/\s+/);
+      console.error(group_name);
+      return group_name.split("-").slice(0, -1).join("-");
+    })
+    .reduce((acc, group_name_prefix) => {
+      acc.set(group_name_prefix, (acc.get(group_name_prefix) || 0) + 1);
+      return acc;
+    }, new Map());
+  let mapAsc = new Map([...map.entries()].sort());
+
+  let res = "";
+  for (const [group_name_prefix, count] of mapAsc) {
+    res += `${group_name_prefix}: ${count}\n`;
+  }
+  return res;
+}
+
+async function describe_consumer_group(group_name) {
+  const res = await $`rpk group describe -s ${group_name}`;
+  // GROUP        rw-consumer-1-1
+  // COORDINATOR  0
+  // STATE        Empty
+  // BALANCER
+  // MEMBERS      0
+  // TOTAL-LAG    2
+  const obj = {};
+  for (const line of res.toString().trim().split("\n")) {
+    const [key, value] = line.split(/\s+/);
+    obj[key] = value;
+  }
+  return obj;
+}
+
+async function list_consumer_group_members(fragment_id) {
+  const groups = await list_consumer_groups(fragment_id);
+  return Promise.all(
+    groups.map(async (group_name) => {
+      return (await describe_consumer_group(group_name))["MEMBERS"];
+    })
+  );
+}
+
+async function list_consumer_group_lags(fragment_id) {
+  const groups = await list_consumer_groups(fragment_id);
+  return Promise.all(
+    groups.map(async (group_name) => {
+      return (await describe_consumer_group(group_name))["TOTAL-LAG"];
+    })
+  );
+}
+
+const fragment_id = mv ? await get_fragment_id_of_mv(mv) : undefined;
+if (command == "list-groups") {
+  echo`${await list_consumer_groups(fragment_id)}`;
+} else if (command == "count-groups") {
+  echo`${await count_consumer_groups()}`;
+} else if (command == "list-members") {
+  echo`${await list_consumer_group_members(fragment_id)}`;
+} else if (command == "list-lags") {
+  echo`${await list_consumer_group_lags(fragment_id)}`;
+} else {
+  throw new Error(`Invalid command: ${command}`);
+}
+
+```
+
+## High-Level Overview
+
+This file (`consumer_group.mjs`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 116
+- Total characters: 3226
+- Identifiers found: 35
+
+### Extracted Identifiers
+
+The following 35 identifiers were extracted from this file:
+
+- `Error`
+- `Map`
+- `all`
+- `all_groups`
+- `async`
+- `count_consumer_groups`
+- `describe_consumer_group`
+- `endsWith`
+- `entries`
+- `error`
+- `filter`
+- `for`
+- `fragment_id`
+- `get`
+- `get_fragment_id_of_mv`
+- `group_name`
+- `group_name_prefix`
+- `join`
+- `list_consumer_group_lags`
+- `list_consumer_group_members`
+- `list_consumer_groups`
+- `map`
+- `minimist`
+- `mv_name`
+- `reduce`
+- `return`
+- `rw_fragments`
+- `rw_materialized_views`
+- `set`
+- `slice`
+- `sort`
+- `split`
+- `table_id`
+- `toString`
+- `trim`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

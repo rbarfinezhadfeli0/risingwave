@@ -1,0 +1,232 @@
+# Documentation: merge.rs
+
+## File Metadata
+- **Path:** `src/stream/src/from_proto/merge.rs`
+- **Type:** .rs
+- **Size:** 3947 characters, 114 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::sync::Arc;
+
+use futures::future::try_join_all;
+use risingwave_pb::stream_plan::{DispatcherType, MergeNode};
+
+use super::*;
+use crate::executor::exchange::input::new_input;
+use crate::executor::monitor::StreamingMetrics;
+use crate::executor::{ActorContextRef, MergeExecutor, MergeExecutorInput, MergeExecutorUpstream};
+use crate::task::LocalBarrierManager;
+
+pub struct MergeExecutorBuilder;
+
+impl MergeExecutorBuilder {
+    pub(crate) async fn new_input(
+        local_barrier_manager: LocalBarrierManager,
+        executor_stats: Arc<StreamingMetrics>,
+        actor_context: ActorContextRef,
+        info: ExecutorInfo,
+        node: &MergeNode,
+        chunk_size: usize,
+    ) -> StreamResult<MergeExecutorInput> {
+        let upstream_fragment_id = node.get_upstream_fragment_id();
+
+        let inputs: Vec<_> = try_join_all(
+            actor_context
+                .initial_upstream_actors
+                .get(&node.upstream_fragment_id)
+                .map(|actors| actors.actors.iter())
+                .into_iter()
+                .flatten()
+                .map(|upstream_actor| {
+                    new_input(
+                        &local_barrier_manager,
+                        executor_stats.clone(),
+                        actor_context.id,
+                        actor_context.fragment_id,
+                        upstream_actor,
+                        upstream_fragment_id,
+                    )
+                }),
+        )
+        .await?;
+
+        // If there's always only one upstream, we can use `ReceiverExecutor`. Note that it can't
+        // scale to multiple upstreams.
+        let always_single_input = match node.get_upstream_dispatcher_type()? {
+            DispatcherType::Unspecified => unreachable!(),
+            DispatcherType::Hash | DispatcherType::Broadcast => false,
+            // There could be arbitrary number of upstreams with simple dispatcher.
+            DispatcherType::Simple => false,
+            // There should be always only one upstream with no-shuffle dispatcher.
+            DispatcherType::NoShuffle => true,
+        };
+
+        let upstreams = if always_single_input {
+            MergeExecutorUpstream::Singleton(inputs.into_iter().exactly_one().unwrap())
+        } else {
+            MergeExecutorUpstream::Merge(MergeExecutor::new_select_receiver(
+                inputs,
+                &executor_stats,
+                &actor_context,
+            ))
+        };
+        Ok(MergeExecutorInput::new(
+            upstreams,
+            actor_context,
+            upstream_fragment_id,
+            local_barrier_manager,
+            executor_stats,
+            info,
+            chunk_size,
+        ))
+    }
+}
+
+impl ExecutorBuilder for MergeExecutorBuilder {
+    type Node = MergeNode;
+
+    async fn new_boxed_executor(
+        params: ExecutorParams,
+        node: &Self::Node,
+        _store: impl StateStore,
+    ) -> StreamResult<Executor> {
+        let barrier_rx = params
+            .local_barrier_manager
+            .subscribe_barrier(params.actor_context.id);
+        Ok(Self::new_input(
+            params.local_barrier_manager,
+            params.executor_stats,
+            params.actor_context,
+            params.info,
+            node,
+            params.env.config().developer.chunk_size,
+        )
+        .await?
+        .into_executor(barrier_rx))
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`merge.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 114
+- Total characters: 3947
+- Identifiers found: 51
+
+### Extracted Identifiers
+
+The following 51 identifiers were extracted from this file:
+
+- `ActorContextRef`
+- `DispatcherType`
+- `ExecutorBuilder`
+- `ExecutorInfo`
+- `ExecutorParams`
+- `LocalBarrierManager`
+- `Merge`
+- `MergeExecutor`
+- `MergeExecutorBuilder`
+- `MergeExecutorInput`
+- `MergeExecutorUpstream`
+- `MergeNode`
+- `NoShuffle`
+- `Node`
+- `ReceiverExecutor`
+- `RisingWave`
+- `Singleton`
+- `StateStore`
+- `StreamResult`
+- `StreamingMetrics`
+- `actor_context`
+- `always_single_input`
+- `barrier_rx`
+- `chunk_size`
+- `clone`
+- `config`
+- `exactly_one`
+- `executor_stats`
+- `flatten`
+- `fragment_id`
+- `get`
+- `get_upstream_dispatcher_type`
+- `get_upstream_fragment_id`
+- `initial_upstream_actors`
+- `into_executor`
+- `into_iter`
+- `iter`
+- `local_barrier_manager`
+- `map`
+- `new`
+- `new_boxed_executor`
+- `new_input`
+- `new_select_receiver`
+- `pub`
+- `risingwave_pb`
+- `stream_plan`
+- `subscribe_barrier`
+- `try_join_all`
+- `unwrap`
+- `upstream_actor`
+
+_(... and 1 more)_
+
+## Code Structure
+
+### Functions/Methods (2 found)
+
+- `new_input()`
+- `new_boxed_executor()`
+
+### Types/Classes (1 found)
+
+- `MergeExecutorBuilder`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

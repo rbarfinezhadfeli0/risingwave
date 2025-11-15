@@ -1,0 +1,143 @@
+# Keywords: loader.rs
+
+## File
+- **Path:** `src/connector/src/schema/loader.rs`
+
+## Extracted Keywords
+
+This file contains 86 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AwsAuthProps`** - Identifier found in this file
+- **`arn_to_latest_id`** - Identifier found in this file
+- **`as_deref`** - Identifier found in this file
+- **`as_object`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+- **`aws_auth_props`** - Identifier found in this file
+- **`aws_sdk_glue`** - Identifier found in this file
+#### B
+
+- **`build`** - Identifier found in this file
+- **`build_config`** - Identifier found in this file
+- **`builder`** - Identifier found in this file
+- **`by_id`** - Identifier found in this file
+#### C
+
+- **`Confluent`** - Identifier found in this file
+- **`ConfluentSchema`** - Identifier found in this file
+- **`ConfluentSchemaLoader`** - Identifier found in this file
+- **`check_available`** - Identifier found in this file
+- **`client_config`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`compile`** - Identifier found in this file
+- **`connector_common`** - Identifier found in this file
+#### D
+
+- **`dependency_subjects`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+#### F
+
+- **`format_options`** - Identifier found in this file
+- **`from_format_options`** - Identifier found in this file
+- **`from_str`** - Identifier found in this file
+- **`from_value`** - Identifier found in this file
+#### G
+
+- **`Glue`** - Identifier found in this file
+- **`GlueSchemaLoader`** - Identifier found in this file
+- **`GlueSchemaRegistry`** - Identifier found in this file
+- **`get`** - Identifier found in this file
+- **`get_schema_version`** - Identifier found in this file
+- **`get_subject_and_references`** - Identifier found in this file
+- **`get_subject_by_strategy`** - Identifier found in this file
+#### H
+
+- **`handle_sr_list`** - Identifier found in this file
+#### I
+
+- **`InvalidOptionError`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_service_error`** - Identifier found in this file
+- **`invalid_option_error`** - Identifier found in this file
+#### K
+
+- **`key_record_name`** - Identifier found in this file
+#### L
+
+- **`LoadedSchema`** - Identifier found in this file
+- **`latest_version`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`load_key_schema`** - Identifier found in this file
+- **`load_schema`** - Identifier found in this file
+- **`load_val_schema`** - Identifier found in this file
+#### M
+
+- **`MalformedResponseError`** - Identifier found in this file
+- **`MockGlueSchemaCache`** - Identifier found in this file
+- **`malformed_response_error`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+- **`mock_config`** - Identifier found in this file
+#### N
+
+- **`name_strategy`** - Identifier found in this file
+- **`name_strategy_from_str`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+#### O
+
+- **`ok_or_else`** - Identifier found in this file
+#### P
+
+- **`PbSchemaRegistryNameStrategy`** - Identifier found in this file
+- **`parse`** - Identifier found in this file
+- **`primary_subject`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+#### S
+
+- **`SchemaFetchError`** - Identifier found in this file
+- **`SchemaId`** - Identifier found in this file
+- **`SchemaLoader`** - Identifier found in this file
+- **`SchemaVersion`** - Identifier found in this file
+- **`SchemaVersionNumber`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`schema_arn`** - Identifier found in this file
+- **`schema_definition`** - Identifier found in this file
+- **`schema_id`** - Identifier found in this file
+- **`schema_location`** - Identifier found in this file
+- **`schema_registry`** - Identifier found in this file
+- **`schema_version_id`** - Identifier found in this file
+- **`schema_version_id_str`** - Identifier found in this file
+- **`schema_version_number`** - Identifier found in this file
+- **`send`** - Identifier found in this file
+- **`serde_json`** - Identifier found in this file
+#### T
+
+- **`to_owned`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`to_value`** - Identifier found in this file
+- **`transpose`** - Identifier found in this file
+#### U
+
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or_default`** - Identifier found in this file
+#### V
+
+- **`val_record_name`** - Identifier found in this file
+#### Y
+
+- **`YetToMigrate`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,939 @@
+# Keyword Index: expr
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 853
+
+## Keywords (A-Z)
+
+### A
+
+- **`Absolute`** - Found in: `correlated_input_ref.rs`
+- **`AddWithTimeZone`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`AggCall`** - Found in: `agg_call.rs`, `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`AggType`** - Found in: `agg_call.rs`, `window_function.rs`
+- **`Aggregate`** - Found in: `window_function.rs`
+- **`All`** - Found in: `subquery.rs`
+- **`ArrayAccess`** - Found in: `pure.rs`
+- **`ArrayAppend`** - Found in: `pure.rs`
+- **`ArrayCat`** - Found in: `pure.rs`
+- **`ArrayContained`** - Found in: `function_call.rs`, `pure.rs`
+- **`ArrayContains`** - Found in: `function_call.rs`, `pure.rs`
+- **`ArrayDims`** - Found in: `pure.rs`
+- **`ArrayDistinct`** - Found in: `pure.rs`
+- **`ArrayFlatten`** - Found in: `pure.rs`
+- **`ArrayLength`** - Found in: `pure.rs`
+- **`ArrayMax`** - Found in: `pure.rs`
+- **`ArrayMin`** - Found in: `pure.rs`
+- **`ArrayPosition`** - Found in: `pure.rs`
+- **`ArrayPositions`** - Found in: `pure.rs`
+- **`ArrayPrepend`** - Found in: `pure.rs`
+- **`ArrayRangeAccess`** - Found in: `pure.rs`
+- **`ArrayRemove`** - Found in: `pure.rs`
+- **`ArrayReplace`** - Found in: `pure.rs`
+- **`ArraySort`** - Found in: `pure.rs`
+- **`ArraySum`** - Found in: `pure.rs`
+- **`ArrayToString`** - Found in: `pure.rs`
+- **`ArrayTransform`** - Found in: `function_call_with_lambda.rs`, `pure.rs`
+- **`AsReport`** - Found in: `table_function.rs`
+- **`AtTimeZone`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`accept`** - Found in: `table_function.rs`
+- **`account_key`** - Found in: `table_function.rs`
+- **`account_name`** - Found in: `table_function.rs`
+- **`actual_len`** - Found in: `function_call.rs`
+- **`add`** - Found in: `session_timezone.rs`
+- **`add_with_time_zone`** - Found in: `session_timezone.rs`
+- **`agg_call`** - Found in: `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`agg_type`** - Found in: `agg_call.rs`, `expr_rewriter.rs`, `window_function.rs`
+- **`all`** - Found in: `utils.rs`
+- **`allow`** - Found in: `table_function.rs`
+- **`alternate`** - Found in: `table_function.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs`, `literal.rs` (and 3 more)
+- **`always_retry_on_network_error`** - Found in: `user_defined_function.rs`
+- **`and`** - Found in: `table_function.rs`, `mod.rs`
+- **`any`** - Found in: `agg_call.rs`, `mod.rs`, `order_by_expr.rs`, `subquery.rs`, `utils.rs`
+- **`arg_names`** - Found in: `user_defined_function.rs`
+- **`arg_types`** - Found in: `user_defined_function.rs`
+- **`args`** - Found in: `agg_call.rs`, `expr_visitor.rs`
+- **`args_mut`** - Found in: `agg_call.rs`, `expr_mutator.rs`
+- **`argument`** - Found in: `function_call_with_lambda.rs`
+- **`as_bool`** - Found in: `literal.rs`
+- **`as_comparison_cond`** - Found in: `mod.rs`
+- **`as_comparison_const`** - Found in: `mod.rs`
+- **`as_eq_cond`** - Found in: `mod.rs`
+- **`as_eq_const`** - Found in: `mod.rs`
+- **`as_eq_correlated_input_ref`** - Found in: `mod.rs`
+- **`as_function_call`** - Found in: `utils.rs`
+- **`as_in_const_list`** - Found in: `mod.rs`
+- **`as_input_comparison_cond`** - Found in: `mod.rs`
+- **`as_input_offset`** - Found in: `mod.rs`
+- **`as_input_ref`** - Found in: `utils.rs`
+- **`as_interval`** - Found in: `mod.rs`
+- **`as_is_not_distinct_from_cond`** - Found in: `mod.rs`
+- **`as_is_null`** - Found in: `mod.rs`
+- **`as_list`** - Found in: `literal.rs`
+- **`as_literal`** - Found in: `mod.rs`, `function_call.rs`, `utils.rs`
+- **`as_mut`** - Found in: `agg_call.rs`, `mod.rs`, `function_call.rs`
+- **`as_now_comparison_cond`** - Found in: `mod.rs`
+- **`as_or_disjunctions`** - Found in: `mod.rs`
+- **`as_ref`** - Found in: `table_function.rs`, `agg_call.rs`, `literal.rs`, `mod.rs`, `function_call.rs` (and 2 more)
+- **`as_report`** - Found in: `table_function.rs`
+- **`as_scalar`** - Found in: `now.rs`
+- **`as_scalar_ref_impl`** - Found in: `literal.rs`
+- **`as_str`** - Found in: `table_function.rs`
+- **`as_str_name`** - Found in: `table_function.rs`
+- **`as_utf8`** - Found in: `function_call.rs`, `session_timezone.rs`
+- **`assert_eq`** - Found in: `literal.rs`, `mod.rs`, `function_call.rs`, `session_timezone.rs`, `subquery.rs` (and 1 more)
+- **`assert_eq_input_ref`** - Found in: `mod.rs`
+- **`assert_input_ref`** - Found in: `utils.rs`
+- **`at_timezone`** - Found in: `session_timezone.rs`
+
+### B
+
+- **`BindError`** - Found in: `table_function.rs`, `mod.rs`
+- **`BitLength`** - Found in: `pure.rs`
+- **`BitwiseAnd`** - Found in: `function_call.rs`, `pure.rs`
+- **`BitwiseNot`** - Found in: `pure.rs`
+- **`BitwiseOr`** - Found in: `function_call.rs`, `pure.rs`
+- **`BitwiseShiftLeft`** - Found in: `function_call.rs`, `pure.rs`
+- **`BitwiseShiftRight`** - Found in: `function_call.rs`, `pure.rs`
+- **`BitwiseXor`** - Found in: `function_call.rs`, `pure.rs`
+- **`Bool`** - Found in: `mod.rs`, `utils.rs`
+- **`BoolOut`** - Found in: `mod.rs`, `pure.rs`
+- **`BooleanConstantFolding`** - Found in: `utils.rs`
+- **`BoundColumnRef`** - Found in: `mod.rs`
+- **`BoundQuery`** - Found in: `mod.rs`, `subquery.rs`
+- **`BoundSetExpr`** - Found in: `mod.rs`
+- **`Builtin`** - Found in: `agg_call.rs`, `window_function.rs`
+- **`backend_expr`** - Found in: `mod.rs`
+- **`bail_cast_error`** - Found in: `mod.rs`, `function_call.rs`
+- **`bail_not_implemented`** - Found in: `window_function.rs`
+- **`base`** - Found in: `function_call_with_lambda.rs`, `expr_visitor.rs`
+- **`base_mut`** - Found in: `function_call_with_lambda.rs`, `expr_mutator.rs`
+- **`because`** - Found in: `mod.rs`
+- **`become`** - Found in: `utils.rs`
+- **`bind_order_by_expr`** - Found in: `order_by_expr.rs`
+- **`block_in_place`** - Found in: `table_function.rs`
+- **`block_on`** - Found in: `table_function.rs`
+- **`bool_constant_values`** - Found in: `utils.rs`
+- **`boolean_constant_fold_and`** - Found in: `utils.rs`
+- **`boolean_constant_fold_or`** - Found in: `utils.rs`
+- **`build_from_prost`** - Found in: `mod.rs`
+- **`build_type_derive_map`** - Found in: `function_call.rs`
+
+### C
+
+- **`CMP`** - Found in: `session_timezone.rs`
+- **`CastContext`** - Found in: `mod.rs`, `function_call.rs`
+- **`CastError`** - Found in: `mod.rs`, `function_call.rs`
+- **`CastRegclass`** - Found in: `mod.rs`, `pure.rs`
+- **`CastWithTimeZone`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`CatalogReadGuard`** - Found in: `table_function.rs`
+- **`CharLength`** - Found in: `pure.rs`
+- **`CharToDate`** - Found in: `pure.rs`
+- **`CharToTimestamptz`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`CheckNotNull`** - Found in: `pure.rs`
+- **`ColDescription`** - Found in: `pure.rs`
+- **`CollectInputRef`** - Found in: `utils.rs`
+- **`Collector`** - Found in: `mod.rs`
+- **`ColumnSelfEqualRewriter`** - Found in: `utils.rs`
+- **`ColumnType`** - Found in: `table_function.rs`
+- **`ConcatOp`** - Found in: `pure.rs`
+- **`ConcatVariadic`** - Found in: `pure.rs`
+- **`ConcatWs`** - Found in: `pure.rs`
+- **`ConcatWsVariadic`** - Found in: `pure.rs`
+- **`Constant`** - Found in: `literal.rs`, `mod.rs`
+- **`ConstantLookup`** - Found in: `pure.rs`
+- **`ConvertFrom`** - Found in: `pure.rs`
+- **`ConvertTo`** - Found in: `pure.rs`
+- **`CorrelatedId`** - Found in: `correlated_input_ref.rs`, `mod.rs`, `subquery.rs`
+- **`CorrelatedInputRef`** - Found in: `correlated_input_ref.rs`, `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`CountNow`** - Found in: `mod.rs`, `utils.rs`
+- **`call`** - Found in: `mod.rs`, `function_call.rs`, `utils.rs`
+- **`calls`** - Found in: `mod.rs`
+- **`canonical_match`** - Found in: `session_timezone.rs`
+- **`cast`** - Found in: `function_call.rs`
+- **`cast_args`** - Found in: `table_function.rs`
+- **`cast_assign`** - Found in: `mod.rs`
+- **`cast_explicit`** - Found in: `mod.rs`, `session_timezone.rs`
+- **`cast_explicit_mut`** - Found in: `mod.rs`
+- **`cast_implicit`** - Found in: `table_function.rs`, `mod.rs`
+- **`cast_implicit_mut`** - Found in: `mod.rs`
+- **`cast_infer_type`** - Found in: `parameter.rs`, `function_call.rs`
+- **`cast_mut`** - Found in: `mod.rs`, `function_call.rs`
+- **`cast_ok`** - Found in: `function_call.rs`
+- **`cast_output`** - Found in: `mod.rs`
+- **`cast_row_expr`** - Found in: `function_call.rs`
+- **`cast_to_regclass`** - Found in: `mod.rs`
+- **`cast_to_regclass_mut`** - Found in: `mod.rs`
+- **`cast_with_time_zone`** - Found in: `session_timezone.rs`
+- **`cast_with_timezone`** - Found in: `session_timezone.rs`
+- **`catalog`** - Found in: `user_defined_function.rs`
+- **`catalog_reader`** - Found in: `table_function.rs`
+- **`catalog_service`** - Found in: `table_function.rs`
+- **`cdc_source_name`** - Found in: `table_function.rs`
+- **`cfg`** - Found in: `table_function.rs`, `literal.rs`, `mod.rs`, `pure.rs`, `utils.rs`
+- **`chain`** - Found in: `function_call_with_lambda.rs`, `utils.rs`
+- **`char_to_timestamptz`** - Found in: `session_timezone.rs`
+- **`clone`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `agg_call.rs`, `literal.rs` (and 7 more)
+- **`clone_with_offset`** - Found in: `input_ref.rs`
+- **`cloned`** - Found in: `function_call_with_lambda.rs`, `mod.rs`, `subquery.rs`
+- **`cmp`** - Found in: `function_call.rs`
+- **`collect`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `expr_rewriter.rs`, `mod.rs`, `now.rs` (and 5 more)
+- **`collect_correlated_indices_by_depth_and_assign_id`** - Found in: `mod.rs`, `subquery.rs`
+- **`collect_input_refs`** - Found in: `mod.rs`, `utils.rs`
+- **`collect_vec`** - Found in: `table_function.rs`, `input_ref.rs`, `user_defined_function.rs`
+- **`column_index`** - Found in: `input_ref.rs`, `mod.rs`
+- **`column_length`** - Found in: `table_function.rs`
+- **`column_self_eq_eliminate`** - Found in: `utils.rs`
+- **`column_type`** - Found in: `table_function.rs`
+- **`columns`** - Found in: `table_function.rs`
+- **`compressed_binary`** - Found in: `user_defined_function.rs`
+- **`concat`** - Found in: `mod.rs`
+- **`connect`** - Found in: `table_function.rs`
+- **`connector_name`** - Found in: `table_function.rs`
+- **`const_expr`** - Found in: `mod.rs`
+- **`constant_boolean_folding_basic_and`** - Found in: `utils.rs`
+- **`constant_boolean_folding_basic_or`** - Found in: `utils.rs`
+- **`constant_boolean_folding_complex`** - Found in: `utils.rs`
+- **`constant_lhs`** - Found in: `utils.rs`
+- **`contains`** - Found in: `function_call_with_lambda.rs`, `mod.rs`, `utils.rs`
+- **`contains_bool_constant`** - Found in: `utils.rs`
+- **`context`** - Found in: `table_function.rs`, `literal.rs`
+- **`correlated_id`** - Found in: `correlated_input_ref.rs`, `mod.rs`, `subquery.rs`
+- **`correlated_indices`** - Found in: `mod.rs`, `subquery.rs`
+- **`correlated_input_ref`** - Found in: `mod.rs`
+- **`count`** - Found in: `mod.rs`, `utils.rs`
+- **`count_nows`** - Found in: `mod.rs`
+- **`count_star`** - Found in: `mod.rs`
+
+### D
+
+- **`DataType`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 11 more)
+- **`DateBin`** - Found in: `pure.rs`
+- **`DatePart`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`DateTrunc`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`DatumFromProtoExt`** - Found in: `literal.rs`
+- **`DatumToProtoExt`** - Found in: `literal.rs`
+- **`DenseRank`** - Found in: `window_function.rs`
+- **`Depth`** - Found in: `correlated_input_ref.rs`
+- **`data_type`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `literal.rs`, `parameter.rs` (and 1 more)
+- **`data_types`** - Found in: `subquery.rs`
+- **`database_name`** - Found in: `table_function.rs`
+- **`database_opts`** - Found in: `table_function.rs`
+- **`date_trunc`** - Found in: `session_timezone.rs`
+- **`days`** - Found in: `mod.rs`
+- **`db_name`** - Found in: `table_function.rs`
+- **`debug_binary_op`** - Found in: `function_call.rs`
+- **`debug_list`** - Found in: `mod.rs`
+- **`debug_struct`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 4 more)
+- **`debug_tuple`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `agg_call.rs`, `mod.rs`, `user_defined_function.rs` (and 1 more)
+- **`decompose`** - Found in: `function_call_with_lambda.rs`, `expr_rewriter.rs`, `now.rs`, `function_call.rs`, `session_timezone.rs` (and 1 more)
+- **`decompose_as_binary`** - Found in: `mod.rs`, `function_call.rs`, `utils.rs`
+- **`decompose_as_unary`** - Found in: `mod.rs`, `function_call.rs`, `utils.rs`
+- **`dedup`** - Found in: `subquery.rs`
+- **`default`** - Found in: `table_function.rs`, `mod.rs`, `pure.rs`
+- **`default_rewrite_expr`** - Found in: `expr_rewriter.rs`, `mod.rs`
+- **`default_visit_expr`** - Found in: `mod.rs`, `expr_visitor.rs`
+- **`delta_expression`** - Found in: `mod.rs`
+- **`depth`** - Found in: `correlated_input_ref.rs`, `mod.rs`
+- **`depth_reaches`** - Found in: `expr_rewriter.rs`, `expr_visitor.rs`
+- **`derive`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 12 more)
+- **`deterministic`** - Found in: `pure.rs`
+- **`direct_args`** - Found in: `agg_call.rs`, `expr_rewriter.rs`
+- **`display_for_explain`** - Found in: `literal.rs`
+- **`does`** - Found in: `table_function.rs`
+
+### E
+
+- **`EnumAsInner`** - Found in: `mod.rs`
+- **`Err`** - Found in: `table_function.rs`, `mod.rs`, `window_function.rs`, `utils.rs`
+- **`ErrorCode`** - Found in: `table_function.rs`, `mod.rs`, `window_function.rs`
+- **`Expr`** - Found in: `mod.rs`
+- **`ExprDisplay`** - Found in: `mod.rs`, `user_defined_function.rs`, `function_call.rs`
+- **`ExprImpl`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `agg_call.rs`, `expr_rewriter.rs`, `mod.rs` (and 11 more)
+- **`ExprMutator`** - Found in: `mod.rs`, `order_by_expr.rs`, `expr_mutator.rs`
+- **`ExprNode`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 8 more)
+- **`ExprRewriter`** - Found in: `table_function.rs`, `expr_rewriter.rs`, `mod.rs`, `now.rs`, `order_by_expr.rs` (and 2 more)
+- **`ExprType`** - Found in: `input_ref.rs`, `function_call_with_lambda.rs`, `literal.rs`, `mod.rs`, `function_call.rs` (and 3 more)
+- **`ExprVisitor`** - Found in: `mod.rs`, `now.rs`, `order_by_expr.rs`, `function_call.rs`, `expr_mutator.rs` (and 4 more)
+- **`element_type`** - Found in: `mod.rs`
+- **`empty`** - Found in: `mod.rs`
+- **`ends_with`** - Found in: `table_function.rs`
+- **`enforce_bool_clause`** - Found in: `mod.rs`
+- **`ensure_array_type`** - Found in: `mod.rs`
+- **`enum_as_inner`** - Found in: `mod.rs`
+- **`eq_ignore_ascii_case`** - Found in: `table_function.rs`, `session_timezone.rs`
+- **`eval_args`** - Found in: `table_function.rs`
+- **`eval_first`** - Found in: `mod.rs`
+- **`eval_row`** - Found in: `mod.rs`
+- **`evaled_args`** - Found in: `table_function.rs`
+- **`expect`** - Found in: `mod.rs`
+- **`expect_connector_name`** - Found in: `table_function.rs`
+- **`expect_impure`** - Found in: `pure.rs`
+- **`expect_pure`** - Found in: `pure.rs`
+- **`expected_len`** - Found in: `function_call.rs`
+- **`explain_verbose_binary_op`** - Found in: `function_call.rs`
+- **`expr_impl_to_string_fn`** - Found in: `table_function.rs`
+- **`expr_mutator`** - Found in: `mod.rs`
+- **`expr_node`** - Found in: `input_ref.rs`, `function_call_with_lambda.rs`, `literal.rs`, `mod.rs`, `now.rs` (and 5 more)
+- **`expr_rewriter`** - Found in: `mod.rs`, `session_timezone.rs`
+- **`expr_type`** - Found in: `mod.rs`, `function_call.rs`
+- **`expr_visitor`** - Found in: `mod.rs`
+- **`exprs`** - Found in: `mod.rs`
+- **`exprs_mut`** - Found in: `mod.rs`
+- **`extend`** - Found in: `mod.rs`, `utils.rs`
+- **`extract`** - Found in: `utils.rs`
+- **`extract_bucket_and_file_name`** - Found in: `table_function.rs`
+- **`extract_column`** - Found in: `utils.rs`
+- **`extract_if`** - Found in: `utils.rs`
+
+### F
+
+- **`FIXME`** - Found in: `user_defined_function.rs`
+- **`FileScan`** - Found in: `table_function.rs`
+- **`FileScanBackend`** - Found in: `table_function.rs`
+- **`FixedBitSet`** - Found in: `mod.rs`, `utils.rs`
+- **`FormatType`** - Found in: `pure.rs`
+- **`FormatVariadic`** - Found in: `pure.rs`
+- **`FuncCall`** - Found in: `function_call_with_lambda.rs`, `mod.rs`, `function_call.rs`
+- **`FunctionCall`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `expr_rewriter.rs`, `mod.rs`, `now.rs` (and 6 more)
+- **`FunctionCallDisplay`** - Found in: `mod.rs`, `function_call.rs`
+- **`FunctionCallWithLambda`** - Found in: `function_call_with_lambda.rs`, `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`FunctionCatalog`** - Found in: `table_function.rs`, `user_defined_function.rs`
+- **`FunctionId`** - Found in: `user_defined_function.rs`
+- **`FunctionKind`** - Found in: `table_function.rs`, `user_defined_function.rs`
+- **`FutureExt`** - Found in: `mod.rs`
+- **`factorization_expr`** - Found in: `utils.rs`
+- **`failed`** - Found in: `utils.rs`
+- **`field`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 6 more)
+- **`field_string`** - Found in: `session_timezone.rs`
+- **`fields`** - Found in: `subquery.rs`
+- **`file_location`** - Found in: `table_function.rs`
+- **`file_location_or_directory`** - Found in: `table_function.rs`
+- **`file_name`** - Found in: `table_function.rs`
+- **`file_scan`** - Found in: `table_function.rs`
+- **`file_scan_backend`** - Found in: `table_function.rs`
+- **`fill_secrets`** - Found in: `table_function.rs`
+- **`filter`** - Found in: `agg_call.rs`, `expr_visitor.rs`
+- **`filter_mut`** - Found in: `agg_call.rs`, `expr_mutator.rs`
+- **`finish`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 6 more)
+- **`first`** - Found in: `utils.rs`
+- **`fmt`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 8 more)
+- **`fold_boolean_constant`** - Found in: `utils.rs`
+- **`fold_const`** - Found in: `mod.rs`
+- **`for_each`** - Found in: `table_function.rs`, `agg_call.rs`, `mod.rs`, `now.rs`, `user_defined_function.rs` (and 6 more)
+- **`format`** - Found in: `order_by_expr.rs`, `window_function.rs`
+- **`format_args`** - Found in: `window_function.rs`
+- **`format_string`** - Found in: `session_timezone.rs`
+- **`from`** - Found in: `mod.rs`, `window_function.rs`, `utils.rs`
+- **`from_expr_proto`** - Found in: `input_ref.rs`, `literal.rs`, `mod.rs`, `user_defined_function.rs`, `function_call.rs`
+- **`from_iter`** - Found in: `literal.rs`
+- **`from_protobuf`** - Found in: `literal.rs`
+- **`from_text`** - Found in: `function_call.rs`
+- **`front`** - Found in: `utils.rs`
+- **`full_inputs`** - Found in: `function_call_with_lambda.rs`
+- **`func_call`** - Found in: `expr_rewriter.rs`, `mod.rs`, `now.rs`, `user_defined_function.rs`, `expr_mutator.rs` (and 4 more)
+- **`func_name`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `function_call.rs`
+- **`func_type`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `expr_rewriter.rs`, `mod.rs`, `now.rs` (and 5 more)
+- **`func_types`** - Found in: `function_call.rs`
+- **`function_call`** - Found in: `mod.rs`, `function_call.rs`, `session_timezone.rs`
+- **`function_call_with_lambda`** - Found in: `mod.rs`
+- **`function_catalog`** - Found in: `table_function.rs`, `user_defined_function.rs`
+- **`function_impl`** - Found in: `mod.rs`
+- **`function_type`** - Found in: `table_function.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `expr_rewriter.rs`, `literal.rs` (and 3 more)
+
+### G
+
+- **`GreaterThan`** - Found in: `mod.rs`, `function_call.rs`, `session_timezone.rs`, `pure.rs`
+- **`GreaterThanOrEqual`** - Found in: `mod.rs`, `function_call.rs`, `session_timezone.rs`, `pure.rs`
+- **`get`** - Found in: `table_function.rs`, `input_ref.rs`
+- **`get_arg_types`** - Found in: `user_defined_function.rs`
+- **`get_children`** - Found in: `user_defined_function.rs`, `function_call.rs`
+- **`get_conn`** - Found in: `table_function.rs`
+- **`get_data`** - Found in: `literal.rs`, `mod.rs`, `function_call.rs`, `session_timezone.rs`, `utils.rs`
+- **`get_data_type`** - Found in: `literal.rs`
+- **`get_function_type`** - Found in: `mod.rs`
+- **`get_parquet_fields`** - Found in: `table_function.rs`
+- **`get_return_type`** - Found in: `literal.rs`, `mod.rs`
+- **`get_rex_node`** - Found in: `mod.rs`
+- **`get_source_by_name`** - Found in: `table_function.rs`
+- **`global`** - Found in: `table_function.rs`
+- **`greatest_common_divider`** - Found in: `utils.rs`
+- **`greatest_common_factor`** - Found in: `utils.rs`
+
+### H
+
+- **`Has`** - Found in: `mod.rs`
+- **`HasAnyColumnPrivilege`** - Found in: `pure.rs`
+- **`HasFunctionPrivilege`** - Found in: `pure.rs`
+- **`HasOthers`** - Found in: `mod.rs`
+- **`HasSchemaPrivilege`** - Found in: `pure.rs`
+- **`HasTablePrivilege`** - Found in: `pure.rs`
+- **`handle_postgres_or_mysql_query_args`** - Found in: `table_function.rs`
+- **`has`** - Found in: `now.rs`, `session_timezone.rs`
+- **`has_correlated_input_ref`** - Found in: `mod.rs`
+- **`has_correlated_input_ref_by_correlated_id`** - Found in: `mod.rs`
+- **`has_correlated_input_ref_by_depth`** - Found in: `mod.rs`
+- **`has_infer`** - Found in: `mod.rs`, `parameter.rs`, `function_call.rs`
+- **`has_input_ref`** - Found in: `mod.rs`
+- **`has_now`** - Found in: `mod.rs`
+- **`has_others`** - Found in: `mod.rs`
+- **`has_subquery`** - Found in: `mod.rs`
+- **`hash`** - Found in: `parameter.rs`, `subquery.rs`
+
+### I
+
+- **`IcebergArrowConvert`** - Found in: `table_function.rs`
+- **`IcebergTransform`** - Found in: `pure.rs`
+- **`ImpureAnalyzer`** - Found in: `function_call.rs`, `pure.rs`
+- **`InequalityInputPair`** - Found in: `mod.rs`
+- **`InetAton`** - Found in: `pure.rs`
+- **`InetNtoa`** - Found in: `pure.rs`
+- **`InlineNowProcTime`** - Found in: `mod.rs`, `now.rs`
+- **`InputRef`** - Found in: `input_ref.rs`, `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `pure.rs` (and 2 more)
+- **`InputRefDisplay`** - Found in: `input_ref.rs`, `mod.rs`
+- **`InputRefs`** - Found in: `mod.rs`
+- **`IntoIterator`** - Found in: `mod.rs`, `utils.rs`
+- **`InvalidInputSyntax`** - Found in: `window_function.rs`
+- **`IsDistinctFrom`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`IsFalse`** - Found in: `pure.rs`, `utils.rs`
+- **`IsJson`** - Found in: `pure.rs`
+- **`IsNotDistinctFrom`** - Found in: `mod.rs`, `session_timezone.rs`, `pure.rs`
+- **`IsNotFalse`** - Found in: `pure.rs`, `utils.rs`
+- **`IsNotNull`** - Found in: `function_call.rs`, `pure.rs`, `utils.rs`
+- **`IsNotTrue`** - Found in: `pure.rs`, `utils.rs`
+- **`IsNull`** - Found in: `mod.rs`, `function_call.rs`, `pure.rs`, `utils.rs`
+- **`IsTrue`** - Found in: `pure.rs`, `utils.rs`
+- **`identity_elem`** - Found in: `utils.rs`
+- **`ignore_nulls`** - Found in: `expr_rewriter.rs`, `window_function.rs`
+- **`impl_expr_impl`** - Found in: `mod.rs`
+- **`impl_has_variant`** - Found in: `mod.rs`
+- **`index`** - Found in: `correlated_input_ref.rs`, `input_ref.rs`, `mod.rs`, `utils.rs`
+- **`infer_return_type`** - Found in: `window_function.rs`
+- **`infer_some_all`** - Found in: `function_call.rs`
+- **`infer_type`** - Found in: `table_function.rs`, `agg_call.rs`, `function_call.rs`, `window_function.rs`
+- **`inference`** - Found in: `agg_call.rs`
+- **`inferred`** - Found in: `table_function.rs`, `function_call.rs`, `window_function.rs`
+- **`initial_input_bits`** - Found in: `utils.rs`
+- **`inline`** - Found in: `mod.rs`
+- **`input_bits`** - Found in: `utils.rs`
+- **`input_col_num`** - Found in: `mod.rs`, `utils.rs`
+- **`input_date`** - Found in: `session_timezone.rs`
+- **`input_expr`** - Found in: `mod.rs`
+- **`input_file_location`** - Found in: `table_function.rs`
+- **`input_ref`** - Found in: `input_ref.rs`, `expr_rewriter.rs`, `mod.rs`, `utils.rs`
+- **`input_ref_collector`** - Found in: `utils.rs`
+- **`input_ref_to_column_indices`** - Found in: `input_ref.rs`, `mod.rs`
+- **`input_refs`** - Found in: `input_ref.rs`
+- **`input_schema`** - Found in: `input_ref.rs`, `mod.rs`, `user_defined_function.rs`, `function_call.rs`
+- **`input_string`** - Found in: `session_timezone.rs`
+- **`input_timestamp`** - Found in: `session_timezone.rs`
+- **`input_timestamptz`** - Found in: `session_timezone.rs`
+- **`input_type`** - Found in: `session_timezone.rs`
+- **`input_varchar`** - Found in: `session_timezone.rs`
+- **`inputs`** - Found in: `function_call_with_lambda.rs`, `mod.rs`, `now.rs`, `function_call.rs`, `session_timezone.rs` (and 3 more)
+- **`inputs_mut`** - Found in: `function_call.rs`, `expr_mutator.rs`
+- **`inputs_with_lambda_arg`** - Found in: `function_call_with_lambda.rs`
+- **`insert`** - Found in: `utils.rs`
+- **`inspect`** - Found in: `mod.rs`
+- **`into`** - Found in: `table_function.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs`, `expr_rewriter.rs` (and 10 more)
+- **`into_iter`** - Found in: `table_function.rs`, `expr_rewriter.rs`, `now.rs`, `order_by_expr.rs`, `function_call.rs` (and 2 more)
+- **`into_parts`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `expr_rewriter.rs`
+- **`into_utf8`** - Found in: `table_function.rs`
+- **`inverse_match`** - Found in: `session_timezone.rs`
+- **`ip_or_hostname`** - Found in: `table_function.rs`
+- **`is_async`** - Found in: `user_defined_function.rs`
+- **`is_batched`** - Found in: `user_defined_function.rs`
+- **`is_const`** - Found in: `mod.rs`, `window_function.rs`
+- **`is_correlated`** - Found in: `mod.rs`, `subquery.rs`
+- **`is_empty`** - Found in: `table_function.rs`, `now.rs`, `window_function.rs`, `utils.rs`
+- **`is_impure`** - Found in: `mod.rs`, `pure.rs`
+- **`is_impure_func_call`** - Found in: `pure.rs`
+- **`is_int`** - Found in: `mod.rs`, `window_function.rs`
+- **`is_none`** - Found in: `table_function.rs`, `literal.rs`, `mod.rs`
+- **`is_none_or`** - Found in: `mod.rs`, `session_timezone.rs`
+- **`is_not_null`** - Found in: `utils.rs`
+- **`is_null`** - Found in: `mod.rs`, `utils.rs`
+- **`is_pure`** - Found in: `mod.rs`, `function_call.rs`, `pure.rs`
+- **`is_row_function`** - Found in: `mod.rs`, `function_call.rs`
+- **`is_short_circuit`** - Found in: `mod.rs`
+- **`is_some`** - Found in: `utils.rs`
+- **`is_some_and`** - Found in: `mod.rs`
+- **`is_unknown`** - Found in: `function_call.rs`
+- **`is_untyped`** - Found in: `literal.rs`, `mod.rs`, `function_call.rs`
+- **`iter`** - Found in: `table_function.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs`, `mod.rs` (and 10 more)
+- **`iter_mut`** - Found in: `order_by_expr.rs`, `function_call.rs`, `expr_mutator.rs`
+- **`iter_util`** - Found in: `function_call.rs`
+
+### J
+
+- **`JsonbAccess`** - Found in: `pure.rs`
+- **`JsonbAccessStr`** - Found in: `pure.rs`
+- **`JsonbArrayLength`** - Found in: `pure.rs`
+- **`JsonbBuildArray`** - Found in: `pure.rs`
+- **`JsonbBuildArrayVariadic`** - Found in: `pure.rs`
+- **`JsonbBuildObject`** - Found in: `pure.rs`
+- **`JsonbBuildObjectVariadic`** - Found in: `pure.rs`
+- **`JsonbConcat`** - Found in: `pure.rs`
+- **`JsonbContained`** - Found in: `pure.rs`
+- **`JsonbContains`** - Found in: `pure.rs`
+- **`JsonbDeletePath`** - Found in: `pure.rs`
+- **`JsonbExists`** - Found in: `pure.rs`
+- **`JsonbExistsAll`** - Found in: `pure.rs`
+- **`JsonbExistsAny`** - Found in: `pure.rs`
+- **`JsonbExtractPath`** - Found in: `pure.rs`
+- **`JsonbExtractPathText`** - Found in: `pure.rs`
+- **`JsonbExtractPathTextVariadic`** - Found in: `pure.rs`
+- **`JsonbExtractPathVariadic`** - Found in: `pure.rs`
+- **`JsonbObject`** - Found in: `pure.rs`
+- **`JsonbPathExists`** - Found in: `pure.rs`
+- **`JsonbPathMatch`** - Found in: `pure.rs`
+- **`JsonbPathQueryArray`** - Found in: `pure.rs`
+- **`JsonbPathQueryFirst`** - Found in: `pure.rs`
+- **`JsonbPopulateMap`** - Found in: `pure.rs`
+- **`JsonbPopulateRecord`** - Found in: `pure.rs`
+- **`JsonbPretty`** - Found in: `pure.rs`
+- **`JsonbSet`** - Found in: `pure.rs`
+- **`JsonbStripNulls`** - Found in: `pure.rs`
+- **`JsonbToRecord`** - Found in: `pure.rs`
+- **`JsonbTypeof`** - Found in: `pure.rs`
+- **`JsonbVal`** - Found in: `mod.rs`
+- **`join`** - Found in: `window_function.rs`
+
+### K
+
+- **`key_required_larger`** - Found in: `mod.rs`
+- **`key_required_smaller`** - Found in: `mod.rs`
+
+### L
+
+- **`LessThan`** - Found in: `mod.rs`, `function_call.rs`, `session_timezone.rs`, `pure.rs`
+- **`LessThanOrEqual`** - Found in: `mod.rs`, `function_call.rs`, `session_timezone.rs`, `pure.rs`
+- **`List`** - Found in: `literal.rs`, `mod.rs`, `subquery.rs`
+- **`ListValue`** - Found in: `literal.rs`, `mod.rs`
+- **`Literal`** - Found in: `table_function.rs`, `expr_rewriter.rs`, `literal.rs`, `mod.rs`, `expr_mutator.rs` (and 3 more)
+- **`LocalSecretManager`** - Found in: `table_function.rs`
+- **`LogicalFileScan`** - Found in: `table_function.rs`
+- **`lambda_arg`** - Found in: `function_call_with_lambda.rs`, `expr_rewriter.rs`
+- **`len`** - Found in: `table_function.rs`, `function_call.rs`, `session_timezone.rs`, `subquery.rs`, `utils.rs`
+- **`let`** - Found in: `table_function.rs`, `function_call_with_lambda.rs`, `expr_rewriter.rs`, `mod.rs`, `now.rs` (and 2 more)
+- **`lft_input`** - Found in: `mod.rs`
+- **`lft_offset`** - Found in: `mod.rs`
+- **`lhs_date`** - Found in: `session_timezone.rs`
+- **`lhs_input`** - Found in: `utils.rs`
+- **`lhs_interval`** - Found in: `session_timezone.rs`
+- **`lhs_not`** - Found in: `utils.rs`
+- **`lhs_timestamp`** - Found in: `session_timezone.rs`
+- **`lhs_timestamptz`** - Found in: `session_timezone.rs`
+- **`lhs_type`** - Found in: `utils.rs`
+- **`list_data_directory`** - Found in: `table_function.rs`
+- **`literal`** - Found in: `now.rs`
+- **`literal_bigint`** - Found in: `mod.rs`
+- **`literal_bool`** - Found in: `mod.rs`, `function_call.rs`, `utils.rs`
+- **`literal_f64`** - Found in: `mod.rs`
+- **`literal_int`** - Found in: `mod.rs`, `utils.rs`
+- **`literal_jsonb`** - Found in: `mod.rs`
+- **`literal_list`** - Found in: `mod.rs`
+- **`literal_null`** - Found in: `mod.rs`
+- **`literal_to_value_encoding`** - Found in: `literal.rs`
+- **`literal_type_match`** - Found in: `literal.rs`
+- **`literal_varchar`** - Found in: `table_function.rs`, `mod.rs`, `session_timezone.rs`
+- **`logical_filter_expression_simplify_rule`** - Found in: `utils.rs`
+
+### M
+
+- **`MakeDate`** - Found in: `pure.rs`
+- **`MakeTime`** - Found in: `pure.rs`
+- **`MakeTimestamp`** - Found in: `pure.rs`
+- **`MakeTimestamptz`** - Found in: `pure.rs`
+- **`Map`** - Found in: `literal.rs`, `mod.rs`
+- **`MapAccess`** - Found in: `pure.rs`
+- **`MapCat`** - Found in: `pure.rs`
+- **`MapContains`** - Found in: `pure.rs`
+- **`MapDelete`** - Found in: `pure.rs`
+- **`MapEntries`** - Found in: `pure.rs`
+- **`MapFromEntries`** - Found in: `pure.rs`
+- **`MapFromKeyValues`** - Found in: `pure.rs`
+- **`MapInsert`** - Found in: `pure.rs`
+- **`MapKeys`** - Found in: `pure.rs`
+- **`MapLength`** - Found in: `pure.rs`
+- **`MapType`** - Found in: `mod.rs`
+- **`MapValues`** - Found in: `pure.rs`
+- **`MinScale`** - Found in: `pure.rs`
+- **`MySqlColumnType`** - Found in: `table_function.rs`
+- **`MysqlQuery`** - Found in: `table_function.rs`
+- **`macro_rules`** - Found in: `mod.rs`, `utils.rs`
+- **`map`** - Found in: `table_function.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `expr_rewriter.rs`, `literal.rs` (and 8 more)
+- **`map_err`** - Found in: `mod.rs`
+- **`map_into`** - Found in: `user_defined_function.rs`
+- **`mark_used`** - Found in: `session_timezone.rs`
+- **`match`** - Found in: `mod.rs`, `window_function.rs`, `session_timezone.rs`
+- **`means`** - Found in: `mod.rs`
+- **`merge_expr_by_logical`** - Found in: `mod.rs`, `utils.rs`
+- **`months`** - Found in: `mod.rs`
+- **`mut`** - Found in: `order_by_expr.rs`
+- **`mysql_async`** - Found in: `table_function.rs`
+- **`mysql_query`** - Found in: `table_function.rs`
+- **`mysql_query_executor`** - Found in: `table_function.rs`
+
+### N
+
+- **`NOTE`** - Found in: `table_function.rs`
+- **`NOW`** - Found in: `now.rs`
+- **`NoTls`** - Found in: `table_function.rs`
+- **`Not`** - Found in: `utils.rs`
+- **`NotEqual`** - Found in: `function_call.rs`, `session_timezone.rs`, `pure.rs`
+- **`NotPushDown`** - Found in: `utils.rs`
+- **`Now`** - Found in: `expr_rewriter.rs`, `mod.rs`, `now.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`NowNode`** - Found in: `now.rs`
+- **`NowProcTimeFinder`** - Found in: `mod.rs`, `now.rs`
+- **`NowRexNode`** - Found in: `now.rs`
+- **`name`** - Found in: `table_function.rs`, `agg_call.rs`
+- **`name_in_runtime`** - Found in: `user_defined_function.rs`
+- **`name_str`** - Found in: `table_function.rs`
+- **`never_loop`** - Found in: `table_function.rs`
+- **`new`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `agg_call.rs`, `literal.rs` (and 11 more)
+- **`new_azblob_operator`** - Found in: `table_function.rs`
+- **`new_binary_op_func`** - Found in: `function_call.rs`
+- **`new_expr`** - Found in: `utils.rs`
+- **`new_file_scan`** - Found in: `table_function.rs`
+- **`new_gcs_operator`** - Found in: `table_function.rs`
+- **`new_inputs`** - Found in: `session_timezone.rs`
+- **`new_mysql_query`** - Found in: `table_function.rs`
+- **`new_postgres_query`** - Found in: `table_function.rs`
+- **`new_s3_operator`** - Found in: `table_function.rs`
+- **`new_type`** - Found in: `session_timezone.rs`
+- **`new_unchecked`** - Found in: `function_call_with_lambda.rs`, `agg_call.rs`, `expr_rewriter.rs`, `mod.rs`, `now.rs` (and 3 more)
+- **`new_untyped`** - Found in: `literal.rs`
+- **`new_user_defined`** - Found in: `table_function.rs`
+- **`next`** - Found in: `mod.rs`, `function_call.rs`
+- **`not`** - Found in: `table_function.rs`
+- **`not_push_down`** - Found in: `utils.rs`
+- **`not_push_down_test`** - Found in: `utils.rs`
+- **`notice_to_user`** - Found in: `expr_rewriter.rs`, `session_timezone.rs`, `expr_visitor.rs`
+- **`now`** - Found in: `mod.rs`, `now.rs`
+- **`now_expr`** - Found in: `mod.rs`
+- **`now_or_never`** - Found in: `mod.rs`
+
+### O
+
+- **`OVER`** - Found in: `window_function.rs`
+- **`OctetLength`** - Found in: `pure.rs`
+- **`OptsBuilder`** - Found in: `table_function.rs`
+- **`OrderBy`** - Found in: `agg_call.rs`, `mod.rs`, `order_by_expr.rs`, `window_function.rs`
+- **`OrderByExpr`** - Found in: `mod.rs`, `order_by_expr.rs`
+- **`OrderType`** - Found in: `order_by_expr.rs`
+- **`OwnedRow`** - Found in: `mod.rs`
+- **`once`** - Found in: `utils.rs`
+- **`only`** - Found in: `table_function.rs`
+- **`only_literal_and_func`** - Found in: `mod.rs`
+- **`order_by`** - Found in: `agg_call.rs`, `expr_rewriter.rs`, `window_function.rs`, `expr_visitor.rs`
+- **`order_by_expr`** - Found in: `mod.rs`
+- **`order_by_mut`** - Found in: `agg_call.rs`, `expr_mutator.rs`
+- **`order_type`** - Found in: `order_by_expr.rs`
+- **`ordering`** - Found in: `mod.rs`
+- **`orig_timestamptz`** - Found in: `session_timezone.rs`
+
+### P
+
+- **`PROCTIME`** - Found in: `now.rs`
+- **`Parameter`** - Found in: `expr_rewriter.rs`, `mod.rs`, `parameter.rs`, `function_call.rs`, `expr_mutator.rs` (and 1 more)
+- **`ParameterTypes`** - Found in: `parameter.rs`
+- **`PartialEq`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 9 more)
+- **`PbAggKind`** - Found in: `mod.rs`
+- **`PbInputRef`** - Found in: `input_ref.rs`
+- **`PbTableFunction`** - Found in: `table_function.rs`
+- **`PbType`** - Found in: `table_function.rs`
+- **`PbUdfExprVersion`** - Found in: `user_defined_function.rs`
+- **`PgGetIndexdef`** - Found in: `pure.rs`
+- **`PgGetSerialSequence`** - Found in: `pure.rs`
+- **`PgGetUserbyid`** - Found in: `pure.rs`
+- **`PgGetViewdef`** - Found in: `pure.rs`
+- **`PgIndexColumnHasProperty`** - Found in: `pure.rs`
+- **`PgIndexesSize`** - Found in: `pure.rs`
+- **`PgIsInRecovery`** - Found in: `pure.rs`
+- **`PgRelationSize`** - Found in: `pure.rs`
+- **`PgSleep`** - Found in: `pure.rs`
+- **`PgSleepFor`** - Found in: `pure.rs`
+- **`PgSleepUntil`** - Found in: `pure.rs`
+- **`PgTableIsVisible`** - Found in: `pure.rs`
+- **`PgwireRecv`** - Found in: `pure.rs`
+- **`PgwireSend`** - Found in: `pure.rs`
+- **`Position`** - Found in: `correlated_input_ref.rs`
+- **`PostgresQuery`** - Found in: `table_function.rs`
+- **`ProjectSetSelectItem`** - Found in: `table_function.rs`, `mod.rs`
+- **`param_types`** - Found in: `parameter.rs`
+- **`partition_by`** - Found in: `expr_rewriter.rs`, `window_function.rs`
+- **`pass`** - Found in: `table_function.rs`
+- **`performs`** - Found in: `window_function.rs`
+- **`pg_cast`** - Found in: `mod.rs`
+- **`placeholder`** - Found in: `user_defined_function.rs`
+- **`pop`** - Found in: `utils.rs`
+- **`pop_front`** - Found in: `utils.rs`
+- **`postgres_query`** - Found in: `table_function.rs`
+- **`prep`** - Found in: `table_function.rs`
+- **`prepare`** - Found in: `table_function.rs`
+- **`prepare_binary_function_inputs`** - Found in: `utils.rs`
+- **`project_set_select_item`** - Found in: `mod.rs`
+- **`prost_datum`** - Found in: `literal.rs`
+- **`pub`** - Found in: `input_ref.rs`, `literal.rs`, `mod.rs`, `user_defined_function.rs`, `function_call.rs` (and 2 more)
+- **`push`** - Found in: `table_function.rs`, `mod.rs`, `session_timezone.rs`, `utils.rs`
+- **`push_back`** - Found in: `utils.rs`
+- **`push_down_not`** - Found in: `utils.rs`
+
+### Q
+
+- **`Query`** - Found in: `mod.rs`
+- **`QuoteIdent`** - Found in: `pure.rs`
+- **`QuoteLiteral`** - Found in: `pure.rs`
+- **`QuoteNullable`** - Found in: `pure.rs`
+
+### R
+
+- **`ROW`** - Found in: `function_call.rs`
+- **`RawInputRefDisplay`** - Found in: `input_ref.rs`
+- **`RegexpCount`** - Found in: `pure.rs`
+- **`RegexpEq`** - Found in: `pure.rs`
+- **`RegexpMatch`** - Found in: `pure.rs`
+- **`RegexpReplace`** - Found in: `pure.rs`
+- **`RegexpSplitToArray`** - Found in: `pure.rs`
+- **`Relative`** - Found in: `correlated_input_ref.rs`
+- **`RewriteNowToProcTime`** - Found in: `now.rs`, `utils.rs`
+- **`RexNode`** - Found in: `input_ref.rs`, `function_call_with_lambda.rs`, `literal.rs`, `mod.rs`, `now.rs` (and 2 more)
+- **`RisingWave`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 15 more)
+- **`RoundDigit`** - Found in: `pure.rs`
+- **`RowNumber`** - Found in: `window_function.rs`
+- **`RwEpochToTs`** - Found in: `pure.rs`
+- **`RwError`** - Found in: `window_function.rs`
+- **`RwRecoveryStatus`** - Found in: `pure.rs`
+- **`RwResult`** - Found in: `table_function.rs`, `mod.rs`, `function_call.rs`, `window_function.rs`
+- **`read_type`** - Found in: `parameter.rs`
+- **`record_infer_type`** - Found in: `parameter.rs`
+- **`record_new_param`** - Found in: `parameter.rs`
+- **`recurse`** - Found in: `expr_rewriter.rs`, `expr_visitor.rs`
+- **`remove`** - Found in: `table_function.rs`, `function_call.rs`
+- **`replace`** - Found in: `mod.rs`, `function_call.rs`
+- **`ret_type`** - Found in: `input_ref.rs`, `mod.rs`
+- **`retain`** - Found in: `utils.rs`
+- **`return_type`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 11 more)
+- **`reverse_comparison`** - Found in: `mod.rs`
+- **`rewrite`** - Found in: `table_function.rs`, `utils.rs`
+- **`rewrite_agg_call`** - Found in: `expr_rewriter.rs`
+- **`rewrite_correlated_input_ref`** - Found in: `expr_rewriter.rs`
+- **`rewrite_expr`** - Found in: `table_function.rs`, `expr_rewriter.rs`, `now.rs`, `order_by_expr.rs`, `session_timezone.rs` (and 1 more)
+- **`rewrite_function_call`** - Found in: `expr_rewriter.rs`, `now.rs`, `session_timezone.rs`, `utils.rs`
+- **`rewrite_function_call_with_lambda`** - Found in: `expr_rewriter.rs`
+- **`rewrite_input_ref`** - Found in: `expr_rewriter.rs`
+- **`rewrite_literal`** - Found in: `expr_rewriter.rs`
+- **`rewrite_now`** - Found in: `expr_rewriter.rs`, `now.rs`
+- **`rewrite_now_to_proctime`** - Found in: `utils.rs`
+- **`rewrite_parameter`** - Found in: `expr_rewriter.rs`
+- **`rewrite_subquery`** - Found in: `expr_rewriter.rs`
+- **`rewrite_table_function`** - Found in: `expr_rewriter.rs`
+- **`rewrite_user_defined_function`** - Found in: `expr_rewriter.rs`
+- **`rewrite_window_function`** - Found in: `expr_rewriter.rs`
+- **`rewritten_expr`** - Found in: `session_timezone.rs`
+- **`rewritten_not_expr`** - Found in: `utils.rs`
+- **`rex_node`** - Found in: `input_ref.rs`, `function_call_with_lambda.rs`, `literal.rs`, `mod.rs`, `now.rs` (and 2 more)
+- **`rhs_date`** - Found in: `session_timezone.rs`
+- **`rhs_input`** - Found in: `utils.rs`
+- **`rhs_interval`** - Found in: `session_timezone.rs`
+- **`rhs_level`** - Found in: `utils.rs`
+- **`rhs_not`** - Found in: `utils.rs`
+- **`rhs_timestamp`** - Found in: `session_timezone.rs`
+- **`rhs_timestamptz`** - Found in: `session_timezone.rs`
+- **`rhs_type`** - Found in: `utils.rs`
+- **`rht_input`** - Found in: `mod.rs`
+- **`rht_offset`** - Found in: `mod.rs`
+- **`risingwave_common`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 14 more)
+- **`risingwave_connector`** - Found in: `table_function.rs`
+- **`risingwave_expr`** - Found in: `table_function.rs`, `agg_call.rs`, `mod.rs`, `window_function.rs`
+- **`risingwave_pb`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 11 more)
+- **`root_catalog`** - Found in: `table_function.rs`
+- **`rw_types`** - Found in: `table_function.rs`
+
+### S
+
+- **`SET`** - Found in: `subquery.rs`
+- **`ScalarImpl`** - Found in: `table_function.rs`, `literal.rs`, `mod.rs`, `function_call.rs`, `utils.rs`
+- **`SchemaPath`** - Found in: `table_function.rs`
+- **`SecToTimestamptz`** - Found in: `pure.rs`
+- **`SecureCompare`** - Found in: `pure.rs`
+- **`Select`** - Found in: `mod.rs`
+- **`SelectItem`** - Found in: `mod.rs`
+- **`SessionTimezone`** - Found in: `mod.rs`, `session_timezone.rs`
+- **`SetOperation`** - Found in: `mod.rs`
+- **`SimilarToEscape`** - Found in: `pure.rs`
+- **`Some`** - Found in: `table_function.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `literal.rs`, `mod.rs` (and 7 more)
+- **`SplitPart`** - Found in: `pure.rs`
+- **`StartsWith`** - Found in: `pure.rs`
+- **`StringToArray`** - Found in: `pure.rs`
+- **`Struct`** - Found in: `table_function.rs`, `literal.rs`, `function_call.rs`, `subquery.rs`
+- **`StructType`** - Found in: `table_function.rs`, `literal.rs`, `subquery.rs`
+- **`StructValue`** - Found in: `literal.rs`
+- **`Subquery`** - Found in: `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`, `subquery.rs`
+- **`SubqueryKind`** - Found in: `mod.rs`, `subquery.rs`
+- **`SubtractWithTimeZone`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`schema`** - Found in: `subquery.rs`
+- **`schema_path`** - Found in: `table_function.rs`
+- **`secret_refs`** - Found in: `table_function.rs`
+- **`secret_resolved`** - Found in: `table_function.rs`
+- **`select_item`** - Found in: `mod.rs`
+- **`service_account`** - Found in: `table_function.rs`
+- **`session_timezone`** - Found in: `mod.rs`
+- **`set_correlated_id`** - Found in: `correlated_input_ref.rs`, `mod.rs`
+- **`set_expr`** - Found in: `mod.rs`
+- **`shift_with_offset`** - Found in: `input_ref.rs`
+- **`should`** - Found in: `table_function.rs`, `window_function.rs`
+- **`sort`** - Found in: `subquery.rs`
+- **`sort_exprs`** - Found in: `order_by_expr.rs`, `window_function.rs`
+- **`sort_util`** - Found in: `order_by_expr.rs`
+- **`source_catalog`** - Found in: `table_function.rs`
+- **`source_name`** - Found in: `table_function.rs`
+- **`spawn`** - Found in: `table_function.rs`
+- **`split_expr_by`** - Found in: `utils.rs`
+- **`split_last_mut`** - Found in: `utils.rs`
+- **`starts_with`** - Found in: `table_function.rs`
+- **`string`** - Found in: `mod.rs`
+- **`struct_type`** - Found in: `subquery.rs`
+- **`sub_expr`** - Found in: `utils.rs`
+- **`subquery`** - Found in: `subquery.rs`
+- **`subtract`** - Found in: `session_timezone.rs`
+- **`subtract_with_time_zone`** - Found in: `session_timezone.rs`
+- **`supports`** - Found in: `table_function.rs`
+- **`swap`** - Found in: `mod.rs`
+
+### T
+
+- **`TINY`** - Found in: `table_function.rs`
+- **`TODO`** - Found in: `input_ref.rs`
+- **`TableFunction`** - Found in: `table_function.rs`, `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`TableFunctionCallVerboseDisplay`** - Found in: `mod.rs`
+- **`TableFunctionToFileScanRule`** - Found in: `table_function.rs`
+- **`TableFunctionType`** - Found in: `table_function.rs`, `mod.rs`
+- **`TestPaidTier`** - Found in: `pure.rs`
+- **`TimestamptzExprFinder`** - Found in: `mod.rs`, `session_timezone.rs`
+- **`ToAscii`** - Found in: `pure.rs`
+- **`ToChar`** - Found in: `session_timezone.rs`, `pure.rs`
+- **`ToHex`** - Found in: `pure.rs`
+- **`ToJsonb`** - Found in: `pure.rs`
+- **`ToText`** - Found in: `literal.rs`
+- **`TokioPgType`** - Found in: `table_function.rs`
+- **`TrimArray`** - Found in: `pure.rs`
+- **`TrimScale`** - Found in: `pure.rs`
+- **`TumbleStart`** - Found in: `pure.rs`
+- **`table_func`** - Found in: `expr_rewriter.rs`
+- **`table_function`** - Found in: `table_function.rs`, `mod.rs`
+- **`take`** - Found in: `mod.rs`
+- **`takes`** - Found in: `table_function.rs`
+- **`target_type`** - Found in: `function_call.rs`
+- **`tcp_port`** - Found in: `table_function.rs`
+- **`test_expr_debug_alternate`** - Found in: `mod.rs`
+- **`test_list_to_value_encoding`** - Found in: `literal.rs`
+- **`test_pure_funcs`** - Found in: `pure.rs`
+- **`test_struct_to_value_encoding`** - Found in: `literal.rs`
+- **`thiserror_ext`** - Found in: `table_function.rs`
+- **`timezone`** - Found in: `session_timezone.rs`
+- **`to_cast`** - Found in: `session_timezone.rs`
+- **`to_char`** - Found in: `session_timezone.rs`
+- **`to_conjunctions`** - Found in: `utils.rs`
+- **`to_disjunctions`** - Found in: `mod.rs`, `utils.rs`
+- **`to_expr_proto`** - Found in: `table_function.rs`, `correlated_input_ref.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `agg_call.rs` (and 8 more)
+- **`to_full_function_call`** - Found in: `function_call_with_lambda.rs`, `mod.rs`
+- **`to_lowercase`** - Found in: `table_function.rs`
+- **`to_owned`** - Found in: `table_function.rs`, `user_defined_function.rs`, `window_function.rs`
+- **`to_project_set_select_item_proto`** - Found in: `mod.rs`
+- **`to_proto`** - Found in: `input_ref.rs`
+- **`to_protobuf`** - Found in: `table_function.rs`, `input_ref.rs`, `function_call_with_lambda.rs`, `literal.rs`, `mod.rs` (and 2 more)
+- **`to_scalar_value`** - Found in: `mod.rs`
+- **`to_string`** - Found in: `table_function.rs`
+- **`to_text`** - Found in: `literal.rs`
+- **`to_text_with_type`** - Found in: `literal.rs`
+- **`to_vec`** - Found in: `session_timezone.rs`
+- **`tokio_postgres`** - Found in: `table_function.rs`
+- **`transpose`** - Found in: `function_call.rs`
+- **`true_cond`** - Found in: `agg_call.rs`, `mod.rs`
+- **`try_collect`** - Found in: `user_defined_function.rs`, `function_call.rs`
+- **`try_fold_const`** - Found in: `table_function.rs`, `mod.rs`
+- **`try_for_each`** - Found in: `function_call.rs`
+- **`try_get_bool_constant`** - Found in: `utils.rs`
+- **`try_into_map_type`** - Found in: `mod.rs`
+- **`type`** - Found in: `function_call.rs`
+- **`type_`** - Found in: `table_function.rs`
+- **`type_from_field`** - Found in: `table_function.rs`
+- **`type_inference`** - Found in: `mod.rs`, `function_call.rs`
+- **`types`** - Found in: `function_call.rs`
+
+### U
+
+- **`Udf`** - Found in: `mod.rs`, `user_defined_function.rs`
+- **`UpdateSet`** - Found in: `subquery.rs`
+- **`UserDefined`** - Found in: `table_function.rs`, `agg_call.rs`, `window_function.rs`
+- **`UserDefinedFunction`** - Found in: `expr_rewriter.rs`, `mod.rs`, `user_defined_function.rs`, `expr_mutator.rs`, `pure.rs` (and 1 more)
+- **`UserDefinedFunctionDisplay`** - Found in: `mod.rs`, `user_defined_function.rs`
+- **`Utf8`** - Found in: `table_function.rs`, `literal.rs`
+- **`udtf_catalog`** - Found in: `expr_rewriter.rs`
+- **`unknown`** - Found in: `mod.rs`
+- **`unnamed`** - Found in: `literal.rs`, `subquery.rs`
+- **`until`** - Found in: `literal.rs`
+- **`unwrap`** - Found in: `table_function.rs`, `input_ref.rs`, `agg_call.rs`, `literal.rs`, `mod.rs` (and 6 more)
+- **`unwrap_or`** - Found in: `literal.rs`, `parameter.rs`, `utils.rs`
+- **`used`** - Found in: `session_timezone.rs`
+- **`user`** - Found in: `table_function.rs`
+- **`user_defined`** - Found in: `table_function.rs`, `expr_rewriter.rs`
+- **`user_defined_function`** - Found in: `mod.rs`
+
+### V
+
+- **`Values`** - Found in: `mod.rs`
+- **`VecDeque`** - Found in: `utils.rs`
+- **`VnodeUser`** - Found in: `pure.rs`
+- **`value`** - Found in: `literal.rs`, `subquery.rs`
+- **`value_encoding`** - Found in: `literal.rs`
+- **`value_encoding_to_literal`** - Found in: `literal.rs`
+- **`variant`** - Found in: `mod.rs`
+- **`variant_name`** - Found in: `mod.rs`
+- **`visit_agg_call`** - Found in: `expr_mutator.rs`, `expr_visitor.rs`
+- **`visit_bound_set_expr`** - Found in: `mod.rs`
+- **`visit_correlated_input_ref`** - Found in: `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`visit_expr`** - Found in: `mod.rs`, `now.rs`, `order_by_expr.rs`, `expr_mutator.rs`, `session_timezone.rs` (and 3 more)
+- **`visit_expr_mut`** - Found in: `order_by_expr.rs`, `expr_mutator.rs`
+- **`visit_function_call`** - Found in: `mod.rs`, `now.rs`, `function_call.rs`, `expr_mutator.rs`, `session_timezone.rs` (and 2 more)
+- **`visit_function_call_with_lambda`** - Found in: `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`visit_input_ref`** - Found in: `expr_mutator.rs`, `expr_visitor.rs`, `utils.rs`
+- **`visit_literal`** - Found in: `expr_mutator.rs`, `expr_visitor.rs`
+- **`visit_now`** - Found in: `now.rs`, `expr_mutator.rs`, `pure.rs`, `expr_visitor.rs`, `utils.rs`
+- **`visit_parameter`** - Found in: `expr_mutator.rs`, `expr_visitor.rs`
+- **`visit_subquery`** - Found in: `mod.rs`, `expr_mutator.rs`, `expr_visitor.rs`
+- **`visit_table_function`** - Found in: `expr_mutator.rs`, `expr_visitor.rs`
+- **`visit_user_defined_function`** - Found in: `expr_mutator.rs`, `pure.rs`, `expr_visitor.rs`
+- **`visit_window_function`** - Found in: `expr_mutator.rs`, `expr_visitor.rs`
+
+### W
+
+- **`WindowFuncKind`** - Found in: `window_function.rs`
+- **`WindowFunction`** - Found in: `expr_rewriter.rs`, `mod.rs`, `expr_mutator.rs`, `window_function.rs`, `expr_visitor.rs`
+- **`WindowFunctionCallVerboseDisplay`** - Found in: `mod.rs`
+- **`WrapScalar`** - Found in: `agg_call.rs`, `window_function.rs`
+- **`which`** - Found in: `table_function.rs`
+- **`will`** - Found in: `function_call.rs`, `utils.rs`
+- **`window_func`** - Found in: `expr_rewriter.rs`
+- **`window_function`** - Found in: `mod.rs`, `window_function.rs`
+- **`with`** - Found in: `window_function.rs`
+- **`with_capacity`** - Found in: `table_function.rs`, `utils.rs`
+- **`with_properties`** - Found in: `table_function.rs`
+- **`with_timezone`** - Found in: `session_timezone.rs`
+- **`write_str`** - Found in: `window_function.rs`
+
+### Z
+
+- **`ZipEqFast`** - Found in: `function_call.rs`
+- **`zip_eq_fast`** - Found in: `function_call.rs`
+- **`zone_string`** - Found in: `session_timezone.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

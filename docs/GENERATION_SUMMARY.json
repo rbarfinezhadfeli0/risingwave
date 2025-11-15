@@ -1,0 +1,38 @@
+{
+  "repo_source": "risingwave (local repository)",
+  "repo_fingerprint": "7c53f072c69eedee4c4bdc51936a617d53e32b8b",
+  "files_scanned": 5635,
+  "docs_created": 13708,
+  "words_estimated": 17749165,
+  "bytes_written": 88773139,
+  "errors": [],
+  "generation_details": {
+    "text_files_processed": 5545,
+    "binary_files_processed": 14,
+    "folders_documented": 893,
+    "per_file_docs": 5545,
+    "per_file_keywords": 5545,
+    "folder_indices": 893,
+    "folder_docs": 893,
+    "folder_subs": 893,
+    "global_files": 5,
+    "total_markdown_files": 13708
+  },
+  "file_statistics": {
+    "total_docs_size_mb": 103,
+    "total_source_files": 5635,
+    "text_files": 5621,
+    "binary_files": 14,
+    "unique_directories": 892,
+    "unique_extensions": 67
+  },
+  "verification": {
+    "broken_links": 301,
+    "files_with_checksums": 13708
+  },
+  "generator": {
+    "version": "1.0.0",
+    "timestamp": "2025-11-15T10:40:00Z",
+    "commit": "7c53f072c69eedee4c4bdc51936a617d53e32b8b"
+  }
+}

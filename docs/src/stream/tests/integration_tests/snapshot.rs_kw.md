@@ -1,0 +1,146 @@
+# Keywords: snapshot.rs
+
+## File
+- **Path:** `src/stream/tests/integration_tests/snapshot.rs`
+
+## Extracted Keywords
+
+This file contains 91 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`apply_chunk`** - Identifier found in this file
+- **`as_scalar_ref_impl`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+#### B
+
+- **`Barrier`** - Identifier found in this file
+- **`BoxedMessageStream`** - Identifier found in this file
+- **`btree_map`** - Identifier found in this file
+#### C
+
+- **`Chunk`** - Identifier found in this file
+- **`check_n_steps`** - Identifier found in this file
+- **`check_until_pending`** - Identifier found in this file
+- **`check_with_script`** - Identifier found in this file
+- **`chosen`** - Identifier found in this file
+- **`chunk_str`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`col_idx`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`create_executor`** - Identifier found in this file
+#### D
+
+- **`DataChunk`** - Identifier found in this file
+- **`DataType`** - Identifier found in this file
+- **`DefaultOrdered`** - Identifier found in this file
+- **`data_chunk`** - Identifier found in this file
+- **`data_types`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`entry`** - Identifier found in this file
+- **`executor_snapshot`** - Identifier found in this file
+- **`expect_file`** - Identifier found in this file
+- **`expect_test`** - Identifier found in this file
+#### F
+
+- **`FIXME`** - Identifier found in this file
+- **`FutureExt`** - Identifier found in this file
+- **`flat_map`** - Identifier found in this file
+- **`for`** - Identifier found in this file
+- **`from_pretty`** - Identifier found in this file
+- **`from_rows`** - Identifier found in this file
+- **`from_str`** - Identifier found in this file
+#### G
+
+- **`get`** - Identifier found in this file
+- **`get_mut`** - Identifier found in this file
+#### I
+
+- **`include_applied_result`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_owned_row`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### K
+
+- **`key`** - Identifier found in this file
+#### L
+
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+#### M
+
+- **`MessageSender`** - Identifier found in this file
+#### N
+
+- **`now_or_never`** - Identifier found in this file
+#### O
+
+- **`Occupied`** - Identifier found in this file
+- **`OwnedRow`** - Identifier found in this file
+- **`or_default`** - Identifier found in this file
+#### P
+
+- **`parse`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+- **`push_barrier`** - Identifier found in this file
+- **`push_chunk`** - Identifier found in this file
+- **`push_watermark`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`remove`** - Identifier found in this file
+- **`rename_all`** - Identifier found in this file
+- **`repeat_n`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_stream`** - Identifier found in this file
+- **`rows`** - Identifier found in this file
+- **`run_until_pending`** - Identifier found in this file
+#### S
+
+- **`Snapshot`** - Identifier found in this file
+- **`SnapshotEvent`** - Identifier found in this file
+- **`SnapshotOptions`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`Store`** - Identifier found in this file
+- **`StreamChunk`** - Identifier found in this file
+- **`StreamChunkTestExt`** - Identifier found in this file
+- **`serde`** - Identifier found in this file
+- **`serde_yaml`** - Identifier found in this file
+- **`sort_chunk`** - Identifier found in this file
+- **`sort_rows`** - Identifier found in this file
+#### T
+
+- **`TODO`** - Identifier found in this file
+- **`ToText`** - Identifier found in this file
+- **`TryStreamExt`** - Identifier found in this file
+- **`test_epoch`** - Identifier found in this file
+- **`test_prelude`** - Identifier found in this file
+- **`test_script`** - Identifier found in this file
+- **`test_utils`** - Identifier found in this file
+- **`to_pretty`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`to_text`** - Identifier found in this file
+- **`track_caller`** - Identifier found in this file
+- **`try_next`** - Identifier found in this file
+#### U
+
+- **`UpdateDelete`** - Identifier found in this file
+- **`UpdateInsert`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`Vacant`** - Identifier found in this file
+- **`val`** - Identifier found in this file
+#### W
+
+- **`Watermark`** - Identifier found in this file
+- **`with_capacity`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

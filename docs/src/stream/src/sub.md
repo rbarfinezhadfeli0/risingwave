@@ -1,0 +1,162 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 103
+
+## Keywords (A-Z)
+
+### A
+
+- **`ActorId`** - Found in: `error.rs`
+- **`Array`** - Found in: `error.rs`
+- **`ArrayError`** - Found in: `error.rs`
+- **`actor_id`** - Found in: `error.rs`
+- **`allocator_api`** - Found in: `lib.rs`
+- **`allow`** - Found in: `lib.rs`
+- **`assert_matches`** - Found in: `lib.rs`
+
+### B
+
+- **`BarrierSend`** - Found in: `error.rs`
+- **`btree_cursors`** - Found in: `lib.rs`
+- **`btree_extract_if`** - Found in: `lib.rs`
+- **`btreemap_alloc`** - Found in: `lib.rs`
+
+### C
+
+- **`ConnectorError`** - Found in: `error.rs`
+- **`ContextInto`** - Found in: `error.rs`
+- **`capture_context`** - Found in: `lib.rs`
+- **`catalog_id`** - Found in: `telemetry.rs`
+- **`cfg`** - Found in: `lib.rs`
+- **`check`** - Found in: `lib.rs`
+- **`chunk_size`** - Found in: `lib.rs`
+- **`connector_name`** - Found in: `telemetry.rs`
+- **`consistency_error`** - Found in: `lib.rs`
+- **`consistency_panic`** - Found in: `lib.rs`
+- **`const_assert_eq`** - Found in: `error.rs`
+
+### D
+
+- **`debug_assert`** - Found in: `lib.rs`
+- **`derive`** - Found in: `error.rs`
+- **`derive_partial_eq_without_eq`** - Found in: `lib.rs`
+
+### E
+
+- **`ErrorKind`** - Found in: `error.rs`
+- **`ExchangeChannelClosed`** - Found in: `error.rs`
+- **`Executor`** - Found in: `error.rs`
+- **`ExprError`** - Found in: `error.rs`
+- **`Expression`** - Found in: `error.rs`
+- **`enable_strict_consistency`** - Found in: `lib.rs`
+- **`env_var`** - Found in: `lib.rs`
+- **`env_var_is_true`** - Found in: `lib.rs`
+- **`error`** - Found in: `error.rs`
+- **`error_generic_member_access`** - Found in: `lib.rs`
+- **`event_name`** - Found in: `telemetry.rs`
+- **`event_stage`** - Found in: `telemetry.rs`
+- **`exact_size_is_empty`** - Found in: `lib.rs`
+
+### F
+
+- **`feature`** - Found in: `lib.rs`
+- **`for`** - Found in: `error.rs`
+- **`from`** - Found in: `error.rs`
+- **`from_proto`** - Found in: `lib.rs`
+
+### I
+
+- **`impl_trait_in_assoc_type`** - Found in: `lib.rs`
+- **`insane`** - Found in: `lib.rs`
+- **`into`** - Found in: `error.rs`
+- **`is_err`** - Found in: `lib.rs`
+- **`iter_from_coroutine`** - Found in: `lib.rs`
+- **`iter_order_by`** - Found in: `lib.rs`
+- **`iterator_try_collect`** - Found in: `lib.rs`
+
+### L
+
+- **`LazyLock`** - Found in: `lib.rs`
+- **`LogSuppresser`** - Found in: `lib.rs`
+- **`let_chains`** - Found in: `lib.rs`
+
+### M
+
+- **`macro_rules`** - Found in: `lib.rs`
+- **`macro_use`** - Found in: `lib.rs`
+- **`map_try_insert`** - Found in: `lib.rs`
+- **`more_qualified_paths`** - Found in: `lib.rs`
+
+### N
+
+- **`never_type`** - Found in: `lib.rs`
+- **`new`** - Found in: `lib.rs`
+- **`newtype`** - Found in: `error.rs`
+- **`not`** - Found in: `lib.rs`
+
+### P
+
+- **`PbFieldNotFound`** - Found in: `error.rs`
+- **`PbTelemetryDatabaseObject`** - Found in: `telemetry.rs`
+- **`PbTelemetryEventStage`** - Found in: `telemetry.rs`
+- **`proc_macro_hygiene`** - Found in: `lib.rs`
+- **`pub`** - Found in: `lib.rs`
+
+### R
+
+- **`ReportDebug`** - Found in: `error.rs`
+- **`RisingWave`** - Found in: `telemetry.rs`, `lib.rs`, `error.rs`
+- **`report_event`** - Found in: `telemetry.rs`
+- **`report_event_common`** - Found in: `telemetry.rs`
+- **`result_flattening`** - Found in: `lib.rs`
+- **`risingwave_common`** - Found in: `telemetry.rs`, `lib.rs`, `error.rs`
+- **`risingwave_connector`** - Found in: `error.rs`
+- **`risingwave_expr`** - Found in: `error.rs`
+- **`risingwave_expr_impl`** - Found in: `lib.rs`
+- **`risingwave_pb`** - Found in: `telemetry.rs`, `error.rs`
+- **`risingwave_rpc_client`** - Found in: `error.rs`
+- **`risingwave_storage`** - Found in: `error.rs`
+
+### S
+
+- **`Secret`** - Found in: `error.rs`
+- **`SecretError`** - Found in: `error.rs`
+- **`Storage`** - Found in: `error.rs`
+- **`StorageError`** - Found in: `error.rs`
+- **`StreamError`** - Found in: `error.rs`
+- **`StreamExecutorError`** - Found in: `error.rs`
+- **`StreamResult`** - Found in: `error.rs`
+- **`StreamingConfig`** - Found in: `lib.rs`
+- **`size_of`** - Found in: `error.rs`
+- **`static_assertions`** - Found in: `error.rs`
+- **`stmt_expr_attributes`** - Found in: `lib.rs`
+- **`stream_chunk_size`** - Found in: `lib.rs`
+- **`suppressed_count`** - Found in: `lib.rs`
+
+### T
+
+- **`ToTonicStatus`** - Found in: `error.rs`
+- **`task_local`** - Found in: `lib.rs`
+- **`thiserror_ext`** - Found in: `error.rs`
+- **`to_owned`** - Found in: `telemetry.rs`
+- **`to_status`** - Found in: `error.rs`
+- **`trait_alias`** - Found in: `lib.rs`
+- **`try_blocks`** - Found in: `lib.rs`
+- **`try_with`** - Found in: `lib.rs`
+- **`type_alias_impl_trait`** - Found in: `lib.rs`
+
+### U
+
+- **`Uncategorized`** - Found in: `error.rs`
+- **`UnexpectedExit`** - Found in: `error.rs`
+- **`unsafe_enable_strict_consistency`** - Found in: `lib.rs`
+- **`unwrap_or_else`** - Found in: `lib.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

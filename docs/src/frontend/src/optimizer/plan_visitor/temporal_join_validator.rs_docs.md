@@ -1,0 +1,182 @@
+# Documentation: temporal_join_validator.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/optimizer/plan_visitor/temporal_join_validator.rs`
+- **Type:** .rs
+- **Size:** 2610 characters, 72 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use risingwave_sqlparser::ast::AsOf;
+
+use super::{DefaultBehavior, Merge};
+use crate::PlanRef;
+use crate::optimizer::plan_node::generic::GenericPlanRef;
+use crate::optimizer::plan_node::{
+    BatchSeqScan, LogicalScan, PlanTreeNodeBinary, StreamTableScan, StreamTemporalJoin,
+};
+use crate::optimizer::plan_visitor::PlanVisitor;
+
+#[derive(Debug, Clone, Default)]
+pub struct TemporalJoinValidator {
+    found_non_append_only_temporal_join: bool,
+}
+
+impl TemporalJoinValidator {
+    pub fn exist_dangling_temporal_scan(plan: PlanRef) -> bool {
+        let mut decider = TemporalJoinValidator {
+            found_non_append_only_temporal_join: false,
+        };
+        let ctx = plan.ctx();
+        let has_dangling_temporal_scan = decider.visit(plan);
+        if decider.found_non_append_only_temporal_join {
+            ctx.session_ctx().notice_to_user("A non-append-only temporal join is used in the query. It would introduce a additional memo-table comparing to append-only temporal join.");
+        }
+        has_dangling_temporal_scan
+    }
+}
+
+impl PlanVisitor for TemporalJoinValidator {
+    type Result = bool;
+
+    type DefaultBehavior = impl DefaultBehavior<Self::Result>;
+
+    fn default_behavior() -> Self::DefaultBehavior {
+        Merge(|a, b| a | b)
+    }
+
+    fn visit_stream_table_scan(&mut self, stream_table_scan: &StreamTableScan) -> bool {
+        matches!(stream_table_scan.core().as_of, Some(AsOf::ProcessTime))
+    }
+
+    fn visit_batch_seq_scan(&mut self, batch_seq_scan: &BatchSeqScan) -> bool {
+        matches!(batch_seq_scan.core().as_of, Some(AsOf::ProcessTime))
+    }
+
+    fn visit_logical_scan(&mut self, logical_scan: &LogicalScan) -> bool {
+        matches!(logical_scan.as_of(), Some(AsOf::ProcessTime))
+    }
+
+    fn visit_stream_temporal_join(&mut self, stream_temporal_join: &StreamTemporalJoin) -> bool {
+        if !stream_temporal_join.append_only() {
+            self.found_non_append_only_temporal_join = true;
+        }
+        self.visit(stream_temporal_join.left())
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`temporal_join_validator.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 72
+- Total characters: 2610
+- Identifiers found: 40
+
+### Extracted Identifiers
+
+The following 40 identifiers were extracted from this file:
+
+- `AsOf`
+- `BatchSeqScan`
+- `DefaultBehavior`
+- `GenericPlanRef`
+- `LogicalScan`
+- `Merge`
+- `PlanRef`
+- `PlanTreeNodeBinary`
+- `PlanVisitor`
+- `ProcessTime`
+- `Result`
+- `RisingWave`
+- `Some`
+- `StreamTableScan`
+- `StreamTemporalJoin`
+- `TemporalJoinValidator`
+- `append_only`
+- `as_of`
+- `batch_seq_scan`
+- `core`
+- `ctx`
+- `default_behavior`
+- `derive`
+- `exist_dangling_temporal_scan`
+- `found_non_append_only_temporal_join`
+- `has_dangling_temporal_scan`
+- `left`
+- `logical_scan`
+- `notice_to_user`
+- `plan_node`
+- `plan_visitor`
+- `risingwave_sqlparser`
+- `session_ctx`
+- `stream_table_scan`
+- `stream_temporal_join`
+- `visit`
+- `visit_batch_seq_scan`
+- `visit_logical_scan`
+- `visit_stream_table_scan`
+- `visit_stream_temporal_join`
+
+## Code Structure
+
+### Functions/Methods (6 found)
+
+- `exist_dangling_temporal_scan()`
+- `default_behavior()`
+- `visit_stream_table_scan()`
+- `visit_batch_seq_scan()`
+- `visit_logical_scan()`
+- `visit_stream_temporal_join()`
+
+### Types/Classes (1 found)
+
+- `TemporalJoinValidator`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

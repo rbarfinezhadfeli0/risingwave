@@ -1,0 +1,593 @@
+# Keywords: ddl_controller.rs
+
+## File
+- **Path:** `src/meta/src/rpc/ddl_controller.rs`
+
+## Extracted Keywords
+
+This file contains 534 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`ActorGraphBuildResult`** - Identifier found in this file
+- **`ActorGraphBuilder`** - Identifier found in this file
+- **`AlterName`** - Identifier found in this file
+- **`AlterNonSharedSource`** - Identifier found in this file
+- **`AlterObjectOwner`** - Identifier found in this file
+- **`AlterSecret`** - Identifier found in this file
+- **`AlterSetSchema`** - Identifier found in this file
+- **`AlterSwapRename`** - Identifier found in this file
+- **`AsReport`** - Identifier found in this file
+- **`acquire`** - Identifier found in this file
+- **`acquire_many`** - Identifier found in this file
+- **`actor_graph_builder`** - Identifier found in this file
+- **`actor_id`** - Identifier found in this file
+- **`actor_locations`** - Identifier found in this file
+- **`adaptive_parallelism_strategy`** - Identifier found in this file
+- **`add_event_logs`** - Identifier found in this file
+- **`add_permits`** - Identifier found in this file
+- **`affected_table_replace_info`** - Identifier found in this file
+- **`all`** - Identifier found in this file
+- **`allow`** - Identifier found in this file
+- **`allow_in_recovery`** - Identifier found in this file
+- **`alter_name`** - Identifier found in this file
+- **`alter_name_request`** - Identifier found in this file
+- **`alter_non_shared_source`** - Identifier found in this file
+- **`alter_owner`** - Identifier found in this file
+- **`alter_owner_request`** - Identifier found in this file
+- **`alter_schema`** - Identifier found in this file
+- **`alter_secret`** - Identifier found in this file
+- **`alter_set_schema`** - Identifier found in this file
+- **`alter_set_schema_request`** - Identifier found in this file
+- **`alter_swap_rename`** - Identifier found in this file
+- **`alter_swap_rename_request`** - Identifier found in this file
+- **`apply_source_change`** - Identifier found in this file
+- **`as_ref`** - Identifier found in this file
+- **`as_report`** - Identifier found in this file
+- **`as_slice`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+- **`as_str_name`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+- **`assigned_parallelism`** - Identifier found in this file
+- **`attr_info`** - Identifier found in this file
+#### B
+
+- **`BarrierManagerRef`** - Identifier found in this file
+- **`backfill_epoch`** - Identifier found in this file
+- **`bail_invalid_parameter`** - Identifier found in this file
+- **`bail_not_implemented`** - Identifier found in this file
+- **`bail_unavailable`** - Identifier found in this file
+- **`barrier_manager`** - Identifier found in this file
+- **`build_replace_job`** - Identifier found in this file
+- **`build_replace_table`** - Identifier found in this file
+- **`build_stream_job`** - Identifier found in this file
+- **`building_locations`** - Identifier found in this file
+#### C
+
+- **`ColIndexMapping`** - Identifier found in this file
+- **`ColumnTrait`** - Identifier found in this file
+- **`CommentOn`** - Identifier found in this file
+- **`CompleteStreamFragmentGraph`** - Identifier found in this file
+- **`ConnectionId`** - Identifier found in this file
+- **`ConnectorProperties`** - Identifier found in this file
+- **`CreateConnection`** - Identifier found in this file
+- **`CreateDatabase`** - Identifier found in this file
+- **`CreateFunction`** - Identifier found in this file
+- **`CreateNonSharedSource`** - Identifier found in this file
+- **`CreateSchema`** - Identifier found in this file
+- **`CreateSecret`** - Identifier found in this file
+- **`CreateStreamJob`** - Identifier found in this file
+- **`CreateStreamJobFail`** - Identifier found in this file
+- **`CreateStreamingJob`** - Identifier found in this file
+- **`CreateStreamingJobContext`** - Identifier found in this file
+- **`CreateStreamingJobOption`** - Identifier found in this file
+- **`CreateSubscription`** - Identifier found in this file
+- **`CreateType`** - Identifier found in this file
+- **`CreateView`** - Identifier found in this file
+- **`CreatingStreamingJobPermit`** - Identifier found in this file
+- **`cancelled`** - Identifier found in this file
+- **`catalog_controller`** - Identifier found in this file
+- **`catalog_id`** - Identifier found in this file
+- **`catalog_version`** - Identifier found in this file
+- **`cdc_table_desc`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`chain`** - Identifier found in this file
+- **`channel`** - Identifier found in this file
+- **`check_status_running`** - Identifier found in this file
+- **`clean_all_rows_by_sink_id`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`cluster_info`** - Identifier found in this file
+- **`cmp`** - Identifier found in this file
+- **`col_index_mapping`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_snapshot_backfill_info`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`column_index_mapping`** - Identifier found in this file
+- **`comment_on`** - Identifier found in this file
+- **`complete_graph`** - Identifier found in this file
+- **`compute_target_parallelism`** - Identifier found in this file
+- **`connect_properties`** - Identifier found in this file
+- **`connection_id`** - Identifier found in this file
+- **`connector_common`** - Identifier found in this file
+- **`connector_name`** - Identifier found in this file
+- **`contains_key`** - Identifier found in this file
+- **`context`** - Identifier found in this file
+- **`create_connection`** - Identifier found in this file
+- **`create_database`** - Identifier found in this file
+- **`create_fragment_backfill_ordering`** - Identifier found in this file
+- **`create_function`** - Identifier found in this file
+- **`create_internal_table_catalog`** - Identifier found in this file
+- **`create_job_catalog`** - Identifier found in this file
+- **`create_job_catalog_for_replace`** - Identifier found in this file
+- **`create_non_shared_source`** - Identifier found in this file
+- **`create_schema`** - Identifier found in this file
+- **`create_secret`** - Identifier found in this file
+- **`create_source`** - Identifier found in this file
+- **`create_source_worker`** - Identifier found in this file
+- **`create_split_enumerator`** - Identifier found in this file
+- **`create_streaming_job`** - Identifier found in this file
+- **`create_streaming_job_inner`** - Identifier found in this file
+- **`create_subscription`** - Identifier found in this file
+- **`create_subscription_catalog`** - Identifier found in this file
+- **`create_type`** - Identifier found in this file
+- **`create_view`** - Identifier found in this file
+- **`creating_sink_id`** - Identifier found in this file
+- **`creating_sink_table_fragments`** - Identifier found in this file
+- **`creating_streaming_job_permits`** - Identifier found in this file
+- **`cross_db_snapshot_backfill_info`** - Identifier found in this file
+#### D
+
+- **`DatabaseConnection`** - Identifier found in this file
+- **`DatabaseId`** - Identifier found in this file
+- **`DdlCommand`** - Identifier found in this file
+- **`DdlController`** - Identifier found in this file
+- **`DdlProgress`** - Identifier found in this file
+- **`Default`** - Identifier found in this file
+- **`DefaultParallelism`** - Identifier found in this file
+- **`DispatcherType`** - Identifier found in this file
+- **`DownstreamFragmentRelation`** - Identifier found in this file
+- **`DropConnection`** - Identifier found in this file
+- **`DropDatabase`** - Identifier found in this file
+- **`DropFunction`** - Identifier found in this file
+- **`DropMode`** - Identifier found in this file
+- **`DropMv`** - Identifier found in this file
+- **`DropSchema`** - Identifier found in this file
+- **`DropSecret`** - Identifier found in this file
+- **`DropSource`** - Identifier found in this file
+- **`DropStreamingJob`** - Identifier found in this file
+- **`DropSubscription`** - Identifier found in this file
+- **`DropTableConnectorContext`** - Identifier found in this file
+- **`DropView`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+- **`ddl_service`** - Identifier found in this file
+- **`dead_code`** - Identifier found in this file
+- **`debug_assert`** - Identifier found in this file
+- **`default_parallelism`** - Identifier found in this file
+- **`definition`** - Identifier found in this file
+- **`delete_many`** - Identifier found in this file
+- **`deleted_count`** - Identifier found in this file
+- **`dependent_table_id`** - Identifier found in this file
+- **`dependent_table_ids`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`dispatcher_type`** - Identifier found in this file
+- **`dist_key_indices`** - Identifier found in this file
+- **`distribution_key`** - Identifier found in this file
+- **`downstream_actor_location`** - Identifier found in this file
+- **`downstream_fragment_id`** - Identifier found in this file
+- **`downstream_fragment_relations`** - Identifier found in this file
+- **`downstream_fragments`** - Identifier found in this file
+- **`drop_connection`** - Identifier found in this file
+- **`drop_database`** - Identifier found in this file
+- **`drop_function`** - Identifier found in this file
+- **`drop_mode`** - Identifier found in this file
+- **`drop_object`** - Identifier found in this file
+- **`drop_schema`** - Identifier found in this file
+- **`drop_secret`** - Identifier found in this file
+- **`drop_source`** - Identifier found in this file
+- **`drop_streaming_job`** - Identifier found in this file
+- **`drop_streaming_jobs`** - Identifier found in this file
+- **`drop_subscription`** - Identifier found in this file
+- **`drop_table_associated_source_id`** - Identifier found in this file
+- **`drop_table_connector_ctx`** - Identifier found in this file
+- **`drop_view`** - Identifier found in this file
+- **`dropped_actors`** - Identifier found in this file
+- **`dropped_source_fragments`** - Identifier found in this file
+- **`dropped_source_ids`** - Identifier found in this file
+- **`dropping_sink_id`** - Identifier found in this file
+- **`dst_id`** - Identifier found in this file
+- **`dst_object_id`** - Identifier found in this file
+- **`dummy`** - Identifier found in this file
+#### E
+
+- **`EntityTrait`** - Identifier found in this file
+- **`Err`** - Identifier found in this file
+- **`EventCreateStreamJobFail`** - Identifier found in this file
+- **`encode`** - Identifier found in this file
+- **`encrypt`** - Identifier found in this file
+- **`encrypted_payload`** - Identifier found in this file
+- **`entry`** - Identifier found in this file
+- **`enumerate`** - Identifier found in this file
+- **`event_log`** - Identifier found in this file
+- **`event_log_manager_ref`** - Identifier found in this file
+- **`event_name`** - Identifier found in this file
+- **`exactly_once_iceberg_sink`** - Identifier found in this file
+- **`exactly_one`** - Identifier found in this file
+- **`exec`** - Identifier found in this file
+- **`existing_actor_location`** - Identifier found in this file
+- **`existing_locations`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+- **`expr_context`** - Identifier found in this file
+- **`external_upstream_fragment_downstreams`** - Identifier found in this file
+- **`extract`** - Identifier found in this file
+#### F
+
+- **`FIXME`** - Identifier found in this file
+- **`Fixed`** - Identifier found in this file
+- **`FragmentTypeFlag`** - Identifier found in this file
+- **`FunctionId`** - Identifier found in this file
+- **`filter`** - Identifier found in this file
+- **`finish_replace_streaming_job`** - Identifier found in this file
+- **`fit_internal_table_ids`** - Identifier found in this file
+- **`flat_map`** - Identifier found in this file
+- **`flatten`** - Identifier found in this file
+- **`forget`** - Identifier found in this file
+- **`format`** - Identifier found in this file
+- **`format_desc`** - Identifier found in this file
+- **`found_cdc_scan`** - Identifier found in this file
+- **`fragment_backfill_ordering`** - Identifier found in this file
+- **`fragment_graph`** - Identifier found in this file
+- **`fragment_id`** - Identifier found in this file
+- **`fragment_type_mask`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_millis`** - Identifier found in this file
+- **`from_protobuf`** - Identifier found in this file
+- **`from_request_setting`** - Identifier found in this file
+- **`function_id`** - Identifier found in this file
+#### G
+
+- **`GlobalStreamManagerRef`** - Identifier found in this file
+- **`generate_graph`** - Identifier found in this file
+- **`get`** - Identifier found in this file
+- **`get_ctx`** - Identifier found in this file
+- **`get_database_resource_group`** - Identifier found in this file
+- **`get_ddl_progress`** - Identifier found in this file
+- **`get_downstream_fragments`** - Identifier found in this file
+- **`get_encrypted_payload`** - Identifier found in this file
+- **`get_existing_job_resource_group`** - Identifier found in this file
+- **`get_hummock_version_id`** - Identifier found in this file
+- **`get_job_fragments_by_id`** - Identifier found in this file
+- **`get_job_max_parallelism`** - Identifier found in this file
+- **`get_properties`** - Identifier found in this file
+- **`get_replace_table_plan`** - Identifier found in this file
+- **`get_sink_catalog_by_ids`** - Identifier found in this file
+- **`get_streaming_cluster_info`** - Identifier found in this file
+- **`get_subscription_by_id`** - Identifier found in this file
+- **`get_table_associated_source_id`** - Identifier found in this file
+- **`get_table_catalog_by_ids`** - Identifier found in this file
+- **`get_upstream_root_fragments`** - Identifier found in this file
+- **`get_value`** - Identifier found in this file
+- **`get_with_properties`** - Identifier found in this file
+- **`global`** - Identifier found in this file
+#### H
+
+- **`HashSet`** - Identifier found in this file
+- **`hummock_version_id`** - Identifier found in this file
+#### I
+
+- **`Index`** - Identifier found in this file
+- **`IndexId`** - Identifier found in this file
+- **`in_current_span`** - Identifier found in this file
+- **`incoming_sinks`** - Identifier found in this file
+- **`incomplete_internal_tables`** - Identifier found in this file
+- **`init_from_pb_cdc_table_desc`** - Identifier found in this file
+- **`inject_replace_table_job_for_table_sink`** - Identifier found in this file
+- **`inject_replace_table_plan_for_sink`** - Identifier found in this file
+- **`input_project_node`** - Identifier found in this file
+- **`insert_local_sender`** - Identifier found in this file
+- **`inspect_err`** - Identifier found in this file
+- **`instrument`** - Identifier found in this file
+- **`internal_table_ids`** - Identifier found in this file
+- **`internal_tables`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+- **`into_values`** - Identifier found in this file
+- **`is_empty`** - Identifier found in this file
+- **`is_err`** - Identifier found in this file
+- **`is_none`** - Identifier found in this file
+- **`is_some`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+- **`iter_mut`** - Identifier found in this file
+#### J
+
+- **`JobRescheduleTarget`** - Identifier found in this file
+- **`job_id`** - Identifier found in this file
+- **`job_type`** - Identifier found in this file
+- **`job_type_str`** - Identifier found in this file
+#### L
+
+- **`LocalNotification`** - Identifier found in this file
+- **`LocalSecretManager`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`list_background_creating_mviews`** - Identifier found in this file
+- **`local_notification_rx`** - Identifier found in this file
+- **`local_notification_tx`** - Identifier found in this file
+#### M
+
+- **`MaterializedView`** - Identifier found in this file
+- **`Merge`** - Identifier found in this file
+- **`MergeExecutor`** - Identifier found in this file
+- **`MergeNode`** - Identifier found in this file
+- **`MetaError`** - Identifier found in this file
+- **`MetaResult`** - Identifier found in this file
+- **`MetaSrvEnv`** - Identifier found in this file
+- **`MetadataManager`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+- **`match`** - Identifier found in this file
+- **`max_concurrent_creating_streaming_jobs`** - Identifier found in this file
+- **`max_parallelism`** - Identifier found in this file
+- **`merge_node`** - Identifier found in this file
+- **`merge_stream_node`** - Identifier found in this file
+- **`meta_store_ref`** - Identifier found in this file
+- **`metadata_manager`** - Identifier found in this file
+- **`min`** - Identifier found in this file
+- **`must_match`** - Identifier found in this file
+- **`mv_table`** - Identifier found in this file
+- **`mv_table_id`** - Identifier found in this file
+- **`mview_fragment`** - Identifier found in this file
+#### N
+
+- **`NodeBody`** - Identifier found in this file
+- **`NonZeroUsize`** - Identifier found in this file
+- **`NotificationVersion`** - Identifier found in this file
+- **`name`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_name`** - Identifier found in this file
+- **`new_no_shuffle`** - Identifier found in this file
+- **`new_permits`** - Identifier found in this file
+- **`new_schema_id`** - Identifier found in this file
+- **`next`** - Identifier found in this file
+- **`node_body`** - Identifier found in this file
+- **`not`** - Identifier found in this file
+- **`notification_manager`** - Identifier found in this file
+- **`notification_version`** - Identifier found in this file
+- **`notify_create_subscription`** - Identifier found in this file
+#### O
+
+- **`ObjectId`** - Identifier found in this file
+- **`ObjectType`** - Identifier found in this file
+- **`obj_type`** - Identifier found in this file
+- **`object_id`** - Identifier found in this file
+- **`object_type`** - Identifier found in this file
+- **`ok_or_else`** - Identifier found in this file
+- **`old_fragments`** - Identifier found in this file
+- **`old_internal_table_ids`** - Identifier found in this file
+- **`old_internal_tables`** - Identifier found in this file
+- **`options_with_secret`** - Identifier found in this file
+- **`or_default`** - Identifier found in this file
+- **`original_max_parallelism`** - Identifier found in this file
+- **`original_root_fragment`** - Identifier found in this file
+- **`original_target_columns`** - Identifier found in this file
+- **`output_indices`** - Identifier found in this file
+- **`owner_id`** - Identifier found in this file
+#### P
+
+- **`PartialEq`** - Identifier found in this file
+- **`PbDispatcherType`** - Identifier found in this file
+- **`PbSink`** - Identifier found in this file
+- **`PbStreamFragmentGraph`** - Identifier found in this file
+- **`PbTelemetryDatabaseObject`** - Identifier found in this file
+- **`PbTelemetryEventStage`** - Identifier found in this file
+- **`Project`** - Identifier found in this file
+- **`ProjectExecutor`** - Identifier found in this file
+- **`parallelism`** - Identifier found in this file
+- **`pause_tick`** - Identifier found in this file
+- **`prepare_replace_table`** - Identifier found in this file
+- **`prepare_streaming_job`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### Q
+
+- **`QueryFilter`** - Identifier found in this file
+#### R
+
+- **`ReleaseContext`** - Identifier found in this file
+- **`ReplaceStreamJob`** - Identifier found in this file
+- **`ReplaceStreamJobContext`** - Identifier found in this file
+- **`ReplaceStreamJobInfo`** - Identifier found in this file
+- **`ReplaceTableInfo`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`recv`** - Identifier found in this file
+- **`refill_internal_table_ids`** - Identifier found in this file
+- **`register_source`** - Identifier found in this file
+- **`register_source_with_handle`** - Identifier found in this file
+- **`release_ctx`** - Identifier found in this file
+- **`remove_secret`** - Identifier found in this file
+- **`removed_actors`** - Identifier found in this file
+- **`removed_fragments`** - Identifier found in this file
+- **`removed_secret_ids`** - Identifier found in this file
+- **`removed_source_fragments`** - Identifier found in this file
+- **`removed_source_ids`** - Identifier found in this file
+- **`removed_state_table_ids`** - Identifier found in this file
+- **`removed_streaming_job_ids`** - Identifier found in this file
+- **`replace_job`** - Identifier found in this file
+- **`replace_stream_job`** - Identifier found in this file
+- **`replace_table_ctx`** - Identifier found in this file
+- **`replace_table_info`** - Identifier found in this file
+- **`replace_table_job_info`** - Identifier found in this file
+- **`replace_upstream`** - Identifier found in this file
+- **`report_create_object`** - Identifier found in this file
+- **`report_event`** - Identifier found in this file
+- **`reschedule_lock_read_guard`** - Identifier found in this file
+- **`reschedule_streaming_job`** - Identifier found in this file
+- **`resolve_stream_parallelism`** - Identifier found in this file
+- **`resource_group`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_connector`** - Identifier found in this file
+- **`risingwave_meta_model`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`root_fragment`** - Identifier found in this file
+- **`row_encode`** - Identifier found in this file
+- **`rows_affected`** - Identifier found in this file
+- **`run_command`** - Identifier found in this file
+#### S
+
+- **`Schema`** - Identifier found in this file
+- **`SchemaId`** - Identifier found in this file
+- **`SecretEncryption`** - Identifier found in this file
+- **`SecretId`** - Identifier found in this file
+- **`SharedCdcSource`** - Identifier found in this file
+- **`Sink`** - Identifier found in this file
+- **`SinkId`** - Identifier found in this file
+- **`SinkIntoTableContext`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`Source`** - Identifier found in this file
+- **`SourceChange`** - Identifier found in this file
+- **`SourceEnumeratorContext`** - Identifier found in this file
+- **`SourceExecutor`** - Identifier found in this file
+- **`SourceId`** - Identifier found in this file
+- **`SourceManagerRef`** - Identifier found in this file
+- **`StreamCdcScan`** - Identifier found in this file
+- **`StreamContext`** - Identifier found in this file
+- **`StreamFragmentGraph`** - Identifier found in this file
+- **`StreamFragmentGraphProto`** - Identifier found in this file
+- **`StreamJobFragments`** - Identifier found in this file
+- **`StreamJobFragmentsToCreate`** - Identifier found in this file
+- **`StreamScan`** - Identifier found in this file
+- **`StreamSourceInfo`** - Identifier found in this file
+- **`StreamingClusterInfo`** - Identifier found in this file
+- **`StreamingJob`** - Identifier found in this file
+- **`StreamingJobId`** - Identifier found in this file
+- **`StreamingJobType`** - Identifier found in this file
+- **`Subscription`** - Identifier found in this file
+- **`SubscriptionId`** - Identifier found in this file
+- **`SystemParamsChange`** - Identifier found in this file
+- **`SystemParamsRead`** - Identifier found in this file
+- **`schema_id`** - Identifier found in this file
+- **`sea_orm`** - Identifier found in this file
+- **`secret_id`** - Identifier found in this file
+- **`secret_ids`** - Identifier found in this file
+- **`secret_plain_payload`** - Identifier found in this file
+- **`secret_refs`** - Identifier found in this file
+- **`secret_store_private_key`** - Identifier found in this file
+- **`semaphore_clone`** - Identifier found in this file
+- **`serialize`** - Identifier found in this file
+- **`set_info_from_graph`** - Identifier found in this file
+- **`set_table_vnode_count`** - Identifier found in this file
+- **`sink_fields`** - Identifier found in this file
+- **`sink_fragment`** - Identifier found in this file
+- **`sink_fragment_downstreams`** - Identifier found in this file
+- **`sink_id`** - Identifier found in this file
+- **`sink_info`** - Identifier found in this file
+- **`sink_table_fragments`** - Identifier found in this file
+- **`skip`** - Identifier found in this file
+- **`sleep`** - Identifier found in this file
+- **`snapshot_backfill`** - Identifier found in this file
+- **`snapshot_backfill_info`** - Identifier found in this file
+- **`source_id`** - Identifier found in this file
+- **`source_info`** - Identifier found in this file
+- **`source_manager`** - Identifier found in this file
+- **`spawn`** - Identifier found in this file
+- **`specific_resource_group`** - Identifier found in this file
+- **`specified_parallelism`** - Identifier found in this file
+- **`src_id`** - Identifier found in this file
+- **`src_object_id`** - Identifier found in this file
+- **`stream_cdc_scan`** - Identifier found in this file
+- **`stream_ctx`** - Identifier found in this file
+- **`stream_graph_visitor`** - Identifier found in this file
+- **`stream_job`** - Identifier found in this file
+- **`stream_job_fragments`** - Identifier found in this file
+- **`stream_job_id`** - Identifier found in this file
+- **`stream_manager`** - Identifier found in this file
+- **`stream_node`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+- **`stream_scan_fragment`** - Identifier found in this file
+- **`streaming_job`** - Identifier found in this file
+- **`subscription_id`** - Identifier found in this file
+- **`system_param`** - Identifier found in this file
+- **`system_params_reader`** - Identifier found in this file
+#### T
+
+- **`Table`** - Identifier found in this file
+- **`TableFragments`** - Identifier found in this file
+- **`TableId`** - Identifier found in this file
+- **`TableJobType`** - Identifier found in this file
+- **`TableParallelism`** - Identifier found in this file
+- **`table`** - Identifier found in this file
+- **`table_catalog`** - Identifier found in this file
+- **`table_fragments`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`table_id_map`** - Identifier found in this file
+- **`table_parallelism`** - Identifier found in this file
+- **`table_stream_job`** - Identifier found in this file
+- **`target_replace_info`** - Identifier found in this file
+- **`target_table`** - Identifier found in this file
+- **`thiserror_ext`** - Identifier found in this file
+- **`timeout_ms`** - Identifier found in this file
+- **`tmp_id`** - Identifier found in this file
+- **`tmp_job_id`** - Identifier found in this file
+- **`to_change_streaming_job_id`** - Identifier found in this file
+- **`to_expr_context`** - Identifier found in this file
+- **`to_remove_source_id`** - Identifier found in this file
+- **`to_remove_state_table_id`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`to_u64`** - Identifier found in this file
+- **`to_vec`** - Identifier found in this file
+- **`todo`** - Identifier found in this file
+- **`try_abort_creating_streaming_job`** - Identifier found in this file
+- **`try_abort_replacing_streaming_job`** - Identifier found in this file
+- **`try_into`** - Identifier found in this file
+#### U
+
+- **`Union`** - Identifier found in this file
+- **`UserId`** - Identifier found in this file
+- **`unbounded_channel`** - Identifier found in this file
+- **`union_fragment`** - Identifier found in this file
+- **`union_fragment_for_table`** - Identifier found in this file
+- **`unique_identity`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or`** - Identifier found in this file
+- **`updated_sink_catalogs`** - Identifier found in this file
+- **`upstream_actor_id`** - Identifier found in this file
+- **`upstream_actor_location`** - Identifier found in this file
+- **`upstream_actors`** - Identifier found in this file
+- **`upstream_dispatcher_type`** - Identifier found in this file
+- **`upstream_fragment_downstreams`** - Identifier found in this file
+- **`upstream_fragment_id`** - Identifier found in this file
+- **`upstream_mv_table_id_to_backfill_epoch`** - Identifier found in this file
+- **`upstream_root_fragments`** - Identifier found in this file
+- **`upstream_table_ids`** - Identifier found in this file
+#### V
+
+- **`View`** - Identifier found in this file
+- **`ViewId`** - Identifier found in this file
+- **`VnodeCountCompat`** - Identifier found in this file
+- **`validate_cdc_table`** - Identifier found in this file
+- **`validate_cdc_table_inner`** - Identifier found in this file
+- **`validate_connection`** - Identifier found in this file
+- **`validate_cross_db_snapshot_backfill`** - Identifier found in this file
+- **`validate_sink`** - Identifier found in this file
+- **`values`** - Identifier found in this file
+- **`view_id`** - Identifier found in this file
+- **`visit_stream_node`** - Identifier found in this file
+- **`visit_stream_node_cont_mut`** - Identifier found in this file
+- **`vnode_count`** - Identifier found in this file
+#### W
+
+- **`WaitVersion`** - Identifier found in this file
+- **`WithOptionsSecResolved`** - Identifier found in this file
+- **`wait`** - Identifier found in this file
+- **`wait_streaming_job_finished`** - Identifier found in this file
+- **`will`** - Identifier found in this file
+- **`with_context`** - Identifier found in this file
+- **`with_downstreams`** - Identifier found in this file
+- **`with_upstreams`** - Identifier found in this file
+- **`with_upstreams_and_downstreams`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

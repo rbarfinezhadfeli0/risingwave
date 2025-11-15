@@ -1,0 +1,314 @@
+# Documentation: jsonb_access.rs
+
+## File Metadata
+- **Path:** `src/expr/impl/src/scalar/jsonb_access.rs`
+- **Type:** .rs
+- **Size:** 5600 characters, 220 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use std::fmt::Write;
+
+use risingwave_common::row::Row;
+use risingwave_common::types::JsonbRef;
+use risingwave_expr::function;
+
+/// Extracts JSON object field with the given key.
+///
+/// `jsonb -> text → jsonb`
+///
+/// # Examples
+///
+/// ```slt
+/// query T
+/// select '{"a": {"b":"foo"}}'::jsonb -> 'a';
+/// ----
+/// {"b": "foo"}
+/// ```
+#[function("jsonb_access(jsonb, varchar) -> jsonb")]
+pub fn jsonb_object_field<'a>(v: JsonbRef<'a>, p: &str) -> Option<JsonbRef<'a>> {
+    v.access_object_field(p)
+}
+
+/// Extracts n'th element of JSON array (array elements are indexed from zero,
+/// but negative integers count from the end).
+///
+/// `jsonb -> integer → jsonb`
+///
+/// # Examples
+///
+/// ```slt
+/// query T
+/// select '[{"a":"foo"},{"b":"bar"},{"c":"baz"}]'::jsonb -> 2;
+/// ----
+/// {"c": "baz"}
+///
+/// query T
+/// select '[{"a":"foo"},{"b":"bar"},{"c":"baz"}]'::jsonb -> -3;
+/// ----
+/// {"a": "foo"}
+/// ```
+#[function("jsonb_access(jsonb, int4) -> jsonb")]
+pub fn jsonb_array_element(v: JsonbRef<'_>, p: i32) -> Option<JsonbRef<'_>> {
+    let idx = if p < 0 {
+        let Ok(len) = v.array_len() else {
+            return None;
+        };
+        if ((-p) as usize) > len {
+            return None;
+        } else {
+            len - ((-p) as usize)
+        }
+    } else {
+        p as usize
+    };
+    v.access_array_element(idx)
+}
+
+/// Extracts JSON sub-object at the specified path, where path elements can be either field keys or array indexes.
+///
+/// - `jsonb #> text[] → jsonb`
+/// - `jsonb_extract_path ( from_json jsonb, VARIADIC path_elems text[] ) → jsonb`
+///
+/// # Examples
+///
+/// ```slt
+/// query T
+/// select '{"a": {"b": ["foo","bar"]}}'::jsonb #> '{a,b,1}'::text[];
+/// ----
+/// "bar"
+///
+/// query T
+/// select '{"a": {"b": ["foo","bar"]}}'::jsonb #> '{a,b,null}'::text[];
+/// ----
+/// NULL
+///
+/// query T
+/// select jsonb_extract_path('{"a": {"b": ["foo","bar"]}}', 'a', 'b', '1');
+/// ----
+/// "bar"
+///
+/// query T
+/// select jsonb_extract_path('{"a": {"b": ["foo","bar"]}}', variadic array['a', 'b', '1']);
+/// ----
+/// "bar"
+/// ```
+#[function("jsonb_extract_path(jsonb, variadic varchar[]) -> jsonb")]
+pub fn jsonb_extract_path(v: JsonbRef<'_>, path: impl Row) -> Option<JsonbRef<'_>> {
+    let mut jsonb = v;
+    for key in path.iter() {
+        // return null if any element is null
+        let key = key?.into_utf8();
+        if jsonb.is_array() {
+            // return null if the key is not an integer
+            let idx = key.parse().ok()?;
+            jsonb = jsonb_array_element(jsonb, idx)?;
+        } else if jsonb.is_object() {
+            jsonb = jsonb_object_field(jsonb, key)?;
+        } else {
+            return None;
+        }
+    }
+    Some(jsonb)
+}
+
+/// Extracts JSON object field with the given key, as text.
+///
+/// `jsonb ->> text → text`
+///
+/// # Examples
+///
+/// ```slt
+/// query T
+/// select '{"a":1,"b":2}'::jsonb ->> 'b';
+/// ----
+/// 2
+///
+/// query T
+/// select '{"a":1,"b":null}'::jsonb ->> 'b';
+/// ----
+/// NULL
+/// ```
+#[function("jsonb_access_str(jsonb, varchar) -> varchar")]
+pub fn jsonb_object_field_str(v: JsonbRef<'_>, p: &str, writer: &mut impl Write) -> Option<()> {
+    let jsonb = jsonb_object_field(v, p)?;
+    if jsonb.is_jsonb_null() {
+        return None;
+    }
+    jsonb.force_str(writer).unwrap();
+    Some(())
+}
+
+/// Extracts n'th element of JSON array, as text.
+///
+/// `jsonb ->> integer → text`
+///
+/// # Examples
+///
+/// ```slt
+/// query T
+/// select '[1,2,3]'::jsonb ->> 2;
+/// ----
+/// 3
+///
+/// query T
+/// select '[1,2,null]'::jsonb ->> 2;
+/// ----
+/// NULL
+/// ```
+#[function("jsonb_access_str(jsonb, int4) -> varchar")]
+pub fn jsonb_array_element_str(v: JsonbRef<'_>, p: i32, writer: &mut impl Write) -> Option<()> {
+    let jsonb = jsonb_array_element(v, p)?;
+    if jsonb.is_jsonb_null() {
+        return None;
+    }
+    jsonb.force_str(writer).unwrap();
+    Some(())
+}
+
+/// Extracts JSON sub-object at the specified path as text.
+///
+/// - `jsonb #>> text[] → text`
+/// - `jsonb_extract_path_text ( from_json jsonb, VARIADIC path_elems text[] ) → text`
+///
+/// # Examples
+///
+/// ```slt
+/// query T
+/// select '{"a": {"b": ["foo","bar"]}}'::jsonb #>> '{a,b,1}'::text[];
+/// ----
+/// bar
+///
+/// query T
+/// select '{"a": {"b": ["foo",null]}}'::jsonb #>> '{a,b,1}'::text[];
+/// ----
+/// NULL
+///
+/// query T
+/// select '{"a": {"b": ["foo","bar"]}}'::jsonb #>> '{a,b,null}'::text[];
+/// ----
+/// NULL
+///
+/// query T
+/// select jsonb_extract_path_text('{"a": {"b": ["foo","bar"]}}', 'a', 'b', '1');
+/// ----
+/// bar
+///
+/// query T
+/// select jsonb_extract_path_text('{"a": {"b": ["foo","bar"]}}', variadic array['a', 'b', '1']);
+/// ----
+/// bar
+/// ```
+#[function("jsonb_extract_path_text(jsonb, variadic varchar[]) -> varchar")]
+pub fn jsonb_extract_path_text(
+    v: JsonbRef<'_>,
+    path: impl Row,
+    writer: &mut impl Write,
+) -> Option<()> {
+    let jsonb = jsonb_extract_path(v, path)?;
+    if jsonb.is_jsonb_null() {
+        return None;
+    }
+    jsonb.force_str(writer).unwrap();
+    Some(())
+}
+
+```
+
+## High-Level Overview
+
+This file (`jsonb_access.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 220
+- Total characters: 5600
+- Identifiers found: 28
+
+### Extracted Identifiers
+
+The following 28 identifiers were extracted from this file:
+
+- `JsonbRef`
+- `RisingWave`
+- `Some`
+- `access_array_element`
+- `access_object_field`
+- `array`
+- `array_len`
+- `force_str`
+- `from_json`
+- `function`
+- `into_utf8`
+- `is_array`
+- `is_jsonb_null`
+- `is_object`
+- `iter`
+- `jsonb_access`
+- `jsonb_access_str`
+- `jsonb_array_element`
+- `jsonb_array_element_str`
+- `jsonb_extract_path`
+- `jsonb_extract_path_text`
+- `jsonb_object_field`
+- `jsonb_object_field_str`
+- `parse`
+- `path_elems`
+- `risingwave_common`
+- `risingwave_expr`
+- `unwrap`
+
+## Code Structure
+
+### Functions/Methods (6 found)
+
+- `jsonb_object_field()`
+- `jsonb_array_element()`
+- `jsonb_extract_path()`
+- `jsonb_object_field_str()`
+- `jsonb_array_element_str()`
+- `jsonb_extract_path_text()`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

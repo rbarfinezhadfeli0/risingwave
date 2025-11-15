@@ -1,0 +1,87 @@
+# Index: rule
+
+## Folder Information
+- **Path:** `src/frontend/src/optimizer/rule`
+- **Files:** 69
+- **Subdirectories:** 2
+
+## Subdirectories
+
+- [batch/](batch/index.md)
+- [stream/](stream/index.md)
+
+## Files
+
+- [add_logstore_rule.rs](add_logstore_rule.rs_docs.md)
+- [agg_call_merge_rule.rs](agg_call_merge_rule.rs_docs.md)
+- [agg_group_by_simplify_rule.rs](agg_group_by_simplify_rule.rs_docs.md)
+- [agg_project_merge_rule.rs](agg_project_merge_rule.rs_docs.md)
+- [always_false_filter_rule.rs](always_false_filter_rule.rs_docs.md)
+- [apply_agg_transpose_rule.rs](apply_agg_transpose_rule.rs_docs.md)
+- [apply_dedup_transpose_rule.rs](apply_dedup_transpose_rule.rs_docs.md)
+- [apply_eliminate_rule.rs](apply_eliminate_rule.rs_docs.md)
+- [apply_expand_transpose_rule.rs](apply_expand_transpose_rule.rs_docs.md)
+- [apply_filter_transpose_rule.rs](apply_filter_transpose_rule.rs_docs.md)
+- [apply_hop_window_transpose_rule.rs](apply_hop_window_transpose_rule.rs_docs.md)
+- [apply_join_transpose_rule.rs](apply_join_transpose_rule.rs_docs.md)
+- [apply_limit_transpose_rule.rs](apply_limit_transpose_rule.rs_docs.md)
+- [apply_offset_rewriter.rs](apply_offset_rewriter.rs_docs.md)
+- [apply_over_window_transpose_rule.rs](apply_over_window_transpose_rule.rs_docs.md)
+- [apply_project_set_transpose_rule.rs](apply_project_set_transpose_rule.rs_docs.md)
+- [apply_project_transpose_rule.rs](apply_project_transpose_rule.rs_docs.md)
+- [apply_share_eliminate_rule.rs](apply_share_eliminate_rule.rs_docs.md)
+- [apply_to_join_rule.rs](apply_to_join_rule.rs_docs.md)
+- [apply_topn_transpose_rule.rs](apply_topn_transpose_rule.rs_docs.md)
+- [apply_union_transpose_rule.rs](apply_union_transpose_rule.rs_docs.md)
+- [common_sub_expr_extract_rule.rs](common_sub_expr_extract_rule.rs_docs.md)
+- [cross_join_eliminate_rule.rs](cross_join_eliminate_rule.rs_docs.md)
+- [dag_to_tree_rule.rs](dag_to_tree_rule.rs_docs.md)
+- [distinct_agg_rule.rs](distinct_agg_rule.rs_docs.md)
+- [empty_agg_remove_rule.rs](empty_agg_remove_rule.rs_docs.md)
+- [except_merge_rule.rs](except_merge_rule.rs_docs.md)
+- [except_to_anti_join_rule.rs](except_to_anti_join_rule.rs_docs.md)
+- [expand_to_project_rule.rs](expand_to_project_rule.rs_docs.md)
+- [grouping_sets_to_expand_rule.rs](grouping_sets_to_expand_rule.rs_docs.md)
+- [index_delta_join_rule.rs](index_delta_join_rule.rs_docs.md)
+- [index_selection_rule.rs](index_selection_rule.rs_docs.md)
+- [intersect_merge_rule.rs](intersect_merge_rule.rs_docs.md)
+- [intersect_to_semi_join_rule.rs](intersect_to_semi_join_rule.rs_docs.md)
+- [join_commute_rule.rs](join_commute_rule.rs_docs.md)
+- [join_project_transpose_rule.rs](join_project_transpose_rule.rs_docs.md)
+- [left_deep_tree_join_ordering_rule.rs](left_deep_tree_join_ordering_rule.rs_docs.md)
+- [limit_push_down_rule.rs](limit_push_down_rule.rs_docs.md)
+- [logical_filter_expression_simplify_rule.rs](logical_filter_expression_simplify_rule.rs_docs.md)
+- [max_one_row_eliminate_rule.rs](max_one_row_eliminate_rule.rs_docs.md)
+- [merge_multijoin_rule.rs](merge_multijoin_rule.rs_docs.md)
+- [min_max_on_index_rule.rs](min_max_on_index_rule.rs_docs.md)
+- [mod.rs](mod.rs_docs.md)
+- [over_window_merge_rule.rs](over_window_merge_rule.rs_docs.md)
+- [over_window_split_rule.rs](over_window_split_rule.rs_docs.md)
+- [over_window_to_agg_and_join_rule.rs](over_window_to_agg_and_join_rule.rs_docs.md)
+- [over_window_to_topn_rule.rs](over_window_to_topn_rule.rs_docs.md)
+- [project_eliminate_rule.rs](project_eliminate_rule.rs_docs.md)
+- [project_join_merge_rule.rs](project_join_merge_rule.rs_docs.md)
+- [project_join_separate_rule.rs](project_join_separate_rule.rs_docs.md)
+- [project_merge_rule.rs](project_merge_rule.rs_docs.md)
+- [pull_up_correlated_predicate_agg_rule.rs](pull_up_correlated_predicate_agg_rule.rs_docs.md)
+- [pull_up_correlated_predicate_rule.rs](pull_up_correlated_predicate_rule.rs_docs.md)
+- [pull_up_hop_rule.rs](pull_up_hop_rule.rs_docs.md)
+- [push_calculation_of_join_rule.rs](push_calculation_of_join_rule.rs_docs.md)
+- [rewrite_like_expr_rule.rs](rewrite_like_expr_rule.rs_docs.md)
+- [source_to_iceberg_scan_rule.rs](source_to_iceberg_scan_rule.rs_docs.md)
+- [source_to_kafka_scan_rule.rs](source_to_kafka_scan_rule.rs_docs.md)
+- [table_function_to_file_scan_rule.rs](table_function_to_file_scan_rule.rs_docs.md)
+- [table_function_to_mysql_query_rule.rs](table_function_to_mysql_query_rule.rs_docs.md)
+- [table_function_to_postgres_query_rule.rs](table_function_to_postgres_query_rule.rs_docs.md)
+- [table_function_to_project_set_rule.rs](table_function_to_project_set_rule.rs_docs.md)
+- [top_n_on_index_rule.rs](top_n_on_index_rule.rs_docs.md)
+- [translate_apply_rule.rs](translate_apply_rule.rs_docs.md)
+- [trivial_project_to_values_rule.rs](trivial_project_to_values_rule.rs_docs.md)
+- [union_input_values_merge_rule.rs](union_input_values_merge_rule.rs_docs.md)
+- [union_merge_rule.rs](union_merge_rule.rs_docs.md)
+- [union_to_distinct_rule.rs](union_to_distinct_rule.rs_docs.md)
+- [values_extract_project_rule.rs](values_extract_project_rule.rs_docs.md)
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

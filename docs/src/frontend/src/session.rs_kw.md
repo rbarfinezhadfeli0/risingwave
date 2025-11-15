@@ -1,0 +1,623 @@
+# Keywords: session.rs
+
+## File
+- **Path:** `src/frontend/src/session.rs`
+
+## Extracted Keywords
+
+This file contains 560 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AclMode`** - Identifier found in this file
+- **`ActorCount`** - Identifier found in this file
+- **`ActorCountPerParallelism`** - Identifier found in this file
+- **`AddWorkerNode`** - Identifier found in this file
+- **`AddWorkerNodeProperty`** - Identifier found in this file
+- **`AddressRef`** - Identifier found in this file
+- **`AuthContext`** - Identifier found in this file
+- **`abort_jobs`** - Identifier found in this file
+- **`acquire`** - Identifier found in this file
+- **`activate`** - Identifier found in this file
+- **`active_sessions`** - Identifier found in this file
+- **`add_service`** - Identifier found in this file
+- **`advertise_addr`** - Identifier found in this file
+- **`and_then`** - Identifier found in this file
+- **`arg_types`** - Identifier found in this file
+- **`as_deref`** - Identifier found in this file
+- **`as_millis`** - Identifier found in this file
+- **`as_ref`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+- **`auth_context`** - Identifier found in this file
+- **`auth_info`** - Identifier found in this file
+#### B
+
+- **`BackgroundShutdownRuntime`** - Identifier found in this file
+- **`BatchConfig`** - Identifier found in this file
+- **`BatchSpillMetrics`** - Identifier found in this file
+- **`BoundStatement`** - Identifier found in this file
+- **`BoxedError`** - Identifier found in this file
+- **`batch_config`** - Identifier found in this file
+- **`batch_exchange_connection_pool_size`** - Identifier found in this file
+- **`batch_memory`** - Identifier found in this file
+- **`batch_memory_limit`** - Identifier found in this file
+- **`batch_total_mem`** - Identifier found in this file
+- **`bind`** - Identifier found in this file
+- **`boot_metrics_service`** - Identifier found in this file
+- **`bound_result`** - Identifier found in this file
+- **`build`** - Identifier found in this file
+- **`builder`** - Identifier found in this file
+- **`bypass_cluster_limits`** - Identifier found in this file
+#### C
+
+- **`Catalog`** - Identifier found in this file
+- **`CatalogError`** - Identifier found in this file
+- **`CatalogReader`** - Identifier found in this file
+- **`CatalogWriter`** - Identifier found in this file
+- **`CatalogWriterImpl`** - Identifier found in this file
+- **`CheckRelationError`** - Identifier found in this file
+- **`ClearText`** - Identifier found in this file
+- **`ClusterLimit`** - Identifier found in this file
+- **`ComputeClientPool`** - Identifier found in this file
+- **`ComputeClientPoolRef`** - Identifier found in this file
+- **`ConfigReporter`** - Identifier found in this file
+- **`ConnectionCatalog`** - Identifier found in this file
+- **`ConnectionId`** - Identifier found in this file
+- **`CursorManager`** - Identifier found in this file
+- **`CursorMetrics`** - Identifier found in this file
+- **`can_login`** - Identifier found in this file
+- **`cancel`** - Identifier found in this file
+- **`cancel_creating_jobs_in_session`** - Identifier found in this file
+- **`cancel_current_creating_job`** - Identifier found in this file
+- **`cancel_current_query`** - Identifier found in this file
+- **`cancel_queries_in_session`** - Identifier found in this file
+- **`catalog_reader`** - Identifier found in this file
+- **`catalog_service`** - Identifier found in this file
+- **`catalog_updated_rx`** - Identifier found in this file
+- **`catalog_updated_tx`** - Identifier found in this file
+- **`catalog_writer`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`channel`** - Identifier found in this file
+- **`check`** - Identifier found in this file
+- **`check_cluster_limits`** - Identifier found in this file
+- **`check_connection_name_duplicated`** - Identifier found in this file
+- **`check_function_name_duplicated`** - Identifier found in this file
+- **`check_idle_in_transaction_timeout`** - Identifier found in this file
+- **`check_idle_txn_interval`** - Identifier found in this file
+- **`check_privileges`** - Identifier found in this file
+- **`check_relation_name_duplicated`** - Identifier found in this file
+- **`check_schema_writable`** - Identifier found in this file
+- **`check_secret_name_duplicated`** - Identifier found in this file
+- **`clean_spill_directory`** - Identifier found in this file
+- **`clear`** - Identifier found in this file
+- **`clear_cancel_query_flag`** - Identifier found in this file
+- **`client_pool`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`cluster_id`** - Identifier found in this file
+- **`cluster_limit`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`compute_client_config`** - Identifier found in this file
+- **`compute_client_pool`** - Identifier found in this file
+- **`compute_runtime`** - Identifier found in this file
+- **`config`** - Identifier found in this file
+- **`config_map`** - Identifier found in this file
+- **`config_path`** - Identifier found in this file
+- **`connect`** - Identifier found in this file
+- **`connect_inner`** - Identifier found in this file
+- **`connection_catalog`** - Identifier found in this file
+- **`connection_name`** - Identifier found in this file
+- **`convert`** - Identifier found in this file
+- **`create_dummy_session`** - Identifier found in this file
+- **`create_source`** - Identifier found in this file
+- **`create_temporary_source`** - Identifier found in this file
+- **`creating_streaming_job_tracker`** - Identifier found in this file
+- **`creating_streaming_tracker`** - Identifier found in this file
+- **`current_query_cancel_flag`** - Identifier found in this file
+- **`cursor_manager`** - Identifier found in this file
+- **`cursor_metrics`** - Identifier found in this file
+#### D
+
+- **`DataType`** - Identifier found in this file
+- **`DatabaseId`** - Identifier found in this file
+- **`DistributedQueryMetrics`** - Identifier found in this file
+- **`Duplicated`** - Identifier found in this file
+- **`database`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+- **`database_name`** - Identifier found in this file
+- **`db_id`** - Identifier found in this file
+- **`db_name`** - Identifier found in this file
+- **`dead_code`** - Identifier found in this file
+- **`debug_assertions`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`delete_session`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`describe_portal`** - Identifier found in this file
+- **`describe_statement`** - Identifier found in this file
+- **`distributed_query_limit`** - Identifier found in this file
+- **`downgrade`** - Identifier found in this file
+- **`drop`** - Identifier found in this file
+- **`drop_source`** - Identifier found in this file
+- **`drop_temporary_source`** - Identifier found in this file
+- **`dummy_addr`** - Identifier found in this file
+- **`duplicated`** - Identifier found in this file
+#### E
+
+- **`EncryptionType`** - Identifier found in this file
+- **`Err`** - Identifier found in this file
+- **`ErrorCode`** - Identifier found in this file
+- **`ErrorKind`** - Identifier found in this file
+- **`ExecContext`** - Identifier found in this file
+- **`ExecContextGuard`** - Identifier found in this file
+- **`Explicit`** - Identifier found in this file
+- **`elapse_since_last_idle_instant`** - Identifier found in this file
+- **`elapse_since_running_sql`** - Identifier found in this file
+- **`elapsed`** - Identifier found in this file
+- **`empty_result`** - Identifier found in this file
+- **`enable_all`** - Identifier found in this file
+- **`enable_barrier_read`** - Identifier found in this file
+- **`enable_spill`** - Identifier found in this file
+- **`encrypted_password`** - Identifier found in this file
+- **`encrypted_value`** - Identifier found in this file
+- **`encryption_type`** - Identifier found in this file
+- **`end_session`** - Identifier found in this file
+- **`env`** - Identifier found in this file
+- **`error`** - Identifier found in this file
+- **`exceed_hard_limit`** - Identifier found in this file
+- **`exceed_soft_limit`** - Identifier found in this file
+- **`exec_context`** - Identifier found in this file
+- **`execute`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+- **`extended_handle`** - Identifier found in this file
+#### F
+
+- **`FetchCursor`** - Identifier found in this file
+- **`FormatIterator`** - Identifier found in this file
+- **`FrontendClientPool`** - Identifier found in this file
+- **`FrontendClientPoolRef`** - Identifier found in this file
+- **`FrontendConfig`** - Identifier found in this file
+- **`FrontendEnv`** - Identifier found in this file
+- **`FrontendMetaClient`** - Identifier found in this file
+- **`FrontendMetaClientImpl`** - Identifier found in this file
+- **`FrontendMetrics`** - Identifier found in this file
+- **`FrontendObserverNode`** - Identifier found in this file
+- **`FrontendOpts`** - Identifier found in this file
+- **`FrontendServiceImpl`** - Identifier found in this file
+- **`FrontendServiceServer`** - Identifier found in this file
+- **`FrontendTelemetryCreator`** - Identifier found in this file
+- **`fetch_add`** - Identifier found in this file
+- **`fill_bytes`** - Identifier found in this file
+- **`first_valid_schema`** - Identifier found in this file
+- **`flag_guard`** - Identifier found in this file
+- **`for_each`** - Identifier found in this file
+- **`for_test`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`from_millis`** - Identifier found in this file
+- **`from_secs`** - Identifier found in this file
+- **`frontend_address`** - Identifier found in this file
+- **`frontend_client_config`** - Identifier found in this file
+- **`frontend_client_pool`** - Identifier found in this file
+- **`frontend_compute_runtime_worker_threads`** - Identifier found in this file
+- **`frontend_config`** - Identifier found in this file
+- **`frontend_meta_client`** - Identifier found in this file
+- **`frontend_metrics`** - Identifier found in this file
+- **`frontend_observer_node`** - Identifier found in this file
+- **`frontend_rpc_addr`** - Identifier found in this file
+- **`frontend_rpc_listener_addr`** - Identifier found in this file
+- **`frontend_service`** - Identifier found in this file
+- **`frontend_service_server`** - Identifier found in this file
+- **`frontend_srv`** - Identifier found in this file
+- **`frontend_total_memory_bytes`** - Identifier found in this file
+- **`full_name`** - Identifier found in this file
+- **`function_name`** - Identifier found in this file
+#### G
+
+- **`gen_message`** - Identifier found in this file
+- **`get`** - Identifier found in this file
+- **`get_any_table_by_id`** - Identifier found in this file
+- **`get_cluster_limits`** - Identifier found in this file
+- **`get_connection_by_name`** - Identifier found in this file
+- **`get_created_table_by_name`** - Identifier found in this file
+- **`get_cursor_manager`** - Identifier found in this file
+- **`get_database_and_schema_id_for_create`** - Identifier found in this file
+- **`get_database_by_id`** - Identifier found in this file
+- **`get_database_by_name`** - Identifier found in this file
+- **`get_function_by_name_args`** - Identifier found in this file
+- **`get_schema_by_id`** - Identifier found in this file
+- **`get_schema_by_name`** - Identifier found in this file
+- **`get_secret_by_name`** - Identifier found in this file
+- **`get_source`** - Identifier found in this file
+- **`get_subscription_by_name`** - Identifier found in this file
+- **`get_subscription_by_schema_id_name`** - Identifier found in this file
+- **`get_table_by_id`** - Identifier found in this file
+- **`get_table_by_name`** - Identifier found in this file
+- **`get_temporary_source`** - Identifier found in this file
+- **`get_user_by_name`** - Identifier found in this file
+- **`get_user_name_by_id`** - Identifier found in this file
+- **`grant_privilege`** - Identifier found in this file
+#### H
+
+- **`HashMap`** - Identifier found in this file
+- **`HealthServer`** - Identifier found in this file
+- **`HealthServiceImpl`** - Identifier found in this file
+- **`HeapProfiler`** - Identifier found in this file
+- **`HostAddr`** - Identifier found in this file
+- **`HummockSnapshotManager`** - Identifier found in this file
+- **`HummockSnapshotManagerRef`** - Identifier found in this file
+- **`handle`** - Identifier found in this file
+- **`handle_bind`** - Identifier found in this file
+- **`handle_execute`** - Identifier found in this file
+- **`handle_parse`** - Identifier found in this file
+- **`hard_limit`** - Identifier found in this file
+- **`has_privilege`** - Identifier found in this file
+- **`health_server`** - Identifier found in this file
+- **`health_service`** - Identifier found in this file
+- **`health_srv`** - Identifier found in this file
+- **`heap_profiler`** - Identifier found in this file
+- **`heap_profiling`** - Identifier found in this file
+- **`heartbeat_interval_ms`** - Identifier found in this file
+- **`heartbeat_join_handle`** - Identifier found in this file
+- **`heartbeat_shutdown_sender`** - Identifier found in this file
+- **`hummock_snapshot_manager`** - Identifier found in this file
+#### I
+
+- **`IdleInTxnTimeout`** - Identifier found in this file
+- **`Implicit`** - Identifier found in this file
+- **`InTransaction`** - Identifier found in this file
+- **`InvalidInput`** - Identifier found in this file
+- **`IpAddr`** - Identifier found in this file
+- **`ItemNotFound`** - Identifier found in this file
+- **`idle_in_transaction_session_timeout`** - Identifier found in this file
+- **`if_not_exists`** - Identifier found in this file
+- **`infer`** - Identifier found in this file
+- **`infer_describe`** - Identifier found in this file
+- **`infer_show_create_object`** - Identifier found in this file
+- **`infer_show_object`** - Identifier found in this file
+- **`infer_show_variable`** - Identifier found in this file
+- **`init`** - Identifier found in this file
+- **`init_exec_context`** - Identifier found in this file
+- **`insert`** - Identifier found in this file
+- **`insert_session`** - Identifier found in this file
+- **`internal_rpc_host_addr`** - Identifier found in this file
+- **`interval`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`is_barrier_read`** - Identifier found in this file
+- **`is_creating`** - Identifier found in this file
+- **`is_creating_str`** - Identifier found in this file
+- **`is_empty`** - Identifier found in this file
+- **`is_none`** - Identifier found in this file
+- **`is_some`** - Identifier found in this file
+- **`is_super`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+- **`iter_mut`** - Identifier found in this file
+- **`iter_util`** - Identifier found in this file
+#### J
+
+- **`JoinHandle`** - Identifier found in this file
+- **`jobs`** - Identifier found in this file
+- **`join`** - Identifier found in this file
+- **`join_handle`** - Identifier found in this file
+- **`join_handles`** - Identifier found in this file
+#### K
+
+- **`keys`** - Identifier found in this file
+#### L
+
+- **`Left`** - Identifier found in this file
+- **`LocalSecretManager`** - Identifier found in this file
+- **`LocalSystemParamsManager`** - Identifier found in this file
+- **`LocalSystemParamsManagerRef`** - Identifier found in this file
+- **`last_idle_instant`** - Identifier found in this file
+- **`last_instant`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`let`** - Identifier found in this file
+- **`limit_type`** - Identifier found in this file
+- **`list_change_log_epochs`** - Identifier found in this file
+- **`listen_addr`** - Identifier found in this file
+- **`load_config`** - Identifier found in this file
+- **`local_manager`** - Identifier found in this file
+- **`lock`** - Identifier found in this file
+#### M
+
+- **`MemoryContext`** - Identifier found in this file
+- **`MetaClient`** - Identifier found in this file
+- **`MetaConfig`** - Identifier found in this file
+- **`MetricLevel`** - Identifier found in this file
+- **`MetricsManager`** - Identifier found in this file
+- **`MissedTickBehavior`** - Identifier found in this file
+- **`MockCatalogWriter`** - Identifier found in this file
+- **`MockFrontendMetaClient`** - Identifier found in this file
+- **`MockUserInfoWriter`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+- **`max_batch_queries_per_frontend_node`** - Identifier found in this file
+- **`max_count`** - Identifier found in this file
+- **`md5_hash_with_salt`** - Identifier found in this file
+- **`mem_context`** - Identifier found in this file
+- **`meta_addr`** - Identifier found in this file
+- **`meta_client`** - Identifier found in this file
+- **`meta_client_ref`** - Identifier found in this file
+- **`meta_config`** - Identifier found in this file
+- **`metrics_level`** - Identifier found in this file
+- **`min_epoch`** - Identifier found in this file
+- **`mock`** - Identifier found in this file
+- **`mut`** - Identifier found in this file
+#### N
+
+- **`name`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_multi_thread`** - Identifier found in this file
+- **`new_with_meta_client`** - Identifier found in this file
+- **`next_notice`** - Identifier found in this file
+- **`none`** - Identifier found in this file
+- **`not`** - Identifier found in this file
+- **`notice`** - Identifier found in this file
+- **`notice_rx`** - Identifier found in this file
+- **`notice_to_user`** - Identifier found in this file
+- **`notice_tx`** - Identifier found in this file
+- **`now`** - Identifier found in this file
+#### O
+
+- **`OAuth`** - Identifier found in this file
+- **`ObjectCheckItem`** - Identifier found in this file
+- **`ObjectName`** - Identifier found in this file
+- **`ObserverManager`** - Identifier found in this file
+- **`OnceLock`** - Identifier found in this file
+- **`OwnedByUserCatalog`** - Identifier found in this file
+- **`observer_join_handle`** - Identifier found in this file
+- **`observer_manager`** - Identifier found in this file
+- **`ok_or_else`** - Identifier found in this file
+- **`only`** - Identifier found in this file
+- **`output_fields`** - Identifier found in this file
+- **`owner`** - Identifier found in this file
+#### P
+
+- **`PermissionDenied`** - Identifier found in this file
+- **`PgFieldDescriptor`** - Identifier found in this file
+- **`PgResponse`** - Identifier found in this file
+- **`PgResponseStream`** - Identifier found in this file
+- **`Portal`** - Identifier found in this file
+- **`PrepareStatement`** - Identifier found in this file
+- **`Prepared`** - Identifier found in this file
+- **`PreparedStatement`** - Identifier found in this file
+- **`ProtocolError`** - Identifier found in this file
+- **`PsqlError`** - Identifier found in this file
+- **`PsqlResult`** - Identifier found in this file
+- **`PureStatement`** - Identifier found in this file
+- **`param_formats`** - Identifier found in this file
+- **`param_types`** - Identifier found in this file
+- **`params_types`** - Identifier found in this file
+- **`parking_lot`** - Identifier found in this file
+- **`parse`** - Identifier found in this file
+- **`parse_sql`** - Identifier found in this file
+- **`peer_addr`** - Identifier found in this file
+- **`pg_field_descriptor`** - Identifier found in this file
+- **`pg_message`** - Identifier found in this file
+- **`pg_response`** - Identifier found in this file
+- **`pg_server`** - Identifier found in this file
+- **`poll_fn`** - Identifier found in this file
+- **`poll_recv`** - Identifier found in this file
+- **`prepare_statement`** - Identifier found in this file
+- **`pretty_bytes`** - Identifier found in this file
+- **`process_id`** - Identifier found in this file
+- **`prometheus_listener_addr`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### Q
+
+- **`Query`** - Identifier found in this file
+- **`QueryManager`** - Identifier found in this file
+- **`queries`** - Identifier found in this file
+- **`query_manager`** - Identifier found in this file
+#### R
+
+- **`Resolve`** - Identifier found in this file
+- **`ResolveQualifiedNameError`** - Identifier found in this file
+- **`Right`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`RngCore`** - Identifier found in this file
+- **`RwError`** - Identifier found in this file
+- **`RwLock`** - Identifier found in this file
+- **`RwLockReadGuard`** - Identifier found in this file
+- **`RwPgResponse`** - Identifier found in this file
+- **`read`** - Identifier found in this file
+- **`read_guard`** - Identifier found in this file
+- **`read_recursive`** - Identifier found in this file
+- **`real_value`** - Identifier found in this file
+- **`register_new`** - Identifier found in this file
+- **`relation_name`** - Identifier found in this file
+- **`remove`** - Identifier found in this file
+- **`reset`** - Identifier found in this file
+- **`reset_cancel_query_flag`** - Identifier found in this file
+- **`reset_config`** - Identifier found in this file
+- **`resolve_schema_qualified_name`** - Identifier found in this file
+- **`result_formats`** - Identifier found in this file
+- **`risingwave_batch`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_common_heap_profiling`** - Identifier found in this file
+- **`risingwave_common_service`** - Identifier found in this file
+- **`risingwave_connector`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`risingwave_rpc_client`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+- **`rng`** - Identifier found in this file
+- **`root`** - Identifier found in this file
+- **`root_catalog`** - Identifier found in this file
+- **`rpc_addr`** - Identifier found in this file
+- **`run_one_query`** - Identifier found in this file
+- **`run_statement`** - Identifier found in this file
+- **`running_sql`** - Identifier found in this file
+#### S
+
+- **`SchemaId`** - Identifier found in this file
+- **`SchemaPath`** - Identifier found in this file
+- **`SecretCatalog`** - Identifier found in this file
+- **`SecretId`** - Identifier found in this file
+- **`Session`** - Identifier found in this file
+- **`SessionConfig`** - Identifier found in this file
+- **`SessionId`** - Identifier found in this file
+- **`SessionImpl`** - Identifier found in this file
+- **`SessionManager`** - Identifier found in this file
+- **`SessionManagerImpl`** - Identifier found in this file
+- **`SessionMapRef`** - Identifier found in this file
+- **`ShowCreateObject`** - Identifier found in this file
+- **`ShowObjects`** - Identifier found in this file
+- **`ShowTransactionIsolationLevel`** - Identifier found in this file
+- **`ShowVariable`** - Identifier found in this file
+- **`ShutdownSender`** - Identifier found in this file
+- **`ShutdownToken`** - Identifier found in this file
+- **`SocketAddr`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SourceCatalog`** - Identifier found in this file
+- **`SourceMetrics`** - Identifier found in this file
+- **`SpillOp`** - Identifier found in this file
+- **`StatementType`** - Identifier found in this file
+- **`StreamingConfig`** - Identifier found in this file
+- **`StreamingJobTracker`** - Identifier found in this file
+- **`StreamingJobTrackerRef`** - Identifier found in this file
+- **`SubscriptionCatalog`** - Identifier found in this file
+- **`sbc_address`** - Identifier found in this file
+- **`schema_id`** - Identifier found in this file
+- **`schema_name`** - Identifier found in this file
+- **`schema_path`** - Identifier found in this file
+- **`search_path`** - Identifier found in this file
+- **`secret_catalog`** - Identifier found in this file
+- **`secret_id`** - Identifier found in this file
+- **`secret_key`** - Identifier found in this file
+- **`secret_name`** - Identifier found in this file
+- **`send`** - Identifier found in this file
+- **`serve`** - Identifier found in this file
+- **`server_addr`** - Identifier found in this file
+- **`server_address`** - Identifier found in this file
+- **`serverless_backfill_controller_addr`** - Identifier found in this file
+- **`session_config`** - Identifier found in this file
+- **`session_id`** - Identifier found in this file
+- **`session_impl`** - Identifier found in this file
+- **`session_params`** - Identifier found in this file
+- **`session_params_snapshot`** - Identifier found in this file
+- **`sessions_map`** - Identifier found in this file
+- **`set`** - Identifier found in this file
+- **`set_config`** - Identifier found in this file
+- **`set_config_report`** - Identifier found in this file
+- **`set_missed_tick_behavior`** - Identifier found in this file
+- **`set_to_binary`** - Identifier found in this file
+- **`shared_config`** - Identifier found in this file
+- **`show_object`** - Identifier found in this file
+- **`shutdown`** - Identifier found in this file
+- **`shutdown_rx`** - Identifier found in this file
+- **`shutdown_sender`** - Identifier found in this file
+- **`shutdown_senders`** - Identifier found in this file
+- **`shutdown_tx`** - Identifier found in this file
+- **`soft_limit`** - Identifier found in this file
+- **`source_catalog`** - Identifier found in this file
+- **`source_metrics`** - Identifier found in this file
+- **`spawn`** - Identifier found in this file
+- **`spill_metrics`** - Identifier found in this file
+- **`spill_op`** - Identifier found in this file
+- **`sql_str`** - Identifier found in this file
+- **`start`** - Identifier found in this file
+- **`start_heartbeat_loop`** - Identifier found in this file
+- **`statement_timeout`** - Identifier found in this file
+- **`statement_timeout_in_sec`** - Identifier found in this file
+- **`stmt_type`** - Identifier found in this file
+- **`streaming_config`** - Identifier found in this file
+- **`streaming_manager`** - Identifier found in this file
+- **`subscription_catalog`** - Identifier found in this file
+- **`subscription_name`** - Identifier found in this file
+- **`swap_remove`** - Identifier found in this file
+- **`system_param`** - Identifier found in this file
+- **`system_params_manager`** - Identifier found in this file
+- **`system_params_reader`** - Identifier found in this file
+#### T
+
+- **`TODO`** - Identifier found in this file
+- **`TableCatalog`** - Identifier found in this file
+- **`TableId`** - Identifier found in this file
+- **`Tcp`** - Identifier found in this file
+- **`TelemetryManager`** - Identifier found in this file
+- **`TemporarySourceManager`** - Identifier found in this file
+- **`TransactionStatus`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`table_name`** - Identifier found in this file
+- **`take`** - Identifier found in this file
+- **`telemetry_enabled`** - Identifier found in this file
+- **`telemetry_env_enabled`** - Identifier found in this file
+- **`telemetry_manager`** - Identifier found in this file
+- **`temp_secret_file_dir`** - Identifier found in this file
+- **`temporary_source_manager`** - Identifier found in this file
+- **`test_utils`** - Identifier found in this file
+- **`thread_name`** - Identifier found in this file
+- **`tick`** - Identifier found in this file
+- **`to_lowercase`** - Identifier found in this file
+- **`to_oid`** - Identifier found in this file
+- **`to_owned`** - Identifier found in this file
+- **`to_pg_field`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`total_memory`** - Identifier found in this file
+- **`total_memory_bytes`** - Identifier found in this file
+- **`transaction_isolation`** - Identifier found in this file
+- **`transaction_status`** - Identifier found in this file
+- **`try_from`** - Identifier found in this file
+- **`try_unregister`** - Identifier found in this file
+- **`type_len`** - Identifier found in this file
+#### U
+
+- **`UdfConfig`** - Identifier found in this file
+- **`UnboundedReceiver`** - Identifier found in this file
+- **`UnboundedSender`** - Identifier found in this file
+- **`UserAuthenticator`** - Identifier found in this file
+- **`UserId`** - Identifier found in this file
+- **`UserInfoManager`** - Identifier found in this file
+- **`UserInfoReader`** - Identifier found in this file
+- **`UserInfoWriter`** - Identifier found in this file
+- **`UserInfoWriterImpl`** - Identifier found in this file
+- **`udf_config`** - Identifier found in this file
+- **`unbounded_channel`** - Identifier found in this file
+- **`unpin_snapshot`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or_else`** - Identifier found in this file
+- **`update_database`** - Identifier found in this file
+- **`upgrade`** - Identifier found in this file
+- **`user_authentication`** - Identifier found in this file
+- **`user_authenticator`** - Identifier found in this file
+- **`user_id`** - Identifier found in this file
+- **`user_info_manager`** - Identifier found in this file
+- **`user_info_reader`** - Identifier found in this file
+- **`user_info_updated_rx`** - Identifier found in this file
+- **`user_info_updated_tx`** - Identifier found in this file
+- **`user_info_writer`** - Identifier found in this file
+- **`user_manager`** - Identifier found in this file
+- **`user_name`** - Identifier found in this file
+- **`user_reader`** - Identifier found in this file
+- **`user_service`** - Identifier found in this file
+#### V
+
+- **`ValuesStream`** - Identifier found in this file
+- **`VisibilityMode`** - Identifier found in this file
+- **`values`** - Identifier found in this file
+- **`visibility_mode`** - Identifier found in this file
+#### W
+
+- **`WorkerNodeManager`** - Identifier found in this file
+- **`WorkerNodeManagerRef`** - Identifier found in this file
+- **`WorkerType`** - Identifier found in this file
+- **`WriteGuard`** - Identifier found in this file
+- **`worker_id`** - Identifier found in this file
+- **`worker_id_to_actor_count`** - Identifier found in this file
+- **`worker_manager`** - Identifier found in this file
+- **`worker_node`** - Identifier found in this file
+- **`worker_node_manager`** - Identifier found in this file
+- **`worker_node_manager_ref`** - Identifier found in this file
+- **`worker_threads`** - Identifier found in this file
+- **`write`** - Identifier found in this file
+- **`write_guard`** - Identifier found in this file
+#### Z
+
+- **`ZipEqFast`** - Identifier found in this file
+- **`zip_eq_fast`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

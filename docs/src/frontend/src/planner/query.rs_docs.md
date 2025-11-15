@@ -1,0 +1,176 @@
+# Documentation: query.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/planner/query.rs`
+- **Type:** .rs
+- **Size:** 3040 characters, 79 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use fixedbitset::FixedBitSet;
+
+use crate::binder::BoundQuery;
+use crate::error::Result;
+use crate::optimizer::PlanRoot;
+use crate::optimizer::plan_node::{LogicalLimit, LogicalTopN};
+use crate::optimizer::property::{Order, RequiredDist};
+use crate::planner::Planner;
+
+pub const LIMIT_ALL_COUNT: u64 = u64::MAX / 2;
+
+impl Planner {
+    /// Plan a [`BoundQuery`]. Need to bind before planning.
+    ///
+    /// Works for both batch query and streaming query (`CREATE MATERIALIZED VIEW`).
+    pub fn plan_query(&mut self, query: BoundQuery) -> Result<PlanRoot> {
+        let out_names = query.schema().names();
+        let BoundQuery {
+            body,
+            order,
+            limit,
+            offset,
+            with_ties,
+            extra_order_exprs,
+        } = query;
+
+        let extra_order_exprs_len = extra_order_exprs.len();
+        let mut plan = self.plan_set_expr(body, extra_order_exprs, &order)?;
+        let mut order = Order {
+            column_orders: order,
+        };
+
+        if limit.is_some() || offset.is_some() {
+            // Optimize order key if using it for TopN / Limit.
+            // Both are singleton dist, so we can leave dist_key_indices as empty.
+            let func_dep = plan.functional_dependency();
+            order = func_dep.minimize_order_key(order, &[]);
+
+            let limit = limit.unwrap_or(LIMIT_ALL_COUNT);
+
+            let offset = offset.unwrap_or_default();
+            plan = if order.column_orders.is_empty() {
+                // Should be rejected by parser.
+                assert!(!with_ties);
+                // Create a logical limit if with limit/offset but without order-by
+                LogicalLimit::create(plan, limit, offset)
+            } else {
+                // Create a logical top-n if with limit/offset and order-by
+                LogicalTopN::create(plan, limit, offset, order.clone(), with_ties, vec![])?
+            }
+        }
+        let mut out_fields = FixedBitSet::with_capacity(plan.schema().len());
+        out_fields.insert_range(..plan.schema().len() - extra_order_exprs_len);
+        if let Some(field) = plan.schema().fields.first()
+            && field.name == "projected_row_id"
+        {
+            // Do not output projected_row_id hidden column.
+            out_fields.set(0, false);
+        }
+        let root =
+            PlanRoot::new_with_logical_plan(plan, RequiredDist::Any, order, out_fields, out_names);
+        Ok(root)
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`query.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 79
+- Total characters: 3040
+- Identifiers found: 36
+
+### Extracted Identifiers
+
+The following 36 identifiers were extracted from this file:
+
+- `BoundQuery`
+- `FixedBitSet`
+- `LogicalLimit`
+- `PlanRoot`
+- `RequiredDist`
+- `RisingWave`
+- `Some`
+- `clone`
+- `column_orders`
+- `create`
+- `dist_key_indices`
+- `extra_order_exprs`
+- `extra_order_exprs_len`
+- `first`
+- `func_dep`
+- `functional_dependency`
+- `insert_range`
+- `is_empty`
+- `is_some`
+- `len`
+- `minimize_order_key`
+- `names`
+- `new_with_logical_plan`
+- `out_fields`
+- `out_names`
+- `plan_node`
+- `plan_query`
+- `plan_set_expr`
+- `projected_row_id`
+- `query`
+- `schema`
+- `set`
+- `unwrap_or`
+- `unwrap_or_default`
+- `with_capacity`
+- `with_ties`
+
+## Code Structure
+
+### Functions/Methods (1 found)
+
+- `plan_query()`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

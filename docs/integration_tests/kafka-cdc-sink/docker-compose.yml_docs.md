@@ -1,0 +1,214 @@
+# Documentation: docker-compose.yml
+
+## File Metadata
+- **Path:** `integration_tests/kafka-cdc-sink/docker-compose.yml`
+- **Type:** .yml
+- **Size:** 3357 characters, 146 lines
+- **Language:** YML
+
+## Original Source
+
+```yml
+---
+services:
+  risingwave-standalone:
+    extends:
+      file: ../../docker/docker-compose.yml
+      service: risingwave-standalone
+  postgres-0:
+    extends:
+      file: ../../docker/docker-compose.yml
+      service: postgres-0
+  grafana-0:
+    extends:
+      file: ../../docker/docker-compose.yml
+      service: grafana-0
+  minio-0:
+    extends:
+      file: ../../docker/docker-compose.yml
+      service: minio-0
+  prometheus-0:
+    extends:
+      file: ../../docker/docker-compose.yml
+      service: prometheus-0
+  message_queue:
+    extends:
+      file: ../../docker/docker-compose.yml
+      service: message_queue
+
+  postgres:
+    image: postgres
+    environment:
+      - POSTGRES_USER=myuser
+      - POSTGRES_PASSWORD=123456
+      - POSTGRES_DB=mydb
+    ports:
+      - 5432:5432
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready --username=myuser --dbname=mydb" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    command: [ "postgres", "-c", "wal_level=logical" ]
+    restart: always
+    container_name: postgres
+
+  prepare_postgres:
+    image: postgres
+    depends_on:
+      - postgres
+    command:
+      - /bin/sh
+      - -c
+      - "psql postgresql://myuser:123456@postgres:5432/mydb < postgres_prepare.sql"
+    volumes:
+      - "./postgres_prepare.sql:/postgres_prepare.sql"
+    container_name: prepare_postgres
+    restart: on-failure
+
+  mysql:
+    image: mysql
+    ports:
+     - 3306:3306
+    environment:
+     - MYSQL_ROOT_PASSWORD=mysql
+     - MYSQL_USER=myuser
+     - MYSQL_PASSWORD=123456
+     - MYSQL_DATABASE=mydb
+    healthcheck:
+      test: [ "CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p123456" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    container_name: mysql
+
+  flink-jobmanager:
+    image: flink
+    build: ./flink
+    ports:
+      - "8082:8081" # 8081 is used by message_queue
+    command: jobmanager
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: flink-jobmanager
+    container_name: flink-jobmanager
+
+  flink-taskmanager:
+    image: flink
+    build: ./flink
+    depends_on:
+      - flink-jobmanager
+    command: taskmanager
+    scale: 1
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: flink-jobmanager
+        taskmanager.numberOfTaskSlots: 2
+    container_name: flink-taskmanager
+
+  flink-sql-client:
+    image: flink
+    build: ./flink
+    command: bin/sql-client.sh
+    depends_on:
+      - flink-jobmanager
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: flink-jobmanager
+        rest.address: flink-jobmanager
+    container_name: flink-sql-client
+
+  connect:
+    image: debezium/connect:2.4.0.Final
+    build:
+      context: debezium-jdbc
+      args:
+        DEBEZIUM_VERSION: 2.4.0.Final
+    ports:
+     - 8083:8083
+     - 5005:5005
+    links:
+     - message_queue
+    environment:
+     - BOOTSTRAP_SERVERS=message_queue:29092
+     - GROUP_ID=1
+     - CONFIG_STORAGE_TOPIC=my_connect_configs
+     - OFFSET_STORAGE_TOPIC=my_connect_offsets
+     - STATUS_STORAGE_TOPIC=my_source_connect_statuses
+    container_name: connect
+
+volumes:
+  risingwave-standalone:
+    external: false
+  postgres-0:
+    external: false
+  grafana-0:
+    external: false
+  minio-0:
+    external: false
+  prometheus-0:
+    external: false
+  message_queue:
+    external: false
+name: risingwave-compose
+
+```
+
+## High-Level Overview
+
+This file (`docker-compose.yml`) is part of the RisingWave repository.
+
+### YAML Configuration
+
+This is a YAML configuration file. YAML is a human-friendly data serialization standard.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 146
+- Total characters: 3357
+- Identifiers found: 10
+
+### Extracted Identifiers
+
+The following 10 identifiers were extracted from this file:
+
+- `container_name`
+- `depends_on`
+- `message_queue`
+- `my_connect_configs`
+- `my_connect_offsets`
+- `my_source_connect_statuses`
+- `pg_isready`
+- `postgres_prepare`
+- `prepare_postgres`
+- `wal_level`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

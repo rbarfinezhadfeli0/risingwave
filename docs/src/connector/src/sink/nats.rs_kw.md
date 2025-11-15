@@ -1,0 +1,137 @@
+# Keywords: nats.rs
+
+## File
+- **Path:** `src/connector/src/sink/nats.rs`
+
+## Extracted Keywords
+
+This file contains 86 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AsyncTruncateLogSinkerOf`** - Identifier found in this file
+- **`AsyncTruncateSinkWriter`** - Identifier found in this file
+- **`AsyncTruncateSinkWriterExt`** - Identifier found in this file
+- **`add_future`** - Identifier found in this file
+- **`add_future_may_await`** - Identifier found in this file
+- **`async_nats`** - Identifier found in this file
+#### B
+
+- **`build_client`** - Identifier found in this file
+- **`build_context`** - Identifier found in this file
+#### C
+
+- **`Config`** - Identifier found in this file
+- **`ConnectorResult`** - Identifier found in this file
+- **`Coordinator`** - Identifier found in this file
+- **`chunk_to_json`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`connector_common`** - Identifier found in this file
+- **`context`** - Identifier found in this file
+#### D
+
+- **`DateHandlingMode`** - Identifier found in this file
+- **`DeliveryFuture`** - Identifier found in this file
+- **`DeliveryFutureManagerAddFuture`** - Identifier found in this file
+- **`DummySinkCommitCoordinator`** - Identifier found in this file
+- **`dead_code`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`EnforceSecret`** - Identifier found in this file
+- **`Err`** - Identifier found in this file
+- **`Error`** - Identifier found in this file
+- **`ExponentialBackoff`** - Identifier found in this file
+- **`enforce_one`** - Identifier found in this file
+- **`enforce_secret`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+#### F
+
+- **`FromCe`** - Identifier found in this file
+- **`FutureExt`** - Identifier found in this file
+- **`from_btreemap`** - Identifier found in this file
+- **`from_millis`** - Identifier found in this file
+- **`from_value`** - Identifier found in this file
+#### I
+
+- **`IntoFuture`** - Identifier found in this file
+- **`impl`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_future`** - Identifier found in this file
+- **`into_log_sinker`** - Identifier found in this file
+- **`is_append_only`** - Identifier found in this file
+#### J
+
+- **`JsonEncoder`** - Identifier found in this file
+- **`JsonbHandlingMode`** - Identifier found in this file
+- **`json_encoder`** - Identifier found in this file
+#### L
+
+- **`LogSinker`** - Identifier found in this file
+- **`log_store`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+#### N
+
+- **`Nats`** - Identifier found in this file
+- **`NatsCommon`** - Identifier found in this file
+- **`NatsConfig`** - Identifier found in this file
+- **`NatsSink`** - Identifier found in this file
+- **`NatsSinkDeliveryFuture`** - Identifier found in this file
+- **`NatsSinkWriter`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_log_sinker`** - Identifier found in this file
+#### P
+
+- **`prop_iter`** - Identifier found in this file
+- **`publish`** - Identifier found in this file
+- **`publish_ack_future`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+#### S
+
+- **`SinkError`** - Identifier found in this file
+- **`SinkParam`** - Identifier found in this file
+- **`SinkWriterParam`** - Identifier found in this file
+- **`StreamChunk`** - Identifier found in this file
+- **`schema`** - Identifier found in this file
+- **`serde`** - Identifier found in this file
+- **`serde_as`** - Identifier found in this file
+- **`serde_derive`** - Identifier found in this file
+- **`serde_json`** - Identifier found in this file
+- **`serde_with`** - Identifier found in this file
+- **`sink_type`** - Identifier found in this file
+- **`spawn`** - Identifier found in this file
+#### T
+
+- **`TimeHandlingMode`** - Identifier found in this file
+- **`TimestampHandlingMode`** - Identifier found in this file
+- **`TimestamptzHandlingMode`** - Identifier found in this file
+- **`TryFrom`** - Identifier found in this file
+- **`TryFuture`** - Identifier found in this file
+- **`take`** - Identifier found in this file
+- **`to_value`** - Identifier found in this file
+- **`tokio_retry`** - Identifier found in this file
+- **`try_from`** - Identifier found in this file
+#### U
+
+- **`UtcWithoutSuffix`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+#### V
+
+- **`validate`** - Identifier found in this file
+#### W
+
+- **`WithOptions`** - Identifier found in this file
+- **`with_options`** - Identifier found in this file
+- **`write_chunk`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

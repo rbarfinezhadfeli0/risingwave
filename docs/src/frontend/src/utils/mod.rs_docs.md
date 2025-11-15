@@ -1,0 +1,364 @@
+# Documentation: mod.rs
+
+## File Metadata
+- **Path:** `src/frontend/src/utils/mod.rs`
+- **Type:** .rs
+- **Size:** 6576 characters, 216 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+mod pretty_serde;
+pub use pretty_serde::PrettySerde;
+mod column_index_mapping;
+use std::any::Any;
+use std::hash::{Hash, Hasher};
+use std::sync::LazyLock;
+
+pub use column_index_mapping::*;
+mod condition;
+pub mod data_type;
+pub use condition::*;
+mod connected_components;
+pub(crate) use connected_components::*;
+mod stream_graph_formatter;
+pub use stream_graph_formatter::*;
+mod with_options;
+use tokio::runtime::Runtime;
+pub use with_options::*;
+mod rewrite_index;
+pub use rewrite_index::*;
+mod index_set;
+pub use index_set::*;
+pub(crate) mod group_by;
+pub mod overwrite_options;
+pub use group_by::*;
+pub use overwrite_options::*;
+
+use crate::expr::{Expr, ExprImpl, ExprRewriter, InputRef};
+
+pub static FRONTEND_RUNTIME: LazyLock<Runtime> = LazyLock::new(|| {
+    tokio::runtime::Builder::new_multi_thread()
+        .thread_name("rw-frontend")
+        .enable_all()
+        .build()
+        .expect("failed to build frontend runtime")
+});
+
+/// Substitute `InputRef` with corresponding `ExprImpl`.
+pub struct Substitute {
+    pub mapping: Vec<ExprImpl>,
+}
+
+impl ExprRewriter for Substitute {
+    fn rewrite_input_ref(&mut self, input_ref: InputRef) -> ExprImpl {
+        assert_eq!(
+            input_ref.return_type(),
+            self.mapping[input_ref.index()].return_type(),
+            "Type mismatch when substituting {:?} with {:?}",
+            input_ref,
+            self.mapping[input_ref.index()],
+        );
+        self.mapping[input_ref.index()].clone()
+    }
+}
+
+// Traits for easy manipulation of recursive structures
+
+/// A `Layer` is a container with subcomponents of type `Sub`.
+/// We usually use `Layer` to represents one layer of a tree-like structure,
+/// where the subcomponents are the recursive subtrees.
+/// But in general, the subcomponent can be of different type than the `Layer`.
+/// Such structural relation between `Sub` and `Layer`
+/// allows us to lift transformation on `Sub` to that on `Layer.`
+/// A related and even more general notion is `Functor`,
+/// which might also be helpful to define in the future.
+pub trait Layer: Sized {
+    type Sub;
+
+    /// Given a transformation `f : Sub -> Sub`,
+    /// we can derive a transformation on the entire `Layer` by acting `f` on all subcomponents.
+    fn map<F>(self, f: F) -> Self
+    where
+        F: FnMut(Self::Sub) -> Self::Sub;
+
+    /// Given a traversal `f : Sub -> ()`,
+    /// we can derive a traversal on the entire `Layer`
+    /// by sequentially visiting the subcomponents with `f`.
+    fn descent<F>(&self, f: F)
+    where
+        F: FnMut(&Self::Sub);
+}
+
+/// A tree-like structure is a `Layer` where the subcomponents are recursively trees.
+pub trait Tree = Layer<Sub = Self>;
+
+/// Given a tree-like structure `T`,
+/// we usually can specify a transformation `T -> T`
+/// by providing a pre-order transformation `pre : T -> T`
+/// and a post-order transformation `post : T -> T`.
+/// Specifically, the derived transformation `apply : T -> T` first applies `pre`,
+/// then maps itself over the subtrees, and finally applies `post`.
+/// This allows us to obtain a global transformation acting recursively on all levels
+/// by specifying simpler transformations at acts locally.
+pub trait Endo<T: Tree> {
+    fn pre(&mut self, t: T) -> T {
+        t
+    }
+
+    fn post(&mut self, t: T) -> T {
+        t
+    }
+
+    /// The real application function is left undefined.
+    /// If we want the derived transformation
+    /// we can simply call `tree_apply` in the implementation.
+    /// But for more complicated requirements,
+    /// e.g. skipping over certain subtrees, custom logic can be added.
+    fn apply(&mut self, t: T) -> T;
+
+    /// The derived transformation based on `pre` and `post`.
+    fn tree_apply(&mut self, t: T) -> T {
+        let t = self.pre(t).map(|s| self.apply(s));
+        self.post(t)
+    }
+}
+
+/// A similar trait to generate traversal over tree-like structure.
+/// See `Endo` for more details.
+#[allow(unused_variables)]
+pub trait Visit<T: Tree> {
+    fn pre(&mut self, t: &T) {}
+
+    fn post(&mut self, t: &T) {}
+
+    fn visit(&mut self, t: &T);
+
+    fn tree_visit(&mut self, t: &T) {
+        self.pre(t);
+        t.descent(|i| self.visit(i));
+        self.post(t);
+    }
+}
+
+// Workaround object safety rules for Eq and Hash, adopted from
+// https://github.com/bevyengine/bevy/blob/f7fbfaf9c72035e98c6b6cec0c7d26ff9f5b1c82/crates/bevy_utils/src/label.rs
+
+/// An object safe version of [`Eq`]. This trait is automatically implemented
+/// for any `'static` type that implements `Eq`.
+pub trait DynEq: Any {
+    fn as_any(&self) -> &dyn Any;
+    fn dyn_eq(&self, other: &dyn DynEq) -> bool;
+}
+
+impl<T: Any + Eq> DynEq for T {
+    fn as_any(&self) -> &dyn Any {
+        self
+    }
+
+    fn dyn_eq(&self, other: &dyn DynEq) -> bool {
+        let other = other.as_any().downcast_ref::<T>();
+        other.is_some_and(|other| self == other)
+    }
+}
+
+impl PartialEq<dyn DynEq + 'static> for dyn DynEq {
+    fn eq(&self, other: &Self) -> bool {
+        self.dyn_eq(other)
+    }
+}
+
+impl Eq for dyn DynEq {
+    fn assert_receiver_is_total_eq(&self) {}
+}
+
+/// An object safe version of [`Hash`]. This trait is automatically implemented
+/// for any `'static` type that implements `Hash`.
+pub trait DynHash: DynEq {
+    fn as_dyn_eq(&self) -> &dyn DynEq;
+    fn dyn_hash(&self, state: &mut dyn Hasher);
+}
+
+impl<T: DynEq + Hash> DynHash for T {
+    fn as_dyn_eq(&self) -> &dyn DynEq {
+        self
+    }
+
+    fn dyn_hash(&self, mut state: &mut dyn Hasher) {
+        T::hash(self, &mut state);
+        self.type_id().hash(&mut state);
+    }
+}
+
+impl Hash for dyn DynHash {
+    fn hash<H: Hasher>(&self, state: &mut H) {
+        self.dyn_hash(state);
+    }
+}
+
+pub fn ordinal(i: usize) -> String {
+    let s = i.to_string();
+    let suffix = if s.ends_with('1') && !s.ends_with("11") {
+        "st"
+    } else if s.ends_with('2') && !s.ends_with("12") {
+        "nd"
+    } else if s.ends_with('3') && !s.ends_with("13") {
+        "rd"
+    } else {
+        "th"
+    };
+    s + suffix
+}
+
+```
+
+## High-Level Overview
+
+This file (`mod.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 216
+- Total characters: 6576
+- Identifiers found: 64
+
+### Extracted Identifiers
+
+The following 64 identifiers were extracted from this file:
+
+- `DynEq`
+- `DynHash`
+- `Endo`
+- `ExprImpl`
+- `ExprRewriter`
+- `FnMut`
+- `InputRef`
+- `Layer`
+- `LazyLock`
+- `PartialEq`
+- `PrettySerde`
+- `RisingWave`
+- `Sub`
+- `Substitute`
+- `Tree`
+- `Visit`
+- `allow`
+- `apply`
+- `as_any`
+- `as_dyn_eq`
+- `assert_eq`
+- `assert_receiver_is_total_eq`
+- `bevy_utils`
+- `build`
+- `clone`
+- `column_index_mapping`
+- `connected_components`
+- `data_type`
+- `descent`
+- `downcast_ref`
+- `dyn_eq`
+- `dyn_hash`
+- `enable_all`
+- `ends_with`
+- `expect`
+- `group_by`
+- `hash`
+- `index`
+- `index_set`
+- `input_ref`
+- `is_some_and`
+- `map`
+- `new`
+- `new_multi_thread`
+- `ordinal`
+- `overwrite_options`
+- `post`
+- `pre`
+- `pretty_serde`
+- `pub`
+
+_(... and 14 more)_
+
+## Code Structure
+
+### Functions/Methods (23 found)
+
+- `rewrite_input_ref()`
+- `map()`
+- `descent()`
+- `pre()`
+- `post()`
+- `apply()`
+- `tree_apply()`
+- `pre()`
+- `post()`
+- `visit()`
+- `tree_visit()`
+- `as_any()`
+- `dyn_eq()`
+- `as_any()`
+- `dyn_eq()`
+- `eq()`
+- `assert_receiver_is_total_eq()`
+- `as_dyn_eq()`
+- `dyn_hash()`
+- `as_dyn_eq()`
+- `dyn_hash()`
+- `hash()`
+- `ordinal()`
+
+### Types/Classes (10 found)
+
+- `Substitute`
+- `Layer`
+- `Tree`
+- `Endo`
+- `to`
+- `Visit`
+- `is`
+- `DynEq`
+- `is`
+- `DynHash`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

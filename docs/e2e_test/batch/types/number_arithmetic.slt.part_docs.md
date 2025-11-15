@@ -1,0 +1,235 @@
+# Documentation: number_arithmetic.slt.part
+
+## File Metadata
+- **Path:** `e2e_test/batch/types/number_arithmetic.slt.part`
+- **Type:** .part
+- **Size:** 3774 characters, 179 lines
+- **Language:** PART
+
+## Original Source
+
+```part
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int2 + 1::int2) as t(v);
+----
+2 smallint
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int2 + 1::int4) as t(v);
+----
+2 integer
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int2 + 1::int8) as t(v);
+----
+2 bigint
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int2 + 1::decimal) as t(v);
+----
+2 numeric
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int2 + 1::float4) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int2 + 1::float8) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int4 + 1::int2) as t(v);
+----
+2 integer
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int4 + 1::int4) as t(v);
+----
+2 integer
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int4 + 1::int8) as t(v);
+----
+2 bigint
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int4 + 1::decimal) as t(v);
+----
+2 numeric
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int4 + 1::float4) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int4 + 1::float8) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int8 + 1::int2) as t(v);
+----
+2 bigint
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int8 + 1::int4) as t(v);
+----
+2 bigint
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int8 + 1::int8) as t(v);
+----
+2 bigint
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int8 + 1::decimal) as t(v);
+----
+2 numeric
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int8 + 1::float4) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::int8 + 1::float8) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::decimal + 1::int2) as t(v);
+----
+2 numeric
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::decimal + 1::int4) as t(v);
+----
+2 numeric
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::decimal + 1::int8) as t(v);
+----
+2 numeric
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::decimal + 1::decimal) as t(v);
+----
+2 numeric
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::decimal + 1::float4) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::decimal + 1::float8) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float4 + 1::int2) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float4 + 1::int4) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float4 + 1::int8) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float4 + 1::decimal) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float4 + 1::float4) as t(v);
+----
+2 real
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float4 + 1::float8) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float8 + 1::int2) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float8 + 1::int4) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float8 + 1::int8) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float8 + 1::decimal) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float8 + 1::float4) as t(v);
+----
+2 double precision
+
+query TT
+select v::varchar, pg_typeof(v) from (select 1::float8 + 1::float8) as t(v);
+----
+2 double precision
+```
+
+## High-Level Overview
+
+This file (`number_arithmetic.slt.part`) is part of the RisingWave repository.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 179
+- Total characters: 3774
+- Identifiers found: 2
+
+### Extracted Identifiers
+
+The following 2 identifiers were extracted from this file:
+
+- `from`
+- `pg_typeof`
+
+## Code Structure
+
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

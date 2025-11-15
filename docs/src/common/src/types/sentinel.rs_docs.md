@@ -1,0 +1,198 @@
+# Documentation: sentinel.rs
+
+## File Metadata
+- **Path:** `src/common/src/types/sentinel.rs`
+- **Type:** .rs
+- **Size:** 3004 characters, 100 lines
+- **Language:** RS
+
+## Original Source
+
+```rs
+// Copyright 2025 RisingWave Labs
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+use enum_as_inner::EnumAsInner;
+use risingwave_common_estimate_size::EstimateSize;
+
+/// [`Sentinelled<T>`] wraps type `T` to provide smallest (smaller than any normal `T` value) and largest
+/// (larger than ant normal `T` value) sentinel value for `T`.
+///
+/// Sentinel is a very common technique used to simplify tree/list/array algorithms. The main idea is to
+/// insert sentinel node to the beginning or/and the end, so that algorithms don't need to handle complex
+/// edge cases.
+#[derive(Debug, Clone, PartialEq, Eq, EnumAsInner)]
+pub enum Sentinelled<T> {
+    Smallest,
+    Normal(T),
+    Largest,
+}
+
+impl<T> Sentinelled<T> {
+    pub fn as_normal_expect(&self) -> &T {
+        self.as_normal().expect("expect normal key")
+    }
+
+    pub fn is_sentinel(&self) -> bool {
+        matches!(self, Self::Smallest | Self::Largest)
+    }
+
+    pub fn cmp_by(
+        &self,
+        other: &Self,
+        cmp_fn: impl FnOnce(&T, &T) -> std::cmp::Ordering,
+    ) -> std::cmp::Ordering {
+        use Sentinelled::*;
+        match (self, other) {
+            (Smallest, Smallest) => std::cmp::Ordering::Equal,
+            (Smallest, _) => std::cmp::Ordering::Less,
+            (_, Smallest) => std::cmp::Ordering::Greater,
+            (Largest, Largest) => std::cmp::Ordering::Equal,
+            (Largest, _) => std::cmp::Ordering::Greater,
+            (_, Largest) => std::cmp::Ordering::Less,
+            (Normal(a), Normal(b)) => cmp_fn(a, b),
+        }
+    }
+
+    pub fn map<U>(self, map_fn: impl FnOnce(T) -> U) -> Sentinelled<U> {
+        use Sentinelled::*;
+        match self {
+            Smallest => Smallest,
+            Normal(inner) => Normal(map_fn(inner)),
+            Largest => Largest,
+        }
+    }
+}
+
+impl<T> From<T> for Sentinelled<T> {
+    fn from(inner: T) -> Self {
+        Self::Normal(inner)
+    }
+}
+
+impl<T> PartialOrd for Sentinelled<T>
+where
+    T: Ord,
+{
+    fn partial_cmp(&self, other: &Self) -> Option<std::cmp::Ordering> {
+        Some(self.cmp(other))
+    }
+}
+
+impl<T> Ord for Sentinelled<T>
+where
+    T: Ord,
+{
+    fn cmp(&self, other: &Self) -> std::cmp::Ordering {
+        self.cmp_by(other, T::cmp)
+    }
+}
+
+impl<T: EstimateSize> EstimateSize for Sentinelled<T> {
+    fn estimated_heap_size(&self) -> usize {
+        match self {
+            Self::Smallest => 0,
+            Self::Normal(inner) => inner.estimated_heap_size(),
+            Self::Largest => 0,
+        }
+    }
+}
+
+```
+
+## High-Level Overview
+
+This file (`sentinel.rs`) is part of the RisingWave repository.
+
+### Rust Source File
+
+This is a Rust source file. Rust is a systems programming language focused on safety, speed, and concurrency.
+
+## Detailed Analysis
+
+### File Statistics
+- Total lines: 100
+- Total characters: 3004
+- Identifiers found: 26
+
+### Extracted Identifiers
+
+The following 26 identifiers were extracted from this file:
+
+- `EnumAsInner`
+- `EstimateSize`
+- `FnOnce`
+- `Normal`
+- `PartialEq`
+- `PartialOrd`
+- `RisingWave`
+- `Sentinelled`
+- `Some`
+- `as_normal`
+- `as_normal_expect`
+- `cmp`
+- `cmp_by`
+- `cmp_fn`
+- `derive`
+- `enum_as_inner`
+- `estimated_heap_size`
+- `expect`
+- `from`
+- `is_sentinel`
+- `map`
+- `map_fn`
+- `match`
+- `partial_cmp`
+- `risingwave_common_estimate_size`
+- `smallest`
+
+## Code Structure
+
+### Functions/Methods (8 found)
+
+- `as_normal_expect()`
+- `is_sentinel()`
+- `cmp_by()`
+- `map()`
+- `from()`
+- `partial_cmp()`
+- `cmp()`
+- `estimated_heap_size()`
+
+### Types/Classes (1 found)
+
+- `Sentinelled`
+
+## Usage Notes
+
+This file is part of the RisingWave distributed SQL database system. For specific usage:
+
+1. Review the code comments within the source
+2. Check related files in the same directory
+3. Refer to the repository documentation
+
+## Related Files
+
+See the folder index for related files in the same directory.
+
+## Testing
+
+Refer to the repository's test suite for testing this component. Tests may be located in:
+- `tests/` directory
+- Inline tests (for Rust files: `#[cfg(test)]` modules)
+- Separate test files following the language's conventions
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,605 @@
+# Keywords: mod.rs
+
+## File
+- **Path:** `src/frontend/src/optimizer/plan_node/mod.rs`
+
+## Extracted Keywords
+
+This file contains 546 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AnyPlanNodeMeta`** - Identifier found in this file
+- **`AsOfJoin`** - Identifier found in this file
+- **`add_predicate`** - Identifier found in this file
+- **`add_required_cols`** - Identifier found in this file
+- **`add_share_cache`** - Identifier found in this file
+- **`adhoc_to_stream_prost`** - Identifier found in this file
+- **`allow`** - Identifier found in this file
+- **`and`** - Identifier found in this file
+- **`append_only`** - Identifier found in this file
+- **`are`** - Identifier found in this file
+- **`as_dyn_eq`** - Identifier found in this file
+- **`as_logical_share`** - Identifier found in this file
+- **`as_stream_cdc_table_scan`** - Identifier found in this file
+- **`as_stream_share`** - Identifier found in this file
+- **`as_stream_source_scan`** - Identifier found in this file
+- **`as_stream_table_scan`** - Identifier found in this file
+- **`assert_eq`** - Identifier found in this file
+#### B
+
+- **`Batch`** - Identifier found in this file
+- **`BatchDelete`** - Identifier found in this file
+- **`BatchExchange`** - Identifier found in this file
+- **`BatchExpand`** - Identifier found in this file
+- **`BatchExtra`** - Identifier found in this file
+- **`BatchFileScan`** - Identifier found in this file
+- **`BatchFilter`** - Identifier found in this file
+- **`BatchHashAgg`** - Identifier found in this file
+- **`BatchHashJoin`** - Identifier found in this file
+- **`BatchHopWindow`** - Identifier found in this file
+- **`BatchIcebergScan`** - Identifier found in this file
+- **`BatchInsert`** - Identifier found in this file
+- **`BatchKafkaScan`** - Identifier found in this file
+- **`BatchLimit`** - Identifier found in this file
+- **`BatchLogSeqScan`** - Identifier found in this file
+- **`BatchLookupJoin`** - Identifier found in this file
+- **`BatchMaxOneRow`** - Identifier found in this file
+- **`BatchMySqlQuery`** - Identifier found in this file
+- **`BatchNestedLoopJoin`** - Identifier found in this file
+- **`BatchOverWindow`** - Identifier found in this file
+- **`BatchPlanRef`** - Identifier found in this file
+- **`BatchPostgresQuery`** - Identifier found in this file
+- **`BatchProject`** - Identifier found in this file
+- **`BatchProjectSet`** - Identifier found in this file
+- **`BatchSeqScan`** - Identifier found in this file
+- **`BatchSimpleAgg`** - Identifier found in this file
+- **`BatchSort`** - Identifier found in this file
+- **`BatchSortAgg`** - Identifier found in this file
+- **`BatchSource`** - Identifier found in this file
+- **`BatchSysSeqScan`** - Identifier found in this file
+- **`BatchTableFunction`** - Identifier found in this file
+- **`BatchUnion`** - Identifier found in this file
+- **`BatchUpdate`** - Identifier found in this file
+- **`BatchValues`** - Identifier found in this file
+- **`BuildFragmentGraphState`** - Identifier found in this file
+- **`backup_elem_ids`** - Identifier found in this file
+- **`batch_delete`** - Identifier found in this file
+- **`batch_exchange`** - Identifier found in this file
+- **`batch_expand`** - Identifier found in this file
+- **`batch_file_scan`** - Identifier found in this file
+- **`batch_filter`** - Identifier found in this file
+- **`batch_group_topn`** - Identifier found in this file
+- **`batch_hash_agg`** - Identifier found in this file
+- **`batch_hash_join`** - Identifier found in this file
+- **`batch_hop_window`** - Identifier found in this file
+- **`batch_iceberg_scan`** - Identifier found in this file
+- **`batch_insert`** - Identifier found in this file
+- **`batch_kafka_scan`** - Identifier found in this file
+- **`batch_limit`** - Identifier found in this file
+- **`batch_log_seq_scan`** - Identifier found in this file
+- **`batch_lookup_join`** - Identifier found in this file
+- **`batch_max_one_row`** - Identifier found in this file
+- **`batch_mysql_query`** - Identifier found in this file
+- **`batch_nested_loop_join`** - Identifier found in this file
+- **`batch_over_window`** - Identifier found in this file
+- **`batch_plan`** - Identifier found in this file
+- **`batch_postgres_query`** - Identifier found in this file
+- **`batch_project`** - Identifier found in this file
+- **`batch_project_set`** - Identifier found in this file
+- **`batch_seq_scan`** - Identifier found in this file
+- **`batch_simple_agg`** - Identifier found in this file
+- **`batch_sort`** - Identifier found in this file
+- **`batch_sort_agg`** - Identifier found in this file
+- **`batch_source`** - Identifier found in this file
+- **`batch_sys_seq_scan`** - Identifier found in this file
+- **`batch_table_function`** - Identifier found in this file
+- **`batch_topn`** - Identifier found in this file
+- **`batch_union`** - Identifier found in this file
+- **`batch_update`** - Identifier found in this file
+- **`batch_values`** - Identifier found in this file
+- **`build_graph_from_pretty`** - Identifier found in this file
+#### C
+
+- **`CdcScan`** - Identifier found in this file
+- **`CdcTableScan`** - Identifier found in this file
+- **`ChangeLog`** - Identifier found in this file
+- **`ColIndexMapping`** - Identifier found in this file
+- **`ColPrunable`** - Identifier found in this file
+- **`ColumnPruningContext`** - Identifier found in this file
+- **`Convention`** - Identifier found in this file
+- **`ConventionMarker`** - Identifier found in this file
+- **`CteRef`** - Identifier found in this file
+- **`cached`** - Identifier found in this file
+- **`cfg`** - Identifier found in this file
+- **`check_equivalent_plan`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`clone_whole_plan`** - Identifier found in this file
+- **`clone_with_inputs`** - Identifier found in this file
+- **`cloned`** - Identifier found in this file
+- **`col_pruning`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`columns_monotonicity`** - Identifier found in this file
+- **`convention`** - Identifier found in this file
+- **`count_nows`** - Identifier found in this file
+- **`create`** - Identifier found in this file
+- **`ctx`** - Identifier found in this file
+#### D
+
+- **`DeltaJoin`** - Identifier found in this file
+- **`DynClone`** - Identifier found in this file
+- **`DynEq`** - Identifier found in this file
+- **`DynHash`** - Identifier found in this file
+- **`DynamicFilter`** - Identifier found in this file
+- **`dag_apply`** - Identifier found in this file
+- **`dag_visit`** - Identifier found in this file
+- **`data_type`** - Identifier found in this file
+- **`debug_assertions`** - Identifier found in this file
+- **`dedup`** - Identifier found in this file
+- **`default`** - Identifier found in this file
+- **`depth_reaches`** - Identifier found in this file
+- **`deref`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+- **`derived_hash_with_manual_eq`** - Identifier found in this file
+- **`descent`** - Identifier found in this file
+- **`display`** - Identifier found in this file
+- **`distill`** - Identifier found in this file
+- **`distill_to_string`** - Identifier found in this file
+- **`distribution`** - Identifier found in this file
+- **`downcast_ref`** - Identifier found in this file
+- **`downcast_rs`** - Identifier found in this file
+- **`dyn_clone`** - Identifier found in this file
+- **`dyn_eq`** - Identifier found in this file
+- **`dyn_hash`** - Identifier found in this file
+- **`dyn_t`** - Identifier found in this file
+#### E
+
+- **`EdgeNoLabel`** - Identifier found in this file
+- **`EndoPlan`** - Identifier found in this file
+- **`EowcOverWindow`** - Identifier found in this file
+- **`EowcSort`** - Identifier found in this file
+- **`ErrorCode`** - Identifier found in this file
+- **`Explain`** - Identifier found in this file
+- **`ExprCorrelatedIdFinder`** - Identifier found in this file
+- **`ExprImpl`** - Identifier found in this file
+- **`ExprRewritable`** - Identifier found in this file
+- **`ExprRewriter`** - Identifier found in this file
+- **`ExprVisitable`** - Identifier found in this file
+- **`ExprVisitor`** - Identifier found in this file
+- **`ExpressionSimplifyRewriter`** - Identifier found in this file
+- **`Extra`** - Identifier found in this file
+- **`emit_on_window_close`** - Identifier found in this file
+- **`enumerate`** - Identifier found in this file
+- **`eq_join_predicate`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+- **`expect_stream_key`** - Identifier found in this file
+- **`explain`** - Identifier found in this file
+- **`explain_ir`** - Identifier found in this file
+- **`explain_myself_to_string`** - Identifier found in this file
+- **`explain_to_dot`** - Identifier found in this file
+- **`explain_to_json`** - Identifier found in this file
+- **`explain_to_string`** - Identifier found in this file
+- **`explain_to_xml`** - Identifier found in this file
+- **`explain_to_yaml`** - Identifier found in this file
+- **`explain_with_id`** - Identifier found in this file
+- **`expr_rewritable`** - Identifier found in this file
+- **`expr_rewriter`** - Identifier found in this file
+- **`expr_visitable`** - Identifier found in this file
+- **`extract_if`** - Identifier found in this file
+#### F
+
+- **`FileScan`** - Identifier found in this file
+- **`FnMut`** - Identifier found in this file
+- **`FsFetch`** - Identifier found in this file
+- **`FunctionalDependencySet`** - Identifier found in this file
+- **`flat_map`** - Identifier found in this file
+- **`fly`** - Identifier found in this file
+- **`for`** - Identifier found in this file
+- **`for_all_plan_nodes`** - Identifier found in this file
+- **`for_batch_plan_nodes`** - Identifier found in this file
+- **`for_each`** - Identifier found in this file
+- **`for_logical_plan_nodes`** - Identifier found in this file
+- **`for_stream_plan_nodes`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`functional_dependency`** - Identifier found in this file
+#### G
+
+- **`GenericPlanRef`** - Identifier found in this file
+- **`GlobalApproxPercentile`** - Identifier found in this file
+- **`get_parent_num`** - Identifier found in this file
+- **`get_share_cache`** - Identifier found in this file
+#### H
+
+- **`HashAgg`** - Identifier found in this file
+- **`HashJoin`** - Identifier found in this file
+- **`HashMap`** - Identifier found in this file
+- **`HeuristicOptimizer`** - Identifier found in this file
+- **`HopWindow`** - Identifier found in this file
+- **`has_correlated_input_ref`** - Identifier found in this file
+- **`hash`** - Identifier found in this file
+- **`heuristic_optimizer`** - Identifier found in this file
+#### I
+
+- **`IcebergPartitionInfo`** - Identifier found in this file
+- **`IcebergScan`** - Identifier found in this file
+- **`InputRef`** - Identifier found in this file
+- **`impl_down_cast_fn`** - Identifier found in this file
+- **`impl_downcast`** - Identifier found in this file
+- **`impl_plan_node`** - Identifier found in this file
+- **`impl_plan_node_meta`** - Identifier found in this file
+- **`implementation`** - Identifier found in this file
+- **`input`** - Identifier found in this file
+- **`inputs`** - Identifier found in this file
+- **`insert`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+- **`is_pure`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### K
+
+- **`KafkaScan`** - Identifier found in this file
+#### L
+
+- **`Literal`** - Identifier found in this file
+- **`LocalApproxPercentile`** - Identifier found in this file
+- **`LogSeqScan`** - Identifier found in this file
+- **`Logical`** - Identifier found in this file
+- **`LogicalAgg`** - Identifier found in this file
+- **`LogicalApply`** - Identifier found in this file
+- **`LogicalCdcScan`** - Identifier found in this file
+- **`LogicalChangeLog`** - Identifier found in this file
+- **`LogicalCteRef`** - Identifier found in this file
+- **`LogicalDedup`** - Identifier found in this file
+- **`LogicalDelete`** - Identifier found in this file
+- **`LogicalExcept`** - Identifier found in this file
+- **`LogicalExpand`** - Identifier found in this file
+- **`LogicalFileScan`** - Identifier found in this file
+- **`LogicalFilter`** - Identifier found in this file
+- **`LogicalHopWindow`** - Identifier found in this file
+- **`LogicalIcebergScan`** - Identifier found in this file
+- **`LogicalInsert`** - Identifier found in this file
+- **`LogicalIntersect`** - Identifier found in this file
+- **`LogicalJoin`** - Identifier found in this file
+- **`LogicalKafkaScan`** - Identifier found in this file
+- **`LogicalLimit`** - Identifier found in this file
+- **`LogicalMaxOneRow`** - Identifier found in this file
+- **`LogicalMultiJoin`** - Identifier found in this file
+- **`LogicalMultiJoinBuilder`** - Identifier found in this file
+- **`LogicalMySqlQuery`** - Identifier found in this file
+- **`LogicalNow`** - Identifier found in this file
+- **`LogicalOverWindow`** - Identifier found in this file
+- **`LogicalPostgresQuery`** - Identifier found in this file
+- **`LogicalProject`** - Identifier found in this file
+- **`LogicalProjectSet`** - Identifier found in this file
+- **`LogicalRecursiveUnion`** - Identifier found in this file
+- **`LogicalScan`** - Identifier found in this file
+- **`LogicalShare`** - Identifier found in this file
+- **`LogicalSource`** - Identifier found in this file
+- **`LogicalSysScan`** - Identifier found in this file
+- **`LogicalTableFunction`** - Identifier found in this file
+- **`LogicalUnion`** - Identifier found in this file
+- **`LogicalUpdate`** - Identifier found in this file
+- **`LogicalValues`** - Identifier found in this file
+- **`LookupJoin`** - Identifier found in this file
+- **`len`** - Identifier found in this file
+- **`let_and_return`** - Identifier found in this file
+- **`logical_agg`** - Identifier found in this file
+- **`logical_apply`** - Identifier found in this file
+- **`logical_cdc_scan`** - Identifier found in this file
+- **`logical_changelog`** - Identifier found in this file
+- **`logical_cte_ref`** - Identifier found in this file
+- **`logical_dedup`** - Identifier found in this file
+- **`logical_delete`** - Identifier found in this file
+- **`logical_except`** - Identifier found in this file
+- **`logical_expand`** - Identifier found in this file
+- **`logical_file_scan`** - Identifier found in this file
+- **`logical_filter`** - Identifier found in this file
+- **`logical_hop_window`** - Identifier found in this file
+- **`logical_iceberg_scan`** - Identifier found in this file
+- **`logical_insert`** - Identifier found in this file
+- **`logical_intersect`** - Identifier found in this file
+- **`logical_join`** - Identifier found in this file
+- **`logical_kafka_scan`** - Identifier found in this file
+- **`logical_limit`** - Identifier found in this file
+- **`logical_max_one_row`** - Identifier found in this file
+- **`logical_multi_join`** - Identifier found in this file
+- **`logical_mysql_query`** - Identifier found in this file
+- **`logical_now`** - Identifier found in this file
+- **`logical_over_window`** - Identifier found in this file
+- **`logical_postgres_query`** - Identifier found in this file
+- **`logical_project`** - Identifier found in this file
+- **`logical_project_set`** - Identifier found in this file
+- **`logical_recursive_union`** - Identifier found in this file
+- **`logical_scan`** - Identifier found in this file
+- **`logical_share`** - Identifier found in this file
+- **`logical_source`** - Identifier found in this file
+- **`logical_sys_scan`** - Identifier found in this file
+- **`logical_table_function`** - Identifier found in this file
+- **`logical_topn`** - Identifier found in this file
+- **`logical_union`** - Identifier found in this file
+- **`logical_update`** - Identifier found in this file
+- **`logical_values`** - Identifier found in this file
+#### M
+
+- **`MaterializedExprs`** - Identifier found in this file
+- **`MaxOneRow`** - Identifier found in this file
+- **`MonotonicityMap`** - Identifier found in this file
+- **`MultiJoin`** - Identifier found in this file
+- **`MySqlQuery`** - Identifier found in this file
+- **`macro_export`** - Identifier found in this file
+- **`macro_rules`** - Identifier found in this file
+- **`macro_use`** - Identifier found in this file
+- **`map`** - Identifier found in this file
+- **`merge_eq_nodes`** - Identifier found in this file
+- **`merge_predicate`** - Identifier found in this file
+- **`merge_require_cols`** - Identifier found in this file
+- **`merge_required_cols`** - Identifier found in this file
+#### N
+
+- **`NOTE`** - Identifier found in this file
+- **`NestedLoopJoin`** - Identifier found in this file
+- **`NoExtra`** - Identifier found in this file
+- **`need_boundaries`** - Identifier found in this file
+- **`new`** - Identifier found in this file
+- **`new_logical_share`** - Identifier found in this file
+- **`new_predicate`** - Identifier found in this file
+- **`new_required_cols`** - Identifier found in this file
+- **`new_share`** - Identifier found in this file
+- **`new_share_input`** - Identifier found in this file
+- **`node`** - Identifier found in this file
+- **`node_body`** - Identifier found in this file
+- **`node_id`** - Identifier found in this file
+- **`node_type`** - Identifier found in this file
+- **`notice_to_user`** - Identifier found in this file
+- **`now`** - Identifier found in this file
+#### O
+
+- **`OptimizerContextRef`** - Identifier found in this file
+- **`OverWindow`** - Identifier found in this file
+- **`op_ref`** - Identifier found in this file
+- **`operator_id`** - Identifier found in this file
+- **`optimizer_context`** - Identifier found in this file
+- **`order`** - Identifier found in this file
+- **`over`** - Identifier found in this file
+#### P
+
+- **`PartialEq`** - Identifier found in this file
+- **`PartialOrd`** - Identifier found in this file
+- **`PartitionComputeInfo`** - Identifier found in this file
+- **`PbBatchPlan`** - Identifier found in this file
+- **`PbStreamPlan`** - Identifier found in this file
+- **`PhysicalPlanRef`** - Identifier found in this file
+- **`PlanAggCall`** - Identifier found in this file
+- **`PlanAggCallDisplay`** - Identifier found in this file
+- **`PlanBase`** - Identifier found in this file
+- **`PlanBaseRef`** - Identifier found in this file
+- **`PlanCloner`** - Identifier found in this file
+- **`PlanNode`** - Identifier found in this file
+- **`PlanNodeId`** - Identifier found in this file
+- **`PlanNodeMeta`** - Identifier found in this file
+- **`PlanNodeType`** - Identifier found in this file
+- **`PlanRef`** - Identifier found in this file
+- **`PlanTreeNode`** - Identifier found in this file
+- **`PostgresQuery`** - Identifier found in this file
+- **`PredicatePushdown`** - Identifier found in this file
+- **`PredicatePushdownContext`** - Identifier found in this file
+- **`PrettyConfig`** - Identifier found in this file
+- **`PrettySerde`** - Identifier found in this file
+- **`ProjectNode`** - Identifier found in this file
+- **`ProjectSet`** - Identifier found in this file
+- **`parent_has_pushed`** - Identifier found in this file
+- **`peekable`** - Identifier found in this file
+- **`pk_indices`** - Identifier found in this file
+- **`plan_base`** - Identifier found in this file
+- **`plan_base_ref`** - Identifier found in this file
+- **`plan_node`** - Identifier found in this file
+- **`plan_node_meta`** - Identifier found in this file
+- **`plan_ref`** - Identifier found in this file
+- **`plan_rewriter`** - Identifier found in this file
+- **`plan_tree_node`** - Identifier found in this file
+- **`plan_visitor`** - Identifier found in this file
+- **`position`** - Identifier found in this file
+- **`predicate_clone`** - Identifier found in this file
+- **`predicate_pushdown`** - Identifier found in this file
+- **`predicate_pushdown_inner`** - Identifier found in this file
+- **`pretty_config`** - Identifier found in this file
+- **`pretty_xmlish`** - Identifier found in this file
+- **`prune_col`** - Identifier found in this file
+- **`prune_col_inner`** - Identifier found in this file
+- **`pub`** - Identifier found in this file
+- **`push`** - Identifier found in this file
+#### Q
+
+- **`quick_xml`** - Identifier found in this file
+#### R
+
+- **`Record`** - Identifier found in this file
+- **`RecursiveUnion`** - Identifier found in this file
+- **`RewriteExprsRecursive`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`RowIdGen`** - Identifier found in this file
+- **`RowMerge`** - Identifier found in this file
+- **`recurse`** - Identifier found in this file
+- **`reduce`** - Identifier found in this file
+- **`reduced_spaces`** - Identifier found in this file
+- **`reorganize_elements_id`** - Identifier found in this file
+- **`replace_input`** - Identifier found in this file
+- **`required_cols`** - Identifier found in this file
+- **`reset_elem_ids`** - Identifier found in this file
+- **`restore_elem_ids`** - Identifier found in this file
+- **`rewrite_cond`** - Identifier found in this file
+- **`rewrite_exprs`** - Identifier found in this file
+- **`rewrite_exprs_recursive`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_frontend`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`rule`** - Identifier found in this file
+#### S
+
+- **`SchedulerResult`** - Identifier found in this file
+- **`SeqScan`** - Identifier found in this file
+- **`SimpleAgg`** - Identifier found in this file
+- **`SmallVec`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SortAgg`** - Identifier found in this file
+- **`SourceScan`** - Identifier found in this file
+- **`StatelessSimpleAgg`** - Identifier found in this file
+- **`Stream`** - Identifier found in this file
+- **`StreamAsOfJoin`** - Identifier found in this file
+- **`StreamCdcTableScan`** - Identifier found in this file
+- **`StreamChangeLog`** - Identifier found in this file
+- **`StreamDedup`** - Identifier found in this file
+- **`StreamDeltaJoin`** - Identifier found in this file
+- **`StreamDml`** - Identifier found in this file
+- **`StreamDynamicFilter`** - Identifier found in this file
+- **`StreamEowcOverWindow`** - Identifier found in this file
+- **`StreamEowcSort`** - Identifier found in this file
+- **`StreamExchange`** - Identifier found in this file
+- **`StreamExpand`** - Identifier found in this file
+- **`StreamExtra`** - Identifier found in this file
+- **`StreamFilter`** - Identifier found in this file
+- **`StreamFsFetch`** - Identifier found in this file
+- **`StreamGlobalApproxPercentile`** - Identifier found in this file
+- **`StreamHashAgg`** - Identifier found in this file
+- **`StreamHashJoin`** - Identifier found in this file
+- **`StreamHopWindow`** - Identifier found in this file
+- **`StreamJoinCommon`** - Identifier found in this file
+- **`StreamLocalApproxPercentile`** - Identifier found in this file
+- **`StreamMaterialize`** - Identifier found in this file
+- **`StreamMaterializedExprs`** - Identifier found in this file
+- **`StreamNode`** - Identifier found in this file
+- **`StreamNow`** - Identifier found in this file
+- **`StreamOverWindow`** - Identifier found in this file
+- **`StreamPlanRef`** - Identifier found in this file
+- **`StreamProject`** - Identifier found in this file
+- **`StreamProjectSet`** - Identifier found in this file
+- **`StreamRowIdGen`** - Identifier found in this file
+- **`StreamRowMerge`** - Identifier found in this file
+- **`StreamShare`** - Identifier found in this file
+- **`StreamSimpleAgg`** - Identifier found in this file
+- **`StreamSink`** - Identifier found in this file
+- **`StreamSource`** - Identifier found in this file
+- **`StreamSourceScan`** - Identifier found in this file
+- **`StreamStatelessSimpleAgg`** - Identifier found in this file
+- **`StreamSyncLogStore`** - Identifier found in this file
+- **`StreamTableScan`** - Identifier found in this file
+- **`StreamTemporalJoin`** - Identifier found in this file
+- **`StreamUnion`** - Identifier found in this file
+- **`StreamValues`** - Identifier found in this file
+- **`StreamWatermarkFilter`** - Identifier found in this file
+- **`Sub`** - Identifier found in this file
+- **`SyncLogStore`** - Identifier found in this file
+- **`SysScan`** - Identifier found in this file
+- **`SysSeqScan`** - Identifier found in this file
+- **`safety`** - Identifier found in this file
+- **`schema`** - Identifier found in this file
+- **`serde_json`** - Identifier found in this file
+- **`serde_yaml`** - Identifier found in this file
+- **`sorted`** - Identifier found in this file
+- **`stream_asof_join`** - Identifier found in this file
+- **`stream_cdc_table_scan`** - Identifier found in this file
+- **`stream_changelog`** - Identifier found in this file
+- **`stream_dedup`** - Identifier found in this file
+- **`stream_delta_join`** - Identifier found in this file
+- **`stream_dml`** - Identifier found in this file
+- **`stream_dynamic_filter`** - Identifier found in this file
+- **`stream_eowc_over_window`** - Identifier found in this file
+- **`stream_exchange`** - Identifier found in this file
+- **`stream_expand`** - Identifier found in this file
+- **`stream_filter`** - Identifier found in this file
+- **`stream_fragmenter`** - Identifier found in this file
+- **`stream_fs_fetch`** - Identifier found in this file
+- **`stream_global_approx_percentile`** - Identifier found in this file
+- **`stream_group_topn`** - Identifier found in this file
+- **`stream_hash_agg`** - Identifier found in this file
+- **`stream_hash_join`** - Identifier found in this file
+- **`stream_hop_window`** - Identifier found in this file
+- **`stream_join_common`** - Identifier found in this file
+- **`stream_key`** - Identifier found in this file
+- **`stream_local_approx_percentile`** - Identifier found in this file
+- **`stream_materialize`** - Identifier found in this file
+- **`stream_materialized_exprs`** - Identifier found in this file
+- **`stream_now`** - Identifier found in this file
+- **`stream_over_window`** - Identifier found in this file
+- **`stream_plan`** - Identifier found in this file
+- **`stream_project`** - Identifier found in this file
+- **`stream_project_set`** - Identifier found in this file
+- **`stream_row_id_gen`** - Identifier found in this file
+- **`stream_row_merge`** - Identifier found in this file
+- **`stream_share`** - Identifier found in this file
+- **`stream_simple_agg`** - Identifier found in this file
+- **`stream_sink`** - Identifier found in this file
+- **`stream_sort`** - Identifier found in this file
+- **`stream_source`** - Identifier found in this file
+- **`stream_source_scan`** - Identifier found in this file
+- **`stream_stateless_simple_agg`** - Identifier found in this file
+- **`stream_sync_log_store`** - Identifier found in this file
+- **`stream_table_scan`** - Identifier found in this file
+- **`stream_temporal_join`** - Identifier found in this file
+- **`stream_topn`** - Identifier found in this file
+- **`stream_union`** - Identifier found in this file
+- **`stream_values`** - Identifier found in this file
+- **`stream_watermark_filter`** - Identifier found in this file
+#### T
+
+- **`TableFunction`** - Identifier found in this file
+- **`TableScan`** - Identifier found in this file
+- **`Target`** - Identifier found in this file
+- **`TemporalJoin`** - Identifier found in this file
+- **`ToBatch`** - Identifier found in this file
+- **`ToDistributedBatch`** - Identifier found in this file
+- **`ToLocalBatch`** - Identifier found in this file
+- **`ToPb`** - Identifier found in this file
+- **`ToStream`** - Identifier found in this file
+- **`take_predicate`** - Identifier found in this file
+- **`take_required_cols`** - Identifier found in this file
+- **`to_batch_prost`** - Identifier found in this file
+- **`to_batch_prost_identity`** - Identifier found in this file
+- **`to_prost`** - Identifier found in this file
+- **`to_stream_prost`** - Identifier found in this file
+- **`to_string`** - Identifier found in this file
+- **`to_string_pretty`** - Identifier found in this file
+- **`tree_apply`** - Identifier found in this file
+- **`tree_visit`** - Identifier found in this file
+- **`true_cond`** - Identifier found in this file
+- **`try_collect`** - Identifier found in this file
+- **`try_to_batch_prost_body`** - Identifier found in this file
+- **`try_to_stream_prost_body`** - Identifier found in this file
+- **`type`** - Identifier found in this file
+#### U
+
+- **`unicode`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or_default`** - Identifier found in this file
+- **`unwrap_or_else`** - Identifier found in this file
+- **`use_plan`** - Identifier found in this file
+#### V
+
+- **`VisitExprsRecursive`** - Identifier found in this file
+- **`VisitPlan`** - Identifier found in this file
+- **`value`** - Identifier found in this file
+- **`visit_expr`** - Identifier found in this file
+- **`visit_exprs`** - Identifier found in this file
+- **`visit_exprs_recursive`** - Identifier found in this file
+- **`visit_share_at_second_round`** - Identifier found in this file
+- **`visited`** - Identifier found in this file
+#### W
+
+- **`WatermarkColumns`** - Identifier found in this file
+- **`WatermarkFilter`** - Identifier found in this file
+- **`watermark_columns`** - Identifier found in this file
+- **`will`** - Identifier found in this file
+- **`with_capacity`** - Identifier found in this file
+- **`with_config`** - Identifier found in this file
+- **`with_expr`** - Identifier found in this file
+- **`with_mapping`** - Identifier found in this file
+- **`with_out_col_idx`** - Identifier found in this file
+- **`with_remaining_columns`** - Identifier found in this file
+- **`wrapper`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

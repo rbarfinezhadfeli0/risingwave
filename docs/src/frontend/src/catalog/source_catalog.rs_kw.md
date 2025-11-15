@@ -1,0 +1,135 @@
+# Keywords: source_catalog.rs
+
+## File
+- **Path:** `src/frontend/src/catalog/source_catalog.rs`
+
+## Extracted Keywords
+
+This file contains 84 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AsReport`** - Identifier found in this file
+- **`AssociatedTableId`** - Identifier found in this file
+- **`and_then`** - Identifier found in this file
+- **`append_only`** - Identifier found in this file
+- **`as_report`** - Identifier found in this file
+- **`associated_table_id`** - Identifier found in this file
+#### C
+
+- **`ColumnCatalog`** - Identifier found in this file
+- **`ColumnId`** - Identifier found in this file
+- **`ConnectionId`** - Identifier found in this file
+- **`clone`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`connection_id`** - Identifier found in this file
+- **`connector_name`** - Identifier found in this file
+- **`connector_props_with_secrets`** - Identifier found in this file
+- **`create_sql`** - Identifier found in this file
+- **`create_sql_ast`** - Identifier found in this file
+- **`create_sql_ast_purified`** - Identifier found in this file
+- **`create_sql_purified`** - Identifier found in this file
+- **`created_at_cluster_version`** - Identifier found in this file
+- **`created_at_epoch`** - Identifier found in this file
+#### D
+
+- **`DatabaseId`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`Err`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+#### F
+
+- **`fill_purified_create_sql`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+#### G
+
+- **`get_connector`** - Identifier found in this file
+- **`get_watermark_descs`** - Identifier found in this file
+#### I
+
+- **`initialized_at_cluster_version`** - Identifier found in this file
+- **`initialized_at_epoch`** - Identifier found in this file
+- **`into`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+- **`into_parts`** - Identifier found in this file
+- **`is_cdc_connector`** - Identifier found in this file
+- **`is_iceberg_connector`** - Identifier found in this file
+- **`is_some`** - Identifier found in this file
+- **`iter`** - Identifier found in this file
+#### L
+
+- **`let`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+- **`map_err`** - Identifier found in this file
+#### N
+
+- **`new`** - Identifier found in this file
+- **`notice_to_user`** - Identifier found in this file
+#### O
+
+- **`OptionalAssociatedTableId`** - Identifier found in this file
+- **`OwnedByUserCatalog`** - Identifier found in this file
+- **`optional_associated_table_id`** - Identifier found in this file
+- **`owner`** - Identifier found in this file
+#### P
+
+- **`PartialEq`** - Identifier found in this file
+- **`PbSource`** - Identifier found in this file
+- **`parse_exactly_one`** - Identifier found in this file
+- **`pk_col_ids`** - Identifier found in this file
+- **`pk_column_ids`** - Identifier found in this file
+- **`prost_columns`** - Identifier found in this file
+#### R
+
+- **`RisingWave`** - Identifier found in this file
+- **`rate_limit`** - Identifier found in this file
+- **`risingwave_common`** - Identifier found in this file
+- **`risingwave_connector`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+- **`row_id_index`** - Identifier found in this file
+#### S
+
+- **`SchemaId`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SourceCatalog`** - Identifier found in this file
+- **`SourceId`** - Identifier found in this file
+- **`SourceVersionId`** - Identifier found in this file
+- **`StreamSourceInfo`** - Identifier found in this file
+- **`schema_id`** - Identifier found in this file
+- **`secret_refs`** - Identifier found in this file
+#### T
+
+- **`TableId`** - Identifier found in this file
+- **`table_id`** - Identifier found in this file
+- **`thiserror_ext`** - Identifier found in this file
+- **`to_prost`** - Identifier found in this file
+- **`to_protobuf`** - Identifier found in this file
+- **`try_purify_table_source_create_sql_ast`** - Identifier found in this file
+- **`try_to_string`** - Identifier found in this file
+#### U
+
+- **`UserId`** - Identifier found in this file
+- **`unwrap`** - Identifier found in this file
+- **`unwrap_or_else`** - Identifier found in this file
+#### V
+
+- **`version`** - Identifier found in this file
+#### W
+
+- **`WatermarkDesc`** - Identifier found in this file
+- **`WithOptionsSecResolved`** - Identifier found in this file
+- **`WithPropertiesExt`** - Identifier found in this file
+- **`watermark_descs`** - Identifier found in this file
+- **`with_properties`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

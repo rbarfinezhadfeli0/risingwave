@@ -1,0 +1,1173 @@
+# Keyword Index: src
+
+## Overview
+
+This file contains an aggregated keyword index from all files in this folder.
+
+Total unique keywords: 1090
+
+## Keywords (A-Z)
+
+### A
+
+- **`ALL`** - Found in: `parser.rs`
+- **`APPLY`** - Found in: `keywords.rs`
+- **`AccessMode`** - Found in: `parser.rs`
+- **`Actions`** - Found in: `parser.rs`
+- **`AddColumn`** - Found in: `parser.rs`
+- **`AddConstraint`** - Found in: `parser.rs`
+- **`AllConnectionsInSchema`** - Found in: `parser.rs`
+- **`AllFunctionsInSchema`** - Found in: `parser.rs`
+- **`AllMviewsInSchema`** - Found in: `parser.rs`
+- **`AllOp`** - Found in: `parser.rs`
+- **`AllSecretsInSchema`** - Found in: `parser.rs`
+- **`AllSequencesInSchema`** - Found in: `parser.rs`
+- **`AllSinksInSchema`** - Found in: `parser.rs`
+- **`AllSourcesInSchema`** - Found in: `parser.rs`
+- **`AllSubscriptionsInSchema`** - Found in: `parser.rs`
+- **`AllTablesInSchema`** - Found in: `parser.rs`
+- **`AllViewsInSchema`** - Found in: `parser.rs`
+- **`AlterBackfillRateLimit`** - Found in: `parser.rs`
+- **`AlterColumn`** - Found in: `parser.rs`
+- **`AlterColumnOperation`** - Found in: `parser.rs`
+- **`AlterConnection`** - Found in: `parser.rs`
+- **`AlterConnectionOperation`** - Found in: `parser.rs`
+- **`AlterDatabase`** - Found in: `parser.rs`
+- **`AlterDatabaseOperation`** - Found in: `parser.rs`
+- **`AlterFragment`** - Found in: `parser.rs`
+- **`AlterFragmentOperation`** - Found in: `parser.rs`
+- **`AlterFunction`** - Found in: `parser.rs`
+- **`AlterFunctionOperation`** - Found in: `parser.rs`
+- **`AlterIndex`** - Found in: `parser.rs`
+- **`AlterIndexOperation`** - Found in: `parser.rs`
+- **`AlterSchema`** - Found in: `parser.rs`
+- **`AlterSchemaOperation`** - Found in: `parser.rs`
+- **`AlterSecret`** - Found in: `parser.rs`
+- **`AlterSecretOperation`** - Found in: `parser.rs`
+- **`AlterSink`** - Found in: `parser.rs`
+- **`AlterSinkOperation`** - Found in: `parser.rs`
+- **`AlterSource`** - Found in: `parser.rs`
+- **`AlterSourceOperation`** - Found in: `parser.rs`
+- **`AlterSubscription`** - Found in: `parser.rs`
+- **`AlterSubscriptionOperation`** - Found in: `parser.rs`
+- **`AlterSystem`** - Found in: `parser.rs`
+- **`AlterTable`** - Found in: `parser.rs`
+- **`AlterTableOperation`** - Found in: `parser.rs`
+- **`AlterUser`** - Found in: `parser.rs`
+- **`AlterUserStatement`** - Found in: `parser.rs`
+- **`AlterView`** - Found in: `parser.rs`
+- **`AlterViewOperation`** - Found in: `parser.rs`
+- **`AnalyzeTarget`** - Found in: `parser.rs`
+- **`ArgMode`** - Found in: `parser.rs`
+- **`Array`** - Found in: `parser.rs`
+- **`ArrayRangeIndex`** - Found in: `parser.rs`
+- **`ArraySubquery`** - Found in: `parser.rs`
+- **`ArrowAt`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`AsOf`** - Found in: `parser.rs`
+- **`AsOfInner`** - Found in: `parser.rs`
+- **`AsOfLeft`** - Found in: `parser.rs`
+- **`AssignmentValue`** - Found in: `parser.rs`
+- **`AtArrow`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`AtAt`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`AtQuestionMark`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`AtSign`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`AtTimeZone`** - Found in: `parser.rs`
+- **`after`** - Found in: `parser.rs`
+- **`after_as`** - Found in: `parser.rs`
+- **`allow`** - Found in: `parser.rs`, `tokenizer.rs`, `lib.rs`
+- **`allow_empty`** - Found in: `parser.rs`
+- **`alt`** - Found in: `parser.rs`
+- **`analyze_duration`** - Found in: `parser.rs`
+- **`and`** - Found in: `parser.rs`
+- **`any`** - Found in: `parser.rs`
+- **`append_only`** - Found in: `parser.rs`
+- **`arg_list`** - Found in: `parser.rs`
+- **`as_of`** - Found in: `parser.rs`, `test_utils.rs`
+- **`as_ref`** - Found in: `parser.rs`
+- **`as_slice`** - Found in: `parser.rs`
+- **`as_str`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`assert_eq`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+
+### B
+
+- **`BackfillOrder`** - Found in: `parser.rs`
+- **`BackfillOrderStrategy`** - Found in: `parser.rs`
+- **`Backtrack`** - Found in: `parser.rs`
+- **`Base64`** - Found in: `parser.rs`
+- **`BinaryOp`** - Found in: `parser.rs`
+- **`BinaryOperator`** - Found in: `parser.rs`
+- **`BitwiseAnd`** - Found in: `parser.rs`
+- **`BitwiseOr`** - Found in: `parser.rs`
+- **`BitwiseXor`** - Found in: `parser.rs`
+- **`Boolean`** - Found in: `parser.rs`
+- **`backfill_order`** - Found in: `parser.rs`
+- **`begin`** - Found in: `parser.rs`
+- **`binary_search`** - Found in: `tokenizer.rs`
+
+### C
+
+- **`CAST`** - Found in: `parser.rs`
+- **`COUNT`** - Found in: `parser.rs`
+- **`CTE`** - Found in: `parser.rs`
+- **`CancelJobs`** - Found in: `parser.rs`
+- **`CdcTableInfo`** - Found in: `parser.rs`
+- **`ChangeCredential`** - Found in: `parser.rs`
+- **`ChangeLog`** - Found in: `parser.rs`
+- **`ChangeOwner`** - Found in: `parser.rs`
+- **`Char`** - Found in: `tokenizer.rs`
+- **`Check`** - Found in: `parser.rs`
+- **`CloseCursor`** - Found in: `parser.rs`
+- **`CloseCursorStatement`** - Found in: `parser.rs`
+- **`ColumnDef`** - Found in: `parser.rs`
+- **`ColumnOption`** - Found in: `parser.rs`
+- **`ColumnOptionDef`** - Found in: `parser.rs`
+- **`ColumnsDefTuple`** - Found in: `parser.rs`
+- **`CommentObject`** - Found in: `parser.rs`
+- **`CompoundIdentifier`** - Found in: `parser.rs`
+- **`ConnectionRef`** - Found in: `parser.rs`
+- **`ConnectionRefValue`** - Found in: `parser.rs`
+- **`Connections`** - Found in: `parser.rs`
+- **`ContextError`** - Found in: `parser.rs`
+- **`CreateAggregate`** - Found in: `parser.rs`
+- **`CreateConnection`** - Found in: `parser.rs`
+- **`CreateConnectionStatement`** - Found in: `parser.rs`
+- **`CreateDatabase`** - Found in: `parser.rs`
+- **`CreateFunction`** - Found in: `parser.rs`
+- **`CreateFunctionBody`** - Found in: `parser.rs`
+- **`CreateFunctionReturns`** - Found in: `parser.rs`
+- **`CreateFunctionUsing`** - Found in: `parser.rs`
+- **`CreateIndex`** - Found in: `parser.rs`
+- **`CreateSchema`** - Found in: `parser.rs`
+- **`CreateSecret`** - Found in: `parser.rs`
+- **`CreateSecretStatement`** - Found in: `parser.rs`
+- **`CreateSink`** - Found in: `parser.rs`
+- **`CreateSinkStatement`** - Found in: `parser.rs`
+- **`CreateSource`** - Found in: `parser.rs`
+- **`CreateSourceStatement`** - Found in: `parser.rs`
+- **`CreateSubscription`** - Found in: `parser.rs`
+- **`CreateSubscriptionStatement`** - Found in: `parser.rs`
+- **`CreateTable`** - Found in: `parser.rs`
+- **`CreateUser`** - Found in: `parser.rs`
+- **`CreateUserStatement`** - Found in: `parser.rs`
+- **`CreateView`** - Found in: `parser.rs`
+- **`CrossJoin`** - Found in: `parser.rs`
+- **`CstyleEscapedString`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`CstyleEscapesString`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`CteInner`** - Found in: `parser.rs`
+- **`Cube`** - Found in: `parser.rs`
+- **`CurrentRow`** - Found in: `parser.rs`
+- **`Custom`** - Found in: `parser.rs`
+- **`call`** - Found in: `parser.rs`
+- **`calls`** - Found in: `parser.rs`
+- **`case`** - Found in: `parser.rs`
+- **`cdc_source_job`** - Found in: `parser.rs`
+- **`cdc_table_info`** - Found in: `parser.rs`
+- **`cfg`** - Found in: `parser.rs`, `keywords.rs`, `tokenizer.rs`, `lib.rs`, `test_utils.rs`
+- **`cfg_attr`** - Found in: `parser.rs`, `keywords.rs`, `tokenizer.rs`, `lib.rs`
+- **`changed_props`** - Found in: `parser.rs`
+- **`chars`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`clear`** - Found in: `parser.rs`
+- **`clone`** - Found in: `parser.rs`
+- **`cloned`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`collect`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`column_alias`** - Found in: `parser.rs`
+- **`column_def`** - Found in: `parser.rs`
+- **`column_inner_field`** - Found in: `parser.rs`
+- **`column_list`** - Found in: `parser.rs`
+- **`column_name`** - Found in: `parser.rs`
+- **`column_type`** - Found in: `parser.rs`
+- **`compare`** - Found in: `tokenizer.rs`
+- **`connection_name`** - Found in: `parser.rs`
+- **`consume_and_return`** - Found in: `tokenizer.rs`
+- **`consume_token`** - Found in: `parser.rs`
+- **`contain_webhook`** - Found in: `parser.rs`
+- **`contains`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`count`** - Found in: `parser.rs`
+- **`create_type`** - Found in: `parser.rs`
+- **`cte_inner`** - Found in: `parser.rs`
+- **`cte_tables`** - Found in: `parser.rs`
+- **`cut`** - Found in: `parser.rs`
+- **`cut_err`** - Found in: `parser.rs`
+
+### D
+
+- **`DESC`** - Found in: `parser.rs`
+- **`DataType`** - Found in: `parser.rs`
+- **`Databases`** - Found in: `parser.rs`
+- **`DateTimeField`** - Found in: `parser.rs`
+- **`DeclareCursor`** - Found in: `parser.rs`
+- **`DeclareCursorStatement`** - Found in: `parser.rs`
+- **`DefaultValue`** - Found in: `parser.rs`
+- **`DefaultValueInternal`** - Found in: `parser.rs`
+- **`DescribeFragment`** - Found in: `parser.rs`
+- **`DescribeKind`** - Found in: `parser.rs`
+- **`Discard`** - Found in: `parser.rs`
+- **`DiscardType`** - Found in: `parser.rs`
+- **`DistSql`** - Found in: `parser.rs`
+- **`DistinctOn`** - Found in: `parser.rs`
+- **`DollarQuotedString`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`DoubleColon`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`DoubleDollarDef`** - Found in: `parser.rs`
+- **`DoubleEq`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`DoubleExclamationMark`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`DoubleQuotedString`** - Found in: `parser.rs`
+- **`DoubleTilde`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`DoubleTildeAsterisk`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Drop`** - Found in: `parser.rs`
+- **`DropAggregate`** - Found in: `parser.rs`
+- **`DropColumn`** - Found in: `parser.rs`
+- **`DropConnector`** - Found in: `parser.rs`
+- **`DropDefault`** - Found in: `parser.rs`
+- **`DropFunction`** - Found in: `parser.rs`
+- **`DropNotNull`** - Found in: `parser.rs`
+- **`DropStatement`** - Found in: `parser.rs`
+- **`data_type`** - Found in: `parser.rs`
+- **`data_types`** - Found in: `parser.rs`
+- **`database_name`** - Found in: `parser.rs`
+- **`datatype`** - Found in: `parser.rs`
+- **`db_name`** - Found in: `parser.rs`
+- **`dead_code`** - Found in: `tokenizer.rs`
+- **`default`** - Found in: `parser.rs`
+- **`default_char`** - Found in: `tokenizer.rs`
+- **`default_expr`** - Found in: `parser.rs`
+- **`define_keywords`** - Found in: `keywords.rs`
+- **`definition`** - Found in: `parser.rs`
+- **`delimited`** - Found in: `tokenizer.rs`
+- **`derive`** - Found in: `parser.rs`, `keywords.rs`, `tokenizer.rs`
+- **`description`** - Found in: `parser.rs`
+- **`dialects`** - Found in: `tokenizer.rs`
+- **`distributed_by`** - Found in: `parser.rs`
+- **`doc`** - Found in: `lib.rs`
+- **`doc_markdown`** - Found in: `lib.rs`
+- **`dollar_quoted_string`** - Found in: `parser.rs`
+- **`duration_secs`** - Found in: `parser.rs`
+
+### E
+
+- **`EXCEPT`** - Found in: `parser.rs`
+- **`EXISTS`** - Found in: `parser.rs`
+- **`EmitMode`** - Found in: `parser.rs`
+- **`Err`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`ErrMode`** - Found in: `parser.rs`
+- **`EscapeChar`** - Found in: `parser.rs`
+- **`ExclamationMark`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`ExclamationMarkDoubleTilde`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`ExclamationMarkDoubleTildeAsterisk`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`ExclamationMarkTilde`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`ExclamationMarkTildeAsterisk`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Exists`** - Found in: `parser.rs`
+- **`ExistsAll`** - Found in: `parser.rs`
+- **`ExistsAny`** - Found in: `parser.rs`
+- **`ExplainAnalyzeStreamJob`** - Found in: `parser.rs`
+- **`ExplainFormat`** - Found in: `parser.rs`
+- **`ExplainOptions`** - Found in: `parser.rs`
+- **`ExplainType`** - Found in: `parser.rs`
+- **`Expr`** - Found in: `parser.rs`
+- **`ExprQualifiedWildcard`** - Found in: `parser.rs`
+- **`ExprWithAlias`** - Found in: `parser.rs`
+- **`emit_mode`** - Found in: `parser.rs`
+- **`empty`** - Found in: `parser.rs`
+- **`end_index`** - Found in: `parser.rs`
+- **`engine_name`** - Found in: `parser.rs`
+- **`ensure_multiple_dialects_are_tested`** - Found in: `test_utils.rs`
+- **`ensure_not_set`** - Found in: `parser.rs`
+- **`ensure_parse_value`** - Found in: `parser.rs`
+- **`enum_variant_names`** - Found in: `keywords.rs`
+- **`eof`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`eq_ignore_ascii_case`** - Found in: `parser.rs`
+- **`error`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`escape`** - Found in: `parser.rs`
+- **`escape_char`** - Found in: `parser.rs`
+- **`exactly_one`** - Found in: `parser.rs`
+- **`except_cols`** - Found in: `parser.rs`
+- **`exists`** - Found in: `parser.rs`
+- **`exists_node`** - Found in: `parser.rs`
+- **`expect`** - Found in: `parser.rs`, `keywords.rs`, `lib.rs`
+- **`expect_keyword`** - Found in: `parser.rs`
+- **`expect_keywords`** - Found in: `parser.rs`
+- **`expect_one_of_keywords`** - Found in: `parser.rs`
+- **`expect_token`** - Found in: `parser.rs`
+- **`expect_word`** - Found in: `parser.rs`
+- **`expected`** - Found in: `parser.rs`
+- **`expected_at`** - Found in: `parser.rs`
+- **`expected_depth`** - Found in: `parser.rs`
+- **`expecting_statement_delimiter`** - Found in: `parser.rs`
+- **`explain`** - Found in: `parser.rs`
+- **`explain_format`** - Found in: `parser.rs`
+- **`explain_key_words`** - Found in: `parser.rs`
+- **`explain_type`** - Found in: `parser.rs`
+- **`expr_case`** - Found in: `parser.rs`
+- **`expr_cast`** - Found in: `parser.rs`
+- **`expr_concat_wildcard_expr`** - Found in: `parser.rs`
+- **`expr_extract`** - Found in: `parser.rs`
+- **`expr_from_projection`** - Found in: `test_utils.rs`
+- **`expr_list`** - Found in: `parser.rs`
+- **`expr_overlay`** - Found in: `parser.rs`
+- **`expr_position`** - Found in: `parser.rs`
+- **`expr_substring`** - Found in: `parser.rs`
+- **`expr_try_cast`** - Found in: `parser.rs`
+- **`extend`** - Found in: `parser.rs`
+- **`external_table_name`** - Found in: `parser.rs`
+- **`extract`** - Found in: `parser.rs`
+
+### F
+
+- **`FROM`** - Found in: `parser.rs`
+- **`FUNCTION`** - Found in: `tokenizer.rs`
+- **`FetchCursor`** - Found in: `parser.rs`
+- **`FetchCursorStatement`** - Found in: `parser.rs`
+- **`FieldIdentifier`** - Found in: `parser.rs`
+- **`FnMut`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Following`** - Found in: `parser.rs`
+- **`ForeignKey`** - Found in: `parser.rs`
+- **`FormatEncode`** - Found in: `parser.rs`
+- **`FromExternalError`** - Found in: `parser.rs`
+- **`FullOuter`** - Found in: `parser.rs`
+- **`Function`** - Found in: `parser.rs`
+- **`FunctionArg`** - Found in: `parser.rs`
+- **`FunctionArgExpr`** - Found in: `parser.rs`
+- **`FunctionArgList`** - Found in: `parser.rs`
+- **`FunctionBehavior`** - Found in: `parser.rs`
+- **`FunctionDefinition`** - Found in: `parser.rs`
+- **`FunctionDesc`** - Found in: `parser.rs`
+- **`Functions`** - Found in: `parser.rs`
+- **`feature`** - Found in: `lib.rs`
+- **`filter`** - Found in: `tokenizer.rs`
+- **`filter_expr`** - Found in: `parser.rs`
+- **`find`** - Found in: `parser.rs`
+- **`first`** - Found in: `parser.rs`, `test_utils.rs`
+- **`first_char`** - Found in: `tokenizer.rs`
+- **`flatten`** - Found in: `parser.rs`
+- **`fmt`** - Found in: `parser.rs`, `keywords.rs`, `tokenizer.rs`
+- **`foreign_table`** - Found in: `parser.rs`
+- **`format_encode`** - Found in: `parser.rs`
+- **`format_error`** - Found in: `lib.rs`
+- **`fractional_seconds_precision`** - Found in: `parser.rs`
+- **`fragment_id`** - Found in: `parser.rs`
+- **`frame_end`** - Found in: `parser.rs`
+- **`frame_start`** - Found in: `parser.rs`
+- **`from`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`from_external_error`** - Found in: `parser.rs`
+- **`from_str_radix`** - Found in: `tokenizer.rs`
+- **`from_u32`** - Found in: `tokenizer.rs`
+- **`from_utf8`** - Found in: `tokenizer.rs`
+- **`fsec_precision`** - Found in: `parser.rs`
+- **`func`** - Found in: `parser.rs`
+- **`func_desc`** - Found in: `parser.rs`
+- **`func_descs`** - Found in: `parser.rs`
+
+### G
+
+- **`Gap`** - Found in: `parser.rs`
+- **`GeneratedColumns`** - Found in: `parser.rs`
+- **`GrantObjects`** - Found in: `parser.rs`
+- **`GroupingSets`** - Found in: `parser.rs`
+- **`GtEq`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`generate_series`** - Found in: `parser.rs`
+- **`get`** - Found in: `parser.rs`
+- **`get_next_precedence`** - Found in: `parser.rs`
+- **`granted_by`** - Found in: `parser.rs`
+- **`group_by`** - Found in: `parser.rs`
+- **`groupby_having`** - Found in: `parser.rs`
+
+### H
+
+- **`HOUR`** - Found in: `parser.rs`
+- **`HashArrow`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`HashLongArrow`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`HashMinus`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`HexStringLiteral`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`header_inner_expect_type`** - Found in: `parser.rs`
+- **`hex_byte_process`** - Found in: `tokenizer.rs`
+
+### I
+
+- **`ILike`** - Found in: `parser.rs`
+- **`Ident`** - Found in: `parser.rs`
+- **`Identifier`** - Found in: `parser.rs`
+- **`InList`** - Found in: `parser.rs`
+- **`InOut`** - Found in: `parser.rs`
+- **`InSubquery`** - Found in: `parser.rs`
+- **`IncludeOption`** - Found in: `parser.rs`
+- **`IncludeOptionItem`** - Found in: `parser.rs`
+- **`Index`** - Found in: `parser.rs`
+- **`Inner`** - Found in: `parser.rs`, `test_utils.rs`
+- **`InternalTable`** - Found in: `parser.rs`
+- **`IntoIterator`** - Found in: `test_utils.rs`
+- **`IsDistinctFrom`** - Found in: `parser.rs`
+- **`IsFalse`** - Found in: `parser.rs`
+- **`IsJson`** - Found in: `parser.rs`
+- **`IsLateral`** - Found in: `parser.rs`
+- **`IsNotDistinctFrom`** - Found in: `parser.rs`
+- **`IsNotFalse`** - Found in: `parser.rs`
+- **`IsNotNull`** - Found in: `parser.rs`
+- **`IsNotTrue`** - Found in: `parser.rs`
+- **`IsNotUnknown`** - Found in: `parser.rs`
+- **`IsNull`** - Found in: `parser.rs`
+- **`IsOptional`** - Found in: `parser.rs`
+- **`IsTrue`** - Found in: `parser.rs`
+- **`IsUnknown`** - Found in: `parser.rs`
+- **`IsolationLevel`** - Found in: `parser.rs`
+- **`id_parts`** - Found in: `parser.rs`
+- **`identifier`** - Found in: `parser.rs`
+- **`if_exists`** - Found in: `parser.rs`
+- **`if_not_exists`** - Found in: `parser.rs`
+- **`if_same_then_else`** - Found in: `parser.rs`
+- **`ignore_nulls`** - Found in: `parser.rs`
+- **`impl_parse_to`** - Found in: `parser.rs`
+- **`in_op`** - Found in: `parser.rs`
+- **`include_column_options`** - Found in: `parser.rs`
+- **`include_options`** - Found in: `parser.rs`
+- **`index_name`** - Found in: `parser.rs`
+- **`inner`** - Found in: `parser.rs`
+- **`inner_field`** - Found in: `parser.rs`
+- **`inner_msg`** - Found in: `parser.rs`
+- **`instrument`** - Found in: `parser.rs`
+- **`int`** - Found in: `parser.rs`
+- **`into`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`into_iter`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`is_alphanumeric`** - Found in: `tokenizer.rs`
+- **`is_ascii_alphabetic`** - Found in: `tokenizer.rs`
+- **`is_ascii_alphanumeric`** - Found in: `tokenizer.rs`
+- **`is_ascii_digit`** - Found in: `tokenizer.rs`
+- **`is_ascii_hexdigit`** - Found in: `tokenizer.rs`
+- **`is_delimited_identifier_start`** - Found in: `tokenizer.rs`
+- **`is_digit`** - Found in: `tokenizer.rs`
+- **`is_empty`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`is_err`** - Found in: `parser.rs`
+- **`is_escaped`** - Found in: `tokenizer.rs`
+- **`is_identifier_part`** - Found in: `tokenizer.rs`
+- **`is_identifier_start`** - Found in: `tokenizer.rs`
+- **`is_none`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`is_primary`** - Found in: `parser.rs`
+- **`is_some`** - Found in: `parser.rs`
+- **`is_some_and`** - Found in: `parser.rs`
+- **`is_table`** - Found in: `parser.rs`
+- **`is_terminated`** - Found in: `tokenizer.rs`
+- **`iso_level`** - Found in: `parser.rs`
+- **`item_type`** - Found in: `parser.rs`
+- **`iter`** - Found in: `parser.rs`
+
+### J
+
+- **`JobIdents`** - Found in: `parser.rs`
+- **`JoinConstraint`** - Found in: `parser.rs`, `test_utils.rs`
+- **`JoinOperator`** - Found in: `parser.rs`, `test_utils.rs`
+- **`JsonPredicateType`** - Found in: `parser.rs`
+- **`job_id`** - Found in: `parser.rs`
+- **`job_ids`** - Found in: `parser.rs`
+- **`join`** - Found in: `parser.rs`, `test_utils.rs`
+- **`join_constraint`** - Found in: `parser.rs`
+- **`join_operator`** - Found in: `parser.rs`, `test_utils.rs`
+- **`join_operator_type`** - Found in: `parser.rs`
+- **`join_type`** - Found in: `parser.rs`
+
+### K
+
+- **`Keyword`** - Found in: `parser.rs`, `keywords.rs`
+- **`Kill`** - Found in: `parser.rs`
+- **`key_encode`** - Found in: `parser.rs`
+- **`keyword`** - Found in: `tokenizer.rs`
+- **`keywords`** - Found in: `parser.rs`
+- **`kw_def`** - Found in: `keywords.rs`
+
+### L
+
+- **`LambdaFunction`** - Found in: `parser.rs`
+- **`LateralView`** - Found in: `parser.rs`
+- **`LeftOuter`** - Found in: `parser.rs`
+- **`Like`** - Found in: `parser.rs`
+- **`Link`** - Found in: `parser.rs`
+- **`List`** - Found in: `parser.rs`
+- **`Location`** - Found in: `tokenizer.rs`
+- **`LogicalAnd`** - Found in: `parser.rs`
+- **`LogicalOr`** - Found in: `parser.rs`
+- **`LogicalXor`** - Found in: `parser.rs`
+- **`LongArrow`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`LtEq`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`languages`** - Found in: `parser.rs`
+- **`last`** - Found in: `parser.rs`
+- **`last_ch`** - Found in: `tokenizer.rs`
+- **`last_field`** - Found in: `parser.rs`
+- **`lateral_col_alias`** - Found in: `parser.rs`
+- **`lateral_view`** - Found in: `parser.rs`
+- **`lateral_view_name`** - Found in: `parser.rs`
+- **`lateral_views`** - Found in: `parser.rs`
+- **`leading_field`** - Found in: `parser.rs`
+- **`leading_precision`** - Found in: `parser.rs`
+- **`len`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`let`** - Found in: `parser.rs`
+- **`let_chains`** - Found in: `lib.rs`
+- **`lift_singleton`** - Found in: `parser.rs`
+- **`lines`** - Found in: `parser.rs`
+- **`list`** - Found in: `parser.rs`
+- **`literal_uint`** - Found in: `parser.rs`
+
+### M
+
+- **`MINUTE`** - Found in: `parser.rs`
+- **`MaterializedView`** - Found in: `parser.rs`
+- **`ModalResult`** - Found in: `parser.rs`
+- **`MulDiv`** - Found in: `parser.rs`
+- **`MultiLineComment`** - Found in: `tokenizer.rs`
+- **`Mviews`** - Found in: `parser.rs`
+- **`macro_export`** - Found in: `parser.rs`
+- **`macro_rules`** - Found in: `parser.rs`, `keywords.rs`
+- **`make_keyword`** - Found in: `tokenizer.rs`
+- **`make_word`** - Found in: `tokenizer.rs`
+- **`map`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`map_err`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`map_or`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`match`** - Found in: `parser.rs`, `test_utils.rs`
+- **`matching_end_quote`** - Found in: `tokenizer.rs`
+- **`materialized_view`** - Found in: `parser.rs`
+- **`maybe_parse`** - Found in: `parser.rs`
+- **`min_bigint`** - Found in: `parser.rs`
+- **`must_use`** - Found in: `parser.rs`
+- **`myfunc`** - Found in: `lib.rs`
+
+### N
+
+- **`NOT`** - Found in: `parser.rs`
+- **`NationalStringLiteral`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Nested`** - Found in: `parser.rs`
+- **`NestedJoin`** - Found in: `parser.rs`
+- **`NoAction`** - Found in: `parser.rs`
+- **`NoKeyword`** - Found in: `parser.rs`, `keywords.rs`, `tokenizer.rs`
+- **`NoOthers`** - Found in: `parser.rs`
+- **`NotEq`** - Found in: `parser.rs`
+- **`NotLateral`** - Found in: `parser.rs`
+- **`NotNull`** - Found in: `parser.rs`
+- **`Number`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`name`** - Found in: `parser.rs`
+- **`names`** - Found in: `parser.rs`
+- **`need_constraint`** - Found in: `parser.rs`
+- **`nested_expr`** - Found in: `parser.rs`
+- **`new`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`new_column_name`** - Found in: `parser.rs`
+- **`new_credential`** - Found in: `parser.rs`
+- **`new_expr`** - Found in: `parser.rs`
+- **`new_name`** - Found in: `parser.rs`
+- **`new_owner_name`** - Found in: `parser.rs`
+- **`new_schema_name`** - Found in: `parser.rs`
+- **`new_unchecked`** - Found in: `test_utils.rs`
+- **`next`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`next_c`** - Found in: `tokenizer.rs`
+- **`next_char`** - Found in: `tokenizer.rs`
+- **`next_precedence`** - Found in: `parser.rs`
+- **`next_token`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`next_token_no_skip`** - Found in: `parser.rs`
+- **`next_token_with_location`** - Found in: `tokenizer.rs`
+- **`no_std`** - Found in: `lib.rs`
+- **`non_camel_case_types`** - Found in: `keywords.rs`
+- **`none`** - Found in: `parser.rs`
+- **`not`** - Found in: `parser.rs`, `tokenizer.rs`, `lib.rs`, `test_utils.rs`
+- **`now`** - Found in: `parser.rs`
+- **`nth`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`nulls_first`** - Found in: `parser.rs`
+- **`number`** - Found in: `tokenizer.rs`, `test_utils.rs`
+
+### O
+
+- **`OVERLAY`** - Found in: `parser.rs`
+- **`ObjectName`** - Found in: `parser.rs`, `test_utils.rs`
+- **`OnConflict`** - Found in: `parser.rs`
+- **`OnWindowClose`** - Found in: `parser.rs`
+- **`OperateFunctionArg`** - Found in: `parser.rs`
+- **`OrderByExpr`** - Found in: `parser.rs`
+- **`object_name`** - Found in: `parser.rs`
+- **`object_type`** - Found in: `parser.rs`
+- **`octal_byte_process`** - Found in: `tokenizer.rs`
+- **`offset`** - Found in: `parser.rs`
+- **`ok_or_else`** - Found in: `tokenizer.rs`
+- **`old_column_name`** - Found in: `parser.rs`
+- **`old_name`** - Found in: `parser.rs`
+- **`on_conflict`** - Found in: `parser.rs`
+- **`on_delete`** - Found in: `parser.rs`
+- **`on_update`** - Found in: `parser.rs`
+- **`one_statement_parses_to`** - Found in: `test_utils.rs`
+- **`only`** - Found in: `test_utils.rs`
+- **`only_statement`** - Found in: `test_utils.rs`
+- **`opt`** - Found in: `parser.rs`
+- **`or_replace`** - Found in: `parser.rs`
+- **`order_by`** - Found in: `parser.rs`
+- **`order_by_limit`** - Found in: `parser.rs`
+- **`order_by_window`** - Found in: `parser.rs`
+- **`owner_name`** - Found in: `parser.rs`
+
+### P
+
+- **`PGQualified`** - Found in: `parser.rs`
+- **`POSITION`** - Found in: `parser.rs`
+- **`PROCTIME`** - Found in: `parser.rs`
+- **`Parameter`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Parser`** - Found in: `parser.rs`, `test_utils.rs`
+- **`ParserError`** - Found in: `parser.rs`, `test_utils.rs`
+- **`ParserExt`** - Found in: `parser.rs`
+- **`PartialEq`** - Found in: `parser.rs`, `keywords.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`PartialOrd`** - Found in: `parser.rs`, `keywords.rs`
+- **`PathExists`** - Found in: `parser.rs`
+- **`PathMatch`** - Found in: `parser.rs`
+- **`Period`** - Found in: `tokenizer.rs`
+- **`PlusMinus`** - Found in: `parser.rs`
+- **`PostfixFactorial`** - Found in: `parser.rs`
+- **`Precedence`** - Found in: `parser.rs`
+- **`Preceding`** - Found in: `parser.rs`
+- **`ProcessList`** - Found in: `parser.rs`
+- **`ProcessTime`** - Found in: `parser.rs`
+- **`ProcessTimeWithInterval`** - Found in: `parser.rs`
+- **`parentheses`** - Found in: `parser.rs`
+- **`parse`** - Found in: `parser.rs`, `test_utils.rs`
+- **`parse_all_or_distinct`** - Found in: `parser.rs`
+- **`parse_all_or_distinct_on`** - Found in: `parser.rs`
+- **`parse_alter`** - Found in: `parser.rs`
+- **`parse_alter_backfill_rate_limit`** - Found in: `parser.rs`
+- **`parse_alter_connection`** - Found in: `parser.rs`
+- **`parse_alter_database`** - Found in: `parser.rs`
+- **`parse_alter_dml_rate_limit`** - Found in: `parser.rs`
+- **`parse_alter_fragment`** - Found in: `parser.rs`
+- **`parse_alter_fragment_rate_limit`** - Found in: `parser.rs`
+- **`parse_alter_function`** - Found in: `parser.rs`
+- **`parse_alter_index`** - Found in: `parser.rs`
+- **`parse_alter_schema`** - Found in: `parser.rs`
+- **`parse_alter_secret`** - Found in: `parser.rs`
+- **`parse_alter_sink`** - Found in: `parser.rs`
+- **`parse_alter_sink_rate_limit`** - Found in: `parser.rs`
+- **`parse_alter_source`** - Found in: `parser.rs`
+- **`parse_alter_source_rate_limit`** - Found in: `parser.rs`
+- **`parse_alter_subscription`** - Found in: `parser.rs`
+- **`parse_alter_system`** - Found in: `parser.rs`
+- **`parse_alter_table`** - Found in: `parser.rs`
+- **`parse_alter_user`** - Found in: `parser.rs`
+- **`parse_alter_view`** - Found in: `parser.rs`
+- **`parse_analyze`** - Found in: `parser.rs`
+- **`parse_analyze_target`** - Found in: `parser.rs`
+- **`parse_argument_list`** - Found in: `parser.rs`
+- **`parse_array_expr`** - Found in: `parser.rs`
+- **`parse_array_index`** - Found in: `parser.rs`
+- **`parse_array_inner`** - Found in: `parser.rs`
+- **`parse_as_of`** - Found in: `parser.rs`
+- **`parse_assignment`** - Found in: `parser.rs`
+- **`parse_backfill_order_strategy`** - Found in: `parser.rs`
+- **`parse_begin`** - Found in: `parser.rs`
+- **`parse_between`** - Found in: `parser.rs`
+- **`parse_cancel_job`** - Found in: `parser.rs`
+- **`parse_case_expr`** - Found in: `parser.rs`
+- **`parse_cast_expr`** - Found in: `parser.rs`
+- **`parse_close_cursor`** - Found in: `parser.rs`
+- **`parse_column_def`** - Found in: `parser.rs`
+- **`parse_columns_with_watermark`** - Found in: `parser.rs`
+- **`parse_comma_separated`** - Found in: `parser.rs`
+- **`parse_comment`** - Found in: `parser.rs`
+- **`parse_commit`** - Found in: `parser.rs`
+- **`parse_commit_rollback_chain`** - Found in: `parser.rs`
+- **`parse_copy`** - Found in: `parser.rs`
+- **`parse_corresponding`** - Found in: `parser.rs`
+- **`parse_create`** - Found in: `parser.rs`
+- **`parse_create_aggregate`** - Found in: `parser.rs`
+- **`parse_create_connection`** - Found in: `parser.rs`
+- **`parse_create_database`** - Found in: `parser.rs`
+- **`parse_create_function`** - Found in: `parser.rs`
+- **`parse_create_function_body`** - Found in: `parser.rs`
+- **`parse_create_function_using`** - Found in: `parser.rs`
+- **`parse_create_index`** - Found in: `parser.rs`
+- **`parse_create_schema`** - Found in: `parser.rs`
+- **`parse_create_secret`** - Found in: `parser.rs`
+- **`parse_create_sink`** - Found in: `parser.rs`
+- **`parse_create_source`** - Found in: `parser.rs`
+- **`parse_create_subscription`** - Found in: `parser.rs`
+- **`parse_create_table`** - Found in: `parser.rs`
+- **`parse_create_user`** - Found in: `parser.rs`
+- **`parse_create_view`** - Found in: `parser.rs`
+- **`parse_cte`** - Found in: `parser.rs`
+- **`parse_cte_inner`** - Found in: `parser.rs`
+- **`parse_data_type`** - Found in: `parser.rs`
+- **`parse_date_time_field`** - Found in: `parser.rs`
+- **`parse_date_time_field_in_extract`** - Found in: `parser.rs`
+- **`parse_deallocate`** - Found in: `parser.rs`
+- **`parse_declare`** - Found in: `parser.rs`
+- **`parse_delete`** - Found in: `parser.rs`
+- **`parse_derived_table_factor`** - Found in: `parser.rs`
+- **`parse_describe`** - Found in: `parser.rs`
+- **`parse_discard`** - Found in: `parser.rs`
+- **`parse_drop`** - Found in: `parser.rs`
+- **`parse_drop_aggregate`** - Found in: `parser.rs`
+- **`parse_drop_function`** - Found in: `parser.rs`
+- **`parse_emit_mode`** - Found in: `parser.rs`
+- **`parse_escape`** - Found in: `parser.rs`
+- **`parse_exactly_one`** - Found in: `parser.rs`
+- **`parse_except`** - Found in: `parser.rs`
+- **`parse_execute`** - Found in: `parser.rs`
+- **`parse_exists_expr`** - Found in: `parser.rs`
+- **`parse_explain`** - Found in: `parser.rs`
+- **`parse_explain_option`** - Found in: `parser.rs`
+- **`parse_explain_options`** - Found in: `parser.rs`
+- **`parse_expr`** - Found in: `parser.rs`, `test_utils.rs`
+- **`parse_extract_expr`** - Found in: `parser.rs`
+- **`parse_fetch`** - Found in: `parser.rs`
+- **`parse_fetch_cursor`** - Found in: `parser.rs`
+- **`parse_fields`** - Found in: `parser.rs`
+- **`parse_fixed_backfill_order`** - Found in: `parser.rs`
+- **`parse_format_encode_with_connector`** - Found in: `parser.rs`
+- **`parse_from_and_identifier`** - Found in: `parser.rs`
+- **`parse_function`** - Found in: `parser.rs`
+- **`parse_function_arg`** - Found in: `parser.rs`
+- **`parse_function_args`** - Found in: `parser.rs`
+- **`parse_function_definition`** - Found in: `parser.rs`
+- **`parse_function_desc`** - Found in: `parser.rs`
+- **`parse_function_desc_str`** - Found in: `parser.rs`
+- **`parse_grant`** - Found in: `parser.rs`
+- **`parse_grant_permission`** - Found in: `parser.rs`
+- **`parse_grant_revoke_privileges_objects`** - Found in: `parser.rs`
+- **`parse_group_by_expr`** - Found in: `parser.rs`
+- **`parse_handle_conflict_behavior`** - Found in: `parser.rs`
+- **`parse_identifier`** - Found in: `parser.rs`
+- **`parse_identifier_non_reserved`** - Found in: `parser.rs`
+- **`parse_identifiers`** - Found in: `parser.rs`
+- **`parse_identifiers_non_keywords`** - Found in: `parser.rs`
+- **`parse_in`** - Found in: `parser.rs`
+- **`parse_include_options`** - Found in: `parser.rs`
+- **`parse_infix`** - Found in: `parser.rs`
+- **`parse_insert`** - Found in: `parser.rs`
+- **`parse_is_json`** - Found in: `parser.rs`
+- **`parse_join_constraint`** - Found in: `parser.rs`
+- **`parse_keyword`** - Found in: `parser.rs`
+- **`parse_keywords`** - Found in: `parser.rs`
+- **`parse_kill_process`** - Found in: `parser.rs`
+- **`parse_limit`** - Found in: `parser.rs`
+- **`parse_literal_interval`** - Found in: `parser.rs`
+- **`parse_literal_string`** - Found in: `parser.rs`
+- **`parse_literal_uint`** - Found in: `parser.rs`
+- **`parse_map_expr`** - Found in: `parser.rs`
+- **`parse_map_key`** - Found in: `parser.rs`
+- **`parse_next`** - Found in: `parser.rs`
+- **`parse_number_value`** - Found in: `parser.rs`
+- **`parse_object_name`** - Found in: `parser.rs`
+- **`parse_object_name_str`** - Found in: `parser.rs`
+- **`parse_offset`** - Found in: `parser.rs`
+- **`parse_on_conflict`** - Found in: `parser.rs`
+- **`parse_one_of_keywords`** - Found in: `parser.rs`
+- **`parse_optional_alias`** - Found in: `parser.rs`
+- **`parse_optional_boolean`** - Found in: `parser.rs`
+- **`parse_optional_column_option`** - Found in: `parser.rs`
+- **`parse_optional_precision`** - Found in: `parser.rs`
+- **`parse_optional_precision_scale`** - Found in: `parser.rs`
+- **`parse_optional_table_alias`** - Found in: `parser.rs`
+- **`parse_optional_table_constraint`** - Found in: `parser.rs`
+- **`parse_optional_watermark`** - Found in: `parser.rs`
+- **`parse_options`** - Found in: `parser.rs`
+- **`parse_options_inner`** - Found in: `parser.rs`
+- **`parse_options_with_preceding_keyword`** - Found in: `parser.rs`
+- **`parse_order_by_expr`** - Found in: `parser.rs`
+- **`parse_overlay_expr`** - Found in: `parser.rs`
+- **`parse_param`** - Found in: `parser.rs`
+- **`parse_parenthesized_column_list`** - Found in: `parser.rs`
+- **`parse_pg_cast`** - Found in: `parser.rs`
+- **`parse_position_expr`** - Found in: `parser.rs`
+- **`parse_prefix`** - Found in: `parser.rs`
+- **`parse_prepare`** - Found in: `parser.rs`
+- **`parse_qualified_operator`** - Found in: `parser.rs`
+- **`parse_query`** - Found in: `parser.rs`
+- **`parse_query_body`** - Found in: `parser.rs`
+- **`parse_referential_action`** - Found in: `parser.rs`
+- **`parse_returning`** - Found in: `parser.rs`
+- **`parse_revoke`** - Found in: `parser.rs`
+- **`parse_rollback`** - Found in: `parser.rs`
+- **`parse_row_expr`** - Found in: `parser.rs`
+- **`parse_schema`** - Found in: `parser.rs`
+- **`parse_secret_ref`** - Found in: `parser.rs`
+- **`parse_select`** - Found in: `parser.rs`
+- **`parse_select_item`** - Found in: `parser.rs`
+- **`parse_set`** - Found in: `parser.rs`
+- **`parse_set_operator`** - Found in: `parser.rs`
+- **`parse_set_variable`** - Found in: `parser.rs`
+- **`parse_show`** - Found in: `parser.rs`
+- **`parse_show_create`** - Found in: `parser.rs`
+- **`parse_show_statement_filter`** - Found in: `parser.rs`
+- **`parse_simple_wildcard_expr`** - Found in: `parser.rs`
+- **`parse_since`** - Found in: `parser.rs`
+- **`parse_sql`** - Found in: `parser.rs`, `lib.rs`, `test_utils.rs`
+- **`parse_sql_option`** - Found in: `parser.rs`
+- **`parse_sql_statements`** - Found in: `test_utils.rs`
+- **`parse_start_transaction`** - Found in: `parser.rs`
+- **`parse_statement`** - Found in: `parser.rs`
+- **`parse_statements`** - Found in: `parser.rs`
+- **`parse_struct_selection`** - Found in: `parser.rs`
+- **`parse_subexpr`** - Found in: `parser.rs`
+- **`parse_substring_expr`** - Found in: `parser.rs`
+- **`parse_tab_value`** - Found in: `parser.rs`
+- **`parse_table_and_joins`** - Found in: `parser.rs`
+- **`parse_table_column_def`** - Found in: `parser.rs`
+- **`parse_table_factor`** - Found in: `parser.rs`
+- **`parse_to`** - Found in: `parser.rs`
+- **`parse_token_wrapped_exprs`** - Found in: `parser.rs`
+- **`parse_transaction_modes`** - Found in: `parser.rs`
+- **`parse_trim_expr`** - Found in: `parser.rs`
+- **`parse_trim_where`** - Found in: `parser.rs`
+- **`parse_truncate`** - Found in: `parser.rs`
+- **`parse_try_cast_expr`** - Found in: `parser.rs`
+- **`parse_tsv`** - Found in: `parser.rs`
+- **`parse_tuple`** - Found in: `parser.rs`
+- **`parse_update`** - Found in: `parser.rs`
+- **`parse_use`** - Found in: `parser.rs`
+- **`parse_value_and_obj_ref`** - Found in: `parser.rs`
+- **`parse_values`** - Found in: `parser.rs`
+- **`parse_wildcard_or_expr`** - Found in: `parser.rs`
+- **`parse_window_frame`** - Found in: `parser.rs`
+- **`parse_window_frame_bound`** - Found in: `parser.rs`
+- **`parse_window_frame_exclusion`** - Found in: `parser.rs`
+- **`parse_window_frame_units`** - Found in: `parser.rs`
+- **`parse_with_properties`** - Found in: `parser.rs`
+- **`parse_with_version_column`** - Found in: `parser.rs`
+- **`parse_word`** - Found in: `parser.rs`
+- **`parser_err`** - Found in: `parser.rs`
+- **`parser_subexpr`** - Found in: `parser.rs`
+- **`parses`** - Found in: `parser.rs`
+- **`partition_by`** - Found in: `parser.rs`
+- **`peek`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`peek_keyword`** - Found in: `parser.rs`
+- **`peek_nth_any_of_keywords`** - Found in: `parser.rs`
+- **`peek_nth_token`** - Found in: `parser.rs`
+- **`peek_token`** - Found in: `parser.rs`
+- **`peekable`** - Found in: `tokenizer.rs`
+- **`peeking_take_while`** - Found in: `tokenizer.rs`
+- **`pop`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`preceded`** - Found in: `parser.rs`
+- **`predicate`** - Found in: `tokenizer.rs`
+- **`process_id`** - Found in: `parser.rs`
+- **`processed`** - Found in: `tokenizer.rs`
+- **`proctime`** - Found in: `parser.rs`
+- **`pub`** - Found in: `parser.rs`
+- **`push`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`push_str`** - Found in: `parser.rs`, `tokenizer.rs`
+
+### Q
+
+- **`QualifiedOperator`** - Found in: `parser.rs`
+- **`QualifiedWildcard`** - Found in: `parser.rs`
+- **`Query`** - Found in: `parser.rs`, `test_utils.rs`
+- **`QuestionMark`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`QuestionMarkAmpersand`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`QuestionMarkPipe`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`query`** - Found in: `test_utils.rs`
+- **`query_body`** - Found in: `parser.rs`
+- **`quote_end`** - Found in: `tokenizer.rs`
+- **`quote_start`** - Found in: `tokenizer.rs`
+- **`quote_style`** - Found in: `parser.rs`, `tokenizer.rs`
+
+### R
+
+- **`ReadCommitted`** - Found in: `parser.rs`
+- **`ReadOnly`** - Found in: `parser.rs`
+- **`ReadUncommitted`** - Found in: `parser.rs`
+- **`ReadWrite`** - Found in: `parser.rs`
+- **`ReferentialAction`** - Found in: `parser.rs`
+- **`RefreshSchema`** - Found in: `parser.rs`
+- **`RenameColumn`** - Found in: `parser.rs`
+- **`RenameConstraint`** - Found in: `parser.rs`
+- **`RenameDatabase`** - Found in: `parser.rs`
+- **`RenameIndex`** - Found in: `parser.rs`
+- **`RenameSchema`** - Found in: `parser.rs`
+- **`RenameSink`** - Found in: `parser.rs`
+- **`RenameSource`** - Found in: `parser.rs`
+- **`RenameSubscription`** - Found in: `parser.rs`
+- **`RenameTable`** - Found in: `parser.rs`
+- **`RenameView`** - Found in: `parser.rs`
+- **`RepeatableRead`** - Found in: `parser.rs`
+- **`RightOuter`** - Found in: `parser.rs`
+- **`Rollup`** - Found in: `parser.rs`
+- **`Row`** - Found in: `parser.rs`
+- **`rate_limit`** - Found in: `parser.rs`
+- **`real_value`** - Found in: `parser.rs`
+- **`ref_as`** - Found in: `parser.rs`
+- **`referred_columns`** - Found in: `parser.rs`
+- **`register_tool`** - Found in: `lib.rs`
+- **`regular_binary_operator`** - Found in: `parser.rs`
+- **`reject_number_junk`** - Found in: `tokenizer.rs`
+- **`repeat`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`replace`** - Found in: `parser.rs`
+- **`reserved_kwds`** - Found in: `parser.rs`
+- **`resource_group`** - Found in: `parser.rs`
+- **`restricted_select`** - Found in: `parser.rs`
+- **`return_ok_if_some`** - Found in: `parser.rs`
+- **`return_type`** - Found in: `parser.rs`
+- **`revoke_grant_option`** - Found in: `parser.rs`
+- **`risingwave_sqlparser`** - Found in: `lib.rs`
+- **`row_format`** - Found in: `parser.rs`
+- **`row_schema_location`** - Found in: `parser.rs`
+- **`run_parser_method`** - Found in: `parser.rs`, `test_utils.rs`
+
+### S
+
+- **`SECOND`** - Found in: `parser.rs`
+- **`SECURE_COMPARE`** - Found in: `parser.rs`
+- **`SELECT`** - Found in: `keywords.rs`
+- **`Schemas`** - Found in: `parser.rs`
+- **`SecretRef`** - Found in: `parser.rs`
+- **`SecretRefAsType`** - Found in: `parser.rs`
+- **`SecretRefValue`** - Found in: `parser.rs`
+- **`Secrets`** - Found in: `parser.rs`
+- **`Select`** - Found in: `parser.rs`, `test_utils.rs`
+- **`SelectItem`** - Found in: `parser.rs`, `test_utils.rs`
+- **`SemiColon`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Sequences`** - Found in: `parser.rs`
+- **`SetBackfillRateLimit`** - Found in: `parser.rs`
+- **`SetDataType`** - Found in: `parser.rs`
+- **`SetDefault`** - Found in: `parser.rs`
+- **`SetDmlRateLimit`** - Found in: `parser.rs`
+- **`SetExpr`** - Found in: `parser.rs`, `test_utils.rs`
+- **`SetNotNull`** - Found in: `parser.rs`
+- **`SetNull`** - Found in: `parser.rs`
+- **`SetOperation`** - Found in: `parser.rs`
+- **`SetOperator`** - Found in: `parser.rs`
+- **`SetParallelism`** - Found in: `parser.rs`
+- **`SetResourceGroup`** - Found in: `parser.rs`
+- **`SetSchema`** - Found in: `parser.rs`
+- **`SetSinkProps`** - Found in: `parser.rs`
+- **`SetSinkRateLimit`** - Found in: `parser.rs`
+- **`SetSourceRateLimit`** - Found in: `parser.rs`
+- **`SetTimeZone`** - Found in: `parser.rs`
+- **`SetTimeZoneValue`** - Found in: `parser.rs`
+- **`SetTransaction`** - Found in: `parser.rs`
+- **`SetVariable`** - Found in: `parser.rs`
+- **`SetVariableValue`** - Found in: `parser.rs`
+- **`SetVariableValueSingle`** - Found in: `parser.rs`
+- **`ShiftLeft`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`ShiftRight`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`ShowColumn`** - Found in: `parser.rs`
+- **`ShowCommand`** - Found in: `parser.rs`
+- **`ShowCreateObject`** - Found in: `parser.rs`
+- **`ShowCreateType`** - Found in: `parser.rs`
+- **`ShowObject`** - Found in: `parser.rs`
+- **`ShowObjects`** - Found in: `parser.rs`
+- **`ShowStatementFilter`** - Found in: `parser.rs`
+- **`ShowTransactionIsolationLevel`** - Found in: `parser.rs`
+- **`ShowVariable`** - Found in: `parser.rs`
+- **`SimilarTo`** - Found in: `parser.rs`
+- **`Single`** - Found in: `parser.rs`
+- **`SingleLineComment`** - Found in: `tokenizer.rs`
+- **`SingleQuotedDef`** - Found in: `parser.rs`
+- **`SingleQuotedString`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Sink`** - Found in: `parser.rs`
+- **`Sinks`** - Found in: `parser.rs`
+- **`Some`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`SomeOp`** - Found in: `parser.rs`
+- **`SourceWatermark`** - Found in: `parser.rs`
+- **`Sources`** - Found in: `parser.rs`
+- **`SqlOption`** - Found in: `parser.rs`
+- **`SqlOptionValue`** - Found in: `parser.rs`
+- **`StartTransaction`** - Found in: `parser.rs`
+- **`StrError`** - Found in: `parser.rs`
+- **`Subquery`** - Found in: `parser.rs`
+- **`SubscriptionCursor`** - Found in: `parser.rs`
+- **`Subscriptions`** - Found in: `parser.rs`
+- **`SwapRenameSchema`** - Found in: `parser.rs`
+- **`SwapRenameSink`** - Found in: `parser.rs`
+- **`SwapRenameSource`** - Found in: `parser.rs`
+- **`SwapRenameSubscription`** - Found in: `parser.rs`
+- **`SwapRenameTable`** - Found in: `parser.rs`
+- **`SwapRenameView`** - Found in: `parser.rs`
+- **`scalar_as_agg`** - Found in: `parser.rs`
+- **`schema_name`** - Found in: `parser.rs`
+- **`secret_name`** - Found in: `parser.rs`
+- **`secret_ref`** - Found in: `parser.rs`
+- **`separated`** - Found in: `parser.rs`
+- **`separated_pair`** - Found in: `parser.rs`
+- **`sequences`** - Found in: `tokenizer.rs`
+- **`set_operation`** - Found in: `parser.rs`
+- **`show_type`** - Found in: `parser.rs`
+- **`signature_expr`** - Found in: `parser.rs`
+- **`simple_wildcard_expr`** - Found in: `parser.rs`
+- **`single_quoted_string`** - Found in: `parser.rs`
+- **`sink_name`** - Found in: `parser.rs`
+- **`snapshot_id`** - Found in: `parser.rs`
+- **`some`** - Found in: `parser.rs`
+- **`source`** - Found in: `tokenizer.rs`
+- **`source_name`** - Found in: `parser.rs`
+- **`source_watermarks`** - Found in: `parser.rs`
+- **`split`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`split_at`** - Found in: `parser.rs`
+- **`sql_line`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`sqrt`** - Found in: `tokenizer.rs`
+- **`statement`** - Found in: `parser.rs`
+- **`statements`** - Found in: `parser.rs`
+- **`string_keyword`** - Found in: `keywords.rs`
+- **`sub_expr`** - Found in: `parser.rs`
+- **`subscription_name`** - Found in: `parser.rs`
+
+### T
+
+- **`TODO`** - Found in: `parser.rs`
+- **`TRIM`** - Found in: `parser.rs`
+- **`TRY_CAST`** - Found in: `parser.rs`
+- **`Table`** - Found in: `parser.rs`
+- **`TableAlias`** - Found in: `parser.rs`, `test_utils.rs`
+- **`TableColumnDef`** - Found in: `parser.rs`
+- **`TableConstraint`** - Found in: `parser.rs`
+- **`TableFactor`** - Found in: `parser.rs`, `test_utils.rs`
+- **`TableFunction`** - Found in: `parser.rs`
+- **`TableWithJoins`** - Found in: `parser.rs`
+- **`Tables`** - Found in: `parser.rs`
+- **`TildeAsterisk`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`TimestampMsNum`** - Found in: `parser.rs`
+- **`TimestampNum`** - Found in: `parser.rs`
+- **`TimestampString`** - Found in: `parser.rs`
+- **`ToOwned`** - Found in: `tokenizer.rs`
+- **`ToString`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`Token`** - Found in: `tokenizer.rs`
+- **`TokenWithLocation`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Tokenizer`** - Found in: `tokenizer.rs`
+- **`TokenizerError`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`TransactionAccessMode`** - Found in: `parser.rs`
+- **`TransactionIsolationLevel`** - Found in: `parser.rs`
+- **`TransactionMode`** - Found in: `parser.rs`
+- **`Tree`** - Found in: `parser.rs`, `tokenizer.rs`, `lib.rs`
+- **`TrimWhereField`** - Found in: `parser.rs`
+- **`TypedString`** - Found in: `parser.rs`
+- **`table`** - Found in: `parser.rs`, `test_utils.rs`
+- **`table_alias`** - Found in: `test_utils.rs`
+- **`table_and_joins`** - Found in: `parser.rs`
+- **`table_name`** - Found in: `parser.rs`, `keywords.rs`
+- **`tag_name`** - Found in: `tokenizer.rs`
+- **`take`** - Found in: `parser.rs`
+- **`target_schema`** - Found in: `parser.rs`
+- **`target_sink`** - Found in: `parser.rs`
+- **`target_source`** - Found in: `parser.rs`
+- **`target_subscription`** - Found in: `parser.rs`
+- **`target_table`** - Found in: `parser.rs`
+- **`target_view`** - Found in: `parser.rs`
+- **`test_parse_integer_min`** - Found in: `parser.rs`
+- **`test_utils`** - Found in: `parser.rs`, `lib.rs`, `test_utils.rs`
+- **`tests`** - Found in: `test_utils.rs`
+- **`then`** - Found in: `parser.rs`
+- **`time_zone`** - Found in: `parser.rs`
+- **`to_ascii_lowercase`** - Found in: `tokenizer.rs`
+- **`to_ident`** - Found in: `parser.rs`
+- **`to_lowercase`** - Found in: `parser.rs`
+- **`to_owned`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`to_string`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`to_uppercase`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`to_vec`** - Found in: `parser.rs`
+- **`token_number`** - Found in: `parser.rs`
+- **`tokenize`** - Found in: `tokenizer.rs`
+- **`tokenize_bitwise_op`** - Found in: `tokenizer.rs`
+- **`tokenize_comment`** - Found in: `tokenizer.rs`
+- **`tokenize_comment_at_eof`** - Found in: `tokenizer.rs`
+- **`tokenize_dollar_preceded_value`** - Found in: `tokenizer.rs`
+- **`tokenize_explain_analyze_select`** - Found in: `tokenizer.rs`
+- **`tokenize_explain_select`** - Found in: `tokenizer.rs`
+- **`tokenize_invalid_string`** - Found in: `tokenizer.rs`
+- **`tokenize_invalid_string_cols`** - Found in: `tokenizer.rs`
+- **`tokenize_is_null`** - Found in: `tokenizer.rs`
+- **`tokenize_logical_xor`** - Found in: `tokenizer.rs`
+- **`tokenize_mismatched_quotes`** - Found in: `tokenizer.rs`
+- **`tokenize_multiline_comment`** - Found in: `tokenizer.rs`
+- **`tokenize_multiline_comment_with_even_asterisks`** - Found in: `tokenizer.rs`
+- **`tokenize_nested_multiline_comment`** - Found in: `tokenizer.rs`
+- **`tokenize_newline_in_string_literal`** - Found in: `tokenizer.rs`
+- **`tokenize_newlines`** - Found in: `tokenizer.rs`
+- **`tokenize_pg_regex_match`** - Found in: `tokenizer.rs`
+- **`tokenize_right_arrow`** - Found in: `tokenizer.rs`
+- **`tokenize_scalar_function`** - Found in: `tokenizer.rs`
+- **`tokenize_select_1`** - Found in: `tokenizer.rs`
+- **`tokenize_select_array`** - Found in: `tokenizer.rs`
+- **`tokenize_select_float`** - Found in: `tokenizer.rs`
+- **`tokenize_simple_select`** - Found in: `tokenizer.rs`
+- **`tokenize_single_line_comment`** - Found in: `tokenizer.rs`
+- **`tokenize_single_quoted_string`** - Found in: `tokenizer.rs`
+- **`tokenize_single_quoted_string_with_escape`** - Found in: `tokenizer.rs`
+- **`tokenize_string_predicate`** - Found in: `tokenizer.rs`
+- **`tokenize_string_string_concat`** - Found in: `tokenizer.rs`
+- **`tokenize_unterminated_string_literal`** - Found in: `tokenizer.rs`
+- **`tokenize_with_location`** - Found in: `parser.rs`, `tokenizer.rs`, `test_utils.rs`
+- **`tokenize_with_whitespace`** - Found in: `tokenizer.rs`
+- **`tokenize_word`** - Found in: `tokenizer.rs`
+- **`tokenizer`** - Found in: `tokenizer.rs`
+- **`tokenizer_error_impl`** - Found in: `tokenizer.rs`
+- **`track_caller`** - Found in: `test_utils.rs`
+- **`trim_matches`** - Found in: `parser.rs`
+- **`trim_what`** - Found in: `parser.rs`
+- **`trim_where`** - Found in: `parser.rs`
+- **`try_into`** - Found in: `parser.rs`
+- **`try_map`** - Found in: `parser.rs`
+
+### U
+
+- **`UNION`** - Found in: `parser.rs`
+- **`UnaryNot`** - Found in: `parser.rs`
+- **`UnaryOp`** - Found in: `parser.rs`
+- **`UnaryOperator`** - Found in: `parser.rs`
+- **`UnaryPosNeg`** - Found in: `parser.rs`
+- **`Unnamed`** - Found in: `parser.rs`
+- **`UnnamedExpr`** - Found in: `parser.rs`, `test_utils.rs`
+- **`UpdateFull`** - Found in: `parser.rs`
+- **`UpdateIfNotNull`** - Found in: `parser.rs`
+- **`Using`** - Found in: `parser.rs`
+- **`unescape_c_style`** - Found in: `tokenizer.rs`
+- **`unicode_seq`** - Found in: `tokenizer.rs`
+- **`union`** - Found in: `parser.rs`
+- **`unique_keys`** - Found in: `parser.rs`
+- **`unnecessary_wraps`** - Found in: `tokenizer.rs`
+- **`unwrap`** - Found in: `parser.rs`, `tokenizer.rs`, `lib.rs`, `test_utils.rs`
+- **`unwrap_or`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`unwrap_or_default`** - Found in: `parser.rs`
+- **`upper_case_acronyms`** - Found in: `lib.rs`
+- **`used`** - Found in: `tokenizer.rs`
+
+### V
+
+- **`Value`** - Found in: `parser.rs`
+- **`Values`** - Found in: `parser.rs`
+- **`VersionNum`** - Found in: `parser.rs`
+- **`VersionString`** - Found in: `parser.rs`
+- **`Views`** - Found in: `parser.rs`
+- **`value`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`verified_expr`** - Found in: `test_utils.rs`
+- **`verified_only_select`** - Found in: `test_utils.rs`
+- **`verified_query`** - Found in: `test_utils.rs`
+- **`verified_stmt`** - Found in: `test_utils.rs`
+- **`verify`** - Found in: `parser.rs`
+- **`view_name`** - Found in: `parser.rs`
+
+### W
+
+- **`WITH`** - Found in: `parser.rs`
+- **`WebhookSourceInfo`** - Found in: `parser.rs`
+- **`Where`** - Found in: `parser.rs`
+- **`Whitespace`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`Wildcard`** - Found in: `parser.rs`
+- **`WildcardOrExpr`** - Found in: `parser.rs`
+- **`WindowFrame`** - Found in: `parser.rs`
+- **`WindowFrameBound`** - Found in: `parser.rs`
+- **`WindowFrameBounds`** - Found in: `parser.rs`
+- **`WindowFrameExclusion`** - Found in: `parser.rs`
+- **`WindowFrameUnits`** - Found in: `parser.rs`
+- **`WindowSpec`** - Found in: `parser.rs`
+- **`WithProperties`** - Found in: `parser.rs`
+- **`Word`** - Found in: `parser.rs`, `tokenizer.rs`
+- **`wait_for_persistence`** - Found in: `parser.rs`
+- **`webhook_info`** - Found in: `parser.rs`
+- **`well`** - Found in: `tokenizer.rs`
+- **`wildcard_expr`** - Found in: `parser.rs`
+- **`wildcard_idx`** - Found in: `parser.rs`
+- **`window_frame`** - Found in: `parser.rs`
+- **`with_capacity`** - Found in: `tokenizer.rs`
+- **`with_column_list`** - Found in: `parser.rs`
+- **`with_grant_option`** - Found in: `parser.rs`
+- **`with_location`** - Found in: `tokenizer.rs`
+- **`with_options`** - Found in: `parser.rs`
+- **`with_ordinality`** - Found in: `parser.rs`
+- **`with_privileges_keyword`** - Found in: `parser.rs`
+- **`with_properties`** - Found in: `parser.rs`
+- **`with_quote_unchecked`** - Found in: `parser.rs`
+- **`with_ties`** - Found in: `parser.rs`
+- **`with_version_column`** - Found in: `parser.rs`
+- **`within_group`** - Found in: `parser.rs`
+- **`word_concat_wildcard_expr`** - Found in: `parser.rs`
+- **`word_uppercase`** - Found in: `tokenizer.rs`
+- **`write_str`** - Found in: `tokenizer.rs`
+
+
+---
+
+*Generated by Repo Book Generator v1.0.0*

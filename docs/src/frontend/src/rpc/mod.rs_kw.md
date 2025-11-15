@@ -1,0 +1,137 @@
+# Keywords: mod.rs
+
+## File
+- **Path:** `src/frontend/src/rpc/mod.rs`
+
+## Extracted Keywords
+
+This file contains 84 identified keywords/identifiers.
+
+### Alphabetical Index
+
+#### A
+
+- **`AutoSchemaChangeError`** - Identifier found in this file
+- **`and_then`** - Identifier found in this file
+- **`as_str`** - Identifier found in this file
+- **`async_trait`** - Identifier found in this file
+#### B
+
+- **`BoxedError`** - Identifier found in this file
+#### C
+
+- **`clone`** - Identifier found in this file
+- **`col_index_mapping`** - Identifier found in this file
+- **`collect`** - Identifier found in this file
+- **`collect_vec`** - Identifier found in this file
+- **`create_dummy_session`** - Identifier found in this file
+- **`create_source`** - Identifier found in this file
+#### D
+
+- **`database`** - Identifier found in this file
+- **`database_id`** - Identifier found in this file
+- **`ddl_service`** - Identifier found in this file
+- **`derive`** - Identifier found in this file
+#### E
+
+- **`elapse_since_running_sql`** - Identifier found in this file
+- **`elapsed_millis`** - Identifier found in this file
+- **`error`** - Identifier found in this file
+- **`expect`** - Identifier found in this file
+#### F
+
+- **`FollowUnchecked`** - Identifier found in this file
+- **`FrontendError`** - Identifier found in this file
+- **`FrontendService`** - Identifier found in this file
+- **`FrontendServiceImpl`** - Identifier found in this file
+- **`fragment_graph`** - Identifier found in this file
+- **`from`** - Identifier found in this file
+- **`frontend_service`** - Identifier found in this file
+- **`frontend_service_server`** - Identifier found in this file
+#### G
+
+- **`GetRunningSqlsRequest`** - Identifier found in this file
+- **`GetRunningSqlsResponse`** - Identifier found in this file
+- **`GetTableReplacePlanRequest`** - Identifier found in this file
+- **`GetTableReplacePlanResponse`** - Identifier found in this file
+- **`get`** - Identifier found in this file
+- **`get_new_table_definition_for_cdc_table`** - Identifier found in this file
+- **`get_new_table_plan`** - Identifier found in this file
+- **`get_replace_table_plan`** - Identifier found in this file
+- **`get_running_sqls`** - Identifier found in this file
+- **`get_table_replace_plan`** - Identifier found in this file
+#### I
+
+- **`into`** - Identifier found in this file
+- **`into_inner`** - Identifier found in this file
+- **`into_iter`** - Identifier found in this file
+#### J
+
+- **`job_type`** - Identifier found in this file
+#### L
+
+- **`let`** - Identifier found in this file
+#### M
+
+- **`map`** - Identifier found in this file
+#### N
+
+- **`new`** - Identifier found in this file
+- **`new_table_definition`** - Identifier found in this file
+- **`new_version_columns`** - Identifier found in this file
+#### O
+
+- **`ObjectName`** - Identifier found in this file
+- **`original_catalog`** - Identifier found in this file
+#### P
+
+- **`peer_addr`** - Identifier found in this file
+- **`pg_server`** - Identifier found in this file
+- **`process_id`** - Identifier found in this file
+#### R
+
+- **`ReplaceJob`** - Identifier found in this file
+- **`ReplaceJobPlan`** - Identifier found in this file
+- **`ReplaceTable`** - Identifier found in this file
+- **`RisingWave`** - Identifier found in this file
+- **`RpcRequest`** - Identifier found in this file
+- **`RpcResponse`** - Identifier found in this file
+- **`RunningSql`** - Identifier found in this file
+- **`RwError`** - Identifier found in this file
+- **`read`** - Identifier found in this file
+- **`replace_job`** - Identifier found in this file
+- **`replace_job_plan`** - Identifier found in this file
+- **`replace_plan`** - Identifier found in this file
+- **`risingwave_pb`** - Identifier found in this file
+- **`risingwave_rpc_client`** - Identifier found in this file
+- **`risingwave_sqlparser`** - Identifier found in this file
+- **`running_sql`** - Identifier found in this file
+- **`running_sqls`** - Identifier found in this file
+#### S
+
+- **`SessionManager`** - Identifier found in this file
+- **`SessionMapRef`** - Identifier found in this file
+- **`Some`** - Identifier found in this file
+- **`SqlColumnStrategy`** - Identifier found in this file
+- **`session_map`** - Identifier found in this file
+- **`session_mgr`** - Identifier found in this file
+#### T
+
+- **`TableSchemaChange`** - Identifier found in this file
+- **`ToTonicStatus`** - Identifier found in this file
+- **`table_change`** - Identifier found in this file
+- **`table_col_index_mapping`** - Identifier found in this file
+- **`table_name`** - Identifier found in this file
+- **`to_protobuf`** - Identifier found in this file
+- **`to_status`** - Identifier found in this file
+- **`try_into`** - Identifier found in this file
+#### U
+
+- **`user_name`** - Identifier found in this file
+#### V
+
+- **`values`** - Identifier found in this file
+
+---
+
+*Generated by Repo Book Generator v1.0.0*
